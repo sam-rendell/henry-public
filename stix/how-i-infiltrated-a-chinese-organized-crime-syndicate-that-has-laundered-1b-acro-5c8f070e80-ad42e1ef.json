@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--6697f427-556f-5e08-89dc-95cab5f4478b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--92f25986-9113-59f8-9ee0-0e9f9a41c73d",
+      "created": "2026-10-05T00:00:00.000Z",
+      "modified": "2026-10-05T00:00:00.000Z",
+      "name": "How I infiltrated a Chinese organized crime syndicate that has laundered $1B+ across multiple exploits for Lazarus Group",
+      "published": "2026-10-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ed5af8b2-776e-5970-a641-3a870927f7c9",
+        "indicator--a3f3c1a7-658e-5aca-b275-41943b5df52e",
+        "indicator--325ea947-94ed-5b79-bce8-7dc4de92cec0",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed5af8b2-776e-5970-a641-3a870927f7c9",
+      "created": "2026-10-05T00:00:00.000Z",
+      "modified": "2026-10-05T00:00:00.000Z",
+      "name": "0x1893ef01e700b1359280e11736d1b89fe97ed216",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1893ef01e700b1359280e11736d1b89fe97ed216']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3f3c1a7-658e-5aca-b275-41943b5df52e",
+      "created": "2026-10-05T00:00:00.000Z",
+      "modified": "2026-10-05T00:00:00.000Z",
+      "name": "0x652d7f9edaaa8891be2de74ea568d70af823d89e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x652d7f9edaaa8891be2de74ea568d70af823d89e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--325ea947-94ed-5b79-bce8-7dc4de92cec0",
+      "created": "2026-10-05T00:00:00.000Z",
+      "modified": "2026-10-05T00:00:00.000Z",
+      "name": "0xbaa551da0ae0c93025d9a983a68025a27dc15337",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xbaa551da0ae0c93025d9a983a68025a27dc15337']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-10-05T00:00:00.000Z",
+      "modified": "2026-10-05T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-10-05T00:00:00.000Z",
+      "modified": "2026-10-05T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

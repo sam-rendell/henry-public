@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--f28acf75-0b75-5838-9014-9745b82adb57",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ea861976-267e-5096-8a5e-39a32848fe5c",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "Malware Presumed to Steal Login Information, Created by North Korea's APT Kimsuky - .lnk (2024.11.8)",
+      "published": "2024-11-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--02e26fa5-a0d1-5b44-8571-fe633b39696e",
+        "indicator--28fe46cc-4477-5b5a-b17b-204e13d2384e",
+        "indicator--68882bf3-9e6d-5ea9-addf-6331a42cfb32",
+        "indicator--b2710215-51ed-5332-951a-bf5d6b46a8f0",
+        "indicator--5a3f1034-8d3f-5b29-a2bf-7e3cf265c551",
+        "indicator--0c3864aa-d2c7-57a7-be8f-80b9ad049b8a",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02e26fa5-a0d1-5b44-8571-fe633b39696e",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "b7de564386ab778046b1dd3ef76e4b5e",
+      "pattern": "[file:hashes.MD5 = 'b7de564386ab778046b1dd3ef76e4b5e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28fe46cc-4477-5b5a-b17b-204e13d2384e",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "baa69876baa6861db5736c58d2eded93dd1bec6e",
+      "pattern": "[file:hashes.'SHA-1' = 'baa69876baa6861db5736c58d2eded93dd1bec6e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68882bf3-9e6d-5ea9-addf-6331a42cfb32",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "e13ad0ebaac36ec363eba5760e69cb995dcae7dcc6afc01bbb31642c3c175d61",
+      "pattern": "[file:hashes.'SHA-256' = 'e13ad0ebaac36ec363eba5760e69cb995dcae7dcc6afc01bbb31642c3c175d61']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2710215-51ed-5332-951a-bf5d6b46a8f0",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "http://partybbq.co.kr/src/bbs/calendar/upload/up/list.php?query=1",
+      "pattern": "[url:value = 'http://partybbq.co.kr/src/bbs/calendar/upload/up/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a3f1034-8d3f-5b29-a2bf-7e3cf265c551",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "https://partybbq.co.kr/src/bbs/calendar/upload/up/list.php?query=1",
+      "pattern": "[url:value = 'https://partybbq.co.kr/src/bbs/calendar/upload/up/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c3864aa-d2c7-57a7-be8f-80b9ad049b8a",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "partybbq.co.kr",
+      "pattern": "[domain-name:value = 'partybbq.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

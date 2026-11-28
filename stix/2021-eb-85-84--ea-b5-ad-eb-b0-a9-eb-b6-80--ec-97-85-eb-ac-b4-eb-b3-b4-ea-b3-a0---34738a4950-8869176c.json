@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--696389ec-c5bd-5d12-8fb4-ae80a31cd003",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--43b23d7e-dc1b-5f27-8eef-6a7535e8a98e",
+      "created": "2021-02-03T00:00:00.000Z",
+      "modified": "2021-02-03T00:00:00.000Z",
+      "name": "Spreading malicious code disguised as ‘2021 Ministry of Defense Business Report Revision' document",
+      "published": "2021-02-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f6fb44d0-f58e-5432-976a-ae6a4eb4d926",
+        "indicator--42d46b71-93a5-5e4b-afc3-2fd0f836c71d",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6fb44d0-f58e-5432-976a-ae6a4eb4d926",
+      "created": "2021-02-03T00:00:00.000Z",
+      "modified": "2021-02-03T00:00:00.000Z",
+      "name": "exchange.amikbvx.cf",
+      "pattern": "[domain-name:value = 'exchange.amikbvx.cf']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42d46b71-93a5-5e4b-afc3-2fd0f836c71d",
+      "created": "2021-02-03T00:00:00.000Z",
+      "modified": "2021-02-03T00:00:00.000Z",
+      "name": "imap.pamik.cf",
+      "pattern": "[domain-name:value = 'imap.pamik.cf']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2021-02-03T00:00:00.000Z",
+      "modified": "2021-02-03T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

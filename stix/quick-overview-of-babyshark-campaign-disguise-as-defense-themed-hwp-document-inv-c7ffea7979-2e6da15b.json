@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--a512b306-92a6-5964-b5ba-12b85e0bef94",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d7b54969-4355-57b1-9dba-d5c997989987",
+      "created": "2025-01-23T00:00:00.000Z",
+      "modified": "2025-01-23T00:00:00.000Z",
+      "name": "Quick Overview of Babyshark Campaign disguise as Defense-themed HWP Document, involving the Kimsuky APT Group",
+      "published": "2025-01-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4cb5e3a0-1041-521a-8b53-57aabe7f04df",
+        "indicator--6a2b3918-47fe-5c62-867b-1e0d7b50ac6b",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4cb5e3a0-1041-521a-8b53-57aabe7f04df",
+      "created": "2025-01-23T00:00:00.000Z",
+      "modified": "2025-01-23T00:00:00.000Z",
+      "name": "8a801a356d5a7b3235b920e4d36336d2",
+      "pattern": "[file:hashes.MD5 = '8a801a356d5a7b3235b920e4d36336d2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a2b3918-47fe-5c62-867b-1e0d7b50ac6b",
+      "created": "2025-01-23T00:00:00.000Z",
+      "modified": "2025-01-23T00:00:00.000Z",
+      "name": "https://www.elmer.com.tr/modules/mod_finder/src/helper/1212_pprb_all/dksleks?newpa=comline",
+      "pattern": "[url:value = 'https://www.elmer.com.tr/modules/mod_finder/src/helper/1212_pprb_all/dksleks?newpa=comline']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-01-23T00:00:00.000Z",
+      "modified": "2025-01-23T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

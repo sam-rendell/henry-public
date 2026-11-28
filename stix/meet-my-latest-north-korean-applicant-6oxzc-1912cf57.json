@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--bead6cc0-447c-5184-9304-1bbe16b8b41d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3df1535d-c588-5c6e-8c9f-970fc3637a95",
+      "created": "2026-08-14T00:00:00.000Z",
+      "modified": "2026-08-14T00:00:00.000Z",
+      "name": "Meet my latest North Korean applicant",
+      "published": "2026-08-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cbd6c376-2340-5786-81a3-9750b640f6ab",
+        "indicator--59257847-98d9-59f3-9f1a-a9d1a1cb089d",
+        "indicator--e5b15440-35c0-5c43-b610-e01a3e1dc54a",
+        "indicator--3ff078a2-2af5-5bcb-afb6-a6d2cbe643aa",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbd6c376-2340-5786-81a3-9750b640f6ab",
+      "created": "2026-08-14T00:00:00.000Z",
+      "modified": "2026-08-14T00:00:00.000Z",
+      "name": "170.205.31.7",
+      "pattern": "[ipv4-addr:value = '170.205.31.7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--59257847-98d9-59f3-9f1a-a9d1a1cb089d",
+      "created": "2026-08-14T00:00:00.000Z",
+      "modified": "2026-08-14T00:00:00.000Z",
+      "name": "hodlwarden.com",
+      "pattern": "[domain-name:value = 'hodlwarden.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5b15440-35c0-5c43-b610-e01a3e1dc54a",
+      "created": "2026-08-14T00:00:00.000Z",
+      "modified": "2026-08-14T00:00:00.000Z",
+      "name": "hodlwarden@gmail.com",
+      "pattern": "[email-addr:value = 'hodlwarden@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ff078a2-2af5-5bcb-afb6-a6d2cbe643aa",
+      "created": "2026-08-14T00:00:00.000Z",
+      "modified": "2026-08-14T00:00:00.000Z",
+      "name": "http://t.me/oxcrypoops",
+      "pattern": "[url:value = 'http://t.me/oxcrypoops']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-08-14T00:00:00.000Z",
+      "modified": "2026-08-14T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-08-14T00:00:00.000Z",
+      "modified": "2026-08-14T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

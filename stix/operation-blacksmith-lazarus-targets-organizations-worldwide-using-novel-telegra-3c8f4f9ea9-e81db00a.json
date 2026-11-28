@@ -1,0 +1,204 @@
+{
+  "type": "bundle",
+  "id": "bundle--3db193a1-372f-5fb5-b497-663368a068db",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9e13618d-b93d-5855-ab26-b5f7459f1069",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "Operation Blacksmith: Lazarus targets organizations worldwide using novel Telegram-based malware written in DLang",
+      "published": "2023-12-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--aae2d752-0be4-5830-9cf1-d5ae76b4d655",
+        "indicator--7c13be4b-3f52-5ce4-b647-9bfa81b9ca44",
+        "indicator--1d6c475c-01b4-50ff-8a68-a2ef82db27d8",
+        "indicator--2e720818-fa7e-5ad7-ade8-e1e64d7eb688",
+        "indicator--f27a238a-86f2-5117-96e0-f89e5fb7955b",
+        "indicator--5b4d6c70-b413-560b-9853-bc993064f0d4",
+        "indicator--d1a8911d-c260-560e-bca3-eccdf6b2f6e4",
+        "indicator--eeb2e82d-966f-584a-ad06-d73e9b83194a",
+        "indicator--2f1d737e-82d7-5656-bf83-6ba9a9899e9c",
+        "indicator--b1a0fdcc-ecbb-57d9-965b-d7f7be65d830",
+        "indicator--978d1c8d-c69c-50b3-998c-2f3476583e09",
+        "indicator--30352609-b5cf-5431-b56c-c47e31d7ef18",
+        "indicator--c312b840-fc09-5eda-8ada-686a58d842f9",
+        "indicator--f1631679-1611-59da-9cd3-aeb28c00b747",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aae2d752-0be4-5830-9cf1-d5ae76b4d655",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "000752074544950ae9020a35ccd77de277f1cd5026b4b9559279dc3b86965eee",
+      "pattern": "[file:hashes.'SHA-256' = '000752074544950ae9020a35ccd77de277f1cd5026b4b9559279dc3b86965eee']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c13be4b-3f52-5ce4-b647-9bfa81b9ca44",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "0e416e3cc1673d8fc3e7b2469e491c005152b9328515ea9bbd7cf96f1d23a99f",
+      "pattern": "[file:hashes.'SHA-256' = '0e416e3cc1673d8fc3e7b2469e491c005152b9328515ea9bbd7cf96f1d23a99f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d6c475c-01b4-50ff-8a68-a2ef82db27d8",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "162.19.71.175",
+      "pattern": "[ipv4-addr:value = '162.19.71.175']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e720818-fa7e-5ad7-ade8-e1e64d7eb688",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "201.77.179.66",
+      "pattern": "[ipv4-addr:value = '201.77.179.66']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f27a238a-86f2-5117-96e0-f89e5fb7955b",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "47e017b40d418374c0889e4d22aa48633b1d41b16b61b1f2897a39112a435d30",
+      "pattern": "[file:hashes.'SHA-256' = '47e017b40d418374c0889e4d22aa48633b1d41b16b61b1f2897a39112a435d30']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b4d6c70-b413-560b-9853-bc993064f0d4",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "534f5612954db99c86baa67ef51a3ad88bc21735bce7bb591afa8a4317c35433",
+      "pattern": "[file:hashes.'SHA-256' = '534f5612954db99c86baa67ef51a3ad88bc21735bce7bb591afa8a4317c35433']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1a8911d-c260-560e-bca3-eccdf6b2f6e4",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "5b02fc3cfb5d74c09cab724b5b54c53a7c07e5766bffe5b1adf782c9e86a8541",
+      "pattern": "[file:hashes.'SHA-256' = '5b02fc3cfb5d74c09cab724b5b54c53a7c07e5766bffe5b1adf782c9e86a8541']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eeb2e82d-966f-584a-ad06-d73e9b83194a",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "82d4a0fef550af4f01a07041c16d851f262d859a3352475c62630e2c16a21def",
+      "pattern": "[file:hashes.'SHA-256' = '82d4a0fef550af4f01a07041c16d851f262d859a3352475c62630e2c16a21def']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f1d737e-82d7-5656-bf83-6ba9a9899e9c",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "9a48357c06758217b3a99cdf4ab83263c04bdea98c347dd14b254cab6c81b13a",
+      "pattern": "[file:hashes.'SHA-256' = '9a48357c06758217b3a99cdf4ab83263c04bdea98c347dd14b254cab6c81b13a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1a0fdcc-ecbb-57d9-965b-d7f7be65d830",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "ba8cd92cc059232203bcadee260ddbae273fc4c89b18424974955607476982c4",
+      "pattern": "[file:hashes.'SHA-256' = 'ba8cd92cc059232203bcadee260ddbae273fc4c89b18424974955607476982c4']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--978d1c8d-c69c-50b3-998c-2f3476583e09",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "e615ea30dd37644526060689544c1a1d263b6bb77fe3084aa7883669c1fde12f",
+      "pattern": "[file:hashes.'SHA-256' = 'e615ea30dd37644526060689544c1a1d263b6bb77fe3084aa7883669c1fde12f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30352609-b5cf-5431-b56c-c47e31d7ef18",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "f91188d23b14526676706a5c9ead05c1a91ea0b9d6ac902623bc565e1c200a59",
+      "pattern": "[file:hashes.'SHA-256' = 'f91188d23b14526676706a5c9ead05c1a91ea0b9d6ac902623bc565e1c200a59']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c312b840-fc09-5eda-8ada-686a58d842f9",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "tech.micrsofts.com",
+      "pattern": "[domain-name:value = 'tech.micrsofts.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f1631679-1611-59da-9cd3-aeb28c00b747",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "tech.micrsofts.tech",
+      "pattern": "[domain-name:value = 'tech.micrsofts.tech']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

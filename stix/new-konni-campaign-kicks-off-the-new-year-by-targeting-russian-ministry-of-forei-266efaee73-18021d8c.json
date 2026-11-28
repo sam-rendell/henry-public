@@ -1,0 +1,231 @@
+{
+  "type": "bundle",
+  "id": "bundle--e21e2c2d-dabb-5eb5-952d-fcecd28211cc",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--efa4d900-5a98-5de6-bf5b-8e5c3be7c859",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "New Konni Campaign Kicks Off The New Year By Targeting Russian Ministry Of Foreign Affairs",
+      "published": "2022-01-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--7f7df147-cced-5a2a-973e-5cce62864d83",
+        "indicator--a0b83caa-381b-5947-aa4d-0fa3d9efa514",
+        "indicator--f5158271-4d9a-5934-9d77-55d44050dd29",
+        "indicator--7114cadc-3131-5f0d-81fc-b3cc56d2b3f2",
+        "indicator--fc47a335-0fef-561a-a075-df319e089b8d",
+        "indicator--ecb82f7b-1285-539a-ab0c-fe7af3c0a27c",
+        "indicator--1002d420-5674-5da7-ac34-9d5b028652bc",
+        "indicator--860fc495-3596-5790-ae2e-2dd5227b198b",
+        "indicator--e92d462d-81be-50b7-a41d-5f211b61327a",
+        "indicator--f7224d5a-4aa5-5560-bb5c-3d472da73bee",
+        "indicator--d88ebcfc-6c1c-5b32-9e74-ee97ae78b65c",
+        "indicator--e3ab764e-34c5-5c45-adc7-b4a08158500d",
+        "indicator--8c2687fe-b2ee-500f-adb8-fba7d7992d9d",
+        "indicator--dc63dd9b-742d-5aa4-8ef4-c5bda7fbaea7",
+        "indicator--f5a1a6d7-0a08-5a5f-a377-7998e7b5135a",
+        "indicator--9efe3b62-8b1f-56b5-af6c-1f16ced5f059",
+        "indicator--6409bc8d-dc46-597f-9587-a67f6a4b0396",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f7df147-cced-5a2a-973e-5cce62864d83",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "152.89.247.26",
+      "pattern": "[ipv4-addr:value = '152.89.247.26']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0b83caa-381b-5947-aa4d-0fa3d9efa514",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "carnegieinsider.com",
+      "pattern": "[domain-name:value = 'carnegieinsider.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5158271-4d9a-5934-9d77-55d44050dd29",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "e.mail.ru.settings.pronto-login.com",
+      "pattern": "[domain-name:value = 'e.mail.ru.settings.pronto-login.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7114cadc-3131-5f0d-81fc-b3cc56d2b3f2",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "h378576.atwebpages.com",
+      "pattern": "[domain-name:value = 'h378576.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc47a335-0fef-561a-a075-df319e089b8d",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "http://h378576.atwebpages.com",
+      "pattern": "[url:value = 'http://h378576.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ecb82f7b-1285-539a-ab0c-fe7af3c0a27c",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "http://h378576.atwebpages.com/up.php?name=computer_name",
+      "pattern": "[url:value = 'http://h378576.atwebpages.com/up.php?name=computer_name']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1002d420-5674-5da7-ac34-9d5b028652bc",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "http://i758769.atwebpages.com",
+      "pattern": "[url:value = 'http://i758769.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--860fc495-3596-5790-ae2e-2dd5227b198b",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "http://i758769.atwebpages.com/info.php",
+      "pattern": "[url:value = 'http://i758769.atwebpages.com/info.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e92d462d-81be-50b7-a41d-5f211b61327a",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "i758769.atwebpages.com",
+      "pattern": "[domain-name:value = 'i758769.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7224d5a-4aa5-5560-bb5c-3d472da73bee",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "mskhlystova@mid.ru",
+      "pattern": "[email-addr:value = 'mskhlystova@mid.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d88ebcfc-6c1c-5b32-9e74-ee97ae78b65c",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "oloo@mid.ru",
+      "pattern": "[email-addr:value = 'oloo@mid.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3ab764e-34c5-5c45-adc7-b4a08158500d",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "oloo@mid.ru.zip",
+      "pattern": "[email-addr:value = 'oloo@mid.ru.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c2687fe-b2ee-500f-adb8-fba7d7992d9d",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "passport.yandex.ru-settings.pronto-login.com",
+      "pattern": "[domain-name:value = 'passport.yandex.ru-settings.pronto-login.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc63dd9b-742d-5aa4-8ef4-c5bda7fbaea7",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "portal.newint-mid.ru.carnegieinsider.com",
+      "pattern": "[domain-name:value = 'portal.newint-mid.ru.carnegieinsider.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5a1a6d7-0a08-5a5f-a377-7998e7b5135a",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "pronto-login.com",
+      "pattern": "[domain-name:value = 'pronto-login.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9efe3b62-8b1f-56b5-af6c-1f16ced5f059",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "rusemb.indonesia@mid.ru",
+      "pattern": "[email-addr:value = 'rusemb.indonesia@mid.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6409bc8d-dc46-597f-9587-a67f6a4b0396",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "victory-2020.atwebpages.com",
+      "pattern": "[domain-name:value = 'victory-2020.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

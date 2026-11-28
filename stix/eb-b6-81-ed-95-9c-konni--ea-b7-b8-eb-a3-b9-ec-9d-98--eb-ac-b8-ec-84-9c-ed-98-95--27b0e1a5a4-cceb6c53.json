@@ -1,0 +1,168 @@
+{
+  "type": "bundle",
+  "id": "bundle--cb5e4082-30b8-50a2-b753-c7ad7933ff3b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b77848cf-d970-5de3-947c-1a5b2fb9564d",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "Analysis of document-based malware from North Korea's Konni group",
+      "published": "2023-01-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a1fe4066-bde6-56a9-aa9c-5e24108f2274",
+        "indicator--d691cda0-0f52-5a30-88e3-2ef0db4375ca",
+        "indicator--07034e2e-d0f7-590b-b3a7-f0a9702eaa4a",
+        "indicator--96b24b2a-e012-5cf9-ac8a-4b27cfd822c8",
+        "indicator--327f7475-318f-5338-b96b-7fc9cf4ea928",
+        "indicator--b8139142-3fbe-5a6f-bf2b-6f2d3c249e93",
+        "indicator--42c3f07f-766b-54d0-80f1-4d8a6bdaaf7e",
+        "indicator--4ab96230-eb62-5abb-b6e3-b4a0c74ff45a",
+        "indicator--76437182-cb1f-5670-bf1b-8f61c08f11cb",
+        "indicator--106d6672-b604-53fe-80a3-6e4c26d566ea",
+        "indicator--55758ee1-196b-5b67-ad79-00841b6c98aa",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1fe4066-bde6-56a9-aa9c-5e24108f2274",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "4895750.c1.biz",
+      "pattern": "[domain-name:value = '4895750.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d691cda0-0f52-5a30-88e3-2ef0db4375ca",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "4cfffd34a6f7eae248882d0b913ff2c799843ea2788f7eb58870ebd3c1cfa702",
+      "pattern": "[file:hashes.'SHA-256' = '4cfffd34a6f7eae248882d0b913ff2c799843ea2788f7eb58870ebd3c1cfa702']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07034e2e-d0f7-590b-b3a7-f0a9702eaa4a",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "52df0021852e7286413c6c91cb76b53242e5916485d3855b9cf80c7e2351f7de",
+      "pattern": "[file:hashes.'SHA-256' = '52df0021852e7286413c6c91cb76b53242e5916485d3855b9cf80c7e2351f7de']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96b24b2a-e012-5cf9-ac8a-4b27cfd822c8",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "5645780.c1.biz",
+      "pattern": "[domain-name:value = '5645780.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--327f7475-318f-5338-b96b-7fc9cf4ea928",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "5a961d2f53fe1427138f7811d83f8b934e0d4b808aaadf39ed0c37ecd8944e63",
+      "pattern": "[file:hashes.'SHA-256' = '5a961d2f53fe1427138f7811d83f8b934e0d4b808aaadf39ed0c37ecd8944e63']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8139142-3fbe-5a6f-bf2b-6f2d3c249e93",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "9d8d51810bfafb4800a34daa40d0c00a0af8677544442a6c1bfb49b4168b8d65",
+      "pattern": "[file:hashes.'SHA-256' = '9d8d51810bfafb4800a34daa40d0c00a0af8677544442a6c1bfb49b4168b8d65']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42c3f07f-766b-54d0-80f1-4d8a6bdaaf7e",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "9e916c4f58334aafcb033705e7fac6a217d8e2da131c8c1fd904edda7d026226",
+      "pattern": "[file:hashes.'SHA-256' = '9e916c4f58334aafcb033705e7fac6a217d8e2da131c8c1fd904edda7d026226']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ab96230-eb62-5abb-b6e3-b4a0c74ff45a",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "a703eebbd981a5ac68309949507622811781452b70c9f2cca613ff805b0654c6",
+      "pattern": "[file:hashes.'SHA-256' = 'a703eebbd981a5ac68309949507622811781452b70c9f2cca613ff805b0654c6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76437182-cb1f-5670-bf1b-8f61c08f11cb",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "c3e07a5cc50f57bc7d4c519966f8a82aea676278e432fe9fcd22db7811cc48af",
+      "pattern": "[file:hashes.'SHA-256' = 'c3e07a5cc50f57bc7d4c519966f8a82aea676278e432fe9fcd22db7811cc48af']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--106d6672-b604-53fe-80a3-6e4c26d566ea",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "d0068a7c62bafd0078829a0597fa5cca1637b28f7273ffc18f79504a9714f445",
+      "pattern": "[file:hashes.'SHA-256' = 'd0068a7c62bafd0078829a0597fa5cca1637b28f7273ffc18f79504a9714f445']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55758ee1-196b-5b67-ad79-00841b6c98aa",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "http://4895750.c1.biz/dn.php",
+      "pattern": "[url:value = 'http://4895750.c1.biz/dn.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

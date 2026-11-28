@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--5c38dd4f-4b11-5847-9fe0-de6a7806a218",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--15ddbb9d-d867-5ac3-920e-28301eaabbc5",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "OlympicDestroyer is here to trick the industry",
+      "published": "2018-03-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9d31b60f-626c-5d6a-a94f-a3f3c0a680ac",
+        "indicator--6f8e2e2f-5c04-573e-88c8-4286e5d04db9",
+        "indicator--24e646ad-26b4-5cc7-b13d-976319cf2db1",
+        "indicator--79320369-ee8e-5636-8229-a2d6d5b01763",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d31b60f-626c-5d6a-a94f-a3f3c0a680ac",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "3c0d740347b0362331c882c2dee96dbf",
+      "pattern": "[file:hashes.MD5 = '3c0d740347b0362331c882c2dee96dbf']",
+      "pattern_type": "stix",
+      "valid_from": "2018-03-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f8e2e2f-5c04-573e-88c8-4286e5d04db9",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "ae9a4e244a9b3c77d489dee8aeaf35a7c3ba31b210e76d81ef2e91790f052c85",
+      "pattern": "[file:hashes.'SHA-256' = 'ae9a4e244a9b3c77d489dee8aeaf35a7c3ba31b210e76d81ef2e91790f052c85']",
+      "pattern_type": "stix",
+      "valid_from": "2018-03-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24e646ad-26b4-5cc7-b13d-976319cf2db1",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "korea.kr",
+      "pattern": "[domain-name:value = 'korea.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2018-03-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79320369-ee8e-5636-8229-a2d6d5b01763",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "vestceo@naver.com",
+      "pattern": "[email-addr:value = 'vestceo@naver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-03-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "Andariel"
+    }
+  ]
+}

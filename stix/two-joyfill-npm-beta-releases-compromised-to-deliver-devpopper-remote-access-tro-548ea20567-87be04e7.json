@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--7615dc02-2f8b-5dfa-b232-502d57393889",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--26d3e36d-a1c7-5d38-874d-d1baebacfc0e",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "Two Joyfill npm Beta Releases Compromised to Deliver DEV#POPPER Remote Access Trojan",
+      "published": "2026-07-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3069d325-7732-577b-bb27-5b3c6e2655cc",
+        "indicator--4b6a4415-1988-5747-87c3-bc68d64e5fce",
+        "indicator--1001c5ef-dc0d-5d98-b831-ae75297b16ac",
+        "indicator--ccee5694-8b57-5565-99ea-7680a39d4d0e",
+        "indicator--a092d305-5dd6-52d0-a0df-04f65da1b967",
+        "indicator--b626567c-260c-5595-aaaf-2bcf42e74bfe",
+        "indicator--5ee02d34-eb97-53a7-ae0c-f3f95fdb958b",
+        "indicator--22eaad7c-378f-5c6d-9da2-3bb05d4fed9d",
+        "indicator--9f0e0077-0f59-55a5-8b90-bea8696916e2",
+        "indicator--932eb026-4a28-5a20-9bac-2f69dce7f3f4",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3069d325-7732-577b-bb27-5b3c6e2655cc",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "0x9bc1355344b54dedf3e44296916ed15653844509",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9bc1355344b54dedf3e44296916ed15653844509']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b6a4415-1988-5747-87c3-bc68d64e5fce",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "166.88.134.62",
+      "pattern": "[ipv4-addr:value = '166.88.134.62']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1001c5ef-dc0d-5d98-b831-ae75297b16ac",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "198.105.127.210",
+      "pattern": "[ipv4-addr:value = '198.105.127.210']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ccee5694-8b57-5565-99ea-7680a39d4d0e",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "23.27.13.43",
+      "pattern": "[ipv4-addr:value = '23.27.13.43']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a092d305-5dd6-52d0-a0df-04f65da1b967",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "23.27.202.27",
+      "pattern": "[ipv4-addr:value = '23.27.202.27']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b626567c-260c-5595-aaaf-2bcf42e74bfe",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "adc4af90540d33cd1e98f44b51482ae9250fbeb97d6f8d7841c81b618cb2c6e6",
+      "pattern": "[file:hashes.'SHA-256' = 'adc4af90540d33cd1e98f44b51482ae9250fbeb97d6f8d7841c81b618cb2c6e6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ee02d34-eb97-53a7-ae0c-f3f95fdb958b",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "bcc93dc55bc7daedf4ca57254f0e7a7f1c40e09851eab98fe10cde801982db17",
+      "pattern": "[file:hashes.'SHA-256' = 'bcc93dc55bc7daedf4ca57254f0e7a7f1c40e09851eab98fe10cde801982db17']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22eaad7c-378f-5c6d-9da2-3bb05d4fed9d",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "bsc-dataseed.binance.org",
+      "pattern": "[domain-name:value = 'bsc-dataseed.binance.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f0e0077-0f59-55a5-8b90-bea8696916e2",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "bsc-rpc.publicnode.com",
+      "pattern": "[domain-name:value = 'bsc-rpc.publicnode.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--932eb026-4a28-5a20-9bac-2f69dce7f3f4",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "http://23.27.13.43/$/boot",
+      "pattern": "[url:value = 'http://23.27.13.43/$/boot']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

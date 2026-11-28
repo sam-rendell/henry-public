@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--6ba4b661-59b6-5fc6-a90d-cf4d555aadf7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ce04994f-c98a-51e6-8b0b-780a711bdcd7",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "Tracking the file name change process of malicious Hangul document (.hwp) distribution",
+      "published": "2020-05-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5a8f7753-0fc1-5095-a458-db7d904cf3f2",
+        "indicator--bdbbcf13-74e4-5182-98aa-170bd7c8c09f",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a8f7753-0fc1-5095-a458-db7d904cf3f2",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "8451be72b75a38516e7ba7972729909e",
+      "pattern": "[file:hashes.MD5 = '8451be72b75a38516e7ba7972729909e']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bdbbcf13-74e4-5182-98aa-170bd7c8c09f",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "piblock.co",
+      "pattern": "[domain-name:value = 'piblock.co']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

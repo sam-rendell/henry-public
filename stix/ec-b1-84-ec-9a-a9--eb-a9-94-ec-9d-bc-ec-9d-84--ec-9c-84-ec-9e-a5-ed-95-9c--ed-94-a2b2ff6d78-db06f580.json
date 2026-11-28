@@ -1,0 +1,156 @@
+{
+  "type": "bundle",
+  "id": "bundle--6030f078-fe23-550a-b352-e187c26cfa7a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7ca1fd44-227e-5c33-aadc-22e1bdb13025",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "Case Analysis of Phishing Activity Disguised as Recruitment Email (BeaverTail, Tropidoor)",
+      "published": "2025-04-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c5e8fdec-bc62-577f-bede-d20b2bdd99d9",
+        "indicator--76389e41-72d2-55fc-9c4d-f9bbd2ced911",
+        "indicator--e2fd0d36-bd45-58b8-9ff1-c2fe635297fe",
+        "indicator--c1a6656a-26f7-5710-9e58-3772eaed4219",
+        "indicator--b839fc92-489d-5f30-bcc3-659039cd6a67",
+        "indicator--5837b6d1-a993-5f1e-bd8a-049d554370a6",
+        "indicator--b2b6e02d-2dc8-5a31-9947-472b2cf8f7a3",
+        "indicator--0c6bb59c-e3d0-5427-bd26-d694f5bc628d",
+        "indicator--d38e8f3b-4d6b-50ee-a735-cf113181b550",
+        "indicator--fbb17e7c-f76f-5960-8e16-6055d04ed5f5",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5e8fdec-bc62-577f-bede-d20b2bdd99d9",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "103.35.190.170",
+      "pattern": "[ipv4-addr:value = '103.35.190.170']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76389e41-72d2-55fc-9c4d-f9bbd2ced911",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "135.181.242.24",
+      "pattern": "[ipv4-addr:value = '135.181.242.24']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2fd0d36-bd45-58b8-9ff1-c2fe635297fe",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "1fd921159de8ccf3c33c7ad3d52a4186c2695b858435e8e327c4d95a8d1b048a",
+      "pattern": "[file:hashes.'SHA-256' = '1fd921159de8ccf3c33c7ad3d52a4186c2695b858435e8e327c4d95a8d1b048a']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1a6656a-26f7-5710-9e58-3772eaed4219",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "3aed5502118eb9b8c9f8a779d4b09e11",
+      "pattern": "[file:hashes.MD5 = '3aed5502118eb9b8c9f8a779d4b09e11']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b839fc92-489d-5f30-bcc3-659039cd6a67",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "45.8.146.93",
+      "pattern": "[ipv4-addr:value = '45.8.146.93']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5837b6d1-a993-5f1e-bd8a-049d554370a6",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "84d25292717671610c936bca7f0626f5",
+      "pattern": "[file:hashes.MD5 = '84d25292717671610c936bca7f0626f5']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2b6e02d-2dc8-5a31-9947-472b2cf8f7a3",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "86.104.72.247",
+      "pattern": "[ipv4-addr:value = '86.104.72.247']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c6bb59c-e3d0-5427-bd26-d694f5bc628d",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "94ef379e332f3a120ab16154a7ee7a00",
+      "pattern": "[file:hashes.MD5 = '94ef379e332f3a120ab16154a7ee7a00']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d38e8f3b-4d6b-50ee-a735-cf113181b550",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "b29ddcc9affdd56a520f23a61b670134",
+      "pattern": "[file:hashes.MD5 = 'b29ddcc9affdd56a520f23a61b670134']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbb17e7c-f76f-5960-8e16-6055d04ed5f5",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "e967097a02185995ae58cded08f57e8984152124a3a34adc9543bd4ca1569e5e",
+      "pattern": "[file:hashes.'SHA-256' = 'e967097a02185995ae58cded08f57e8984152124a3a34adc9543bd4ca1569e5e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2025-04-02T00:00:00.000Z",
+      "modified": "2025-04-02T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

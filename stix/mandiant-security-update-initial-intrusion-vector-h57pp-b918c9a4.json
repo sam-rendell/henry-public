@@ -1,0 +1,165 @@
+{
+  "type": "bundle",
+  "id": "bundle--43da18d8-ca7d-5cd7-a0ea-b29222ac2b22",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f8bf6d82-7396-5011-96ef-cc341618590e",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "Mandiant Security Update – Initial Intrusion Vector",
+      "published": "2023-04-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6ef8a3fa-b8f4-5980-85f0-5e088919ed86",
+        "indicator--9b79de10-9cb4-5e44-bff2-72d71fb7f84d",
+        "indicator--9b842560-2eb0-596d-9c04-feb1f36ad7b0",
+        "indicator--687bccd2-16d7-56c4-8ee5-a8034143bbea",
+        "indicator--d8bd9e8a-ca6f-5899-9ccb-19403152da79",
+        "indicator--20adc056-a24d-5444-8d88-f3c5891eb309",
+        "indicator--887ed74b-6edd-5c8c-bdc6-a6a4e63bd02c",
+        "indicator--62941db5-7835-5217-af53-810e4f853b9c",
+        "indicator--b245205a-c03b-5376-be9e-d2897ab25cb2",
+        "indicator--f5a964ae-a9c1-5d7d-8a2f-364d1ac4c283",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ef8a3fa-b8f4-5980-85f0-5e088919ed86",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "00a43d64f9b5187a1e1f922b99b09b77",
+      "pattern": "[file:hashes.MD5 = '00a43d64f9b5187a1e1f922b99b09b77']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b79de10-9cb4-5e44-bff2-72d71fb7f84d",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "24d5dd3006c63d0f46fb33cbc1f576325d4e7e03e3201ff4a3c1ffa604f1b74a",
+      "pattern": "[file:hashes.'SHA-256' = '24d5dd3006c63d0f46fb33cbc1f576325d4e7e03e3201ff4a3c1ffa604f1b74a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b842560-2eb0-596d-9c04-feb1f36ad7b0",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "3bda9ca504146ad5558939de9fece0700f57c1c0",
+      "pattern": "[file:hashes.'SHA-1' = '3bda9ca504146ad5558939de9fece0700f57c1c0']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--687bccd2-16d7-56c4-8ee5-a8034143bbea",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "ced671856bbaef2f1878a2469fb44e9be8c20055",
+      "pattern": "[file:hashes.'SHA-1' = 'ced671856bbaef2f1878a2469fb44e9be8c20055']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8bd9e8a-ca6f-5899-9ccb-19403152da79",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "d7ba13662fbfb254acaad7ae10ad51e0bd631933",
+      "pattern": "[file:hashes.'SHA-1' = 'd7ba13662fbfb254acaad7ae10ad51e0bd631933']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20adc056-a24d-5444-8d88-f3c5891eb309",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "download.tradingtechnologies.com",
+      "pattern": "[domain-name:value = 'download.tradingtechnologies.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--887ed74b-6edd-5c8c-bdc6-a6a4e63bd02c",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "ef4ab22e565684424b4142b1294f1f4d",
+      "pattern": "[file:hashes.MD5 = 'ef4ab22e565684424b4142b1294f1f4d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--62941db5-7835-5217-af53-810e4f853b9c",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "fbc50755913de619fb830fb95882e9703dbfda67dbd0f75bc17eadc9eda61370",
+      "pattern": "[file:hashes.'SHA-256' = 'fbc50755913de619fb830fb95882e9703dbfda67dbd0f75bc17eadc9eda61370']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b245205a-c03b-5376-be9e-d2897ab25cb2",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "http://www.tradingtechnologies.com/trading/order-management",
+      "pattern": "[url:value = 'http://www.tradingtechnologies.com/trading/order-management']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5a964ae-a9c1-5d7d-8a2f-364d1ac4c283",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "https://download.tradingtechnologies.com",
+      "pattern": "[url:value = 'https://download.tradingtechnologies.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

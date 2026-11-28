@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--a69bcf1f-0dce-5808-9cda-48cecb03496d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--356b6e92-cfaf-5535-8d17-57cc5ed362e6",
+      "created": "2024-12-16T00:00:00.000Z",
+      "modified": "2024-12-16T00:00:00.000Z",
+      "name": "North Korean APT Kimsuky aka Black Banshee – Active IOCs",
+      "published": "2024-12-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ab0cad19-4aee-5012-ba75-ae67779086aa",
+        "indicator--db4a971c-892d-57bb-b349-097ea6e7f648",
+        "indicator--b7e13ef5-f99b-5362-a735-d57f56e7a8cb",
+        "indicator--3c2523c6-83ab-5e6f-9b17-4ca141498f93",
+        "indicator--3e1a3028-f04a-57d4-a4ec-8ab1fac6253a",
+        "indicator--80b2d1de-854a-52e6-af88-34c02a35b77b",
+        "indicator--362c015a-1c23-5942-b9ef-c67369812a23",
+        "indicator--7de96990-14c2-5fac-b11c-188c6737e137",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab0cad19-4aee-5012-ba75-ae67779086aa",
+      "created": "2024-12-16T00:00:00.000Z",
+      "modified": "2024-12-16T00:00:00.000Z",
+      "name": "035569bdbf955493e4bf5045610fa66d312d164a",
+      "pattern": "[file:hashes.'SHA-1' = '035569bdbf955493e4bf5045610fa66d312d164a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db4a971c-892d-57bb-b349-097ea6e7f648",
+      "created": "2024-12-16T00:00:00.000Z",
+      "modified": "2024-12-16T00:00:00.000Z",
+      "name": "037ee4de3892fbf7ba1929ae64f0ee6842f94db4",
+      "pattern": "[file:hashes.'SHA-1' = '037ee4de3892fbf7ba1929ae64f0ee6842f94db4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7e13ef5-f99b-5362-a735-d57f56e7a8cb",
+      "created": "2024-12-16T00:00:00.000Z",
+      "modified": "2024-12-16T00:00:00.000Z",
+      "name": "1e05449bccfeb965985c356f3ea88787",
+      "pattern": "[file:hashes.MD5 = '1e05449bccfeb965985c356f3ea88787']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c2523c6-83ab-5e6f-9b17-4ca141498f93",
+      "created": "2024-12-16T00:00:00.000Z",
+      "modified": "2024-12-16T00:00:00.000Z",
+      "name": "2e40620da710d81d4d1d95d1694aa823bdf25ad8e62662243dcf538c48f9b07d",
+      "pattern": "[file:hashes.'SHA-256' = '2e40620da710d81d4d1d95d1694aa823bdf25ad8e62662243dcf538c48f9b07d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e1a3028-f04a-57d4-a4ec-8ab1fac6253a",
+      "created": "2024-12-16T00:00:00.000Z",
+      "modified": "2024-12-16T00:00:00.000Z",
+      "name": "3c79940610603c0420aa3bf904ff92bf",
+      "pattern": "[file:hashes.MD5 = '3c79940610603c0420aa3bf904ff92bf']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80b2d1de-854a-52e6-af88-34c02a35b77b",
+      "created": "2024-12-16T00:00:00.000Z",
+      "modified": "2024-12-16T00:00:00.000Z",
+      "name": "c19df37c6d819dae3cc2628940bd3524195e3c4357685b6797b0a0917d3927e7",
+      "pattern": "[file:hashes.'SHA-256' = 'c19df37c6d819dae3cc2628940bd3524195e3c4357685b6797b0a0917d3927e7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--362c015a-1c23-5942-b9ef-c67369812a23",
+      "created": "2024-12-16T00:00:00.000Z",
+      "modified": "2024-12-16T00:00:00.000Z",
+      "name": "delps.scienceontheweb.net",
+      "pattern": "[domain-name:value = 'delps.scienceontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7de96990-14c2-5fac-b11c-188c6737e137",
+      "created": "2024-12-16T00:00:00.000Z",
+      "modified": "2024-12-16T00:00:00.000Z",
+      "name": "safeblog.o-r.kr",
+      "pattern": "[domain-name:value = 'safeblog.o-r.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-12-16T00:00:00.000Z",
+      "modified": "2024-12-16T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-12-16T00:00:00.000Z",
+      "modified": "2024-12-16T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

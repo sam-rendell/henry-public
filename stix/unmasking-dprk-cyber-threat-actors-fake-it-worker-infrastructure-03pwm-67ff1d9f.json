@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--4b107aaa-d0b9-5be7-af05-7f70777703c2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ceb4ad57-e861-57f8-a807-9bd5604d215a",
+      "created": "2026-04-22T00:00:00.000Z",
+      "modified": "2026-04-22T00:00:00.000Z",
+      "name": "Unmasking DPRK Cyber Threat Actors: Fake IT Worker Infrastructure",
+      "published": "2026-04-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--551a5ac6-0791-5e95-a98d-c43a34d1c64e",
+        "indicator--bcd19c35-7df1-57e6-8db3-d2812ec5ba5b",
+        "indicator--591f2bd6-75ac-5a2a-9a18-d56a13e0ca4c",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--551a5ac6-0791-5e95-a98d-c43a34d1c64e",
+      "created": "2026-04-22T00:00:00.000Z",
+      "modified": "2026-04-22T00:00:00.000Z",
+      "name": "163.245.219.19",
+      "pattern": "[ipv4-addr:value = '163.245.219.19']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bcd19c35-7df1-57e6-8db3-d2812ec5ba5b",
+      "created": "2026-04-22T00:00:00.000Z",
+      "modified": "2026-04-22T00:00:00.000Z",
+      "name": "216.158.225.144",
+      "pattern": "[ipv4-addr:value = '216.158.225.144']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--591f2bd6-75ac-5a2a-9a18-d56a13e0ca4c",
+      "created": "2026-04-22T00:00:00.000Z",
+      "modified": "2026-04-22T00:00:00.000Z",
+      "name": "luckyguys.site",
+      "pattern": "[domain-name:value = 'luckyguys.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-04-22T00:00:00.000Z",
+      "modified": "2026-04-22T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

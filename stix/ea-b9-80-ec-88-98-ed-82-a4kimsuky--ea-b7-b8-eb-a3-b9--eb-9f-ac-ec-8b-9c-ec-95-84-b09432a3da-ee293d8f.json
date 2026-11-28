@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--8b51bc7a-2ea8-5de0-a927-0376e0b109af",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c6507ce1-6609-544f-973a-43094d9024bf",
+      "created": "2022-08-26T00:00:00.000Z",
+      "modified": "2022-08-26T00:00:00.000Z",
+      "name": "Kimsuky group is conducting attacks targeting the Russian Ministry of Foreign Affairs!",
+      "published": "2022-08-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8e46c1cf-f9b7-5b0d-82cd-fa4042754cd1",
+        "indicator--a4e2be58-550b-5379-9be9-1e3ab08f0a64",
+        "indicator--b3acd5b7-940d-5edb-820c-7ef2a6ca9527",
+        "indicator--b92523bc-448d-5bbc-83a3-3b00239ae5eb",
+        "indicator--ba043f2a-435a-51df-96a6-0de654330621",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e46c1cf-f9b7-5b0d-82cd-fa4042754cd1",
+      "created": "2022-08-26T00:00:00.000Z",
+      "modified": "2022-08-26T00:00:00.000Z",
+      "name": "061e17f3b2fd4a4dce1bf4f8a31198273f1abc47c32456d06fd5997ea4363578",
+      "pattern": "[file:hashes.'SHA-256' = '061e17f3b2fd4a4dce1bf4f8a31198273f1abc47c32456d06fd5997ea4363578']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4e2be58-550b-5379-9be9-1e3ab08f0a64",
+      "created": "2022-08-26T00:00:00.000Z",
+      "modified": "2022-08-26T00:00:00.000Z",
+      "name": "185.176.43.106",
+      "pattern": "[ipv4-addr:value = '185.176.43.106']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3acd5b7-940d-5edb-820c-7ef2a6ca9527",
+      "created": "2022-08-26T00:00:00.000Z",
+      "modified": "2022-08-26T00:00:00.000Z",
+      "name": "dae0efd29230feab95f46ee20030a425",
+      "pattern": "[file:hashes.MD5 = 'dae0efd29230feab95f46ee20030a425']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b92523bc-448d-5bbc-83a3-3b00239ae5eb",
+      "created": "2022-08-26T00:00:00.000Z",
+      "modified": "2022-08-26T00:00:00.000Z",
+      "name": "gg1593.c1.biz",
+      "pattern": "[domain-name:value = 'gg1593.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba043f2a-435a-51df-96a6-0de654330621",
+      "created": "2022-08-26T00:00:00.000Z",
+      "modified": "2022-08-26T00:00:00.000Z",
+      "name": "http://gg1593.c1.biz/dn.php",
+      "pattern": "[url:value = 'http://gg1593.c1.biz/dn.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-08-26T00:00:00.000Z",
+      "modified": "2022-08-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

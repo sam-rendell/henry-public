@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--3e3ed609-dbb6-579c-a4ea-0f1f5c7f3574",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1cd79373-3cf6-5210-9a05-2845ced9ef20",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "Asset Management Solution (TCO!Stream) Vulnerability Caution and Update Recommendation",
+      "published": "2023-03-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bdea321c-bc85-57e7-9b40-a6d18fa5d756",
+        "indicator--eb95e014-d243-5e6f-bc24-58f26f4334a0",
+        "indicator--d690d3ca-a3db-5ce5-a3f8-b100b9cd80ef",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bdea321c-bc85-57e7-9b40-a6d18fa5d756",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "e7c9bf8bf075487a2d91e0561b86d6f5",
+      "pattern": "[file:hashes.MD5 = 'e7c9bf8bf075487a2d91e0561b86d6f5']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb95e014-d243-5e6f-bc24-58f26f4334a0",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "http://mlsoft.com/bbs/board.php?bo_table=54_1",
+      "pattern": "[url:value = 'http://mlsoft.com/bbs/board.php?bo_table=54_1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d690d3ca-a3db-5ce5-a3f8-b100b9cd80ef",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "mlsoft.com",
+      "pattern": "[domain-name:value = 'mlsoft.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--cddb155d-5b68-5288-b870-c706853b7ac6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bfa13637-c015-5ca8-9875-90564cc5e13d",
+      "created": "2019-01-20T00:00:00.000Z",
+      "modified": "2019-01-20T00:00:00.000Z",
+      "name": "APT variant attack conducted on Sunday; beware of Operation Fake Capsule",
+      "published": "2019-01-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c809853d-73e2-58d1-8222-33cf45a7898b",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c809853d-73e2-58d1-8222-33cf45a7898b",
+      "created": "2019-01-20T00:00:00.000Z",
+      "modified": "2019-01-20T00:00:00.000Z",
+      "name": "safe-naver-mail.pe.hu",
+      "pattern": "[domain-name:value = 'safe-naver-mail.pe.hu']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-01-20T00:00:00.000Z",
+      "modified": "2019-01-20T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

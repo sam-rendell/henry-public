@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--5a15a85a-6340-5072-a753-809c499392c2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8b65228f-a80d-5a97-8763-a253670cd5b6",
+      "created": "2025-05-15T00:00:00.000Z",
+      "modified": "2025-05-15T00:00:00.000Z",
+      "name": "Cyber threat report on CJOliveNetworks",
+      "published": "2025-05-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a39f1977-fb87-5c47-bf91-f487b465e005",
+        "indicator--1ca51065-beb2-5824-9b7a-a4d9173f01f2",
+        "indicator--e3f056f1-9680-5f67-be27-948b093c1775",
+        "indicator--123a1a82-bc31-5bdb-8383-b8cd83653d82",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a39f1977-fb87-5c47-bf91-f487b465e005",
+      "created": "2025-05-15T00:00:00.000Z",
+      "modified": "2025-05-15T00:00:00.000Z",
+      "name": "123aefe0734da130b475bfdad6c3ebe49688569ab8310e71ec5252ec46cb67eb",
+      "pattern": "[file:hashes.'SHA-256' = '123aefe0734da130b475bfdad6c3ebe49688569ab8310e71ec5252ec46cb67eb']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ca51065-beb2-5824-9b7a-a4d9173f01f2",
+      "created": "2025-05-15T00:00:00.000Z",
+      "modified": "2025-05-15T00:00:00.000Z",
+      "name": "7047efbd15b20086933a3e41f23252d3f8b049b913b2c05af520a3233368f700",
+      "pattern": "[file:hashes.'SHA-256' = '7047efbd15b20086933a3e41f23252d3f8b049b913b2c05af520a3233368f700']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3f056f1-9680-5f67-be27-948b093c1775",
+      "created": "2025-05-15T00:00:00.000Z",
+      "modified": "2025-05-15T00:00:00.000Z",
+      "name": "gsegse.dasfesfgsegsefsede.o-r.kr",
+      "pattern": "[domain-name:value = 'gsegse.dasfesfgsegsefsede.o-r.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--123a1a82-bc31-5bdb-8383-b8cd83653d82",
+      "created": "2025-05-15T00:00:00.000Z",
+      "modified": "2025-05-15T00:00:00.000Z",
+      "name": "http://gsegse.dasfesfgsegsefsede.o-r.kr/login.php",
+      "pattern": "[url:value = 'http://gsegse.dasfesfgsegsefsede.o-r.kr/login.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-05-15T00:00:00.000Z",
+      "modified": "2025-05-15T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

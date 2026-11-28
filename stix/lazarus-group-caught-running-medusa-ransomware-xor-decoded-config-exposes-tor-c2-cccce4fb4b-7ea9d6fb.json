@@ -1,0 +1,252 @@
+{
+  "type": "bundle",
+  "id": "bundle--97d838bd-3680-5f04-8c93-98ec2a2ca919",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--59ed8198-4eef-5874-bb4d-c42f70d60a4a",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "Lazarus Group Caught Running Medusa Ransomware: XOR-Decoded Config Exposes Tor C2, IME-Based Loader, and a 7-Month Intrusion Timeline",
+      "published": "2026-03-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6f36c0f1-3a68-51cd-864e-47f3c492b349",
+        "indicator--057f0d71-7ac1-5d22-9982-d899cc13bde3",
+        "indicator--142acd84-77e5-57c7-88f2-84088d754c2f",
+        "indicator--f71ce724-4473-5ed1-93e0-490a04e71fa5",
+        "indicator--553c615e-3c03-53fb-8d82-76079b2198be",
+        "indicator--8d02c251-82ca-5c39-bd73-8c0ceaad7c8b",
+        "indicator--64a75d76-8598-53c8-8379-16e84d250db6",
+        "indicator--14e6a3f6-544f-5f18-a161-088b714ee0ab",
+        "indicator--fd5960fb-0636-5f9b-ad44-ada052e59297",
+        "indicator--94fdd104-2068-5b50-87d8-f72f4f9148cb",
+        "indicator--b774f941-48fa-5606-b650-cc48e40eb8f0",
+        "indicator--169425d1-ffe1-5b06-ad59-e1902db980ab",
+        "indicator--566073de-2167-52da-8257-dfe986c056af",
+        "indicator--4700a4ed-9aec-52d0-8366-c8aefa764ff6",
+        "indicator--4d4c54e3-dae0-5d63-a4a9-ca0d7c729e2c",
+        "indicator--ecc42972-25ab-53f8-a823-c6e5cc2d3f09",
+        "indicator--bd81b716-ec06-56b3-b287-104abbcc0fee",
+        "indicator--5b110d4d-422c-549e-827e-d209f3448d7c",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f36c0f1-3a68-51cd-864e-47f3c492b349",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "00b4f860f1798b62b3531f1b4e8bb6e0",
+      "pattern": "[file:hashes.MD5 = '00b4f860f1798b62b3531f1b4e8bb6e0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--057f0d71-7ac1-5d22-9982-d899cc13bde3",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "15208030eda48b3786f7d85d756d2bd6596ef0f465d9c8509a8f02c53fad9a10",
+      "pattern": "[file:hashes.'SHA-256' = '15208030eda48b3786f7d85d756d2bd6596ef0f465d9c8509a8f02c53fad9a10']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--142acd84-77e5-57c7-88f2-84088d754c2f",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "28978e987bc59e75ca22562924eab93355cf679e",
+      "pattern": "[file:hashes.'SHA-1' = '28978e987bc59e75ca22562924eab93355cf679e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f71ce724-4473-5ed1-93e0-490a04e71fa5",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "3be2401da21dfed104c9aa52bb620344",
+      "pattern": "[file:hashes.MD5 = '3be2401da21dfed104c9aa52bb620344']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--553c615e-3c03-53fb-8d82-76079b2198be",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "447557d5236f1b97be0314b317ca9fff",
+      "pattern": "[file:hashes.MD5 = '447557d5236f1b97be0314b317ca9fff']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d02c251-82ca-5c39-bd73-8c0ceaad7c8b",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "53948d9596ebab5c4cf2ac04e7fb70c429e0cbbf",
+      "pattern": "[file:hashes.'SHA-1' = '53948d9596ebab5c4cf2ac04e7fb70c429e0cbbf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--64a75d76-8598-53c8-8379-16e84d250db6",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "60aaafce354ae5e0b8115729464a8b24",
+      "pattern": "[file:hashes.MD5 = '60aaafce354ae5e0b8115729464a8b24']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14e6a3f6-544f-5f18-a161-088b714ee0ab",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "655221b6bcad7b5b0b9766142cbc257a",
+      "pattern": "[file:hashes.MD5 = '655221b6bcad7b5b0b9766142cbc257a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd5960fb-0636-5f9b-ad44-ada052e59297",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "82a8292007e682f1a127ba8dcebfae96",
+      "pattern": "[file:hashes.MD5 = '82a8292007e682f1a127ba8dcebfae96']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94fdd104-2068-5b50-87d8-f72f4f9148cb",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "aea72dfcf492037a6d15755a74645c7d",
+      "pattern": "[file:hashes.MD5 = 'aea72dfcf492037a6d15755a74645c7d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b774f941-48fa-5606-b650-cc48e40eb8f0",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "aeebcd8c8b15645d7e71b68ac05e21e9a4c94f832c64044725d870b87b9573c7",
+      "pattern": "[file:hashes.'SHA-256' = 'aeebcd8c8b15645d7e71b68ac05e21e9a4c94f832c64044725d870b87b9573c7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--169425d1-ffe1-5b06-ad59-e1902db980ab",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "c8040dd3ff2f4afd042efd4ebe1a43c6",
+      "pattern": "[file:hashes.MD5 = 'c8040dd3ff2f4afd042efd4ebe1a43c6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--566073de-2167-52da-8257-dfe986c056af",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "http://7aqabivkwmpvjkyefonf3gpy5gsubopqni7kcirsrq3pflckxq5zz4id.onion/",
+      "pattern": "[url:value = 'http://7aqabivkwmpvjkyefonf3gpy5gsubopqni7kcirsrq3pflckxq5zz4id.onion/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4700a4ed-9aec-52d0-8366-c8aefa764ff6",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "http://s7lmmhlt3iwnwirxvgjidl6omcblvw2rg75txjfduy73kx5brlmiulad.onion/",
+      "pattern": "[url:value = 'http://s7lmmhlt3iwnwirxvgjidl6omcblvw2rg75txjfduy73kx5brlmiulad.onion/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d4c54e3-dae0-5d63-a4a9-ca0d7c729e2c",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "http://uyku4o2yg34ekvjtszg6gu7cvjzm6hyszhtu7c55iyuzhpr4k5knewyd.onion/00b4f860f1798b62b3531f1b4e8bb6e0",
+      "pattern": "[url:value = 'http://uyku4o2yg34ekvjtszg6gu7cvjzm6hyszhtu7c55iyuzhpr4k5knewyd.onion/00b4f860f1798b62b3531f1b4e8bb6e0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ecc42972-25ab-53f8-a823-c6e5cc2d3f09",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "http://xfv4jzckytb4g3ckwemcny3ihv4i5p4lqzdpi624cxisu35my5fwi5qd.onion/",
+      "pattern": "[url:value = 'http://xfv4jzckytb4g3ckwemcny3ihv4i5p4lqzdpi624cxisu35my5fwi5qd.onion/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd81b716-ec06-56b3-b287-104abbcc0fee",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "https://utox.org/utox_win64.exe",
+      "pattern": "[url:value = 'https://utox.org/utox_win64.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b110d4d-422c-549e-827e-d209f3448d7c",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "utox.org",
+      "pattern": "[domain-name:value = 'utox.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

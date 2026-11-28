@@ -1,0 +1,156 @@
+{
+  "type": "bundle",
+  "id": "bundle--82432785-2774-56c6-8b4b-f6bdc66e0044",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6ff9b362-4ea7-55e6-82af-4b7f74657843",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "Beware of Kimsuky Hacking! [National Tax Service] April Filing and Payment Deadline Change Notice Has Arrived - Check Now (2025.4.15)",
+      "published": "2025-05-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1a9ae16f-5f35-5c52-bf85-0216f45a3074",
+        "indicator--0b7b312b-734d-5acf-b67b-1a278bca6e06",
+        "indicator--6fa19a35-d999-5e2e-81ec-61ddfe7df5f3",
+        "indicator--e25a99b3-e9eb-5eb9-a602-daefd14c904f",
+        "indicator--46fe236a-7e77-51ca-a772-db34e5cce13d",
+        "indicator--a816f088-7706-53c7-a4d7-f638c952c0d7",
+        "indicator--696f2da2-f898-542d-88bd-e6c0cb752f3d",
+        "indicator--bb5351fe-81e3-559c-958e-5db22218bb6c",
+        "indicator--04f27d04-a801-5c09-88b4-f966a3ec288c",
+        "indicator--fce91a31-7aaf-51be-bfd2-68962d10fa70",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a9ae16f-5f35-5c52-bf85-0216f45a3074",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "0b554154078fdba15f0efe13c22ffea6",
+      "pattern": "[file:hashes.MD5 = '0b554154078fdba15f0efe13c22ffea6']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b7b312b-734d-5acf-b67b-1a278bca6e06",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "12073a6bae57349155e4c91e870a9b23568d63bbd70ba43a4a0a8cb9affabb08",
+      "pattern": "[file:hashes.'SHA-256' = '12073a6bae57349155e4c91e870a9b23568d63bbd70ba43a4a0a8cb9affabb08']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fa19a35-d999-5e2e-81ec-61ddfe7df5f3",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "89.221.237.132",
+      "pattern": "[ipv4-addr:value = '89.221.237.132']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e25a99b3-e9eb-5eb9-a602-daefd14c904f",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "e-info.completeinfo.kro.kr",
+      "pattern": "[domain-name:value = 'e-info.completeinfo.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--46fe236a-7e77-51ca-a772-db34e5cce13d",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "f72c46652c56cf5afe7315198853ef32da129c9d",
+      "pattern": "[file:hashes.'SHA-1' = 'f72c46652c56cf5afe7315198853ef32da129c9d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a816f088-7706-53c7-a4d7-f638c952c0d7",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "http://e-info.completeinfo.kro.kr/nts/?m=3dhttps:/=",
+      "pattern": "[url:value = 'http://e-info.completeinfo.kro.kr/nts/?m=3dhttps:/=']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--696f2da2-f898-542d-88bd-e6c0cb752f3d",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "http://e-info.completeinfo.kro.kr/nts/?m=https:%2(f)/nid.naver.com/nidlo",
+      "pattern": "[url:value = 'http://e-info.completeinfo.kro.kr/nts/?m=https:%2(f)/nid.naver.com/nidlo']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb5351fe-81e3-559c-958e-5db22218bb6c",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "http://e-info.completeinfo.kro.kr/nts/?m=https:/(%)2fnid.naver.com/nidl",
+      "pattern": "[url:value = 'http://e-info.completeinfo.kro.kr/nts/?m=https:/(%)2fnid.naver.com/nidl']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04f27d04-a801-5c09-88b4-f966a3ec288c",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "http://e-info.completeinfo.kro.kr/nts/?m=https://nid.naver.com/nidlogin.lo",
+      "pattern": "[url:value = 'http://e-info.completeinfo.kro.kr/nts/?m=https://nid.naver.com/nidlogin.lo']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fce91a31-7aaf-51be-bfd2-68962d10fa70",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "mailsender2024@mail.ru",
+      "pattern": "[email-addr:value = 'mailsender2024@mail.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

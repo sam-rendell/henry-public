@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--348f6fb7-181a-540b-bb42-99731a80fc51",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2773cbf4-4128-5a9e-87ee-35c8aa821d61",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "North Korean APT organization Lazarus launches another attack on security personnel - Anheng Threat Intelligence Center",
+      "published": "2021-11-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b0cc0419-40b2-5a71-8c7f-2e9cb3a5f585",
+        "indicator--8707da61-fc5b-5253-9fa0-60209113ecb6",
+        "indicator--0f65b2c4-482f-5367-8d25-77853ef182e7",
+        "indicator--9b0bdac5-9c77-5128-ab67-66003916e31c",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0cc0419-40b2-5a71-8c7f-2e9cb3a5f585",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "devguardmap.org",
+      "pattern": "[domain-name:value = 'devguardmap.org']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8707da61-fc5b-5253-9fa0-60209113ecb6",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "fe80e890689b0911d2cd1c29196c1dad92183c40949fe6f8c39deec8e745de7f",
+      "pattern": "[file:hashes.'SHA-256' = 'fe80e890689b0911d2cd1c29196c1dad92183c40949fe6f8c39deec8e745de7f']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f65b2c4-482f-5367-8d25-77853ef182e7",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "https://www.devguardmap.org/board/board_read.asp?boardid=01",
+      "pattern": "[url:value = 'https://www.devguardmap.org/board/board_read.asp?boardid=01']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b0bdac5-9c77-5128-ab67-66003916e31c",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "jinjinpig.co.kr",
+      "pattern": "[domain-name:value = 'jinjinpig.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

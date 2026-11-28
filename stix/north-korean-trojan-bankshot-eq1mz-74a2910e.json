@@ -1,0 +1,66 @@
+{
+  "type": "bundle",
+  "id": "bundle--2c178774-7c25-5ae9-992a-a55b2fc681c9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2e1897bf-a05a-5a0c-bcb1-2f3b33534fe3",
+      "created": "2017-12-21T00:00:00.000Z",
+      "modified": "2017-12-21T00:00:00.000Z",
+      "name": "North Korean Trojan: BANKSHOT",
+      "published": "2017-12-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--eeaf6020-d5be-54f4-bbc4-4ad0e9814dd6",
+        "indicator--3f0fe903-6365-5c22-8977-cbf89957c64f",
+        "indicator--aa92448f-925e-5e3c-a5c6-51d72b70e82d",
+        "indicator--59139537-d6f9-5524-a81e-4fb0a46d4500"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eeaf6020-d5be-54f4-bbc4-4ad0e9814dd6",
+      "created": "2017-12-21T00:00:00.000Z",
+      "modified": "2017-12-21T00:00:00.000Z",
+      "name": "0137f688436c468d43b3e50878ec1a1f",
+      "pattern": "[file:hashes.MD5 = '0137f688436c468d43b3e50878ec1a1f']",
+      "pattern_type": "stix",
+      "valid_from": "2017-12-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f0fe903-6365-5c22-8977-cbf89957c64f",
+      "created": "2017-12-21T00:00:00.000Z",
+      "modified": "2017-12-21T00:00:00.000Z",
+      "name": "5a07b09eea34d7faa9c37e2806a556cd95f97699597bd1123339849b6e942d95",
+      "pattern": "[file:hashes.'SHA-256' = '5a07b09eea34d7faa9c37e2806a556cd95f97699597bd1123339849b6e942d95']",
+      "pattern_type": "stix",
+      "valid_from": "2017-12-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa92448f-925e-5e3c-a5c6-51d72b70e82d",
+      "created": "2017-12-21T00:00:00.000Z",
+      "modified": "2017-12-21T00:00:00.000Z",
+      "name": "65122e5129fc74d6b5ebafcc3376abae0145bc14",
+      "pattern": "[file:hashes.'SHA-1' = '65122e5129fc74d6b5ebafcc3376abae0145bc14']",
+      "pattern_type": "stix",
+      "valid_from": "2017-12-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--59139537-d6f9-5524-a81e-4fb0a46d4500",
+      "created": "2017-12-21T00:00:00.000Z",
+      "modified": "2017-12-21T00:00:00.000Z",
+      "name": "ec44ecd57401b3c78d849115f08ff046011b6eb933898203b7641942d4ee3af9",
+      "pattern": "[file:hashes.'SHA-256' = 'ec44ecd57401b3c78d849115f08ff046011b6eb933898203b7641942d4ee3af9']",
+      "pattern_type": "stix",
+      "valid_from": "2017-12-21T00:00:00.000Z"
+    }
+  ]
+}

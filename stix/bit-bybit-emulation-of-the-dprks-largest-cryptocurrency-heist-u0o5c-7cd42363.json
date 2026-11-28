@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--81b37271-fb8f-5786-a34e-176e6d9bc7d6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--64ddb20c-e970-5d1b-8db7-b686d32ce243",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "Bit ByBit - emulation of the DPRK's largest cryptocurrency heist",
+      "published": "2025-05-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--55b2188a-630b-5f21-bd95-3830536691b1",
+        "indicator--c13d7f89-eecb-5874-a686-9d0e943ea240",
+        "indicator--4ad38b42-30a8-5cda-840a-a4557b6756c4",
+        "indicator--6807e70c-cd9a-5eba-902f-0d63b47807ea",
+        "indicator--363b998e-20e4-5292-b3ac-af25f0a4ffb0",
+        "indicator--1a6cdc1f-1dc6-5cf9-b9f7-ad4937832ba1",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55b2188a-630b-5f21-bd95-3830536691b1",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "47e997b85ed3f51d2b1d37a6a61ae72185d9ceaf519e2fdb53bf7e761b7bc08f",
+      "pattern": "[file:hashes.'SHA-256' = '47e997b85ed3f51d2b1d37a6a61ae72185d9ceaf519e2fdb53bf7e761b7bc08f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c13d7f89-eecb-5874-a686-9d0e943ea240",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "937c533bddb8bbcd908b62f2bf48e5bc11160505df20fea91d9600d999eafa79",
+      "pattern": "[file:hashes.'SHA-256' = '937c533bddb8bbcd908b62f2bf48e5bc11160505df20fea91d9600d999eafa79']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ad38b42-30a8-5cda-840a-a4557b6756c4",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "app.safe.global",
+      "pattern": "[domain-name:value = 'app.safe.global']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6807e70c-cd9a-5eba-902f-0d63b47807ea",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "e89bf606fbed8f68127934758726bbb5e68e751427f3bcad3ddf883cb2b50fc7",
+      "pattern": "[file:hashes.'SHA-256' = 'e89bf606fbed8f68127934758726bbb5e68e751427f3bcad3ddf883cb2b50fc7']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--363b998e-20e4-5292-b3ac-af25f0a4ffb0",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "getstockprice.com",
+      "pattern": "[domain-name:value = 'getstockprice.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a6cdc1f-1dc6-5cf9-b9f7-ad4937832ba1",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "https://app.safe.global/_next/static/chunks/pages/_app-52c9031bfa03da47.js",
+      "pattern": "[url:value = 'https://app.safe.global/_next/static/chunks/pages/_app-52c9031bfa03da47.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

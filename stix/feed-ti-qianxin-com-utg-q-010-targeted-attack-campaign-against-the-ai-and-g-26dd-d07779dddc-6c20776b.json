@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--84a80f88-9d30-5ae8-8629-cc7a6cd50a9f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a41379a7-5e02-5392-a905-99e942f78e26",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "奇安信威胁情报中心",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--89d7c7c6-22da-5dce-9c84-4568238d327d",
+        "indicator--78cbf3b6-eca0-5ac3-a531-892aacfb42ed",
+        "indicator--36eb2af9-510b-5831-b9a7-aeb58fe5ae35"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89d7c7c6-22da-5dce-9c84-4568238d327d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "156.224.22.247",
+      "pattern": "[ipv4-addr:value = '156.224.22.247']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--78cbf3b6-eca0-5ac3-a531-892aacfb42ed",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "chemdl.ioskaishi.live",
+      "pattern": "[domain-name:value = 'chemdl.ioskaishi.live']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36eb2af9-510b-5831-b9a7-aeb58fe5ae35",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "conn.phmdbad.live",
+      "pattern": "[domain-name:value = 'conn.phmdbad.live']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    }
+  ]
+}

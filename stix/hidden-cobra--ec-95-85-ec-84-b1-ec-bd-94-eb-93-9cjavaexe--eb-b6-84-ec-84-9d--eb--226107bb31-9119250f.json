@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--fda6a525-f4cf-50b3-9424-5ef057e120b8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c87192bb-8d5a-5eb2-be4d-5132467970e8",
+      "created": "2018-10-02T00:00:00.000Z",
+      "modified": "2018-10-02T00:00:00.000Z",
+      "name": "HIDDEN COBRA malware (java.exe) analysis report",
+      "published": "2018-10-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2f2ef860-2ab2-5635-948b-d7e44fd7e72c",
+        "indicator--63f8fb5c-6a45-5a83-b57b-8d1dd70715e0",
+        "indicator--2b4001c1-6bb0-5cab-885e-d6e36bb2d0cc",
+        "indicator--4508de49-32e9-5fb9-b9c2-69d089d48e24",
+        "indicator--f5e21353-371b-5f5f-9b60-5cba064e46d8",
+        "indicator--fceb76ab-bd5f-5c12-a738-cbdea02c2024",
+        "indicator--ac3914d2-0bfb-5ba0-86ed-206a4b1c8c81",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f2ef860-2ab2-5635-948b-d7e44fd7e72c",
+      "created": "2018-10-02T00:00:00.000Z",
+      "modified": "2018-10-02T00:00:00.000Z",
+      "name": "111.207.78.204",
+      "pattern": "[ipv4-addr:value = '111.207.78.204']",
+      "pattern_type": "stix",
+      "valid_from": "2018-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63f8fb5c-6a45-5a83-b57b-8d1dd70715e0",
+      "created": "2018-10-02T00:00:00.000Z",
+      "modified": "2018-10-02T00:00:00.000Z",
+      "name": "181.119.19.56",
+      "pattern": "[ipv4-addr:value = '181.119.19.56']",
+      "pattern_type": "stix",
+      "valid_from": "2018-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b4001c1-6bb0-5cab-885e-d6e36bb2d0cc",
+      "created": "2018-10-02T00:00:00.000Z",
+      "modified": "2018-10-02T00:00:00.000Z",
+      "name": "184.107.209.2",
+      "pattern": "[ipv4-addr:value = '184.107.209.2']",
+      "pattern_type": "stix",
+      "valid_from": "2018-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4508de49-32e9-5fb9-b9c2-69d089d48e24",
+      "created": "2018-10-02T00:00:00.000Z",
+      "modified": "2018-10-02T00:00:00.000Z",
+      "name": "3c809a10106990ba93ec0ed3b63ec8558414c6680f6187066b1aacd4d8c58210",
+      "pattern": "[file:hashes.'SHA-256' = '3c809a10106990ba93ec0ed3b63ec8558414c6680f6187066b1aacd4d8c58210']",
+      "pattern_type": "stix",
+      "valid_from": "2018-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5e21353-371b-5f5f-9b60-5cba064e46d8",
+      "created": "2018-10-02T00:00:00.000Z",
+      "modified": "2018-10-02T00:00:00.000Z",
+      "name": "546dbd370a40c8e46f9b599a414f25000eec5ae6b3e046a035fe6e6cd5d874e1",
+      "pattern": "[file:hashes.'SHA-256' = '546dbd370a40c8e46f9b599a414f25000eec5ae6b3e046a035fe6e6cd5d874e1']",
+      "pattern_type": "stix",
+      "valid_from": "2018-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fceb76ab-bd5f-5c12-a738-cbdea02c2024",
+      "created": "2018-10-02T00:00:00.000Z",
+      "modified": "2018-10-02T00:00:00.000Z",
+      "name": "6ab301fc3296e1ceb140bf5d294894c5",
+      "pattern": "[file:hashes.MD5 = '6ab301fc3296e1ceb140bf5d294894c5']",
+      "pattern_type": "stix",
+      "valid_from": "2018-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac3914d2-0bfb-5ba0-86ed-206a4b1c8c81",
+      "created": "2018-10-02T00:00:00.000Z",
+      "modified": "2018-10-02T00:00:00.000Z",
+      "name": "80.91.118.45",
+      "pattern": "[ipv4-addr:value = '80.91.118.45']",
+      "pattern_type": "stix",
+      "valid_from": "2018-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2018-10-02T00:00:00.000Z",
+      "modified": "2018-10-02T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2018-10-02T00:00:00.000Z",
+      "modified": "2018-10-02T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

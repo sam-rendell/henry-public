@@ -1,0 +1,183 @@
+{
+  "type": "bundle",
+  "id": "bundle--d0e687cf-c1b3-5072-adec-a39525779b00",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ef676cd1-f3f0-5c2c-b4da-e5c971abd445",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "Exploring a New KimJongRAT Stealer Variant and Its PowerShell Implementation",
+      "published": "2025-06-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5763f892-dca0-5150-83e8-8270d4b6422f",
+        "indicator--91776258-60e4-5a2d-824f-1bc7ee83104b",
+        "indicator--0a0f6aa2-2a9f-5090-8e39-054830af3f51",
+        "indicator--c847bb7e-d812-5c3f-9440-6679d2440b37",
+        "indicator--0adbe976-32e4-591d-8ec5-e1832edceb54",
+        "indicator--9bdeb0ec-d441-5094-8075-89be27e50afc",
+        "indicator--72ba5c8f-61cd-54d4-a70b-63a709158a11",
+        "indicator--d5dffea4-87cb-5e1d-a0b6-67daca1bae72",
+        "indicator--2ae6e798-0f60-5ceb-8f0d-9fad68c34aa2",
+        "indicator--dd658449-b8da-5441-880f-89d281e61832",
+        "indicator--6b111338-fd51-51dc-80cd-bb85b02f0289",
+        "indicator--53861484-30c5-505b-b1ac-48dfce8e634a",
+        "indicator--14616ecf-066c-51c5-886c-dd7ec4f2872b",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5763f892-dca0-5150-83e8-8270d4b6422f",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "28f2fcece68822c38e72310c911ef007f8bd8fd711f2080844f666b7f371e9e1",
+      "pattern": "[file:hashes.'SHA-256' = '28f2fcece68822c38e72310c911ef007f8bd8fd711f2080844f666b7f371e9e1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91776258-60e4-5a2d-824f-1bc7ee83104b",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "4b87b775cdb265ecd872a71be810d7816d0d8b54663b3c536862db098874f288",
+      "pattern": "[file:hashes.'SHA-256' = '4b87b775cdb265ecd872a71be810d7816d0d8b54663b3c536862db098874f288']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a0f6aa2-2a9f-5090-8e39-054830af3f51",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "8b0b62a31b348c5a2337ee69cfd3f68a427466539484f55f1cd2910237b59700",
+      "pattern": "[file:hashes.'SHA-256' = '8b0b62a31b348c5a2337ee69cfd3f68a427466539484f55f1cd2910237b59700']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c847bb7e-d812-5c3f-9440-6679d2440b37",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "9e4e45e8f12db94997767bd3899968b9bc147bf08c062d3caea7f0864a67ea2c",
+      "pattern": "[file:hashes.'SHA-256' = '9e4e45e8f12db94997767bd3899968b9bc147bf08c062d3caea7f0864a67ea2c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0adbe976-32e4-591d-8ec5-e1832edceb54",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "a66c25b1f0dea6e06a4c9f8c5f6ebba0f6c21bd3b9cc326a56702db30418f189",
+      "pattern": "[file:hashes.'SHA-256' = 'a66c25b1f0dea6e06a4c9f8c5f6ebba0f6c21bd3b9cc326a56702db30418f189']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bdeb0ec-d441-5094-8075-89be27e50afc",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "cdn.glitch.global",
+      "pattern": "[domain-name:value = 'cdn.glitch.global']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72ba5c8f-61cd-54d4-a70b-63a709158a11",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "http://cdn.glitch.global/17443dac-272c-421c-80ac-53a3695ede0e/",
+      "pattern": "[url:value = 'http://cdn.glitch.global/17443dac-272c-421c-80ac-53a3695ede0e/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5dffea4-87cb-5e1d-a0b6-67daca1bae72",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "http://cdn.glitch.global/2eefa6a0-44ff-4979-9a9c-689be652996d/",
+      "pattern": "[url:value = 'http://cdn.glitch.global/2eefa6a0-44ff-4979-9a9c-689be652996d/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ae6e798-0f60-5ceb-8f0d-9fad68c34aa2",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "http://cdn.glitch.global/4ab4f138-6f66-4b39-a7dc-9d4843dcf34f/",
+      "pattern": "[url:value = 'http://cdn.glitch.global/4ab4f138-6f66-4b39-a7dc-9d4843dcf34f/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd658449-b8da-5441-880f-89d281e61832",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "http://cdn.glitch.global/59e3786e-8284-4f16-8844-134b12e58b6f/",
+      "pattern": "[url:value = 'http://cdn.glitch.global/59e3786e-8284-4f16-8844-134b12e58b6f/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b111338-fd51-51dc-80cd-bb85b02f0289",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "http://cdn.glitch.global/c97fe797-45c1-473b-a2f8-3c0c8bb431af/",
+      "pattern": "[url:value = 'http://cdn.glitch.global/c97fe797-45c1-473b-a2f8-3c0c8bb431af/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53861484-30c5-505b-b1ac-48dfce8e634a",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "secservice.ddns.net",
+      "pattern": "[domain-name:value = 'secservice.ddns.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14616ecf-066c-51c5-886c-dd7ec4f2872b",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "srvdown.ddns.net",
+      "pattern": "[domain-name:value = 'srvdown.ddns.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-06-17T00:00:00.000Z",
+      "modified": "2025-06-17T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

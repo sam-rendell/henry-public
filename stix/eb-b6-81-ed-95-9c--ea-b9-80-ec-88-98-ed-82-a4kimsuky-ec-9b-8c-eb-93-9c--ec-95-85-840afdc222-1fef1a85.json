@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--cb019e46-4928-5502-b013-92a27a6ece27",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--05fa9e72-2d29-50d7-8c1d-2751b8bc9d2c",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "North Korea Kimsuky word malware - application for confirmation of intention to divorce by agreement.doc",
+      "published": "2023-03-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f033319f-bb6c-55b4-84ae-00f43935ecc2",
+        "indicator--b0d7706a-41ef-5fa9-99aa-c44a09684e93",
+        "indicator--516fe46b-df86-5d10-923b-ddff8c9a68d8",
+        "indicator--7e57a2ca-1476-5f8f-ba17-1b2155ae55dc",
+        "indicator--8f1dc9df-8e9c-5806-97c6-74c772baec7f",
+        "indicator--823e5b6f-3306-5ef4-9704-5a5493a956be",
+        "indicator--690ccc77-1c07-5824-8c67-307441913d14",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f033319f-bb6c-55b4-84ae-00f43935ecc2",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "00002109b10090400000000000f01fec",
+      "pattern": "[file:hashes.MD5 = '00002109b10090400000000000f01fec']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0d7706a-41ef-5fa9-99aa-c44a09684e93",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "00002109f10090400000000000f01fec",
+      "pattern": "[file:hashes.MD5 = '00002109f10090400000000000f01fec']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--516fe46b-df86-5d10-923b-ddff8c9a68d8",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "142.250.181.238",
+      "pattern": "[ipv4-addr:value = '142.250.181.238']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e57a2ca-1476-5f8f-ba17-1b2155ae55dc",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "3978abfd510cafbda865b708d6896560fede9a32",
+      "pattern": "[file:hashes.'SHA-1' = '3978abfd510cafbda865b708d6896560fede9a32']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f1dc9df-8e9c-5806-97c6-74c772baec7f",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "e0cf0881de0fe35732bb02c1f4df02a3",
+      "pattern": "[file:hashes.MD5 = 'e0cf0881de0fe35732bb02c1f4df02a3']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--823e5b6f-3306-5ef4-9704-5a5493a956be",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "e8475fe3ac277d2eda466aaa4d42044d7230ac650b62dde38bf9727514c3ad69",
+      "pattern": "[file:hashes.'SHA-256' = 'e8475fe3ac277d2eda466aaa4d42044d7230ac650b62dde38bf9727514c3ad69']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--690ccc77-1c07-5824-8c67-307441913d14",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "https://drive.google.com/uc?export=download&id=1sodzdxjed9t-ypcpxxi1hwkypwgq7-00&confirm=t",
+      "pattern": "[url:value = 'https://drive.google.com/uc?export=download&id=1sodzdxjed9t-ypcpxxi1hwkypwgq7-00&confirm=t']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

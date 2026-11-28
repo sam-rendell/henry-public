@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--fa9a39fc-fbb1-5d68-82f0-8dd9f4030bcd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--10bf875f-7b4c-53c7-8a28-3fc295646555",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "APT37 aka ScarCruft or RedEyes – Active IOCs",
+      "published": "2024-11-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e2aff472-ec6f-5176-819b-d880f08d2a6b",
+        "indicator--b4feaea1-398b-530a-89ff-d91e0ae8bca0",
+        "indicator--818c2711-636e-53d2-9841-aa523cdcd303",
+        "indicator--25406df8-1570-59a2-9b13-9d4796038fe2",
+        "indicator--acea8c09-9ad9-5889-b52b-2d51f8bb4748",
+        "indicator--d5cbab7c-3d43-5603-8f58-1b15961bcb14",
+        "indicator--1715df96-2e7e-5049-b3ac-53d563aac074",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2aff472-ec6f-5176-819b-d880f08d2a6b",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "108.181.50.58",
+      "pattern": "[ipv4-addr:value = '108.181.50.58']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4feaea1-398b-530a-89ff-d91e0ae8bca0",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "158.247.219.10",
+      "pattern": "[ipv4-addr:value = '158.247.219.10']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--818c2711-636e-53d2-9841-aa523cdcd303",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "175.214.194.61",
+      "pattern": "[ipv4-addr:value = '175.214.194.61']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25406df8-1570-59a2-9b13-9d4796038fe2",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "5f6682ad9da4590cba106e2f1a8cbe26",
+      "pattern": "[file:hashes.MD5 = '5f6682ad9da4590cba106e2f1a8cbe26']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acea8c09-9ad9-5889-b52b-2d51f8bb4748",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "61.97.243.2",
+      "pattern": "[ipv4-addr:value = '61.97.243.2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5cbab7c-3d43-5603-8f58-1b15961bcb14",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "7043c7c101532df47c832ce5270745dd3d1e8c08",
+      "pattern": "[file:hashes.'SHA-1' = '7043c7c101532df47c832ce5270745dd3d1e8c08']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1715df96-2e7e-5049-b3ac-53d563aac074",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "dbd5d662cc53d4b91cf7da9979cdffd1b4f702323bb9ec4114371bc6f4f0d4a6",
+      "pattern": "[file:hashes.'SHA-256' = 'dbd5d662cc53d4b91cf7da9979cdffd1b4f702323bb9ec4114371bc6f4f0d4a6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

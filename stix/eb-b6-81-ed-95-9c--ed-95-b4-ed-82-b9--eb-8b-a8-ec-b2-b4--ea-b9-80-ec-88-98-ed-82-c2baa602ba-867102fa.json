@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--9819dfa6-f483-58ef-95cb-94e7a6f48e06",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4af4c92b-748b-5d3c-bcbc-4241b0bf1717",
+      "created": "2024-07-17T00:00:00.000Z",
+      "modified": "2024-07-17T00:00:00.000Z",
+      "name": "Kimsuky malware disguised as an employment application document shortcut",
+      "published": "2024-07-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8bc1eb2d-eb79-5772-a226-502422ad4553",
+        "indicator--9ae07be9-3b9e-591f-aa97-d52e8305af0a",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bc1eb2d-eb79-5772-a226-502422ad4553",
+      "created": "2024-07-17T00:00:00.000Z",
+      "modified": "2024-07-17T00:00:00.000Z",
+      "name": "21d12dc7f08752293847af6ed19df0e3",
+      "pattern": "[file:hashes.MD5 = '21d12dc7f08752293847af6ed19df0e3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ae07be9-3b9e-591f-aa97-d52e8305af0a",
+      "created": "2024-07-17T00:00:00.000Z",
+      "modified": "2024-07-17T00:00:00.000Z",
+      "name": "5074647737b8b996b597c1719b571ccf423a110c",
+      "pattern": "[file:hashes.'SHA-1' = '5074647737b8b996b597c1719b571ccf423a110c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-07-17T00:00:00.000Z",
+      "modified": "2024-07-17T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

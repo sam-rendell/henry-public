@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--848755d5-0596-5838-9a8c-78c03e0b424b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ddf0bcf7-040a-5dd7-a26f-9b34d6bf05d6",
+      "created": "2024-12-23T00:00:00.000Z",
+      "modified": "2024-12-23T00:00:00.000Z",
+      "name": "North Korea-Linked Konni APT Group – Active IOCs",
+      "published": "2024-12-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--dfa92081-cc36-5568-84e1-470dd4681f24",
+        "indicator--5b78417b-5a5f-5237-a494-72d46c26c1bf",
+        "indicator--191538b3-c3c8-5d48-8593-9d9359808993",
+        "indicator--90574ad2-acfd-5a18-ba3d-dd677ec82c7e",
+        "indicator--33d6521e-0d43-5f0a-be9b-0342102e479b",
+        "indicator--aaa20b3e-ff21-5c7a-a893-afd4fd4c1172",
+        "indicator--6a981700-45c7-5ca0-9e60-444298031d4c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dfa92081-cc36-5568-84e1-470dd4681f24",
+      "created": "2024-12-23T00:00:00.000Z",
+      "modified": "2024-12-23T00:00:00.000Z",
+      "name": "2eebb492567f5d4727c2812a151ead68",
+      "pattern": "[file:hashes.MD5 = '2eebb492567f5d4727c2812a151ead68']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b78417b-5a5f-5237-a494-72d46c26c1bf",
+      "created": "2024-12-23T00:00:00.000Z",
+      "modified": "2024-12-23T00:00:00.000Z",
+      "name": "33f7b924363ca6cd73e0860466b9c9150120e36c",
+      "pattern": "[file:hashes.'SHA-1' = '33f7b924363ca6cd73e0860466b9c9150120e36c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--191538b3-c3c8-5d48-8593-9d9359808993",
+      "created": "2024-12-23T00:00:00.000Z",
+      "modified": "2024-12-23T00:00:00.000Z",
+      "name": "3b67217507e0c44bd7a4cfafed0e8958d21594c98eec43a999614815a7060410",
+      "pattern": "[file:hashes.'SHA-256' = '3b67217507e0c44bd7a4cfafed0e8958d21594c98eec43a999614815a7060410']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90574ad2-acfd-5a18-ba3d-dd677ec82c7e",
+      "created": "2024-12-23T00:00:00.000Z",
+      "modified": "2024-12-23T00:00:00.000Z",
+      "name": "5c88f02ebe01437130b82c4d5e87504f",
+      "pattern": "[file:hashes.MD5 = '5c88f02ebe01437130b82c4d5e87504f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33d6521e-0d43-5f0a-be9b-0342102e479b",
+      "created": "2024-12-23T00:00:00.000Z",
+      "modified": "2024-12-23T00:00:00.000Z",
+      "name": "64.227.161.158",
+      "pattern": "[ipv4-addr:value = '64.227.161.158']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aaa20b3e-ff21-5c7a-a893-afd4fd4c1172",
+      "created": "2024-12-23T00:00:00.000Z",
+      "modified": "2024-12-23T00:00:00.000Z",
+      "name": "c94e58f134c26c3dc25f69e4da81d75cbf4b4235bcfb40b17754da5fe07aad0a",
+      "pattern": "[file:hashes.'SHA-256' = 'c94e58f134c26c3dc25f69e4da81d75cbf4b4235bcfb40b17754da5fe07aad0a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a981700-45c7-5ca0-9e60-444298031d4c",
+      "created": "2024-12-23T00:00:00.000Z",
+      "modified": "2024-12-23T00:00:00.000Z",
+      "name": "f9ec5982db1f1719d25337dc045f11cbf9fef959",
+      "pattern": "[file:hashes.'SHA-1' = 'f9ec5982db1f1719d25337dc045f11cbf9fef959']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-12-23T00:00:00.000Z",
+      "modified": "2024-12-23T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-12-23T00:00:00.000Z",
+      "modified": "2024-12-23T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "type": "bundle",
+  "id": "bundle--3cd6cc0b-0f11-5235-ac23-6fcb39dd2583",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--07ae09c7-e2f9-5012-83cf-7c2ca990497d",
+      "created": "2024-07-15T00:00:00.000Z",
+      "modified": "2024-07-15T00:00:00.000Z",
+      "name": "This Meeting Should Have Been an Email",
+      "published": "2024-07-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--24f1a06e-2b7e-5147-8146-a08e7cefb168",
+        "indicator--dc4371ec-6951-535b-95eb-c1241f30b8ba",
+        "indicator--3e214157-3cda-54ac-96d5-95adaf9b058d",
+        "indicator--5c9b073a-bdfb-5754-819a-76fba4342a81",
+        "indicator--5baef4aa-d8ce-5eec-aac2-d22d8a61591a",
+        "indicator--ca99c52b-d978-5058-921c-f5b29c66f31d",
+        "indicator--18f81b0d-1cf3-5a06-bd6b-6c132c3f079c",
+        "indicator--5af45e39-ada5-594c-af4e-4bf4f8ff8634",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24f1a06e-2b7e-5147-8146-a08e7cefb168",
+      "created": "2024-07-15T00:00:00.000Z",
+      "modified": "2024-07-15T00:00:00.000Z",
+      "name": "0f5f0a3ac843df675168f82021c24180ea22f764f87f82f9f77fe8f0ba0b7132",
+      "pattern": "[file:hashes.'SHA-256' = '0f5f0a3ac843df675168f82021c24180ea22f764f87f82f9f77fe8f0ba0b7132']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc4371ec-6951-535b-95eb-c1241f30b8ba",
+      "created": "2024-07-15T00:00:00.000Z",
+      "modified": "2024-07-15T00:00:00.000Z",
+      "name": "95.164.17.24",
+      "pattern": "[ipv4-addr:value = '95.164.17.24']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e214157-3cda-54ac-96d5-95adaf9b058d",
+      "created": "2024-07-15T00:00:00.000Z",
+      "modified": "2024-07-15T00:00:00.000Z",
+      "name": "9abf6b93eafb797a3556bea1fe8a3b7311d2864d5a9a3687fce84bc1ec4a428c",
+      "pattern": "[file:hashes.'SHA-256' = '9abf6b93eafb797a3556bea1fe8a3b7311d2864d5a9a3687fce84bc1ec4a428c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c9b073a-bdfb-5754-819a-76fba4342a81",
+      "created": "2024-07-15T00:00:00.000Z",
+      "modified": "2024-07-15T00:00:00.000Z",
+      "name": "http://95.164.17.24:1224",
+      "pattern": "[url:value = 'http://95.164.17.24:1224']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5baef4aa-d8ce-5eec-aac2-d22d8a61591a",
+      "created": "2024-07-15T00:00:00.000Z",
+      "modified": "2024-07-15T00:00:00.000Z",
+      "name": "https://meet.no42.org",
+      "pattern": "[url:value = 'https://meet.no42.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca99c52b-d978-5058-921c-f5b29c66f31d",
+      "created": "2024-07-15T00:00:00.000Z",
+      "modified": "2024-07-15T00:00:00.000Z",
+      "name": "https://mirotalk.net/app/mirotalk.dmg",
+      "pattern": "[url:value = 'https://mirotalk.net/app/mirotalk.dmg']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--18f81b0d-1cf3-5a06-bd6b-6c132c3f079c",
+      "created": "2024-07-15T00:00:00.000Z",
+      "modified": "2024-07-15T00:00:00.000Z",
+      "name": "meet.no42.org",
+      "pattern": "[domain-name:value = 'meet.no42.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5af45e39-ada5-594c-af4e-4bf4f8ff8634",
+      "created": "2024-07-15T00:00:00.000Z",
+      "modified": "2024-07-15T00:00:00.000Z",
+      "name": "mirotalk.net",
+      "pattern": "[domain-name:value = 'mirotalk.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-07-15T00:00:00.000Z",
+      "modified": "2024-07-15T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2024-07-15T00:00:00.000Z",
+      "modified": "2024-07-15T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2024-07-15T00:00:00.000Z",
+      "modified": "2024-07-15T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "type": "bundle",
+  "id": "bundle--be94967d-4203-574e-854d-62c57cc4dca1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b9ed90d7-7c63-5cd5-ad1a-441f8e952184",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "MAR-10322463-6.v1 - AppleJeus: Dorusio",
+      "published": "2021-02-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--09fd8bc4-4513-5eae-afc5-827348853bf1",
+        "indicator--750ec15e-c54b-58bd-8a21-3458bc5c1e31",
+        "indicator--fc682d11-0b64-5e99-b662-0db8d6905a31",
+        "indicator--5e5aa615-7f71-58e2-ab51-52351a66b8d8",
+        "indicator--3f7bbbdb-e2b6-5d86-8976-3ac65f1bbf3c",
+        "indicator--560d7e0e-5928-53de-982f-d7d0795ab165",
+        "indicator--37804d42-9ade-5efd-9c02-d5dd07d29733",
+        "indicator--01bd5aa1-7166-5258-971d-74aa6e4bf497",
+        "indicator--7373b7f2-94e8-5d5c-b76a-adfc95c6b3ff",
+        "indicator--3bd46b17-8411-512a-bf57-0a954dd39fca",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09fd8bc4-4513-5eae-afc5-827348853bf1",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "198.54.115.51",
+      "pattern": "[ipv4-addr:value = '198.54.115.51']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--750ec15e-c54b-58bd-8a21-3458bc5c1e31",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "1b60a6d35c872102f535ae6a3d7669fb7d55c43dc7e73354423fdcca01a955d6",
+      "pattern": "[file:hashes.'SHA-256' = '1b60a6d35c872102f535ae6a3d7669fb7d55c43dc7e73354423fdcca01a955d6']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc682d11-0b64-5e99-b662-0db8d6905a31",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "21afaceee5fab15948a5a724222c948ad17cad181bf514a680267abcce186831",
+      "pattern": "[file:hashes.'SHA-256' = '21afaceee5fab15948a5a724222c948ad17cad181bf514a680267abcce186831']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e5aa615-7f71-58e2-ab51-52351a66b8d8",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "78b56a1385f2a92f3c9404f71731088646aac6c2c84cc19a449976272dab418f",
+      "pattern": "[file:hashes.'SHA-256' = '78b56a1385f2a92f3c9404f71731088646aac6c2c84cc19a449976272dab418f']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f7bbbdb-e2b6-5d86-8976-3ac65f1bbf3c",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "a0c461c94ba9f1573c7253666d218b3343d24bfa5d8ef270ee9bc74b7856e492",
+      "pattern": "[file:hashes.'SHA-256' = 'a0c461c94ba9f1573c7253666d218b3343d24bfa5d8ef270ee9bc74b7856e492']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--560d7e0e-5928-53de-982f-d7d0795ab165",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "dcb232409c799f6ddfe4bc0566161c2d0b372db6095a0018e6059e34c2b79c61",
+      "pattern": "[file:hashes.'SHA-256' = 'dcb232409c799f6ddfe4bc0566161c2d0b372db6095a0018e6059e34c2b79c61']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37804d42-9ade-5efd-9c02-d5dd07d29733",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "dorusio.com",
+      "pattern": "[domain-name:value = 'dorusio.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01bd5aa1-7166-5258-971d-74aa6e4bf497",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "http://dorusio.com/dorusio_update.php",
+      "pattern": "[url:value = 'http://dorusio.com/dorusio_update.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7373b7f2-94e8-5d5c-b76a-adfc95c6b3ff",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "https://dorusio.com/dorusio_update.php",
+      "pattern": "[url:value = 'https://dorusio.com/dorusio_update.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3bd46b17-8411-512a-bf57-0a954dd39fca",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "support@dorusio.com",
+      "pattern": "[email-addr:value = 'support@dorusio.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

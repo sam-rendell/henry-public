@@ -1,0 +1,180 @@
+{
+  "type": "bundle",
+  "id": "bundle--fd64a7b1-9047-5303-a304-2da35f2c651e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d575f337-c78d-5e1e-bf3d-119784fe9247",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "Axios npm Supply Chain Compromise (2026-03-31) — Full RE + Dynamic Analysis + BlueNoroff Attribution",
+      "published": "2026-03-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+        "indicator--480d3509-4035-5b04-b92e-092b6313ba80",
+        "indicator--2dad4727-e7ee-52b5-8bf8-c8d9359e7805",
+        "indicator--255dc344-26b6-5f8e-88e7-995f2941372f",
+        "indicator--9d666e03-2177-5a20-93b3-7d5b6f54efde",
+        "indicator--1eaa83c3-abc3-505b-9161-e16b9cccdd0a",
+        "indicator--a49fc208-dd8b-5a9b-bdda-e6f6b414e18d",
+        "indicator--46f4e476-032f-5b83-a8ec-8189f378774e",
+        "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
+        "indicator--0db5a78d-87bf-5695-9184-f909810d4159",
+        "indicator--66666eb1-f97b-5aa4-994e-b8991866ad5d",
+        "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "142.11.206.73",
+      "pattern": "[ipv4-addr:value = '142.11.206.73']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--480d3509-4035-5b04-b92e-092b6313ba80",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "144.172.89.231",
+      "pattern": "[ipv4-addr:value = '144.172.89.231']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2dad4727-e7ee-52b5-8bf8-c8d9359e7805",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "1d9437ff1aa1e958ed34a0fb0313f206",
+      "pattern": "[file:hashes.MD5 = '1d9437ff1aa1e958ed34a0fb0313f206']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--255dc344-26b6-5f8e-88e7-995f2941372f",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "23.254.167.216",
+      "pattern": "[ipv4-addr:value = '23.254.167.216']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d666e03-2177-5a20-93b3-7d5b6f54efde",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "45.61.128.54",
+      "pattern": "[ipv4-addr:value = '45.61.128.54']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1eaa83c3-abc3-505b-9161-e16b9cccdd0a",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "656b9a2f4de6ed4909e157482860ab3d",
+      "pattern": "[file:hashes.MD5 = '656b9a2f4de6ed4909e157482860ab3d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a49fc208-dd8b-5a9b-bdda-e6f6b414e18d",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "773906b0efdefa24a7f2b8eb6985bf37",
+      "pattern": "[file:hashes.MD5 = '773906b0efdefa24a7f2b8eb6985bf37']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--46f4e476-032f-5b83-a8ec-8189f378774e",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "callnrwise.com",
+      "pattern": "[domain-name:value = 'callnrwise.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "http://sfrclak.com:8000/6202033",
+      "pattern": "[url:value = 'http://sfrclak.com:8000/6202033']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0db5a78d-87bf-5695-9184-f909810d4159",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "ifstap@proton.me",
+      "pattern": "[email-addr:value = 'ifstap@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66666eb1-f97b-5aa4-994e-b8991866ad5d",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "nrwise@proton.me",
+      "pattern": "[email-addr:value = 'nrwise@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "sfrclak.com",
+      "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

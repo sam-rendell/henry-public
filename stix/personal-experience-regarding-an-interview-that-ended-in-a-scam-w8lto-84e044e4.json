@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--922fea90-585d-5fff-9db6-06a7e73e8c83",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ccb66ba5-b9f9-5587-ae9b-529ae1039be4",
+      "created": "2024-12-03T00:00:00.000Z",
+      "modified": "2024-12-03T00:00:00.000Z",
+      "name": "Personal experience regarding an interview that ended in a scam",
+      "published": "2024-12-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--076b12b7-82b6-50c2-96f8-4b4595a68222",
+        "indicator--dc8b4568-4ab5-5d4d-8678-6a75052d891b",
+        "indicator--555024a2-f4d3-59bd-a210-a89b53260d06",
+        "indicator--3804b83a-c809-5bab-af06-053c3e2fa743",
+        "indicator--30ac8f95-4918-59d4-b248-559511fb2ed7",
+        "indicator--80e41176-e727-5801-982d-e8a2a1891f02",
+        "indicator--92cc5319-774d-5179-9acb-5f6f6133998c",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--076b12b7-82b6-50c2-96f8-4b4595a68222",
+      "created": "2024-12-03T00:00:00.000Z",
+      "modified": "2024-12-03T00:00:00.000Z",
+      "name": "23.254.229.101",
+      "pattern": "[ipv4-addr:value = '23.254.229.101']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc8b4568-4ab5-5d4d-8678-6a75052d891b",
+      "created": "2024-12-03T00:00:00.000Z",
+      "modified": "2024-12-03T00:00:00.000Z",
+      "name": "86.104.74.51",
+      "pattern": "[ipv4-addr:value = '86.104.74.51']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--555024a2-f4d3-59bd-a210-a89b53260d06",
+      "created": "2024-12-03T00:00:00.000Z",
+      "modified": "2024-12-03T00:00:00.000Z",
+      "name": "95.164.7.171",
+      "pattern": "[ipv4-addr:value = '95.164.7.171']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3804b83a-c809-5bab-af06-053c3e2fa743",
+      "created": "2024-12-03T00:00:00.000Z",
+      "modified": "2024-12-03T00:00:00.000Z",
+      "name": "http://23.254.229.101/cat-video",
+      "pattern": "[url:value = 'http://23.254.229.101/cat-video']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30ac8f95-4918-59d4-b248-559511fb2ed7",
+      "created": "2024-12-03T00:00:00.000Z",
+      "modified": "2024-12-03T00:00:00.000Z",
+      "name": "http://86.104.74.51:1224/uploads",
+      "pattern": "[url:value = 'http://86.104.74.51:1224/uploads']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80e41176-e727-5801-982d-e8a2a1891f02",
+      "created": "2024-12-03T00:00:00.000Z",
+      "modified": "2024-12-03T00:00:00.000Z",
+      "name": "http://95.164.7.171:8637/api/clip",
+      "pattern": "[url:value = 'http://95.164.7.171:8637/api/clip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92cc5319-774d-5179-9acb-5f6f6133998c",
+      "created": "2024-12-03T00:00:00.000Z",
+      "modified": "2024-12-03T00:00:00.000Z",
+      "name": "https://pastebin.com/raw/suequqby",
+      "pattern": "[url:value = 'https://pastebin.com/raw/suequqby']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2024-12-03T00:00:00.000Z",
+      "modified": "2024-12-03T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

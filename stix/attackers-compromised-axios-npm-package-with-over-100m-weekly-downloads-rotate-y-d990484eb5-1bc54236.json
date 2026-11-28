@@ -1,0 +1,78 @@
+{
+  "type": "bundle",
+  "id": "bundle--4ac7a8df-5dbb-5258-8b1d-af189b88d9e7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--70f0bed8-a567-5dc6-9d93-c9a67a34ad7d",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "Attackers Compromised Axios, NPM Package With Over 100M Weekly Downloads, Rotate Your Keys Now",
+      "published": "2026-03-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b0261f7d-62a8-5cad-b06a-ec1f224058fd",
+        "indicator--98dc1791-2ef7-5a9c-9001-f147a6eb910e",
+        "indicator--2d3e4683-cf85-59c8-a646-61c06912c652",
+        "indicator--89666d12-c2be-5a78-b8a2-dc7fe6b5ce23",
+        "indicator--41f24d15-0526-542c-aa2e-8aae186397c9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0261f7d-62a8-5cad-b06a-ec1f224058fd",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "617b67a8e1210e4fc87c92d1d1da45a2f311c08d26e89b12307cf583c900d101",
+      "pattern": "[file:hashes.'SHA-256' = '617b67a8e1210e4fc87c92d1d1da45a2f311c08d26e89b12307cf583c900d101']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98dc1791-2ef7-5a9c-9001-f147a6eb910e",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "92ff08773995ebc8d55ec4b8e1a225d0d1e51efa4ef88b8849d0071230c9645a",
+      "pattern": "[file:hashes.'SHA-256' = '92ff08773995ebc8d55ec4b8e1a225d0d1e51efa4ef88b8849d0071230c9645a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d3e4683-cf85-59c8-a646-61c06912c652",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "e10b1fa84f1d6481625f741b69892780140d4e0e7769e7491e5f4d894c2e0e09",
+      "pattern": "[file:hashes.'SHA-256' = 'e10b1fa84f1d6481625f741b69892780140d4e0e7769e7491e5f4d894c2e0e09']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89666d12-c2be-5a78-b8a2-dc7fe6b5ce23",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "fcb81618bb15edfdedfb638b4c08a2af9cac9ecfa551af135a8402bf980375cf",
+      "pattern": "[file:hashes.'SHA-256' = 'fcb81618bb15edfdedfb638b4c08a2af9cac9ecfa551af135a8402bf980375cf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "sfrclak.com",
+      "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    }
+  ]
+}

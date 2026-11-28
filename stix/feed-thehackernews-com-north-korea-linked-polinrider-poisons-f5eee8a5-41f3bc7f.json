@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--1e2da7c2-9918-5f5c-bd85-d4e0f22796e7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9d3742f8-1d32-519c-8dd8-b416286d16d5",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+      "published": "2026-11-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+        "indicator--1680b1d9-ee78-5a45-917e-5e0555f071b7",
+        "indicator--4a6de8b8-9358-5b11-9f24-2bca5508f0a1",
+        "indicator--c8bacb1b-8811-5bd5-b2d4-df02f024cab7",
+        "indicator--ad7627ff-b587-5e76-ab2f-d492588308c2",
+        "indicator--abb76367-bd90-52f6-ab31-615fab05821f",
+        "indicator--65d561da-09cd-5a46-bd8f-ef13975e5f67",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1680b1d9-ee78-5a45-917e-5e0555f071b7",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "0x3b1574417524c11a7403c4b232cacbb320ccebc6",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3b1574417524c11a7403c4b232cacbb320ccebc6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a6de8b8-9358-5b11-9f24-2bca5508f0a1",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "0xa322e5f3d311d3080e6f0121063e9adc2490ef1a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa322e5f3d311d3080e6f0121063e9adc2490ef1a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c8bacb1b-8811-5bd5-b2d4-df02f024cab7",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "103.179.142.155",
+      "pattern": "[ipv4-addr:value = '103.179.142.155']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad7627ff-b587-5e76-ab2f-d492588308c2",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "95.135.181.151",
+      "pattern": "[ipv4-addr:value = '95.135.181.151']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abb76367-bd90-52f6-ab31-615fab05821f",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "95.135.181.84",
+      "pattern": "[ipv4-addr:value = '95.135.181.84']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65d561da-09cd-5a46-bd8f-ef13975e5f67",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "accurasofthire.com",
+      "pattern": "[domain-name:value = 'accurasofthire.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

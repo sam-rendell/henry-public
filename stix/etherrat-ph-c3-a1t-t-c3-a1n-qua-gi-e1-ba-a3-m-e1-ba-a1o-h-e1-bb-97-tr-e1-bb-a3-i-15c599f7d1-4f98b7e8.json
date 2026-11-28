@@ -1,0 +1,186 @@
+{
+  "type": "bundle",
+  "id": "bundle--841fd84a-da6e-5e17-8716-5ac1e582d4b9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8c88d7c6-2c2a-5d5d-93be-2920c20a14ea",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "EtherRAT Distributed Through Fake IT Support on Microsoft Teams: Ethereum Smart Contract Used for C&C Resolution",
+      "published": "2026-10-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4a6de8b8-9358-5b11-9f24-2bca5508f0a1",
+        "indicator--4b6a4415-1988-5747-87c3-bc68d64e5fce",
+        "indicator--13ba9a9a-38c0-5c09-8d59-d4b3291797e7",
+        "indicator--d9eec33d-7c2e-549d-b55a-c8e3e0b47d4d",
+        "indicator--a38ec186-ef21-56e2-a626-aa1dd7412e2f",
+        "indicator--2920341a-d57b-5edb-bc1a-1b0c661ff270",
+        "indicator--cadf452b-df30-5293-9cad-d420e703f327",
+        "indicator--ff323f3f-e25d-5966-9cf0-e937b61bc433",
+        "indicator--ebcbc380-a870-549f-a7c5-1c4fd67c8802",
+        "indicator--ac2e8d36-849e-5f52-9156-c7550f9c214a",
+        "indicator--37884bd4-28f6-5b45-b68a-9499e1133c9b",
+        "indicator--8652a34d-6efc-540d-b7b1-b92e8181c244",
+        "indicator--0583c348-39a1-56b7-b2b5-134a5f9b4a39",
+        "indicator--fddc5ec3-59e6-5e37-bf11-fa9423ec035d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a6de8b8-9358-5b11-9f24-2bca5508f0a1",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "0xa322e5f3d311d3080e6f0121063e9adc2490ef1a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa322e5f3d311d3080e6f0121063e9adc2490ef1a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b6a4415-1988-5747-87c3-bc68d64e5fce",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "166.88.134.62",
+      "pattern": "[ipv4-addr:value = '166.88.134.62']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13ba9a9a-38c0-5c09-8d59-d4b3291797e7",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "166.88.134.75",
+      "pattern": "[ipv4-addr:value = '166.88.134.75']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d9eec33d-7c2e-549d-b55a-c8e3e0b47d4d",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "166.88.73.46",
+      "pattern": "[ipv4-addr:value = '166.88.73.46']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a38ec186-ef21-56e2-a626-aa1dd7412e2f",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "193.247.144.38",
+      "pattern": "[ipv4-addr:value = '193.247.144.38']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2920341a-d57b-5edb-bc1a-1b0c661ff270",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "1rpc.io",
+      "pattern": "[domain-name:value = '1rpc.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cadf452b-df30-5293-9cad-d420e703f327",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "23.27.13.135",
+      "pattern": "[ipv4-addr:value = '23.27.13.135']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff323f3f-e25d-5966-9cf0-e937b61bc433",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "23.27.13.72",
+      "pattern": "[ipv4-addr:value = '23.27.13.72']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ebcbc380-a870-549f-a7c5-1c4fd67c8802",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "91.218.183.174",
+      "pattern": "[ipv4-addr:value = '91.218.183.174']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac2e8d36-849e-5f52-9156-c7550f9c214a",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "eth.drpc.org",
+      "pattern": "[domain-name:value = 'eth.drpc.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37884bd4-28f6-5b45-b68a-9499e1133c9b",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "https://cover.wedencentral.cloudapp.azure.com",
+      "pattern": "[url:value = 'https://cover.wedencentral.cloudapp.azure.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8652a34d-6efc-540d-b7b1-b92e8181c244",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "https://dns1.southafricanorth.cloudapp.azure.com",
+      "pattern": "[url:value = 'https://dns1.southafricanorth.cloudapp.azure.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0583c348-39a1-56b7-b2b5-134a5f9b4a39",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "https://resurce.swedencentral.cloudapp.azure.com",
+      "pattern": "[url:value = 'https://resurce.swedencentral.cloudapp.azure.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fddc5ec3-59e6-5e37-bf11-fa9423ec035d",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "https://seconds.australiaeast.cloudapp.azure.com",
+      "pattern": "[url:value = 'https://seconds.australiaeast.cloudapp.azure.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    }
+  ]
+}

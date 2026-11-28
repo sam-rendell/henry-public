@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--c19606be-efc2-506c-97c9-6da12703b5b2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dc5a09b3-39dd-5eaf-a599-0e4ca1943a77",
+      "created": "2021-03-22T00:00:00.000Z",
+      "modified": "2021-03-22T00:00:00.000Z",
+      "name": "Malicious word document using external links in North Korea-related content",
+      "published": "2021-03-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9def5b3b-5b12-59d3-965c-6528de04e604",
+        "indicator--06e24cca-a65a-579b-8bee-69bb5a4a9eab",
+        "indicator--cbb4fc86-a6a8-560a-9725-b95f118cd36d",
+        "indicator--3017a069-ea13-58ff-bfd6-a13386943918",
+        "indicator--b11ac6a8-7c0f-5d14-9691-444cca522d43",
+        "indicator--d2fd530b-ccb8-5115-8f31-8504e1be3254",
+        "indicator--6a48cf69-581c-564d-a860-7b99fad9bd65",
+        "indicator--1dc40293-864c-54f9-a199-5af5177f097e",
+        "indicator--9cb09912-fffc-5c4c-a2fd-338b91e8c1ab",
+        "indicator--b833f034-6a28-52a3-8402-59b4a9131c29",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9def5b3b-5b12-59d3-965c-6528de04e604",
+      "created": "2021-03-22T00:00:00.000Z",
+      "modified": "2021-03-22T00:00:00.000Z",
+      "name": "heritage2020.cafe24.com",
+      "pattern": "[domain-name:value = 'heritage2020.cafe24.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06e24cca-a65a-579b-8bee-69bb5a4a9eab",
+      "created": "2021-03-22T00:00:00.000Z",
+      "modified": "2021-03-22T00:00:00.000Z",
+      "name": "http://heritage2020.cafe24.com/skin/board/gallery/log/list.php?query=1",
+      "pattern": "[url:value = 'http://heritage2020.cafe24.com/skin/board/gallery/log/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbb4fc86-a6a8-560a-9725-b95f118cd36d",
+      "created": "2021-03-22T00:00:00.000Z",
+      "modified": "2021-03-22T00:00:00.000Z",
+      "name": "http://koreacit.co.kr/skin/new/basic/update/temp?q=6",
+      "pattern": "[url:value = 'http://koreacit.co.kr/skin/new/basic/update/temp?q=6']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3017a069-ea13-58ff-bfd6-a13386943918",
+      "created": "2021-03-22T00:00:00.000Z",
+      "modified": "2021-03-22T00:00:00.000Z",
+      "name": "http://www.anpcb.co.kr/plugin/sns/facebook/src/update/normal.dotm?q=6",
+      "pattern": "[url:value = 'http://www.anpcb.co.kr/plugin/sns/facebook/src/update/normal.dotm?q=6']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b11ac6a8-7c0f-5d14-9691-444cca522d43",
+      "created": "2021-03-22T00:00:00.000Z",
+      "modified": "2021-03-22T00:00:00.000Z",
+      "name": "http://www.inonix.co.kr/kor/board/widgets/mcontent/skins/tmp?q=6",
+      "pattern": "[url:value = 'http://www.inonix.co.kr/kor/board/widgets/mcontent/skins/tmp?q=6']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d2fd530b-ccb8-5115-8f31-8504e1be3254",
+      "created": "2021-03-22T00:00:00.000Z",
+      "modified": "2021-03-22T00:00:00.000Z",
+      "name": "https://reform-ouen.com/wp-includes/css/dist/nux/dotm/dwn.php?id=0119",
+      "pattern": "[url:value = 'https://reform-ouen.com/wp-includes/css/dist/nux/dotm/dwn.php?id=0119']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a48cf69-581c-564d-a860-7b99fad9bd65",
+      "created": "2021-03-22T00:00:00.000Z",
+      "modified": "2021-03-22T00:00:00.000Z",
+      "name": "koreacit.co.kr",
+      "pattern": "[domain-name:value = 'koreacit.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1dc40293-864c-54f9-a199-5af5177f097e",
+      "created": "2021-03-22T00:00:00.000Z",
+      "modified": "2021-03-22T00:00:00.000Z",
+      "name": "reform-ouen.com",
+      "pattern": "[domain-name:value = 'reform-ouen.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9cb09912-fffc-5c4c-a2fd-338b91e8c1ab",
+      "created": "2021-03-22T00:00:00.000Z",
+      "modified": "2021-03-22T00:00:00.000Z",
+      "name": "www.anpcb.co.kr",
+      "pattern": "[domain-name:value = 'www.anpcb.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b833f034-6a28-52a3-8402-59b4a9131c29",
+      "created": "2021-03-22T00:00:00.000Z",
+      "modified": "2021-03-22T00:00:00.000Z",
+      "name": "www.inonix.co.kr",
+      "pattern": "[domain-name:value = 'www.inonix.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-03-22T00:00:00.000Z",
+      "modified": "2021-03-22T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

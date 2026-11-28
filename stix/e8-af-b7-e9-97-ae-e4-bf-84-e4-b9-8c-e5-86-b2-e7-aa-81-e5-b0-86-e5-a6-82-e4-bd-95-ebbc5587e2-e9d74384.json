@@ -1,0 +1,243 @@
+{
+  "type": "bundle",
+  "id": "bundle--77c5a493-b784-5c95-af66-964e5c66075e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f93e116a-e8e3-5f1b-87a6-2486a2f7c0ed",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "Excuse me, how will the conflict between Russia and Ukraine affect the situation on the peninsula?\" Analysis of recent targeted attacks by APT organization KIMSUKY",
+      "published": "2022-05-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b78cd0b3-97d0-53a7-bd90-35aa4b07e05e",
+        "indicator--fc862084-5c27-54cf-8661-86c33f87533e",
+        "indicator--7cb0919a-0a54-53db-b7d6-813a31a7a3ec",
+        "indicator--f572bb5c-0038-5b47-b3ea-024fe0df4fc1",
+        "indicator--fa5cb476-aab6-50fc-8ed5-5260449b5523",
+        "indicator--20a46ef0-c607-5539-ae5d-035e968d0e13",
+        "indicator--11230f33-89b5-5672-84b6-22983c5a0ec5",
+        "indicator--a5c44b16-d790-5a62-b13c-2d64c3b5b2e9",
+        "indicator--fbd6eb57-b542-53f7-a7e4-57daea4a67a6",
+        "indicator--aa246e03-8f22-5ac6-8fbc-b1a613fa8fc7",
+        "indicator--79564153-1dac-5c0d-aef2-83a31652ef5e",
+        "indicator--fc9281be-2a39-5cee-9711-0afe0abc9673",
+        "indicator--b7fde92e-c960-5ac0-acc2-05af234920d0",
+        "indicator--18db52ed-bc1f-5e25-907e-5a896a5d1894",
+        "indicator--f3476b78-1086-5abb-899b-1d43711053c6",
+        "indicator--1c1bc2d1-365f-5019-bdca-e89ecf272f9f",
+        "indicator--a19223ce-9a6e-5be4-9c19-ca457fafc9bc",
+        "indicator--1eed4f65-95a3-5f99-b19b-b3719ff85a97",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b78cd0b3-97d0-53a7-bd90-35aa4b07e05e",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "dusieme.com",
+      "pattern": "[domain-name:value = 'dusieme.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc862084-5c27-54cf-8661-86c33f87533e",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "http://dusieme.com/panda/ca.php?na=vbs_kasp.gif",
+      "pattern": "[url:value = 'http://dusieme.com/panda/ca.php?na=vbs_kasp.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7cb0919a-0a54-53db-b7d6-813a31a7a3ec",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://api.onedrive.com/v1.0/drives/1c11c1e4d824c4b5/items/1c11c1e4d824c4b5!106?select=id,@content.downloadurl&authkey=!agk9y7isivalcuu",
+      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/drives/1c11c1e4d824c4b5/items/1c11c1e4d824c4b5!106?select=id,@content.downloadurl&authkey=!agk9y7isivalcuu']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f572bb5c-0038-5b47-b3ea-024fe0df4fc1",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://api.onedrive.com/v1.0/drives/1c11c1e4d824c4b5/items/1c11c1e4d824c4b5%21106?select=id%2c%40content.downloadurl&authkey=%21agk9y7isivalcuu",
+      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/drives/1c11c1e4d824c4b5/items/1c11c1e4d824c4b5%21106?select=id%2c%40content.downloadurl&authkey=%21agk9y7isivalcuu']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa5cb476-aab6-50fc-8ed5-5260449b5523",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/eset/d.php?na=battmp",
+      "pattern": "[url:value = 'https://dusieme.com/eset/d.php?na=battmp']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20a46ef0-c607-5539-ae5d-035e968d0e13",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/panda/ca.php?na=dot_eset.gif",
+      "pattern": "[url:value = 'https://dusieme.com/panda/ca.php?na=dot_eset.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11230f33-89b5-5672-84b6-22983c5a0ec5",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/panda/ca.php?na=dot_kasp.gif",
+      "pattern": "[url:value = 'https://dusieme.com/panda/ca.php?na=dot_kasp.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5c44b16-d790-5a62-b13c-2d64c3b5b2e9",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/panda/ca.php?na=secur32.gif",
+      "pattern": "[url:value = 'https://dusieme.com/panda/ca.php?na=secur32.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbd6eb57-b542-53f7-a7e4-57daea4a67a6",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/panda/ca.php?na=start1.gif",
+      "pattern": "[url:value = 'https://dusieme.com/panda/ca.php?na=start1.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa246e03-8f22-5ac6-8fbc-b1a613fa8fc7",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/panda/ca.php?na=start2.gif",
+      "pattern": "[url:value = 'https://dusieme.com/panda/ca.php?na=start2.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79564153-1dac-5c0d-aef2-83a31652ef5e",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/panda/ca.php?na=start3.gif",
+      "pattern": "[url:value = 'https://dusieme.com/panda/ca.php?na=start3.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc9281be-2a39-5cee-9711-0afe0abc9673",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/panda/ca.php?na=start4.gif",
+      "pattern": "[url:value = 'https://dusieme.com/panda/ca.php?na=start4.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7fde92e-c960-5ac0-acc2-05af234920d0",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/panda/ca.php?na=video.gif",
+      "pattern": "[url:value = 'https://dusieme.com/panda/ca.php?na=video.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--18db52ed-bc1f-5e25-907e-5a896a5d1894",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/panda/ca.php?na=videop.gi",
+      "pattern": "[url:value = 'https://dusieme.com/panda/ca.php?na=videop.gi']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3476b78-1086-5abb-899b-1d43711053c6",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/panda/r.php",
+      "pattern": "[url:value = 'https://dusieme.com/panda/r.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c1bc2d1-365f-5019-bdca-e89ecf272f9f",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/panda/tbs",
+      "pattern": "[url:value = 'https://dusieme.com/panda/tbs']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a19223ce-9a6e-5be4-9c19-ca457fafc9bc",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://ielsems.com/cic/macro.php",
+      "pattern": "[url:value = 'https://ielsems.com/cic/macro.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1eed4f65-95a3-5f99-b19b-b3719ff85a97",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "ielsems.com",
+      "pattern": "[domain-name:value = 'ielsems.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

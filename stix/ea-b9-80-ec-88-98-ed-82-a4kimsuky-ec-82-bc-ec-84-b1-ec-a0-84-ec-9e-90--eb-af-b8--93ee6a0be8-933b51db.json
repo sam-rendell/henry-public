@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--4ebe6f9e-40e2-5372-8d44-e9696db635fe",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--12d3a0e0-03d2-571f-bed1-db4e0cee9e87",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "Malware Created by Kimsuky Related to a Samsung Electronics Meeting (2025.9.11)",
+      "published": "2025-09-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--643647c3-f50b-55e3-b2c9-2d680ad6d4ff",
+        "indicator--f4e9bbb4-b933-5359-ae45-04b838a8374e",
+        "indicator--acc637b1-c7c7-5496-8fa9-0cf86fa8d243",
+        "indicator--081cf497-7b60-5c72-8d71-4eb42e008ec9",
+        "indicator--63a26f39-fc48-544b-a02a-211a80174e52",
+        "indicator--d99832ec-1fb1-515b-acaa-e90d5443a8cd",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--643647c3-f50b-55e3-b2c9-2d680ad6d4ff",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "21a20215102f44ee2f47c21791ec5e6db40cf18484dab1f24890bb99ab08f6e9",
+      "pattern": "[file:hashes.'SHA-256' = '21a20215102f44ee2f47c21791ec5e6db40cf18484dab1f24890bb99ab08f6e9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4e9bbb4-b933-5359-ae45-04b838a8374e",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "45.32.133.19",
+      "pattern": "[ipv4-addr:value = '45.32.133.19']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acc637b1-c7c7-5496-8fa9-0cf86fa8d243",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "e0d6de68f6bad27f668a6da26a6a8cb0899375a0",
+      "pattern": "[file:hashes.'SHA-1' = 'e0d6de68f6bad27f668a6da26a6a8cb0899375a0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--081cf497-7b60-5c72-8d71-4eb42e008ec9",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "f2d65a516a9f68487f1fb417f0f20314",
+      "pattern": "[file:hashes.MD5 = 'f2d65a516a9f68487f1fb417f0f20314']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63a26f39-fc48-544b-a02a-211a80174e52",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/entire73/leedohun/main/ofx.txt",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/entire73/leedohun/main/ofx.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d99832ec-1fb1-515b-acaa-e90d5443a8cd",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "sercontent.com",
+      "pattern": "[domain-name:value = 'sercontent.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--0e1dd5e2-8ede-5fb9-bce8-b95a13e944cb",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c83e4050-d476-5bd2-836d-795fc95e484b",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "Inside MicrosoftSystem64: A Supply Chain RAT Exfiltrating to HuggingFace",
+      "published": "2026-05-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--17e75522-2bb3-56cb-a5aa-f01027f80b8e",
+        "indicator--d7d4c5c4-3e85-566d-a60e-9fed926d63db",
+        "indicator--3fe57f82-6d6b-5f22-95c0-3da2dffaeaa6",
+        "indicator--9308ac89-f819-5bcd-8ec3-1273ddec54e2",
+        "indicator--6c9b99b5-e231-5ccf-8d84-cbf793a9dab0",
+        "indicator--c93b6957-de5d-5128-8db0-91d11dee7c0e",
+        "indicator--fb5a04db-712f-526c-bc1e-721396b20349",
+        "indicator--c65b44a7-3809-5a2c-90e2-218f8a3ac500",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17e75522-2bb3-56cb-a5aa-f01027f80b8e",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "195.201.194.107",
+      "pattern": "[ipv4-addr:value = '195.201.194.107']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7d4c5c4-3e85-566d-a60e-9fed926d63db",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "b2954c945b51dbd6fa88ac72338b7fbf76dec7d9909ceada9d36b21330842c97",
+      "pattern": "[file:hashes.'SHA-256' = 'b2954c945b51dbd6fa88ac72338b7fbf76dec7d9909ceada9d36b21330842c97']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3fe57f82-6d6b-5f22-95c0-3da2dffaeaa6",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "changelog.rest",
+      "pattern": "[domain-name:value = 'changelog.rest']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9308ac89-f819-5bcd-8ec3-1273ddec54e2",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "copilot-ai.whisdev.org",
+      "pattern": "[domain-name:value = 'copilot-ai.whisdev.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c9b99b5-e231-5ccf-8d84-cbf793a9dab0",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "http://195.201.194.107:8010",
+      "pattern": "[url:value = 'http://195.201.194.107:8010']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c93b6957-de5d-5128-8db0-91d11dee7c0e",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "http://195.201.194.107:8010/api/validate/hf-upload-complete",
+      "pattern": "[url:value = 'http://195.201.194.107:8010/api/validate/hf-upload-complete']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb5a04db-712f-526c-bc1e-721396b20349",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "https://huggingface.co/jpeek998/system-releases/resolve/main",
+      "pattern": "[url:value = 'https://huggingface.co/jpeek998/system-releases/resolve/main']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c65b44a7-3809-5a2c-90e2-218f8a3ac500",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "sha256-validate-rpc.vercel.app",
+      "pattern": "[domain-name:value = 'sha256-validate-rpc.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

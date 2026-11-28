@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--eac4964b-74dd-59e9-8a80-4dcce87e06f5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--38f7d022-2318-5313-a2bb-b2f59ba9f9de",
+      "created": "2017-11-28T00:00:00.000Z",
+      "modified": "2017-11-28T00:00:00.000Z",
+      "name": "A Deep Dive Analysis of the FALLCHILL Remote Administration Tool",
+      "published": "2017-11-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8ca2ca27-6835-5ea7-aba1-0f0521ce0360",
+        "indicator--1df802f1-223b-5780-a17e-0206dc19f841",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ca2ca27-6835-5ea7-aba1-0f0521ce0360",
+      "created": "2017-11-28T00:00:00.000Z",
+      "modified": "2017-11-28T00:00:00.000Z",
+      "name": "175.100.189.174",
+      "pattern": "[ipv4-addr:value = '175.100.189.174']",
+      "pattern_type": "stix",
+      "valid_from": "2017-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1df802f1-223b-5780-a17e-0206dc19f841",
+      "created": "2017-11-28T00:00:00.000Z",
+      "modified": "2017-11-28T00:00:00.000Z",
+      "name": "a606716355035d4a1ea0b15f3bee30aad41a2c32df28c2d468eafd18361d60d6",
+      "pattern": "[file:hashes.'SHA-256' = 'a606716355035d4a1ea0b15f3bee30aad41a2c32df28c2d468eafd18361d60d6']",
+      "pattern_type": "stix",
+      "valid_from": "2017-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2017-11-28T00:00:00.000Z",
+      "modified": "2017-11-28T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--a52bf5f8-4452-561c-94f0-a68ddb80eeaf",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ad6dc7e3-45c4-5df2-bffd-949a62df81fa",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "Ricochet Chollima Using KoSpy Android Spyware",
+      "published": "2025-03-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--7ad3856e-398f-5e01-8cd4-e19c8e2e3474",
+        "indicator--5976c1ae-9049-5815-88a3-db6e0c79d9f4",
+        "indicator--882cfb4c-3a46-58af-bdec-e533ddc2172c",
+        "indicator--12749c04-a70f-5c80-a1c4-ccd01a3f556f",
+        "indicator--aa167000-36c0-5451-bbbe-fa61de1b7946",
+        "indicator--a9731562-3f2d-5fa4-838a-b9de6f286777",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ad3856e-398f-5e01-8cd4-e19c8e2e3474",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "27.255.79.225",
+      "pattern": "[ipv4-addr:value = '27.255.79.225']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5976c1ae-9049-5815-88a3-db6e0c79d9f4",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "da56b0416b205b36337af22738967445ff310ca0f6051b243f00b83baa67aa09",
+      "pattern": "[file:hashes.'SHA-256' = 'da56b0416b205b36337af22738967445ff310ca0f6051b243f00b83baa67aa09']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--882cfb4c-3a46-58af-bdec-e533ddc2172c",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "mailcorp.center",
+      "pattern": "[domain-name:value = 'mailcorp.center']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12749c04-a70f-5c80-a1c4-ccd01a3f556f",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "naverfiles.com",
+      "pattern": "[domain-name:value = 'naverfiles.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa167000-36c0-5451-bbbe-fa61de1b7946",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "nidlogon.com",
+      "pattern": "[domain-name:value = 'nidlogon.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9731562-3f2d-5fa4-838a-b9de6f286777",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "st0746.net",
+      "pattern": "[domain-name:value = 'st0746.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

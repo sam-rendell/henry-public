@@ -1,0 +1,57 @@
+{
+  "type": "bundle",
+  "id": "bundle--a81f9cc3-3578-5c57-9324-1a58891212d7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8cea1503-544c-54e1-8e65-059396a54ffb",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "Deep-Dive: The Lazarus Group",
+      "published": "2020-02-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9b80647c-93d6-5027-8435-1a76e8465771",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b80647c-93d6-5027-8435-1a76e8465771",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "https://www.cpomagazine.com/cyber-security/malware-attack-on-administrative-systems-at-indias-kudankulam-nuclear-power-plant-thought-to-be-connected-to-north-korea/",
+      "pattern": "[url:value = 'https://www.cpomagazine.com/cyber-security/malware-attack-on-administrative-systems-at-indias-kudankulam-nuclear-power-plant-thought-to-be-connected-to-north-korea/']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

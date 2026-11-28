@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--b658d136-4683-58a5-b8d2-5026fab6fe4e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--59cd16ca-c8f0-5de2-89c2-703b46f4a1d2",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "North Kimsuky organization's policy advisory camouflage spear phishing beware!",
+      "published": "2024-03-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--deceb0e9-d8b4-51c1-9bda-ca3861bc2494",
+        "indicator--c51193ba-2c37-5a28-8a77-5124a0202107",
+        "indicator--919925ae-aee8-5bf0-a370-ef11bb579395",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--deceb0e9-d8b4-51c1-9bda-ca3861bc2494",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "https://nid.naveer.p-e.kr/loading/",
+      "pattern": "[url:value = 'https://nid.naveer.p-e.kr/loading/']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c51193ba-2c37-5a28-8a77-5124a0202107",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "naveer.p-e.kr",
+      "pattern": "[domain-name:value = 'naveer.p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--919925ae-aee8-5bf0-a370-ef11bb579395",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "nid.naveer.p-e.kr",
+      "pattern": "[domain-name:value = 'nid.naveer.p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

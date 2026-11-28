@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--189f58b7-66b7-57b4-9db8-76055afe8d99",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--641a245a-6981-56c1-a8f6-84560d361bd7",
+      "created": "2018-05-31T00:00:00.000Z",
+      "modified": "2018-05-31T00:00:00.000Z",
+      "name": "NavRAT Uses US-North Korea Summit As Decoy For Attacks In South Korea",
+      "published": "2018-05-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2485163d-4c4f-58ce-af83-3dcfca0ea20c",
+        "indicator--48d35d15-9c62-548a-981c-10bc918d1b31",
+        "indicator--c57daed7-0eeb-5369-9728-8dc08e34c58c",
+        "indicator--1a6aaa14-7f84-5949-8cc5-4304591ac463",
+        "indicator--763b9b1a-cf05-549c-9530-e6e24fe99465",
+        "indicator--aa7735ea-f7aa-52ee-a403-50dcc351925d",
+        "indicator--e3f90c25-47c6-588c-a776-4b233546e612",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2485163d-4c4f-58ce-af83-3dcfca0ea20c",
+      "created": "2018-05-31T00:00:00.000Z",
+      "modified": "2018-05-31T00:00:00.000Z",
+      "name": "4f06eaed3dd67ce31e7c8258741cf727964bd271c3590ded828ad7ba8d04ee57",
+      "pattern": "[file:hashes.'SHA-256' = '4f06eaed3dd67ce31e7c8258741cf727964bd271c3590ded828ad7ba8d04ee57']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48d35d15-9c62-548a-981c-10bc918d1b31",
+      "created": "2018-05-31T00:00:00.000Z",
+      "modified": "2018-05-31T00:00:00.000Z",
+      "name": "artndesign2.cafe24.com",
+      "pattern": "[domain-name:value = 'artndesign2.cafe24.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c57daed7-0eeb-5369-9728-8dc08e34c58c",
+      "created": "2018-05-31T00:00:00.000Z",
+      "modified": "2018-05-31T00:00:00.000Z",
+      "name": "chioekang59@daum.net",
+      "pattern": "[email-addr:value = 'chioekang59@daum.net']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a6aaa14-7f84-5949-8cc5-4304591ac463",
+      "created": "2018-05-31T00:00:00.000Z",
+      "modified": "2018-05-31T00:00:00.000Z",
+      "name": "e0257d187be69b9bee0a731437bf050d56d213b50a6fd29dd6664e7969f286ef",
+      "pattern": "[file:hashes.'SHA-256' = 'e0257d187be69b9bee0a731437bf050d56d213b50a6fd29dd6664e7969f286ef']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--763b9b1a-cf05-549c-9530-e6e24fe99465",
+      "created": "2018-05-31T00:00:00.000Z",
+      "modified": "2018-05-31T00:00:00.000Z",
+      "name": "e5f191531bc1c674ea74f8885449f4d934d5f1aa7fd3aaa283fe70f9402b9574",
+      "pattern": "[file:hashes.'SHA-256' = 'e5f191531bc1c674ea74f8885449f4d934d5f1aa7fd3aaa283fe70f9402b9574']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa7735ea-f7aa-52ee-a403-50dcc351925d",
+      "created": "2018-05-31T00:00:00.000Z",
+      "modified": "2018-05-31T00:00:00.000Z",
+      "name": "http://artndesign2.cafe24.com/skin_board/s_build_cafeblog/exp_include/img.png",
+      "pattern": "[url:value = 'http://artndesign2.cafe24.com/skin_board/s_build_cafeblog/exp_include/img.png']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3f90c25-47c6-588c-a776-4b233546e612",
+      "created": "2018-05-31T00:00:00.000Z",
+      "modified": "2018-05-31T00:00:00.000Z",
+      "name": "mailacounts.com",
+      "pattern": "[domain-name:value = 'mailacounts.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2018-05-31T00:00:00.000Z",
+      "modified": "2018-05-31T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

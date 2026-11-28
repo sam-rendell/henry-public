@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--f2ba9779-27f8-5fc3-820e-e6a0aa278361",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4e062911-f0e0-5c46-b70c-fa9b0ffef19c",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "Hancom Office Hangul Malware Analysis Report",
+      "published": "2015-09-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1130baa7-4eac-5967-84c3-745b13790e5e",
+        "indicator--48178cbc-2a20-5c0a-9efc-7f3d4558865d",
+        "indicator--471da01a-d1b8-5d5e-966c-219765f1d319",
+        "indicator--abd5a909-c767-5130-bf6f-72d61dd3f28c",
+        "indicator--b780db0a-8055-51c0-9bd1-d2b3405fff0d",
+        "indicator--58cea467-20ab-58dd-bdd9-12f3daeaaa37",
+        "indicator--c74055fb-b57d-5f86-8580-f8216e4589da",
+        "indicator--ec33bc20-fb44-51a2-8703-c3fbca14a978",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1130baa7-4eac-5967-84c3-745b13790e5e",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "1a9e433e9e7ce6858ef1c6e08a696c97cbd508a18c493a1ee4042fd8d68b66c5",
+      "pattern": "[file:hashes.'SHA-256' = '1a9e433e9e7ce6858ef1c6e08a696c97cbd508a18c493a1ee4042fd8d68b66c5']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48178cbc-2a20-5c0a-9efc-7f3d4558865d",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "71abdc099d4cc2848e1eb3dda7f798ae819028052a34bc6a2b47bc3ec4fca59c",
+      "pattern": "[file:hashes.'SHA-256' = '71abdc099d4cc2848e1eb3dda7f798ae819028052a34bc6a2b47bc3ec4fca59c']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--471da01a-d1b8-5d5e-966c-219765f1d319",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "d588c784dd82b74e4f63df2453e41ad5f13fed3a8ec3ee2261b53acccd0e9493",
+      "pattern": "[file:hashes.'SHA-256' = 'd588c784dd82b74e4f63df2453e41ad5f13fed3a8ec3ee2261b53acccd0e9493']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abd5a909-c767-5130-bf6f-72d61dd3f28c",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "eb46650f15a8f3ddf287946ccbea8cfd6ff7705c489ad317c22d4be4ec3b1517",
+      "pattern": "[file:hashes.'SHA-256' = 'eb46650f15a8f3ddf287946ccbea8cfd6ff7705c489ad317c22d4be4ec3b1517']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b780db0a-8055-51c0-9bd1-d2b3405fff0d",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "love*******@mail.bg",
+      "pattern": "[email-addr:value = 'love*******@mail.bg']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58cea467-20ab-58dd-bdd9-12f3daeaaa37",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "luc*****@mail.bg",
+      "pattern": "[email-addr:value = 'luc*****@mail.bg']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c74055fb-b57d-5f86-8580-f8216e4589da",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "mail.bg",
+      "pattern": "[domain-name:value = 'mail.bg']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec33bc20-fb44-51a2-8703-c3fbca14a978",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "sch*******@hotmail.com",
+      "pattern": "[email-addr:value = 'sch*******@hotmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

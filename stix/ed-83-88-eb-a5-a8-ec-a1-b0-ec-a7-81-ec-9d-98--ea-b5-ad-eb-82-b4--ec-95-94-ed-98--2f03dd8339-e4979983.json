@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--5d425594-eec4-58d0-93e2-f5935d0b2ac0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bdc06b98-b39d-5f73-a3fe-d510182b5bc2",
+      "created": "2020-10-16T00:00:00.000Z",
+      "modified": "2020-10-16T00:00:00.000Z",
+      "name": "Analysis of multidimensional APT attacks disguised as thallium organization's domestic cryptocurrency wallet firmware",
+      "published": "2020-10-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ea4d9655-be0c-52ef-a0cc-ff35fd0da527",
+        "indicator--3b437cb7-85d3-5dbd-a69a-97e502b693b8",
+        "indicator--93df86dd-454d-547e-afc2-424fcad36f72",
+        "indicator--e0344c1d-178e-56bb-b417-38a99142020b",
+        "indicator--55f56af9-b1ee-57f8-a504-250faf1e1736",
+        "indicator--c94af0fc-6d74-5d08-8c03-2b466dc31e73",
+        "indicator--a14c4c45-403a-57ad-8139-9b3ac24e13f4",
+        "indicator--f1913c3f-3611-54fa-a286-016f5415efa2",
+        "indicator--9440a841-d2c9-5d9e-a694-ed31822a9062",
+        "indicator--26f0b82e-3089-59df-baf8-7c2371b4f7d5",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ea4d9655-be0c-52ef-a0cc-ff35fd0da527",
+      "created": "2020-10-16T00:00:00.000Z",
+      "modified": "2020-10-16T00:00:00.000Z",
+      "name": "0d93df9863f04a11e7acea7d0c50e3d1b37ae71d72ebfd9a3db4195297c148fa",
+      "pattern": "[file:hashes.'SHA-256' = '0d93df9863f04a11e7acea7d0c50e3d1b37ae71d72ebfd9a3db4195297c148fa']",
+      "pattern_type": "stix",
+      "valid_from": "2020-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b437cb7-85d3-5dbd-a69a-97e502b693b8",
+      "created": "2020-10-16T00:00:00.000Z",
+      "modified": "2020-10-16T00:00:00.000Z",
+      "name": "44.227.65.245",
+      "pattern": "[ipv4-addr:value = '44.227.65.245']",
+      "pattern_type": "stix",
+      "valid_from": "2020-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93df86dd-454d-547e-afc2-424fcad36f72",
+      "created": "2020-10-16T00:00:00.000Z",
+      "modified": "2020-10-16T00:00:00.000Z",
+      "name": "44.227.76.166",
+      "pattern": "[ipv4-addr:value = '44.227.76.166']",
+      "pattern_type": "stix",
+      "valid_from": "2020-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0344c1d-178e-56bb-b417-38a99142020b",
+      "created": "2020-10-16T00:00:00.000Z",
+      "modified": "2020-10-16T00:00:00.000Z",
+      "name": "7fa4d0985ab3815937955768756e954d33a26c2c230399bbf0a547495764f11e",
+      "pattern": "[file:hashes.'SHA-256' = '7fa4d0985ab3815937955768756e954d33a26c2c230399bbf0a547495764f11e']",
+      "pattern_type": "stix",
+      "valid_from": "2020-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55f56af9-b1ee-57f8-a504-250faf1e1736",
+      "created": "2020-10-16T00:00:00.000Z",
+      "modified": "2020-10-16T00:00:00.000Z",
+      "name": "hdactech.info",
+      "pattern": "[domain-name:value = 'hdactech.info']",
+      "pattern_type": "stix",
+      "valid_from": "2020-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c94af0fc-6d74-5d08-8c03-2b466dc31e73",
+      "created": "2020-10-16T00:00:00.000Z",
+      "modified": "2020-10-16T00:00:00.000Z",
+      "name": "help@hdactech.info",
+      "pattern": "[email-addr:value = 'help@hdactech.info']",
+      "pattern_type": "stix",
+      "valid_from": "2020-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a14c4c45-403a-57ad-8139-9b3ac24e13f4",
+      "created": "2020-10-16T00:00:00.000Z",
+      "modified": "2020-10-16T00:00:00.000Z",
+      "name": "kasse-v1.hdac-wallet.com",
+      "pattern": "[domain-name:value = 'kasse-v1.hdac-wallet.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f1913c3f-3611-54fa-a286-016f5415efa2",
+      "created": "2020-10-16T00:00:00.000Z",
+      "modified": "2020-10-16T00:00:00.000Z",
+      "name": "kasse.hdac-tech.com",
+      "pattern": "[domain-name:value = 'kasse.hdac-tech.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9440a841-d2c9-5d9e-a694-ed31822a9062",
+      "created": "2020-10-16T00:00:00.000Z",
+      "modified": "2020-10-16T00:00:00.000Z",
+      "name": "update.hdac-tech.com",
+      "pattern": "[domain-name:value = 'update.hdac-tech.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26f0b82e-3089-59df-baf8-7c2371b4f7d5",
+      "created": "2020-10-16T00:00:00.000Z",
+      "modified": "2020-10-16T00:00:00.000Z",
+      "name": "wallet.hdac-tech.com",
+      "pattern": "[domain-name:value = 'wallet.hdac-tech.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-10-16T00:00:00.000Z",
+      "modified": "2020-10-16T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

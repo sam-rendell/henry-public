@@ -1,0 +1,243 @@
+{
+  "type": "bundle",
+  "id": "bundle--3eab8d1c-ee2a-5299-b109-ee45b2a74030",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--164dd6b5-8ff6-5378-b725-0f2cfa6c6fd2",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "Xeno-RAT communication-model analysis and automated decryption script implementation",
+      "published": "2024-05-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--891c9588-b3d2-5f3b-b491-a14bb255c19a",
+        "indicator--fa099bc1-77cb-5b67-b3c3-7c733b8667d4",
+        "indicator--324b9ada-a016-5b64-b596-6444bd9904b6",
+        "indicator--bbe14b90-95b9-56ae-85da-93b05d421a92",
+        "indicator--df259c73-f4e1-53e8-aa0d-e3fca9540d7c",
+        "indicator--399c6ea8-3dbe-5eca-9d65-499ae5e651b3",
+        "indicator--d0264909-e3fd-57a1-9e7e-5126d4bac6a4",
+        "indicator--ddb0f75d-1e4d-591d-a5e1-d5d5da0c362d",
+        "indicator--c0df891e-bbbe-5747-952b-837bab3d7dac",
+        "indicator--627a8105-2a61-5f09-bfbc-261243806be5",
+        "indicator--34ac331d-fd20-5807-970f-f96908c5be0b",
+        "indicator--d0d1709d-f05f-50e5-b618-9adc61e7bea8",
+        "indicator--f6b1d799-a8c7-51d4-b857-4fbba5676349",
+        "indicator--8a9f098b-9664-5635-9ca8-e6682e8929df",
+        "indicator--4a6570d8-895a-5494-a78f-3fd1f4ae9bf2",
+        "indicator--89fa2494-83f0-5c5f-a531-cddd7d7bf20d",
+        "indicator--24103e99-5378-5828-9536-864c3c3b3ae0",
+        "indicator--a5f3878e-ce2d-5f3b-82ce-0bdbad193022",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--891c9588-b3d2-5f3b-b491-a14bb255c19a",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "039d1f0dc21cd752cac608434b205e3c",
+      "pattern": "[file:hashes.MD5 = '039d1f0dc21cd752cac608434b205e3c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa099bc1-77cb-5b67-b3c3-7c733b8667d4",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "pattern": "[file:hashes.'SHA-256' = '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--324b9ada-a016-5b64-b596-6444bd9904b6",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "0746f23b790fd439980d155a75e6275b",
+      "pattern": "[file:hashes.MD5 = '0746f23b790fd439980d155a75e6275b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbe14b90-95b9-56ae-85da-93b05d421a92",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "0e5695b84313f7ed7b86dbba80b0342a",
+      "pattern": "[file:hashes.MD5 = '0e5695b84313f7ed7b86dbba80b0342a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df259c73-f4e1-53e8-aa0d-e3fca9540d7c",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "1e8ff2a86962488515380c6a27a775c3",
+      "pattern": "[file:hashes.MD5 = '1e8ff2a86962488515380c6a27a775c3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--399c6ea8-3dbe-5eca-9d65-499ae5e651b3",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "4cf2a22b5fefa18e2ab36a1d73f79833",
+      "pattern": "[file:hashes.MD5 = '4cf2a22b5fefa18e2ab36a1d73f79833']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0264909-e3fd-57a1-9e7e-5126d4bac6a4",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "4dac21b4f2984931b9710ca50329023a",
+      "pattern": "[file:hashes.MD5 = '4dac21b4f2984931b9710ca50329023a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddb0f75d-1e4d-591d-a5e1-d5d5da0c362d",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "5353c15bee04dcac54f80dd7d5660b21",
+      "pattern": "[file:hashes.MD5 = '5353c15bee04dcac54f80dd7d5660b21']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c0df891e-bbbe-5747-952b-837bab3d7dac",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "5e3e4438045c426410122210759cc0c8",
+      "pattern": "[file:hashes.MD5 = '5e3e4438045c426410122210759cc0c8']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--627a8105-2a61-5f09-bfbc-261243806be5",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "70bfb60e65f7fbf9fbcee5c8aaa3fce7",
+      "pattern": "[file:hashes.MD5 = '70bfb60e65f7fbf9fbcee5c8aaa3fce7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--34ac331d-fd20-5807-970f-f96908c5be0b",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "86bf07899c4e9764b0752713fe6f12c9",
+      "pattern": "[file:hashes.MD5 = '86bf07899c4e9764b0752713fe6f12c9']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0d1709d-f05f-50e5-b618-9adc61e7bea8",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "afb916213f3419be21a061b782793c6e",
+      "pattern": "[file:hashes.MD5 = 'afb916213f3419be21a061b782793c6e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6b1d799-a8c7-51d4-b857-4fbba5676349",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "b1aca76ee8c1d3fec6edd3a31f9728d8",
+      "pattern": "[file:hashes.MD5 = 'b1aca76ee8c1d3fec6edd3a31f9728d8']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a9f098b-9664-5635-9ca8-e6682e8929df",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "b7c76350514a33374f4597d219d9fec1",
+      "pattern": "[file:hashes.MD5 = 'b7c76350514a33374f4597d219d9fec1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a6570d8-895a-5494-a78f-3fd1f4ae9bf2",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "c554ddb5db3ac1539d9ab7de049b8486",
+      "pattern": "[file:hashes.MD5 = 'c554ddb5db3ac1539d9ab7de049b8486']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89fa2494-83f0-5c5f-a531-cddd7d7bf20d",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "d1d9aef0ed8093ff1ed157bb4af3652c",
+      "pattern": "[file:hashes.MD5 = 'd1d9aef0ed8093ff1ed157bb4af3652c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24103e99-5378-5828-9536-864c3c3b3ae0",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "d66568e2fd174b6cc4f5aa10d9ab9ec6",
+      "pattern": "[file:hashes.MD5 = 'd66568e2fd174b6cc4f5aa10d9ab9ec6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5f3878e-ce2d-5f3b-82ce-0bdbad193022",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "e402280a434814fd9eecb5077b8aac62",
+      "pattern": "[file:hashes.MD5 = 'e402280a434814fd9eecb5077b8aac62']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

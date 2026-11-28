@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--ccd0ce19-b612-552a-85d1-d51a482161ea",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d79fc7ba-4dd2-50c2-8cab-7d3d0f8818c4",
+      "created": "2021-01-17T00:00:00.000Z",
+      "modified": "2021-01-17T00:00:00.000Z",
+      "name": "Threat information regarding the targeted attack group that carried out the attack campaign \"Operation Bitter Biscuit\"",
+      "published": "2021-01-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0cce43f6-2333-58f7-83e7-d64d5c7c8578",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0cce43f6-2333-58f7-83e7-d64d5c7c8578",
+      "created": "2021-01-17T00:00:00.000Z",
+      "modified": "2021-01-17T00:00:00.000Z",
+      "name": "3gstudent.github.io",
+      "pattern": "[domain-name:value = '3gstudent.github.io']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2021-01-17T00:00:00.000Z",
+      "modified": "2021-01-17T00:00:00.000Z",
+      "name": "Andariel"
+    }
+  ]
+}

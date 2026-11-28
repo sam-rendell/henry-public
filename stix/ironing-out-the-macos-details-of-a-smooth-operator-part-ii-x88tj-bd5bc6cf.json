@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--fb73b249-ebea-5338-a780-d709bd5e68f8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3b3ddcbc-1641-55a0-9b80-808bcdf298a7",
+      "created": "2023-04-01T00:00:00.000Z",
+      "modified": "2023-04-01T00:00:00.000Z",
+      "name": "Ironing out (the macOS) details of a Smooth Operator (Part II)",
+      "published": "2023-04-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4e9f45f9-3c10-5051-874a-6fca6a4901ab",
+        "indicator--e428fa0b-e0ae-591e-a6e4-d45dad96da26",
+        "indicator--da3b7e93-5d0d-531f-b4c2-8f570d818845",
+        "indicator--90c097b9-e9b9-593e-82d8-54de900beefc",
+        "indicator--4b739493-365e-536b-bc6a-6da34c7b9f79",
+        "indicator--bf8f040e-3193-5e13-b34e-5e9dc24d266a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e9f45f9-3c10-5051-874a-6fca6a4901ab",
+      "created": "2023-04-01T00:00:00.000Z",
+      "modified": "2023-04-01T00:00:00.000Z",
+      "name": "55554944839216049d683075bc3f5a8628778bb8",
+      "pattern": "[file:hashes.'SHA-1' = '55554944839216049d683075bc3f5a8628778bb8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e428fa0b-e0ae-591e-a6e4-d45dad96da26",
+      "created": "2023-04-01T00:00:00.000Z",
+      "modified": "2023-04-01T00:00:00.000Z",
+      "name": "55554944ee2cb96a1f5132ce8788c3fe0dfe7392",
+      "pattern": "[file:hashes.'SHA-1' = '55554944ee2cb96a1f5132ce8788c3fe0dfe7392']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da3b7e93-5d0d-531f-b4c2-8f570d818845",
+      "created": "2023-04-01T00:00:00.000Z",
+      "modified": "2023-04-01T00:00:00.000Z",
+      "name": "6c121f2b2efa6592c2c22b29218157ec9e63f385e7a1d7425857d603ddef8c59",
+      "pattern": "[file:hashes.'SHA-256' = '6c121f2b2efa6592c2c22b29218157ec9e63f385e7a1d7425857d603ddef8c59']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90c097b9-e9b9-593e-82d8-54de900beefc",
+      "created": "2023-04-01T00:00:00.000Z",
+      "modified": "2023-04-01T00:00:00.000Z",
+      "name": "9e9a5f8d86356796162cee881c843cde9eaedfb3",
+      "pattern": "[file:hashes.'SHA-1' = '9e9a5f8d86356796162cee881c843cde9eaedfb3']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b739493-365e-536b-bc6a-6da34c7b9f79",
+      "created": "2023-04-01T00:00:00.000Z",
+      "modified": "2023-04-01T00:00:00.000Z",
+      "name": "https://sbmsa.wiki/blog/_insert",
+      "pattern": "[url:value = 'https://sbmsa.wiki/blog/_insert']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf8f040e-3193-5e13-b34e-5e9dc24d266a",
+      "created": "2023-04-01T00:00:00.000Z",
+      "modified": "2023-04-01T00:00:00.000Z",
+      "name": "sbmsa.wiki",
+      "pattern": "[domain-name:value = 'sbmsa.wiki']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-04-01T00:00:00.000Z",
+      "modified": "2023-04-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2023-04-01T00:00:00.000Z",
+      "modified": "2023-04-01T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

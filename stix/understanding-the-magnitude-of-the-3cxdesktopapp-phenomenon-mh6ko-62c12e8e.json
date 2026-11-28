@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--72385517-9922-59e1-8c4d-ac4f7aa38caa",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--df2e63e4-bab6-5abc-bc27-b78486100246",
+      "created": "2023-03-31T00:00:00.000Z",
+      "modified": "2023-03-31T00:00:00.000Z",
+      "name": "Understanding the magnitude of the 3CXDesktopApp phenomenon",
+      "published": "2023-03-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--829128df-f1f5-55f6-8933-be0017caa435",
+        "indicator--d3770f56-2dd0-57b6-a9ec-2bdb0aee9606",
+        "indicator--108b76fc-d956-5ad8-8043-143c3a174336",
+        "indicator--8a252b49-9831-5701-a2bf-dad9c90cb95f",
+        "indicator--fbdcb665-9c1f-5a05-aaa9-4e0563eddd17",
+        "indicator--971e37cf-78fd-5524-9491-69682757dcfa",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--829128df-f1f5-55f6-8933-be0017caa435",
+      "created": "2023-03-31T00:00:00.000Z",
+      "modified": "2023-03-31T00:00:00.000Z",
+      "name": "27b134af30f4a86f177db2f2555fe01d",
+      "pattern": "[file:hashes.MD5 = '27b134af30f4a86f177db2f2555fe01d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3770f56-2dd0-57b6-a9ec-2bdb0aee9606",
+      "created": "2023-03-31T00:00:00.000Z",
+      "modified": "2023-03-31T00:00:00.000Z",
+      "name": "74bc2d0b6680faa1a5a76b27e5479cbc",
+      "pattern": "[file:hashes.MD5 = '74bc2d0b6680faa1a5a76b27e5479cbc']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--108b76fc-d956-5ad8-8043-143c3a174336",
+      "created": "2023-03-31T00:00:00.000Z",
+      "modified": "2023-03-31T00:00:00.000Z",
+      "name": "7986bbaee8940da11ce089383521ab420c443ab7b15ed42aed91fd31ce833896",
+      "pattern": "[file:hashes.'SHA-256' = '7986bbaee8940da11ce089383521ab420c443ab7b15ed42aed91fd31ce833896']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a252b49-9831-5701-a2bf-dad9c90cb95f",
+      "created": "2023-03-31T00:00:00.000Z",
+      "modified": "2023-03-31T00:00:00.000Z",
+      "name": "akamaitechcloudservices.com",
+      "pattern": "[domain-name:value = 'akamaitechcloudservices.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbdcb665-9c1f-5a05-aaa9-4e0563eddd17",
+      "created": "2023-03-31T00:00:00.000Z",
+      "modified": "2023-03-31T00:00:00.000Z",
+      "name": "c485674ee63ec8d4e8fde9800788175a8b02d3f9416d0e763360fff7f8eb4e02",
+      "pattern": "[file:hashes.'SHA-256' = 'c485674ee63ec8d4e8fde9800788175a8b02d3f9416d0e763360fff7f8eb4e02']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--971e37cf-78fd-5524-9491-69682757dcfa",
+      "created": "2023-03-31T00:00:00.000Z",
+      "modified": "2023-03-31T00:00:00.000Z",
+      "name": "msstorageazure.com",
+      "pattern": "[domain-name:value = 'msstorageazure.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2023-03-31T00:00:00.000Z",
+      "modified": "2023-03-31T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-03-31T00:00:00.000Z",
+      "modified": "2023-03-31T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

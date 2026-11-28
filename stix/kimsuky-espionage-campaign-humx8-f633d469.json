@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--ce707fcc-3b1a-5a8f-ac04-6dade7864d02",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a07e6207-ab83-5025-9fbc-a8d4dcdda08e",
+      "created": "2021-08-23T00:00:00.000Z",
+      "modified": "2021-08-23T00:00:00.000Z",
+      "name": "Kimsuky Espionage Campaign",
+      "published": "2021-08-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2f94e21b-bf93-592e-b01e-16da08338e5e",
+        "indicator--235f36b1-0f52-5bb2-a767-d05184422584",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f94e21b-bf93-592e-b01e-16da08338e5e",
+      "created": "2021-08-23T00:00:00.000Z",
+      "modified": "2021-08-23T00:00:00.000Z",
+      "name": "fa4d05e42778581d931f07bb213389f8e885f3c779b9b465ce177dd8750065e2",
+      "pattern": "[file:hashes.'SHA-256' = 'fa4d05e42778581d931f07bb213389f8e885f3c779b9b465ce177dd8750065e2']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--235f36b1-0f52-5bb2-a767-d05184422584",
+      "created": "2021-08-23T00:00:00.000Z",
+      "modified": "2021-08-23T00:00:00.000Z",
+      "name": "texts.letterpaper.press",
+      "pattern": "[domain-name:value = 'texts.letterpaper.press']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-08-23T00:00:00.000Z",
+      "modified": "2021-08-23T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

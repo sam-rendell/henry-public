@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CJ OliveNetworks code-signing certificate abused by Kimsuky, April-May 2025 &middot; Henry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../henry.css">
+<link rel="alternate" type="application/rss+xml" title="Reports" href="../reports.xml">
+<link rel="alternate" type="application/rss+xml" title="Incidents" href="../incidents.xml">
+</head><body><div class="shell">
+<header class="top">
+  <a class="id" href="../index.html"><img src="../seal.png" alt=""><span class="wordmark">Henry</span>
+  <span class="caps muted">DPRK Threat Corpus</span></a>
+  <nav class="main caps"><a href="../reports/index.html">Reports</a><a href="../incidents/index.html">Incidents</a><a href="../indicators/index.html">Indicators</a><a href="../search.html">Search</a></nav>
+</header>
+<nav class="crumbs mono-sm"><a href="../index.html">&larr; Archive</a></nav>
+<h1>CJ OliveNetworks code-signing certificate abused by Kimsuky, April-May 2025</h1>
+<div class="kv mono-sm"><div><span class="k">First reported</span><span>2025-05-07</span></div><div><span class="k">Reported loss</span><span>—</span></div></div>
+<p class="confirmed mono-sm">Last confirmed 2025-05-30, from <a href="../reports/cj-olivenetworks--ec-9d-b8-ec-a6-9d-ec-84-9c--ec-95-85-ec-9a-a9--ec-95-85-ec-84--e1509852fe-8185a43a.html">CJ Olivenetworks 인증서 악용 악성코드 분석 : 유출된 인증서를 악용한 Kimsuky 그룹의 피싱 캠페인</a></p>
+<section><span class="caps">Summary</span><p>supply-chain; stolen-certificate. A stolen CJ OliveNetworks certificate signed a Go dropper and httpSpy backdoor aimed at the Korea Institute of Machinery and Materials; revoked 7 May 2025.</p></section>
+<section><span class="caps">Attributed to</span><div class="chips"><a class="chip actor" href="../actors/Kimsuky-a1d6a332.html">Kimsuky</a></div></section>
+<section><span class="caps">Reports describing it (4)</span><ul class="cited"><li><a href="../reports/cj-ec-98-ac-eb-a6-ac-eb-b8-8c-eb-84-a4-ed-8a-b8-ec-9b-8d-ec-8a-a4--ec-9d-b8-ec-a-aee5f9c325-a61c9299.html">Cyber threat report on News, Kimsuky, CJOliveNetworks</a></li><li><a href="../reports/cj-olivenetworks--ec-9d-b8-ec-a6-9d-ec-84-9c--ec-95-85-ec-9a-a9--ec-95-85-ec-84--e1509852fe-8185a43a.html">Cyber threat report on Kimsuky, CJOliveNetworks</a></li><li><a href="../reports/eb-b6-81-ed-95-9c--ea-b9-80-ec-88-98-ed-82-a4kimsuky-cj-ec-98-ac-eb-a6-ac-eb-b8--7112da8dce-a0072126.html">North Korean Kimsuky Malware Abusing a CJ OliveNetworks Certificate to Attack KIMM - 20250428 Plan and Completion Report for KIMM Lee X-hwa.scr (2025.5.7)</a></li><li><a href="../reports/kimsuky-ec-9d-98--ea-b3-a0-eb-8f-84-ed-99-94-eb-90-9c--ea-b3-b5-ea-b2-a9--ea-b8--491d0db781-ae25647c.html">Analysis of Kimsuky&#x27;s Advanced Attack Techniques: JSONPing, Webex Impersonation, and a New HttpSpy Variant</a></li></ul></section>
+<section class="evidence"><span class="caps">Evidence &middot; Attributed to (4)</span><div class="claim"><div><strong>Kimsuky</strong> <span class="mono-sm">report tier · known 2025-05-07</span></div><blockquote>북한 위협 행위자 Kimsuky가 ‘한국기계연구원’공격에 사용한 것으로 추정되는, 기유출된 CJ Olivenetworks 인증서 악용 악성코드 분석</blockquote><div class="mono-sm">from <a href="../reports/cj-olivenetworks--ec-9d-b8-ec-a6-9d-ec-84-9c--ec-95-85-ec-9a-a9--ec-95-85-ec-84--e1509852fe-8185a43a.html">CJ Olivenetworks 인증서 악용 악성코드 분석 : 유출된 인증서를 악용한 Kimsuky 그룹의 피싱 캠페인</a></div></div><div class="claim"><div><strong>Kimsuky</strong> <span class="mono-sm">machine tier · p 0.85 · known 2025-05-07</span></div><div class="mono-sm">from Curated incident record: CJ OliveNetworks code-signing certificate abused by Kimsuky, April-May 2025</div></div><div class="claim"><div><strong>Kimsuky</strong> <span class="mono-sm">machine tier · p 0.68 · known 2025-05-30</span></div><div class="mono-sm">from <a href="../reports/cj-olivenetworks--ec-9d-b8-ec-a6-9d-ec-84-9c--ec-95-85-ec-9a-a9--ec-95-85-ec-84--e1509852fe-8185a43a.html">CJ Olivenetworks 인증서 악용 악성코드 분석 : 유출된 인증서를 악용한 Kimsuky 그룹의 피싱 캠페인</a></div></div><div class="claim"><div><strong>Kimsuky</strong> <span class="mono-sm">report tier · known 2025-05-01</span></div><div class="mono-sm">from [aggregator] incident: CJOliveNetworks</div></div></section>
+<section class="evidence"><span class="caps">Evidence &middot; Summary (1)</span><div class="claim"><div><strong>supply-chain; stolen-certificate. A stolen CJ OliveNetworks certificate signed a Go dropper and httpSpy backdoor aimed at the Korea Institute of Machinery and Materials; revoked 7 May 2025.</strong> <span class="mono-sm">machine tier · known 2025-05-07</span></div><div class="mono-sm">from Curated incident record: CJ OliveNetworks code-signing certificate abused by Kimsuky, April-May 2025</div></div></section>
+<footer class="mono-sm"><span>HENRY &middot; <a href="../about.html">About</a></span><span>121,396 indicators &middot; 23,274 reports</span></footer>
+</div></body></html>

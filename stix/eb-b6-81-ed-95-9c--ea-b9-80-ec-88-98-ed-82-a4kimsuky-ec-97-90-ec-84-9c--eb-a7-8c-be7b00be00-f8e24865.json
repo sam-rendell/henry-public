@@ -1,0 +1,144 @@
+{
+  "type": "bundle",
+  "id": "bundle--ab7e3c3f-1750-501e-bce7-cfba6bb7b271",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c0341c48-e5d7-567e-82c2-f2169a8d46f9",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "Word malware created by Kimsuky in North Korea - personal information.doc (2023.4.11)",
+      "published": "2023-04-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fa367ae9-f971-5960-aa1d-67de6deb74b9",
+        "indicator--3ee9a2c8-45c2-5699-aa4c-072b802f8488",
+        "indicator--248617ba-5106-5210-b9d6-abd87180ca5e",
+        "indicator--875d3bc9-0596-5d11-90bc-01f6d404c43e",
+        "indicator--04d5d043-fc1b-5077-97dd-7fb8195d0808",
+        "indicator--a41e921b-cde6-5c6e-b7ad-f111f1f9742a",
+        "indicator--1ef45d35-5856-5a08-94b1-8056aee61afb",
+        "indicator--14236749-792f-55df-8315-f03549d1191c",
+        "indicator--e3ab67b5-7141-5cc1-8e29-06d1d67c4f40",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa367ae9-f971-5960-aa1d-67de6deb74b9",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "0d663b9907a34604f120963b64a763c472e7e896857728199d3df912c93208a0",
+      "pattern": "[file:hashes.'SHA-256' = '0d663b9907a34604f120963b64a763c472e7e896857728199d3df912c93208a0']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ee9a2c8-45c2-5699-aa4c-072b802f8488",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "145.14.144.206",
+      "pattern": "[ipv4-addr:value = '145.14.144.206']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--248617ba-5106-5210-b9d6-abd87180ca5e",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "145.14.145.122",
+      "pattern": "[ipv4-addr:value = '145.14.145.122']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--875d3bc9-0596-5d11-90bc-01f6d404c43e",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "145.14.145.245",
+      "pattern": "[ipv4-addr:value = '145.14.145.245']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04d5d043-fc1b-5077-97dd-7fb8195d0808",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "b39ac30367d9aa2d915e7ce5d102694b1a0c6450",
+      "pattern": "[file:hashes.'SHA-1' = 'b39ac30367d9aa2d915e7ce5d102694b1a0c6450']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a41e921b-cde6-5c6e-b7ad-f111f1f9742a",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "http://mvix.xn--oi2b61z32a.xn--3e0b707e/ej/index.php?filename=li",
+      "pattern": "[url:value = 'http://mvix.xn--oi2b61z32a.xn--3e0b707e/ej/index.php?filename=li']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ef45d35-5856-5a08-94b1-8056aee61afb",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "http://mvix.xn--oi2b61z32a.xn--3e0b707e/ej/li.rong",
+      "pattern": "[url:value = 'http://mvix.xn--oi2b61z32a.xn--3e0b707e/ej/li.rong']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14236749-792f-55df-8315-f03549d1191c",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "http://mvix.xn--oi2b61z32a.xn--3e0b707e/ej/li.txt",
+      "pattern": "[url:value = 'http://mvix.xn--oi2b61z32a.xn--3e0b707e/ej/li.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3ab67b5-7141-5cc1-8e29-06d1d67c4f40",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "mvix.xn--oi2b61z32a.xn--3e0b707e",
+      "pattern": "[domain-name:value = 'mvix.xn--oi2b61z32a.xn--3e0b707e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

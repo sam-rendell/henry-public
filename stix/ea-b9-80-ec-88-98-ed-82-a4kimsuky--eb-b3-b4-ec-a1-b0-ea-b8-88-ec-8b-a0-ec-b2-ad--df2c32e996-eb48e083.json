@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--4973873a-0354-515d-a331-9d4eb67a0e69",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1325cf6b-fe03-5877-bc41-ba7f4e787b76",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "Kimsuky malware disguised as a subsidy application inquiry",
+      "published": "2024-09-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ddec5c98-1a61-5fae-bea0-dd511c9d321a",
+        "indicator--e371fb67-7e04-5dbf-9cc0-a121230e06e1",
+        "indicator--d20eb6f0-a78d-5d39-93e5-eee0af044927",
+        "indicator--fb7be872-6332-5a53-b81c-f80c769ec804",
+        "indicator--d6f937e1-a139-594d-9d77-9723d61ac6bf",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddec5c98-1a61-5fae-bea0-dd511c9d321a",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "1f29ccc30a6d053fcbc5210d921ac721",
+      "pattern": "[file:hashes.MD5 = '1f29ccc30a6d053fcbc5210d921ac721']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e371fb67-7e04-5dbf-9cc0-a121230e06e1",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "24a0124e2e38407f2062dc2bfb0bd474413a10d80ef8e1913ecfa699d962229f",
+      "pattern": "[file:hashes.'SHA-256' = '24a0124e2e38407f2062dc2bfb0bd474413a10d80ef8e1913ecfa699d962229f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d20eb6f0-a78d-5d39-93e5-eee0af044927",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "35b7c9abc46750e9c1f672086427326d4d18669b",
+      "pattern": "[file:hashes.'SHA-1' = '35b7c9abc46750e9c1f672086427326d4d18669b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb7be872-6332-5a53-b81c-f80c769ec804",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "64.49.14.181",
+      "pattern": "[ipv4-addr:value = '64.49.14.181']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6f937e1-a139-594d-9d77-9723d61ac6bf",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "ck.org",
+      "pattern": "[domain-name:value = 'ck.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

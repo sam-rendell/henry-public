@@ -1,0 +1,216 @@
+{
+  "type": "bundle",
+  "id": "bundle--2a8e1771-f5f7-572d-b4f8-e845e75fd94e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d52560cb-03b9-51dc-8e16-7e633bcbeb48",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "RemotePE: The Lazarus RAT that lives in memory",
+      "published": "2026-05-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--06d6b4a5-ca3f-57c7-887e-db6622929306",
+        "indicator--2f909da0-7ca3-5e21-a1b3-fb512f34ed56",
+        "indicator--130b6d5e-62a6-5dfa-9c1d-9552c21dd58b",
+        "indicator--88bc1dc3-5d18-59bf-8603-14950bc34502",
+        "indicator--2bdb0ad5-2dc1-5ba1-ba33-a1d4ba2d6b43",
+        "indicator--f55722da-fc3e-5a4e-8ffd-d91d096fcf39",
+        "indicator--210db778-2b70-5356-a8f7-9882d0596354",
+        "indicator--69ac64e8-1761-5a51-bd04-eeda6171e404",
+        "indicator--96d33db4-285e-5499-b9e6-b26c9212dd6d",
+        "indicator--55ee17a1-710d-5d08-b869-b65a7b8f752b",
+        "indicator--8f40aaab-f83c-5c01-b8b3-0cf15da568e4",
+        "indicator--37e3cfbe-77e6-5d15-b97d-5491d8f93b26",
+        "indicator--86cb67e4-42ba-566b-a8f3-32afacdda26e",
+        "indicator--02b3ab2c-639a-512a-b214-c41eb7e6a84f",
+        "indicator--505ebbef-b6fa-5e56-b5b4-7988836ab474",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06d6b4a5-ca3f-57c7-887e-db6622929306",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "159471e1abc9adf6733af9d24781fbf27a776b81d182901c2e04e28f3fe2e6f3",
+      "pattern": "[file:hashes.'SHA-256' = '159471e1abc9adf6733af9d24781fbf27a776b81d182901c2e04e28f3fe2e6f3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f909da0-7ca3-5e21-a1b3-fb512f34ed56",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "37f5afb9ed3761e73feb95daceb7a1fdbb13c8b5fc1a2ba22e0ef7994c7920ef",
+      "pattern": "[file:hashes.'SHA-256' = '37f5afb9ed3761e73feb95daceb7a1fdbb13c8b5fc1a2ba22e0ef7994c7920ef']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--130b6d5e-62a6-5dfa-9c1d-9552c21dd58b",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "4f6ae0110cf652264293df571d66955f7109e3424a070423b5e50edc3eb43874",
+      "pattern": "[file:hashes.'SHA-256' = '4f6ae0110cf652264293df571d66955f7109e3424a070423b5e50edc3eb43874']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88bc1dc3-5d18-59bf-8603-14950bc34502",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "62e040a32aac2d2faa8d2bffa2cf7ab662228cebf9bb78eaa0a633c0b729d119",
+      "pattern": "[file:hashes.'SHA-256' = '62e040a32aac2d2faa8d2bffa2cf7ab662228cebf9bb78eaa0a633c0b729d119']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2bdb0ad5-2dc1-5ba1-ba33-a1d4ba2d6b43",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "6b33d20196267b0d64bca815ca863558d26b17cee77caf62a6cce8eae555ac8d",
+      "pattern": "[file:hashes.'SHA-256' = '6b33d20196267b0d64bca815ca863558d26b17cee77caf62a6cce8eae555ac8d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f55722da-fc3e-5a4e-8ffd-d91d096fcf39",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "710f15302859c7af1c1e25219d704841b3fdbc48f16a5a574d5ab6cf4f4842e8",
+      "pattern": "[file:hashes.'SHA-256' = '710f15302859c7af1c1e25219d704841b3fdbc48f16a5a574d5ab6cf4f4842e8']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--210db778-2b70-5356-a8f7-9882d0596354",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "7a05188ab0129b0b4f38e2e7599c5c52149ce0131140db33feb251d926428d68",
+      "pattern": "[file:hashes.'SHA-256' = '7a05188ab0129b0b4f38e2e7599c5c52149ce0131140db33feb251d926428d68']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69ac64e8-1761-5a51-bd04-eeda6171e404",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "aa4a2d1215f864481994234f13ab485b95150161b4566c180419d93dda7ac039",
+      "pattern": "[file:hashes.'SHA-256' = 'aa4a2d1215f864481994234f13ab485b95150161b4566c180419d93dda7ac039']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96d33db4-285e-5499-b9e6-b26c9212dd6d",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "aes-secure.net",
+      "pattern": "[domain-name:value = 'aes-secure.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55ee17a1-710d-5d08-b869-b65a7b8f752b",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "akamaicloud.com",
+      "pattern": "[domain-name:value = 'akamaicloud.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f40aaab-f83c-5c01-b8b3-0cf15da568e4",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "azureglobalaccelerator.com",
+      "pattern": "[domain-name:value = 'azureglobalaccelerator.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37e3cfbe-77e6-5d15-b97d-5491d8f93b26",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "devicelinkintel.com",
+      "pattern": "[domain-name:value = 'devicelinkintel.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86cb67e4-42ba-566b-a8f3-32afacdda26e",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "intelcloudinsights.com",
+      "pattern": "[domain-name:value = 'intelcloudinsights.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02b3ab2c-639a-512a-b214-c41eb7e6a84f",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "livedrivefiles.com",
+      "pattern": "[domain-name:value = 'livedrivefiles.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--505ebbef-b6fa-5e56-b5b4-7988836ab474",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "msdeliverycontent.com",
+      "pattern": "[domain-name:value = 'msdeliverycontent.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

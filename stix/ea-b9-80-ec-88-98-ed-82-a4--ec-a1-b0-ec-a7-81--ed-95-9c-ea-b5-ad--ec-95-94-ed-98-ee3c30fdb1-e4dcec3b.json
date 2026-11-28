@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--b4cc1e2d-f65d-535e-bd63-8c871ae0f0cf",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--59483fdc-7815-57ed-8599-f38c77b74330",
+      "created": "2019-05-28T00:00:00.000Z",
+      "modified": "2019-05-28T00:00:00.000Z",
+      "name": "Kim Suki's organization encounters an APT attack impersonating a Korean cryptocurrency exchange event",
+      "published": "2019-05-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6e9c9cfa-1075-55a7-ad36-14f7b971f089",
+        "indicator--b70d7586-18dc-503e-9c03-7103dcb3db62",
+        "indicator--a103f9ae-6ee1-5a6b-9d6b-323ed0230c2c",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e9c9cfa-1075-55a7-ad36-14f7b971f089",
+      "created": "2019-05-28T00:00:00.000Z",
+      "modified": "2019-05-28T00:00:00.000Z",
+      "name": "hellojames.sportsontheweb.net",
+      "pattern": "[domain-name:value = 'hellojames.sportsontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b70d7586-18dc-503e-9c03-7103dcb3db62",
+      "created": "2019-05-28T00:00:00.000Z",
+      "modified": "2019-05-28T00:00:00.000Z",
+      "name": "http://hellojames.sportsontheweb.net/post/download.php",
+      "pattern": "[url:value = 'http://hellojames.sportsontheweb.net/post/download.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a103f9ae-6ee1-5a6b-9d6b-323ed0230c2c",
+      "created": "2019-05-28T00:00:00.000Z",
+      "modified": "2019-05-28T00:00:00.000Z",
+      "name": "http://hellojames.sportsontheweb.net/post/post.php",
+      "pattern": "[url:value = 'http://hellojames.sportsontheweb.net/post/post.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-05-28T00:00:00.000Z",
+      "modified": "2019-05-28T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

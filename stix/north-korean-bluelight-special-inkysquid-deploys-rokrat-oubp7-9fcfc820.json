@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--59fe7e49-d650-5e99-84a3-ab28f36048f4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3f07ee20-4242-59b1-bdbc-c93aa22018f9",
+      "created": "2021-08-24T00:00:00.000Z",
+      "modified": "2021-08-24T00:00:00.000Z",
+      "name": "North Korean BLUELIGHT Special: InkySquid Deploys RokRAT",
+      "published": "2021-08-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a4880257-32e1-5ce2-9cf2-eb11aa0b31b1",
+        "indicator--6b6149f9-90c3-5cb1-9ca3-e0a39afab4b3",
+        "indicator--ce4a0c0c-7e0c-508c-a24f-a8a64d4bc05e",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4880257-32e1-5ce2-9cf2-eb11aa0b31b1",
+      "created": "2021-08-24T00:00:00.000Z",
+      "modified": "2021-08-24T00:00:00.000Z",
+      "name": "19ee7d139908a889d08508dd4225f2d27958ac2c8b7ff18a97507f7de8ce79bc",
+      "pattern": "[file:hashes.'SHA-256' = '19ee7d139908a889d08508dd4225f2d27958ac2c8b7ff18a97507f7de8ce79bc']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b6149f9-90c3-5cb1-9ca3-e0a39afab4b3",
+      "created": "2021-08-24T00:00:00.000Z",
+      "modified": "2021-08-24T00:00:00.000Z",
+      "name": "9d2e5f9274b25740131f3b6139e3c3ce",
+      "pattern": "[file:hashes.MD5 = '9d2e5f9274b25740131f3b6139e3c3ce']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce4a0c0c-7e0c-508c-a24f-a8a64d4bc05e",
+      "created": "2021-08-24T00:00:00.000Z",
+      "modified": "2021-08-24T00:00:00.000Z",
+      "name": "ff080176ab9e51ace68dbe3a56629168b41fa1fc",
+      "pattern": "[file:hashes.'SHA-1' = 'ff080176ab9e51ace68dbe3a56629168b41fa1fc']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-08-24T00:00:00.000Z",
+      "modified": "2021-08-24T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2021-08-24T00:00:00.000Z",
+      "modified": "2021-08-24T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

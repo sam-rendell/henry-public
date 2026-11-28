@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--9ab505ba-b6ce-53af-8e05-45f1430fc785",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a9d8c9c0-834f-5cc5-b2ed-20531c8db5d2",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "Tracking The Trackers Lessons From The Apt43 Kimsuky Takedown",
+      "published": "2025-11-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fd854f7c-37e4-5c42-83a3-c49bc3e9f6c5",
+        "indicator--06fae2c7-3b37-5bfa-8582-60079ded596f",
+        "indicator--13e3e2a6-c770-5007-a328-d0c7dcfd1513",
+        "indicator--55a13948-46c3-52f9-9a40-bab501906687",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd854f7c-37e4-5c42-83a3-c49bc3e9f6c5",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "https://tracking-domain.com/pixel.gif?i=base64encodeddata",
+      "pattern": "[url:value = 'https://tracking-domain.com/pixel.gif?i=base64encodeddata']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06fae2c7-3b37-5bfa-8582-60079ded596f",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "https://tracking-domain.com/pixel.gif?i=zw1hawxazxhhbxbszs5jb20=",
+      "pattern": "[url:value = 'https://tracking-domain.com/pixel.gif?i=zw1hawxazxhhbxbszs5jb20=']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13e3e2a6-c770-5007-a328-d0c7dcfd1513",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "https://tracking-domain.com/request.php?i=zw1hawxazxhhbxbszs5jb20=&c=campaign123&dot.png",
+      "pattern": "[url:value = 'https://tracking-domain.com/request.php?i=zw1hawxazxhhbxbszs5jb20=&c=campaign123&dot.png']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55a13948-46c3-52f9-9a40-bab501906687",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "tracking-domain.com",
+      "pattern": "[domain-name:value = 'tracking-domain.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

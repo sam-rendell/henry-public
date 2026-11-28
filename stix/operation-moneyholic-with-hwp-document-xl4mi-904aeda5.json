@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--696a047d-1921-5150-8773-da1424dcaa4c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a72fdd71-c38e-5159-aa3d-54fcd7f144af",
+      "created": "2019-09-19T00:00:00.000Z",
+      "modified": "2019-09-19T00:00:00.000Z",
+      "name": "Operation Moneyholic with HWP Document",
+      "published": "2019-09-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cca10d96-d7bb-50de-a17e-5b660e5d05e5",
+        "indicator--a2b7daa0-63e6-5897-b9d9-094792f97fe2",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cca10d96-d7bb-50de-a17e-5b660e5d05e5",
+      "created": "2019-09-19T00:00:00.000Z",
+      "modified": "2019-09-19T00:00:00.000Z",
+      "name": "down1-naver.com",
+      "pattern": "[domain-name:value = 'down1-naver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2b7daa0-63e6-5897-b9d9-094792f97fe2",
+      "created": "2019-09-19T00:00:00.000Z",
+      "modified": "2019-09-19T00:00:00.000Z",
+      "name": "filedownload2.com",
+      "pattern": "[domain-name:value = 'filedownload2.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-09-19T00:00:00.000Z",
+      "modified": "2019-09-19T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

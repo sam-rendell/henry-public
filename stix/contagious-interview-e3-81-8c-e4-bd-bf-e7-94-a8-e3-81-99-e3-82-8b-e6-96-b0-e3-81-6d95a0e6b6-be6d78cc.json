@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--29d88a4b-db11-5e8c-bc66-8c2bb24b7591",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--60f15e16-5668-53de-8a24-459b1844039a",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "About the New OtterCookie Malware Used by Contagious Interview",
+      "published": "2024-12-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--247f1f9d-5c10-5c65-b329-f8f7737e9db4",
+        "indicator--4ae57953-c21a-5441-909d-6a7281976a12",
+        "indicator--ebb1571d-b1a7-50e0-bafc-17acae5e71cb",
+        "indicator--b52c1e63-0d47-5200-8197-233d490ed6f3",
+        "indicator--9d054acc-f870-5d87-b64e-77acf8cc0624",
+        "indicator--53f1614a-8587-58d9-a532-544d58df2c79",
+        "indicator--46643d6a-4dcb-52ec-a9bf-8fe33cf1d687",
+        "indicator--73765114-544d-59bb-bf54-094087c5a0c5",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--247f1f9d-5c10-5c65-b329-f8f7737e9db4",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "32257fb11cc33e794fdfd0f952158a84b4475d46f531d4bee06746d15caf8236",
+      "pattern": "[file:hashes.'SHA-256' = '32257fb11cc33e794fdfd0f952158a84b4475d46f531d4bee06746d15caf8236']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ae57953-c21a-5441-909d-6a7281976a12",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "45.159.248.55",
+      "pattern": "[ipv4-addr:value = '45.159.248.55']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ebb1571d-b1a7-50e0-bafc-17acae5e71cb",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "4e0034e2bd5a30db795b73991ab659bda6781af2a52297ad61cae8e14bf05f79",
+      "pattern": "[file:hashes.'SHA-256' = '4e0034e2bd5a30db795b73991ab659bda6781af2a52297ad61cae8e14bf05f79']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b52c1e63-0d47-5200-8197-233d490ed6f3",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "7846a0a0aa90871f0503c430cc03488194ea7840196b3f7c9404e0a536dbb15e",
+      "pattern": "[file:hashes.'SHA-256' = '7846a0a0aa90871f0503c430cc03488194ea7840196b3f7c9404e0a536dbb15e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d054acc-f870-5d87-b64e-77acf8cc0624",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "d19ac8533ab14d97f4150973ffa810e987dea853bb85edffb7c2fcef13ad2106",
+      "pattern": "[file:hashes.'SHA-256' = 'd19ac8533ab14d97f4150973ffa810e987dea853bb85edffb7c2fcef13ad2106']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53f1614a-8587-58d9-a532-544d58df2c79",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "payloadrpc.com",
+      "pattern": "[domain-name:value = 'payloadrpc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--46643d6a-4dcb-52ec-a9bf-8fe33cf1d687",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "w3capi.marketing",
+      "pattern": "[domain-name:value = 'w3capi.marketing']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73765114-544d-59bb-bf54-094087c5a0c5",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "zkservice.cloud",
+      "pattern": "[domain-name:value = 'zkservice.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

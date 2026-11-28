@@ -1,0 +1,207 @@
+{
+  "type": "bundle",
+  "id": "bundle--a8f2a584-d229-588b-85b6-88ddf9f1f692",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--95204a00-6bad-5a47-94a5-3859dbd6d5e4",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "Kimsuky threat group controls infected systems using RDP",
+      "published": "2023-10-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--03848178-f15b-5cae-ac12-2e0b0b73affb",
+        "indicator--9764aa66-36ad-5075-a826-19840c5d2f85",
+        "indicator--9924ff35-e5e6-5192-95ec-0426681cbbe6",
+        "indicator--787a21b3-8544-50d6-85e9-6e2c166263fd",
+        "indicator--006a687d-c14c-5a2e-bcd7-89ee2d40ff96",
+        "indicator--a897b5aa-0304-5f42-92e3-43f7d7a93098",
+        "indicator--6a028510-e6d3-564c-9573-a950455749e7",
+        "indicator--17d9eab2-3f32-56ed-825c-385cb2412e10",
+        "indicator--768afc71-c0c7-5ed1-81c1-649033967623",
+        "indicator--d08e518f-f9b8-5a2c-b073-ef4960d4d797",
+        "indicator--54fcb953-27d2-578a-8708-0a1ece9399eb",
+        "indicator--5068c884-9481-50a5-b928-d64288bd609b",
+        "indicator--5f55da57-467c-55e0-84bc-2aaca073f022",
+        "indicator--307d34f7-fd46-5073-b51b-e7ab3d0f0bc2",
+        "indicator--53b20cdb-6332-5abd-a5af-bfbd037a3d9d",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03848178-f15b-5cae-ac12-2e0b0b73affb",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "02804d632675b2a3711e19ef217a2877",
+      "pattern": "[file:hashes.MD5 = '02804d632675b2a3711e19ef217a2877']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9764aa66-36ad-5075-a826-19840c5d2f85",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "0d6717c3fa713c5f5f5cb0539b94b84f",
+      "pattern": "[file:hashes.MD5 = '0d6717c3fa713c5f5f5cb0539b94b84f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9924ff35-e5e6-5192-95ec-0426681cbbe6",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "0d691673af913dc0942e55548f6e2e4e",
+      "pattern": "[file:hashes.MD5 = '0d691673af913dc0942e55548f6e2e4e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--787a21b3-8544-50d6-85e9-6e2c166263fd",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "116a71365b83cc38211ccfc8059b363e",
+      "pattern": "[file:hashes.MD5 = '116a71365b83cc38211ccfc8059b363e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--006a687d-c14c-5a2e-bcd7-89ee2d40ff96",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "2dbe8e89310b42e295bfdf3aad955ba9",
+      "pattern": "[file:hashes.MD5 = '2dbe8e89310b42e295bfdf3aad955ba9']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a897b5aa-0304-5f42-92e3-43f7d7a93098",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "5.61.59.53",
+      "pattern": "[ipv4-addr:value = '5.61.59.53']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a028510-e6d3-564c-9573-a950455749e7",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "7313dc4d9d6228e442fc6ef9ba5a1b9a",
+      "pattern": "[file:hashes.MD5 = '7313dc4d9d6228e442fc6ef9ba5a1b9a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17d9eab2-3f32-56ed-825c-385cb2412e10",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "751698edee5ec4c46fddaa995f120984dfd551e1f68fc2d0fea7bfe1a8868c83",
+      "pattern": "[file:hashes.'SHA-256' = '751698edee5ec4c46fddaa995f120984dfd551e1f68fc2d0fea7bfe1a8868c83']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--768afc71-c0c7-5ed1-81c1-649033967623",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "ad9a3e893abdac7549a7d66ca32142e8",
+      "pattern": "[file:hashes.MD5 = 'ad9a3e893abdac7549a7d66ca32142e8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d08e518f-f9b8-5a2c-b073-ef4960d4d797",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "be2f73a637258aa872bdf548daf55336",
+      "pattern": "[file:hashes.MD5 = 'be2f73a637258aa872bdf548daf55336']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54fcb953-27d2-578a-8708-0a1ece9399eb",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "c8d589ac5c872b12e502ec1fc2fee0c7",
+      "pattern": "[file:hashes.MD5 = 'c8d589ac5c872b12e502ec1fc2fee0c7']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5068c884-9481-50a5-b928-d64288bd609b",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "https://onessearth.online/up/upload_dotm.php",
+      "pattern": "[url:value = 'https://onessearth.online/up/upload_dotm.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5f55da57-467c-55e0-84bc-2aaca073f022",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "https://powsecme.co/up/upload_dotm.php",
+      "pattern": "[url:value = 'https://powsecme.co/up/upload_dotm.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--307d34f7-fd46-5073-b51b-e7ab3d0f0bc2",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "onessearth.online",
+      "pattern": "[domain-name:value = 'onessearth.online']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53b20cdb-6332-5abd-a5af-bfbd037a3d9d",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "powsecme.co",
+      "pattern": "[domain-name:value = 'powsecme.co']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-10-16T00:00:00.000Z",
+      "modified": "2023-10-16T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

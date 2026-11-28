@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--9bb39f74-eb78-5c5d-bb96-8cb0fd404fe0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--76653227-c36b-5d32-8dcd-a7a1c789fb3d",
+      "created": "2023-05-15T00:00:00.000Z",
+      "modified": "2023-05-15T00:00:00.000Z",
+      "name": "Reaper Uses New TTPs to Drop RokRAT",
+      "published": "2023-05-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b1ff860e-e0ac-56fb-b67b-5bef81ff2e76",
+        "indicator--c7f50f51-4515-5558-91a5-022e20c9aa21",
+        "indicator--d2df5e28-240e-58f4-a3fc-3816b9fc9a0b",
+        "indicator--e47e5c45-cd6e-5a74-be4b-58d09252c8c5",
+        "indicator--7a7a1a14-6ee3-5b9a-85e7-33afe8210aca",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1ff860e-e0ac-56fb-b67b-5bef81ff2e76",
+      "created": "2023-05-15T00:00:00.000Z",
+      "modified": "2023-05-15T00:00:00.000Z",
+      "name": "0e926d8b6fbf6f14a2a19d4d4af843253f9f5f6de337956a12dde279f3321d78",
+      "pattern": "[file:hashes.'SHA-256' = '0e926d8b6fbf6f14a2a19d4d4af843253f9f5f6de337956a12dde279f3321d78']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7f50f51-4515-5558-91a5-022e20c9aa21",
+      "created": "2023-05-15T00:00:00.000Z",
+      "modified": "2023-05-15T00:00:00.000Z",
+      "name": "12ecabf01508c40cfea1ebc3958214751acfb1cd79a5bf2a4b42ebf172d7381b",
+      "pattern": "[file:hashes.'SHA-256' = '12ecabf01508c40cfea1ebc3958214751acfb1cd79a5bf2a4b42ebf172d7381b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d2df5e28-240e-58f4-a3fc-3816b9fc9a0b",
+      "created": "2023-05-15T00:00:00.000Z",
+      "modified": "2023-05-15T00:00:00.000Z",
+      "name": "240e7bd805bd7f2d17217dd4cebc03ac37ee60b7fb1264655cfd087749db647a",
+      "pattern": "[file:hashes.'SHA-256' = '240e7bd805bd7f2d17217dd4cebc03ac37ee60b7fb1264655cfd087749db647a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e47e5c45-cd6e-5a74-be4b-58d09252c8c5",
+      "created": "2023-05-15T00:00:00.000Z",
+      "modified": "2023-05-15T00:00:00.000Z",
+      "name": "6753933cd54e4eba497c48d63c7418a8946b4b6c44170105d489d29f1fe11494",
+      "pattern": "[file:hashes.'SHA-256' = '6753933cd54e4eba497c48d63c7418a8946b4b6c44170105d489d29f1fe11494']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a7a1a14-6ee3-5b9a-85e7-33afe8210aca",
+      "created": "2023-05-15T00:00:00.000Z",
+      "modified": "2023-05-15T00:00:00.000Z",
+      "name": "852607619f1de73d78b4e0de2cc5f37217cfda62bdc339093fb003e202d3d9e3",
+      "pattern": "[file:hashes.'SHA-256' = '852607619f1de73d78b4e0de2cc5f37217cfda62bdc339093fb003e202d3d9e3']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-05-15T00:00:00.000Z",
+      "modified": "2023-05-15T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

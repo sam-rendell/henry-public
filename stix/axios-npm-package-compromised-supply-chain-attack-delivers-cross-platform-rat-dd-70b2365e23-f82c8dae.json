@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--84482a66-6f86-58c2-8bc6-bd36849a5c87",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4f8b5057-723e-5d29-92db-b256b0c8c340",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "Axios npm Package Compromised: Supply Chain Attack Delivers Cross-Platform RAT",
+      "published": "2026-03-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+        "indicator--41f24d15-0526-542c-aa2e-8aae186397c9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "142.11.206.73",
+      "pattern": "[ipv4-addr:value = '142.11.206.73']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "sfrclak.com",
+      "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--3100152f-daee-5ed6-b5c6-9142b62348e3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a3e652fd-431b-5bcf-b932-62dc0bdc394f",
+      "created": "2021-01-03T00:00:00.000Z",
+      "modified": "2021-01-03T00:00:00.000Z",
+      "name": "Thallium organization exploits private stock investment messenger to carry out software supply chain attacks",
+      "published": "2021-01-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d85e2797-999e-51bf-8390-23d8d63b1f9f",
+        "indicator--0ca68e16-b456-54e8-81a4-77dc6cf40f10",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d85e2797-999e-51bf-8390-23d8d63b1f9f",
+      "created": "2021-01-03T00:00:00.000Z",
+      "modified": "2021-01-03T00:00:00.000Z",
+      "name": "frog.smtper.co",
+      "pattern": "[domain-name:value = 'frog.smtper.co']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ca68e16-b456-54e8-81a4-77dc6cf40f10",
+      "created": "2021-01-03T00:00:00.000Z",
+      "modified": "2021-01-03T00:00:00.000Z",
+      "name": "search.greenulz.com",
+      "pattern": "[domain-name:value = 'search.greenulz.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-01-03T00:00:00.000Z",
+      "modified": "2021-01-03T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

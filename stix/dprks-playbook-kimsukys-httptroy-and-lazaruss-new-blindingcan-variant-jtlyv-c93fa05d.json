@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--6a110af5-1d92-51cc-9087-b7df379e43f5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1f3675fa-1e85-5838-8634-c37b45cd0051",
+      "created": "2025-10-30T00:00:00.000Z",
+      "modified": "2025-10-30T00:00:00.000Z",
+      "name": "DPRK’s Playbook: Kimsuky’s HttpTroy and Lazarus’s New BLINDINGCAN Variant",
+      "published": "2025-10-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--7347c76d-b7a8-561b-8c4b-c84ba3fa114d",
+        "indicator--2f6fa89d-4b01-5a6a-9a8f-49a93ccf4e9f",
+        "indicator--cd10daee-1018-531b-ba33-75ee6516eba5",
+        "indicator--680ac70d-e432-555e-af36-85f0ff832177",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7347c76d-b7a8-561b-8c4b-c84ba3fa114d",
+      "created": "2025-10-30T00:00:00.000Z",
+      "modified": "2025-10-30T00:00:00.000Z",
+      "name": "368769df7d319371073f33c29ad0097fbe48e805630cf961b6f00ab2ccddbb4c",
+      "pattern": "[file:hashes.'SHA-256' = '368769df7d319371073f33c29ad0097fbe48e805630cf961b6f00ab2ccddbb4c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f6fa89d-4b01-5a6a-9a8f-49a93ccf4e9f",
+      "created": "2025-10-30T00:00:00.000Z",
+      "modified": "2025-10-30T00:00:00.000Z",
+      "name": "e19ce3bd1cbd980082d3c55a4ac1eb3af4d9e7adf108afb1861372f9c7fe0b76",
+      "pattern": "[file:hashes.'SHA-256' = 'e19ce3bd1cbd980082d3c55a4ac1eb3af4d9e7adf108afb1861372f9c7fe0b76']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd10daee-1018-531b-ba33-75ee6516eba5",
+      "created": "2025-10-30T00:00:00.000Z",
+      "modified": "2025-10-30T00:00:00.000Z",
+      "name": "load.auraria.org",
+      "pattern": "[domain-name:value = 'load.auraria.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--680ac70d-e432-555e-af36-85f0ff832177",
+      "created": "2025-10-30T00:00:00.000Z",
+      "modified": "2025-10-30T00:00:00.000Z",
+      "name": "tronracing.com",
+      "pattern": "[domain-name:value = 'tronracing.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-10-30T00:00:00.000Z",
+      "modified": "2025-10-30T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-10-30T00:00:00.000Z",
+      "modified": "2025-10-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

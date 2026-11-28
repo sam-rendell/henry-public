@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--325e34a2-86d7-5b79-8828-453c27c540d4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--69b6172d-d5cd-58a8-9289-b5928edcbd13",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "CryptoCore – Cryptocurrency Exchanges Under Attack",
+      "published": "2020-06-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ec8a65f6-5685-579e-8c33-1e0fc3df3423",
+        "indicator--f44df0d4-94e9-5305-abb1-11c93f11b5c7",
+        "indicator--1e76c148-2099-5296-9092-9d41f81fb258",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec8a65f6-5685-579e-8c33-1e0fc3df3423",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "blockchaintransparency.institute",
+      "pattern": "[domain-name:value = 'blockchaintransparency.institute']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f44df0d4-94e9-5305-abb1-11c93f11b5c7",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "krypitalvc.com",
+      "pattern": "[domain-name:value = 'krypitalvc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e76c148-2099-5296-9092-9d41f81fb258",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "publicvm.com",
+      "pattern": "[domain-name:value = 'publicvm.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "Bluenoroff"
+    }
+  ]
+}

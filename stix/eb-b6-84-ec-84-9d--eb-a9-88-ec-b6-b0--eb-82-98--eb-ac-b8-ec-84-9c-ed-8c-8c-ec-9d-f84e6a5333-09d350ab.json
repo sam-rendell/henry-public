@@ -1,0 +1,150 @@
+{
+  "type": "bundle",
+  "id": "bundle--559d93bc-1186-5cb6-9d20-805ba7c63cbf",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e24d41e1-eee0-5789-a038-ebce798a9a42",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "eb-b6-84-ec-84-9d--eb-a9-88-ec-b6-b0--eb-82-98--eb-ac-b8-ec-84-9c-ed-8c-8c-ec-9d-f84e6a5333",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--743478a2-a45c-533d-ba2d-d48a338a5c33",
+        "indicator--b606a775-4a5b-5810-a75c-90dcf2b4438b",
+        "indicator--e0f091bf-7dbf-5297-a1aa-1628820fbd0a",
+        "indicator--9b788c16-79c1-5156-b78d-b135dbc27fad",
+        "indicator--d96931a1-f2a2-5268-8c47-e13352ef46e0",
+        "indicator--8e677ab9-9505-5a69-a30b-25b85588c9e2",
+        "indicator--1bf14775-4471-5faa-9a8c-86ad8323aa37",
+        "indicator--178fb922-fd07-5088-990f-0677ef4027f5",
+        "indicator--68968738-f694-5793-b41b-92e6928d94b5",
+        "indicator--2ef8c9ee-d003-597d-8e7b-7a29ba1135e4",
+        "indicator--ef5409ff-9c79-5bd2-bfa4-aee0b034d041"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--743478a2-a45c-533d-ba2d-d48a338a5c33",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "185.176.40.84",
+      "pattern": "[ipv4-addr:value = '185.176.40.84']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b606a775-4a5b-5810-a75c-90dcf2b4438b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "185.176.43.98",
+      "pattern": "[ipv4-addr:value = '185.176.43.98']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0f091bf-7dbf-5297-a1aa-1628820fbd0a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "4fae9a942aafddc8ee21a753302cec3c5273d3f71e132f176cb799dd922e30ac",
+      "pattern": "[file:hashes.'SHA-256' = '4fae9a942aafddc8ee21a753302cec3c5273d3f71e132f176cb799dd922e30ac']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b788c16-79c1-5156-b78d-b135dbc27fad",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "85847cad7f57db4534634d51f7e2c74a23719fcf74c891872d98e7c921f0fd56",
+      "pattern": "[file:hashes.'SHA-256' = '85847cad7f57db4534634d51f7e2c74a23719fcf74c891872d98e7c921f0fd56']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d96931a1-f2a2-5268-8c47-e13352ef46e0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "clouds.scienceontheweb.net",
+      "pattern": "[domain-name:value = 'clouds.scienceontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e677ab9-9505-5a69-a30b-25b85588c9e2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "goldbin.myartsonline.com",
+      "pattern": "[domain-name:value = 'goldbin.myartsonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bf14775-4471-5faa-9a8c-86ad8323aa37",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://rukagu.mypressonline.com/le/yj.txt",
+      "pattern": "[url:value = 'http://rukagu.mypressonline.com/le/yj.txt']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--178fb922-fd07-5088-990f-0677ef4027f5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "pingguo2.atwebpages.com",
+      "pattern": "[domain-name:value = 'pingguo2.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68968738-f694-5793-b41b-92e6928d94b5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ramble.myartsonline.com",
+      "pattern": "[domain-name:value = 'ramble.myartsonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ef8c9ee-d003-597d-8e7b-7a29ba1135e4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "rukagu.mypressonline.com",
+      "pattern": "[domain-name:value = 'rukagu.mypressonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef5409ff-9c79-5bd2-bfa4-aee0b034d041",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "sportgame.mypressonline.com",
+      "pattern": "[domain-name:value = 'sportgame.mypressonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    }
+  ]
+}

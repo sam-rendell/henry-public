@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--e844fb35-1448-58bf-b900-49f3e0ee56db",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9eab7fdd-98c9-59c2-bab8-7bd33fca7948",
+      "created": "2025-12-03T00:00:00.000Z",
+      "modified": "2025-12-03T00:00:00.000Z",
+      "name": "Exclusive Look Inside a Compromised North Korean APT Machine Linked to The Biggest Heist in History",
+      "published": "2025-12-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2c5f7544-9a4e-544d-840d-8be6ceb3086b",
+        "indicator--397be0ff-daea-5110-9964-af3403c88516",
+        "indicator--a1656de4-f578-5813-bc8c-02ae8c7bab51",
+        "indicator--08af1435-ea6c-500c-a509-40a33f085988",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c5f7544-9a4e-544d-840d-8be6ceb3086b",
+      "created": "2025-12-03T00:00:00.000Z",
+      "modified": "2025-12-03T00:00:00.000Z",
+      "name": "104.223.97.2",
+      "pattern": "[ipv4-addr:value = '104.223.97.2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--397be0ff-daea-5110-9964-af3403c88516",
+      "created": "2025-12-03T00:00:00.000Z",
+      "modified": "2025-12-03T00:00:00.000Z",
+      "name": "bybit-assessment.com",
+      "pattern": "[domain-name:value = 'bybit-assessment.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1656de4-f578-5813-bc8c-02ae8c7bab51",
+      "created": "2025-12-03T00:00:00.000Z",
+      "modified": "2025-12-03T00:00:00.000Z",
+      "name": "callapp.us",
+      "pattern": "[domain-name:value = 'callapp.us']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08af1435-ea6c-500c-a509-40a33f085988",
+      "created": "2025-12-03T00:00:00.000Z",
+      "modified": "2025-12-03T00:00:00.000Z",
+      "name": "trevorgreer9312@gmail.com",
+      "pattern": "[email-addr:value = 'trevorgreer9312@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-12-03T00:00:00.000Z",
+      "modified": "2025-12-03T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2025-12-03T00:00:00.000Z",
+      "modified": "2025-12-03T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

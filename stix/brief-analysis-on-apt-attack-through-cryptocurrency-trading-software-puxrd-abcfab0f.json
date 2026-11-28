@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--3e67d505-c58e-57cd-8d03-9ca7eddbc45d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fc16ae96-0674-58f2-bbcd-f5b222cbfd0e",
+      "created": "2018-08-15T00:00:00.000Z",
+      "modified": "2018-08-15T00:00:00.000Z",
+      "name": "Brief Analysis on APT Attack through Cryptocurrency Trading Software",
+      "published": "2018-08-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fa42ff13-9f03-51e4-bec0-9a81fe012faa",
+        "indicator--6dc846af-931c-501d-91a2-8e7e35157424",
+        "indicator--a09307aa-ae17-5116-8cc2-36d121b8a620",
+        "indicator--873fbd92-f803-5f8c-b137-58d45b98f5ac",
+        "indicator--ed9bfea0-3350-5faf-adb2-29601b39c952",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa42ff13-9f03-51e4-bec0-9a81fe012faa",
+      "created": "2018-08-15T00:00:00.000Z",
+      "modified": "2018-08-15T00:00:00.000Z",
+      "name": "5e54bccbd4d93447e79cda0558b0b308a186c2be571c739e5460a3cb6ef665c0",
+      "pattern": "[file:hashes.'SHA-256' = '5e54bccbd4d93447e79cda0558b0b308a186c2be571c739e5460a3cb6ef665c0']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6dc846af-931c-501d-91a2-8e7e35157424",
+      "created": "2018-08-15T00:00:00.000Z",
+      "modified": "2018-08-15T00:00:00.000Z",
+      "name": "aeee54a81032a6321a39566f96c822f5",
+      "pattern": "[file:hashes.MD5 = 'aeee54a81032a6321a39566f96c822f5']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a09307aa-ae17-5116-8cc2-36d121b8a620",
+      "created": "2018-08-15T00:00:00.000Z",
+      "modified": "2018-08-15T00:00:00.000Z",
+      "name": "b054a7382adf6b774b15f52d971f3799",
+      "pattern": "[file:hashes.MD5 = 'b054a7382adf6b774b15f52d971f3799']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--873fbd92-f803-5f8c-b137-58d45b98f5ac",
+      "created": "2018-08-15T00:00:00.000Z",
+      "modified": "2018-08-15T00:00:00.000Z",
+      "name": "bdff852398f174e9eef1db1c2d3fefdda25fe0ea90a40a2e06e51b5c0ebd69eb",
+      "pattern": "[file:hashes.'SHA-256' = 'bdff852398f174e9eef1db1c2d3fefdda25fe0ea90a40a2e06e51b5c0ebd69eb']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed9bfea0-3350-5faf-adb2-29601b39c952",
+      "created": "2018-08-15T00:00:00.000Z",
+      "modified": "2018-08-15T00:00:00.000Z",
+      "name": "https://www.celasllc.com/checkupdate.php",
+      "pattern": "[url:value = 'https://www.celasllc.com/checkupdate.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2018-08-15T00:00:00.000Z",
+      "modified": "2018-08-15T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2018-08-15T00:00:00.000Z",
+      "modified": "2018-08-15T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

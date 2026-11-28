@@ -1,0 +1,28 @@
+{
+  "type": "bundle",
+  "id": "bundle--6132e9fa-2054-5219-b99e-fb17514b8c63",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--22167773-8229-5775-994f-5058bfd842d6",
+      "created": "2023-12-04T00:00:00.000Z",
+      "modified": "2023-12-04T00:00:00.000Z",
+      "name": "SQL Brute Force Leads to BlueSky Ransomware",
+      "published": "2023-12-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [ "indicator--1ccc775b-c299-5e8d-b447-92f6133177de" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ccc775b-c299-5e8d-b447-92f6133177de",
+      "created": "2023-12-04T00:00:00.000Z",
+      "modified": "2023-12-04T00:00:00.000Z",
+      "name": "11bd2c9f9e2397c9a16e0990e4ed2cf0679498fe0fd418a3dfdac60b5c160ee5",
+      "pattern": "[file:hashes.'SHA-256' = '11bd2c9f9e2397c9a16e0990e4ed2cf0679498fe0fd418a3dfdac60b5c160ee5']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-04T00:00:00.000Z"
+    }
+  ]
+}

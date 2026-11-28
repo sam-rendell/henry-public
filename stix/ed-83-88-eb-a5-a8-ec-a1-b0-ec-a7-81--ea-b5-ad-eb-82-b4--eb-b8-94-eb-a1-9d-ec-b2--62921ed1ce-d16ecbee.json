@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--c66a1172-e49d-53ee-91cd-556e811b2bb3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b9163556-4844-57fc-8f34-9b0a87b483dc",
+      "created": "2020-12-17T00:00:00.000Z",
+      "modified": "2020-12-17T00:00:00.000Z",
+      "name": "Thallium organization carried out an attack using documents from a domestic blockchain company, Delinquency Confirmation Agency.",
+      "published": "2020-12-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f758c900-4d1c-5577-956d-d7ed9a218ac2",
+        "indicator--a58e4145-d000-5e98-afac-97d988409df3",
+        "indicator--e923a595-d1b0-509f-a62c-3acf669b83dd",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f758c900-4d1c-5577-956d-d7ed9a218ac2",
+      "created": "2020-12-17T00:00:00.000Z",
+      "modified": "2020-12-17T00:00:00.000Z",
+      "name": "hahae.co.kr",
+      "pattern": "[domain-name:value = 'hahae.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a58e4145-d000-5e98-afac-97d988409df3",
+      "created": "2020-12-17T00:00:00.000Z",
+      "modified": "2020-12-17T00:00:00.000Z",
+      "name": "http://hahae.co.kr/new3/isaf/libs/php/cross.php?op=2",
+      "pattern": "[url:value = 'http://hahae.co.kr/new3/isaf/libs/php/cross.php?op=2']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e923a595-d1b0-509f-a62c-3acf669b83dd",
+      "created": "2020-12-17T00:00:00.000Z",
+      "modified": "2020-12-17T00:00:00.000Z",
+      "name": "http://hahae.co.kr/new3/isaf/libs/php/cross.php?op=3",
+      "pattern": "[url:value = 'http://hahae.co.kr/new3/isaf/libs/php/cross.php?op=3']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2020-12-17T00:00:00.000Z",
+      "modified": "2020-12-17T00:00:00.000Z",
+      "name": "Golden Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-12-17T00:00:00.000Z",
+      "modified": "2020-12-17T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--34d6278e-f430-5be7-b0a5-e9eb22f24869",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8144469b-1b5a-5e7b-b07c-5ca5c3c11510",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "National Intelligence Service urges caution in North Korean hacking attacks impersonating domestic ‘portal sites'",
+      "published": "2023-05-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--66312484-4faf-5ce3-aa84-c583c4b0d88b",
+        "indicator--e3d9a23b-97e4-5803-9c81-1942c31346c6",
+        "indicator--e7c66f68-1538-56dd-b6bc-aa3512a50282",
+        "indicator--259e4032-396b-5ecc-b013-268de13d6d7c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66312484-4faf-5ce3-aa84-c583c4b0d88b",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "daurn.net",
+      "pattern": "[domain-name:value = 'daurn.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3d9a23b-97e4-5803-9c81-1942c31346c6",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "helpnaver.com",
+      "pattern": "[domain-name:value = 'helpnaver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7c66f68-1538-56dd-b6bc-aa3512a50282",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "noreply-master@kakao.com",
+      "pattern": "[email-addr:value = 'noreply-master@kakao.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--259e4032-396b-5ecc-b013-268de13d6d7c",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "notice-master@daum.net",
+      "pattern": "[email-addr:value = 'notice-master@daum.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

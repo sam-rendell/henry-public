@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--72e761c3-4afb-539e-a63c-2cdbc6117057",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ce037264-6b40-54a7-a6e5-7202624504cf",
+      "created": "2020-06-23T00:00:00.000Z",
+      "modified": "2020-06-23T00:00:00.000Z",
+      "name": "Hidden Cobra - from a shed skin to the viper’s nest",
+      "published": "2020-06-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a9873f15-8a41-5d5b-a84d-c3c2ae274f70",
+        "indicator--cfaa4f81-dd54-55c9-b0f3-a5f0bac9b208",
+        "indicator--120c7bf4-e01f-5869-b776-0dba9fc15556",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9873f15-8a41-5d5b-a84d-c3c2ae274f70",
+      "created": "2020-06-23T00:00:00.000Z",
+      "modified": "2020-06-23T00:00:00.000Z",
+      "name": "afba8105793b635d4ed7febdae4b744826ca8b2381c1b85f5e528bb672ed63c2",
+      "pattern": "[file:hashes.'SHA-256' = 'afba8105793b635d4ed7febdae4b744826ca8b2381c1b85f5e528bb672ed63c2']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfaa4f81-dd54-55c9-b0f3-a5f0bac9b208",
+      "created": "2020-06-23T00:00:00.000Z",
+      "modified": "2020-06-23T00:00:00.000Z",
+      "name": "c10363059c57c52501c01f85e3bb43533ccc639f0ea57f43bae5736a8e7a9bc8",
+      "pattern": "[file:hashes.'SHA-256' = 'c10363059c57c52501c01f85e3bb43533ccc639f0ea57f43bae5736a8e7a9bc8']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--120c7bf4-e01f-5869-b776-0dba9fc15556",
+      "created": "2020-06-23T00:00:00.000Z",
+      "modified": "2020-06-23T00:00:00.000Z",
+      "name": "ccafbcff1596e3dfd28dcb97a5ba85e6845e69464742edfe136fe09bbec86ba1",
+      "pattern": "[file:hashes.'SHA-256' = 'ccafbcff1596e3dfd28dcb97a5ba85e6845e69464742edfe136fe09bbec86ba1']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-06-23T00:00:00.000Z",
+      "modified": "2020-06-23T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

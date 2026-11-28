@@ -1,0 +1,180 @@
+{
+  "type": "bundle",
+  "id": "bundle--8114c37b-a269-5401-9072-203d523632d3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6441237f-9c6a-543c-96bd-2b5b30313aa9",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "North Korean APT Kimsuky aka Black Banshee – Active IOCs",
+      "published": "2025-04-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--31485f03-b0ca-5ab3-aee2-d75a0e5359a3",
+        "indicator--e06a70ab-daf1-5c5c-a5bb-aa5efccd2fb9",
+        "indicator--76b7126c-91e0-5a0e-be4c-a2da4c4896dd",
+        "indicator--91bbc369-11d7-5507-b93e-a2267c882e75",
+        "indicator--a7046d58-c000-54c9-86bc-58d6fbbf9fc6",
+        "indicator--82453ce3-b3bb-594c-8f54-b8e99e1d07a3",
+        "indicator--f5922aaf-24c6-5fb9-b466-f060a50ef88c",
+        "indicator--9978295c-314a-5595-84a8-1570cda8d585",
+        "indicator--f050d603-83bc-5758-9412-e7c12b279211",
+        "indicator--f4604c56-fc68-550b-8111-2e306ae1a656",
+        "indicator--da2a44b4-20c9-5ce6-8d89-c5f98df0a6af",
+        "indicator--9f3f3fc6-ef0b-5015-ac62-66063338602f",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31485f03-b0ca-5ab3-aee2-d75a0e5359a3",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "103.149.98.247",
+      "pattern": "[ipv4-addr:value = '103.149.98.247']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e06a70ab-daf1-5c5c-a5bb-aa5efccd2fb9",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "20443f517f22b292d63e7e06d9713b771d0902da",
+      "pattern": "[file:hashes.'SHA-1' = '20443f517f22b292d63e7e06d9713b771d0902da']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76b7126c-91e0-5a0e-be4c-a2da4c4896dd",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "3be92f172c64d4c827b524da81038efa2ee5262c",
+      "pattern": "[file:hashes.'SHA-1' = '3be92f172c64d4c827b524da81038efa2ee5262c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91bbc369-11d7-5507-b93e-a2267c882e75",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "42f306b905ece8875bdf16d276b8e4c1f70265918625da475e0f0ff0aa90f31c",
+      "pattern": "[file:hashes.'SHA-256' = '42f306b905ece8875bdf16d276b8e4c1f70265918625da475e0f0ff0aa90f31c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7046d58-c000-54c9-86bc-58d6fbbf9fc6",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "6013a54ceee15912385ef8c41405a819",
+      "pattern": "[file:hashes.MD5 = '6013a54ceee15912385ef8c41405a819']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82453ce3-b3bb-594c-8f54-b8e99e1d07a3",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "6f5259f7087cc501d776f28bede938e6134e4615",
+      "pattern": "[file:hashes.'SHA-1' = '6f5259f7087cc501d776f28bede938e6134e4615']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5922aaf-24c6-5fb9-b466-f060a50ef88c",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "7bed4de469d5f23f35f835d6bf1b7678b4ff6ccaefd9604e929abd448d6d43e1",
+      "pattern": "[file:hashes.'SHA-256' = '7bed4de469d5f23f35f835d6bf1b7678b4ff6ccaefd9604e929abd448d6d43e1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9978295c-314a-5595-84a8-1570cda8d585",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "869705fd4dd777d4ab5c662806b42fe43bff6b58e085a64804486326b35fee47",
+      "pattern": "[file:hashes.'SHA-256' = '869705fd4dd777d4ab5c662806b42fe43bff6b58e085a64804486326b35fee47']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f050d603-83bc-5758-9412-e7c12b279211",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "89a725b08ab0e8885fc03b543638be96",
+      "pattern": "[file:hashes.MD5 = '89a725b08ab0e8885fc03b543638be96']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4604c56-fc68-550b-8111-2e306ae1a656",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "a9b1c04438930c0c7cff3fe8e8520317",
+      "pattern": "[file:hashes.MD5 = 'a9b1c04438930c0c7cff3fe8e8520317']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da2a44b4-20c9-5ce6-8d89-c5f98df0a6af",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "http://103.149.98.247/vs/tt/d.php?newpa=comline&wpn=soofer",
+      "pattern": "[url:value = 'http://103.149.98.247/vs/tt/d.php?newpa=comline&wpn=soofer']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f3f3fc6-ef0b-5015-ac62-66063338602f",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "https://www.holosformations.fr/wp-admin/js/widgets/hurryup/?rv=bear&za=battle1",
+      "pattern": "[url:value = 'https://www.holosformations.fr/wp-admin/js/widgets/hurryup/?rv=bear&za=battle1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-04-18T00:00:00.000Z",
+      "modified": "2025-04-18T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--689c57ba-a4f3-51fd-b160-849e7e725324",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--be7a0b05-fee9-58f1-8a7d-c5fe79c6b651",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "Cyber threat report on APT37, RokRAT",
+      "published": "2025-01-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--40efdce6-a714-5cba-b216-af597c1081d0",
+        "indicator--fbc1d075-ee24-59c4-8f7b-28c01417c5ca",
+        "indicator--8e0e254c-03a4-5450-88b8-4cac3449faaa",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40efdce6-a714-5cba-b216-af597c1081d0",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "5b44285747891464c496aa477e450f10",
+      "pattern": "[file:hashes.MD5 = '5b44285747891464c496aa477e450f10']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbc1d075-ee24-59c4-8f7b-28c01417c5ca",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "73417ded382af2e0f3fca04d8d07679af134038b",
+      "pattern": "[file:hashes.'SHA-1' = '73417ded382af2e0f3fca04d8d07679af134038b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e0e254c-03a4-5450-88b8-4cac3449faaa",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "bb83597cdf057db754def79d3f94b6cf8837b358178e10e4cc792da56a7523b3",
+      "pattern": "[file:hashes.'SHA-256' = 'bb83597cdf057db754def79d3f94b6cf8837b358178e10e4cc792da56a7523b3']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

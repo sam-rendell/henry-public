@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--ae1860ee-6d68-5972-8586-5bd1494f711d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--67535143-834d-519d-b610-f50da578e29e",
+      "created": "2018-01-09T00:00:00.000Z",
+      "modified": "2018-01-09T00:00:00.000Z",
+      "name": "North Korea-related mining malware under development",
+      "published": "2018-01-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f03016bd-a22a-55bd-b811-d2c0e3e592cd",
+        "indicator--d4db790d-20ee-551a-9e85-6051c75a3408",
+        "indicator--c57a61f1-dd9e-5025-b453-b58f8ea79f28",
+        "indicator--958e801e-54f7-5cf2-9832-cb976f74b19c",
+        "indicator--37f23c77-d7e8-5681-b7af-5093605bbe4d",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f03016bd-a22a-55bd-b811-d2c0e3e592cd",
+      "created": "2018-01-09T00:00:00.000Z",
+      "modified": "2018-01-09T00:00:00.000Z",
+      "name": "0024e32c0199ded445c0b968601f21cc92fc0c534d2642f2dd64c1c978ff01f3",
+      "pattern": "[file:hashes.'SHA-256' = '0024e32c0199ded445c0b968601f21cc92fc0c534d2642f2dd64c1c978ff01f3']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4db790d-20ee-551a-9e85-6051c75a3408",
+      "created": "2018-01-09T00:00:00.000Z",
+      "modified": "2018-01-09T00:00:00.000Z",
+      "name": "42300b6a09f183ae167d7a11d9c6df21d022a5f02df346350d3d875d557d3b76",
+      "pattern": "[file:hashes.'SHA-256' = '42300b6a09f183ae167d7a11d9c6df21d022a5f02df346350d3d875d557d3b76']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c57a61f1-dd9e-5025-b453-b58f8ea79f28",
+      "created": "2018-01-09T00:00:00.000Z",
+      "modified": "2018-01-09T00:00:00.000Z",
+      "name": "barjuok.ryongnamsan.edu",
+      "pattern": "[domain-name:value = 'barjuok.ryongnamsan.edu']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--958e801e-54f7-5cf2-9832-cb976f74b19c",
+      "created": "2018-01-09T00:00:00.000Z",
+      "modified": "2018-01-09T00:00:00.000Z",
+      "name": "barjuok.ryongnamsan.edu.kp",
+      "pattern": "[domain-name:value = 'barjuok.ryongnamsan.edu.kp']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37f23c77-d7e8-5681-b7af-5093605bbe4d",
+      "created": "2018-01-09T00:00:00.000Z",
+      "modified": "2018-01-09T00:00:00.000Z",
+      "name": "c599f3ca3417169e4a620b8231f8a97ccc63e291b9e09c888e6807dd90f1f17c",
+      "pattern": "[file:hashes.'SHA-256' = 'c599f3ca3417169e4a620b8231f8a97ccc63e291b9e09c888e6807dd90f1f17c']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2018-01-09T00:00:00.000Z",
+      "modified": "2018-01-09T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2018-01-09T00:00:00.000Z",
+      "modified": "2018-01-09T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

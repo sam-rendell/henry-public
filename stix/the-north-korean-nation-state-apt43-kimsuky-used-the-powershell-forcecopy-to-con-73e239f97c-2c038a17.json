@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--1ad25776-af36-5f77-95fc-035635d588c8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c90617bb-8157-515e-b857-1b81b3d6c405",
+      "created": "2025-02-12T00:00:00.000Z",
+      "modified": "2025-02-12T00:00:00.000Z",
+      "name": "The North Korean nation-state APT43 Kimsuky used the PowerShell forceCopy to conduct spear-phishing analysis",
+      "published": "2025-02-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2eae7421-4373-5283-a40e-4496f8b67eb8",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2eae7421-4373-5283-a40e-4496f8b67eb8",
+      "created": "2025-02-12T00:00:00.000Z",
+      "modified": "2025-02-12T00:00:00.000Z",
+      "name": "1e9d94d88fdac3c4a0a47a3a1d07e329",
+      "pattern": "[file:hashes.MD5 = '1e9d94d88fdac3c4a0a47a3a1d07e329']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-02-12T00:00:00.000Z",
+      "modified": "2025-02-12T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-02-12T00:00:00.000Z",
+      "modified": "2025-02-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

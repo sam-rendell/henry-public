@@ -1,0 +1,66 @@
+{
+  "type": "bundle",
+  "id": "bundle--bab47c56-fed9-5b9a-95fe-faf37e749985",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2bbd7118-b7f5-5ea0-995a-09b47e6e736a",
+      "created": "2018-08-03T00:00:00.000Z",
+      "modified": "2018-08-03T00:00:00.000Z",
+      "name": "HIDDEN COBRA Malware Analysis Report",
+      "published": "2018-08-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--65bf0c3f-be4e-5e35-a2af-e38a5f4bd266",
+        "indicator--b22ff6a6-679c-5c63-9599-cb26546616d0",
+        "indicator--52577046-7e03-51eb-b521-1a42c2dc0f7a",
+        "indicator--3f8933d5-3801-53d6-b4b7-bf19bd6e6ac0"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65bf0c3f-be4e-5e35-a2af-e38a5f4bd266",
+      "created": "2018-08-03T00:00:00.000Z",
+      "modified": "2018-08-03T00:00:00.000Z",
+      "name": "077d9e0e12357d27f7f0c336239e961a7049971446f7a3f10268d9439ef67885",
+      "pattern": "[file:hashes.'SHA-256' = '077d9e0e12357d27f7f0c336239e961a7049971446f7a3f10268d9439ef67885']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b22ff6a6-679c-5c63-9599-cb26546616d0",
+      "created": "2018-08-03T00:00:00.000Z",
+      "modified": "2018-08-03T00:00:00.000Z",
+      "name": "a1c483b0ee740291b91b11e18dd05f0a460127acfc19d47b446d11cd0e26d717",
+      "pattern": "[file:hashes.'SHA-256' = 'a1c483b0ee740291b91b11e18dd05f0a460127acfc19d47b446d11cd0e26d717']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52577046-7e03-51eb-b521-1a42c2dc0f7a",
+      "created": "2018-08-03T00:00:00.000Z",
+      "modified": "2018-08-03T00:00:00.000Z",
+      "name": "ea46ed5aed900cd9f01156a1cd446cbb3e10191f9f980e9f710ea1c20440c781",
+      "pattern": "[file:hashes.'SHA-256' = 'ea46ed5aed900cd9f01156a1cd446cbb3e10191f9f980e9f710ea1c20440c781']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f8933d5-3801-53d6-b4b7-bf19bd6e6ac0",
+      "created": "2018-08-03T00:00:00.000Z",
+      "modified": "2018-08-03T00:00:00.000Z",
+      "name": "mssscardprv.ax",
+      "pattern": "[domain-name:value = 'mssscardprv.ax']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-03T00:00:00.000Z"
+    }
+  ]
+}

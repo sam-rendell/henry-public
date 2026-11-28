@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--e32f156b-2d4f-5c53-acab-6b6af1638996",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--451065ef-7e0c-54fc-b283-d9319db96a44",
+      "created": "2019-10-12T00:00:00.000Z",
+      "modified": "2019-10-12T00:00:00.000Z",
+      "name": "Pass the AppleJeus",
+      "published": "2019-10-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--7102f1dd-8c3b-5ebe-a671-9ebc7954b56f",
+        "indicator--2c75c6e7-fbc5-5d1f-ac54-d23f0e4b6fc5",
+        "indicator--977b534d-3647-5bbf-9e04-a20959f5d243",
+        "indicator--4cf36913-33ea-5d88-a15d-d97e547766d1",
+        "indicator--684de5fb-e71b-58c5-a3da-c4a7a314ec9e",
+        "indicator--ea64fbfe-26bd-5b52-b3ac-d04eccfd4457",
+        "indicator--476566e4-3d19-552d-a990-7d7ea18979c1",
+        "indicator--ba0d5b08-2b9c-51c8-9c33-7995affa9ac2",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7102f1dd-8c3b-5ebe-a671-9ebc7954b56f",
+      "created": "2019-10-12T00:00:00.000Z",
+      "modified": "2019-10-12T00:00:00.000Z",
+      "name": "185.228.83.32",
+      "pattern": "[ipv4-addr:value = '185.228.83.32']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c75c6e7-fbc5-5d1f-ac54-d23f0e4b6fc5",
+      "created": "2019-10-12T00:00:00.000Z",
+      "modified": "2019-10-12T00:00:00.000Z",
+      "name": "4d6078fc1ea6d3cd65c3ceabf65961689c5bc2d81f18c55b859211a60c141806",
+      "pattern": "[file:hashes.'SHA-256' = '4d6078fc1ea6d3cd65c3ceabf65961689c5bc2d81f18c55b859211a60c141806']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--977b534d-3647-5bbf-9e04-a20959f5d243",
+      "created": "2019-10-12T00:00:00.000Z",
+      "modified": "2019-10-12T00:00:00.000Z",
+      "name": "74390fba9445188f2489959cb289e73c6fbe58e4",
+      "pattern": "[file:hashes.'SHA-1' = '74390fba9445188f2489959cb289e73c6fbe58e4']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4cf36913-33ea-5d88-a15d-d97e547766d1",
+      "created": "2019-10-12T00:00:00.000Z",
+      "modified": "2019-10-12T00:00:00.000Z",
+      "name": "beastgoc.com",
+      "pattern": "[domain-name:value = 'beastgoc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--684de5fb-e71b-58c5-a3da-c4a7a314ec9e",
+      "created": "2019-10-12T00:00:00.000Z",
+      "modified": "2019-10-12T00:00:00.000Z",
+      "name": "https://beastgoc.com/grepmonux.php",
+      "pattern": "[url:value = 'https://beastgoc.com/grepmonux.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ea64fbfe-26bd-5b52-b3ac-d04eccfd4457",
+      "created": "2019-10-12T00:00:00.000Z",
+      "modified": "2019-10-12T00:00:00.000Z",
+      "name": "https://github.com/jmttrading/jmttrader/releases",
+      "pattern": "[url:value = 'https://github.com/jmttrading/jmttrader/releases']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--476566e4-3d19-552d-a990-7d7ea18979c1",
+      "created": "2019-10-12T00:00:00.000Z",
+      "modified": "2019-10-12T00:00:00.000Z",
+      "name": "https://www.jmttrading.org/",
+      "pattern": "[url:value = 'https://www.jmttrading.org/']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba0d5b08-2b9c-51c8-9c33-7995affa9ac2",
+      "created": "2019-10-12T00:00:00.000Z",
+      "modified": "2019-10-12T00:00:00.000Z",
+      "name": "www.jmttrading.org",
+      "pattern": "[domain-name:value = 'www.jmttrading.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-10-12T00:00:00.000Z",
+      "modified": "2019-10-12T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2019-10-12T00:00:00.000Z",
+      "modified": "2019-10-12T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--2ab3eb5b-eaac-5741-b374-50ee2f10c6e8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e94dfe02-3f9a-5260-be1b-395c9a3c8ee5",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "Malware Created by Konni Disguised as a Tax Evasion Tip-Off - Attachment 1_List of Explanatory Materials (Tax Evasion Tip-Off) (2024.4.5)",
+      "published": "2024-05-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ef2ce8e7-7569-57da-8ef5-2d8452a115cf",
+        "indicator--4683d7e3-da36-5017-bcb5-e277f0e1bc6d",
+        "indicator--c12384a2-dbbc-58f9-80f9-762e109a29be",
+        "indicator--49d6f03e-2795-5897-beaa-f2207b82afc7",
+        "indicator--15ac60ac-390b-5b29-8639-302de876647a",
+        "indicator--3aa2958c-ab7a-5647-8c39-154915d51638",
+        "indicator--f9d79f8d-1d0f-51b4-b697-43bab2099773",
+        "indicator--6e5f252e-a6c0-5305-94c0-f737e86ff91d",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef2ce8e7-7569-57da-8ef5-2d8452a115cf",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "2189aa5be8a01bc29a314c3c3803c2b8131f49a84527c6b0a710b50df661575e",
+      "pattern": "[file:hashes.'SHA-256' = '2189aa5be8a01bc29a314c3c3803c2b8131f49a84527c6b0a710b50df661575e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4683d7e3-da36-5017-bcb5-e277f0e1bc6d",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "65f5f7d127c478522e9669200de20000edcb6cfb",
+      "pattern": "[file:hashes.'SHA-1' = '65f5f7d127c478522e9669200de20000edcb6cfb']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c12384a2-dbbc-58f9-80f9-762e109a29be",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "9d6c79c0b395cceb83662aa3f7ed0123",
+      "pattern": "[file:hashes.MD5 = '9d6c79c0b395cceb83662aa3f7ed0123']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49d6f03e-2795-5897-beaa-f2207b82afc7",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "https://jethropc.com/wp-admin/css/temp/hurry/?rv=pap",
+      "pattern": "[url:value = 'https://jethropc.com/wp-admin/css/temp/hurry/?rv=pap']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15ac60ac-390b-5b29-8639-302de876647a",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "https://jethropc.com/wp-admin/css/temp/hurry/?rv=papago^&za=honey1",
+      "pattern": "[url:value = 'https://jethropc.com/wp-admin/css/temp/hurry/?rv=papago^&za=honey1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3aa2958c-ab7a-5647-8c39-154915d51638",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "jethropc.com",
+      "pattern": "[domain-name:value = 'jethropc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9d79f8d-1d0f-51b4-b697-43bab2099773",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "kisu1svzbo@mail9602-udlv.com",
+      "pattern": "[email-addr:value = 'kisu1svzbo@mail9602-udlv.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e5f252e-a6c0-5305-94c0-f737e86ff91d",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "mail9602-udlv.com",
+      "pattern": "[domain-name:value = 'mail9602-udlv.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

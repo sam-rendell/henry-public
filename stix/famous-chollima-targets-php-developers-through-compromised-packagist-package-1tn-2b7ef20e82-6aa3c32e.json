@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--3fc74aa8-4a54-58b4-8f3d-d186494a3f83",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2720269b-fedc-56cf-b7c8-25c4760636ae",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "Famous Chollima Targets PHP Developers Through Compromised Packagist Package",
+      "published": "2026-05-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--05d5e3de-8b38-52f5-98ca-c430d019ac62",
+        "indicator--cba0f088-1a48-5c08-acbb-532206782192",
+        "indicator--2f835ff2-ca80-5161-8253-dd7a77a29e60",
+        "indicator--8479f402-a26a-5e99-992d-b9070e968f37",
+        "indicator--d8176de5-ac4a-572b-b522-803726301cd5",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05d5e3de-8b38-52f5-98ca-c430d019ac62",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "522b28a2f78771715497ba53729d4ab9a50e982322c391379f3bddf7c8cb363f",
+      "pattern": "[file:hashes.'SHA-256' = '522b28a2f78771715497ba53729d4ab9a50e982322c391379f3bddf7c8cb363f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cba0f088-1a48-5c08-acbb-532206782192",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "6c5c3c7655ce76399af11126b7e9a9058eb2e45d",
+      "pattern": "[file:hashes.'SHA-1' = '6c5c3c7655ce76399af11126b7e9a9058eb2e45d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f835ff2-ca80-5161-8253-dd7a77a29e60",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "96afdba882046385242cbed46871e41147c8055c5d9eff7460847b2c01a77dc3",
+      "pattern": "[file:hashes.'SHA-256' = '96afdba882046385242cbed46871e41147c8055c5d9eff7460847b2c01a77dc3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8479f402-a26a-5e99-992d-b9070e968f37",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "https://github.com/roberts/leads",
+      "pattern": "[url:value = 'https://github.com/roberts/leads']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8176de5-ac4a-572b-b522-803726301cd5",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "https://github.com/roberts/leads/blob/drewroberts/feature/test-case/tailwind.js",
+      "pattern": "[url:value = 'https://github.com/roberts/leads/blob/drewroberts/feature/test-case/tailwind.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

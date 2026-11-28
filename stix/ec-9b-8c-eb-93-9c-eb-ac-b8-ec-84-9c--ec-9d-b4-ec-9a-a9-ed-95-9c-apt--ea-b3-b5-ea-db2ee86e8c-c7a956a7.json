@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--2bc1ba8c-e198-51ab-91a4-ba02a6a0d12d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8c622a98-319f-5579-a741-baea88629274",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "APT Attack Attempt Using a Word Document (External Connection + VBA Macro)",
+      "published": "2022-02-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--dceaac25-a72a-55d8-b358-f08c4b6cf37b",
+        "indicator--363fc20c-ede9-5c7e-ae70-1ef8282b332f",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dceaac25-a72a-55d8-b358-f08c4b6cf37b",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "http://ms-work.com-info.store/dms/0203.dotm",
+      "pattern": "[url:value = 'http://ms-work.com-info.store/dms/0203.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--363fc20c-ede9-5c7e-ae70-1ef8282b332f",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "ms-work.com-info.store",
+      "pattern": "[domain-name:value = 'ms-work.com-info.store']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

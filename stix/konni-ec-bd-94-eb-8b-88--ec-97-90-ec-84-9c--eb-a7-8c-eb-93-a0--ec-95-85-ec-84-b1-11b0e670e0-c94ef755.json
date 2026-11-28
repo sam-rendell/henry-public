@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--71579764-02bd-52ce-8687-aafdd16d769b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--eca3e8c4-5a30-5f84-a294-c0b8c760e96e",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "Malware created by Konni - NService_youngji057.chm (2023.11.18)",
+      "published": "2024-01-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9448894f-3e41-5776-8885-8074fbeec2a7",
+        "indicator--bca3d585-dce9-5eec-babb-244e5a73ff82",
+        "indicator--ec23f477-5d1e-57b0-81b4-f25543fd157c",
+        "indicator--4e308cdc-edca-5487-a821-5efaccfaabdf",
+        "indicator--fad808eb-d0c7-564d-8815-f688e098a583",
+        "indicator--3eb47667-d9bc-5029-9f19-16a22f111965",
+        "indicator--f453a1f0-0a6d-5248-b26d-c4f0e2209c9d",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9448894f-3e41-5776-8885-8074fbeec2a7",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "110d2f5e4e58f4209d1875dbcb5bbfaf811e4d55",
+      "pattern": "[file:hashes.'SHA-1' = '110d2f5e4e58f4209d1875dbcb5bbfaf811e4d55']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bca3d585-dce9-5eec-babb-244e5a73ff82",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "521318321221435f7f6d2f1abed8d6ce71fd02ede1048137ae3d3bbab6826c18",
+      "pattern": "[file:hashes.'SHA-256' = '521318321221435f7f6d2f1abed8d6ce71fd02ede1048137ae3d3bbab6826c18']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec23f477-5d1e-57b0-81b4-f25543fd157c",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "717d7c2ee8e97b512cbcecde3aa300c3",
+      "pattern": "[file:hashes.MD5 = '717d7c2ee8e97b512cbcecde3aa300c3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e308cdc-edca-5487-a821-5efaccfaabdf",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "http://goodmarket.or.kr/admin/sms/3.html",
+      "pattern": "[url:value = 'http://goodmarket.or.kr/admin/sms/3.html']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fad808eb-d0c7-564d-8815-f688e098a583",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "http://goodmarket.or.kr/admin/sms/net.php",
+      "pattern": "[url:value = 'http://goodmarket.or.kr/admin/sms/net.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3eb47667-d9bc-5029-9f19-16a22f111965",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "s8u.cn",
+      "pattern": "[domain-name:value = 's8u.cn']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f453a1f0-0a6d-5248-b26d-c4f0e2209c9d",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "service.898840.com",
+      "pattern": "[domain-name:value = 'service.898840.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

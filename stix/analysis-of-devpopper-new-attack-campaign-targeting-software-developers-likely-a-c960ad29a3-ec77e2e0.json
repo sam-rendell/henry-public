@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--d4140cb4-e9df-5d39-b187-2f2bbed1fa1d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ba69b6e4-e1aa-5950-96f7-73b63b5670c9",
+      "created": "2024-04-25T00:00:00.000Z",
+      "modified": "2024-04-25T00:00:00.000Z",
+      "name": "Analysis of DEV#POPPER: New Attack Campaign Targeting Software Developers Likely Associated With North Korean Threat Actors",
+      "published": "2024-04-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fea1e0e8-82d6-53e9-ae93-a04faed631c7",
+        "indicator--028e4085-e6fc-5002-99d8-1f0902205440",
+        "indicator--563d615e-92d4-5b92-b540-658ed22d7177",
+        "indicator--37bf2e08-d458-584e-835f-2af2cf1c9014",
+        "indicator--a0c5c7a4-b32c-5db8-ab0a-bb0616aaaa74",
+        "indicator--311661ce-b28f-5ca0-8895-60c9790df8cc",
+        "indicator--1bbd8b6c-709e-560b-bafe-2eb05e289ef1",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fea1e0e8-82d6-53e9-ae93-a04faed631c7",
+      "created": "2024-04-25T00:00:00.000Z",
+      "modified": "2024-04-25T00:00:00.000Z",
+      "name": "147.124.214.131",
+      "pattern": "[ipv4-addr:value = '147.124.214.131']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--028e4085-e6fc-5002-99d8-1f0902205440",
+      "created": "2024-04-25T00:00:00.000Z",
+      "modified": "2024-04-25T00:00:00.000Z",
+      "name": "173.211.106.101",
+      "pattern": "[ipv4-addr:value = '173.211.106.101']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--563d615e-92d4-5b92-b540-658ed22d7177",
+      "created": "2024-04-25T00:00:00.000Z",
+      "modified": "2024-04-25T00:00:00.000Z",
+      "name": "33617f0ac01a0f7fa5f64bd8edef737f678c44e677e4a2fb23c6b8a3bcd39fa2",
+      "pattern": "[file:hashes.'SHA-256' = '33617f0ac01a0f7fa5f64bd8edef737f678c44e677e4a2fb23c6b8a3bcd39fa2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37bf2e08-d458-584e-835f-2af2cf1c9014",
+      "created": "2024-04-25T00:00:00.000Z",
+      "modified": "2024-04-25T00:00:00.000Z",
+      "name": "45c991529a421104f2edf03d92e01d95774bf54325f9107dd4139505912a0c1e",
+      "pattern": "[file:hashes.'SHA-256' = '45c991529a421104f2edf03d92e01d95774bf54325f9107dd4139505912a0c1e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0c5c7a4-b32c-5db8-ab0a-bb0616aaaa74",
+      "created": "2024-04-25T00:00:00.000Z",
+      "modified": "2024-04-25T00:00:00.000Z",
+      "name": "977a9024962102b02128d391c0543c63328d3f26701eca1a5d282af4d493dc2e",
+      "pattern": "[file:hashes.'SHA-256' = '977a9024962102b02128d391c0543c63328d3f26701eca1a5d282af4d493dc2e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--311661ce-b28f-5ca0-8895-60c9790df8cc",
+      "created": "2024-04-25T00:00:00.000Z",
+      "modified": "2024-04-25T00:00:00.000Z",
+      "name": "f9ca12321fb91157cce8513e935810d1c2005ab0739322b474f0cb4af2605d16",
+      "pattern": "[file:hashes.'SHA-256' = 'f9ca12321fb91157cce8513e935810d1c2005ab0739322b474f0cb4af2605d16']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bbd8b6c-709e-560b-bafe-2eb05e289ef1",
+      "created": "2024-04-25T00:00:00.000Z",
+      "modified": "2024-04-25T00:00:00.000Z",
+      "name": "http://147.124.214.131:1244/pdown",
+      "pattern": "[url:value = 'http://147.124.214.131:1244/pdown']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2024-04-25T00:00:00.000Z",
+      "modified": "2024-04-25T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2024-04-25T00:00:00.000Z",
+      "modified": "2024-04-25T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

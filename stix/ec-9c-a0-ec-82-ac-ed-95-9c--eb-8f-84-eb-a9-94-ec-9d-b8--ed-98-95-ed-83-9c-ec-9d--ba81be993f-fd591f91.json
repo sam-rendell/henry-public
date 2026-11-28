@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--d2fb442e-dc1e-50f5-a560-9d126ed40559",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cabac30d-2858-5295-beab-52ac732df2ad",
+      "created": "2021-11-02T00:00:00.000Z",
+      "modified": "2021-11-02T00:00:00.000Z",
+      "name": "Malicious word document using external link with similar domain type",
+      "published": "2021-11-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e29a6413-7e79-57ed-9b9b-e6d2097e77d2",
+        "indicator--f57346c4-48c8-587b-be06-55232dd0d689",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e29a6413-7e79-57ed-9b9b-e6d2097e77d2",
+      "created": "2021-11-02T00:00:00.000Z",
+      "modified": "2021-11-02T00:00:00.000Z",
+      "name": "http://schemas.openxmlformats.org/officedocument/2006/relationships/attachedtemplate",
+      "pattern": "[url:value = 'http://schemas.openxmlformats.org/officedocument/2006/relationships/attachedtemplate']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f57346c4-48c8-587b-be06-55232dd0d689",
+      "created": "2021-11-02T00:00:00.000Z",
+      "modified": "2021-11-02T00:00:00.000Z",
+      "name": "kr2959.atwebpages.com",
+      "pattern": "[domain-name:value = 'kr2959.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-11-02T00:00:00.000Z",
+      "modified": "2021-11-02T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

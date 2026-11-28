@@ -1,0 +1,168 @@
+{
+  "type": "bundle",
+  "id": "bundle--a3f3e393-3007-56e2-9288-07fcb384f9dc",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e065c268-09a3-53f1-9409-be61a5e28989",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "Lazarus targets your Bitcoin with social engineering techniques!",
+      "published": "2019-08-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f4583858-1977-566b-bac3-34b59346a96c",
+        "indicator--35ae23fb-7880-52cb-be04-1b07d907ee2e",
+        "indicator--f9dc8793-9ff6-5eba-b67a-bb3e5a0f29f6",
+        "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
+        "indicator--20a853f5-abd9-5eeb-844c-24c088899044",
+        "indicator--8d28afff-f294-50ac-ac49-67d33b27fdba",
+        "indicator--a23836ff-a5d9-59c4-8e39-3ea2b3ad6bc2",
+        "indicator--a170f9d2-5262-51cd-a28a-5deea3bf1486",
+        "indicator--d89377bd-044d-5831-a64e-3995b19905a8",
+        "indicator--bb69e0a3-9600-5176-abd1-1d1c66ce9ab1",
+        "indicator--f79f5710-970d-5b00-9f23-ea4f5b584712",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4583858-1977-566b-bac3-34b59346a96c",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "89423ec34da7c2f78b80847def65d767",
+      "pattern": "[file:hashes.MD5 = '89423ec34da7c2f78b80847def65d767']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35ae23fb-7880-52cb-be04-1b07d907ee2e",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "9010355538d681a6224ee113ffc89f76",
+      "pattern": "[file:hashes.MD5 = '9010355538d681a6224ee113ffc89f76']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9dc8793-9ff6-5eba-b67a-bb3e5a0f29f6",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "alnagm-press.com",
+      "pattern": "[domain-name:value = 'alnagm-press.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "bin0001.ps",
+      "pattern": "[domain-name:value = 'bin0001.ps']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20a853f5-abd9-5eeb-844c-24c088899044",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "elsouq.org",
+      "pattern": "[domain-name:value = 'elsouq.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d28afff-f294-50ac-ac49-67d33b27fdba",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "https://alnagm-press.com/wp-content/plugins/cloudflare/list.php",
+      "pattern": "[url:value = 'https://alnagm-press.com/wp-content/plugins/cloudflare/list.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a23836ff-a5d9-59c4-8e39-3ea2b3ad6bc2",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "https://elsouq.org/aramex/left.php",
+      "pattern": "[url:value = 'https://elsouq.org/aramex/left.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a170f9d2-5262-51cd-a28a-5deea3bf1486",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "https://swedishmassageamsterdam.nl/wp-content/themes/top.php",
+      "pattern": "[url:value = 'https://swedishmassageamsterdam.nl/wp-content/themes/top.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d89377bd-044d-5831-a64e-3995b19905a8",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "https://www.youdermoscopy.org/media/fly.avi",
+      "pattern": "[url:value = 'https://www.youdermoscopy.org/media/fly.avi']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb69e0a3-9600-5176-abd1-1d1c66ce9ab1",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "https://www.youdermoscopy.org/media/fly312.avi",
+      "pattern": "[url:value = 'https://www.youdermoscopy.org/media/fly312.avi']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f79f5710-970d-5b00-9f23-ea4f5b584712",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "swedishmassageamsterdam.nl",
+      "pattern": "[domain-name:value = 'swedishmassageamsterdam.nl']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2019-08-30T00:00:00.000Z",
+      "modified": "2019-08-30T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

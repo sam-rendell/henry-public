@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--32aadbe1-1e28-5315-8aa5-febc5145c62c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a77d3a55-fe3d-580f-8fb3-dd84417589ec",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "Operation Flash Cobra",
+      "published": "2020-05-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ce52f00c-1f7a-5a2c-b121-7daa5ecc4b63",
+        "indicator--a20c92ca-6bb5-5da2-945a-6d3217fc42bf",
+        "indicator--5d769d2c-9a36-55c4-88d4-3b6af897b904",
+        "indicator--e29a6413-7e79-57ed-9b9b-e6d2097e77d2",
+        "indicator--e44dd0dd-7f78-5a05-857c-a346d84529e6",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce52f00c-1f7a-5a2c-b121-7daa5ecc4b63",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "3bfa9cc97da10598521b342961df8f5f68c7388fa117345eeb516eaa837bb4d6",
+      "pattern": "[file:hashes.'SHA-256' = '3bfa9cc97da10598521b342961df8f5f68c7388fa117345eeb516eaa837bb4d6']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a20c92ca-6bb5-5da2-945a-6d3217fc42bf",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "astedams.it",
+      "pattern": "[domain-name:value = 'astedams.it']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d769d2c-9a36-55c4-88d4-3b6af897b904",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "elite4print.com",
+      "pattern": "[domain-name:value = 'elite4print.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e29a6413-7e79-57ed-9b9b-e6d2097e77d2",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "http://schemas.openxmlformats.org/officedocument/2006/relationships/attachedtemplate",
+      "pattern": "[url:value = 'http://schemas.openxmlformats.org/officedocument/2006/relationships/attachedtemplate']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e44dd0dd-7f78-5a05-857c-a346d84529e6",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "https://od.lk/d/mzbfmja1njc0oddf/pubmaterial.dotm",
+      "pattern": "[url:value = 'https://od.lk/d/mzbfmja1njc0oddf/pubmaterial.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

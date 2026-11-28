@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--454fff1a-ac5b-5c26-a526-2cf5ccb8508a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f77254a5-3b3b-518d-855a-bf877362f8b3",
+      "created": "2022-09-26T00:00:00.000Z",
+      "modified": "2022-09-26T00:00:00.000Z",
+      "name": "Lazarus ‘Operation In(ter)ception’ Targets macOS Users Dreaming of Jobs in Crypto",
+      "published": "2022-09-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--237b74eb-a8ed-5e69-b47b-0bfa2f6da836",
+        "indicator--ac3d96e7-b393-537a-900a-69d5ff9028a1",
+        "indicator--dd7b6045-7f3f-5fba-83c6-e8655572104d",
+        "indicator--f2d9417c-4f53-5539-92da-5b2af3b913a8",
+        "indicator--c52d2df8-a136-58a0-b3a7-d0d1da998745",
+        "indicator--bd16d630-ccc1-557a-8ddc-ee566cc14047",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--237b74eb-a8ed-5e69-b47b-0bfa2f6da836",
+      "created": "2022-09-26T00:00:00.000Z",
+      "modified": "2022-09-26T00:00:00.000Z",
+      "name": "1b32f332e7fc91252181f0626da05ae989095d71",
+      "pattern": "[file:hashes.'SHA-1' = '1b32f332e7fc91252181f0626da05ae989095d71']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac3d96e7-b393-537a-900a-69d5ff9028a1",
+      "created": "2022-09-26T00:00:00.000Z",
+      "modified": "2022-09-26T00:00:00.000Z",
+      "name": "1f0f9020f72aa5a38a89ffd6cd000ed8a2b49edc",
+      "pattern": "[file:hashes.'SHA-1' = '1f0f9020f72aa5a38a89ffd6cd000ed8a2b49edc']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd7b6045-7f3f-5fba-83c6-e8655572104d",
+      "created": "2022-09-26T00:00:00.000Z",
+      "modified": "2022-09-26T00:00:00.000Z",
+      "name": "65b7091af6279cf0e426a7b9bdc4591679420380",
+      "pattern": "[file:hashes.'SHA-1' = '65b7091af6279cf0e426a7b9bdc4591679420380']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2d9417c-4f53-5539-92da-5b2af3b913a8",
+      "created": "2022-09-26T00:00:00.000Z",
+      "modified": "2022-09-26T00:00:00.000Z",
+      "name": "a57684cc460d4fc202b8a33870630414b3bbfafc",
+      "pattern": "[file:hashes.'SHA-1' = 'a57684cc460d4fc202b8a33870630414b3bbfafc']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c52d2df8-a136-58a0-b3a7-d0d1da998745",
+      "created": "2022-09-26T00:00:00.000Z",
+      "modified": "2022-09-26T00:00:00.000Z",
+      "name": "concrecapital.com",
+      "pattern": "[domain-name:value = 'concrecapital.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd16d630-ccc1-557a-8ddc-ee566cc14047",
+      "created": "2022-09-26T00:00:00.000Z",
+      "modified": "2022-09-26T00:00:00.000Z",
+      "name": "market.contradecapital.com",
+      "pattern": "[domain-name:value = 'market.contradecapital.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-09-26T00:00:00.000Z",
+      "modified": "2022-09-26T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2022-09-26T00:00:00.000Z",
+      "modified": "2022-09-26T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "type": "bundle",
+  "id": "bundle--04836df0-10d2-5bc5-be74-4cdfe03b4e1d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--269868a8-3d6a-52aa-bb68-e767e1728d8f",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "Konni APT organization launches attack disguised as Russian document",
+      "published": "2019-08-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--06007d43-5a4b-5160-8bca-f7e40a68fe07",
+        "indicator--b753ae78-3a58-5185-9d23-54a679160324",
+        "indicator--6a69adac-f382-508c-b1df-9c62860ad11a",
+        "indicator--8f18bfa1-f486-5eaa-9f6e-871620fe398e",
+        "indicator--ddbd1946-1a86-5637-aeda-66066eccde9d",
+        "indicator--87539127-c9c5-5ab5-bdfe-2484cc5f83cd",
+        "indicator--e66411b8-46aa-51a8-8a09-dc2abf6c1305",
+        "indicator--88a4ef5e-c1ef-5755-ae5f-141dc8dbd111",
+        "indicator--297962b0-c00b-58f9-8a92-2cfe1e840240",
+        "indicator--b6cf6f69-9f98-5949-be88-4489e612a624",
+        "indicator--2b51c452-eb40-59b5-8442-e31a0fdda9f8",
+        "indicator--ac2023b5-ff50-5350-9c39-66f85c1e73a3",
+        "indicator--179a8640-76d8-5349-8009-a3e72b05e5e6",
+        "indicator--679a1c62-d268-5e42-a936-949db283672b",
+        "indicator--c2768f09-42c3-53d0-ac1b-abb444e5881a",
+        "indicator--7904ae8d-ab20-5534-98fd-71c4a6113551",
+        "indicator--7e119346-9cf8-5c73-bc25-292ca34d3857",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06007d43-5a4b-5160-8bca-f7e40a68fe07",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "1apps.com",
+      "pattern": "[domain-name:value = '1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b753ae78-3a58-5185-9d23-54a679160324",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "4c201f9949804e90f94fe91882cb8aad3e7daf496a7f4e792b9c7fed95ab0726",
+      "pattern": "[file:hashes.'SHA-256' = '4c201f9949804e90f94fe91882cb8aad3e7daf496a7f4e792b9c7fed95ab0726']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a69adac-f382-508c-b1df-9c62860ad11a",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "660a640e702606341ab0d42724380322",
+      "pattern": "[file:hashes.MD5 = '660a640e702606341ab0d42724380322']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f18bfa1-f486-5eaa-9f6e-871620fe398e",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "68b080cdc748e9357e75a65fba30eaa7",
+      "pattern": "[file:hashes.MD5 = '68b080cdc748e9357e75a65fba30eaa7']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddbd1946-1a86-5637-aeda-66066eccde9d",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "8da5b75b6380a41eee3a399c43dfe0d99eeefaa1fd21027a07b1ecaa4cd96fdd",
+      "pattern": "[file:hashes.'SHA-256' = '8da5b75b6380a41eee3a399c43dfe0d99eeefaa1fd21027a07b1ecaa4cd96fdd']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87539127-c9c5-5ab5-bdfe-2484cc5f83cd",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "c313a3aca90a614dd0ff6ce28c6ae2f0",
+      "pattern": "[file:hashes.MD5 = 'c313a3aca90a614dd0ff6ce28c6ae2f0']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e66411b8-46aa-51a8-8a09-dc2abf6c1305",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "clean.1apps.com",
+      "pattern": "[domain-name:value = 'clean.1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88a4ef5e-c1ef-5755-ae5f-141dc8dbd111",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "ftpupload.net",
+      "pattern": "[domain-name:value = 'ftpupload.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--297962b0-c00b-58f9-8a92-2cfe1e840240",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "handicap.eu5.org",
+      "pattern": "[domain-name:value = 'handicap.eu5.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6cf6f69-9f98-5949-be88-4489e612a624",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "http://clean.1apps.com/1.txt",
+      "pattern": "[url:value = 'http://clean.1apps.com/1.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b51c452-eb40-59b5-8442-e31a0fdda9f8",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "http://clean.1apps.com/2.txt",
+      "pattern": "[url:value = 'http://clean.1apps.com/2.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac2023b5-ff50-5350-9c39-66f85c1e73a3",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "http://clean.1apps.com/3.txt",
+      "pattern": "[url:value = 'http://clean.1apps.com/3.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--179a8640-76d8-5349-8009-a3e72b05e5e6",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "http://clean.1apps.com/4.txt",
+      "pattern": "[url:value = 'http://clean.1apps.com/4.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--679a1c62-d268-5e42-a936-949db283672b",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "http://handicap.eu5.org/1.txt",
+      "pattern": "[url:value = 'http://handicap.eu5.org/1.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2768f09-42c3-53d0-ac1b-abb444e5881a",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "http://handicap.eu5.org/2.txt",
+      "pattern": "[url:value = 'http://handicap.eu5.org/2.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7904ae8d-ab20-5534-98fd-71c4a6113551",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "http://handicap.eu5.org/3.txt",
+      "pattern": "[url:value = 'http://handicap.eu5.org/3.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e119346-9cf8-5c73-bc25-292ca34d3857",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "http://handicap.eu5.org/4.txt",
+      "pattern": "[url:value = 'http://handicap.eu5.org/4.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-08-19T00:00:00.000Z",
+      "modified": "2019-08-19T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

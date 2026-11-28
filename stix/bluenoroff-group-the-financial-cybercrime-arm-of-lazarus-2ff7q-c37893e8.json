@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--53818210-2570-564f-af97-69c386dad54e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ed4557c2-a109-5b31-97f1-370fee6809ec",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "BlueNoroff Group: The Financial Cybercrime Arm of Lazarus",
+      "published": "2026-01-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--7f043047-8fee-58b5-b3eb-d6a8a2c11661",
+        "indicator--a21deb34-8740-5988-b9c0-9c9bb05cb230",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f043047-8fee-58b5-b3eb-d6a8a2c11661",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "support.video-meeting.online",
+      "pattern": "[domain-name:value = 'support.video-meeting.online']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a21deb34-8740-5988-b9c0-9c9bb05cb230",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "swissborg.blog",
+      "pattern": "[domain-name:value = 'swissborg.blog']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

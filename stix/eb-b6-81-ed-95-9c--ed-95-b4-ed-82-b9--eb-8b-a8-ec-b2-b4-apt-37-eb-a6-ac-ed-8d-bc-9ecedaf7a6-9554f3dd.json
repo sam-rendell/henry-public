@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--ddb19106-7444-550f-a2f1-19e0f8387e10",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b38b11fb-0896-5255-b5f0-db8ffdf4204d",
+      "created": "2025-08-11T00:00:00.000Z",
+      "modified": "2025-08-11T00:00:00.000Z",
+      "name": "RokRAT malware created by North Korean hacking group APT37/Reaper: grain sales office operations status HWP",
+      "published": "2025-08-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b68e37c1-7a92-5a62-a81e-6c5c7be414f7",
+        "indicator--2788212b-eec3-5af8-b3c3-9ad5a9334c47",
+        "indicator--e93d79fc-2c31-5a53-9d8c-7bfb92d42eb6",
+        "indicator--eaf0802a-0d49-5ad7-8e46-54b943299f7f",
+        "indicator--54e8b4a6-ffd3-596f-bb22-5f2412bdcb42",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b68e37c1-7a92-5a62-a81e-6c5c7be414f7",
+      "created": "2025-08-11T00:00:00.000Z",
+      "modified": "2025-08-11T00:00:00.000Z",
+      "name": "217.60.37.55",
+      "pattern": "[ipv4-addr:value = '217.60.37.55']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2788212b-eec3-5af8-b3c3-9ad5a9334c47",
+      "created": "2025-08-11T00:00:00.000Z",
+      "modified": "2025-08-11T00:00:00.000Z",
+      "name": "47c1cfc2380c3fa6c8283160707544fb",
+      "pattern": "[file:hashes.MD5 = '47c1cfc2380c3fa6c8283160707544fb']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e93d79fc-2c31-5a53-9d8c-7bfb92d42eb6",
+      "created": "2025-08-11T00:00:00.000Z",
+      "modified": "2025-08-11T00:00:00.000Z",
+      "name": "71620bd3d6462e901324f08e97bebd0ab0e186eb738a49cc055e201d54c2f93e",
+      "pattern": "[file:hashes.'SHA-256' = '71620bd3d6462e901324f08e97bebd0ab0e186eb738a49cc055e201d54c2f93e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eaf0802a-0d49-5ad7-8e46-54b943299f7f",
+      "created": "2025-08-11T00:00:00.000Z",
+      "modified": "2025-08-11T00:00:00.000Z",
+      "name": "f20674ffc0267222555a0a23b580ee00bdebda97",
+      "pattern": "[file:hashes.'SHA-1' = 'f20674ffc0267222555a0a23b580ee00bdebda97']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54e8b4a6-ffd3-596f-bb22-5f2412bdcb42",
+      "created": "2025-08-11T00:00:00.000Z",
+      "modified": "2025-08-11T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/1g6r30n41l2s0(e)4rjfmiy/father.jpg?rlkey=u7r6vb9ies3wgndj(6)wiym3qib&st=nw4x8j02&dl=0",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/1g6r30n41l2s0(e)4rjfmiy/father.jpg?rlkey=u7r6vb9ies3wgndj(6)wiym3qib&st=nw4x8j02&dl=0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-08-11T00:00:00.000Z",
+      "modified": "2025-08-11T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-08-11T00:00:00.000Z",
+      "modified": "2025-08-11T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

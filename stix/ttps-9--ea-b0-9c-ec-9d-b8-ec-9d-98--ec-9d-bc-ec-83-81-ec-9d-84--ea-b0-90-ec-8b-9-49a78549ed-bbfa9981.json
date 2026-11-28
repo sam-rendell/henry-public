@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--fca8f00b-b8a7-5182-9bb4-805ecbf822e7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6e33393e-4aa3-5964-b480-2bb84798ee6c",
+      "created": "2022-12-05T00:00:00.000Z",
+      "modified": "2022-12-05T00:00:00.000Z",
+      "name": "TTPs #9: Analysis of attack strategies for monitoring individuals’ daily lives",
+      "published": "2022-12-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6b7f75ab-a501-5505-9473-f7fb17b8d76a",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b7f75ab-a501-5505-9473-f7fb17b8d76a",
+      "created": "2022-12-05T00:00:00.000Z",
+      "modified": "2022-12-05T00:00:00.000Z",
+      "name": "f04ce99784874947978bd2947738ac92",
+      "pattern": "[file:hashes.MD5 = 'f04ce99784874947978bd2947738ac92']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2022-12-05T00:00:00.000Z",
+      "modified": "2022-12-05T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

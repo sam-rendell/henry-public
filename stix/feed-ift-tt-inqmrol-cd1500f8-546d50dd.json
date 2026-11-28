@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--8c93a22e-466e-5536-b0c8-ac4488da23f9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bc92fc94-7aaa-5d80-8227-736025ceef9b",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "From GAPIUpdate to Odyssey Stealer: inside a macOS wallet-theft chain",
+      "published": "2026-09-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--dbed3b6a-560f-566e-b833-78080708e2f5",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbed3b6a-560f-566e-b833-78080708e2f5",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "https://github.com/ariasalmonterachel13/gapi/releases/download/12.05/gapiupdate.dmg",
+      "pattern": "[url:value = 'https://github.com/ariasalmonterachel13/gapi/releases/download/12.05/gapiupdate.dmg']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

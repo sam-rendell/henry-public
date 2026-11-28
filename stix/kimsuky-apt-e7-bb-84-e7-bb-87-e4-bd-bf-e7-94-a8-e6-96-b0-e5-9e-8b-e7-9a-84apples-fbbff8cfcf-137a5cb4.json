@@ -1,0 +1,159 @@
+{
+  "type": "bundle",
+  "id": "bundle--505dc6bf-7292-5cac-9b73-db0361febb67",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--06438cd7-1399-522e-ad67-f268e7a77e98",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "The Kimsuky APT organization uses the new AppleSeed Android component to disguise itself as security software to attack specific targets in South Korea.",
+      "published": "2021-05-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4397ee31-6f99-5811-90ad-8b29ddb1a409",
+        "indicator--ddcdfcdd-e1e1-5e6a-a7f7-f3459868f37c",
+        "indicator--74b07418-4c10-5782-8eec-89644128ef63",
+        "indicator--68884e23-5284-56f7-96c5-f6c340e80991",
+        "indicator--4d07ec3b-1c7f-5053-a178-081ea1573063",
+        "indicator--a6f6f26e-e373-5585-bc29-e97efee26869",
+        "indicator--94645c45-2dfe-5306-9362-0614c692269d",
+        "indicator--47e965b0-96c9-5662-90b1-14b85891dd1e",
+        "indicator--2f94e21b-bf93-592e-b01e-16da08338e5e",
+        "indicator--e27b6af6-fa02-5b63-b93c-70baec9aaf92",
+        "indicator--f83aa0d9-9b0c-5bd8-bd2b-2801de70b946",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4397ee31-6f99-5811-90ad-8b29ddb1a409",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "14b95dc99e797c6c717bf68440eae720",
+      "pattern": "[file:hashes.MD5 = '14b95dc99e797c6c717bf68440eae720']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddcdfcdd-e1e1-5e6a-a7f7-f3459868f37c",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "2365a48f7d6cf6dcc83195f06ea11b93c955c3a491c60b50ba42788917ba22e2",
+      "pattern": "[file:hashes.'SHA-256' = '2365a48f7d6cf6dcc83195f06ea11b93c955c3a491c60b50ba42788917ba22e2']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74b07418-4c10-5782-8eec-89644128ef63",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "3a4ab11b25961becece1c358029ba611",
+      "pattern": "[file:hashes.MD5 = '3a4ab11b25961becece1c358029ba611']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68884e23-5284-56f7-96c5-f6c340e80991",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "4626ed60dfc8deaf75477bc06bd39be7",
+      "pattern": "[file:hashes.MD5 = '4626ed60dfc8deaf75477bc06bd39be7']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d07ec3b-1c7f-5053-a178-081ea1573063",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "a03598cd616f86998daef034d6be2ec5",
+      "pattern": "[file:hashes.MD5 = 'a03598cd616f86998daef034d6be2ec5']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6f6f26e-e373-5585-bc29-e97efee26869",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "alps.travelmountain.ml",
+      "pattern": "[domain-name:value = 'alps.travelmountain.ml']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94645c45-2dfe-5306-9362-0614c692269d",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "download.riseknite.life",
+      "pattern": "[domain-name:value = 'download.riseknite.life']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47e965b0-96c9-5662-90b1-14b85891dd1e",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "f8e972a26117bd14f5ec4dca9de0244d0bfd29bbbfd9104b2ccdc49fa93416d8",
+      "pattern": "[file:hashes.'SHA-256' = 'f8e972a26117bd14f5ec4dca9de0244d0bfd29bbbfd9104b2ccdc49fa93416d8']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f94e21b-bf93-592e-b01e-16da08338e5e",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "fa4d05e42778581d931f07bb213389f8e885f3c779b9b465ce177dd8750065e2",
+      "pattern": "[file:hashes.'SHA-256' = 'fa4d05e42778581d931f07bb213389f8e885f3c779b9b465ce177dd8750065e2']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e27b6af6-fa02-5b63-b93c-70baec9aaf92",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "http://download.riseknite.life/index.php",
+      "pattern": "[url:value = 'http://download.riseknite.life/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f83aa0d9-9b0c-5bd8-bd2b-2801de70b946",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "onedrive-upload.ikpoo.cf",
+      "pattern": "[domain-name:value = 'onedrive-upload.ikpoo.cf']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

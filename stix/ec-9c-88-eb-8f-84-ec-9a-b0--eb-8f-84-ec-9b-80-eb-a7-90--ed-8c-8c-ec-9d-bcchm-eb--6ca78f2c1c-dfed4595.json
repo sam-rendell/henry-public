@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--8925a9ed-ca6f-5ee9-8246-0045ef0e0513",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a883a79e-a918-54b8-a0a4-7c3ee26da62c",
+      "created": "2022-03-17T00:00:00.000Z",
+      "modified": "2022-03-17T00:00:00.000Z",
+      "name": "APT Attack Distributed via Windows Help File (*.chm)",
+      "published": "2022-03-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--81c01052-ee6b-5207-8698-4a427a0bfd1a",
+        "indicator--a9815448-f81d-5beb-ac8e-e083d269fbea",
+        "indicator--6ef8afcb-5a4c-544a-91e7-79e77f94b543",
+        "indicator--a6b4b480-fee2-5740-b629-8ef155e26732",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81c01052-ee6b-5207-8698-4a427a0bfd1a",
+      "created": "2022-03-17T00:00:00.000Z",
+      "modified": "2022-03-17T00:00:00.000Z",
+      "name": "encorpost.com",
+      "pattern": "[domain-name:value = 'encorpost.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9815448-f81d-5beb-ac8e-e083d269fbea",
+      "created": "2022-03-17T00:00:00.000Z",
+      "modified": "2022-03-17T00:00:00.000Z",
+      "name": "nhn-games.com",
+      "pattern": "[domain-name:value = 'nhn-games.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ef8afcb-5a4c-544a-91e7-79e77f94b543",
+      "created": "2022-03-17T00:00:00.000Z",
+      "modified": "2022-03-17T00:00:00.000Z",
+      "name": "sktelecom.help",
+      "pattern": "[domain-name:value = 'sktelecom.help']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6b4b480-fee2-5740-b629-8ef155e26732",
+      "created": "2022-03-17T00:00:00.000Z",
+      "modified": "2022-03-17T00:00:00.000Z",
+      "name": "want-helper.com",
+      "pattern": "[domain-name:value = 'want-helper.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2022-03-17T00:00:00.000Z",
+      "modified": "2022-03-17T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

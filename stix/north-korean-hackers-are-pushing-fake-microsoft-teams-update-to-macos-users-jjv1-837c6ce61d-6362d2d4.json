@@ -1,0 +1,66 @@
+{
+  "type": "bundle",
+  "id": "bundle--44910c82-4527-557b-a6ad-ec9cbf96aaf0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--406ad033-aac2-5cf6-a078-3dfd932a7bb3",
+      "created": "2025-12-04T00:00:00.000Z",
+      "modified": "2025-12-04T00:00:00.000Z",
+      "name": "North Korean hackers are pushing fake Microsoft Teams Update to macOS users",
+      "published": "2025-12-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1d62ee7a-8bb1-5477-bf40-baecc789949c",
+        "indicator--8c4f88e6-c61a-5d62-a890-7c8c977d145d",
+        "indicator--a3a22d25-5a8e-5659-bb07-4d6abd57a340",
+        "indicator--73d390fc-3cde-5a7f-b575-fc1f76f0a1b5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d62ee7a-8bb1-5477-bf40-baecc789949c",
+      "created": "2025-12-04T00:00:00.000Z",
+      "modified": "2025-12-04T00:00:00.000Z",
+      "name": "14aba88b5f87ab9415bbca855d24abc3f151b819302930897e71e2626e823271",
+      "pattern": "[file:hashes.'SHA-256' = '14aba88b5f87ab9415bbca855d24abc3f151b819302930897e71e2626e823271']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c4f88e6-c61a-5d62-a890-7c8c977d145d",
+      "created": "2025-12-04T00:00:00.000Z",
+      "modified": "2025-12-04T00:00:00.000Z",
+      "name": "81c4ce82fe26e333a46e8a3d876e35b39725bda0a47f9c37ffc956d37da2d8fa",
+      "pattern": "[file:hashes.'SHA-256' = '81c4ce82fe26e333a46e8a3d876e35b39725bda0a47f9c37ffc956d37da2d8fa']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3a22d25-5a8e-5659-bb07-4d6abd57a340",
+      "created": "2025-12-04T00:00:00.000Z",
+      "modified": "2025-12-04T00:00:00.000Z",
+      "name": "9135fb9e74bdb39828bfecf7919430062ce482a523999bd7ff1a368038f32371",
+      "pattern": "[file:hashes.'SHA-256' = '9135fb9e74bdb39828bfecf7919430062ce482a523999bd7ff1a368038f32371']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73d390fc-3cde-5a7f-b575-fc1f76f0a1b5",
+      "created": "2025-12-04T00:00:00.000Z",
+      "modified": "2025-12-04T00:00:00.000Z",
+      "name": "support.ms-live.com",
+      "pattern": "[domain-name:value = 'support.ms-live.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-04T00:00:00.000Z"
+    }
+  ]
+}

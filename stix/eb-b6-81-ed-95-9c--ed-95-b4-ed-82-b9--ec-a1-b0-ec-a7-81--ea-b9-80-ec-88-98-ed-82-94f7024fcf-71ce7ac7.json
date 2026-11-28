@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--84516f1f-e19d-5366-878d-81b58989cfbc",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fb1aec4e-25f1-54c0-a34f-85b06c629fd6",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "Malware created by North Korean hacking organization Kim Suki - KISA Mobile Security (2021.07.1)",
+      "published": "2021-09-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--123ecfae-883a-5dc8-b373-8f87438e03ab",
+        "indicator--f8e29d9a-83f4-5137-9b5c-fe1987311938",
+        "indicator--a0c81d36-3632-5f32-9edf-c09847bf568f",
+        "indicator--736d30aa-c4ad-5646-9106-70e7368c360c",
+        "indicator--b3b59017-1db7-5f2d-8f10-46543f7ed665",
+        "indicator--accd29f3-a69f-5848-8bd1-22de0fd46a7a",
+        "indicator--f2a40377-42db-55a8-835d-bbc420d1fedd",
+        "indicator--def31fe5-3f8f-5897-a59b-b7446635bb77",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--123ecfae-883a-5dc8-b373-8f87438e03ab",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "49.1.1.11",
+      "pattern": "[ipv4-addr:value = '49.1.1.11']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8e29d9a-83f4-5137-9b5c-fe1987311938",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "4d3537c428f49696b78b115a8c2877b8633264d4",
+      "pattern": "[file:hashes.'SHA-1' = '4d3537c428f49696b78b115a8c2877b8633264d4']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0c81d36-3632-5f32-9edf-c09847bf568f",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "app.at-me.ml",
+      "pattern": "[domain-name:value = 'app.at-me.ml']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--736d30aa-c4ad-5646-9106-70e7368c360c",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "c31b38e79c5ee96161527fd72e2672e2ed82c251",
+      "pattern": "[file:hashes.'SHA-1' = 'c31b38e79c5ee96161527fd72e2672e2ed82c251']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3b59017-1db7-5f2d-8f10-46543f7ed665",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "e7caf25de7ce463a6f22ecb8689389ad",
+      "pattern": "[file:hashes.MD5 = 'e7caf25de7ce463a6f22ecb8689389ad']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--accd29f3-a69f-5848-8bd1-22de0fd46a7a",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "fe1a734019f0dc714bd3360e2369853ea97c02f108afe963769318934470967b",
+      "pattern": "[file:hashes.'SHA-256' = 'fe1a734019f0dc714bd3360e2369853ea97c02f108afe963769318934470967b']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2a40377-42db-55a8-835d-bbc420d1fedd",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "http://app.at-me.ml/index.php?m=b&p1=56d92eaa24f68947&p2=a",
+      "pattern": "[url:value = 'http://app.at-me.ml/index.php?m=b&p1=56d92eaa24f68947&p2=a']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--def31fe5-3f8f-5897-a59b-b7446635bb77",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "http://app.at-me.ml/index.php?m=d&p1=56d92eaa24f68947",
+      "pattern": "[url:value = 'http://app.at-me.ml/index.php?m=d&p1=56d92eaa24f68947']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

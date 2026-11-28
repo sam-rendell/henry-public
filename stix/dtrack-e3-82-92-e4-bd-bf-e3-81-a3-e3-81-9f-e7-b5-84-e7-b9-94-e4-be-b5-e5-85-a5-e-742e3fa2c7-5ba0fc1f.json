@@ -1,0 +1,240 @@
+{
+  "type": "bundle",
+  "id": "bundle--4d8f6869-c5cf-52e6-9641-deffb2e2f563",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--250c33d4-7ccf-5027-95b5-8bcc5f30ec08",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "Analysis of organizational intrusion ransom incidents using Dtrack",
+      "published": "2020-11-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4afa4d92-b81a-51e7-81e7-e894be10465c",
+        "indicator--bdd747aa-7ac6-58db-a65b-546e96751681",
+        "indicator--e9d90d9c-40a7-5f35-a8ed-c1751f832eaf",
+        "indicator--74de23f8-12fe-59b9-839d-f97de7209761",
+        "indicator--5ebbdc06-ee6b-5d89-8128-bc2eb87997c6",
+        "indicator--9a5fc2fd-750b-5cd8-b1a5-36068e1c2638",
+        "indicator--c3d1e119-5e01-5185-ae37-57b7eddf4ccc",
+        "indicator--7e235e82-7bdc-574a-a19f-75e46ff0f836",
+        "indicator--3bcd2222-f521-5927-81fc-97b1091e3bd5",
+        "indicator--37817d9c-ac45-5661-a413-f7153c2a5514",
+        "indicator--4bdeec8c-7b08-55d8-b907-846d24cc3374",
+        "indicator--f6c96ef0-b743-55fc-94fa-174ff01d201c",
+        "indicator--04f65b19-feac-56d2-8e50-bd382e7c5314",
+        "indicator--433c96c4-7be5-5bb0-8406-cf6ba8c592ee",
+        "indicator--4af44b12-f28d-5a84-a3c7-23749f053340",
+        "indicator--0c08b9d3-c4b7-5b05-a2a9-2c30999d4447",
+        "indicator--3b738f02-0627-5523-9560-0f0c88e1383a",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4afa4d92-b81a-51e7-81e7-e894be10465c",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "176.123.3.108",
+      "pattern": "[ipv4-addr:value = '176.123.3.108']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bdd747aa-7ac6-58db-a65b-546e96751681",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "859f845ee7c741f34ce8bd53d0fe806eccc2395fc413077605fae3db822094b4",
+      "pattern": "[file:hashes.'SHA-256' = '859f845ee7c741f34ce8bd53d0fe806eccc2395fc413077605fae3db822094b4']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9d90d9c-40a7-5f35-a8ed-c1751f832eaf",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "85d8822ea120dc87321400d03b527ce14fc308abec3da2d9e6ddff77a810319d",
+      "pattern": "[file:hashes.'SHA-256' = '85d8822ea120dc87321400d03b527ce14fc308abec3da2d9e6ddff77a810319d']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74de23f8-12fe-59b9-839d-f97de7209761",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "b72c2c98b4679c05706a07e069d75fb2a07a95c5c9009bb953a4ee414fa56e15",
+      "pattern": "[file:hashes.'SHA-256' = 'b72c2c98b4679c05706a07e069d75fb2a07a95c5c9009bb953a4ee414fa56e15']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ebbdc06-ee6b-5d89-8128-bc2eb87997c6",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "de9ef08a148305963accb8a64eb22117916aa42ab0eddf60ccb8850468a194fc",
+      "pattern": "[file:hashes.'SHA-256' = 'de9ef08a148305963accb8a64eb22117916aa42ab0eddf60ccb8850468a194fc']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a5fc2fd-750b-5cd8-b1a5-36068e1c2638",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "f91f2a7e1944734371562f18b066f193605e07223aab90bd1e8925e23bbeaa1c",
+      "pattern": "[file:hashes.'SHA-256' = 'f91f2a7e1944734371562f18b066f193605e07223aab90bd1e8925e23bbeaa1c']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3d1e119-5e01-5185-ae37-57b7eddf4ccc",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "http://176.123.3.108/9iok",
+      "pattern": "[url:value = 'http://176.123.3.108/9iok']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e235e82-7bdc-574a-a19f-75e46ff0f836",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "http://176.123.3.108/px3a",
+      "pattern": "[url:value = 'http://176.123.3.108/px3a']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3bcd2222-f521-5927-81fc-97b1091e3bd5",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "http://66.42.98.220:12345/test/install.bat",
+      "pattern": "[url:value = 'http://66.42.98.220:12345/test/install.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37817d9c-ac45-5661-a413-f7153c2a5514",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "http://66.42.98.220:12345/test/storesyncsvc.dll",
+      "pattern": "[url:value = 'http://66.42.98.220:12345/test/storesyncsvc.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4bdeec8c-7b08-55d8-b907-846d24cc3374",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "http://91.208.184.78/2.exe",
+      "pattern": "[url:value = 'http://91.208.184.78/2.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6c96ef0-b743-55fc-94fa-174ff01d201c",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "http://ussainc.org/includes/database/mysql/libssh.php",
+      "pattern": "[url:value = 'http://ussainc.org/includes/database/mysql/libssh.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04f65b19-feac-56d2-8e50-bd382e7c5314",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "http://www.tastygoodness.net/modules/dashboard/dashboard.module.php",
+      "pattern": "[url:value = 'http://www.tastygoodness.net/modules/dashboard/dashboard.module.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--433c96c4-7be5-5bb0-8406-cf6ba8c592ee",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "https://mail.gietriangle.org/public/src3.png",
+      "pattern": "[url:value = 'https://mail.gietriangle.org/public/src3.png']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4af44b12-f28d-5a84-a3c7-23749f053340",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "mail.gietriangle.org",
+      "pattern": "[domain-name:value = 'mail.gietriangle.org']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c08b9d3-c4b7-5b05-a2a9-2c30999d4447",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "ussainc.org",
+      "pattern": "[domain-name:value = 'ussainc.org']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b738f02-0627-5523-9560-0f0c88e1383a",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "www.tastygoodness.net",
+      "pattern": "[domain-name:value = 'www.tastygoodness.net']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2020-11-27T00:00:00.000Z",
+      "modified": "2020-11-27T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    }
+  ]
+}

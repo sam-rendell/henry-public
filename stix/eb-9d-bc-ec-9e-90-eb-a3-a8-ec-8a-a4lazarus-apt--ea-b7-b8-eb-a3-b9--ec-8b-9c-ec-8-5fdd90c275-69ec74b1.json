@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--9ad53b22-940e-5ea2-a4b9-0dd84f6b07a4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4a9f4e03-4e5f-598a-bdd3-edf3d52d92e6",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "Lazarus APT group reappears with APT operation ‘Operation Movie Coin' impersonating system porting specifications",
+      "published": "2019-07-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--13b3c628-824b-5070-9877-d6d4b07435a3",
+        "indicator--36290231-9867-5ca1-b12b-5cc6b8cdb798",
+        "indicator--f9e09630-a312-5492-9ff7-0f19828d6d4c",
+        "indicator--02b89d4d-26e0-5bcc-8769-6847bb1973c4",
+        "indicator--3fb3be99-925e-53ed-944e-f30226a3c94c",
+        "indicator--98e44b4f-60d9-5bd5-a835-7bac95063df6",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13b3c628-824b-5070-9877-d6d4b07435a3",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "881b27e55898f95d489bc0d6d4f47ed4",
+      "pattern": "[file:hashes.MD5 = '881b27e55898f95d489bc0d6d4f47ed4']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36290231-9867-5ca1-b12b-5cc6b8cdb798",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "https://technokain.com/ads/adshow1.dat",
+      "pattern": "[url:value = 'https://technokain.com/ads/adshow1.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9e09630-a312-5492-9ff7-0f19828d6d4c",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "https://technokain.com/ads/adshow2.dat",
+      "pattern": "[url:value = 'https://technokain.com/ads/adshow2.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02b89d4d-26e0-5bcc-8769-6847bb1973c4",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "https://www.adhyatmikpunarjagran.org/wp-includes/text/about.php",
+      "pattern": "[url:value = 'https://www.adhyatmikpunarjagran.org/wp-includes/text/about.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3fb3be99-925e-53ed-944e-f30226a3c94c",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "https://www.payngrab.com/wordpress/wp-content/plugins/megamenu/about.php",
+      "pattern": "[url:value = 'https://www.payngrab.com/wordpress/wp-content/plugins/megamenu/about.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98e44b4f-60d9-5bd5-a835-7bac95063df6",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "https://www.weeklyexperts.com/wp-content/plugins/revslider/about.php",
+      "pattern": "[url:value = 'https://www.weeklyexperts.com/wp-content/plugins/revslider/about.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

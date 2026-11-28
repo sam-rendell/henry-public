@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--1e986ea6-b8d4-5d88-9b2a-c0762db2468b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--52e7c4cd-5d8e-56ac-9b01-f704dd21f021",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "Breaking Down the Axios Supply Chain Attack",
+      "published": "2026-04-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+        "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
+        "indicator--41f24d15-0526-542c-aa2e-8aae186397c9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "142.11.206.73",
+      "pattern": "[ipv4-addr:value = '142.11.206.73']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "http://sfrclak.com:8000/6202033",
+      "pattern": "[url:value = 'http://sfrclak.com:8000/6202033']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "sfrclak.com",
+      "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    }
+  ]
+}

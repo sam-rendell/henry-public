@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--76b2a2e6-2ac6-5323-9843-4e01c644ac3d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6568e753-c5d7-5367-a4f3-f039cf48deac",
+      "created": "2021-06-03T00:00:00.000Z",
+      "modified": "2021-06-03T00:00:00.000Z",
+      "name": "Kimsuky APT Group Distributes Fake Security App Disguised as KISA Security Program",
+      "published": "2021-06-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--47960d5e-de0a-538d-81fe-b95c7a3e2b99",
+        "indicator--a0c81d36-3632-5f32-9edf-c09847bf568f",
+        "indicator--accd29f3-a69f-5848-8bd1-22de0fd46a7a",
+        "indicator--a2bef1c5-ae62-5833-a90c-b234d71a5571",
+        "indicator--b19b8c45-3fb5-5981-846f-9adc12a88b9a",
+        "indicator--f2a40377-42db-55a8-835d-bbc420d1fedd",
+        "indicator--82f22a2d-3c30-54a2-8876-163c0e2923ed",
+        "indicator--def31fe5-3f8f-5897-a59b-b7446635bb77",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47960d5e-de0a-538d-81fe-b95c7a3e2b99",
+      "created": "2021-06-03T00:00:00.000Z",
+      "modified": "2021-06-03T00:00:00.000Z",
+      "name": "amibreached.com",
+      "pattern": "[domain-name:value = 'amibreached.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0c81d36-3632-5f32-9edf-c09847bf568f",
+      "created": "2021-06-03T00:00:00.000Z",
+      "modified": "2021-06-03T00:00:00.000Z",
+      "name": "app.at-me.ml",
+      "pattern": "[domain-name:value = 'app.at-me.ml']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--accd29f3-a69f-5848-8bd1-22de0fd46a7a",
+      "created": "2021-06-03T00:00:00.000Z",
+      "modified": "2021-06-03T00:00:00.000Z",
+      "name": "fe1a734019f0dc714bd3360e2369853ea97c02f108afe963769318934470967b",
+      "pattern": "[file:hashes.'SHA-256' = 'fe1a734019f0dc714bd3360e2369853ea97c02f108afe963769318934470967b']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2bef1c5-ae62-5833-a90c-b234d71a5571",
+      "created": "2021-06-03T00:00:00.000Z",
+      "modified": "2021-06-03T00:00:00.000Z",
+      "name": "http://app.at-me.ml/",
+      "pattern": "[url:value = 'http://app.at-me.ml/']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b19b8c45-3fb5-5981-846f-9adc12a88b9a",
+      "created": "2021-06-03T00:00:00.000Z",
+      "modified": "2021-06-03T00:00:00.000Z",
+      "name": "http://app.at-me.ml/index.php",
+      "pattern": "[url:value = 'http://app.at-me.ml/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2a40377-42db-55a8-835d-bbc420d1fedd",
+      "created": "2021-06-03T00:00:00.000Z",
+      "modified": "2021-06-03T00:00:00.000Z",
+      "name": "http://app.at-me.ml/index.php?m=b&p1=56d92eaa24f68947&p2=a",
+      "pattern": "[url:value = 'http://app.at-me.ml/index.php?m=b&p1=56d92eaa24f68947&p2=a']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82f22a2d-3c30-54a2-8876-163c0e2923ed",
+      "created": "2021-06-03T00:00:00.000Z",
+      "modified": "2021-06-03T00:00:00.000Z",
+      "name": "http://app.at-me.ml/index.php?m=c&p1=3666e8b2182d8249",
+      "pattern": "[url:value = 'http://app.at-me.ml/index.php?m=c&p1=3666e8b2182d8249']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--def31fe5-3f8f-5897-a59b-b7446635bb77",
+      "created": "2021-06-03T00:00:00.000Z",
+      "modified": "2021-06-03T00:00:00.000Z",
+      "name": "http://app.at-me.ml/index.php?m=d&p1=56d92eaa24f68947",
+      "pattern": "[url:value = 'http://app.at-me.ml/index.php?m=d&p1=56d92eaa24f68947']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-06-03T00:00:00.000Z",
+      "modified": "2021-06-03T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

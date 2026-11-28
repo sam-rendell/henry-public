@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--ee762094-e017-5479-a993-cb07498af880",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--94ec03fa-c775-5bd6-a3f6-f5aadb4025ae",
+      "created": "2024-05-28T00:00:00.000Z",
+      "modified": "2024-05-28T00:00:00.000Z",
+      "name": "Kimsuky phishing site hogmasil.lol impersonating Google and Kakao login flows",
+      "published": "2024-05-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0770fc35-1aa5-57d2-ae29-8de657a67a50",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0770fc35-1aa5-57d2-ae29-8de657a67a50",
+      "created": "2024-05-28T00:00:00.000Z",
+      "modified": "2024-05-28T00:00:00.000Z",
+      "name": "hogmasil.lol",
+      "pattern": "[domain-name:value = 'hogmasil.lol']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-05-28T00:00:00.000Z",
+      "modified": "2024-05-28T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-05-28T00:00:00.000Z",
+      "modified": "2024-05-28T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

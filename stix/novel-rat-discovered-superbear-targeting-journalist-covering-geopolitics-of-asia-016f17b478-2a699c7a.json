@@ -1,0 +1,135 @@
+{
+  "type": "bundle",
+  "id": "bundle--931b658a-a38c-520b-ada0-906525353dff",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--efc615e0-a0f6-5cac-9851-b200b973b233",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "Novel RAT discovered “SuperBear” targeting journalist covering geopolitics of Asia",
+      "published": "2023-09-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--7122b0d1-2208-5ec4-9345-987cca6a8d6f",
+        "indicator--58adc7c3-bf43-56c5-a8ef-e0f866e21757",
+        "indicator--7c4ea777-e271-5dbf-afbe-d05068aeeafc",
+        "indicator--9df2e50e-b33f-5136-b928-1a9324e12ef9",
+        "indicator--f5ca417c-262a-525d-934b-f6b3b14a3a3d",
+        "indicator--c413fcf7-d43d-5e0f-ac7a-5b88d5b0eb9f",
+        "indicator--611441a6-7ba8-52dd-992c-64887a669d83",
+        "indicator--d32dd51f-592e-54de-9a6b-f3b459e9bc8b",
+        "indicator--9cc8200d-3fac-5c30-aeac-d411acf10708",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7122b0d1-2208-5ec4-9345-987cca6a8d6f",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "282e926eb90960a8a807dd0b9e8668e39b38e6961b0023b09f8b56d287ae11cb",
+      "pattern": "[file:hashes.'SHA-256' = '282e926eb90960a8a807dd0b9e8668e39b38e6961b0023b09f8b56d287ae11cb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58adc7c3-bf43-56c5-a8ef-e0f866e21757",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "454cfe3be695d0a387d7877c11d3b224b3e2c7d22fc2f31f349b5c23799967ec",
+      "pattern": "[file:hashes.'SHA-256' = '454cfe3be695d0a387d7877c11d3b224b3e2c7d22fc2f31f349b5c23799967ec']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c4ea777-e271-5dbf-afbe-d05068aeeafc",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "5305b8969b33549b6bd4b68a3f9a2db1e3b21c5497a5d82cec9beaeca007630e",
+      "pattern": "[file:hashes.'SHA-256' = '5305b8969b33549b6bd4b68a3f9a2db1e3b21c5497a5d82cec9beaeca007630e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9df2e50e-b33f-5136-b928-1a9324e12ef9",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "614dda72d95b5dfd732916aec0662598",
+      "pattern": "[file:hashes.MD5 = '614dda72d95b5dfd732916aec0662598']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5ca417c-262a-525d-934b-f6b3b14a3a3d",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "89.117.139.230",
+      "pattern": "[ipv4-addr:value = '89.117.139.230']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c413fcf7-d43d-5e0f-ac7a-5b88d5b0eb9f",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "autoit-script.ru",
+      "pattern": "[domain-name:value = 'autoit-script.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--611441a6-7ba8-52dd-992c-64887a669d83",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "hironchk.com",
+      "pattern": "[domain-name:value = 'hironchk.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d32dd51f-592e-54de-9a6b-f3b459e9bc8b",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "https://syra.forumcommunity.net/?t=55181142",
+      "pattern": "[url:value = 'https://syra.forumcommunity.net/?t=55181142']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9cc8200d-3fac-5c30-aeac-d411acf10708",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "syra.forumcommunity.net",
+      "pattern": "[domain-name:value = 'syra.forumcommunity.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

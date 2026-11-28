@@ -1,0 +1,225 @@
+{
+  "type": "bundle",
+  "id": "bundle--fa7d57ae-695c-558b-b43f-d1b50848d992",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--47edeecc-bd10-526f-9d4c-ce2c892cdfbd",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "New North Korean campaign uses fake coding interviews to steal developer credentials",
+      "published": "2026-07-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--58842f47-386d-59e2-8283-5a76d6cf5d27",
+        "indicator--f4134234-e3c4-5cc6-a818-df39bebce397",
+        "indicator--6a8c823b-913d-5b5d-a61e-9e2247e12986",
+        "indicator--9101cd2e-4f72-551c-83db-aaa311a4faa4",
+        "indicator--0548587f-b6ae-5010-8fab-3a71ae739eb5",
+        "indicator--ac0057be-80b1-5492-9132-4bac36f73706",
+        "indicator--b8063ec4-66ec-5fea-8fc8-f1b70ca7dcd9",
+        "indicator--2b206912-b687-58ea-a1ef-b5a43585bfc6",
+        "indicator--943b506b-c10b-5d76-939f-2e29d606bec5",
+        "indicator--2f915f97-1862-52d7-9903-38ffd2e47f88",
+        "indicator--c6ac499a-068f-5f7c-8063-c2ec45438b92",
+        "indicator--d39bc1dc-62ce-5829-8706-798728c8d000",
+        "indicator--1523e0c8-8ba2-537d-b79c-8dab46fe5c5d",
+        "indicator--db85f8df-3079-5212-b077-9755d31430da",
+        "indicator--fa15e71c-9029-5264-90c9-00f3d3dff7e9",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58842f47-386d-59e2-8283-5a76d6cf5d27",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "188.40.64.61",
+      "pattern": "[ipv4-addr:value = '188.40.64.61']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4134234-e3c4-5cc6-a818-df39bebce397",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "195.26.248.212",
+      "pattern": "[ipv4-addr:value = '195.26.248.212']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a8c823b-913d-5b5d-a61e-9e2247e12986",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "3e6360f83a95540aa2176d279ca4694513afb1e5116a7ffe591c6b5bcf3b9c3c",
+      "pattern": "[file:hashes.'SHA-256' = '3e6360f83a95540aa2176d279ca4694513afb1e5116a7ffe591c6b5bcf3b9c3c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9101cd2e-4f72-551c-83db-aaa311a4faa4",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "4e7639045b4a64de60bfb6312951a5c3dffbd3fb04b84837663242ed27f09864",
+      "pattern": "[file:hashes.'SHA-256' = '4e7639045b4a64de60bfb6312951a5c3dffbd3fb04b84837663242ed27f09864']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0548587f-b6ae-5010-8fab-3a71ae739eb5",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "54bf36910d81ab516037cb3d69d7c85190f90aa0da9e58617799c1fc738dc5a9",
+      "pattern": "[file:hashes.'SHA-256' = '54bf36910d81ab516037cb3d69d7c85190f90aa0da9e58617799c1fc738dc5a9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac0057be-80b1-5492-9132-4bac36f73706",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "96357529d17c4690826d5d4c74deac51743a5388733b3f04004d898f0635ef20",
+      "pattern": "[file:hashes.'SHA-256' = '96357529d17c4690826d5d4c74deac51743a5388733b3f04004d898f0635ef20']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8063ec4-66ec-5fea-8fc8-f1b70ca7dcd9",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "9df01d242ef46adfedf8c35cb7cc67b1d27d7dc4a1ce74ab32e984090d579886",
+      "pattern": "[file:hashes.'SHA-256' = '9df01d242ef46adfedf8c35cb7cc67b1d27d7dc4a1ce74ab32e984090d579886']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b206912-b687-58ea-a1ef-b5a43585bfc6",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "c5aed4c063d4970a03250778da8041da9e0c83d8f22d2f1994da0ad72567ebd9",
+      "pattern": "[file:hashes.'SHA-256' = 'c5aed4c063d4970a03250778da8041da9e0c83d8f22d2f1994da0ad72567ebd9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--943b506b-c10b-5d76-939f-2e29d606bec5",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "cc97517f80f567977300450de11e9a0be53f52657525a20b1091c99fe9e45730",
+      "pattern": "[file:hashes.'SHA-256' = 'cc97517f80f567977300450de11e9a0be53f52657525a20b1091c99fe9e45730']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f915f97-1862-52d7-9903-38ffd2e47f88",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "controller.rightwidth.dev",
+      "pattern": "[domain-name:value = 'controller.rightwidth.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6ac499a-068f-5f7c-8063-c2ec45438b92",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "fb94b2caee2c40635448a98ba0118421e19a400e74ccff73315f8fa42351f53f",
+      "pattern": "[file:hashes.'SHA-256' = 'fb94b2caee2c40635448a98ba0118421e19a400e74ccff73315f8fa42351f53f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d39bc1dc-62ce-5829-8706-798728c8d000",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "file.rightwidth.dev",
+      "pattern": "[domain-name:value = 'file.rightwidth.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1523e0c8-8ba2-537d-b79c-8dab46fe5c5d",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "ldb.rightwidth.dev",
+      "pattern": "[domain-name:value = 'ldb.rightwidth.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db85f8df-3079-5212-b077-9755d31430da",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "rightwidth.dev",
+      "pattern": "[domain-name:value = 'rightwidth.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa15e71c-9029-5264-90c9-00f3d3dff7e9",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "upload.rightwidth.dev",
+      "pattern": "[domain-name:value = 'upload.rightwidth.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

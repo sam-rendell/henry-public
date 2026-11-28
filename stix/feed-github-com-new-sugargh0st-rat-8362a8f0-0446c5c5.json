@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--36077d90-720d-5e82-b19b-5c53858dc9be",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5fa353f4-ac75-5d4d-9904-36cdc8c4321b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "feed-github-com-new-sugargh0st-rat-8362a8f0",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--27b50e33-1d72-5273-96dc-029832039df9",
+        "indicator--73f83f3c-55fb-5e93-8160-e77610e5aa43",
+        "indicator--dad76df2-98e7-5680-a717-c3b81e5a8a3e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27b50e33-1d72-5273-96dc-029832039df9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "7c87451261dfce64fda987eb395694b5330fd958466c46c931440cd9dc227505",
+      "pattern": "[file:hashes.'SHA-256' = '7c87451261dfce64fda987eb395694b5330fd958466c46c931440cd9dc227505']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73f83f3c-55fb-5e93-8160-e77610e5aa43",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "account.drive-google-com.tk",
+      "pattern": "[domain-name:value = 'account.drive-google-com.tk']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dad76df2-98e7-5680-a717-c3b81e5a8a3e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "login.drive-google-com.tk",
+      "pattern": "[domain-name:value = 'login.drive-google-com.tk']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    }
+  ]
+}

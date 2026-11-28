@@ -1,0 +1,183 @@
+{
+  "type": "bundle",
+  "id": "bundle--a2585c2f-010f-5ceb-8f36-3d47cbaa8fc8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--754d3fd1-18ae-53f3-954c-bfdf2a9bd612",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "Analysis of APT-C-55 Kimsuky Using GitHub as a Payload Platform",
+      "published": "2024-11-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--de98df6b-3804-59c2-827a-aacc6c387462",
+        "indicator--904e263b-d174-5310-b46c-d5256bd376c5",
+        "indicator--4cbcf387-7dc8-5095-9e5a-9a8a09ab3709",
+        "indicator--efeb7ac8-a1f8-5d40-b9c2-b2ad7b7b5f36",
+        "indicator--233cbdc5-39bb-565b-8237-829dd97207b4",
+        "indicator--8a01a9d8-08f8-5214-bde5-068e36672e58",
+        "indicator--e1ff7b66-91a9-50a5-ab0b-8a9923914eaf",
+        "indicator--59847bad-6996-55b9-99ac-18d3529724bc",
+        "indicator--dbe28182-3418-5bde-9fc8-37247f60b3a1",
+        "indicator--5d55b32a-b753-51e7-b5a6-f4a5324d00b9",
+        "indicator--98a6d608-7f86-5125-8953-e372f7aabd42",
+        "indicator--00892fe1-8944-514d-97fb-abc73bbc148f",
+        "indicator--5904dd73-343f-5d2f-9348-f51f051acc9e",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de98df6b-3804-59c2-827a-aacc6c387462",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "bdb4dedc5706a88233e4f9d96d97f04f",
+      "pattern": "[file:hashes.MD5 = 'bdb4dedc5706a88233e4f9d96d97f04f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--904e263b-d174-5310-b46c-d5256bd376c5",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "genyo.getenjoyment.net",
+      "pattern": "[domain-name:value = 'genyo.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4cbcf387-7dc8-5095-9e5a-9a8a09ab3709",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/vertigose/risker/main/db.txt",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/vertigose/risker/main/db.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--efeb7ac8-a1f8-5d40-b9c2-b2ad7b7b5f36",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/vertigose/risker/main/down1.txt",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/vertigose/risker/main/down1.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--233cbdc5-39bb-565b-8237-829dd97207b4",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/vertigose/risker/main/info1.txt",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/vertigose/risker/main/info1.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a01a9d8-08f8-5214-bde5-068e36672e58",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/wanpaz/czech/main/db.txt",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/wanpaz/czech/main/db.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1ff7b66-91a9-50a5-ab0b-8a9923914eaf",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/wanpaz/czech/main/down1.txt",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/wanpaz/czech/main/down1.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--59847bad-6996-55b9-99ac-18d3529724bc",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/wanpaz/czech/main/info1.txt",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/wanpaz/czech/main/info1.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbe28182-3418-5bde-9fc8-37247f60b3a1",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/wanpaz/czech/main/up1.txt",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/wanpaz/czech/main/up1.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d55b32a-b753-51e7-b5a6-f4a5324d00b9",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "sportsontheweb.net",
+      "pattern": "[domain-name:value = 'sportsontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98a6d608-7f86-5125-8953-e372f7aabd42",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "strongsi.sportsontheweb.net",
+      "pattern": "[domain-name:value = 'strongsi.sportsontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00892fe1-8944-514d-97fb-abc73bbc148f",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "sussthanks.sportsontheweb.net",
+      "pattern": "[domain-name:value = 'sussthanks.sportsontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5904dd73-343f-5d2f-9348-f51f051acc9e",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "xmddv4t6enkizfu@genyo.getenjoyment.net",
+      "pattern": "[email-addr:value = 'xmddv4t6enkizfu@genyo.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

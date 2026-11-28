@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--7c533bd2-b759-5b78-b9a5-885436d008f2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--27aaeba2-a1b3-52a5-9db3-cf2be58ad65f",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "Malware Created by Kimsuky - Min Hye-ji 2.jre (2024.7.24)",
+      "published": "2024-08-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fd07389a-f9e5-5378-ae68-f2ced8efc385",
+        "indicator--de186857-00a1-5f2c-a266-c09a11eecd77",
+        "indicator--2cad3fb4-b7c2-59b3-a47b-d8427bda136e",
+        "indicator--b62935f5-53b5-5011-9fa5-a293cef671a4",
+        "indicator--1bbefbb3-43cc-5b92-8e67-35a372943450",
+        "indicator--fb680277-3e9a-5497-bcdc-b01c3e42a10d",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd07389a-f9e5-5378-ae68-f2ced8efc385",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "4df86f74f192202ee6ac82095804d681086c5a2009807f6f4e1def15915671c2",
+      "pattern": "[file:hashes.'SHA-256' = '4df86f74f192202ee6ac82095804d681086c5a2009807f6f4e1def15915671c2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de186857-00a1-5f2c-a266-c09a11eecd77",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "6fba482cb866a3c51dc9063527886f5d",
+      "pattern": "[file:hashes.MD5 = '6fba482cb866a3c51dc9063527886f5d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2cad3fb4-b7c2-59b3-a47b-d8427bda136e",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "97d91cd399b5c4c6f2edd32e1a4211aba9b77f9d",
+      "pattern": "[file:hashes.'SHA-1' = '97d91cd399b5c4c6f2edd32e1a4211aba9b77f9d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b62935f5-53b5-5011-9fa5-a293cef671a4",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "de60612226ea59961e655ad83d23fb501be0e5ea4f0ba4aab4e30495abfaf742",
+      "pattern": "[file:hashes.'SHA-256' = 'de60612226ea59961e655ad83d23fb501be0e5ea4f0ba4aab4e30495abfaf742']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bbefbb3-43cc-5b92-8e67-35a372943450",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "http://pmlroma.kro.kr/index.php",
+      "pattern": "[url:value = 'http://pmlroma.kro.kr/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb680277-3e9a-5497-bcdc-b01c3e42a10d",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "pmlroma.kro.kr",
+      "pattern": "[domain-name:value = 'pmlroma.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

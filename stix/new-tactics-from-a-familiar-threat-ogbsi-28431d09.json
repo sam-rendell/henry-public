@@ -1,0 +1,69 @@
+{
+  "type": "bundle",
+  "id": "bundle--f276f142-a607-5e6f-a086-e4ffe1ca53a7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b684e873-0a40-57a4-a38a-7bbac3bf33f4",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "New Tactics from a Familiar Threat",
+      "published": "2024-07-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--7e266171-a273-563e-be5f-cd5c19b6b2c4",
+        "indicator--7c36031e-6c5a-519f-babd-6cec1d11e5fc",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e266171-a273-563e-be5f-cd5c19b6b2c4",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "cryptocopedia.com",
+      "pattern": "[domain-name:value = 'cryptocopedia.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c36031e-6c5a-519f-babd-6cec1d11e5fc",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "https://cryptocopedia.com/explorer/search.asp?token=5032",
+      "pattern": "[url:value = 'https://cryptocopedia.com/explorer/search.asp?token=5032']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--db79b4bd-0833-5ffe-ae56-22d97028fe64",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a4659680-12bc-513b-93df-572056b4f925",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "feed-securityscorecard-com-operation-marstech-mayhem-report-021025-03-90cf1edd",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--af13b9ab-44e0-5e96-86ac-7be93feb5646",
+        "indicator--cf09629a-21be-5f9d-9b52-3ecf73f9786a",
+        "indicator--cc78014c-8c37-53d6-8228-26cbc15c2064",
+        "indicator--8c9e41e5-9133-5024-96a6-93ccecb44379",
+        "indicator--c77228d5-44b7-5e20-b64d-683ae9cf418f",
+        "indicator--f1d268a8-5c6c-5c95-9164-8639a599ac68",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af13b9ab-44e0-5e96-86ac-7be93feb5646",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "5.253.43.122",
+      "pattern": "[ipv4-addr:value = '5.253.43.122']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf09629a-21be-5f9d-9b52-3ecf73f9786a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "74.119.194.129",
+      "pattern": "[ipv4-addr:value = '74.119.194.129']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc78014c-8c37-53d6-8228-26cbc15c2064",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "95.164.45.239",
+      "pattern": "[ipv4-addr:value = '95.164.45.239']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c9e41e5-9133-5024-96a6-93ccecb44379",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://74.119.194.129:3000/uploads",
+      "pattern": "[url:value = 'http://74.119.194.129:3000/uploads']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c77228d5-44b7-5e20-b64d-683ae9cf418f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://95.164.45.239:3001/client/marstech1",
+      "pattern": "[url:value = 'http://95.164.45.239:3001/client/marstech1']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f1d268a8-5c6c-5c95-9164-8639a599ac68",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://95.164.45.239:3001/uploads",
+      "pattern": "[url:value = 'http://95.164.45.239:3001/uploads']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

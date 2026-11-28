@@ -1,0 +1,93 @@
+{
+  "type": "bundle",
+  "id": "bundle--4d1c0d35-46ac-5dfe-9257-dce2fb21fbb6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--40b3ef63-a962-5476-a058-de5e5ff3c524",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "Amazon identifies North Korean hacker group behind open-source supply chain attacks",
+      "published": "2026-07-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d853db59-a2d9-5f19-aac5-4825301fe0b9",
+        "indicator--39f4dfe8-f9a8-59a3-9abf-44c3f6cef3e3",
+        "indicator--f1b3efd1-f9a4-5acb-8a3f-e63a1e6d5768",
+        "indicator--56c59b75-d5bf-5476-8442-851f03bbb80e",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d853db59-a2d9-5f19-aac5-4825301fe0b9",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "2014d09c7ded74d89c885b5f11693865224116f1b25df9330e61fe528f419d73",
+      "pattern": "[file:hashes.'SHA-256' = '2014d09c7ded74d89c885b5f11693865224116f1b25df9330e61fe528f419d73']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39f4dfe8-f9a8-59a3-9abf-44c3f6cef3e3",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "216.74.123.126",
+      "pattern": "[ipv4-addr:value = '216.74.123.126']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f1b3efd1-f9a4-5acb-8a3f-e63a1e6d5768",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "24604384b0e748ada07923630b3d037489e696284a98c4409fb9b6763565571f",
+      "pattern": "[file:hashes.'SHA-256' = '24604384b0e748ada07923630b3d037489e696284a98c4409fb9b6763565571f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56c59b75-d5bf-5476-8442-851f03bbb80e",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "npmjs.store",
+      "pattern": "[domain-name:value = 'npmjs.store']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

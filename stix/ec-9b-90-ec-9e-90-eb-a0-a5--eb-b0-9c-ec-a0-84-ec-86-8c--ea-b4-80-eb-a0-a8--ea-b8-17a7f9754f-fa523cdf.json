@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--60da9254-9a0d-53a0-af35-fea6f8cd8efd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--effd1352-2496-5401-bdfe-d8fae46bd2b2",
+      "created": "2022-10-27T00:00:00.000Z",
+      "modified": "2022-10-27T00:00:00.000Z",
+      "name": "Distribute AppleSeed to companies related to nuclear power plants",
+      "published": "2022-10-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8cea12cc-8d69-545d-b6d0-8328a4ea9998",
+        "indicator--edb9a24a-0558-5514-84e0-251fa0560c55",
+        "indicator--c7ae7c8a-1039-5e95-a789-003b8d8e55c7",
+        "indicator--41aa98fd-9751-57a6-82b1-21a5f2561929",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8cea12cc-8d69-545d-b6d0-8328a4ea9998",
+      "created": "2022-10-27T00:00:00.000Z",
+      "modified": "2022-10-27T00:00:00.000Z",
+      "name": "55a9a935b36da90fb5a7ab814d567a40",
+      "pattern": "[file:hashes.MD5 = '55a9a935b36da90fb5a7ab814d567a40']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--edb9a24a-0558-5514-84e0-251fa0560c55",
+      "created": "2022-10-27T00:00:00.000Z",
+      "modified": "2022-10-27T00:00:00.000Z",
+      "name": "ba83312ea92c284c710bcc0906a29fb1",
+      "pattern": "[file:hashes.MD5 = 'ba83312ea92c284c710bcc0906a29fb1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7ae7c8a-1039-5e95-a789-003b8d8e55c7",
+      "created": "2022-10-27T00:00:00.000Z",
+      "modified": "2022-10-27T00:00:00.000Z",
+      "name": "http://ndt.info.gf/index.php",
+      "pattern": "[url:value = 'http://ndt.info.gf/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41aa98fd-9751-57a6-82b1-21a5f2561929",
+      "created": "2022-10-27T00:00:00.000Z",
+      "modified": "2022-10-27T00:00:00.000Z",
+      "name": "ndt.info.gf",
+      "pattern": "[domain-name:value = 'ndt.info.gf']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-10-27T00:00:00.000Z",
+      "modified": "2022-10-27T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

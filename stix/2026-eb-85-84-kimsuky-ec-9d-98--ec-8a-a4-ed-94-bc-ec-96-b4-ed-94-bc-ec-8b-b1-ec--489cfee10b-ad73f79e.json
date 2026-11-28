@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--970aa586-ef6f-5bd8-9ab9-4cff57fb4bcf",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c62a90b1-2fcc-5563-89e6-aa51eff4689b",
+      "created": "2026-09-08T00:00:00.000Z",
+      "modified": "2026-09-08T00:00:00.000Z",
+      "name": "Kimsuky's Spearphishing and Persistence Strategies in 2026",
+      "published": "2026-09-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--dd6eff72-aad9-56e5-b99d-750b2fee4efc",
+        "indicator--6204d443-2dfd-5786-af6d-762ef198d40a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd6eff72-aad9-56e5-b99d-750b2fee4efc",
+      "created": "2026-09-08T00:00:00.000Z",
+      "modified": "2026-09-08T00:00:00.000Z",
+      "name": "https://github.com/mongdolma/kangkani",
+      "pattern": "[url:value = 'https://github.com/mongdolma/kangkani']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6204d443-2dfd-5786-af6d-762ef198d40a",
+      "created": "2026-09-08T00:00:00.000Z",
+      "modified": "2026-09-08T00:00:00.000Z",
+      "name": "ibizplus.n-e.kr",
+      "pattern": "[domain-name:value = 'ibizplus.n-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-09-08T00:00:00.000Z",
+      "modified": "2026-09-08T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-09-08T00:00:00.000Z",
+      "modified": "2026-09-08T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

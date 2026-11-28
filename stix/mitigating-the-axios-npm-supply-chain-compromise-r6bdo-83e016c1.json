@@ -1,0 +1,177 @@
+{
+  "type": "bundle",
+  "id": "bundle--e30b7302-3ba2-5554-9d00-358ec09b0648",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--053b0fff-e93f-5bed-bbe3-806e6e6ad3b4",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "Mitigating the Axios npm supply chain compromise",
+      "published": "2026-04-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--09a8697d-4e91-5468-b9b8-1efe4c864614",
+        "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+        "indicator--b0261f7d-62a8-5cad-b06a-ec1f224058fd",
+        "indicator--98dc1791-2ef7-5a9c-9001-f147a6eb910e",
+        "indicator--51300ec3-9d8e-50da-bd8c-9a5ee340dfa4",
+        "indicator--bc4c0462-ca4b-5522-8f80-a2028753c1ca",
+        "indicator--89666d12-c2be-5a78-b8a2-dc7fe6b5ce23",
+        "indicator--05a8aac1-bd18-5580-837b-947798cfa463",
+        "indicator--e2d4e8ad-2f14-564e-9190-0875496a432a",
+        "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
+        "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09a8697d-4e91-5468-b9b8-1efe4c864614",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "142.11.206.72",
+      "pattern": "[ipv4-addr:value = '142.11.206.72']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "142.11.206.73",
+      "pattern": "[ipv4-addr:value = '142.11.206.73']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0261f7d-62a8-5cad-b06a-ec1f224058fd",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "617b67a8e1210e4fc87c92d1d1da45a2f311c08d26e89b12307cf583c900d101",
+      "pattern": "[file:hashes.'SHA-256' = '617b67a8e1210e4fc87c92d1d1da45a2f311c08d26e89b12307cf583c900d101']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98dc1791-2ef7-5a9c-9001-f147a6eb910e",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "92ff08773995ebc8d55ec4b8e1a225d0d1e51efa4ef88b8849d0071230c9645a",
+      "pattern": "[file:hashes.'SHA-256' = '92ff08773995ebc8d55ec4b8e1a225d0d1e51efa4ef88b8849d0071230c9645a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--51300ec3-9d8e-50da-bd8c-9a5ee340dfa4",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "ed8560c1ac7ceb6983ba995124d5917dc1a00288912387a6389296637d5f815c",
+      "pattern": "[file:hashes.'SHA-256' = 'ed8560c1ac7ceb6983ba995124d5917dc1a00288912387a6389296637d5f815c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc4c0462-ca4b-5522-8f80-a2028753c1ca",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "f7d335205b8d7b20208fb3ef93ee6dc817905dc3ae0c10a0b164f4e7d07121cd",
+      "pattern": "[file:hashes.'SHA-256' = 'f7d335205b8d7b20208fb3ef93ee6dc817905dc3ae0c10a0b164f4e7d07121cd']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89666d12-c2be-5a78-b8a2-dc7fe6b5ce23",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "fcb81618bb15edfdedfb638b4c08a2af9cac9ecfa551af135a8402bf980375cf",
+      "pattern": "[file:hashes.'SHA-256' = 'fcb81618bb15edfdedfb638b4c08a2af9cac9ecfa551af135a8402bf980375cf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05a8aac1-bd18-5580-837b-947798cfa463",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "http://sfrclak.com",
+      "pattern": "[url:value = 'http://sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2d4e8ad-2f14-564e-9190-0875496a432a",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "http://sfrclak.com:8000",
+      "pattern": "[url:value = 'http://sfrclak.com:8000']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "http://sfrclak.com:8000/6202033",
+      "pattern": "[url:value = 'http://sfrclak.com:8000/6202033']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "sfrclak.com",
+      "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

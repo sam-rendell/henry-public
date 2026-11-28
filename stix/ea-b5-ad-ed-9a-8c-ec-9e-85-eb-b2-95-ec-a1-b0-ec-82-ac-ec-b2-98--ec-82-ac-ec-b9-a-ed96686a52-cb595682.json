@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--80b8e3d1-87de-537f-a237-ae4683a7a2e1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1e5765f2-0a8f-51b8-98ed-5cfba217dbeb",
+      "created": "2022-06-29T00:00:00.000Z",
+      "modified": "2022-06-29T00:00:00.000Z",
+      "name": "Beware of North Korea-linked hacking attacks that impersonate the National Assembly Research Service and attempt to hack professors in the fields of ‘defense, diplomacy, and security'!",
+      "published": "2022-06-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--738ed392-1d17-5907-9e93-bdce957a705e",
+        "indicator--750ee3d5-0e98-5d5b-9235-8b71fb5696fe",
+        "indicator--3f879f49-91e9-5fa2-8287-79797f0cd067",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--738ed392-1d17-5907-9e93-bdce957a705e",
+      "created": "2022-06-29T00:00:00.000Z",
+      "modified": "2022-06-29T00:00:00.000Z",
+      "name": "118.36.192.211",
+      "pattern": "[ipv4-addr:value = '118.36.192.211']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--750ee3d5-0e98-5d5b-9235-8b71fb5696fe",
+      "created": "2022-06-29T00:00:00.000Z",
+      "modified": "2022-06-29T00:00:00.000Z",
+      "name": "nca.naverccrp.com",
+      "pattern": "[domain-name:value = 'nca.naverccrp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f879f49-91e9-5fa2-8287-79797f0cd067",
+      "created": "2022-06-29T00:00:00.000Z",
+      "modified": "2022-06-29T00:00:00.000Z",
+      "name": "xn--nid-mo0a.naverccrp.com",
+      "pattern": "[domain-name:value = 'xn--nid-mo0a.naverccrp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-06-29T00:00:00.000Z",
+      "modified": "2022-06-29T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

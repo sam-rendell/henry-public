@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--04fe67df-76d1-50b1-85a7-b8f70f898c3a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ca942a52-9e3d-5fc9-8703-5e45212bcfec",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "Unmasking Hidden Threats: Spotting a DPRK IT-Worker Campaign",
+      "published": "2025-09-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1c3ebe8c-5ffa-5865-81c5-16d09ab29c9a",
+        "indicator--db5db1f0-bdd7-5957-aad4-b9a897320ae5",
+        "indicator--408aa8cd-feac-593a-9dea-dacab670bff6",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c3ebe8c-5ffa-5865-81c5-16d09ab29c9a",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "209.85.128.196",
+      "pattern": "[ipv4-addr:value = '209.85.128.196']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db5db1f0-bdd7-5957-aad4-b9a897320ae5",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "kyle12lank@gmail.com",
+      "pattern": "[email-addr:value = 'kyle12lank@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--408aa8cd-feac-593a-9dea-dacab670bff6",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "suptalentdev@gmail.com",
+      "pattern": "[email-addr:value = 'suptalentdev@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

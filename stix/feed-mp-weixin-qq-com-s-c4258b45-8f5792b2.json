@@ -1,0 +1,105 @@
+{
+  "type": "bundle",
+  "id": "bundle--e0055a89-7a80-575d-905a-0639bd35dd95",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0626f69f-fe13-59d9-89cb-eb9d60161660",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "feed-mp-weixin-qq-com-s-c4258b45",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0383ebf9-711a-5d9f-8237-b3755d81ada1",
+        "indicator--020e936d-ac93-54c8-bc1e-60b8d1b91929",
+        "indicator--bec9bfec-4049-59b8-9f85-61f419bff268",
+        "indicator--3a17256a-57cd-5684-8dd7-bc278cc28ca7",
+        "indicator--e1163989-f43a-5d23-ae2c-0e4793797c4f",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0383ebf9-711a-5d9f-8237-b3755d81ada1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "c46100c2fb9d8561480977f4e9d00009",
+      "pattern": "[file:hashes.MD5 = 'c46100c2fb9d8561480977f4e9d00009']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--020e936d-ac93-54c8-bc1e-60b8d1b91929",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ce1792fd716579823b33ac3c085ad742",
+      "pattern": "[file:hashes.MD5 = 'ce1792fd716579823b33ac3c085ad742']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bec9bfec-4049-59b8-9f85-61f419bff268",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "f6989d0c87f55fd9796c01a85a47896d",
+      "pattern": "[file:hashes.MD5 = 'f6989d0c87f55fd9796c01a85a47896d']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a17256a-57cd-5684-8dd7-bc278cc28ca7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://www.rowdensurname.org/slideshow/slides/show.asp",
+      "pattern": "[url:value = 'https://www.rowdensurname.org/slideshow/slides/show.asp']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1163989-f43a-5d23-ae2c-0e4793797c4f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "rowdensurname.org",
+      "pattern": "[domain-name:value = 'rowdensurname.org']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

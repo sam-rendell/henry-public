@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--ce836851-32d9-5e39-924f-a87225b94d4b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--92d68966-2e6e-575b-b46d-250e1810b1a6",
+      "created": "2016-05-27T00:00:00.000Z",
+      "modified": "2016-05-27T00:00:00.000Z",
+      "name": "Evidence of Stronger Ties Between North Korea and SWIFT Banking Attacks",
+      "published": "2016-05-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e87bd9bf-4218-5f19-bbaa-05242294a771",
+        "indicator--7ffe64fa-3039-513c-9c8f-cfec3a74bb94",
+        "indicator--1e9d9edb-a74d-53fd-b2dd-bd1a2a5b2997",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e87bd9bf-4218-5f19-bbaa-05242294a771",
+      "created": "2016-05-27T00:00:00.000Z",
+      "modified": "2016-05-27T00:00:00.000Z",
+      "name": "4d4b17ddbcf4ce397f76cf0a2e230c9d513b23065f746a5ee2de74f447be39b9",
+      "pattern": "[file:hashes.'SHA-256' = '4d4b17ddbcf4ce397f76cf0a2e230c9d513b23065f746a5ee2de74f447be39b9']",
+      "pattern_type": "stix",
+      "valid_from": "2016-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ffe64fa-3039-513c-9c8f-cfec3a74bb94",
+      "created": "2016-05-27T00:00:00.000Z",
+      "modified": "2016-05-27T00:00:00.000Z",
+      "name": "e2ecec43da974db02f624ecadc94baf1d21fd1a5c4990c15863bb9929f781a0a",
+      "pattern": "[file:hashes.'SHA-256' = 'e2ecec43da974db02f624ecadc94baf1d21fd1a5c4990c15863bb9929f781a0a']",
+      "pattern_type": "stix",
+      "valid_from": "2016-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e9d9edb-a74d-53fd-b2dd-bd1a2a5b2997",
+      "created": "2016-05-27T00:00:00.000Z",
+      "modified": "2016-05-27T00:00:00.000Z",
+      "name": "eff542ac8e37db48821cb4e5a7d95c044fff27557763de3a891b40ebeb52cc55",
+      "pattern": "[file:hashes.'SHA-256' = 'eff542ac8e37db48821cb4e5a7d95c044fff27557763de3a891b40ebeb52cc55']",
+      "pattern_type": "stix",
+      "valid_from": "2016-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2016-05-27T00:00:00.000Z",
+      "modified": "2016-05-27T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2016-05-27T00:00:00.000Z",
+      "modified": "2016-05-27T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--370dc268-9452-5739-97b3-ce94b8c9aa7d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7720666d-f79a-575e-9f9f-bb163f5b1bc5",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "Axios Supply Chain Attack Pushes Cross-Platform RAT via Compromised npm Account",
+      "published": "2026-03-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0db5a78d-87bf-5695-9184-f909810d4159",
+        "indicator--66666eb1-f97b-5aa4-994e-b8991866ad5d",
+        "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0db5a78d-87bf-5695-9184-f909810d4159",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "ifstap@proton.me",
+      "pattern": "[email-addr:value = 'ifstap@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66666eb1-f97b-5aa4-994e-b8991866ad5d",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "nrwise@proton.me",
+      "pattern": "[email-addr:value = 'nrwise@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "sfrclak.com",
+      "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "type": "bundle",
+  "id": "bundle--7ca7bfe9-f380-5e49-a8f5-bde0b7650261",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c26a8096-fbbd-5cdb-9487-243cfad8947e",
+      "created": "2022-06-01T00:00:00.000Z",
+      "modified": "2022-06-01T00:00:00.000Z",
+      "name": "HWP OLE object exploitation malware",
+      "published": "2022-06-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bd8bec0b-a4cd-555c-bf19-0bd15ca2f594",
+        "indicator--6e7e2156-396b-534b-b9e6-c06e4657d23f",
+        "indicator--ad208404-c189-59f1-af51-92f9082a88aa",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd8bec0b-a4cd-555c-bf19-0bd15ca2f594",
+      "created": "2022-06-01T00:00:00.000Z",
+      "modified": "2022-06-01T00:00:00.000Z",
+      "name": "hanainternational.net",
+      "pattern": "[domain-name:value = 'hanainternational.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e7e2156-396b-534b-b9e6-c06e4657d23f",
+      "created": "2022-06-01T00:00:00.000Z",
+      "modified": "2022-06-01T00:00:00.000Z",
+      "name": "http://hanainternational.net/editor/data/font.php",
+      "pattern": "[url:value = 'http://hanainternational.net/editor/data/font.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad208404-c189-59f1-af51-92f9082a88aa",
+      "created": "2022-06-01T00:00:00.000Z",
+      "modified": "2022-06-01T00:00:00.000Z",
+      "name": "https://work3.b4a.app",
+      "pattern": "[url:value = 'https://work3.b4a.app']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-06-01T00:00:00.000Z",
+      "modified": "2022-06-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-06-01T00:00:00.000Z",
+      "modified": "2022-06-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2022-06-01T00:00:00.000Z",
+      "modified": "2022-06-01T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

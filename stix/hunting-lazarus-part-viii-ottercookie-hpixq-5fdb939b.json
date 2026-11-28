@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--7206a51e-570c-5475-bbde-fde9efa0673e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3767987d-c46c-5f3b-a3db-ac9a228fa493",
+      "created": "2026-05-16T00:00:00.000Z",
+      "modified": "2026-05-16T00:00:00.000Z",
+      "name": "Hunting Lazarus Part VIII: OtterCookie",
+      "published": "2026-05-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fa0dc4ad-25f2-5006-b951-4c821130b053",
+        "indicator--32dfd6eb-536f-56c0-b587-7bb65805ee36",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa0dc4ad-25f2-5006-b951-4c821130b053",
+      "created": "2026-05-16T00:00:00.000Z",
+      "modified": "2026-05-16T00:00:00.000Z",
+      "name": "195.201.104.53",
+      "pattern": "[ipv4-addr:value = '195.201.104.53']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32dfd6eb-536f-56c0-b587-7bb65805ee36",
+      "created": "2026-05-16T00:00:00.000Z",
+      "modified": "2026-05-16T00:00:00.000Z",
+      "name": "tetrismic.vercel.app",
+      "pattern": "[domain-name:value = 'tetrismic.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-05-16T00:00:00.000Z",
+      "modified": "2026-05-16T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-05-16T00:00:00.000Z",
+      "modified": "2026-05-16T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--e590db72-862f-50e0-8e1e-e2b4d364fd87",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f3cdaeb6-d693-5e82-abd7-bfb8325e1fef",
+      "created": "2018-11-16T00:00:00.000Z",
+      "modified": "2018-11-16T00:00:00.000Z",
+      "name": "Geumseong121 government-based APT group carrying out ‘Operation Korean Sword'",
+      "published": "2018-11-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--61c89b9d-b50c-5a9c-9e27-fa5516fc2f8b",
+        "indicator--0611c5e9-84bc-533d-a29a-54418af7e5d3",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61c89b9d-b50c-5a9c-9e27-fa5516fc2f8b",
+      "created": "2018-11-16T00:00:00.000Z",
+      "modified": "2018-11-16T00:00:00.000Z",
+      "name": "memoryorder85584031.com",
+      "pattern": "[domain-name:value = 'memoryorder85584031.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0611c5e9-84bc-533d-a29a-54418af7e5d3",
+      "created": "2018-11-16T00:00:00.000Z",
+      "modified": "2018-11-16T00:00:00.000Z",
+      "name": "redbigstone@hanmail.net",
+      "pattern": "[email-addr:value = 'redbigstone@hanmail.net']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2018-11-16T00:00:00.000Z",
+      "modified": "2018-11-16T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

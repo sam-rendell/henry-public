@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--0537a50b-e57f-583a-8aa8-b230caa37741",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5b925737-0101-5412-82ab-7d5e3ce2efaf",
+      "created": "2020-04-02T00:00:00.000Z",
+      "modified": "2020-04-02T00:00:00.000Z",
+      "name": "Emergency inquiry on coronavirus response: Korean document spreading malicious code",
+      "published": "2020-04-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ccfcf696-b736-52bc-9812-71da6ad0b2a9",
+        "indicator--5a8f7753-0fc1-5095-a458-db7d904cf3f2",
+        "indicator--c827910f-d88f-551b-8729-9e3205739c79",
+        "indicator--b494b8a0-ce62-5e21-9179-51128fe921a0",
+        "indicator--29003dac-dc2d-5ae4-ba60-3219778d6825",
+        "indicator--23080b52-0905-5bdf-a9a7-6947f8248647",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ccfcf696-b736-52bc-9812-71da6ad0b2a9",
+      "created": "2020-04-02T00:00:00.000Z",
+      "modified": "2020-04-02T00:00:00.000Z",
+      "name": "7050af905f1696b2b8cdb4c6e6805a618addf5acfbd4edc3fc807a663016ab26",
+      "pattern": "[file:hashes.'SHA-256' = '7050af905f1696b2b8cdb4c6e6805a618addf5acfbd4edc3fc807a663016ab26']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a8f7753-0fc1-5095-a458-db7d904cf3f2",
+      "created": "2020-04-02T00:00:00.000Z",
+      "modified": "2020-04-02T00:00:00.000Z",
+      "name": "8451be72b75a38516e7ba7972729909e",
+      "pattern": "[file:hashes.MD5 = '8451be72b75a38516e7ba7972729909e']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c827910f-d88f-551b-8729-9e3205739c79",
+      "created": "2020-04-02T00:00:00.000Z",
+      "modified": "2020-04-02T00:00:00.000Z",
+      "name": "http://www.afuocolento.it/wp-admin/network/server_test.php",
+      "pattern": "[url:value = 'http://www.afuocolento.it/wp-admin/network/server_test.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b494b8a0-ce62-5e21-9179-51128fe921a0",
+      "created": "2020-04-02T00:00:00.000Z",
+      "modified": "2020-04-02T00:00:00.000Z",
+      "name": "http://www.kingsvc.cc/index.php",
+      "pattern": "[url:value = 'http://www.kingsvc.cc/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--29003dac-dc2d-5ae4-ba60-3219778d6825",
+      "created": "2020-04-02T00:00:00.000Z",
+      "modified": "2020-04-02T00:00:00.000Z",
+      "name": "http://www.mbrainingevents.com/wp-admin/network/server_test.php",
+      "pattern": "[url:value = 'http://www.mbrainingevents.com/wp-admin/network/server_test.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23080b52-0905-5bdf-a9a7-6947f8248647",
+      "created": "2020-04-02T00:00:00.000Z",
+      "modified": "2020-04-02T00:00:00.000Z",
+      "name": "http://www.sofa.rs/wp-admin/network/server_test.php",
+      "pattern": "[url:value = 'http://www.sofa.rs/wp-admin/network/server_test.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2020-04-02T00:00:00.000Z",
+      "modified": "2020-04-02T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

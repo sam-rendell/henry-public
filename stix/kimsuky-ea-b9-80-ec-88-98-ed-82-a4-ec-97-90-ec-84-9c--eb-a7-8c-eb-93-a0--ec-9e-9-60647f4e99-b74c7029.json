@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--ab954886-a3c0-5440-bbbf-b94913a6a660",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a62e74fe-bf3b-5df3-a635-002615f9324f",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "Malware Created by Kimsuky Disguised as Radio Free Asia and Targeting a Specific North Korean Human Rights Activist - log_processlist.ps1 (2024.12.02)",
+      "published": "2024-12-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--82221321-416f-5235-98ba-bc408df4ac67",
+        "indicator--19af6627-ddb1-5348-b250-61c14a5b148e",
+        "indicator--ddb9f2d2-00c6-5c99-a443-fd35fd9acec7",
+        "indicator--ac3dd5f6-7a12-589d-bd22-6f40b9e77f52",
+        "indicator--b619b32d-2e6e-530e-95ca-f73de0a50e63",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82221321-416f-5235-98ba-bc408df4ac67",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "77d5f545661717e31e99fb0880510b02d4cb6746f671135c141b1532b1d87857",
+      "pattern": "[file:hashes.'SHA-256' = '77d5f545661717e31e99fb0880510b02d4cb6746f671135c141b1532b1d87857']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19af6627-ddb1-5348-b250-61c14a5b148e",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "a26fbfa800e36e43f6e0e5ed7a9dcad7756d83bb",
+      "pattern": "[file:hashes.'SHA-1' = 'a26fbfa800e36e43f6e0e5ed7a9dcad7756d83bb']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddb9f2d2-00c6-5c99-a443-fd35fd9acec7",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "bureopen.store",
+      "pattern": "[domain-name:value = 'bureopen.store']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac3dd5f6-7a12-589d-bd22-6f40b9e77f52",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "d38a6f924abf59eac2f962dcbff6703c",
+      "pattern": "[file:hashes.MD5 = 'd38a6f924abf59eac2f962dcbff6703c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b619b32d-2e6e-530e-95ca-f73de0a50e63",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "http://bureopen.store/1127",
+      "pattern": "[url:value = 'http://bureopen.store/1127']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

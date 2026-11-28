@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--1b3317fc-c14f-5ea2-8ef3-3ad017332d45",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2b0fafed-1950-5756-950c-fb8a8d05a2fa",
+      "created": "2020-05-17T00:00:00.000Z",
+      "modified": "2020-05-17T00:00:00.000Z",
+      "name": "Reversing PebbleDash’s FakeTLS Protocol",
+      "published": "2020-05-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--7ce60dca-0b9b-5f1b-92ba-f429b662c656",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ce60dca-0b9b-5f1b-92ba-f429b662c656",
+      "created": "2020-05-17T00:00:00.000Z",
+      "modified": "2020-05-17T00:00:00.000Z",
+      "name": "uc.com",
+      "pattern": "[domain-name:value = 'uc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2020-05-17T00:00:00.000Z",
+      "modified": "2020-05-17T00:00:00.000Z",
+      "name": "Bluenoroff"
+    }
+  ]
+}

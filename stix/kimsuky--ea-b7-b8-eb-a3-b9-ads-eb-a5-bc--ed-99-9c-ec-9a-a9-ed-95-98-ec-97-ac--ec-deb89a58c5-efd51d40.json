@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--4b2084e1-037a-5c2a-8cb1-55543ece47c7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4ce3d074-58c7-5584-88b0-951a69a7ae0c",
+      "created": "2023-03-24T00:00:00.000Z",
+      "modified": "2023-03-24T00:00:00.000Z",
+      "name": "Kimsuky group uses ADS to conceal malware",
+      "published": "2023-03-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a1acca7b-036f-5d84-b245-71af4ff54ef6",
+        "indicator--3736583a-22ce-523b-be0b-2316c2121d58",
+        "indicator--f24d2cee-f9cd-5d78-8b02-6e6f7942f16d",
+        "indicator--9f751fda-689e-5aa7-8d82-56ba40ccbe9e",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1acca7b-036f-5d84-b245-71af4ff54ef6",
+      "created": "2023-03-24T00:00:00.000Z",
+      "modified": "2023-03-24T00:00:00.000Z",
+      "name": "7a45a529b275cfaa6ebde88bf00413a11c0f701bf9e1e7e93ef27423fd17e3f5",
+      "pattern": "[file:hashes.'SHA-256' = '7a45a529b275cfaa6ebde88bf00413a11c0f701bf9e1e7e93ef27423fd17e3f5']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3736583a-22ce-523b-be0b-2316c2121d58",
+      "created": "2023-03-24T00:00:00.000Z",
+      "modified": "2023-03-24T00:00:00.000Z",
+      "name": "aca61a168d95c5f72b8e02650f727000",
+      "pattern": "[file:hashes.MD5 = 'aca61a168d95c5f72b8e02650f727000']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f24d2cee-f9cd-5d78-8b02-6e6f7942f16d",
+      "created": "2023-03-24T00:00:00.000Z",
+      "modified": "2023-03-24T00:00:00.000Z",
+      "name": "ec3c0d9cbf4e27e0240c5b5d888687ec",
+      "pattern": "[file:hashes.MD5 = 'ec3c0d9cbf4e27e0240c5b5d888687ec']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f751fda-689e-5aa7-8d82-56ba40ccbe9e",
+      "created": "2023-03-24T00:00:00.000Z",
+      "modified": "2023-03-24T00:00:00.000Z",
+      "name": "zetaros.000webhostapp.com",
+      "pattern": "[domain-name:value = 'zetaros.000webhostapp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-03-24T00:00:00.000Z",
+      "modified": "2023-03-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

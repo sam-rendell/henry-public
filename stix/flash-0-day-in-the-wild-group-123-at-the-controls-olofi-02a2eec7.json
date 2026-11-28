@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--7c63d421-d485-595c-9a72-a0660b2745db",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--91d9d7c9-351d-5648-a310-61590aeb994c",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "Flash 0 Day In The Wild: Group 123 At The Controls",
+      "published": "2018-02-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1ab90e35-07cd-529d-aeaf-cbf5d5622f86",
+        "indicator--fe3f29eb-397b-5489-b2dd-22c15fe94a94",
+        "indicator--da50071d-d4a8-50c3-b909-dfa50dcc603f",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ab90e35-07cd-529d-aeaf-cbf5d5622f86",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "www.1588-2040.co.kr",
+      "pattern": "[domain-name:value = 'www.1588-2040.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe3f29eb-397b-5489-b2dd-22c15fe94a94",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "www.dylboiler.co.kr",
+      "pattern": "[domain-name:value = 'www.dylboiler.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da50071d-d4a8-50c3-b909-dfa50dcc603f",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "www.korea-tax.info",
+      "pattern": "[domain-name:value = 'www.korea-tax.info']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

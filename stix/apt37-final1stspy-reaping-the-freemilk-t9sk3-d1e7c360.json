@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--4092111c-6511-5708-8692-c721a2e7cc27",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--edfc7698-3735-5772-9c80-73903c280358",
+      "created": "2018-10-03T00:00:00.000Z",
+      "modified": "2018-10-03T00:00:00.000Z",
+      "name": "APT37: Final1stspy Reaping the FreeMilk",
+      "published": "2018-10-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d8ab7a28-8fee-5608-91b9-f33945e4e0df",
+        "indicator--07bac7df-b4d3-532c-a77a-506735237da0",
+        "indicator--5cab27e7-a1e1-5a54-b564-3f7c7decff4c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8ab7a28-8fee-5608-91b9-f33945e4e0df",
+      "created": "2018-10-03T00:00:00.000Z",
+      "modified": "2018-10-03T00:00:00.000Z",
+      "name": "0669c71740134323793429d10518576b42941f9eee0def6057ed9a4ba87a3a9a",
+      "pattern": "[file:hashes.'SHA-256' = '0669c71740134323793429d10518576b42941f9eee0def6057ed9a4ba87a3a9a']",
+      "pattern_type": "stix",
+      "valid_from": "2018-10-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07bac7df-b4d3-532c-a77a-506735237da0",
+      "created": "2018-10-03T00:00:00.000Z",
+      "modified": "2018-10-03T00:00:00.000Z",
+      "name": "2011b9aa61d280ca9397398434af94ec26ddb6ab51f5db269f1799b46cf65a76",
+      "pattern": "[file:hashes.'SHA-256' = '2011b9aa61d280ca9397398434af94ec26ddb6ab51f5db269f1799b46cf65a76']",
+      "pattern_type": "stix",
+      "valid_from": "2018-10-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5cab27e7-a1e1-5a54-b564-3f7c7decff4c",
+      "created": "2018-10-03T00:00:00.000Z",
+      "modified": "2018-10-03T00:00:00.000Z",
+      "name": "fb94a5e30de7afd1d9072ccedd90a249374f687f16170e1986d6fd43c143fb3a",
+      "pattern": "[file:hashes.'SHA-256' = 'fb94a5e30de7afd1d9072ccedd90a249374f687f16170e1986d6fd43c143fb3a']",
+      "pattern_type": "stix",
+      "valid_from": "2018-10-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2018-10-03T00:00:00.000Z",
+      "modified": "2018-10-03T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2018-10-03T00:00:00.000Z",
+      "modified": "2018-10-03T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

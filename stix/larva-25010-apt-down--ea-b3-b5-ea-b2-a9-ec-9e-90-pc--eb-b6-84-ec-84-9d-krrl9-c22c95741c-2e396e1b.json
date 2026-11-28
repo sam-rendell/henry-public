@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--7b30147a-9fe9-5d79-9d5a-163b2cb2e150",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--21c9669a-6ced-5ebe-ba1f-1395afd63ccf",
+      "created": "2025-10-02T00:00:00.000Z",
+      "modified": "2025-10-02T00:00:00.000Z",
+      "name": "Larva-25010 - Analysis of the APT Down attacker PC",
+      "published": "2025-10-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8f24758a-6d9a-5083-92f9-c911e0188e71",
+        "indicator--77400200-6655-5257-a7ad-827baa3ad53f",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f24758a-6d9a-5083-92f9-c911e0188e71",
+      "created": "2025-10-02T00:00:00.000Z",
+      "modified": "2025-10-02T00:00:00.000Z",
+      "name": "104.167.16.97",
+      "pattern": "[ipv4-addr:value = '104.167.16.97']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77400200-6655-5257-a7ad-827baa3ad53f",
+      "created": "2025-10-02T00:00:00.000Z",
+      "modified": "2025-10-02T00:00:00.000Z",
+      "name": "websecuritynotices.com",
+      "pattern": "[domain-name:value = 'websecuritynotices.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-10-02T00:00:00.000Z",
+      "modified": "2025-10-02T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-10-02T00:00:00.000Z",
+      "modified": "2025-10-02T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

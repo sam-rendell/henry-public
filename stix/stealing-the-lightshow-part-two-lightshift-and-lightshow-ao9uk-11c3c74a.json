@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--9198925d-a18d-577c-961e-43410b735c42",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--91db894a-186b-5dd0-bf12-42d7f05bb820",
+      "created": "2023-03-09T00:00:00.000Z",
+      "modified": "2023-03-09T00:00:00.000Z",
+      "name": "Stealing the LIGHTSHOW (Part Two) — LIGHTSHIFT and LIGHTSHOW",
+      "published": "2023-03-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5874a87b-90a1-56ad-a388-9db538711a67",
+        "indicator--e396c5c8-025a-5375-82b7-70afc1dda498",
+        "indicator--ed6fc2b5-ad25-5301-a9a6-001bdbbf21d6",
+        "indicator--2b54dd38-6027-58c4-93ed-4d46b82ad750",
+        "indicator--f0ccf3cb-4b09-570a-a271-6da6e07c4531",
+        "indicator--babe4c01-0f52-5b4b-a833-6b632a40fedb",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5874a87b-90a1-56ad-a388-9db538711a67",
+      "created": "2023-03-09T00:00:00.000Z",
+      "modified": "2023-03-09T00:00:00.000Z",
+      "name": "175eed7a4c6de9c3156c7ae16ae85c554959ec350f1c8aaa6dfe8c7e99de3347",
+      "pattern": "[file:hashes.'SHA-256' = '175eed7a4c6de9c3156c7ae16ae85c554959ec350f1c8aaa6dfe8c7e99de3347']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e396c5c8-025a-5375-82b7-70afc1dda498",
+      "created": "2023-03-09T00:00:00.000Z",
+      "modified": "2023-03-09T00:00:00.000Z",
+      "name": "7e6e2ed880c7ab115fca68136051f9ce",
+      "pattern": "[file:hashes.MD5 = '7e6e2ed880c7ab115fca68136051f9ce']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed6fc2b5-ad25-5301-a9a6-001bdbbf21d6",
+      "created": "2023-03-09T00:00:00.000Z",
+      "modified": "2023-03-09T00:00:00.000Z",
+      "name": "9176f177bd88686c6beb29d8bb05f20c",
+      "pattern": "[file:hashes.MD5 = '9176f177bd88686c6beb29d8bb05f20c']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b54dd38-6027-58c4-93ed-4d46b82ad750",
+      "created": "2023-03-09T00:00:00.000Z",
+      "modified": "2023-03-09T00:00:00.000Z",
+      "name": "ad452d161782290ad5004b2c9497074f",
+      "pattern": "[file:hashes.MD5 = 'ad452d161782290ad5004b2c9497074f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0ccf3cb-4b09-570a-a271-6da6e07c4531",
+      "created": "2023-03-09T00:00:00.000Z",
+      "modified": "2023-03-09T00:00:00.000Z",
+      "name": "ce501fd5c96223fb17d3fed0da310ea121ad83c463849059418639d211933aa4",
+      "pattern": "[file:hashes.'SHA-256' = 'ce501fd5c96223fb17d3fed0da310ea121ad83c463849059418639d211933aa4']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--babe4c01-0f52-5b4b-a833-6b632a40fedb",
+      "created": "2023-03-09T00:00:00.000Z",
+      "modified": "2023-03-09T00:00:00.000Z",
+      "name": "def6f91614cb47888f03658b28a1bda6",
+      "pattern": "[file:hashes.MD5 = 'def6f91614cb47888f03658b28a1bda6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2023-03-09T00:00:00.000Z",
+      "modified": "2023-03-09T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-03-09T00:00:00.000Z",
+      "modified": "2023-03-09T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

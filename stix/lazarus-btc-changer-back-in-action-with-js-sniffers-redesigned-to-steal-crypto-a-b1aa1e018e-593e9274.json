@@ -1,0 +1,222 @@
+{
+  "type": "bundle",
+  "id": "bundle--f5f70def-93a4-57a8-b534-4cad1d3063c5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fc917b34-2cf2-5ac3-8f42-505bfd5cef2c",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "Lazarus BTC Changer: Back in action with JS sniffers redesigned to steal crypto",
+      "published": "2021-04-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--da735a76-1631-5cad-a2fe-326527306a3e",
+        "indicator--de751f1d-848e-53b7-894d-6fccfebf08a8",
+        "indicator--8009469b-67c8-5fb9-8fe5-f877f25bfaa2",
+        "indicator--08620a5a-dfb7-5bc8-8d89-07e2f8a0e001",
+        "indicator--86a48d31-5ca1-5d09-a4cd-942d01b382f7",
+        "indicator--03e9c496-e52b-569b-bb27-959236268aca",
+        "indicator--ce0b633d-b681-5e67-bf93-de43af3fac8f",
+        "indicator--6a536f69-4e24-5550-bb06-24f06c63c7ef",
+        "indicator--a6818a6e-3aa7-5f42-8bac-3b9c0f626c1e",
+        "indicator--a77ee6ab-f780-5293-bab7-ab18283a3d6b",
+        "indicator--5d3b9f57-0fd8-5236-b1b7-41fd29d1475d",
+        "indicator--85033980-e209-517e-81d7-8f5b1d60535d",
+        "indicator--e0b38ef8-6220-5ce8-9f2b-19681b014134",
+        "indicator--1d4c962b-e1c4-5bb2-ba6a-35d78d14ea74",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da735a76-1631-5cad-a2fe-326527306a3e",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "06ac32672777f4b7b3e890a9afabde9af3fee85c8d8a83429c5fadd04c298309",
+      "pattern": "[file:hashes.'SHA-256' = '06ac32672777f4b7b3e890a9afabde9af3fee85c8d8a83429c5fadd04c298309']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de751f1d-848e-53b7-894d-6fccfebf08a8",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "51043929f82412a87be8fc315f73c0fc41dd46ae8e45d3e427d03df9dbe8c9e5",
+      "pattern": "[file:hashes.'SHA-256' = '51043929f82412a87be8fc315f73c0fc41dd46ae8e45d3e427d03df9dbe8c9e5']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8009469b-67c8-5fb9-8fe5-f877f25bfaa2",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "79570a46d94301c0b89a8fd0539b0770bc375829b1c42d1ee8e0d4b7b44f8f7c",
+      "pattern": "[file:hashes.'SHA-256' = '79570a46d94301c0b89a8fd0539b0770bc375829b1c42d1ee8e0d4b7b44f8f7c']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08620a5a-dfb7-5bc8-8d89-07e2f8a0e001",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "areac-agr.com",
+      "pattern": "[domain-name:value = 'areac-agr.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86a48d31-5ca1-5d09-a4cd-942d01b382f7",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "c8f27cf9b6fe3de41642c75f64ce955a094a646d907ca2937534ec0d81bdd6d1",
+      "pattern": "[file:hashes.'SHA-256' = 'c8f27cf9b6fe3de41642c75f64ce955a094a646d907ca2937534ec0d81bdd6d1']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03e9c496-e52b-569b-bb27-959236268aca",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "coinpayments.net",
+      "pattern": "[domain-name:value = 'coinpayments.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce0b633d-b681-5e67-bf93-de43af3fac8f",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "d36a330038c7ec5b04c6e5da42071083d87806447b2236fcaa964bfef302a82b",
+      "pattern": "[file:hashes.'SHA-256' = 'd36a330038c7ec5b04c6e5da42071083d87806447b2236fcaa964bfef302a82b']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a536f69-4e24-5550-bb06-24f06c63c7ef",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "darvishkhan.net",
+      "pattern": "[domain-name:value = 'darvishkhan.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6818a6e-3aa7-5f42-8bac-3b9c0f626c1e",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "e889dc3c95d160c30d675351e6ba1050e0d2ef04ce0b6074277c422a215e932e",
+      "pattern": "[file:hashes.'SHA-256' = 'e889dc3c95d160c30d675351e6ba1050e0d2ef04ce0b6074277c422a215e932e']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a77ee6ab-f780-5293-bab7-ab18283a3d6b",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "fb3f47bbd5fe5b7a89f7305688823cd7b986693eeae3a26bcdaf94c318a8bcd3",
+      "pattern": "[file:hashes.'SHA-256' = 'fb3f47bbd5fe5b7a89f7305688823cd7b986693eeae3a26bcdaf94c318a8bcd3']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d3b9f57-0fd8-5236-b1b7-41fd29d1475d",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "luxmodelagency.com",
+      "pattern": "[domain-name:value = 'luxmodelagency.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85033980-e209-517e-81d7-8f5b1d60535d",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "signedbooksandcollectibles.com",
+      "pattern": "[domain-name:value = 'signedbooksandcollectibles.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0b38ef8-6220-5ce8-9f2b-19681b014134",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "stefanoturco.com",
+      "pattern": "[domain-name:value = 'stefanoturco.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d4c962b-e1c4-5bb2-ba6a-35d78d14ea74",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "technokain.com",
+      "pattern": "[domain-name:value = 'technokain.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2021-04-14T00:00:00.000Z",
+      "modified": "2021-04-14T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

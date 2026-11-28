@@ -1,0 +1,183 @@
+{
+  "type": "bundle",
+  "id": "bundle--867baa71-58d3-5b21-a0e2-47f93a5b3b79",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6b199fe3-b700-56ef-97d2-bcf20cc38560",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "Living off GitHub: From Gmail Reply-Baiting to Fileless Exfiltration",
+      "published": "2026-08-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f57fa111-5324-5ea4-844c-6353c616fa2a",
+        "indicator--3215aec5-9203-52ca-b4e4-5804bd5dd0e8",
+        "indicator--9172baa5-87fa-5327-a455-7018ac0a93ca",
+        "indicator--91fd66ea-671d-5c8d-bcb8-bf5a329084bb",
+        "indicator--81e6c815-3702-570f-8221-0f648e660379",
+        "indicator--7f48934b-c9fe-53a8-8bbb-d8eb64e0226b",
+        "indicator--99b63df5-4b02-5f75-9b5c-23f351696c0c",
+        "indicator--df19ef49-846e-5dfc-9ad5-08402a3ad0be",
+        "indicator--bd7ffde3-37c9-533a-ae38-72ea03c5c570",
+        "indicator--0b214b78-e199-5a63-91f0-0bd01f6a59f9",
+        "indicator--7360c0f1-acba-5354-bdb8-58a5612ebbf0",
+        "indicator--22f0333d-5464-5226-9321-c7cafd2131a2",
+        "indicator--23c22ce8-326b-5ea1-9823-666656e2e6bc",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f57fa111-5324-5ea4-844c-6353c616fa2a",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "0b3c31c851f3c1c0fa38f3719de5e600d89a817a3186cbc09d7d5315e1cbf561",
+      "pattern": "[file:hashes.'SHA-256' = '0b3c31c851f3c1c0fa38f3719de5e600d89a817a3186cbc09d7d5315e1cbf561']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3215aec5-9203-52ca-b4e4-5804bd5dd0e8",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "5b65ba3828c528c24e4d0d5a30eb645bc4f7d2266183d6b0bef0e47673444ae3",
+      "pattern": "[file:hashes.'SHA-256' = '5b65ba3828c528c24e4d0d5a30eb645bc4f7d2266183d6b0bef0e47673444ae3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9172baa5-87fa-5327-a455-7018ac0a93ca",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "8f18b20ef1e9067afa9f9bcba7cd9141d7f5206eead1ab3691352879ef231dbd",
+      "pattern": "[file:hashes.'SHA-256' = '8f18b20ef1e9067afa9f9bcba7cd9141d7f5206eead1ab3691352879ef231dbd']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91fd66ea-671d-5c8d-bcb8-bf5a329084bb",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "a865ed5002f2dfa61be27c58448a61f05259167938aa6eecc7c259693dba7580",
+      "pattern": "[file:hashes.'SHA-256' = 'a865ed5002f2dfa61be27c58448a61f05259167938aa6eecc7c259693dba7580']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81e6c815-3702-570f-8221-0f648e660379",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "http://raw.githubusercontent.com/cryseuk/ayukiko/refs/heads/main/apple.ini",
+      "pattern": "[url:value = 'http://raw.githubusercontent.com/cryseuk/ayukiko/refs/heads/main/apple.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f48934b-c9fe-53a8-8bbb-d8eb64e0226b",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "https://github.com/bormanye/chseirfkks/raw/refs/heads/main/first.ini",
+      "pattern": "[url:value = 'https://github.com/bormanye/chseirfkks/raw/refs/heads/main/first.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99b63df5-4b02-5f75-9b5c-23f351696c0c",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "https://github.com/bormanye/chseirfkks/raw/refs/heads/main/help.ini",
+      "pattern": "[url:value = 'https://github.com/bormanye/chseirfkks/raw/refs/heads/main/help.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df19ef49-846e-5dfc-9ad5-08402a3ad0be",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "https://github.com/bormanye/chseirfkks/raw/refs/heads/main/second.ini",
+      "pattern": "[url:value = 'https://github.com/bormanye/chseirfkks/raw/refs/heads/main/second.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd7ffde3-37c9-533a-ae38-72ea03c5c570",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "https://gitlab.com/kickball12/bahubali/-/raw/main/aaa.pdf",
+      "pattern": "[url:value = 'https://gitlab.com/kickball12/bahubali/-/raw/main/aaa.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b214b78-e199-5a63-91f0-0bd01f6a59f9",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "https://gitlab.com/kickball12/bahubali/-/raw/main/first.ini",
+      "pattern": "[url:value = 'https://gitlab.com/kickball12/bahubali/-/raw/main/first.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7360c0f1-acba-5354-bdb8-58a5612ebbf0",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "https://gitlab.com/kickball12/bahubali/-/raw/main/help.ini",
+      "pattern": "[url:value = 'https://gitlab.com/kickball12/bahubali/-/raw/main/help.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22f0333d-5464-5226-9321-c7cafd2131a2",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/shantez441/edgty/refs/heads/main/wiask.ini",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/shantez441/edgty/refs/heads/main/wiask.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23c22ce8-326b-5ea1-9823-666656e2e6bc",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "info.seclab.noreply@gmail.com",
+      "pattern": "[email-addr:value = 'info.seclab.noreply@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

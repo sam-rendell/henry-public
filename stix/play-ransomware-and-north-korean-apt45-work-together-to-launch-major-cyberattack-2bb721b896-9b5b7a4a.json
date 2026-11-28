@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--d4bace78-7a76-5323-8036-d7a892b7639b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--aed5a642-5513-5d8c-88bf-a1e0a5ea21a5",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "Play Ransomware and North Korean APT45 Work Together to Launch Major Cyberattack – Active IOCs",
+      "published": "2024-10-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--86ca0063-8984-5a3a-ae54-d0a26434f0e5",
+        "indicator--58e9f728-761b-5076-9c63-eb6201468e21",
+        "indicator--1b80494d-d3c0-5fc7-90cd-9dcdbfc818ce",
+        "indicator--1adb5f0b-c209-5b94-8536-db50981e7bba",
+        "indicator--a4f2608d-3567-5ec1-954f-97cc9e2637a2",
+        "indicator--e2a89afc-ae9a-5f93-8c58-43580946868a",
+        "indicator--7f831646-3c70-5877-80df-3099e65b3bc6",
+        "indicator--44a22a30-44fa-5db4-885d-6b94baa1dfeb",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86ca0063-8984-5a3a-ae54-d0a26434f0e5",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "172.96.137.224",
+      "pattern": "[ipv4-addr:value = '172.96.137.224']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58e9f728-761b-5076-9c63-eb6201468e21",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "540853beffb0ba9b26cf305bcf92fad82599eb3c",
+      "pattern": "[file:hashes.'SHA-1' = '540853beffb0ba9b26cf305bcf92fad82599eb3c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b80494d-d3c0-5fc7-90cd-9dcdbfc818ce",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "americajobmail.site",
+      "pattern": "[domain-name:value = 'americajobmail.site']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1adb5f0b-c209-5b94-8536-db50981e7bba",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "b1ac26dac205973cd1288a38265835eda9b9ff2edc6bd7c6cb9dee4891c9b449",
+      "pattern": "[file:hashes.'SHA-256' = 'b1ac26dac205973cd1288a38265835eda9b9ff2edc6bd7c6cb9dee4891c9b449']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4f2608d-3567-5ec1-954f-97cc9e2637a2",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "e12f93d462a622f32a4ff1e646549c42",
+      "pattern": "[file:hashes.MD5 = 'e12f93d462a622f32a4ff1e646549c42']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2a89afc-ae9a-5f93-8c58-43580946868a",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "e3069713add2d99750af6c30580fb3595a0b6abc",
+      "pattern": "[file:hashes.'SHA-1' = 'e3069713add2d99750af6c30580fb3595a0b6abc']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f831646-3c70-5877-80df-3099e65b3bc6",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "f01eae4ee3cc03d621be7b0af7d60411",
+      "pattern": "[file:hashes.MD5 = 'f01eae4ee3cc03d621be7b0af7d60411']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44a22a30-44fa-5db4-885d-6b94baa1dfeb",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "f64dab23c50e3d131abcc1bdbb35ce9d68a34920dd77677730568c24a84411c5",
+      "pattern": "[file:hashes.'SHA-256' = 'f64dab23c50e3d131abcc1bdbb35ce9d68a34920dd77677730568c24a84411c5']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

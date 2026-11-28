@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--70bd69c0-c2ed-51b6-bfc3-9854119a2274",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4fcce242-b285-544e-ab14-5eb5e0a80af1",
+      "created": "2019-01-15T00:00:00.000Z",
+      "modified": "2019-01-15T00:00:00.000Z",
+      "name": "Disclosure of Chilean Redbanc Intrusion Leads to Lazarus Ties",
+      "published": "2019-01-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--48bf6423-66e6-56b0-bbc3-fe60f1b79fc7",
+        "indicator--4dcff9ed-2454-570e-af67-3d5ae10fcfeb",
+        "indicator--64b9f75b-9d33-55c4-9816-b4b1d44114cb"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48bf6423-66e6-56b0-bbc3-fe60f1b79fc7",
+      "created": "2019-01-15T00:00:00.000Z",
+      "modified": "2019-01-15T00:00:00.000Z",
+      "name": "bodyshoppechiropractic.com",
+      "pattern": "[domain-name:value = 'bodyshoppechiropractic.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4dcff9ed-2454-570e-af67-3d5ae10fcfeb",
+      "created": "2019-01-15T00:00:00.000Z",
+      "modified": "2019-01-15T00:00:00.000Z",
+      "name": "ecombox.store",
+      "pattern": "[domain-name:value = 'ecombox.store']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--64b9f75b-9d33-55c4-9816-b4b1d44114cb",
+      "created": "2019-01-15T00:00:00.000Z",
+      "modified": "2019-01-15T00:00:00.000Z",
+      "name": "https://bodyshoppechiropractic.com",
+      "pattern": "[url:value = 'https://bodyshoppechiropractic.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-15T00:00:00.000Z"
+    }
+  ]
+}

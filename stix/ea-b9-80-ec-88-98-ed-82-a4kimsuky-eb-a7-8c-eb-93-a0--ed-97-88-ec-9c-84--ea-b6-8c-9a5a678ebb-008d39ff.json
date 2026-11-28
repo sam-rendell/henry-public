@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--419d25c4-022a-5d94-9fbe-e2b549b72e15",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7b457ffc-1a8c-5929-96c9-82c42e2e56d4",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "Analysis of a Kimsuky Phishing Email Disguised as a False Rights Protection Notice for a Suspended Post (2025.4.1)",
+      "published": "2025-06-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--92289745-d8be-588e-be5c-50b4803786ef",
+        "indicator--afb7cca7-2557-557c-b45a-3fa991b906f5",
+        "indicator--39d29669-ad73-5ac1-9026-2ad59b2a032c",
+        "indicator--92a31c04-e492-55d7-a440-29da09636ab9",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92289745-d8be-588e-be5c-50b4803786ef",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "158.247.242.169",
+      "pattern": "[ipv4-addr:value = '158.247.242.169']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--afb7cca7-2557-557c-b45a-3fa991b906f5",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "http://myblog.invoicegroup.64bit.kr/cookie/?wreply=????@naver.com&m=https://nid.naver.com/nidlogin.login?url=h??p://mail.naver.com/",
+      "pattern": "[url:value = 'http://myblog.invoicegroup.64bit.kr/cookie/?wreply=????@naver.com&m=https://nid.naver.com/nidlogin.login?url=h??p://mail.naver.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39d29669-ad73-5ac1-9026-2ad59b2a032c",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "invoicegroup.64bit.kr",
+      "pattern": "[domain-name:value = 'invoicegroup.64bit.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92a31c04-e492-55d7-a440-29da09636ab9",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "myblog.invoicegroup.64bit.kr",
+      "pattern": "[domain-name:value = 'myblog.invoicegroup.64bit.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

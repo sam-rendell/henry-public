@@ -1,0 +1,171 @@
+{
+  "type": "bundle",
+  "id": "bundle--6da00d3c-9f18-55e0-ac47-7193050907fc",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e6cbfd30-7738-5adf-bbc7-466ea3c5fc0e",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "Kim Soo-ki's organization attacks APT impersonating the Blue House Nokjiwon/Sangchunjae event quote",
+      "published": "2019-12-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e6764e09-5dc3-58a4-a20d-e4be4b0faf97",
+        "indicator--311f4706-1bcc-53eb-9c8d-0dd876a9aae5",
+        "indicator--578b3bfb-29a4-512c-8f00-2e0ca4ba8fd4",
+        "indicator--352f28d9-c5b9-577c-b284-0bf01d49c388",
+        "indicator--85aac768-4d72-56d3-a2ba-d03221feb369",
+        "indicator--fe189576-853d-570d-9807-e69fba9561dc",
+        "indicator--999a56da-bb40-59de-bb85-fb433a740e33",
+        "indicator--dd36640c-b1ea-54c2-a7da-e9d2ff529520",
+        "indicator--3436b472-77f6-54a8-84de-07f3b5f2655d",
+        "indicator--c58512a7-e58a-5d36-af3b-f985d91f4aa9",
+        "indicator--a04ce5f9-679c-576d-b058-962483f79039",
+        "indicator--3c996c5f-3f07-513a-a55b-f5201b3fd4fb",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e6764e09-5dc3-58a4-a20d-e4be4b0faf97",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "114.207.244.99",
+      "pattern": "[ipv4-addr:value = '114.207.244.99']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--311f4706-1bcc-53eb-9c8d-0dd876a9aae5",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "35d60d2723c649c97b414b3cb701df1c",
+      "pattern": "[file:hashes.MD5 = '35d60d2723c649c97b414b3cb701df1c']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--578b3bfb-29a4-512c-8f00-2e0ca4ba8fd4",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "ago2.co.kr",
+      "pattern": "[domain-name:value = 'ago2.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--352f28d9-c5b9-577c-b284-0bf01d49c388",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "antichrist.or.kr",
+      "pattern": "[domain-name:value = 'antichrist.or.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85aac768-4d72-56d3-a2ba-d03221feb369",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "gyjmc.com",
+      "pattern": "[domain-name:value = 'gyjmc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe189576-853d-570d-9807-e69fba9561dc",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "http://ago2.co.kr/bbs/data/dir/F.php",
+      "pattern": "[url:value = 'http://ago2.co.kr/bbs/data/dir/F.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--999a56da-bb40-59de-bb85-fb433a740e33",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "http://ago2.co.kr/bbs/data/dir/svchow.dat",
+      "pattern": "[url:value = 'http://ago2.co.kr/bbs/data/dir/svchow.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd36640c-b1ea-54c2-a7da-e9d2ff529520",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "http://antichrist.or.kr/data/cheditor/dir1/F.php",
+      "pattern": "[url:value = 'http://antichrist.or.kr/data/cheditor/dir1/F.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3436b472-77f6-54a8-84de-07f3b5f2655d",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "http://gyjmc.com/board/data/cheditor/dir1/F.php",
+      "pattern": "[url:value = 'http://gyjmc.com/board/data/cheditor/dir1/F.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c58512a7-e58a-5d36-af3b-f985d91f4aa9",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "http://member-view-center.esy.es/myaccount/?m=viewchangepasswd&menu=security&token_help",
+      "pattern": "[url:value = 'http://member-view-center.esy.es/myaccount/?m=viewchangepasswd&menu=security&token_help']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a04ce5f9-679c-576d-b058-962483f79039",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "member-view-center.esy.es",
+      "pattern": "[domain-name:value = 'member-view-center.esy.es']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c996c5f-3f07-513a-a55b-f5201b3fd4fb",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "primary-help.esy.es",
+      "pattern": "[domain-name:value = 'primary-help.esy.es']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

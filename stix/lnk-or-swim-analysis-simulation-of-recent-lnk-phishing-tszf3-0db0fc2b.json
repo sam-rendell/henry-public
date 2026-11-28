@@ -1,0 +1,66 @@
+{
+  "type": "bundle",
+  "id": "bundle--1c6c8ce9-764b-578d-971b-77a3657ae47d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bf097198-f817-5e8d-bdee-393cd254e50b",
+      "created": "2024-06-17T00:00:00.000Z",
+      "modified": "2024-06-17T00:00:00.000Z",
+      "name": "LNK or Swim: Analysis & Simulation of Recent LNK Phishing",
+      "published": "2024-06-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--18a9f801-abe4-539a-b7f1-525f3f2e832d",
+        "indicator--01af5968-1156-56ca-bce8-2c768a9c22e2",
+        "indicator--30fd5668-ef37-5bb4-9c4c-537761842136",
+        "indicator--4e70c700-6628-5793-adab-adba944672d8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--18a9f801-abe4-539a-b7f1-525f3f2e832d",
+      "created": "2024-06-17T00:00:00.000Z",
+      "modified": "2024-06-17T00:00:00.000Z",
+      "name": "27cd090cf83877750416d37dc6ddd8ff319b4854414e4275d67f96652376bcf0",
+      "pattern": "[file:hashes.'SHA-256' = '27cd090cf83877750416d37dc6ddd8ff319b4854414e4275d67f96652376bcf0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01af5968-1156-56ca-bce8-2c768a9c22e2",
+      "created": "2024-06-17T00:00:00.000Z",
+      "modified": "2024-06-17T00:00:00.000Z",
+      "name": "goosess.com",
+      "pattern": "[domain-name:value = 'goosess.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30fd5668-ef37-5bb4-9c4c-537761842136",
+      "created": "2024-06-17T00:00:00.000Z",
+      "modified": "2024-06-17T00:00:00.000Z",
+      "name": "https://goosess.com/read/get.php",
+      "pattern": "[url:value = 'https://goosess.com/read/get.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e70c700-6628-5793-adab-adba944672d8",
+      "created": "2024-06-17T00:00:00.000Z",
+      "modified": "2024-06-17T00:00:00.000Z",
+      "name": "stuckss.com",
+      "pattern": "[domain-name:value = 'stuckss.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-17T00:00:00.000Z"
+    }
+  ]
+}

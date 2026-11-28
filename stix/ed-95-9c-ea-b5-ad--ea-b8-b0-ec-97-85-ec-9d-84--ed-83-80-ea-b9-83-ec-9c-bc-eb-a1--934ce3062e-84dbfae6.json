@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--15e22eca-9fcb-5339-8445-58821359056f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c8effde6-90d4-596f-92f0-f7caf16fbbda",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "Ghost ransomware targeting Korean companies (Linux ver)",
+      "published": "2022-08-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c7475860-7a4d-527a-8a8e-d764bcb1bde6",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7475860-7a4d-527a-8a8e-d764bcb1bde6",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "95237d0c6e6b1822cecca34994c0d273",
+      "pattern": "[file:hashes.MD5 = '95237d0c6e6b1822cecca34994c0d273']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "Andariel"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--9a8d8410-7b6d-5cd4-9259-1485045e55f0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--35a9b30f-c362-5049-9dbb-da54a7891d93",
+      "created": "2024-03-09T00:00:00.000Z",
+      "modified": "2024-03-09T00:00:00.000Z",
+      "name": "Kimsucky 2",
+      "published": "2024-03-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--55102951-31d4-53b6-9e46-35ba55350e0d",
+        "indicator--d0693a91-d253-5285-b336-b7dc1a5c2f87",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55102951-31d4-53b6-9e46-35ba55350e0d",
+      "created": "2024-03-09T00:00:00.000Z",
+      "modified": "2024-03-09T00:00:00.000Z",
+      "name": "87b5a1f79a2be17401d8b2d354c61619ce6195b57e8a5183f78b98e233036062",
+      "pattern": "[file:hashes.'SHA-256' = '87b5a1f79a2be17401d8b2d354c61619ce6195b57e8a5183f78b98e233036062']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0693a91-d253-5285-b336-b7dc1a5c2f87",
+      "created": "2024-03-09T00:00:00.000Z",
+      "modified": "2024-03-09T00:00:00.000Z",
+      "name": "fd23177a4481f39fe53a306e2d7fe282cb30a87d",
+      "pattern": "[file:hashes.'SHA-1' = 'fd23177a4481f39fe53a306e2d7fe282cb30a87d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-03-09T00:00:00.000Z",
+      "modified": "2024-03-09T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-03-09T00:00:00.000Z",
+      "modified": "2024-03-09T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

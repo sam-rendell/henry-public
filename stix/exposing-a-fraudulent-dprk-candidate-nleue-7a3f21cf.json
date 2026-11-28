@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--94eb6361-9121-57ea-90f8-ce9d8116f598",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5bd60adf-c81d-5b8b-9119-5dfc03a6e52d",
+      "created": "2026-03-15T00:00:00.000Z",
+      "modified": "2026-03-15T00:00:00.000Z",
+      "name": "Exposing a Fraudulent DPRK Candidate",
+      "published": "2026-03-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--49bfdb4a-9ec9-560e-86e7-bc2a7ace6ea8",
+        "indicator--16b51159-457e-5549-a5b9-1089f2d73256",
+        "indicator--f7496c80-fc9d-5c0f-a164-08eb8203693a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49bfdb4a-9ec9-560e-86e7-bc2a7ace6ea8",
+      "created": "2026-03-15T00:00:00.000Z",
+      "modified": "2026-03-15T00:00:00.000Z",
+      "name": "167.88.61.117",
+      "pattern": "[ipv4-addr:value = '167.88.61.117']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16b51159-457e-5549-a5b9-1089f2d73256",
+      "created": "2026-03-15T00:00:00.000Z",
+      "modified": "2026-03-15T00:00:00.000Z",
+      "name": "167.88.61.250",
+      "pattern": "[ipv4-addr:value = '167.88.61.250']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7496c80-fc9d-5c0f-a164-08eb8203693a",
+      "created": "2026-03-15T00:00:00.000Z",
+      "modified": "2026-03-15T00:00:00.000Z",
+      "name": "jo***@gmail.com",
+      "pattern": "[email-addr:value = 'jo***@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-03-15T00:00:00.000Z",
+      "modified": "2026-03-15T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-03-15T00:00:00.000Z",
+      "modified": "2026-03-15T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

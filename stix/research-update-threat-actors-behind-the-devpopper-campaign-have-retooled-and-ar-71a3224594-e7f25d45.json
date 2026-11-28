@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--770d1a93-9838-583f-a1db-82c771f042d6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--632181c8-280f-5e22-8506-264f06450b48",
+      "created": "2024-07-31T00:00:00.000Z",
+      "modified": "2024-07-31T00:00:00.000Z",
+      "name": "Research Update: Threat Actors Behind the DEV#POPPER Campaign Have Retooled and are Continuing to Target Software Developers via Social Engineering",
+      "published": "2024-07-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1fae4b7b-7e6e-5cc4-b5a5-2286cadb02aa",
+        "indicator--4fd1a788-a78a-5fca-ba3d-3818f0e3e39a",
+        "indicator--b0fe266b-6004-5121-b88a-ab6cae469cb8",
+        "indicator--415a1350-fc13-565a-9508-24c41ebde882",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1fae4b7b-7e6e-5cc4-b5a5-2286cadb02aa",
+      "created": "2024-07-31T00:00:00.000Z",
+      "modified": "2024-07-31T00:00:00.000Z",
+      "name": "67.203.123.171",
+      "pattern": "[ipv4-addr:value = '67.203.123.171']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fd1a788-a78a-5fca-ba3d-3818f0e3e39a",
+      "created": "2024-07-31T00:00:00.000Z",
+      "modified": "2024-07-31T00:00:00.000Z",
+      "name": "67.203.7.171",
+      "pattern": "[ipv4-addr:value = '67.203.7.171']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0fe266b-6004-5121-b88a-ab6cae469cb8",
+      "created": "2024-07-31T00:00:00.000Z",
+      "modified": "2024-07-31T00:00:00.000Z",
+      "name": "77.37.37.81",
+      "pattern": "[ipv4-addr:value = '77.37.37.81']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--415a1350-fc13-565a-9508-24c41ebde882",
+      "created": "2024-07-31T00:00:00.000Z",
+      "modified": "2024-07-31T00:00:00.000Z",
+      "name": "de.ztec.store",
+      "pattern": "[domain-name:value = 'de.ztec.store']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-07-31T00:00:00.000Z",
+      "modified": "2024-07-31T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2024-07-31T00:00:00.000Z",
+      "modified": "2024-07-31T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

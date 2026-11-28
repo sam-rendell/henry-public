@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--556aae03-4aad-5b40-af38-478c7f9617a6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--26b241d7-231d-5e16-995b-53ae12c9bd4b",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": "Analysis of an APT37 Malicious HWP Case Distributed via K Messenger",
+      "published": "2025-02-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--40efdce6-a714-5cba-b216-af597c1081d0",
+        "indicator--9cbb32ce-804a-5505-bc32-b3bfec1a5304",
+        "indicator--d3a0f61c-dd4f-520a-ba70-b3a6c2f76435",
+        "indicator--1e0993c8-b332-59ca-bbb4-fa5031eb6b04",
+        "indicator--75c8c3cf-00f9-5b02-8b3f-25724e2e9308",
+        "indicator--1ab8503b-f562-566c-9e25-48cfb8c45418",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40efdce6-a714-5cba-b216-af597c1081d0",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": "5b44285747891464c496aa477e450f10",
+      "pattern": "[file:hashes.MD5 = '5b44285747891464c496aa477e450f10']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9cbb32ce-804a-5505-bc32-b3bfec1a5304",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": "ed691e1e20160346094c08d2cebf0f32",
+      "pattern": "[file:hashes.MD5 = 'ed691e1e20160346094c08d2cebf0f32']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3a0f61c-dd4f-520a-ba70-b3a6c2f76435",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": "imagedownloadsupport.com",
+      "pattern": "[domain-name:value = 'imagedownloadsupport.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e0993c8-b332-59ca-bbb4-fa5031eb6b04",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": "mailattachmentimageurlxyz.site",
+      "pattern": "[domain-name:value = 'mailattachmentimageurlxyz.site']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--75c8c3cf-00f9-5b02-8b3f-25724e2e9308",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": "tanessha.samuel@gmail.com",
+      "pattern": "[email-addr:value = 'tanessha.samuel@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ab8503b-f562-566c-9e25-48cfb8c45418",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": "tianling0315@gmail.com",
+      "pattern": "[email-addr:value = 'tianling0315@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

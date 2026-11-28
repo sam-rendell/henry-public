@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--ba00fce5-fca1-51fb-9866-e579f686465b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f10ecaa3-3537-5a66-8c0d-d4e784e65c93",
+      "created": "2026-01-07T00:00:00.000Z",
+      "modified": "2026-01-07T00:00:00.000Z",
+      "name": "김수키(Kimsuky)에서 만든 국세청 사칭 이메일 분석(2025.12.10)",
+      "published": "2026-01-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2884c42c-3674-591b-96f0-841c5cf8350e",
+        "indicator--54e1a557-981a-5be9-a813-823a522e11fa",
+        "indicator--d6684256-b73a-5ff2-bc02-a2ad4cef89ae",
+        "indicator--688ec857-6c86-597e-9c25-14d904011c26",
+        "indicator--2dc4910e-6ef1-5eee-afae-9969044311f4",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2884c42c-3674-591b-96f0-841c5cf8350e",
+      "created": "2026-01-07T00:00:00.000Z",
+      "modified": "2026-01-07T00:00:00.000Z",
+      "name": "193.42.63.114",
+      "pattern": "[ipv4-addr:value = '193.42.63.114']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54e1a557-981a-5be9-a813-823a522e11fa",
+      "created": "2026-01-07T00:00:00.000Z",
+      "modified": "2026-01-07T00:00:00.000Z",
+      "name": "cpanel@hbmkty.com",
+      "pattern": "[email-addr:value = 'cpanel@hbmkty.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6684256-b73a-5ff2-bc02-a2ad4cef89ae",
+      "created": "2026-01-07T00:00:00.000Z",
+      "modified": "2026-01-07T00:00:00.000Z",
+      "name": "hbmkty.com",
+      "pattern": "[domain-name:value = 'hbmkty.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--688ec857-6c86-597e-9c25-14d904011c26",
+      "created": "2026-01-07T00:00:00.000Z",
+      "modified": "2026-01-07T00:00:00.000Z",
+      "name": "mail.gst-in.com",
+      "pattern": "[domain-name:value = 'mail.gst-in.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2dc4910e-6ef1-5eee-afae-9969044311f4",
+      "created": "2026-01-07T00:00:00.000Z",
+      "modified": "2026-01-07T00:00:00.000Z",
+      "name": "mail.hbmkty.com",
+      "pattern": "[domain-name:value = 'mail.hbmkty.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-01-07T00:00:00.000Z",
+      "modified": "2026-01-07T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "type": "bundle",
+  "id": "bundle--0c53e0f5-3cde-5cf7-a832-d886d7df7f5c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7c3be3e1-25ab-586a-888a-e95c90fb1a0a",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "Konni APT group attack disguised as documents related to ‘North Korea Central Committee Plenary Meeting' and ‘2020 Tokyo Paralympic Games' detected",
+      "published": "2020-01-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--125bc086-33ba-535e-8fe2-7e028ee2e928",
+        "indicator--88315c67-1727-5134-bc1e-fc0d7c26aa60",
+        "indicator--074536bf-d55d-56f6-ae65-0850d3276870",
+        "indicator--8c9b3fb1-19ee-5e4f-8dc2-cc0155e52e27",
+        "indicator--a0eb3a1f-e5d4-5c4b-8ea9-113b34e83d2a",
+        "indicator--e66411b8-46aa-51a8-8a09-dc2abf6c1305",
+        "indicator--610ec9c4-74c0-5750-8207-3ceca06d965a",
+        "indicator--3fd05844-01eb-5efa-ab91-b0af8b2cff6e",
+        "indicator--88a4ef5e-c1ef-5755-ae5f-141dc8dbd111",
+        "indicator--297962b0-c00b-58f9-8a92-2cfe1e840240",
+        "indicator--d6bc354d-b786-53b9-a491-28a962e973db",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--125bc086-33ba-535e-8fe2-7e028ee2e928",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "0ac5e88e6c9f11d3c5201578aad0e9d8",
+      "pattern": "[file:hashes.MD5 = '0ac5e88e6c9f11d3c5201578aad0e9d8']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88315c67-1727-5134-bc1e-fc0d7c26aa60",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "40e7a1f37950277b115d5944b53eaf3c",
+      "pattern": "[file:hashes.MD5 = '40e7a1f37950277b115d5944b53eaf3c']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--074536bf-d55d-56f6-ae65-0850d3276870",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "46f3540f9a850d3114261e9f1c88100d",
+      "pattern": "[file:hashes.MD5 = '46f3540f9a850d3114261e9f1c88100d']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c9b3fb1-19ee-5e4f-8dc2-cc0155e52e27",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "9decfca230031a04a7bb472d0ef16cc7",
+      "pattern": "[file:hashes.MD5 = '9decfca230031a04a7bb472d0ef16cc7']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0eb3a1f-e5d4-5c4b-8ea9-113b34e83d2a",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "cc695f1e4ed869222792ed2d7d923b42",
+      "pattern": "[file:hashes.MD5 = 'cc695f1e4ed869222792ed2d7d923b42']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e66411b8-46aa-51a8-8a09-dc2abf6c1305",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "clean.1apps.com",
+      "pattern": "[domain-name:value = 'clean.1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--610ec9c4-74c0-5750-8207-3ceca06d965a",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "faf6492129eeca2633a68c9b8c2b8156",
+      "pattern": "[file:hashes.MD5 = 'faf6492129eeca2633a68c9b8c2b8156']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3fd05844-01eb-5efa-ab91-b0af8b2cff6e",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "firefox-plug.c1.biz",
+      "pattern": "[domain-name:value = 'firefox-plug.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88a4ef5e-c1ef-5755-ae5f-141dc8dbd111",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "ftpupload.net",
+      "pattern": "[domain-name:value = 'ftpupload.net']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--297962b0-c00b-58f9-8a92-2cfe1e840240",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "handicap.eu5.org",
+      "pattern": "[domain-name:value = 'handicap.eu5.org']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6bc354d-b786-53b9-a491-28a962e973db",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "panda2019.eu5.org",
+      "pattern": "[domain-name:value = 'panda2019.eu5.org']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-01-16T00:00:00.000Z",
+      "modified": "2020-01-16T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

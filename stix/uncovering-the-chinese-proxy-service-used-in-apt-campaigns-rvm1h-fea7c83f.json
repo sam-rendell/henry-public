@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--63d03b42-ec62-546f-9376-bdc78c2e1275",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--597f36d8-c32f-5cb3-a9da-5cb5c096c860",
+      "created": "2025-08-20T00:00:00.000Z",
+      "modified": "2025-08-20T00:00:00.000Z",
+      "name": "Uncovering the Chinese Proxy Service Used in APT Campaigns",
+      "published": "2025-08-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--78a43e87-f901-5d6f-a6de-5076ca9b9aa0",
+        "indicator--b4c3f68f-f365-5874-91fd-2270d45e4818",
+        "indicator--7963cbd1-6f4a-5555-b7db-d291e649eb75",
+        "indicator--d7eacf2b-cf6b-5944-add0-d84d6e6915ee",
+        "indicator--f34f4528-6aac-5a6f-a282-7f46f41f9cba",
+        "indicator--496f6a3a-31af-5f6b-9a87-2ed3f1e4ea5d",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--78a43e87-f901-5d6f-a6de-5076ca9b9aa0",
+      "created": "2025-08-20T00:00:00.000Z",
+      "modified": "2025-08-20T00:00:00.000Z",
+      "name": "156.59.13.153",
+      "pattern": "[ipv4-addr:value = '156.59.13.153']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4c3f68f-f365-5874-91fd-2270d45e4818",
+      "created": "2025-08-20T00:00:00.000Z",
+      "modified": "2025-08-20T00:00:00.000Z",
+      "name": "a26c0e8b1491eda727fd88b629ce886666387ef5",
+      "pattern": "[file:hashes.'SHA-1' = 'a26c0e8b1491eda727fd88b629ce886666387ef5']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7963cbd1-6f4a-5555-b7db-d291e649eb75",
+      "created": "2025-08-20T00:00:00.000Z",
+      "modified": "2025-08-20T00:00:00.000Z",
+      "name": "appletls.com",
+      "pattern": "[domain-name:value = 'appletls.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7eacf2b-cf6b-5944-add0-d84d6e6915ee",
+      "created": "2025-08-20T00:00:00.000Z",
+      "modified": "2025-08-20T00:00:00.000Z",
+      "name": "ctax2k93hsocm8mxx6ey.ganode.org",
+      "pattern": "[domain-name:value = 'ctax2k93hsocm8mxx6ey.ganode.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f34f4528-6aac-5a6f-a282-7f46f41f9cba",
+      "created": "2025-08-20T00:00:00.000Z",
+      "modified": "2025-08-20T00:00:00.000Z",
+      "name": "ganode.org",
+      "pattern": "[domain-name:value = 'ganode.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--496f6a3a-31af-5f6b-9a87-2ed3f1e4ea5d",
+      "created": "2025-08-20T00:00:00.000Z",
+      "modified": "2025-08-20T00:00:00.000Z",
+      "name": "mf429xciejryees2cusm.appletls.com",
+      "pattern": "[domain-name:value = 'mf429xciejryees2cusm.appletls.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-08-20T00:00:00.000Z",
+      "modified": "2025-08-20T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

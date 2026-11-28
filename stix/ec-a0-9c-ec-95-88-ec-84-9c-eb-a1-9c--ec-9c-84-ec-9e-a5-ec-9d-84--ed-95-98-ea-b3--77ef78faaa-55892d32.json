@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--fbf12fa3-f672-5d92-a037-5dd825d65251",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bc6e312e-e753-5e45-8070-8c85e241322c",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "Malware Created by North Korean Konni Disguised as a Proposal - Proposal (2025.4.11)",
+      "published": "2025-04-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--715606a0-e0c0-585e-be46-019f9296d101",
+        "indicator--503cb8fd-cd9e-5928-9d47-5d953db7df12",
+        "indicator--8fefe773-082f-57e8-8eb1-6a0086587b93",
+        "indicator--1160811e-83b4-5ff2-b244-1792a2b8bab0",
+        "indicator--accabf70-7069-590f-b67f-6dcb65e77587",
+        "indicator--3390d5e1-4ed5-5a8d-93bd-54582e5c5492",
+        "indicator--6c54fee3-7819-5ce3-9c95-edf69cd80a67",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--715606a0-e0c0-585e-be46-019f9296d101",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "401f5a93a9496262fc83ea4cf557e4e9c15e4d2befacf475beba897986752d88",
+      "pattern": "[file:hashes.'SHA-256' = '401f5a93a9496262fc83ea4cf557e4e9c15e4d2befacf475beba897986752d88']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--503cb8fd-cd9e-5928-9d47-5d953db7df12",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "6af737ebc782825ebeb7dba389770a843811aff4",
+      "pattern": "[file:hashes.'SHA-1' = '6af737ebc782825ebeb7dba389770a843811aff4']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fefe773-082f-57e8-8eb1-6a0086587b93",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "777b6a02f7a44582c40ddadb82e60ddb",
+      "pattern": "[file:hashes.MD5 = '777b6a02f7a44582c40ddadb82e60ddb']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1160811e-83b4-5ff2-b244-1792a2b8bab0",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "ausbildungsbuddy.de",
+      "pattern": "[domain-name:value = 'ausbildungsbuddy.de']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--accabf70-7069-590f-b67f-6dcb65e77587",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "https://ausbildungsbuddy.de/modules/mod_mail/inc/get.php?ra=iew&zw=lk0100",
+      "pattern": "[url:value = 'https://ausbildungsbuddy.de/modules/mod_mail/inc/get.php?ra=iew&zw=lk0100']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3390d5e1-4ed5-5a8d-93bd-54582e5c5492",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "https://ausbildungsbuddy.de/modules/mod_mail/src/upload.php",
+      "pattern": "[url:value = 'https://ausbildungsbuddy.de/modules/mod_mail/src/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c54fee3-7819-5ce3-9c95-edf69cd80a67",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "ystem.io",
+      "pattern": "[domain-name:value = 'ystem.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

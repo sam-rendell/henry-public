@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--689712fa-2335-51d1-8f8d-3ad18fd12311",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7ae7dafa-480d-5811-bcb7-07bcca1795fe",
+      "created": "2023-03-28T00:00:00.000Z",
+      "modified": "2023-03-28T00:00:00.000Z",
+      "name": "Chinotto Backdoor Technical Analysis of the APT Reaper’s Powerful Weapon",
+      "published": "2023-03-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a2e918c3-f969-5363-9d25-bc7a59d4553b",
+        "indicator--2e63c241-c085-5ba7-ab49-899569de3cb6",
+        "indicator--eb9860b1-fca0-5d49-9ea4-6491f28e5189",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2e918c3-f969-5363-9d25-bc7a59d4553b",
+      "created": "2023-03-28T00:00:00.000Z",
+      "modified": "2023-03-28T00:00:00.000Z",
+      "name": "172.93.193.158",
+      "pattern": "[ipv4-addr:value = '172.93.193.158']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e63c241-c085-5ba7-ab49-899569de3cb6",
+      "created": "2023-03-28T00:00:00.000Z",
+      "modified": "2023-03-28T00:00:00.000Z",
+      "name": "d0ec6d91cf9e7c64cf11accadf18f8b5a18a10efbecb28f797b3dbbf74ae846d",
+      "pattern": "[file:hashes.'SHA-256' = 'd0ec6d91cf9e7c64cf11accadf18f8b5a18a10efbecb28f797b3dbbf74ae846d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb9860b1-fca0-5d49-9ea4-6491f28e5189",
+      "created": "2023-03-28T00:00:00.000Z",
+      "modified": "2023-03-28T00:00:00.000Z",
+      "name": "http://172.93.193.158/data/goldll/proc.php",
+      "pattern": "[url:value = 'http://172.93.193.158/data/goldll/proc.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-03-28T00:00:00.000Z",
+      "modified": "2023-03-28T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-03-28T00:00:00.000Z",
+      "modified": "2023-03-28T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

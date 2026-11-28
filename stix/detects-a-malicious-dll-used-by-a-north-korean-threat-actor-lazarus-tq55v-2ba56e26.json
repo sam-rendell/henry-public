@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--da0bbd67-8e1b-5f28-9ff2-c07063db71c1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--74ac5ae6-a27d-5683-a96a-5843964ea37b",
+      "created": "2024-03-14T00:00:00.000Z",
+      "modified": "2024-03-14T00:00:00.000Z",
+      "name": "Detects a malicious DLL used by a North Korean Threat actor Lazarus",
+      "published": "2024-03-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--759d03ce-cc71-5c01-8f88-2f14a77dca12",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--759d03ce-cc71-5c01-8f88-2f14a77dca12",
+      "created": "2024-03-14T00:00:00.000Z",
+      "modified": "2024-03-14T00:00:00.000Z",
+      "name": "5289529957d52c9d5fc2e47aa9924fd1de21b902509dee0241d5d6b056733a94",
+      "pattern": "[file:hashes.'SHA-256' = '5289529957d52c9d5fc2e47aa9924fd1de21b902509dee0241d5d6b056733a94']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2024-03-14T00:00:00.000Z",
+      "modified": "2024-03-14T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-03-14T00:00:00.000Z",
+      "modified": "2024-03-14T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

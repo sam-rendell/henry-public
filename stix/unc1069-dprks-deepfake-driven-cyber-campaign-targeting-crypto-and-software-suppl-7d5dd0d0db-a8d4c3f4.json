@@ -1,0 +1,81 @@
+{
+  "type": "bundle",
+  "id": "bundle--a366bd4b-33e5-5e0d-974c-3c69cfca9af8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d75037cf-cecf-5c77-8b92-4f142eac7ead",
+      "created": "2026-04-18T00:00:00.000Z",
+      "modified": "2026-04-18T00:00:00.000Z",
+      "name": "UNC1069: DPRK’s Deepfake-Driven Cyber Campaign Targeting Crypto and Software Supply Chains",
+      "published": "2026-04-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8121eadb-2401-52c1-89dc-0a9f3e2465e0",
+        "indicator--51e16fb2-8ef1-5cad-bc1c-8fb88c4ce21b",
+        "indicator--11eb8281-7e25-52f3-8224-a7bf19a5bada",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8121eadb-2401-52c1-89dc-0a9f3e2465e0",
+      "created": "2026-04-18T00:00:00.000Z",
+      "modified": "2026-04-18T00:00:00.000Z",
+      "name": "http://t.me/david_truscope",
+      "pattern": "[url:value = 'http://t.me/david_truscope']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--51e16fb2-8ef1-5cad-bc1c-8fb88c4ce21b",
+      "created": "2026-04-18T00:00:00.000Z",
+      "modified": "2026-04-18T00:00:00.000Z",
+      "name": "joana.personal@proton.me",
+      "pattern": "[email-addr:value = 'joana.personal@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11eb8281-7e25-52f3-8224-a7bf19a5bada",
+      "created": "2026-04-18T00:00:00.000Z",
+      "modified": "2026-04-18T00:00:00.000Z",
+      "name": "teams.microscell.com",
+      "pattern": "[domain-name:value = 'teams.microscell.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-04-18T00:00:00.000Z",
+      "modified": "2026-04-18T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-04-18T00:00:00.000Z",
+      "modified": "2026-04-18T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-04-18T00:00:00.000Z",
+      "modified": "2026-04-18T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

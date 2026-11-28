@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--1db3fa49-a8b8-5bfd-b464-62edaa197eac",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c3361ba1-11bb-593c-8309-60719a81ec70",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "MAR-10435108-1.v1 ICONICSTEALER",
+      "published": "2023-04-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cfa221eb-b505-5817-bb38-bff3337f1e44",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfa221eb-b505-5817-bb38-bff3337f1e44",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "cad1120d91b812acafef7175f949dd1b09c6c21a",
+      "pattern": "[file:hashes.'SHA-1' = 'cad1120d91b812acafef7175f949dd1b09c6c21a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

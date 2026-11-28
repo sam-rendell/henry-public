@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--66f1f8b1-b555-540b-a43f-599da7caf9a4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cb0b7bd7-643a-5ff0-876c-6a994d029ac6",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "Global Companies Are Unknowingly Paying North Koreans: Here’s How to Catch Them",
+      "published": "2024-11-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b4969d4f-d87a-541a-bc93-840086940756",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4969d4f-d87a-541a-bc93-840086940756",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "level.io",
+      "pattern": "[domain-name:value = 'level.io']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

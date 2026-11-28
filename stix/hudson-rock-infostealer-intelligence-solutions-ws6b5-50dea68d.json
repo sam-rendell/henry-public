@@ -1,0 +1,192 @@
+{
+  "type": "bundle",
+  "id": "bundle--148a435a-a97d-57be-b496-04812a116dff",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--32a8fd72-8caa-5f3e-a03a-6b317d520d08",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "Infected by GTA 5 Cheats: How an Infostealer Infection Unmasked a North Korean Agent",
+      "published": "2026-03-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c70dbf2f-c140-5ed7-bf90-a5fb40af89fd",
+        "indicator--36db4e02-271c-5999-8350-bd51382969ef",
+        "indicator--16c9e7c3-a2e1-5a5e-a7e7-3113b16bb5f1",
+        "indicator--5987a1a8-ebe0-58b8-8b23-a6d19d83b725",
+        "indicator--85d93485-9185-5257-bd14-015d45d4f4e1",
+        "indicator--8e5e3b9e-d581-5395-9129-3ccca9c9addc",
+        "indicator--b5fce557-6b3b-5b53-852f-5a66f73bf37c",
+        "indicator--4998bc58-6b43-5d1b-b36f-7f685cfd8a02",
+        "indicator--ad4c4193-70eb-55fd-ac04-1356c3a09955",
+        "indicator--127909ef-2488-5de3-bce9-5cf95ff357b1",
+        "indicator--47fd7836-5d11-5525-b849-a284c14fba6e",
+        "indicator--06f87560-20a5-5e54-83d5-92bdcce12a2e",
+        "indicator--ba5f91c9-4637-5edb-936d-6f69d8351acf",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c70dbf2f-c140-5ed7-bf90-a5fb40af89fd",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "180.252.20.71",
+      "pattern": "[ipv4-addr:value = '180.252.20.71']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36db4e02-271c-5999-8350-bd51382969ef",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "director.grab-amazon.com",
+      "pattern": "[domain-name:value = 'director.grab-amazon.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16c9e7c3-a2e1-5a5e-a7e7-3113b16bb5f1",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "funnull.com",
+      "pattern": "[domain-name:value = 'funnull.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5987a1a8-ebe0-58b8-8b23-a6d19d83b725",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "grab-alibaba.com",
+      "pattern": "[domain-name:value = 'grab-alibaba.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85d93485-9185-5257-bd14-015d45d4f4e1",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "grab-amazon.com",
+      "pattern": "[domain-name:value = 'grab-amazon.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e5e3b9e-d581-5395-9129-3ccca9c9addc",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "https://director.grab-amazon.com",
+      "pattern": "[url:value = 'https://director.grab-amazon.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5fce557-6b3b-5b53-852f-5a66f73bf37c",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "https://grab-alibaba.com/admin/login",
+      "pattern": "[url:value = 'https://grab-alibaba.com/admin/login']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4998bc58-6b43-5d1b-b36f-7f685cfd8a02",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "https://mesta.cc/admin/dashboard/mdeposits",
+      "pattern": "[url:value = 'https://mesta.cc/admin/dashboard/mdeposits']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad4c4193-70eb-55fd-ac04-1356c3a09955",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "https://www.mediafire.com/file/e86n68htfmac30x/setup.zip/file",
+      "pattern": "[url:value = 'https://www.mediafire.com/file/e86n68htfmac30x/setup.zip/file']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--127909ef-2488-5de3-bce9-5cf95ff357b1",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "https://www.mediafire.com/file/xxmv2att7ampfqj/setup.rar/file",
+      "pattern": "[url:value = 'https://www.mediafire.com/file/xxmv2att7ampfqj/setup.rar/file']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47fd7836-5d11-5525-b849-a284c14fba6e",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "https://www.ymwu.com/",
+      "pattern": "[url:value = 'https://www.ymwu.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06f87560-20a5-5e54-83d5-92bdcce12a2e",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "mesta.cc",
+      "pattern": "[domain-name:value = 'mesta.cc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba5f91c9-4637-5edb-936d-6f69d8351acf",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "ymwu.com",
+      "pattern": "[domain-name:value = 'ymwu.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

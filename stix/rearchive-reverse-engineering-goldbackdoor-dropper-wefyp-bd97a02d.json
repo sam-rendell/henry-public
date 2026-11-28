@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--b589dcb5-1e01-54de-a2ce-2417abee9954",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--916629ff-bd6e-5317-be82-221ab6dd7f2a",
+      "created": "2023-09-25T00:00:00.000Z",
+      "modified": "2023-09-25T00:00:00.000Z",
+      "name": "REarchive: Reverse Engineering GOLDBACKDOOR dropper",
+      "published": "2023-09-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9aa6779c-272e-523b-b064-3dde53930339",
+        "indicator--6ea6f19b-b152-53c6-ab79-8ad8fc9fa761",
+        "indicator--8e8d8c3a-fee6-5e60-b210-6b50ed23721f",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9aa6779c-272e-523b-b064-3dde53930339",
+      "created": "2023-09-25T00:00:00.000Z",
+      "modified": "2023-09-25T00:00:00.000Z",
+      "name": "4270815d05d95c9baaf79508a350b504f157e32fba5506b49aebe8e35182e52f",
+      "pattern": "[file:hashes.'SHA-256' = '4270815d05d95c9baaf79508a350b504f157e32fba5506b49aebe8e35182e52f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ea6f19b-b152-53c6-ab79-8ad8fc9fa761",
+      "created": "2023-09-25T00:00:00.000Z",
+      "modified": "2023-09-25T00:00:00.000Z",
+      "name": "https://1drv.ms/u/s!ahqmp6eg8arfb7lu1cocf3xno",
+      "pattern": "[url:value = 'https://1drv.ms/u/s!ahqmp6eg8arfb7lu1cocf3xno']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e8d8c3a-fee6-5e60-b210-6b50ed23721f",
+      "created": "2023-09-25T00:00:00.000Z",
+      "modified": "2023-09-25T00:00:00.000Z",
+      "name": "https://api.onedrive.com/v1.0/shares/u!ahr0chm6ly8xzhj2lm1zl3uvcyfbaffnudzlzzhhukzin0xvmunpq2yzee5vvfu_zt1wz2liaum/root/content",
+      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/shares/u!ahr0chm6ly8xzhj2lm1zl3uvcyfbaffnudzlzzhhukzin0xvmunpq2yzee5vvfu_zt1wz2liaum/root/content']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-09-25T00:00:00.000Z",
+      "modified": "2023-09-25T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

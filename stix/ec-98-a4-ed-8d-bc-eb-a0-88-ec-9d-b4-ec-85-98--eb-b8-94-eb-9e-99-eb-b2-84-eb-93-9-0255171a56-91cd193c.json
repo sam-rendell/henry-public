@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--1f9dee37-3fad-5b19-9109-5097c0ed2656",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8cd05bbb-cb33-599f-86a2-bbb551a3678b",
+      "created": "2018-12-13T00:00:00.000Z",
+      "modified": "2018-12-13T00:00:00.000Z",
+      "name": "‘Operation Blackbird', Venus 121's mobile invasion",
+      "published": "2018-12-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c614fbe0-59e0-5efe-9165-0a2588435068",
+        "indicator--cbc09d30-6ab9-5386-954a-614881a6c77c",
+        "indicator--a5ac7c8e-88a3-57e4-a361-5b024098c958",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c614fbe0-59e0-5efe-9165-0a2588435068",
+      "created": "2018-12-13T00:00:00.000Z",
+      "modified": "2018-12-13T00:00:00.000Z",
+      "name": "19a06965edc7b86f7b63d5a86b927a87",
+      "pattern": "[file:hashes.MD5 = '19a06965edc7b86f7b63d5a86b927a87']",
+      "pattern_type": "stix",
+      "valid_from": "2018-12-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbc09d30-6ab9-5386-954a-614881a6c77c",
+      "created": "2018-12-13T00:00:00.000Z",
+      "modified": "2018-12-13T00:00:00.000Z",
+      "name": "948f1d50d1784908ece778614315a995",
+      "pattern": "[file:hashes.MD5 = '948f1d50d1784908ece778614315a995']",
+      "pattern_type": "stix",
+      "valid_from": "2018-12-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5ac7c8e-88a3-57e4-a361-5b024098c958",
+      "created": "2018-12-13T00:00:00.000Z",
+      "modified": "2018-12-13T00:00:00.000Z",
+      "name": "bded85d7024b6cf86cc9ce45ec851c80cb13790b9c4bd63b0b22b0fb672e9dce",
+      "pattern": "[file:hashes.'SHA-256' = 'bded85d7024b6cf86cc9ce45ec851c80cb13790b9c4bd63b0b22b0fb672e9dce']",
+      "pattern_type": "stix",
+      "valid_from": "2018-12-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2018-12-13T00:00:00.000Z",
+      "modified": "2018-12-13T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

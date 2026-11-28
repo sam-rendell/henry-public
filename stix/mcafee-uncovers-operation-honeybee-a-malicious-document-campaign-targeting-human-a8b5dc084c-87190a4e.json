@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--f4f5e785-d869-55bc-881f-6f401a17c1e7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--15fb7300-398e-5fa0-9c55-06230262adf1",
+      "created": "2018-03-02T00:00:00.000Z",
+      "modified": "2018-03-02T00:00:00.000Z",
+      "name": "McAfee Uncovers Operation Honeybee, a Malicious Document Campaign Targeting Humanitarian Aid Groups",
+      "published": "2018-03-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d2414ef4-42c8-51de-b773-4a1e4b5ee244",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d2414ef4-42c8-51de-b773-4a1e4b5ee244",
+      "created": "2018-03-02T00:00:00.000Z",
+      "modified": "2018-03-02T00:00:00.000Z",
+      "name": "snoopykiller@mail.ru",
+      "pattern": "[email-addr:value = 'snoopykiller@mail.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2018-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2018-03-02T00:00:00.000Z",
+      "modified": "2018-03-02T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

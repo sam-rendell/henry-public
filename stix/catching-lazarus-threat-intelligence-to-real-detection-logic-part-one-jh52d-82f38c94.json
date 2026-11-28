@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--66bfe17f-fa6d-57ec-84de-213ff74f871a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0b1a6f31-50a6-53df-8c0c-2a34278c16f5",
+      "created": "2020-09-25T00:00:00.000Z",
+      "modified": "2020-09-25T00:00:00.000Z",
+      "name": "Catching Lazarus: Threat Intelligence to Real Detection Logic - Part One",
+      "published": "2020-09-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--09198412-9d6f-5c34-97aa-3596fd87c53a",
+        "indicator--391d87a2-8ed9-55ee-9f4c-ca201b65d6e3",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09198412-9d6f-5c34-97aa-3596fd87c53a",
+      "created": "2020-09-25T00:00:00.000Z",
+      "modified": "2020-09-25T00:00:00.000Z",
+      "name": "66.181.166.15",
+      "pattern": "[ipv4-addr:value = '66.181.166.15']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--391d87a2-8ed9-55ee-9f4c-ca201b65d6e3",
+      "created": "2020-09-25T00:00:00.000Z",
+      "modified": "2020-09-25T00:00:00.000Z",
+      "name": "https://bit.ly/2vvle0n",
+      "pattern": "[url:value = 'https://bit.ly/2vvle0n']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2020-09-25T00:00:00.000Z",
+      "modified": "2020-09-25T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-09-25T00:00:00.000Z",
+      "modified": "2020-09-25T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

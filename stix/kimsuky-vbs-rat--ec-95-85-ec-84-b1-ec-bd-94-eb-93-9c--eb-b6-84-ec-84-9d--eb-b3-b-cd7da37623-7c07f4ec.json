@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--89252a4a-1f85-5eb3-b65d-9f784b9e5a08",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f9bd7680-6e92-53d5-b74c-9c7d1b4e1764",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "Analysis Report on Kimsuky VBS RAT Malware",
+      "published": "2024-08-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--abefad7e-d632-511a-9e78-3d2bea9bfbd9",
+        "indicator--3952e75c-a7c4-545c-bf42-dcd0aaf8f49a",
+        "indicator--a897b5aa-0304-5f42-92e3-43f7d7a93098",
+        "indicator--5dfd9b8d-4bc2-55a0-9f9a-0ec4f1222d1b",
+        "indicator--13d59157-0a32-50b9-b037-a4d60db7eb2e",
+        "indicator--c4693f7f-c16c-5ab0-81c3-48f8f61484a5",
+        "indicator--49f57802-189b-5a46-8726-03669f7c27bc",
+        "indicator--21c87ac8-9883-5b62-9903-500d23b9bd8d",
+        "indicator--9057af16-a578-5685-9844-8f3c49cf1749",
+        "indicator--5cfe0134-c88a-58d6-8279-274f69536dfa",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abefad7e-d632-511a-9e78-3d2bea9bfbd9",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "2179e1c9831bec7c15f0be0af2537fe3",
+      "pattern": "[file:hashes.MD5 = '2179e1c9831bec7c15f0be0af2537fe3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3952e75c-a7c4-545c-bf42-dcd0aaf8f49a",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "45125b56767b5bd4d93b5e303b3a2b9c02222050457c393b55958baba5bdbdfe",
+      "pattern": "[file:hashes.'SHA-256' = '45125b56767b5bd4d93b5e303b3a2b9c02222050457c393b55958baba5bdbdfe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a897b5aa-0304-5f42-92e3-43f7d7a93098",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "5.61.59.53",
+      "pattern": "[ipv4-addr:value = '5.61.59.53']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5dfd9b8d-4bc2-55a0-9f9a-0ec4f1222d1b",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "58d97883bc932dae82b3e14de3cceb57",
+      "pattern": "[file:hashes.MD5 = '58d97883bc932dae82b3e14de3cceb57']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13d59157-0a32-50b9-b037-a4d60db7eb2e",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "7160b07ddebad54e15efc03d6e1cdc004613aea7e799da748e8542a74bd830ce",
+      "pattern": "[file:hashes.'SHA-256' = '7160b07ddebad54e15efc03d6e1cdc004613aea7e799da748e8542a74bd830ce']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4693f7f-c16c-5ab0-81c3-48f8f61484a5",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "800e14f182c21af59b0fc777bdfe9f6f617e3e04dae38e5d5e27cff2051cffe4",
+      "pattern": "[file:hashes.'SHA-256' = '800e14f182c21af59b0fc777bdfe9f6f617e3e04dae38e5d5e27cff2051cffe4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49f57802-189b-5a46-8726-03669f7c27bc",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "8c44750ad8bbca79db2973c24e87bb92",
+      "pattern": "[file:hashes.MD5 = '8c44750ad8bbca79db2973c24e87bb92']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21c87ac8-9883-5b62-9903-500d23b9bd8d",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "91c86a4350938b129cfffea60502e1bd3754884f",
+      "pattern": "[file:hashes.'SHA-1' = '91c86a4350938b129cfffea60502e1bd3754884f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9057af16-a578-5685-9844-8f3c49cf1749",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "ed51b6bf6b004c120cb677a016d6ce438a8ac725",
+      "pattern": "[file:hashes.'SHA-1' = 'ed51b6bf6b004c120cb677a016d6ce438a8ac725']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5cfe0134-c88a-58d6-8279-274f69536dfa",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "fc840ba6890b63ff57d788e4ed42ca82a8b4eb7a",
+      "pattern": "[file:hashes.'SHA-1' = 'fc840ba6890b63ff57d788e4ed42ca82a8b4eb7a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

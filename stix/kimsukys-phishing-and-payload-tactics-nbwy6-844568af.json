@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--f8faa6db-8ce9-57ef-9121-bfe6d555ae01",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5b9cc238-47d4-5394-97f7-92c2985344e9",
+      "created": "2024-07-16T00:00:00.000Z",
+      "modified": "2024-07-16T00:00:00.000Z",
+      "name": "Kimsuky's Phishing and Payload Tactics",
+      "published": "2024-07-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b7beefc3-50b8-5d35-98e6-e11242fc43a8",
+        "indicator--0d82ec62-3a78-50f0-a0b2-c651c3eb9941",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7beefc3-50b8-5d35-98e6-e11242fc43a8",
+      "created": "2024-07-16T00:00:00.000Z",
+      "modified": "2024-07-16T00:00:00.000Z",
+      "name": "https://medium-com.translate.goog/s2wblog/detailed-analysisof-alphaseed-a-new-version-of-kimsukys-appleseed-written-in-golang2c885cce352a?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en&_x_tr_",
+      "pattern": "[url:value = 'https://medium-com.translate.goog/s2wblog/detailed-analysisof-alphaseed-a-new-version-of-kimsukys-appleseed-written-in-golang2c885cce352a?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en&_x_tr_']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d82ec62-3a78-50f0-a0b2-c651c3eb9941",
+      "created": "2024-07-16T00:00:00.000Z",
+      "modified": "2024-07-16T00:00:00.000Z",
+      "name": "medium-com.translate.goog",
+      "pattern": "[domain-name:value = 'medium-com.translate.goog']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-07-16T00:00:00.000Z",
+      "modified": "2024-07-16T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

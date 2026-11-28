@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--83a72e8f-f5e8-50f2-ad1e-e477ea04f35a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--80b31a5e-c6fa-5ccf-9677-f15f2cf4a94a",
+      "created": "2014-12-10T00:00:00.000Z",
+      "modified": "2014-12-10T00:00:00.000Z",
+      "name": "Appearance of malicious code with MBR destruction function using vulnerability Hangul file",
+      "published": "2014-12-10T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--957f9297-3dce-5fa2-b7bb-499f671b3514",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--957f9297-3dce-5fa2-b7bb-499f671b3514",
+      "created": "2014-12-10T00:00:00.000Z",
+      "modified": "2014-12-10T00:00:00.000Z",
+      "name": "54783422cfd7029a26a3f3f5e9087d8a",
+      "pattern": "[file:hashes.MD5 = '54783422cfd7029a26a3f3f5e9087d8a']",
+      "pattern_type": "stix",
+      "valid_from": "2014-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2014-12-10T00:00:00.000Z",
+      "modified": "2014-12-10T00:00:00.000Z",
+      "name": "Andariel"
+    }
+  ]
+}

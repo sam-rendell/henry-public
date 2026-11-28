@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--a454899c-e163-5228-ba6f-e3b1837e8877",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b85447c9-8571-5a69-94ac-b5a71edef616",
+      "created": "2024-09-19T00:00:00.000Z",
+      "modified": "2024-09-19T00:00:00.000Z",
+      "name": "Hunting APT Infrastructure with Validin",
+      "published": "2024-09-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2b125087-0ea9-5eaf-aefd-2d01bd841d6c",
+        "indicator--8a341071-9850-50a9-bf48-3d45c1b5d283",
+        "indicator--0e785d87-3ead-559a-a9fb-fc2fd55f7125",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b125087-0ea9-5eaf-aefd-2d01bd841d6c",
+      "created": "2024-09-19T00:00:00.000Z",
+      "modified": "2024-09-19T00:00:00.000Z",
+      "name": "154.90.63.101",
+      "pattern": "[ipv4-addr:value = '154.90.63.101']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a341071-9850-50a9-bf48-3d45c1b5d283",
+      "created": "2024-09-19T00:00:00.000Z",
+      "modified": "2024-09-19T00:00:00.000Z",
+      "name": "platform.mycrypto-invest.com",
+      "pattern": "[domain-name:value = 'platform.mycrypto-invest.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e785d87-3ead-559a-a9fb-fc2fd55f7125",
+      "created": "2024-09-19T00:00:00.000Z",
+      "modified": "2024-09-19T00:00:00.000Z",
+      "name": "wetax-pay.online",
+      "pattern": "[domain-name:value = 'wetax-pay.online']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-09-19T00:00:00.000Z",
+      "modified": "2024-09-19T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

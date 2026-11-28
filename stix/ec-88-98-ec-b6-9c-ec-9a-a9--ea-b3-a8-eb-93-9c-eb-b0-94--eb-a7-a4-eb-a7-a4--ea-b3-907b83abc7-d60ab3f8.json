@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--a4a78add-4b8f-5d29-a79e-8751d10eadc4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9e3bd803-9c07-5aee-9a35-08e9e5d76467",
+      "created": "2021-08-24T00:00:00.000Z",
+      "modified": "2021-08-24T00:00:00.000Z",
+      "name": "Malicious word document disguised as ‘export gold bar sales contract'",
+      "published": "2021-08-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--741da433-20b1-5e92-aad3-f76ffb932690",
+        "indicator--d29d2bd8-1f4f-57f2-bfae-27459408a223",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--741da433-20b1-5e92-aad3-f76ffb932690",
+      "created": "2021-08-24T00:00:00.000Z",
+      "modified": "2021-08-24T00:00:00.000Z",
+      "name": "http://regedit.onlinewebshop.net/hosteste/rownload/list.php?query=1",
+      "pattern": "[url:value = 'http://regedit.onlinewebshop.net/hosteste/rownload/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d29d2bd8-1f4f-57f2-bfae-27459408a223",
+      "created": "2021-08-24T00:00:00.000Z",
+      "modified": "2021-08-24T00:00:00.000Z",
+      "name": "regedit.onlinewebshop.net",
+      "pattern": "[domain-name:value = 'regedit.onlinewebshop.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-08-24T00:00:00.000Z",
+      "modified": "2021-08-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

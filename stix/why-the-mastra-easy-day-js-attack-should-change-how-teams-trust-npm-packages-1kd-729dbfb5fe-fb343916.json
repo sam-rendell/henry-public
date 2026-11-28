@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--db545e98-ad49-5e09-856c-d919f64cfde5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1b8d0c8c-0f76-5b96-b807-5c4f2a101586",
+      "created": "2026-06-18T00:00:00.000Z",
+      "modified": "2026-06-18T00:00:00.000Z",
+      "name": "Why the Mastra easy-day-js Attack Should Change How Teams Trust npm Packages",
+      "published": "2026-06-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
+        "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+        "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
+      "created": "2026-06-18T00:00:00.000Z",
+      "modified": "2026-06-18T00:00:00.000Z",
+      "name": "23.254.164.123",
+      "pattern": "[ipv4-addr:value = '23.254.164.123']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+      "created": "2026-06-18T00:00:00.000Z",
+      "modified": "2026-06-18T00:00:00.000Z",
+      "name": "23.254.164.92",
+      "pattern": "[ipv4-addr:value = '23.254.164.92']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
+      "created": "2026-06-18T00:00:00.000Z",
+      "modified": "2026-06-18T00:00:00.000Z",
+      "name": "https://23.254.164.92:8000/update/49890878",
+      "pattern": "[url:value = 'https://23.254.164.92:8000/update/49890878']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-06-18T00:00:00.000Z",
+      "modified": "2026-06-18T00:00:00.000Z",
+      "name": "Bluenoroff"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--e3e509d6-f6a7-51da-90c0-f8bed2e79477",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fccc0915-89a7-585b-b402-049ffd9a0a83",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "Phishing site disguised as Coupang NFT made in North Korea - coupang(.)cam (2023.7.18)",
+      "published": "2023-07-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cca8c286-ab11-5ce1-93a6-e0d5d4526bdf",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cca8c286-ab11-5ce1-93a6-e0d5d4526bdf",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "korean-air.org",
+      "pattern": "[domain-name:value = 'korean-air.org']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

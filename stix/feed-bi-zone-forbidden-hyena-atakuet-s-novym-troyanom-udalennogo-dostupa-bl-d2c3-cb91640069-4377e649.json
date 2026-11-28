@@ -1,0 +1,66 @@
+{
+  "type": "bundle",
+  "id": "bundle--b89bf1e1-2960-55b4-80af-6286d95587ea",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b845aa4b-6739-588d-b010-164ef0d47882",
+      "created": "2026-02-27T00:00:00.000Z",
+      "modified": "2026-02-27T00:00:00.000Z",
+      "name": "Forbidden Hyena adopts BlackReaperRAT in AI-powered campaigns",
+      "published": "2026-02-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c7c30ab9-9f6a-5ad7-a4f2-647d3380e8fa",
+        "indicator--ee64f863-1b33-5a69-8bae-1669ac042760",
+        "indicator--bd7074b1-be92-5b96-85da-d94e50bb71b1",
+        "indicator--48d59e29-dfe0-5e5b-809e-efdbbfb4a01a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7c30ab9-9f6a-5ad7-a4f2-647d3380e8fa",
+      "created": "2026-02-27T00:00:00.000Z",
+      "modified": "2026-02-27T00:00:00.000Z",
+      "name": "193.233.48.98",
+      "pattern": "[ipv4-addr:value = '193.233.48.98']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee64f863-1b33-5a69-8bae-1669ac042760",
+      "created": "2026-02-27T00:00:00.000Z",
+      "modified": "2026-02-27T00:00:00.000Z",
+      "name": "2.59.163.169",
+      "pattern": "[ipv4-addr:value = '2.59.163.169']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd7074b1-be92-5b96-85da-d94e50bb71b1",
+      "created": "2026-02-27T00:00:00.000Z",
+      "modified": "2026-02-27T00:00:00.000Z",
+      "name": "confluence.dada-tuda.ru",
+      "pattern": "[domain-name:value = 'confluence.dada-tuda.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48d59e29-dfe0-5e5b-809e-efdbbfb4a01a",
+      "created": "2026-02-27T00:00:00.000Z",
+      "modified": "2026-02-27T00:00:00.000Z",
+      "name": "dada-tuda.ru",
+      "pattern": "[domain-name:value = 'dada-tuda.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-27T00:00:00.000Z"
+    }
+  ]
+}

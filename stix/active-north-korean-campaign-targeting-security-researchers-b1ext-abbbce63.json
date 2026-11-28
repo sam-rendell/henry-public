@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--fe4e3363-7513-5522-a349-0f00e4b30fa2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f756d5f1-7278-5ac9-9979-311f8049c387",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "Active North Korean campaign targeting security researchers",
+      "published": "2023-09-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--df8caced-bfc8-5c33-9204-f1795d8f6d22",
+        "indicator--a1325940-efd0-54ef-aa67-d14b83cc0df8",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df8caced-bfc8-5c33-9204-f1795d8f6d22",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "dbgsymbol.com",
+      "pattern": "[domain-name:value = 'dbgsymbol.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1325940-efd0-54ef-aa67-d14b83cc0df8",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "https://github.com/dbgsymbol/",
+      "pattern": "[url:value = 'https://github.com/dbgsymbol/']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

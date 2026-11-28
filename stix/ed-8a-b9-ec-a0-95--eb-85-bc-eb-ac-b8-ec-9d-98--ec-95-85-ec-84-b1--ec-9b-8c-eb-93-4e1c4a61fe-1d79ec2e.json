@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--52bc0a5d-29dc-5a46-932f-a3abfb489de2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--44d8cc23-5b93-55f4-a0db-c50ddab100a4",
+      "created": "2021-10-15T00:00:00.000Z",
+      "modified": "2021-10-15T00:00:00.000Z",
+      "name": "APT attack using malicious word documents from specific papers",
+      "published": "2021-10-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6e291c88-e3d7-5c3c-a956-d6ae5dc24a42",
+        "indicator--76f8b460-0804-5a34-9056-67feacdca432",
+        "indicator--ebed593f-0496-555a-a8be-4795da723eec",
+        "indicator--a11ffa8b-3762-5f2d-b053-d84f3f3b7204",
+        "indicator--c2701f4c-109f-5cfd-a141-cc044f5af430",
+        "indicator--f8f9d5c6-fd73-5858-9dfe-8113e91b0d8d",
+        "indicator--75baf8b7-be90-5c30-ba5f-b93591393101",
+        "indicator--1b077304-25e3-588c-a93d-c663e77915d8",
+        "indicator--e69e7984-3a5e-555d-bf4b-751e29d40cdf",
+        "indicator--6e405978-4fe5-5367-a6c9-2132993fdd5d",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e291c88-e3d7-5c3c-a956-d6ae5dc24a42",
+      "created": "2021-10-15T00:00:00.000Z",
+      "modified": "2021-10-15T00:00:00.000Z",
+      "name": "0knw2300.mypressonline.com",
+      "pattern": "[domain-name:value = '0knw2300.mypressonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76f8b460-0804-5a34-9056-67feacdca432",
+      "created": "2021-10-15T00:00:00.000Z",
+      "modified": "2021-10-15T00:00:00.000Z",
+      "name": "23000knw.mypressonline.com",
+      "pattern": "[domain-name:value = '23000knw.mypressonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ebed593f-0496-555a-a8be-4795da723eec",
+      "created": "2021-10-15T00:00:00.000Z",
+      "modified": "2021-10-15T00:00:00.000Z",
+      "name": "hanjutour.atwebpages.com",
+      "pattern": "[domain-name:value = 'hanjutour.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a11ffa8b-3762-5f2d-b053-d84f3f3b7204",
+      "created": "2021-10-15T00:00:00.000Z",
+      "modified": "2021-10-15T00:00:00.000Z",
+      "name": "http://0knw2300.mypressonline.com/d.php",
+      "pattern": "[url:value = 'http://0knw2300.mypressonline.com/d.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2701f4c-109f-5cfd-a141-cc044f5af430",
+      "created": "2021-10-15T00:00:00.000Z",
+      "modified": "2021-10-15T00:00:00.000Z",
+      "name": "http://23000knw.mypressonline.com/d.php",
+      "pattern": "[url:value = 'http://23000knw.mypressonline.com/d.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8f9d5c6-fd73-5858-9dfe-8113e91b0d8d",
+      "created": "2021-10-15T00:00:00.000Z",
+      "modified": "2021-10-15T00:00:00.000Z",
+      "name": "http://hanjutour.atwebpages.com/d.php",
+      "pattern": "[url:value = 'http://hanjutour.atwebpages.com/d.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--75baf8b7-be90-5c30-ba5f-b93591393101",
+      "created": "2021-10-15T00:00:00.000Z",
+      "modified": "2021-10-15T00:00:00.000Z",
+      "name": "http://n4028chu.atwebpages.com/d.php",
+      "pattern": "[url:value = 'http://n4028chu.atwebpages.com/d.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b077304-25e3-588c-a93d-c663e77915d8",
+      "created": "2021-10-15T00:00:00.000Z",
+      "modified": "2021-10-15T00:00:00.000Z",
+      "name": "http://n4028chu.mywebcommunity.org/d.php",
+      "pattern": "[url:value = 'http://n4028chu.mywebcommunity.org/d.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e69e7984-3a5e-555d-bf4b-751e29d40cdf",
+      "created": "2021-10-15T00:00:00.000Z",
+      "modified": "2021-10-15T00:00:00.000Z",
+      "name": "n4028chu.atwebpages.com",
+      "pattern": "[domain-name:value = 'n4028chu.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e405978-4fe5-5367-a6c9-2132993fdd5d",
+      "created": "2021-10-15T00:00:00.000Z",
+      "modified": "2021-10-15T00:00:00.000Z",
+      "name": "n4028chu.mywebcommunity.org",
+      "pattern": "[domain-name:value = 'n4028chu.mywebcommunity.org']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-10-15T00:00:00.000Z",
+      "modified": "2021-10-15T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

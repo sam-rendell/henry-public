@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--b45bc4d8-c32d-5b17-8aeb-f87f8aca7900",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5b2e802a-86b2-52ef-8202-1ed94882d7a8",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "Malware created by North Korean hacking group Reaper - mfc100.dll (2023.5.29)",
+      "published": "2023-06-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b1ff860e-e0ac-56fb-b67b-5bef81ff2e76",
+        "indicator--3ce3bb27-a143-5310-8d77-af4c087fa48e",
+        "indicator--6c832597-7693-5b28-ab87-b36e25d81f8e",
+        "indicator--cf48f7c3-a5ee-5a25-8334-17f0f35fc9d1",
+        "indicator--45642f86-bb62-5cd6-9ea4-be6eab49f7bd",
+        "indicator--0c66f6c7-eb22-5b9a-8c06-a9bd319e0fb2",
+        "indicator--5d0fca25-776b-54d1-8790-17b5ce6a4662",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1ff860e-e0ac-56fb-b67b-5bef81ff2e76",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "0e926d8b6fbf6f14a2a19d4d4af843253f9f5f6de337956a12dde279f3321d78",
+      "pattern": "[file:hashes.'SHA-256' = '0e926d8b6fbf6f14a2a19d4d4af843253f9f5f6de337956a12dde279f3321d78']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ce3bb27-a143-5310-8d77-af4c087fa48e",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "39663e144dc00e3eff004895347a91cb78a6f675",
+      "pattern": "[file:hashes.'SHA-1' = '39663e144dc00e3eff004895347a91cb78a6f675']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c832597-7693-5b28-ab87-b36e25d81f8e",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "5.8.71.81",
+      "pattern": "[ipv4-addr:value = '5.8.71.81']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf48f7c3-a5ee-5a25-8334-17f0f35fc9d1",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "8.247.211.254",
+      "pattern": "[ipv4-addr:value = '8.247.211.254']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45642f86-bb62-5cd6-9ea4-be6eab49f7bd",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "cb675bbebcc4a77cf5a3b341734b84de",
+      "pattern": "[file:hashes.MD5 = 'cb675bbebcc4a77cf5a3b341734b84de']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c66f6c7-eb22-5b9a-8c06-a9bd319e0fb2",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "malware.ai",
+      "pattern": "[domain-name:value = 'malware.ai']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d0fca25-776b-54d1-8790-17b5ce6a4662",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "naver-file.com",
+      "pattern": "[domain-name:value = 'naver-file.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

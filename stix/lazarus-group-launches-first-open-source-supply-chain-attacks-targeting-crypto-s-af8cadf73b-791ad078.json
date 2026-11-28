@@ -1,0 +1,156 @@
+{
+  "type": "bundle",
+  "id": "bundle--f8997a6b-b4a9-5eae-8d6d-21825e4087e3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f2b51a7f-a6d9-5afb-b096-e65d80be01a7",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "Lazarus Group Launches First Open Source Supply Chain Attacks Targeting Crypto Sector",
+      "published": "2023-08-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e1bf3f39-24a5-59be-a3e9-6a637e14df7c",
+        "indicator--c7d73c34-fdf1-525c-bd59-497dad654d99",
+        "indicator--a7c185d1-a526-566e-aaf3-c43a0d443c5a",
+        "indicator--abacfbe8-e1ef-5ded-aca7-d10119380c96",
+        "indicator--223a95b5-8ab9-5159-a136-0e6d6d469277",
+        "indicator--a558553f-a0fe-5340-ac3a-c4bac20d08af",
+        "indicator--d33122c5-3c68-5c9f-8e27-3d673cb1505c",
+        "indicator--4844df22-b30d-5e80-94fc-d743a0049e67",
+        "indicator--495f07ab-0fb9-5388-a079-b87ed17a3f30",
+        "indicator--6e8d21ed-ef3d-52c3-8f73-389c82d47431",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1bf3f39-24a5-59be-a3e9-6a637e14df7c",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "bi2price.com",
+      "pattern": "[domain-name:value = 'bi2price.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7d73c34-fdf1-525c-bd59-497dad654d99",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "coingeckoprice.com",
+      "pattern": "[domain-name:value = 'coingeckoprice.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7c185d1-a526-566e-aaf3-c43a0d443c5a",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "cryptopriceoffer.com",
+      "pattern": "[domain-name:value = 'cryptopriceoffer.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abacfbe8-e1ef-5ded-aca7-d10119380c96",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "https://cryptopriceoffer.com/checkupdate.php",
+      "pattern": "[url:value = 'https://cryptopriceoffer.com/checkupdate.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--223a95b5-8ab9-5159-a136-0e6d6d469277",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "npmaudit.com",
+      "pattern": "[domain-name:value = 'npmaudit.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a558553f-a0fe-5340-ac3a-c4bac20d08af",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "npmcloudjs.com",
+      "pattern": "[domain-name:value = 'npmcloudjs.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d33122c5-3c68-5c9f-8e27-3d673cb1505c",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "npmjscloud.com",
+      "pattern": "[domain-name:value = 'npmjscloud.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4844df22-b30d-5e80-94fc-d743a0049e67",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "npmjsregister.com",
+      "pattern": "[domain-name:value = 'npmjsregister.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--495f07ab-0fb9-5388-a079-b87ed17a3f30",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "npmrepos.com",
+      "pattern": "[domain-name:value = 'npmrepos.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e8d21ed-ef3d-52c3-8f73-389c82d47431",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "tradingprice.net",
+      "pattern": "[domain-name:value = 'tradingprice.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "type": "bundle",
+  "id": "bundle--ddb43b96-a540-50e7-a6f6-f0d9cfe2c4f4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f1f5d9f6-5f67-587b-8b1c-cd32146d3836",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "Operation SyncHole: Lazarus APT goes back to the well",
+      "published": "2025-04-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c8946b30-66b2-5249-b80a-b96580929eb6",
+        "indicator--b45e9adc-b3f2-50cc-bada-b531e9aaa05c",
+        "indicator--4cadc4ea-02d3-5fd1-a61b-5288632e5ce2",
+        "indicator--7ed38363-fa5a-5a88-bd87-44c7e64cbe05",
+        "indicator--d010bca8-633c-55e3-8dd3-6e4b4744bdfd",
+        "indicator--4d1ddfdc-8478-5e55-9524-948bd7aa96d2",
+        "indicator--48f6370b-d632-59ca-8f30-d58a7826c238",
+        "indicator--e434e18a-bd16-5651-a2a6-e5d8137ac30f",
+        "indicator--916d1b1a-8805-52a3-b51d-ed897bbdf5dc",
+        "indicator--6564d752-4746-51f1-ab9f-2643ee49ea2d",
+        "indicator--a62a7f1c-989e-5927-9ed4-398a5fe153c1",
+        "indicator--8c231e2a-f46a-5760-9a1c-e57c7307790a",
+        "indicator--07a2fb9f-4255-5453-94e7-f71fd40b5a4b",
+        "indicator--c7c7b12b-8285-58b8-862c-24abe88eacb4",
+        "indicator--8735ee4d-a1a1-5fad-9d54-b0670c9f4b93",
+        "indicator--9fc47894-b46e-59dd-aca1-a0bd7102625a",
+        "indicator--103aab29-c006-54d7-aa07-e525fe27e069",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c8946b30-66b2-5249-b80a-b96580929eb6",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "2d47ef0089010d9b699cd1bbbc66f10a",
+      "pattern": "[file:hashes.MD5 = '2d47ef0089010d9b699cd1bbbc66f10a']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b45e9adc-b3f2-50cc-bada-b531e9aaa05c",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "bluekostec.com",
+      "pattern": "[domain-name:value = 'bluekostec.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4cadc4ea-02d3-5fd1-a61b-5288632e5ce2",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "builsf.com",
+      "pattern": "[domain-name:value = 'builsf.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ed38363-fa5a-5a88-bd87-44c7e64cbe05",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "dc0e17879d66ea9409cdf679bfea388c",
+      "pattern": "[file:hashes.MD5 = 'dc0e17879d66ea9409cdf679bfea388c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d010bca8-633c-55e3-8dd3-6e4b4744bdfd",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "dream.bluit.gethompy.com",
+      "pattern": "[domain-name:value = 'dream.bluit.gethompy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d1ddfdc-8478-5e55-9524-948bd7aa96d2",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "f1bcb4c5aa35220757d09fc5feea193b",
+      "pattern": "[file:hashes.MD5 = 'f1bcb4c5aa35220757d09fc5feea193b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48f6370b-d632-59ca-8f30-d58a7826c238",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "htns.com",
+      "pattern": "[domain-name:value = 'htns.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e434e18a-bd16-5651-a2a6-e5d8137ac30f",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "http://bluekostec.com/eng/community/write.asp",
+      "pattern": "[url:value = 'http://bluekostec.com/eng/community/write.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--916d1b1a-8805-52a3-b51d-ed897bbdf5dc",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "http://dream.bluit.gethompy.com/mobile/skin/board/gallery/index.skin.php",
+      "pattern": "[url:value = 'http://dream.bluit.gethompy.com/mobile/skin/board/gallery/index.skin.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6564d752-4746-51f1-ab9f-2643ee49ea2d",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "http://www.shcpump.com/admin/form/skin/formbasic/style.php",
+      "pattern": "[url:value = 'http://www.shcpump.com/admin/form/skin/formbasic/style.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a62a7f1c-989e-5927-9ed4-398a5fe153c1",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "https://builsf.com/inc/left.php",
+      "pattern": "[url:value = 'https://builsf.com/inc/left.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c231e2a-f46a-5760-9a1c-e57c7307790a",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "https://htns.com/eng/skin/member/basic/skin.php",
+      "pattern": "[url:value = 'https://htns.com/eng/skin/member/basic/skin.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07a2fb9f-4255-5453-94e7-f71fd40b5a4b",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "https://kadsm.org/skin/board/basic/write_comment_skin.php",
+      "pattern": "[url:value = 'https://kadsm.org/skin/board/basic/write_comment_skin.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7c7b12b-8285-58b8-862c-24abe88eacb4",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "https://thek-portal.com/eng/career/index.asp",
+      "pattern": "[url:value = 'https://thek-portal.com/eng/career/index.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8735ee4d-a1a1-5fad-9d54-b0670c9f4b93",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "https://www.rsdf.kr/wp-content/uploads/2024/01/index.php",
+      "pattern": "[url:value = 'https://www.rsdf.kr/wp-content/uploads/2024/01/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9fc47894-b46e-59dd-aca1-a0bd7102625a",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "kadsm.org",
+      "pattern": "[domain-name:value = 'kadsm.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--103aab29-c006-54d7-aa07-e525fe27e069",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "thek-portal.com",
+      "pattern": "[domain-name:value = 'thek-portal.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

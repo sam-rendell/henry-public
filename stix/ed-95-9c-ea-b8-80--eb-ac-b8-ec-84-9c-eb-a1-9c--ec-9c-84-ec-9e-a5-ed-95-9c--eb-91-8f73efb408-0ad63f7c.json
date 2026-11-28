@@ -1,0 +1,78 @@
+{
+  "type": "bundle",
+  "id": "bundle--76fae43d-091e-5064-ad81-cb16e5a02ed3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d72ac0b1-c232-5f36-88cc-984efca48beb",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "Cyber threat report on Konni, APT37, RokRAT",
+      "published": "2025-04-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--246b55d5-01d0-530d-a62e-bca1cc5c18bf",
+        "indicator--746e1561-b2ce-537c-890b-8f46b24cc370",
+        "indicator--6f4cc838-497b-5568-84ff-c89e3d37270f",
+        "indicator--6137ab39-f00b-5625-9938-5228d00e71c7",
+        "indicator--763f6ea0-8ba1-50ce-9be7-b830865b075e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--246b55d5-01d0-530d-a62e-bca1cc5c18bf",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "e37c8f6aba686aab3d7ecedbd1d0ef43",
+      "pattern": "[file:hashes.MD5 = 'e37c8f6aba686aab3d7ecedbd1d0ef43']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--746e1561-b2ce-537c-890b-8f46b24cc370",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "forum.flasholr-app.com",
+      "pattern": "[domain-name:value = 'forum.flasholr-app.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f4cc838-497b-5568-84ff-c89e3d37270f",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "http://forum.flasholr-app.com/wp-admin/src/upload.php",
+      "pattern": "[url:value = 'http://forum.flasholr-app.com/wp-admin/src/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6137ab39-f00b-5625-9938-5228d00e71c7",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "https://teamfuels.com/modules/inc/get.php?ra=iew&zw=lk0100",
+      "pattern": "[url:value = 'https://teamfuels.com/modules/inc/get.php?ra=iew&zw=lk0100']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--763f6ea0-8ba1-50ce-9be7-b830865b075e",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "teamfuels.com",
+      "pattern": "[domain-name:value = 'teamfuels.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    }
+  ]
+}

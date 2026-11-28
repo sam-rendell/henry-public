@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--96cfaee4-9689-5b86-8896-517a2cc8e228",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--28a6cf31-bfca-5ec2-bed6-7049660c4026",
+      "created": "2019-03-20T00:00:00.000Z",
+      "modified": "2019-03-20T00:00:00.000Z",
+      "name": "Rocketman APT campaign, ‘Operation Golden Bird'",
+      "published": "2019-03-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3dc04fa0-b2f4-5998-9c74-3d1d5d313287",
+        "indicator--fafbc601-c27a-5d88-a0dc-5771b4a6ef67",
+        "indicator--519c0579-b7e4-588c-b2c6-a07f90037134",
+        "indicator--3ac5f1ba-8d4f-570a-a088-1f0eacdf312f",
+        "indicator--4b3b92a0-8fa9-5d20-a1a1-6f80570be972",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3dc04fa0-b2f4-5998-9c74-3d1d5d313287",
+      "created": "2019-03-20T00:00:00.000Z",
+      "modified": "2019-03-20T00:00:00.000Z",
+      "name": "http://inhyunits.co.kr/bbs/icon/ritian.php?yishi=1",
+      "pattern": "[url:value = 'http://inhyunits.co.kr/bbs/icon/ritian.php?yishi=1']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fafbc601-c27a-5d88-a0dc-5771b4a6ef67",
+      "created": "2019-03-20T00:00:00.000Z",
+      "modified": "2019-03-20T00:00:00.000Z",
+      "name": "http://inhyunits.co.kr/bbs/icon/yiqi.tar",
+      "pattern": "[url:value = 'http://inhyunits.co.kr/bbs/icon/yiqi.tar']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--519c0579-b7e4-588c-b2c6-a07f90037134",
+      "created": "2019-03-20T00:00:00.000Z",
+      "modified": "2019-03-20T00:00:00.000Z",
+      "name": "http://youngs.dgweb.kr/skin15/include/bin/visab.php",
+      "pattern": "[url:value = 'http://youngs.dgweb.kr/skin15/include/bin/visab.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ac5f1ba-8d4f-570a-a088-1f0eacdf312f",
+      "created": "2019-03-20T00:00:00.000Z",
+      "modified": "2019-03-20T00:00:00.000Z",
+      "name": "inhyunits.co.kr",
+      "pattern": "[domain-name:value = 'inhyunits.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b3b92a0-8fa9-5d20-a1a1-6f80570be972",
+      "created": "2019-03-20T00:00:00.000Z",
+      "modified": "2019-03-20T00:00:00.000Z",
+      "name": "youngs.dgweb.kr",
+      "pattern": "[domain-name:value = 'youngs.dgweb.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-03-20T00:00:00.000Z",
+      "modified": "2019-03-20T00:00:00.000Z",
+      "name": "Kimsuky"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2019-03-20T00:00:00.000Z",
+      "modified": "2019-03-20T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

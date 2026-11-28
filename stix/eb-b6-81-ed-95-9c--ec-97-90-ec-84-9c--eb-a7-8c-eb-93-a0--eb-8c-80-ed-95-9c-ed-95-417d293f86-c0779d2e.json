@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--7d6a3260-be16-5da9-bf64-894261310793",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cc980796-737d-5e40-ade5-efa3d0a6cabd",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "Korean Air NFT phishing site created in North Korea - korean-air(.)org(2023-07-17)",
+      "published": "2023-07-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cca8c286-ab11-5ce1-93a6-e0d5d4526bdf",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cca8c286-ab11-5ce1-93a6-e0d5d4526bdf",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "korean-air.org",
+      "pattern": "[domain-name:value = 'korean-air.org']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

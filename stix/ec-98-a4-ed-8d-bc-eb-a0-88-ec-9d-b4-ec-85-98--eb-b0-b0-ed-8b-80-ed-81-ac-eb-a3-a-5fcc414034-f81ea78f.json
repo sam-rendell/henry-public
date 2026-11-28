@@ -1,0 +1,180 @@
+{
+  "type": "bundle",
+  "id": "bundle--a50b5b1d-bb02-5682-bae3-dbdf33f5e094",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--da2994fa-9885-5317-b5c0-c2e404923f34",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "Operation BattleCruiser: ongoing domestic and overseas APT attacks using various vulnerabilities",
+      "published": "2018-04-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--acbafa5d-383e-574e-bbce-bb3c945bbd77",
+        "indicator--6506db1f-5443-5244-b734-6ea6a7de4363",
+        "indicator--faab94d6-6d86-5c7b-921b-4d54c5de8dec",
+        "indicator--7c0935be-9a5a-5aeb-b61b-78425abab92b",
+        "indicator--1a27a262-a0f3-5c25-9115-090c7f16d3dc",
+        "indicator--fb26b510-0886-558b-bfdc-b25f42844f25",
+        "indicator--e17ad47f-3208-5a35-95fc-e3fbce3f6dec",
+        "indicator--f1e9b1d8-e52f-517b-819f-2d3f105ab233",
+        "indicator--94a70313-d8ca-58b4-9f93-3ba4a7bfbd3d",
+        "indicator--e6f59593-c6e1-5eb3-b047-6e23f307ff08",
+        "indicator--616d51bd-5c9b-5289-87d1-3342a1735edf",
+        "indicator--2ae17096-ca58-5409-818a-a64530a144ee",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acbafa5d-383e-574e-bbce-bb3c945bbd77",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "0756rz.com",
+      "pattern": "[domain-name:value = '0756rz.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6506db1f-5443-5244-b734-6ea6a7de4363",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "211.233.13.62",
+      "pattern": "[ipv4-addr:value = '211.233.13.62']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--faab94d6-6d86-5c7b-921b-4d54c5de8dec",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "221.138.17.152",
+      "pattern": "[ipv4-addr:value = '221.138.17.152']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c0935be-9a5a-5aeb-b61b-78425abab92b",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "51xz8.com",
+      "pattern": "[domain-name:value = '51xz8.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a27a262-a0f3-5c25-9115-090c7f16d3dc",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "falcancoin.io",
+      "pattern": "[domain-name:value = 'falcancoin.io']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb26b510-0886-558b-bfdc-b25f42844f25",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "http://0756rz.com/include/left.php",
+      "pattern": "[url:value = 'http://0756rz.com/include/left.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e17ad47f-3208-5a35-95fc-e3fbce3f6dec",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "http://51xz8.com/include/top.php",
+      "pattern": "[url:value = 'http://51xz8.com/include/top.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f1e9b1d8-e52f-517b-819f-2d3f105ab233",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "http://hypnosmd.com/include/top.php",
+      "pattern": "[url:value = 'http://hypnosmd.com/include/top.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94a70313-d8ca-58b4-9f93-3ba4a7bfbd3d",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "http://naviilibs.com/video/battle32.avi",
+      "pattern": "[url:value = 'http://naviilibs.com/video/battle32.avi']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e6f59593-c6e1-5eb3-b047-6e23f307ff08",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "http://naviilibs.com/video/battle64.avi",
+      "pattern": "[url:value = 'http://naviilibs.com/video/battle64.avi']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--616d51bd-5c9b-5289-87d1-3342a1735edf",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "hypnosmd.com",
+      "pattern": "[domain-name:value = 'hypnosmd.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ae17096-ca58-5409-818a-a64530a144ee",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "naviilibs.com",
+      "pattern": "[domain-name:value = 'naviilibs.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2018-04-11T00:00:00.000Z",
+      "modified": "2018-04-11T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--c6d66ac8-eaf9-577a-98aa-89440204d489",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--659a7bde-d928-514b-8cd4-3fa683804bbb",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "North Korean APT Kimsuky aka Black Banshee – Active IOCs",
+      "published": "2024-12-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e3d81ffe-074e-5301-9f98-5abffba6cd3f",
+        "indicator--d090958b-6305-5cd4-8b99-1db17522703c",
+        "indicator--49cc0019-3946-5b16-b403-964cceea65be",
+        "indicator--6c5d8831-c533-5ca8-8826-e8ec214743d9",
+        "indicator--436fd9b2-a27f-5db1-8f25-ebc2f899de3a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3d81ffe-074e-5301-9f98-5abffba6cd3f",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "5e05839ce67f982e292150e91de22c906bac7f70",
+      "pattern": "[file:hashes.'SHA-1' = '5e05839ce67f982e292150e91de22c906bac7f70']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d090958b-6305-5cd4-8b99-1db17522703c",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "72.14.155.62",
+      "pattern": "[ipv4-addr:value = '72.14.155.62']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49cc0019-3946-5b16-b403-964cceea65be",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "7689f8c2bfff6262a5885f3e5afc5442dc8a60bfa463da821e348b095d45e362",
+      "pattern": "[file:hashes.'SHA-256' = '7689f8c2bfff6262a5885f3e5afc5442dc8a60bfa463da821e348b095d45e362']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c5d8831-c533-5ca8-8826-e8ec214743d9",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "atlanwelt.de",
+      "pattern": "[domain-name:value = 'atlanwelt.de']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--436fd9b2-a27f-5db1-8f25-ebc2f899de3a",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "http://72.14.155.62/dash/index.php?ati=kur-55502ecd073cb632_55502ecd073cb632",
+      "pattern": "[url:value = 'http://72.14.155.62/dash/index.php?ati=kur-55502ecd073cb632_55502ecd073cb632']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

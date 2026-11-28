@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enso loses approximately 5.6 ETH to TWAP oracle configuration bug &middot; Henry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../henry.css">
+<link rel="alternate" type="application/rss+xml" title="Reports" href="../reports.xml">
+<link rel="alternate" type="application/rss+xml" title="Incidents" href="../incidents.xml">
+</head><body><div class="shell">
+<header class="top">
+  <a class="id" href="../index.html"><img src="../seal.png" alt=""><span class="wordmark">Henry</span>
+  <span class="caps muted">DPRK Threat Corpus</span></a>
+  <nav class="main caps"><a href="../reports/index.html">Reports</a><a href="../incidents/index.html">Incidents</a><a href="../indicators/index.html">Indicators</a><a href="../search.html">Search</a></nav>
+</header>
+<nav class="crumbs mono-sm"><a href="../index.html">&larr; Archive</a></nav>
+<h1>Enso loses approximately 5.6 ETH to TWAP oracle configuration bug</h1>
+<div class="kv mono-sm"><div><span class="k">First reported</span><span>2026-09-09</span></div><div><span class="k">Reported loss</span><span>—</span></div></div>
+<p class="confirmed mono-sm">Last confirmed 2026-09-09, from Curated incident record: Enso loses approximately 5.6 ETH to TWAP oracle configuration bug</p>
+<section><span class="caps">Summary</span><p>exploit; oracle-manipulation. Oracle manipulation (TWAP misconfiguration). The registry&#x27;s fee field was mistakenly reused as the TWAP&#x27;s secondsAgo parameter, producing a near-spot price window on an imbalanced Uniswap V3 pool. An attacker distorted valuation approximately 9x, minting excess shares and redeeming for profit.</p></section>
+<section><span class="caps">Reports describing it (3)</span><ul class="cited"><li><a href="../reports/defendor_eng-2075-a8be0bfbfa-3c9a712f.html">@defendor_eng: 🔮 Enso Loses ~5.6 ETH to Near-Spot Price Oracle Bug The registry&#x27;s fee field was mistakenly reused as the TWAP&#x27;s secondsAgo parameter, producing a near-spot price window on an imb...</a></li><li><a href="../reports/feed-kucoin-com-enso-finance-vault-loses-5-6-eth-due-to-oracle-price-error-59920-81535d4baf-d6c0f2fa.html">Enso Finance Vault Loses 5.6 ETH Due to Oracle Price Error</a></li><li><a href="../reports/quillmonitor-198-fefaac7551-7efefd3f.html">@QuillMonitor: 🚨 Hack Alert! Target: EnsoFinance What happened: 🚨 A recent security incident has impacted Enso Finance with a loss of approximately 5.6 ETH. The root cause was identified as a...</a></li></ul></section>
+<section class="evidence"><span class="caps">Evidence &middot; Summary (2)</span><div class="claim"><div><strong>exploit; oracle-manipulation. Oracle manipulation (TWAP misconfiguration). The registry&#x27;s fee field was mistakenly reused as the TWAP&#x27;s secondsAgo parameter, producing a near-spot price window on an imbalanced Uniswap V3 pool. An attacker distorted valuation approximately 9x, minting excess shares and redeeming for profit.</strong> <span class="mono-sm">machine tier · known 2026-09-09</span></div><div class="mono-sm">from Curated incident record: Enso loses approximately 5.6 ETH to TWAP oracle configuration bug</div></div><div class="claim"><div><strong>Caveats: Henry curation caveat: Loss in ETH, USD equivalent not provided</strong> <span class="mono-sm">machine tier · known 2026-09-09</span></div><div class="mono-sm">from Curated incident record: Enso loses approximately 5.6 ETH to TWAP oracle configuration bug</div></div></section>
+<footer class="mono-sm"><span>HENRY &middot; <a href="../about.html">About</a></span><span>121,396 indicators &middot; 23,274 reports</span></footer>
+</div></body></html>

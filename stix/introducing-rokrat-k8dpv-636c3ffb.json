@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--54d19c80-18a6-5edd-8573-d73f2302500c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--035f3a04-f6d4-5a46-b4a1-546b989c77e3",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "Introducing ROKRAT",
+      "published": "2017-04-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3a1c9b0b-e5a3-5d21-b41e-d142ecaeb806",
+        "indicator--1878232e-a67d-544a-8b3b-0bad0c52aa24",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a1c9b0b-e5a3-5d21-b41e-d142ecaeb806",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "acddesigns.com.au",
+      "pattern": "[domain-name:value = 'acddesigns.com.au']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1878232e-a67d-544a-8b3b-0bad0c52aa24",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "ksy182824@gmail.com",
+      "pattern": "[email-addr:value = 'ksy182824@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

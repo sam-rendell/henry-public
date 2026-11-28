@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--d3e3dd77-b93d-5b07-a06c-06cdbee1435f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6dd8d6da-7f6c-5038-ae1b-547285df9613",
+      "created": "2026-09-30T00:00:00.000Z",
+      "modified": "2026-09-30T00:00:00.000Z",
+      "name": "Bitget's $387M Hack: Laundering Path, Freezes and Attribution",
+      "published": "2026-09-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d657ddb0-f1cc-5edb-a915-054dfc8f248d",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d657ddb0-f1cc-5edb-a915-054dfc8f248d",
+      "created": "2026-09-30T00:00:00.000Z",
+      "modified": "2026-09-30T00:00:00.000Z",
+      "name": "2380584fe493b68403b1e1d5848118590c9b8c323efe630426e26b15523f125e",
+      "pattern": "[file:hashes.'SHA-256' = '2380584fe493b68403b1e1d5848118590c9b8c323efe630426e26b15523f125e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-09-30T00:00:00.000Z",
+      "modified": "2026-09-30T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

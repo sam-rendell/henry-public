@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--35d0e677-04cc-5d3f-937e-2d5cf5ce2751",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c919983a-3a25-533e-963f-35c930c4573f",
+      "created": "2020-06-02T00:00:00.000Z",
+      "modified": "2020-06-02T00:00:00.000Z",
+      "name": "Kimsuky group, HWP, DOC, EXE complex APT attack operation",
+      "published": "2020-06-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--21c9a11f-21ad-5da3-992e-fb5aee72db67",
+        "indicator--46e30e8b-7912-594a-9bc6-1b5e0ecad8b4",
+        "indicator--dda16fb2-6bab-5a79-8ed6-b8a6a648ae40",
+        "indicator--bc17ae1d-f3a8-5e0e-a251-292e69d879a8",
+        "indicator--b60f408c-4132-51e6-93de-cb058af7752d",
+        "indicator--de4d3c96-eed9-56de-9751-da21d7602507",
+        "indicator--3276285e-258b-5820-a960-324ec8404233",
+        "indicator--bae432bc-9cfa-5df1-be36-2d562d736454",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21c9a11f-21ad-5da3-992e-fb5aee72db67",
+      "created": "2020-06-02T00:00:00.000Z",
+      "modified": "2020-06-02T00:00:00.000Z",
+      "name": "42867ae8cf56e803fed5682134d18f90",
+      "pattern": "[file:hashes.MD5 = '42867ae8cf56e803fed5682134d18f90']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--46e30e8b-7912-594a-9bc6-1b5e0ecad8b4",
+      "created": "2020-06-02T00:00:00.000Z",
+      "modified": "2020-06-02T00:00:00.000Z",
+      "name": "http://www.boaz.kr/skin/member/basic/css/cross.php?op=1",
+      "pattern": "[url:value = 'http://www.boaz.kr/skin/member/basic/css/cross.php?op=1']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dda16fb2-6bab-5a79-8ed6-b8a6a648ae40",
+      "created": "2020-06-02T00:00:00.000Z",
+      "modified": "2020-06-02T00:00:00.000Z",
+      "name": "http://www.boaz.kr/skin/member/basic/css/report.php",
+      "pattern": "[url:value = 'http://www.boaz.kr/skin/member/basic/css/report.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc17ae1d-f3a8-5e0e-a251-292e69d879a8",
+      "created": "2020-06-02T00:00:00.000Z",
+      "modified": "2020-06-02T00:00:00.000Z",
+      "name": "http://www.boaz.kr/skin/member/log/cross.php?op=1",
+      "pattern": "[url:value = 'http://www.boaz.kr/skin/member/log/cross.php?op=1']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b60f408c-4132-51e6-93de-cb058af7752d",
+      "created": "2020-06-02T00:00:00.000Z",
+      "modified": "2020-06-02T00:00:00.000Z",
+      "name": "http://www.boaz.kr/skin/member/log/cross.php?op=3",
+      "pattern": "[url:value = 'http://www.boaz.kr/skin/member/log/cross.php?op=3']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de4d3c96-eed9-56de-9751-da21d7602507",
+      "created": "2020-06-02T00:00:00.000Z",
+      "modified": "2020-06-02T00:00:00.000Z",
+      "name": "http://www.boaz.kr/skin/member/log/pre.hta",
+      "pattern": "[url:value = 'http://www.boaz.kr/skin/member/log/pre.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3276285e-258b-5820-a960-324ec8404233",
+      "created": "2020-06-02T00:00:00.000Z",
+      "modified": "2020-06-02T00:00:00.000Z",
+      "name": "http://www.boaz.kr/skin/member/log/report.php",
+      "pattern": "[url:value = 'http://www.boaz.kr/skin/member/log/report.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bae432bc-9cfa-5df1-be36-2d562d736454",
+      "created": "2020-06-02T00:00:00.000Z",
+      "modified": "2020-06-02T00:00:00.000Z",
+      "name": "http://www.boaz.kr/skin/member/log/suf.hta",
+      "pattern": "[url:value = 'http://www.boaz.kr/skin/member/log/suf.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-06-02T00:00:00.000Z",
+      "modified": "2020-06-02T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

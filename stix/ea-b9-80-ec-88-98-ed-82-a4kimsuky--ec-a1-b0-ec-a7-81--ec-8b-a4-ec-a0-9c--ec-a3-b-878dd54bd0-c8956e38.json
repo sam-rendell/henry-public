@@ -1,0 +1,195 @@
+{
+  "type": "bundle",
+  "id": "bundle--fc659bab-a46d-53fc-9a27-ced9daf4c0f4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b91b70b3-c795-5de1-afea-cafc25b99c6a",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "Kimsuky organization, beware of ‘Blue Estimate Part3' APT attacks disguised as actual resident registration files",
+      "published": "2020-02-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--53a70f41-a2bb-5f6b-9a60-3fe0f29c3020",
+        "indicator--c667acd2-48d1-5bea-b5ca-2ddbd04facfa",
+        "indicator--311f4706-1bcc-53eb-9c8d-0dd876a9aae5",
+        "indicator--f0fdfc98-a056-57af-ba74-cb50897a5fe3",
+        "indicator--bf21dc59-bcbf-53e0-a482-95c4ba001011",
+        "indicator--352f28d9-c5b9-577c-b284-0bf01d49c388",
+        "indicator--9654f776-1264-51ad-89a3-54b6d2926570",
+        "indicator--70e2386f-8be1-5cb2-9389-94603da0f6f0",
+        "indicator--9ae821fc-5fe9-5642-bca4-43eb2326df8f",
+        "indicator--e4031a0e-5546-5cc2-aef2-5d7e41627230",
+        "indicator--4cab7985-c97a-5c65-946b-c1c4f851a32f",
+        "indicator--c1f349b3-2825-5e64-ae29-7485fe586203",
+        "indicator--e2f1ac05-8fdd-5f81-b7d9-3b88984b9630",
+        "indicator--c809853d-73e2-58d1-8222-33cf45a7898b",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53a70f41-a2bb-5f6b-9a60-3fe0f29c3020",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "20add5eb5fbe527a8b6090a08e7636a6",
+      "pattern": "[file:hashes.MD5 = '20add5eb5fbe527a8b6090a08e7636a6']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c667acd2-48d1-5bea-b5ca-2ddbd04facfa",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "213.190.6.159",
+      "pattern": "[ipv4-addr:value = '213.190.6.159']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--311f4706-1bcc-53eb-9c8d-0dd876a9aae5",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "35d60d2723c649c97b414b3cb701df1c",
+      "pattern": "[file:hashes.MD5 = '35d60d2723c649c97b414b3cb701df1c']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0fdfc98-a056-57af-ba74-cb50897a5fe3",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "66b73fba4e47b3184edd75b0ce9cf928",
+      "pattern": "[file:hashes.MD5 = '66b73fba4e47b3184edd75b0ce9cf928']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf21dc59-bcbf-53e0-a482-95c4ba001011",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "6dfce07abc39e5d6aebd74a1850ad65cc6ce10a8540b551c4f6d441ec4cf48ab",
+      "pattern": "[file:hashes.'SHA-256' = '6dfce07abc39e5d6aebd74a1850ad65cc6ce10a8540b551c4f6d441ec4cf48ab']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--352f28d9-c5b9-577c-b284-0bf01d49c388",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "antichrist.or.kr",
+      "pattern": "[domain-name:value = 'antichrist.or.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9654f776-1264-51ad-89a3-54b6d2926570",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "c315de8ac15b51163a3bc075063a58aa",
+      "pattern": "[file:hashes.MD5 = 'c315de8ac15b51163a3bc075063a58aa']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--70e2386f-8be1-5cb2-9389-94603da0f6f0",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "da799d16aed24cf4f8ec62d5048afd1a",
+      "pattern": "[file:hashes.MD5 = 'da799d16aed24cf4f8ec62d5048afd1a']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ae821fc-5fe9-5642-bca4-43eb2326df8f",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "e2487b33a6510d6f51b8aa158a36c6c290e885a66a9e30d54e3bb1fe0ea79777",
+      "pattern": "[file:hashes.'SHA-256' = 'e2487b33a6510d6f51b8aa158a36c6c290e885a66a9e30d54e3bb1fe0ea79777']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e4031a0e-5546-5cc2-aef2-5d7e41627230",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "e54b370d96ca0e2ecc083c2d42f05210",
+      "pattern": "[file:hashes.MD5 = 'e54b370d96ca0e2ecc083c2d42f05210']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4cab7985-c97a-5c65-946b-c1c4f851a32f",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "happy-new-year.esy.es",
+      "pattern": "[domain-name:value = 'happy-new-year.esy.es']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1f349b3-2825-5e64-ae29-7485fe586203",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "https://www.threatinside.com/",
+      "pattern": "[url:value = 'https://www.threatinside.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2f1ac05-8fdd-5f81-b7d9-3b88984b9630",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "mernberinfo.tech",
+      "pattern": "[domain-name:value = 'mernberinfo.tech']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c809853d-73e2-58d1-8222-33cf45a7898b",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "safe-naver-mail.pe.hu",
+      "pattern": "[domain-name:value = 'safe-naver-mail.pe.hu']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-02-06T00:00:00.000Z",
+      "modified": "2020-02-06T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

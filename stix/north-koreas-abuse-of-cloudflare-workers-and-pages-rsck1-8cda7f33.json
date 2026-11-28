@@ -1,0 +1,168 @@
+{
+  "type": "bundle",
+  "id": "bundle--43f5ab3d-d373-577f-be93-bd501a71e5c4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--74198f32-c2d7-5e55-968c-f0c79f62386f",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "North Korea's abuse of Cloudflare Workers and Pages",
+      "published": "2026-05-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--dab8e8fa-7a7d-5d13-be9f-933b94af1fa0",
+        "indicator--9dbfbbbc-a46e-5b1c-9cbb-25e3b228a110",
+        "indicator--ae500fc2-685d-52f5-99da-7d334e6543d4",
+        "indicator--3e95e3a2-2b79-52f6-9577-8549735d276e",
+        "indicator--3c301f5a-ef1e-5d44-9d9f-9962403b9ba5",
+        "indicator--f7dcfb55-0916-5f17-89d7-2e7ebbe28d31",
+        "indicator--3bdd8176-86e6-506c-96d6-3e66d29ab602",
+        "indicator--68723c29-6026-53c3-91e6-f7d217f65b73",
+        "indicator--8931460c-0976-5457-9868-1a295496072a",
+        "indicator--2ba614f1-f823-5bb6-bbc0-7b81a4504a09",
+        "indicator--13f8cc30-a6ba-521c-a70b-546dcdca0de3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dab8e8fa-7a7d-5d13-be9f-933b94af1fa0",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "187.127.248.20",
+      "pattern": "[ipv4-addr:value = '187.127.248.20']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9dbfbbbc-a46e-5b1c-9cbb-25e3b228a110",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "187.77.111.137",
+      "pattern": "[ipv4-addr:value = '187.77.111.137']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae500fc2-685d-52f5-99da-7d334e6543d4",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "9ec622624f5f07c5d86e6048f2710de1e9c5ac7c6a6fad4fcb31121bb67c0239",
+      "pattern": "[file:hashes.'SHA-256' = '9ec622624f5f07c5d86e6048f2710de1e9c5ac7c6a6fad4fcb31121bb67c0239']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e95e3a2-2b79-52f6-9577-8549735d276e",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "deoft.org",
+      "pattern": "[domain-name:value = 'deoft.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c301f5a-ef1e-5d44-9d9f-9962403b9ba5",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "dpw.jr12012025z.workers.dev",
+      "pattern": "[domain-name:value = 'dpw.jr12012025z.workers.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7dcfb55-0916-5f17-89d7-2e7ebbe28d31",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "https://deoft.org/pver-3447.patch",
+      "pattern": "[url:value = 'https://deoft.org/pver-3447.patch']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3bdd8176-86e6-506c-96d6-3e66d29ab602",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "https://keo.pages.dev/output-2",
+      "pattern": "[url:value = 'https://keo.pages.dev/output-2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68723c29-6026-53c3-91e6-f7d217f65b73",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "jr10162025@proton.me",
+      "pattern": "[email-addr:value = 'jr10162025@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8931460c-0976-5457-9868-1a295496072a",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "jr11282025@proton.me",
+      "pattern": "[email-addr:value = 'jr11282025@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ba614f1-f823-5bb6-bbc0-7b81a4504a09",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "jr11302025z@proton.me",
+      "pattern": "[email-addr:value = 'jr11302025z@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13f8cc30-a6ba-521c-a70b-546dcdca0de3",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "keo.pages.dev",
+      "pattern": "[domain-name:value = 'keo.pages.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

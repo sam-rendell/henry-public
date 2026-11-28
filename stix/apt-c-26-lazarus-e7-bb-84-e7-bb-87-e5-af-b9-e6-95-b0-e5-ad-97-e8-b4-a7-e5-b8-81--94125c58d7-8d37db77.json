@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--bd8ef474-c541-5334-9fbe-d6699b9ea5f6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--be795fc5-4050-5339-9b84-b609bdda21b5",
+      "created": "2019-03-29T00:00:00.000Z",
+      "modified": "2019-03-29T00:00:00.000Z",
+      "name": "APT-C-26 (Lazarus) group's latest attack warning on digital currency exchanges",
+      "published": "2019-03-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--580a4a83-95ee-50e5-8b00-c51ac0c7f6a5",
+        "indicator--54a92a47-8a0d-5a0d-ba1c-3d66a16e38fc",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--580a4a83-95ee-50e5-8b00-c51ac0c7f6a5",
+      "created": "2019-03-29T00:00:00.000Z",
+      "modified": "2019-03-29T00:00:00.000Z",
+      "name": "wb-bot.org",
+      "pattern": "[domain-name:value = 'wb-bot.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54a92a47-8a0d-5a0d-ba1c-3d66a16e38fc",
+      "created": "2019-03-29T00:00:00.000Z",
+      "modified": "2019-03-29T00:00:00.000Z",
+      "name": "wb-invest.net",
+      "pattern": "[domain-name:value = 'wb-invest.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-03-29T00:00:00.000Z",
+      "modified": "2019-03-29T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2019-03-29T00:00:00.000Z",
+      "modified": "2019-03-29T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

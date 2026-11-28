@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--bf2e8636-cc8d-525c-9a2b-a15be6b7e66c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b292c06b-bd28-5c66-9e61-f990b63ae266",
+      "created": "2025-06-12T00:00:00.000Z",
+      "modified": "2025-06-12T00:00:00.000Z",
+      "name": "Malicious crypto-theft package targets Web3 developers in North Korean operation",
+      "published": "2025-06-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5108a34d-19a6-5934-b85f-86fae8a6b38b",
+        "indicator--f56314eb-5eca-5352-b3bc-73260553f728",
+        "indicator--6521c554-b66d-5875-bfaf-aa60d85db50a",
+        "indicator--6dd55329-e3f6-59e5-978d-6d8bba7f99af",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5108a34d-19a6-5934-b85f-86fae8a6b38b",
+      "created": "2025-06-12T00:00:00.000Z",
+      "modified": "2025-06-12T00:00:00.000Z",
+      "name": "74.119.194.244",
+      "pattern": "[ipv4-addr:value = '74.119.194.244']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f56314eb-5eca-5352-b3bc-73260553f728",
+      "created": "2025-06-12T00:00:00.000Z",
+      "modified": "2025-06-12T00:00:00.000Z",
+      "name": "fd81fc4d8379f535510c1f064549472e5a1dd26c32c1937c1e23db1b56bfb42f",
+      "pattern": "[file:hashes.'SHA-256' = 'fd81fc4d8379f535510c1f064549472e5a1dd26c32c1937c1e23db1b56bfb42f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6521c554-b66d-5875-bfaf-aa60d85db50a",
+      "created": "2025-06-12T00:00:00.000Z",
+      "modified": "2025-06-12T00:00:00.000Z",
+      "name": "ff47554247f2094dda55b84b7da6e6c9",
+      "pattern": "[file:hashes.MD5 = 'ff47554247f2094dda55b84b7da6e6c9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6dd55329-e3f6-59e5-978d-6d8bba7f99af",
+      "created": "2025-06-12T00:00:00.000Z",
+      "modified": "2025-06-12T00:00:00.000Z",
+      "name": "kaufman0913@gmail.com",
+      "pattern": "[email-addr:value = 'kaufman0913@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-06-12T00:00:00.000Z",
+      "modified": "2025-06-12T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-06-12T00:00:00.000Z",
+      "modified": "2025-06-12T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

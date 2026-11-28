@@ -1,0 +1,102 @@
+{
+  "type": "bundle",
+  "id": "bundle--8f0ca64b-d33d-5f2e-a87e-183784bf1ca4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d2bf099a-d306-52e6-9cba-300bc4bf0b83",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "Analysis of Linux samples associated with suspected 3CX supply chain attack organization",
+      "published": "2023-04-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--33065d1f-abd6-5d9f-a985-886a02b11baa",
+        "indicator--a4b2ce3e-38b3-5f89-af34-f25d6b3f8716",
+        "indicator--8fd2904e-730f-5939-aede-38f9f5ab4773",
+        "indicator--3bd17e73-6475-5f41-b87a-6fc0c45e860f",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33065d1f-abd6-5d9f-a985-886a02b11baa",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "https://journalide.org/djour.php",
+      "pattern": "[url:value = 'https://journalide.org/djour.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4b2ce3e-38b3-5f89-af34-f25d6b3f8716",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "https://rgedist.com/sfxl.php",
+      "pattern": "[url:value = 'https://rgedist.com/sfxl.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fd2904e-730f-5939-aede-38f9f5ab4773",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "journalide.org",
+      "pattern": "[domain-name:value = 'journalide.org']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3bd17e73-6475-5f41-b87a-6fc0c45e860f",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "rgedist.com",
+      "pattern": "[domain-name:value = 'rgedist.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "Golden Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

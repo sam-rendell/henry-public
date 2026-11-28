@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--c5a87439-e5f6-50a8-be5f-798771e723d5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--17c39fb4-d2ae-5c31-9973-65f7ee8e8823",
+      "created": "2023-09-04T00:00:00.000Z",
+      "modified": "2023-09-04T00:00:00.000Z",
+      "name": "CHM malware using Fukushima contaminated water discharge: RedEyes (ScarCruft)",
+      "published": "2023-09-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c11820d7-2dc4-5d0c-903b-d03178f7f89f",
+        "indicator--aab06b80-6233-536d-aa84-735850ecb782",
+        "indicator--61ae00d5-ed04-56a4-af45-fe095fa59be3",
+        "indicator--b6936ed8-5971-55b9-976e-0c353f69486c",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c11820d7-2dc4-5d0c-903b-d03178f7f89f",
+      "created": "2023-09-04T00:00:00.000Z",
+      "modified": "2023-09-04T00:00:00.000Z",
+      "name": "52f71fadf0ea5ffacd753e83a3d0af1a",
+      "pattern": "[file:hashes.MD5 = '52f71fadf0ea5ffacd753e83a3d0af1a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aab06b80-6233-536d-aa84-735850ecb782",
+      "created": "2023-09-04T00:00:00.000Z",
+      "modified": "2023-09-04T00:00:00.000Z",
+      "name": "http://navercorp.ru/dashboard/image/202302/4.html",
+      "pattern": "[url:value = 'http://navercorp.ru/dashboard/image/202302/4.html']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61ae00d5-ed04-56a4-af45-fe095fa59be3",
+      "created": "2023-09-04T00:00:00.000Z",
+      "modified": "2023-09-04T00:00:00.000Z",
+      "name": "http://navercorp.ru/dashboard/image/202302/com.php",
+      "pattern": "[url:value = 'http://navercorp.ru/dashboard/image/202302/com.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6936ed8-5971-55b9-976e-0c353f69486c",
+      "created": "2023-09-04T00:00:00.000Z",
+      "modified": "2023-09-04T00:00:00.000Z",
+      "name": "navercorp.ru",
+      "pattern": "[domain-name:value = 'navercorp.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-09-04T00:00:00.000Z",
+      "modified": "2023-09-04T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

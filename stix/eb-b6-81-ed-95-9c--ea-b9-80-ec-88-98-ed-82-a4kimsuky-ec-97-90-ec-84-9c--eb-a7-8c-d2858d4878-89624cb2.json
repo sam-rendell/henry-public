@@ -1,0 +1,204 @@
+{
+  "type": "bundle",
+  "id": "bundle--80d5a6fb-b1f7-5697-ae58-b6594868a6f6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--98ea2080-6df9-59c4-81d3-892e3f03bc76",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "Analysis of a Tax Notice Phishing Email Created by North Korean Kimsuky: June Filing and Payment Deadline Notice Has Arrived (2025.5.28)",
+      "published": "2025-06-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--dd2e5fd0-8a33-5f97-a942-fe0e5cf2e0a2",
+        "indicator--3d66bf84-c808-5121-b836-797219a2d885",
+        "indicator--765aac48-b62d-5680-8907-bc8ea1ec9cf9",
+        "indicator--2edf3e9b-56c5-5f17-a5ad-ce64ec83e68d",
+        "indicator--bc1fd8ca-8075-5b79-9fb6-b545a849ec0f",
+        "indicator--1ce7761c-6d3f-5b76-9f49-03e9eed8178b",
+        "indicator--54eb7f8f-472b-5a1c-8962-7f3442010d97",
+        "indicator--a74a7d26-68c8-55d4-bfc7-3bb0ea30cdba",
+        "indicator--63b7e46e-827d-5351-ad29-18a470479b07",
+        "indicator--59b4e482-5257-5092-9a75-afbf338375c6",
+        "indicator--11937df0-2337-55e2-8321-e8de659eb9e0",
+        "indicator--e2b284b2-f87f-5636-9657-426bd01ba718",
+        "indicator--fe62e715-9830-588b-ac6a-c0b62bc613ce",
+        "indicator--d1605deb-8283-52ce-9f7d-d2c3f63b03e7",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd2e5fd0-8a33-5f97-a942-fe0e5cf2e0a2",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "136.143.188.154",
+      "pattern": "[ipv4-addr:value = '136.143.188.154']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d66bf84-c808-5121-b836-797219a2d885",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "158.247.247.157",
+      "pattern": "[ipv4-addr:value = '158.247.247.157']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--765aac48-b62d-5680-8907-bc8ea1ec9cf9",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "40naver.com",
+      "pattern": "[domain-name:value = '40naver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2edf3e9b-56c5-5f17-a5ad-ce64ec83e68d",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "bounce-zem.invoicdev.64bit.kr",
+      "pattern": "[domain-name:value = 'bounce-zem.invoicdev.64bit.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc1fd8ca-8075-5b79-9fb6-b545a849ec0f",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "http://nts.authenticatesvc.kro.kr/nts/?m=https://nid.naver.com/nidlog",
+      "pattern": "[url:value = 'http://nts.authenticatesvc.kro.kr/nts/?m=https://nid.naver.com/nidlog']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ce7761c-6d3f-5b76-9f49-03e9eed8178b",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "invoicdev.64bit.kr",
+      "pattern": "[domain-name:value = 'invoicdev.64bit.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54eb7f8f-472b-5a1c-8962-7f3442010d97",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "mx.us.zohomail360.com",
+      "pattern": "[domain-name:value = 'mx.us.zohomail360.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a74a7d26-68c8-55d4-bfc7-3bb0ea30cdba",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "n-e.kr",
+      "pattern": "[domain-name:value = 'n-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63b7e46e-827d-5351-ad29-18a470479b07",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "no-reply+036d5dd0-3bd4-11f0-86c1-5254007ea3ec_vt1@bounce-zem.invoicdev.64bit.kr",
+      "pattern": "[email-addr:value = 'no-reply+036d5dd0-3bd4-11f0-86c1-5254007ea3ec_vt1@bounce-zem.invoicdev.64bit.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--59b4e482-5257-5092-9a75-afbf338375c6",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "nts.authenticatesvc.kro.kr",
+      "pattern": "[domain-name:value = 'nts.authenticatesvc.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11937df0-2337-55e2-8321-e8de659eb9e0",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "o-r.kr",
+      "pattern": "[domain-name:value = 'o-r.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2b284b2-f87f-5636-9657-426bd01ba718",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "p-e.kr",
+      "pattern": "[domain-name:value = 'p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe62e715-9830-588b-ac6a-c0b62bc613ce",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "us.zohomail360.com",
+      "pattern": "[domain-name:value = 'us.zohomail360.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1605deb-8283-52ce-9f7d-d2c3f63b03e7",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "zohomail360.com",
+      "pattern": "[domain-name:value = 'zohomail360.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

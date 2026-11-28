@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--8d6fe890-c290-5ed4-807a-40e7714bccd1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--94c0ca14-94d2-55f3-a284-ec4cf21d787e",
+      "created": "2026-10-28T00:00:00.000Z",
+      "modified": "2026-10-28T00:00:00.000Z",
+      "name": "OFAC Designates Facilitators of North Korean IT Worker Schemes Targeting US Businesses",
+      "published": "2026-10-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1474418b-b895-55dd-88df-213754dc4d0d",
+        "indicator--7bee9a32-1cf4-5c3b-a284-615454983d6c",
+        "indicator--bb84c11f-2590-58e0-b26f-9dc40cbc2e0b",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1474418b-b895-55dd-88df-213754dc4d0d",
+      "created": "2026-10-28T00:00:00.000Z",
+      "modified": "2026-10-28T00:00:00.000Z",
+      "name": "0x12ea80238c7d805d003ce793594e92d84a6f4e8d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x12ea80238c7d805d003ce793594e92d84a6f4e8d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7bee9a32-1cf4-5c3b-a284-615454983d6c",
+      "created": "2026-10-28T00:00:00.000Z",
+      "modified": "2026-10-28T00:00:00.000Z",
+      "name": "0x761edd5e4546229a0bd35ae99b4d3d01cf4a3510",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x761edd5e4546229a0bd35ae99b4d3d01cf4a3510']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb84c11f-2590-58e0-b26f-9dc40cbc2e0b",
+      "created": "2026-10-28T00:00:00.000Z",
+      "modified": "2026-10-28T00:00:00.000Z",
+      "name": "0xe4c9a7f68b1eba4508f54f07f7378847318dd1a3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe4c9a7f68b1eba4508f54f07f7378847318dd1a3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-10-28T00:00:00.000Z",
+      "modified": "2026-10-28T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-10-28T00:00:00.000Z",
+      "modified": "2026-10-28T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

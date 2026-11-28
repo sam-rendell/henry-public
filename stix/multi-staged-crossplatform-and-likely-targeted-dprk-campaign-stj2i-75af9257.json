@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--70e077dc-c242-5b1e-8e37-459b60b51b0f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--91d45e89-6e12-5a24-b9c8-4e74facdb856",
+      "created": "2025-10-22T00:00:00.000Z",
+      "modified": "2025-10-22T00:00:00.000Z",
+      "name": "Multi-staged, crossplatform, and likely targeted DPRK campaign",
+      "published": "2025-10-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--06da70b8-becd-58af-9b24-c4262106870e",
+        "indicator--ac2a15b6-8c44-5d39-a8b5-462af5874f97"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06da70b8-becd-58af-9b24-c4262106870e",
+      "created": "2025-10-22T00:00:00.000Z",
+      "modified": "2025-10-22T00:00:00.000Z",
+      "name": "6149bacfb02eb3db6f95947bc57d89bfb92b90f16f92a61266ea6fbec81d10b7",
+      "pattern": "[file:hashes.'SHA-256' = '6149bacfb02eb3db6f95947bc57d89bfb92b90f16f92a61266ea6fbec81d10b7']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac2a15b6-8c44-5d39-a8b5-462af5874f97",
+      "created": "2025-10-22T00:00:00.000Z",
+      "modified": "2025-10-22T00:00:00.000Z",
+      "name": "endesway.life",
+      "pattern": "[domain-name:value = 'endesway.life']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-22T00:00:00.000Z"
+    }
+  ]
+}

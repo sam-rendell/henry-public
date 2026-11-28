@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--29ca28d4-8aeb-5ee0-9d35-f9a7ead24ec1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c57350fe-c0a4-56ea-8ab6-b23c59271e50",
+      "created": "2024-07-24T00:00:00.000Z",
+      "modified": "2024-07-24T00:00:00.000Z",
+      "name": "Kimsuky Hackers Create Phishing Site Mimicking Korea University: Are They Targeting Entire Research Institutions?",
+      "published": "2024-07-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b9ee8ac8-1f75-5b27-b64d-6b39cee29c47",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9ee8ac8-1f75-5b27-b64d-6b39cee29c47",
+      "created": "2024-07-24T00:00:00.000Z",
+      "modified": "2024-07-24T00:00:00.000Z",
+      "name": "https://www.ucloud.cn",
+      "pattern": "[url:value = 'https://www.ucloud.cn']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-07-24T00:00:00.000Z",
+      "modified": "2024-07-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

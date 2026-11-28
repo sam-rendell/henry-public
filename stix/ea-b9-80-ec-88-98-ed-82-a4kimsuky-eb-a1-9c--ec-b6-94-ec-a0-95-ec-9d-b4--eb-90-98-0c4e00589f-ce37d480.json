@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--d34250ee-8c12-54d2-bdc3-7a46dbeebed4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--42594a4a-6e2f-5ca8-9781-27fbd0477cc7",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "Likely Kimsuky Kakao Customer Center Phishing Email",
+      "published": "2025-01-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--18b3cf9a-b75e-58b4-b01b-017a55a6e3dd",
+        "indicator--e624adaa-41e9-5bdc-8dd5-3d4ef1360dd8",
+        "indicator--fa5cbecd-2cb5-5494-bd65-149abe183b43",
+        "indicator--245501a1-1fb9-5fb3-b036-1535b8d66a47",
+        "indicator--098ecaec-c738-5fe2-97f9-fef130323038",
+        "indicator--66f36d7a-e90d-501a-86a0-757848e41ed7",
+        "indicator--44d8ac27-31c1-56c7-abd3-bdc056f8701d",
+        "indicator--55bc720c-514c-5634-bc57-6db9c932567b",
+        "indicator--20874fdb-77b9-5535-997f-b807087c32db",
+        "indicator--9b29cc70-7fda-5d99-9606-85ee4b88ace2",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--18b3cf9a-b75e-58b4-b01b-017a55a6e3dd",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "183.111.174.84",
+      "pattern": "[ipv4-addr:value = '183.111.174.84']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e624adaa-41e9-5bdc-8dd5-3d4ef1360dd8",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "7737f0cc2c82cce3d45aeb0cbecd898c",
+      "pattern": "[file:hashes.MD5 = '7737f0cc2c82cce3d45aeb0cbecd898c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa5cbecd-2cb5-5494-bd65-149abe183b43",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "e398a530b742a7e9e2314f5e8527805eeb713f26c40f9376420a9fcd4c1f4156",
+      "pattern": "[file:hashes.'SHA-256' = 'e398a530b742a7e9e2314f5e8527805eeb713f26c40f9376420a9fcd4c1f4156']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--245501a1-1fb9-5fb3-b036-1535b8d66a47",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "hanmail.net",
+      "pattern": "[domain-name:value = 'hanmail.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--098ecaec-c738-5fe2-97f9-fef130323038",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "http://jad.co.kr/module/lgxpay/login/746912247.php?lagnkvl=5&sessionltc=ko_kr&tokenbdt=lj9hfzhsq1fbwh4cu(l)esbzjau0exgbqrlhlsdhqmriv5hf(u)euxlsi0amrqjlm04hrtbxegn4e04oe0nni3izrwbixu5xbqwye3ro(d)bj9sgugyk0ybwdbjyn1dck2i2awadkxuhmvca5lb1lspx5ccaqxmncjck9azhf4egfndfuizrkehwdivxjr(x)utiaxijfgcraaalfjnrga0zfshethvxgui7quuyjddabylaeaziqxlahfrjrsducxalag1gj2nczhaozribc(z)w&mode1b2=5&token_help7xw=privacy",
+      "pattern": "[url:value = 'http://jad.co.kr/module/lgxpay/login/746912247.php?lagnkvl=5&sessionltc=ko_kr&tokenbdt=lj9hfzhsq1fbwh4cu(l)esbzjau0exgbqrlhlsdhqmriv5hf(u)euxlsi0amrqjlm04hrtbxegn4e04oe0nni3izrwbixu5xbqwye3ro(d)bj9sgugyk0ybwdbjyn1dck2i2awadkxuhmvca5lb1lspx5ccaqxmncjck9azhf4egfndfuizrkehwdivxjr(x)utiaxijfgcraaalfjnrga0zfshethvxgui7quuyjddabylaeaziqxlahfrjrsducxalag1gj2nczhaozribc(z)w&mode1b2=5&token_help7xw=privacy']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66f36d7a-e90d-501a-86a0-757848e41ed7",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "jad.co.kr",
+      "pattern": "[domain-name:value = 'jad.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44d8ac27-31c1-56c7-abd3-bdc056f8701d",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "kaka.net",
+      "pattern": "[domain-name:value = 'kaka.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55bc720c-514c-5634-bc57-6db9c932567b",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "noreply_system001@kaka.net",
+      "pattern": "[email-addr:value = 'noreply_system001@kaka.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20874fdb-77b9-5535-997f-b807087c32db",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "root@uws64-180.cafe24.com",
+      "pattern": "[email-addr:value = 'root@uws64-180.cafe24.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b29cc70-7fda-5d99-9606-85ee4b88ace2",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "uws64-180.cafe24.com",
+      "pattern": "[domain-name:value = 'uws64-180.cafe24.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

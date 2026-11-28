@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--1356c1b0-492a-5b30-96c3-c086ea8adce8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f53a9b35-ba7a-592e-8e4e-9a71673e17d9",
+      "created": "2022-12-07T00:00:00.000Z",
+      "modified": "2022-12-07T00:00:00.000Z",
+      "name": "Operation EvilPlane: APT attack using files containing South Korean users’ personal information",
+      "published": "2022-12-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a1fe4066-bde6-56a9-aa9c-5e24108f2274",
+        "indicator--96b24b2a-e012-5cf9-ac8a-4b27cfd822c8",
+        "indicator--d71da202-51cf-5a15-9215-6dbbcb10217b",
+        "indicator--85eb5ed6-9b48-5535-82f1-c12cc061dd4a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1fe4066-bde6-56a9-aa9c-5e24108f2274",
+      "created": "2022-12-07T00:00:00.000Z",
+      "modified": "2022-12-07T00:00:00.000Z",
+      "name": "4895750.c1.biz",
+      "pattern": "[domain-name:value = '4895750.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96b24b2a-e012-5cf9-ac8a-4b27cfd822c8",
+      "created": "2022-12-07T00:00:00.000Z",
+      "modified": "2022-12-07T00:00:00.000Z",
+      "name": "5645780.c1.biz",
+      "pattern": "[domain-name:value = '5645780.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d71da202-51cf-5a15-9215-6dbbcb10217b",
+      "created": "2022-12-07T00:00:00.000Z",
+      "modified": "2022-12-07T00:00:00.000Z",
+      "name": "http://k22012.c1.biz/paypal.dotm",
+      "pattern": "[url:value = 'http://k22012.c1.biz/paypal.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85eb5ed6-9b48-5535-82f1-c12cc061dd4a",
+      "created": "2022-12-07T00:00:00.000Z",
+      "modified": "2022-12-07T00:00:00.000Z",
+      "name": "k22012.c1.biz",
+      "pattern": "[domain-name:value = 'k22012.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-12-07T00:00:00.000Z",
+      "modified": "2022-12-07T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-12-07T00:00:00.000Z",
+      "modified": "2022-12-07T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

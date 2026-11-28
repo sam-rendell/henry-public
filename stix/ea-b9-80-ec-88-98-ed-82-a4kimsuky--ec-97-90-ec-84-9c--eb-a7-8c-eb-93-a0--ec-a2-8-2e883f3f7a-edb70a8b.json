@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--f4f97473-7dba-576b-88e1-5644d48412f8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--15ea5b69-146e-5bec-bcc6-25d901f833c3",
+      "created": "2025-02-11T00:00:00.000Z",
+      "modified": "2025-02-11T00:00:00.000Z",
+      "name": "Kimsuky Malware Disguised as a Lifetime Membership Notice ZIP File",
+      "published": "2025-02-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--653ae053-da95-5aef-a8c3-e6210f558ce0",
+        "indicator--5cde913c-7368-5a5d-9ec6-04dc4eab2986",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--653ae053-da95-5aef-a8c3-e6210f558ce0",
+      "created": "2025-02-11T00:00:00.000Z",
+      "modified": "2025-02-11T00:00:00.000Z",
+      "name": "079907b7feab3673a1767dbfbc0626e656f5d3b03b6cff471cc7cf8a1973ab34",
+      "pattern": "[file:hashes.'SHA-256' = '079907b7feab3673a1767dbfbc0626e656f5d3b03b6cff471cc7cf8a1973ab34']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5cde913c-7368-5a5d-9ec6-04dc4eab2986",
+      "created": "2025-02-11T00:00:00.000Z",
+      "modified": "2025-02-11T00:00:00.000Z",
+      "name": "40837012253331958723dda63fdfabff",
+      "pattern": "[file:hashes.MD5 = '40837012253331958723dda63fdfabff']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-02-11T00:00:00.000Z",
+      "modified": "2025-02-11T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-02-11T00:00:00.000Z",
+      "modified": "2025-02-11T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

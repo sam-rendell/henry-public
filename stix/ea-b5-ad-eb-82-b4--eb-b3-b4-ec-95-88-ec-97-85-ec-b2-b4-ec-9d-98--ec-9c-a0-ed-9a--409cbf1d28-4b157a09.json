@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--4962bb3a-f208-5eeb-bb71-153dd3e5e8a5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--71ae672d-9682-56d5-9fec-fd2d4538fcfc",
+      "created": "2019-07-30T00:00:00.000Z",
+      "modified": "2019-07-30T00:00:00.000Z",
+      "name": "Beware of malware containing a valid digital signature from a domestic security company!",
+      "published": "2019-07-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--595f1568-4037-530b-ae1b-63b76f0c5507",
+        "indicator--ba255b18-6750-5168-9811-c5d7bdaf0a4d",
+        "indicator--28f2fdad-1f4c-555e-bfe0-98a4dfdf1da2",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--595f1568-4037-530b-ae1b-63b76f0c5507",
+      "created": "2019-07-30T00:00:00.000Z",
+      "modified": "2019-07-30T00:00:00.000Z",
+      "name": "315c06bd8c75f99722fd014b4fb4bd8934049cde09afead9b46bddf4cdd63171",
+      "pattern": "[file:hashes.'SHA-256' = '315c06bd8c75f99722fd014b4fb4bd8934049cde09afead9b46bddf4cdd63171']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba255b18-6750-5168-9811-c5d7bdaf0a4d",
+      "created": "2019-07-30T00:00:00.000Z",
+      "modified": "2019-07-30T00:00:00.000Z",
+      "name": "9758efcf96343d0ef83854860195c4b4",
+      "pattern": "[file:hashes.MD5 = '9758efcf96343d0ef83854860195c4b4']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28f2fdad-1f4c-555e-bfe0-98a4dfdf1da2",
+      "created": "2019-07-30T00:00:00.000Z",
+      "modified": "2019-07-30T00:00:00.000Z",
+      "name": "f895757608b7725674628d731ec9fe90fd310eb65e7041bc6617ba0b831649b4",
+      "pattern": "[file:hashes.'SHA-256' = 'f895757608b7725674628d731ec9fe90fd310eb65e7041bc6617ba0b831649b4']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2019-07-30T00:00:00.000Z",
+      "modified": "2019-07-30T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

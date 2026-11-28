@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--b7b613de-511d-53f0-9311-acac9a4a23b5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2406d2ee-0f3b-5577-bc2e-0e8aec92400e",
+      "created": "2024-10-17T00:00:00.000Z",
+      "modified": "2024-10-17T00:00:00.000Z",
+      "name": "Suspected Kimsuky Malware Targeting Russian Speakers with a Korean Tourism Lure",
+      "published": "2024-10-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ab101426-711b-5bdf-b649-89f3500d2726",
+        "indicator--422f04cc-b956-5862-854a-20375f82b672",
+        "indicator--eb76ffe7-aa33-5c38-91d1-e5ec225759fe",
+        "indicator--f2517179-0714-5ef5-beaf-8b44c175f980",
+        "indicator--d59b6a37-ba2a-5875-98c5-d313885b9a22",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab101426-711b-5bdf-b649-89f3500d2726",
+      "created": "2024-10-17T00:00:00.000Z",
+      "modified": "2024-10-17T00:00:00.000Z",
+      "name": "2a9524821533e3285e9271706c67302e6a0fa8eca79090ba980ad9d8d299c8ea",
+      "pattern": "[file:hashes.'SHA-256' = '2a9524821533e3285e9271706c67302e6a0fa8eca79090ba980ad9d8d299c8ea']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--422f04cc-b956-5862-854a-20375f82b672",
+      "created": "2024-10-17T00:00:00.000Z",
+      "modified": "2024-10-17T00:00:00.000Z",
+      "name": "564b9c9dac942c1284ab565607997b796e28b80c",
+      "pattern": "[file:hashes.'SHA-1' = '564b9c9dac942c1284ab565607997b796e28b80c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb76ffe7-aa33-5c38-91d1-e5ec225759fe",
+      "created": "2024-10-17T00:00:00.000Z",
+      "modified": "2024-10-17T00:00:00.000Z",
+      "name": "7eb7d0133965022ad362132782da9d15",
+      "pattern": "[file:hashes.MD5 = '7eb7d0133965022ad362132782da9d15']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2517179-0714-5ef5-beaf-8b44c175f980",
+      "created": "2024-10-17T00:00:00.000Z",
+      "modified": "2024-10-17T00:00:00.000Z",
+      "name": "contactcenter.mobilo.mx",
+      "pattern": "[domain-name:value = 'contactcenter.mobilo.mx']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d59b6a37-ba2a-5875-98c5-d313885b9a22",
+      "created": "2024-10-17T00:00:00.000Z",
+      "modified": "2024-10-17T00:00:00.000Z",
+      "name": "https://contactcenter.mobilo.mx/vicidial/ploticus/mobile.php?choko=gyhasols",
+      "pattern": "[url:value = 'https://contactcenter.mobilo.mx/vicidial/ploticus/mobile.php?choko=gyhasols']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-10-17T00:00:00.000Z",
+      "modified": "2024-10-17T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

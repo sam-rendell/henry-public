@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--d0a9e968-0f04-5149-8b16-a78986d1df7d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b6988307-745c-506f-8f13-2be9d0638447",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "Story of the ‘Phisherman’ - Dissecting Phishing Techniques of CloudDragon APT",
+      "published": "2021-05-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--63b6c19b-8946-50e4-ba01-9e45e11f5c87",
+        "indicator--0a06d006-4b19-5864-8460-eebd75809bf3",
+        "indicator--5a6e8637-1b43-5488-85c1-0d2339b2fe2a",
+        "indicator--26dcca3c-e3c3-5539-a789-e36557428884",
+        "indicator--0e7dc07d-5363-5bf9-bb8d-0df79b4c88b1",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63b6c19b-8946-50e4-ba01-9e45e11f5c87",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "claum.cf",
+      "pattern": "[domain-name:value = 'claum.cf']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a06d006-4b19-5864-8460-eebd75809bf3",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "daurn.hol.es",
+      "pattern": "[domain-name:value = 'daurn.hol.es']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a6e8637-1b43-5488-85c1-0d2339b2fe2a",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "grnail-signin.ga",
+      "pattern": "[domain-name:value = 'grnail-signin.ga']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26dcca3c-e3c3-5539-a789-e36557428884",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "navor.ml",
+      "pattern": "[domain-name:value = 'navor.ml']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e7dc07d-5363-5bf9-bb8d-0df79b4c88b1",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "phpurlproxy.kr",
+      "pattern": "[domain-name:value = 'phpurlproxy.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

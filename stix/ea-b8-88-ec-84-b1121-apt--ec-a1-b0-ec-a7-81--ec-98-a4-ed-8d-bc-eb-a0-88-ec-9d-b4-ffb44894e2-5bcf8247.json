@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--b8a0abac-1986-5eee-b30d-075b9800a1e4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--40b19ae4-6d38-5643-b63e-e084be4d8365",
+      "created": "2019-04-02T00:00:00.000Z",
+      "modified": "2019-04-02T00:00:00.000Z",
+      "name": "Geumseong 121 APT organization, ‘Operation High Expert'",
+      "published": "2019-04-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--eceee300-8a34-5270-a85c-32f11d342cfe",
+        "indicator--4b3b92a0-8fa9-5d20-a1a1-6f80570be972",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eceee300-8a34-5270-a85c-32f11d342cfe",
+      "created": "2019-04-02T00:00:00.000Z",
+      "modified": "2019-04-02T00:00:00.000Z",
+      "name": "175.45.178.133",
+      "pattern": "[ipv4-addr:value = '175.45.178.133']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b3b92a0-8fa9-5d20-a1a1-6f80570be972",
+      "created": "2019-04-02T00:00:00.000Z",
+      "modified": "2019-04-02T00:00:00.000Z",
+      "name": "youngs.dgweb.kr",
+      "pattern": "[domain-name:value = 'youngs.dgweb.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2019-04-02T00:00:00.000Z",
+      "modified": "2019-04-02T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

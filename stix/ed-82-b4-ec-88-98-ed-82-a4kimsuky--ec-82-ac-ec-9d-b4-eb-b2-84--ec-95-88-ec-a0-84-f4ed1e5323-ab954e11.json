@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--6e68cad7-c3e0-5b13-a178-8ac5fb96fc59",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--497b817b-b23a-599a-983f-9ea52b0923d0",
+      "created": "2023-03-14T00:00:00.000Z",
+      "modified": "2023-03-14T00:00:00.000Z",
+      "name": "Kimsuky hacking attempt disguised as a Cyber Safety Bureau email",
+      "published": "2023-03-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0aa8124f-f87c-5fec-9857-15ebb9c46b0c",
+        "indicator--27f0c56e-ac60-5125-a5ae-f324c70472c4",
+        "indicator--ec212972-caa7-5675-8647-4b2d6cdbca8a",
+        "indicator--0a6a6a0c-3816-532e-a046-f55074afd2c6",
+        "indicator--27b9075f-8e0b-5362-8b2e-f9f52a95c3d1",
+        "indicator--a7aa8829-5e31-596b-9ef4-2237676a29d6",
+        "indicator--b74fcdb5-3628-55f8-8f9f-d3b9afea9bca",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0aa8124f-f87c-5fec-9857-15ebb9c46b0c",
+      "created": "2023-03-14T00:00:00.000Z",
+      "modified": "2023-03-14T00:00:00.000Z",
+      "name": "0f1a2d2104269be9afadaab2b644fbb6",
+      "pattern": "[file:hashes.MD5 = '0f1a2d2104269be9afadaab2b644fbb6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27f0c56e-ac60-5125-a5ae-f324c70472c4",
+      "created": "2023-03-14T00:00:00.000Z",
+      "modified": "2023-03-14T00:00:00.000Z",
+      "name": "35cb65a70e8296aafd09b7550b13da2255bed9c30d6f284cce395e8e4532804c",
+      "pattern": "[file:hashes.'SHA-256' = '35cb65a70e8296aafd09b7550b13da2255bed9c30d6f284cce395e8e4532804c']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec212972-caa7-5675-8647-4b2d6cdbca8a",
+      "created": "2023-03-14T00:00:00.000Z",
+      "modified": "2023-03-14T00:00:00.000Z",
+      "name": "4f1081d688ba2477e097ebbbf0cce4048dbe9134da526949ae6e729f7b0494de",
+      "pattern": "[file:hashes.'SHA-256' = '4f1081d688ba2477e097ebbbf0cce4048dbe9134da526949ae6e729f7b0494de']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a6a6a0c-3816-532e-a046-f55074afd2c6",
+      "created": "2023-03-14T00:00:00.000Z",
+      "modified": "2023-03-14T00:00:00.000Z",
+      "name": "7ba620bf5151e68890d818629587cb14",
+      "pattern": "[file:hashes.MD5 = '7ba620bf5151e68890d818629587cb14']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27b9075f-8e0b-5362-8b2e-f9f52a95c3d1",
+      "created": "2023-03-14T00:00:00.000Z",
+      "modified": "2023-03-14T00:00:00.000Z",
+      "name": "ded83a6bd7438b34b058f2fe5ee54c7e",
+      "pattern": "[file:hashes.MD5 = 'ded83a6bd7438b34b058f2fe5ee54c7e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7aa8829-5e31-596b-9ef4-2237676a29d6",
+      "created": "2023-03-14T00:00:00.000Z",
+      "modified": "2023-03-14T00:00:00.000Z",
+      "name": "http://ibsq.co.kr/config/demo.txt",
+      "pattern": "[url:value = 'http://ibsq.co.kr/config/demo.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b74fcdb5-3628-55f8-8f9f-d3b9afea9bca",
+      "created": "2023-03-14T00:00:00.000Z",
+      "modified": "2023-03-14T00:00:00.000Z",
+      "name": "http://ibsq.co.kr/config/show.php",
+      "pattern": "[url:value = 'http://ibsq.co.kr/config/show.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-03-14T00:00:00.000Z",
+      "modified": "2023-03-14T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-03-14T00:00:00.000Z",
+      "modified": "2023-03-14T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

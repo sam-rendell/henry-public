@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--a887316c-629a-5aee-8599-52a7881d694c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e7bb4447-8183-542b-8236-62819dfa88c5",
+      "created": "2016-01-26T00:00:00.000Z",
+      "modified": "2016-01-26T00:00:00.000Z",
+      "name": "Malware impersonating Samsung Messenger",
+      "published": "2016-01-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--122c217b-ad2d-5f2a-ab27-ea95e0acddab",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--122c217b-ad2d-5f2a-ab27-ea95e0acddab",
+      "created": "2016-01-26T00:00:00.000Z",
+      "modified": "2016-01-26T00:00:00.000Z",
+      "name": "44884565800eebf41185861133710b4a42a99d80b6a74436bf788c0e210b9f50",
+      "pattern": "[file:hashes.'SHA-256' = '44884565800eebf41185861133710b4a42a99d80b6a74436bf788c0e210b9f50']",
+      "pattern_type": "stix",
+      "valid_from": "2016-01-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2016-01-26T00:00:00.000Z",
+      "modified": "2016-01-26T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

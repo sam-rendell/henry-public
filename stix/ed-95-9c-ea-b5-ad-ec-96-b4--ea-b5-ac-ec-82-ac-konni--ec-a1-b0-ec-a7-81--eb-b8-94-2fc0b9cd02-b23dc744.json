@@ -1,0 +1,231 @@
+{
+  "type": "bundle",
+  "id": "bundle--befedd00-dd63-5bc5-a5cc-98b39a9a75bd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--91d7db83-e212-5d33-a488-3665a03ec523",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "Korean-Speaking Konni Gang Leverages Russian Botnet in Operation Blue Sky 'Amadey'",
+      "published": "2019-05-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f55186c7-5839-5b14-bbb9-a2ef148f1fa7",
+        "indicator--06007d43-5a4b-5160-8bca-f7e40a68fe07",
+        "indicator--ffe9057f-912d-5b2b-b9fb-08bc91164b93",
+        "indicator--16601a95-0aa8-574d-bbf5-770446f51fd6",
+        "indicator--ee4dec4b-0d8f-512b-a81b-dc584bfe627a",
+        "indicator--0b10b93e-0747-536b-a38f-5c94142adcd4",
+        "indicator--6c686c71-7fad-59fa-8266-a94c72dab89e",
+        "indicator--1dd269f5-1b40-56c3-8cca-0b314a2e582e",
+        "indicator--b3a06350-93d5-563f-bff8-97c0fc0e8653",
+        "indicator--54605177-5bc5-5dde-894d-04e35737ebbd",
+        "indicator--fc44ea2b-4998-557f-a209-7c5543872ed5",
+        "indicator--63441c55-6e40-5171-9f1e-fa050704777d",
+        "indicator--67063d84-a931-5352-a26d-b31c53bd6d00",
+        "indicator--047dddd1-49c8-5117-ac0f-1e7298f2eab0",
+        "indicator--8762a513-da16-5f56-a070-c788a71c163c",
+        "indicator--1881c212-e95e-5055-92cf-e7561ac3fec6",
+        "indicator--28a65628-1168-5291-a18c-b2f1e8f04e1f",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f55186c7-5839-5b14-bbb9-a2ef148f1fa7",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "0eb6090397c74327cd4d47819f724953",
+      "pattern": "[file:hashes.MD5 = '0eb6090397c74327cd4d47819f724953']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06007d43-5a4b-5160-8bca-f7e40a68fe07",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "1apps.com",
+      "pattern": "[domain-name:value = '1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ffe9057f-912d-5b2b-b9fb-08bc91164b93",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "2bfbf8ce47585aa86b1ab90ff109fd57",
+      "pattern": "[file:hashes.MD5 = '2bfbf8ce47585aa86b1ab90ff109fd57']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16601a95-0aa8-574d-bbf5-770446f51fd6",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "81.90.188.76",
+      "pattern": "[ipv4-addr:value = '81.90.188.76']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee4dec4b-0d8f-512b-a81b-dc584bfe627a",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "alabamaok0515.1apps.com",
+      "pattern": "[domain-name:value = 'alabamaok0515.1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b10b93e-0747-536b-a38f-5c94142adcd4",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "charley-online.com",
+      "pattern": "[domain-name:value = 'charley-online.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c686c71-7fad-59fa-8266-a94c72dab89e",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "fighiting1013.org",
+      "pattern": "[domain-name:value = 'fighiting1013.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1dd269f5-1b40-56c3-8cca-0b314a2e582e",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "filer1.1apps.com",
+      "pattern": "[domain-name:value = 'filer1.1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3a06350-93d5-563f-bff8-97c0fc0e8653",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "filer2.1apps.com",
+      "pattern": "[domain-name:value = 'filer2.1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54605177-5bc5-5dde-894d-04e35737ebbd",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "http://alabamaok0515.1apps.com/1.txt",
+      "pattern": "[url:value = 'http://alabamaok0515.1apps.com/1.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc44ea2b-4998-557f-a209-7c5543872ed5",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "http://charley-online.com/back/2019/index.php",
+      "pattern": "[url:value = 'http://charley-online.com/back/2019/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63441c55-6e40-5171-9f1e-fa050704777d",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "http://fighiting1013.org/2/",
+      "pattern": "[url:value = 'http://fighiting1013.org/2/']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--67063d84-a931-5352-a26d-b31c53bd6d00",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "http://fighiting1013.org/2/sp.exe",
+      "pattern": "[url:value = 'http://fighiting1013.org/2/sp.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--047dddd1-49c8-5117-ac0f-1e7298f2eab0",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "http://mail.naver-download.com/file/pay/typeword13.doc",
+      "pattern": "[url:value = 'http://mail.naver-download.com/file/pay/typeword13.doc']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8762a513-da16-5f56-a070-c788a71c163c",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "http://tgbabcrfv.1apps.com/",
+      "pattern": "[url:value = 'http://tgbabcrfv.1apps.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1881c212-e95e-5055-92cf-e7561ac3fec6",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "mail.naver-download.com",
+      "pattern": "[domain-name:value = 'mail.naver-download.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28a65628-1168-5291-a18c-b2f1e8f04e1f",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "tgbabcrfv.1apps.com",
+      "pattern": "[domain-name:value = 'tgbabcrfv.1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

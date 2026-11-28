@@ -1,0 +1,195 @@
+{
+  "type": "bundle",
+  "id": "bundle--133824f7-fdae-5459-845f-916d430b8bc0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b5078364-2c03-5843-b229-f6f50a42af48",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "SE IDENTIFICÓ ATAQUES DEL GRUPO CIBERCRIMINAL LAZARUS DIRIGIDOS A ORGANIZACIONES EN RUSIA",
+      "published": "2019-02-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8033b556-cc73-5e37-ae77-f0dc4a90c349",
+        "indicator--e8d0b001-7106-5f04-9e95-11706278e522",
+        "indicator--9cac1fb5-598b-54e1-8e59-dc4f7aad0232",
+        "indicator--acc1bc0d-07d3-5d2a-9e07-d7252d08447a",
+        "indicator--a2325d8a-5244-5a6e-987a-f5b01ff20efc",
+        "indicator--51cc7558-9857-59f1-bc50-33d52a302b85",
+        "indicator--a26e949a-38d7-531c-9234-1d0d5762e2e9",
+        "indicator--0ba0e916-9516-513f-9b1b-91b154c7dfcf",
+        "indicator--1f377a19-ee91-5b4a-ae12-8f4974e35eee",
+        "indicator--f755702a-7695-5395-8890-2d0db1c9a76e",
+        "indicator--ab9fe342-177c-5d1a-89fc-9834c44ea0e0",
+        "indicator--e275315f-b568-53ba-8e48-86d1c61375d7",
+        "indicator--8a50e97a-ab8e-57c0-8025-32fe51b47b88",
+        "indicator--606e207c-2afc-5c74-a006-661603da6911",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8033b556-cc73-5e37-ae77-f0dc4a90c349",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "194.45.8.41",
+      "pattern": "[ipv4-addr:value = '194.45.8.41']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8d0b001-7106-5f04-9e95-11706278e522",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "1c4745c82fdcb9d05e210eff346d7bee2f087357b17bfcf7c2038c854f0dee61",
+      "pattern": "[file:hashes.'SHA-256' = '1c4745c82fdcb9d05e210eff346d7bee2f087357b17bfcf7c2038c854f0dee61']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9cac1fb5-598b-54e1-8e59-dc4f7aad0232",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "22d53ada23b2625265cdbddc8a599ee0",
+      "pattern": "[file:hashes.MD5 = '22d53ada23b2625265cdbddc8a599ee0']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acc1bc0d-07d3-5d2a-9e07-d7252d08447a",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "2b68360b0d4e26d2b5f7698fe324b87d",
+      "pattern": "[file:hashes.MD5 = '2b68360b0d4e26d2b5f7698fe324b87d']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2325d8a-5244-5a6e-987a-f5b01ff20efc",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "37.238.135.70",
+      "pattern": "[ipv4-addr:value = '37.238.135.70']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--51cc7558-9857-59f1-bc50-33d52a302b85",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "49a23160ba2af4fba0186512783482918b07a32b0e809de0336ba723636ae3b6",
+      "pattern": "[file:hashes.'SHA-256' = '49a23160ba2af4fba0186512783482918b07a32b0e809de0336ba723636ae3b6']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a26e949a-38d7-531c-9234-1d0d5762e2e9",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "704d491c155aad996f16377a35732cb4",
+      "pattern": "[file:hashes.MD5 = '704d491c155aad996f16377a35732cb4']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ba0e916-9516-513f-9b1b-91b154c7dfcf",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "7646d1fa1de852bb99c621f5e9927221",
+      "pattern": "[file:hashes.MD5 = '7646d1fa1de852bb99c621f5e9927221']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f377a19-ee91-5b4a-ae12-8f4974e35eee",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "8e099261929b1b09e9d637e8d054d5909b945b4157f29337977eb7f5fb835e5d",
+      "pattern": "[file:hashes.'SHA-256' = '8e099261929b1b09e9d637e8d054d5909b945b4157f29337977eb7f5fb835e5d']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f755702a-7695-5395-8890-2d0db1c9a76e",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "9894f6993cae186981ecb034899353a04f1a9b009bdf265cecda9595b725ee20",
+      "pattern": "[file:hashes.'SHA-256' = '9894f6993cae186981ecb034899353a04f1a9b009bdf265cecda9595b725ee20']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab9fe342-177c-5d1a-89fc-9834c44ea0e0",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "a7be38e8f84c5ad9cce30d009dc31d32",
+      "pattern": "[file:hashes.MD5 = 'a7be38e8f84c5ad9cce30d009dc31d32']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e275315f-b568-53ba-8e48-86d1c61375d7",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "dc3fff0873c3e8e853f6c5e01aa94fcf",
+      "pattern": "[file:hashes.MD5 = 'dc3fff0873c3e8e853f6c5e01aa94fcf']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a50e97a-ab8e-57c0-8025-32fe51b47b88",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "e23900b00ffd67cd8dfa3283d9ced691566df6d63d1d46c95b22569b49011f09",
+      "pattern": "[file:hashes.'SHA-256' = 'e23900b00ffd67cd8dfa3283d9ced691566df6d63d1d46c95b22569b49011f09']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--606e207c-2afc-5c74-a006-661603da6911",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "f4bdf0f967330f9704b01cc962137a70596822b8319d3b35404eafc9c6d2efe7",
+      "pattern": "[file:hashes.'SHA-256' = 'f4bdf0f967330f9704b01cc962137a70596822b8319d3b35404eafc9c6d2efe7']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2019-02-20T00:00:00.000Z",
+      "modified": "2019-02-20T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    }
+  ]
+}

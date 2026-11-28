@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--50b39585-6a4e-5a4b-bb8f-09a26bb6d4c5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--179b1c3a-38c0-5ebf-87b5-7f9760a84438",
+      "created": "2019-05-20T00:00:00.000Z",
+      "modified": "2019-05-20T00:00:00.000Z",
+      "name": "Kim Suki's organization begins 'Fake Striker' APT operation targeting Korea",
+      "published": "2019-05-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e3c9c467-0e0c-5526-b09d-1445c7e23b6d",
+        "indicator--3be34aae-5547-5614-940c-8c052e78bedc",
+        "indicator--8ae9e883-0217-5c5a-8c87-bbf409e5e2af",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3c9c467-0e0c-5526-b09d-1445c7e23b6d",
+      "created": "2019-05-20T00:00:00.000Z",
+      "modified": "2019-05-20T00:00:00.000Z",
+      "name": "75892ed0a26593b90246c0856501a74e",
+      "pattern": "[file:hashes.MD5 = '75892ed0a26593b90246c0856501a74e']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3be34aae-5547-5614-940c-8c052e78bedc",
+      "created": "2019-05-20T00:00:00.000Z",
+      "modified": "2019-05-20T00:00:00.000Z",
+      "name": "kalvin255@india.com",
+      "pattern": "[email-addr:value = 'kalvin255@india.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ae9e883-0217-5c5a-8c87-bbf409e5e2af",
+      "created": "2019-05-20T00:00:00.000Z",
+      "modified": "2019-05-20T00:00:00.000Z",
+      "name": "nid2-naver-com.medianewsonline.com",
+      "pattern": "[domain-name:value = 'nid2-naver-com.medianewsonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-05-20T00:00:00.000Z",
+      "modified": "2019-05-20T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

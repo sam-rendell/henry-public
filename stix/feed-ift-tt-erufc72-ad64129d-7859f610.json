@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--8ab8ab7e-bd46-57fa-bf26-d1e807296a5c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f5c61f46-ae06-536f-be44-7b6888ecf10d",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "Axios NPM Packages Compromised: Active Supply Chain Attack Alert | The CyberSec Guru | The CyberSec Guru",
+      "published": "2026-03-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+        "indicator--db6c5996-be5a-5c72-9359-a921867d5fb7",
+        "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
+        "indicator--0db5a78d-87bf-5695-9184-f909810d4159",
+        "indicator--d3e3b917-47af-5f57-a2b9-04342ee3ba10",
+        "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "142.11.206.73",
+      "pattern": "[ipv4-addr:value = '142.11.206.73']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db6c5996-be5a-5c72-9359-a921867d5fb7",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "http://sfrclak.com:8000/",
+      "pattern": "[url:value = 'http://sfrclak.com:8000/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "http://sfrclak.com:8000/6202033",
+      "pattern": "[url:value = 'http://sfrclak.com:8000/6202033']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0db5a78d-87bf-5695-9184-f909810d4159",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "ifstap@proton.me",
+      "pattern": "[email-addr:value = 'ifstap@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3e3b917-47af-5f57-a2b9-04342ee3ba10",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "jasonsaayman@gmail.com",
+      "pattern": "[email-addr:value = 'jasonsaayman@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "sfrclak.com",
+      "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

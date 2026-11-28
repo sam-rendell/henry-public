@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--ba86ca2c-b463-51c4-ba8f-3bf088c96eec",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9155c5d5-ab0d-5a18-9484-d8002a9e1ad3",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "An Offer You Can Refuse: UNC2970 Backdoor Deployment Using Trojanized PDF Reader",
+      "published": "2024-09-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9838be54-7c8f-5552-8c65-19a6ce42e7d4",
+        "indicator--b9f8f5a4-11fa-58a1-8570-50146292f95b",
+        "indicator--bf896bbf-7a7e-5f79-892d-32b4987cef5a",
+        "indicator--30006598-a350-54cd-bacf-18b956b804f3",
+        "indicator--94c9bf32-9d27-5ecc-b3e5-e7cef8406cf4",
+        "indicator--906fd572-142a-5dfa-aa3b-342d2367893d",
+        "indicator--385b6c16-68f7-5a8d-9dd0-a5e09e035164",
+        "indicator--771cb788-2de0-593c-91b0-0b33222cf3f3",
+        "indicator--c72765a4-e341-5fde-b0b2-e737b6230876",
+        "indicator--e50721b6-b71a-5e1e-813b-198e3c699e39",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9838be54-7c8f-5552-8c65-19a6ce42e7d4",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "006cbff5d248ab4a1d756bce989830b9",
+      "pattern": "[file:hashes.MD5 = '006cbff5d248ab4a1d756bce989830b9']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9f8f5a4-11fa-58a1-8570-50146292f95b",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "57e8a7ef21e7586d008d4116d70062a6",
+      "pattern": "[file:hashes.MD5 = '57e8a7ef21e7586d008d4116d70062a6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf896bbf-7a7e-5f79-892d-32b4987cef5a",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "8c2302c2d43ebe5dda18b8d943436580",
+      "pattern": "[file:hashes.MD5 = '8c2302c2d43ebe5dda18b8d943436580']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30006598-a350-54cd-bacf-18b956b804f3",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "bmtpakistan.com",
+      "pattern": "[domain-name:value = 'bmtpakistan.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94c9bf32-9d27-5ecc-b3e5-e7cef8406cf4",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "cmasedu.com",
+      "pattern": "[domain-name:value = 'cmasedu.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--906fd572-142a-5dfa-aa3b-342d2367893d",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "dstvdtt.co.za",
+      "pattern": "[domain-name:value = 'dstvdtt.co.za']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--385b6c16-68f7-5a8d-9dd0-a5e09e035164",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "eca8eb8871c7d8f0c6b9c3ce581416ed",
+      "pattern": "[file:hashes.MD5 = 'eca8eb8871c7d8f0c6b9c3ce581416ed']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--771cb788-2de0-593c-91b0-0b33222cf3f3",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "https://bmtpakistan.com/solution/wp-content/plugins/one-click-demo-import/assets/asset.php",
+      "pattern": "[url:value = 'https://bmtpakistan.com/solution/wp-content/plugins/one-click-demo-import/assets/asset.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c72765a4-e341-5fde-b0b2-e737b6230876",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "https://cmasedu.com/wp-content/plugins/kirki/inc/script.php",
+      "pattern": "[url:value = 'https://cmasedu.com/wp-content/plugins/kirki/inc/script.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e50721b6-b71a-5e1e-813b-198e3c699e39",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "https://dstvdtt.co.za/wp-content/plugins/social-pug/assets/lib.php",
+      "pattern": "[url:value = 'https://dstvdtt.co.za/wp-content/plugins/social-pug/assets/lib.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    }
+  ]
+}

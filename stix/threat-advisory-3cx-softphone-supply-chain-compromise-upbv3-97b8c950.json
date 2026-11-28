@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--adc2a8a9-1a04-51cc-aac2-93111d07b210",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--379a6a01-2b4b-5e3d-bf05-c7f6434bed40",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "Threat Advisory: 3CX Softphone Supply Chain Compromise",
+      "published": "2023-03-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bf8f040e-3193-5e13-b34e-5e9dc24d266a",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf8f040e-3193-5e13-b34e-5e9dc24d266a",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "sbmsa.wiki",
+      "pattern": "[domain-name:value = 'sbmsa.wiki']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    }
+  ]
+}

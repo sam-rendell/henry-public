@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--ece0b57e-1512-59df-8e2a-24e61495a07f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--81b576c6-52a1-5e66-a877-22dc925bbed2",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "Squid Werewolf cyber spies masquerade as recruiters",
+      "published": "2025-03-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6c3956c4-f380-5e3e-a59c-eae0d0de927d",
+        "indicator--e44e0d00-92b9-54dd-965c-33a8474dc9c0",
+        "indicator--ba5deaba-2ffd-51d7-876a-700726901077",
+        "indicator--d394a665-5bf0-5457-bcb8-4377ab68ebb6",
+        "indicator--a43f08c5-fe4b-51ad-838d-0adb706d4db1",
+        "indicator--ef6fe82c-1e94-5d7e-a93a-3cd3c560b995",
+        "indicator--a40d4f8f-d505-5af9-92ca-5e1ee8f6cae4",
+        "indicator--f8c3a89c-3b3c-5385-a384-1df3cec7ab62",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c3956c4-f380-5e3e-a59c-eae0d0de927d",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "0601426a6da40ec9b47bab54e4ec149ba69ee58f787eea0e32d1001cab1abd04",
+      "pattern": "[file:hashes.'SHA-256' = '0601426a6da40ec9b47bab54e4ec149ba69ee58f787eea0e32d1001cab1abd04']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e44e0d00-92b9-54dd-965c-33a8474dc9c0",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "20dd93441c5e78b7adc7764c92719bed70ddb0676f707df7ea9f37d7969f4776",
+      "pattern": "[file:hashes.'SHA-256' = '20dd93441c5e78b7adc7764c92719bed70ddb0676f707df7ea9f37d7969f4776']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba5deaba-2ffd-51d7-876a-700726901077",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "49a2ed08930ed20cbf859ca2fe3113e64f7a305c7a03cbda284fcceb781d053b",
+      "pattern": "[file:hashes.'SHA-256' = '49a2ed08930ed20cbf859ca2fe3113e64f7a305c7a03cbda284fcceb781d053b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d394a665-5bf0-5457-bcb8-4377ab68ebb6",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "https://hwsrv-1253398.hostwindsdns.com/307c77ab-f41f-4dd4-a478-2a71b9625f64/c/discountcode.php",
+      "pattern": "[url:value = 'https://hwsrv-1253398.hostwindsdns.com/307c77ab-f41f-4dd4-a478-2a71b9625f64/c/discountcode.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a43f08c5-fe4b-51ad-838d-0adb706d4db1",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "https://hwsrv-1253398.hostwindsdns.com/307c77ab-f41f-4dd4-a478-2a71b9625f64/c/shoppingcart.php",
+      "pattern": "[url:value = 'https://hwsrv-1253398.hostwindsdns.com/307c77ab-f41f-4dd4-a478-2a71b9625f64/c/shoppingcart.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef6fe82c-1e94-5d7e-a93a-3cd3c560b995",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "https://www.timeapi.io/api/time/current/zone?timezone=europe%2famsterdam",
+      "pattern": "[url:value = 'https://www.timeapi.io/api/time/current/zone?timezone=europe%2famsterdam']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a40d4f8f-d505-5af9-92ca-5e1ee8f6cae4",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "https://www.timeapi.io/api/time/current/zone?timezone=europe/amsterdam",
+      "pattern": "[url:value = 'https://www.timeapi.io/api/time/current/zone?timezone=europe/amsterdam']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8c3a89c-3b3c-5385-a384-1df3cec7ab62",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "hwsrv-1253398.hostwindsdns.com",
+      "pattern": "[domain-name:value = 'hwsrv-1253398.hostwindsdns.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

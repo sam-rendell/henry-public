@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--f833c085-348a-540b-bdb5-b996e7060ecd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cbbdeed2-a4dc-5f2d-afb5-d3629354956c",
+      "created": "2019-02-12T00:00:00.000Z",
+      "modified": "2019-02-12T00:00:00.000Z",
+      "name": "Lazarus downloader brief analysis",
+      "published": "2019-02-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0ad346b1-7624-55f7-87f3-551487272f71",
+        "indicator--ea7da0b7-e71f-548d-91e2-966d371f855e",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ad346b1-7624-55f7-87f3-551487272f71",
+      "created": "2019-02-12T00:00:00.000Z",
+      "modified": "2019-02-12T00:00:00.000Z",
+      "name": "625f63364312cec78a4c91abedba868d551d79185ff73e388f561017b13347f0",
+      "pattern": "[file:hashes.'SHA-256' = '625f63364312cec78a4c91abedba868d551d79185ff73e388f561017b13347f0']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ea7da0b7-e71f-548d-91e2-966d371f855e",
+      "created": "2019-02-12T00:00:00.000Z",
+      "modified": "2019-02-12T00:00:00.000Z",
+      "name": "poem.ekosa.org",
+      "pattern": "[domain-name:value = 'poem.ekosa.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-02-12T00:00:00.000Z",
+      "modified": "2019-02-12T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2019-02-12T00:00:00.000Z",
+      "modified": "2019-02-12T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

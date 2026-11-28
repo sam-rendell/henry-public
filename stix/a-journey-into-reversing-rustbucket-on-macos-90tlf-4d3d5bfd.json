@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--74797248-6806-5b66-afd8-4ec22f0564d0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7a7512db-dfa3-5d42-9c33-8f9cc5b24d02",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "A Journey into Reversing RustBucket on macOS",
+      "published": "2023-10-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3295c0a6-3c17-5bd1-a35e-67cf80776987",
+        "indicator--9cca57f3-a390-5fe9-b31b-49858da445c2",
+        "indicator--cfe2b817-0906-5ea2-908c-a3b35c64b65f",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3295c0a6-3c17-5bd1-a35e-67cf80776987",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "97c81d2a190d1f639aa90d27db3bd6a1",
+      "pattern": "[file:hashes.MD5 = '97c81d2a190d1f639aa90d27db3bd6a1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9cca57f3-a390-5fe9-b31b-49858da445c2",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "deck.31ventures.info",
+      "pattern": "[domain-name:value = 'deck.31ventures.info']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfe2b817-0906-5ea2-908c-a3b35c64b65f",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "themittenmac.com",
+      "pattern": "[domain-name:value = 'themittenmac.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

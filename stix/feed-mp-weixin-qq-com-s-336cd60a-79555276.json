@@ -1,0 +1,207 @@
+{
+  "type": "bundle",
+  "id": "bundle--c941abc7-89ef-5991-a54d-0e07d3585735",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--17fa5dcf-1552-5b33-b769-15e3cfd613b6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "疑似Kimsuky（APT-Q-2）针对韩国企业发起攻击",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a6282222-6074-5dc9-81d4-a6e626dcde57",
+        "indicator--2a9e3974-cad2-5150-8049-49f0f078ef67",
+        "indicator--0cb25c1b-0fc8-5c1f-acd7-c8351f587843",
+        "indicator--b9e19ef8-6146-588d-b60a-238d928a974f",
+        "indicator--413cfaf0-d2d3-5d9e-8ea4-36bec84d54f2",
+        "indicator--d480c0cd-e21d-5638-9cf2-c8158965f0e2",
+        "indicator--4813e307-55d7-5bbe-bdb1-82639e5eac14",
+        "indicator--f919799b-0128-518b-80c4-4db4082a8572",
+        "indicator--519c9649-6f46-55a4-bac7-05cd6c0faa74",
+        "indicator--95512b57-5b08-5372-8272-de33487818c2",
+        "indicator--2ba166a7-8563-5859-a9ed-d4c51e20db09",
+        "indicator--54455ded-9156-5d43-bf2d-e88334569730",
+        "indicator--10cf9151-0e25-51c9-89f4-413de0925794",
+        "indicator--a6ff1b5a-d5a0-533a-90dd-a5f38e88e7da",
+        "indicator--1fac359a-7ce5-54d5-96e2-e58cd5eef61e",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6282222-6074-5dc9-81d4-a6e626dcde57",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0f06fe847a43108a211233a9c7aa9780",
+      "pattern": "[file:hashes.MD5 = '0f06fe847a43108a211233a9c7aa9780']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a9e3974-cad2-5150-8049-49f0f078ef67",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "104.37.184.39",
+      "pattern": "[ipv4-addr:value = '104.37.184.39']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0cb25c1b-0fc8-5c1f-acd7-c8351f587843",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "6efa53232350a76a52c7050b548ffe83",
+      "pattern": "[file:hashes.MD5 = '6efa53232350a76a52c7050b548ffe83']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9e19ef8-6146-588d-b60a-238d928a974f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "920f408fdc80c5697739cda9cf9a4ca7",
+      "pattern": "[file:hashes.MD5 = '920f408fdc80c5697739cda9cf9a4ca7']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--413cfaf0-d2d3-5d9e-8ea4-36bec84d54f2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "a52e10dd48d64372d94f87d8eb7ed8bf",
+      "pattern": "[file:hashes.MD5 = 'a52e10dd48d64372d94f87d8eb7ed8bf']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d480c0cd-e21d-5638-9cf2-c8158965f0e2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "auth.linkedin.r-e.kr",
+      "pattern": "[domain-name:value = 'auth.linkedin.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4813e307-55d7-5bbe-bdb1-82639e5eac14",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "auth.worksmobile.r-e.kr",
+      "pattern": "[domain-name:value = 'auth.worksmobile.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f919799b-0128-518b-80c4-4db4082a8572",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "d37569b238ec6c073a06a28bc665072c",
+      "pattern": "[file:hashes.MD5 = 'd37569b238ec6c073a06a28bc665072c']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--519c9649-6f46-55a4-bac7-05cd6c0faa74",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "e8f5d4bbf96855f7f4ad0ff4d67efe5e",
+      "pattern": "[file:hashes.MD5 = 'e8f5d4bbf96855f7f4ad0ff4d67efe5e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95512b57-5b08-5372-8272-de33487818c2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "gtfydu.surfnet.ca",
+      "pattern": "[domain-name:value = 'gtfydu.surfnet.ca']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ba166a7-8563-5859-a9ed-d4c51e20db09",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://gtfydu.surfnet.ca/index.php",
+      "pattern": "[url:value = 'http://gtfydu.surfnet.ca/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54455ded-9156-5d43-bf2d-e88334569730",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://sudifo.ftp.sh/index.php",
+      "pattern": "[url:value = 'http://sudifo.ftp.sh/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10cf9151-0e25-51c9-89f4-413de0925794",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "login.hiwork.o-r.kr",
+      "pattern": "[domain-name:value = 'login.hiwork.o-r.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6ff1b5a-d5a0-533a-90dd-a5f38e88e7da",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "secure.navdomain.n-e.kr",
+      "pattern": "[domain-name:value = 'secure.navdomain.n-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1fac359a-7ce5-54d5-96e2-e58cd5eef61e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "sudifo.ftp.sh",
+      "pattern": "[domain-name:value = 'sudifo.ftp.sh']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

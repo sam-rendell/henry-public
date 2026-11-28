@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--7045e1c9-a24b-5347-b7be-81703a39a7db",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2781dde5-77d2-51e6-9a77-f84a0d84219f",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "Malware Created by North Korean Hacking Group APT37 (Reaper) Targeting North Korean Defectors - Kim X-min Representative Fundraising Campaign.lnk (2024.10.31)",
+      "published": "2025-06-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--243de4c2-7cd0-5cb9-9e5f-5f748e9f8bcc",
+        "indicator--816f4aab-2268-5ce3-8cca-32fca3edbb87",
+        "indicator--08284ddb-62aa-5f5d-bb08-e76b8891c115",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--243de4c2-7cd0-5cb9-9e5f-5f748e9f8bcc",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "144928fc87e1d50f5ed162bb1651ab24",
+      "pattern": "[file:hashes.MD5 = '144928fc87e1d50f5ed162bb1651ab24']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--816f4aab-2268-5ce3-8cca-32fca3edbb87",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "c045b9da0456430268861da18735f7e8ebb2d1df771ca803a2535bdc8f7a6e89",
+      "pattern": "[file:hashes.'SHA-256' = 'c045b9da0456430268861da18735f7e8ebb2d1df771ca803a2535bdc8f7a6e89']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08284ddb-62aa-5f5d-bb08-e76b8891c115",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "e917166ed0096688994709acb94233ba3f3be39b",
+      "pattern": "[file:hashes.'SHA-1' = 'e917166ed0096688994709acb94233ba3f3be39b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "bundle",
+  "id": "bundle--3a360a55-041a-5a96-8994-ce8a44f65db5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--085d356a-61de-5b7c-8fb9-cc9d8b86617f",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "Maui ransomware",
+      "published": "2022-07-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [ "indicator--14661a12-a83a-52e4-8cc5-23ba27a3005d" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14661a12-a83a-52e4-8cc5-23ba27a3005d",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "5b7ecf7e9d0715f1122baf4ce745c5fcd769dee48150616753fec4d6da16e99e",
+      "pattern": "[file:hashes.'SHA-256' = '5b7ecf7e9d0715f1122baf4ce745c5fcd769dee48150616753fec4d6da16e99e']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    }
+  ]
+}

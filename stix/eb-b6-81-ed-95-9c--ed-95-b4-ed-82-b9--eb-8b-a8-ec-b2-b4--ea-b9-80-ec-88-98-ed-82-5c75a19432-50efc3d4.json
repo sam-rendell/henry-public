@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--ca1d6566-8ce1-5153-92dd-1f15e0b37e43",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b6ff9610-2dc3-5a60-a3e9-28cf7b157995",
+      "created": "2025-08-15T00:00:00.000Z",
+      "modified": "2025-08-15T00:00:00.000Z",
+      "name": "Analysis of APT Down: The North Korea Files related to hacking of South Korean government and military institutions by North Korean hacking group Kimsuky",
+      "published": "2025-08-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--03ae5e74-bc77-5e46-a222-fd1f63a5dce2",
+        "indicator--b54fa455-35d4-5e1e-9be0-23b57691b2f6",
+        "indicator--4eb85c0a-dde2-541b-a813-4b0dd3fe7652",
+        "indicator--a818988a-5aee-5ec4-8cf3-4acbd42c72e9",
+        "indicator--4a7071bd-8f2d-588d-a8c8-65c9aa02c397",
+        "indicator--77400200-6655-5257-a7ad-827baa3ad53f",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03ae5e74-bc77-5e46-a222-fd1f63a5dce2",
+      "created": "2025-08-15T00:00:00.000Z",
+      "modified": "2025-08-15T00:00:00.000Z",
+      "name": "203.234.192.200",
+      "pattern": "[ipv4-addr:value = '203.234.192.200']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b54fa455-35d4-5e1e-9be0-23b57691b2f6",
+      "created": "2025-08-15T00:00:00.000Z",
+      "modified": "2025-08-15T00:00:00.000Z",
+      "name": "2bcef4444191c7a5943126338f8ba36404214202",
+      "pattern": "[file:hashes.'SHA-1' = '2bcef4444191c7a5943126338f8ba36404214202']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4eb85c0a-dde2-541b-a813-4b0dd3fe7652",
+      "created": "2025-08-15T00:00:00.000Z",
+      "modified": "2025-08-15T00:00:00.000Z",
+      "name": "e6be345a13641b56da2a935eecfa7bdbe725b44e",
+      "pattern": "[file:hashes.'SHA-1' = 'e6be345a13641b56da2a935eecfa7bdbe725b44e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a818988a-5aee-5ec4-8cf3-4acbd42c72e9",
+      "created": "2025-08-15T00:00:00.000Z",
+      "modified": "2025-08-15T00:00:00.000Z",
+      "name": "nextforum-online.com",
+      "pattern": "[domain-name:value = 'nextforum-online.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a7071bd-8f2d-588d-a8c8-65c9aa02c397",
+      "created": "2025-08-15T00:00:00.000Z",
+      "modified": "2025-08-15T00:00:00.000Z",
+      "name": "nid.navermails.com",
+      "pattern": "[domain-name:value = 'nid.navermails.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77400200-6655-5257-a7ad-827baa3ad53f",
+      "created": "2025-08-15T00:00:00.000Z",
+      "modified": "2025-08-15T00:00:00.000Z",
+      "name": "websecuritynotices.com",
+      "pattern": "[domain-name:value = 'websecuritynotices.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-08-15T00:00:00.000Z",
+      "modified": "2025-08-15T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-08-15T00:00:00.000Z",
+      "modified": "2025-08-15T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

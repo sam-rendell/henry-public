@@ -1,0 +1,66 @@
+{
+  "type": "bundle",
+  "id": "bundle--47c22bdc-cbb3-5b15-b5b2-733e928f5967",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--94259cfd-9e7f-58ff-b164-5c241149c696",
+      "created": "2021-12-16T00:00:00.000Z",
+      "modified": "2021-12-16T00:00:00.000Z",
+      "name": "PseudoManuscrypt: a mass-scale spyware attack campaign",
+      "published": "2021-12-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2e25be59-ae2a-5194-b820-2cd82e7cf301",
+        "indicator--55d13d4a-51b4-599e-973e-fd5da6d65082",
+        "indicator--58796276-ca85-54fe-ac9e-22aefd267fca",
+        "indicator--edce46d6-ea9d-50a9-94d5-b876981f675f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e25be59-ae2a-5194-b820-2cd82e7cf301",
+      "created": "2021-12-16T00:00:00.000Z",
+      "modified": "2021-12-16T00:00:00.000Z",
+      "name": "d.diragame.com",
+      "pattern": "[domain-name:value = 'd.diragame.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55d13d4a-51b4-599e-973e-fd5da6d65082",
+      "created": "2021-12-16T00:00:00.000Z",
+      "modified": "2021-12-16T00:00:00.000Z",
+      "name": "google.diragame.com",
+      "pattern": "[domain-name:value = 'google.diragame.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58796276-ca85-54fe-ac9e-22aefd267fca",
+      "created": "2021-12-16T00:00:00.000Z",
+      "modified": "2021-12-16T00:00:00.000Z",
+      "name": "jom.diregame.live",
+      "pattern": "[domain-name:value = 'jom.diregame.live']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--edce46d6-ea9d-50a9-94d5-b876981f675f",
+      "created": "2021-12-16T00:00:00.000Z",
+      "modified": "2021-12-16T00:00:00.000Z",
+      "name": "toa.mygametoa.com",
+      "pattern": "[domain-name:value = 'toa.mygametoa.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-16T00:00:00.000Z"
+    }
+  ]
+}

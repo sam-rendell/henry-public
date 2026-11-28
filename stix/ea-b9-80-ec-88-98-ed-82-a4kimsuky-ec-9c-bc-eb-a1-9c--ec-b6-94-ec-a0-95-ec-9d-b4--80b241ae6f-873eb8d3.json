@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--fab945a3-830e-5350-af16-c8d160015a4e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0c0cf3b1-a668-5a0f-b9a0-843e3482f4be",
+      "created": "2025-06-19T00:00:00.000Z",
+      "modified": "2025-06-19T00:00:00.000Z",
+      "name": "Cyber threat report on Kimsuky, Phishing",
+      "published": "2025-06-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--28554c00-55b8-5cd5-9a98-043ecfd13367",
+        "indicator--8e35b692-606f-5f5c-88d3-10626dafe159",
+        "indicator--af45ddab-2abe-5787-8d27-4d260c5abb50",
+        "indicator--e2b284b2-f87f-5636-9657-426bd01ba718",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28554c00-55b8-5cd5-9a98-043ecfd13367",
+      "created": "2025-06-19T00:00:00.000Z",
+      "modified": "2025-06-19T00:00:00.000Z",
+      "name": "89.221.237.155",
+      "pattern": "[ipv4-addr:value = '89.221.237.155']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e35b692-606f-5f5c-88d3-10626dafe159",
+      "created": "2025-06-19T00:00:00.000Z",
+      "modified": "2025-06-19T00:00:00.000Z",
+      "name": "angelosmxtpl@list.ru",
+      "pattern": "[email-addr:value = 'angelosmxtpl@list.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af45ddab-2abe-5787-8d27-4d260c5abb50",
+      "created": "2025-06-19T00:00:00.000Z",
+      "modified": "2025-06-19T00:00:00.000Z",
+      "name": "p-doc.docpolice.p-e.kr",
+      "pattern": "[domain-name:value = 'p-doc.docpolice.p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2b284b2-f87f-5636-9657-426bd01ba718",
+      "created": "2025-06-19T00:00:00.000Z",
+      "modified": "2025-06-19T00:00:00.000Z",
+      "name": "p-e.kr",
+      "pattern": "[domain-name:value = 'p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-06-19T00:00:00.000Z",
+      "modified": "2025-06-19T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

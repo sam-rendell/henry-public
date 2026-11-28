@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--31c8a9d3-ee0b-5b1f-8dd0-4fad830cd2c0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--84bb5289-a100-5e71-a439-874c6d903cf3",
+      "created": "2025-09-19T00:00:00.000Z",
+      "modified": "2025-09-19T00:00:00.000Z",
+      "name": "<map name=\"dGp?cmJzZGg=\">",
+      "published": "2025-09-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--93750adf-55c1-5867-9839-79b9db071e16",
+        "indicator--9b7a5f08-9fa4-5ed8-b9ea-7088bb194f82",
+        "indicator--56f45f5a-d262-5cad-adb8-cd93b68eb174",
+        "indicator--49522b56-d19a-5e0b-8dc1-b7eb62f0bfe4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93750adf-55c1-5867-9839-79b9db071e16",
+      "created": "2025-09-19T00:00:00.000Z",
+      "modified": "2025-09-19T00:00:00.000Z",
+      "name": "154.90.62.226",
+      "pattern": "[ipv4-addr:value = '154.90.62.226']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b7a5f08-9fa4-5ed8-b9ea-7088bb194f82",
+      "created": "2025-09-19T00:00:00.000Z",
+      "modified": "2025-09-19T00:00:00.000Z",
+      "name": "http://www.firstlove-rose.com/bbs/zipcode/?zpoq_xjo3i2as=d???cmjzzgg=",
+      "pattern": "[url:value = 'http://www.firstlove-rose.com/bbs/zipcode/?zpoq_xjo3i2as=d???cmjzzgg=']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56f45f5a-d262-5cad-adb8-cd93b68eb174",
+      "created": "2025-09-19T00:00:00.000Z",
+      "modified": "2025-09-19T00:00:00.000Z",
+      "name": "http://www.firstlove-rose.com/bbs/zipcode/?zpoq_xjo3i2as=dg???mjz?gg=",
+      "pattern": "[url:value = 'http://www.firstlove-rose.com/bbs/zipcode/?zpoq_xjo3i2as=dg???mjz?gg=']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49522b56-d19a-5e0b-8dc1-b7eb62f0bfe4",
+      "created": "2025-09-19T00:00:00.000Z",
+      "modified": "2025-09-19T00:00:00.000Z",
+      "name": "ntsdigital.xyz",
+      "pattern": "[domain-name:value = 'ntsdigital.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-09-19T00:00:00.000Z",
+      "modified": "2025-09-19T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-09-19T00:00:00.000Z",
+      "modified": "2025-09-19T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

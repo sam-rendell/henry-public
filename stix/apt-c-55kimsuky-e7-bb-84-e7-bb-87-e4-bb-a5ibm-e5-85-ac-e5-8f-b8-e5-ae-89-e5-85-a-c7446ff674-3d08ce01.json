@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--a0611e17-c84e-596a-a9b3-3c16b666e694",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--66ac5173-8418-5f12-b4f6-da23f36690df",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "apt-c-55kimsuky-e7-bb-84-e7-bb-87-e4-bb-a5ibm-e5-85-ac-e5-8f-b8-e5-ae-89-e5-85-a-c7446ff674",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b78cd0b3-97d0-53a7-bd90-35aa4b07e05e",
+        "indicator--8b06d5a7-2d57-5e69-9991-9b324b7080a5",
+        "indicator--c620dfd3-49d8-5b4c-9067-06ec33491bc4",
+        "indicator--2fa8af03-3a67-52b8-a685-d805316e92a6",
+        "indicator--d3865e4b-3d02-5873-b9a9-7d03f85f0aa0",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b78cd0b3-97d0-53a7-bd90-35aa4b07e05e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "dusieme.com",
+      "pattern": "[domain-name:value = 'dusieme.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b06d5a7-2d57-5e69-9991-9b324b7080a5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "fa935505e2a9a7de6380ab9447d07d2c",
+      "pattern": "[file:hashes.MD5 = 'fa935505e2a9a7de6380ab9447d07d2c']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c620dfd3-49d8-5b4c-9067-06ec33491bc4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://rapportdown.lol/rapport/com/ca.php?na=reg.gif",
+      "pattern": "[url:value = 'http://rapportdown.lol/rapport/com/ca.php?na=reg.gif']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2fa8af03-3a67-52b8-a685-d805316e92a6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "nuclearpolicy101.org",
+      "pattern": "[domain-name:value = 'nuclearpolicy101.org']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3865e4b-3d02-5873-b9a9-7d03f85f0aa0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "rapportdown.lol",
+      "pattern": "[domain-name:value = 'rapportdown.lol']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

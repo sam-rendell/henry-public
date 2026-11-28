@@ -1,0 +1,81 @@
+{
+  "type": "bundle",
+  "id": "bundle--bd909b72-c115-51a3-aa55-f72eec56ab9d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--82cb17de-1e16-533e-9241-3b6a21c017fa",
+      "created": "2022-04-01T00:00:00.000Z",
+      "modified": "2022-04-01T00:00:00.000Z",
+      "name": "Abuse of Windows update service, new attack by North Korea's Lazarus group",
+      "published": "2022-04-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d83329e9-36de-53bb-9f19-ff6b2b8cb38f",
+        "indicator--3545f0ce-fea5-5cdb-8583-2c1fea248712",
+        "indicator--53f33638-0574-50b8-b635-22f6c1ef2197",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d83329e9-36de-53bb-9f19-ff6b2b8cb38f",
+      "created": "2022-04-01T00:00:00.000Z",
+      "modified": "2022-04-01T00:00:00.000Z",
+      "name": "0d01b24f7666f9bccf0f16ea97e41e0bc26f4c49cdfb7a4dabcc0a494b44ec9b",
+      "pattern": "[file:hashes.'SHA-256' = '0d01b24f7666f9bccf0f16ea97e41e0bc26f4c49cdfb7a4dabcc0a494b44ec9b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3545f0ce-fea5-5cdb-8583-2c1fea248712",
+      "created": "2022-04-01T00:00:00.000Z",
+      "modified": "2022-04-01T00:00:00.000Z",
+      "name": "829eceee720b0a3e505efbd3262c387b92abdf46183d51a50489e2b157dac3b1",
+      "pattern": "[file:hashes.'SHA-256' = '829eceee720b0a3e505efbd3262c387b92abdf46183d51a50489e2b157dac3b1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53f33638-0574-50b8-b635-22f6c1ef2197",
+      "created": "2022-04-01T00:00:00.000Z",
+      "modified": "2022-04-01T00:00:00.000Z",
+      "name": "f14b1a91ed1ecd365088ba6de5846788f86689c6c2f2182855d5e0954d62af3b",
+      "pattern": "[file:hashes.'SHA-256' = 'f14b1a91ed1ecd365088ba6de5846788f86689c6c2f2182855d5e0954d62af3b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2022-04-01T00:00:00.000Z",
+      "modified": "2022-04-01T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-04-01T00:00:00.000Z",
+      "modified": "2022-04-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-04-01T00:00:00.000Z",
+      "modified": "2022-04-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

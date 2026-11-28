@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--60ba4fa0-8cfd-5e64-a6bf-0767661aa5c5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b7a2898b-99bd-5313-b655-b49ca0f480a4",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "Analysis report on an APT-C-26 (Lazarus) campaign using fake e-commerce components",
+      "published": "2022-07-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a72d2e78-076e-5c05-844c-67494210c42b",
+        "indicator--81b09b82-b75a-5cc2-82c5-f9db9f10a69a",
+        "indicator--f17c5bd1-6b75-54fb-b235-9db77678930a",
+        "indicator--d6b1867e-1c5a-53d3-80c6-d3008fb3aec0",
+        "indicator--51d12957-22dc-5d29-9d2c-6f1babd1a94b",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a72d2e78-076e-5c05-844c-67494210c42b",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "31.11.32.79",
+      "pattern": "[ipv4-addr:value = '31.11.32.79']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81b09b82-b75a-5cc2-82c5-f9db9f10a69a",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "b25f1917d45fd0db2c82feb239b9e69e",
+      "pattern": "[file:hashes.MD5 = 'b25f1917d45fd0db2c82feb239b9e69e']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f17c5bd1-6b75-54fb-b235-9db77678930a",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "http://www.stracarrara.org/public/photos/image/image.asp",
+      "pattern": "[url:value = 'http://www.stracarrara.org/public/photos/image/image.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6b1867e-1c5a-53d3-80c6-d3008fb3aec0",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "http://www.stracarrara.org/public/photos/image/image.asphttps://www.namchuncheon.co.kr/html/notice/list.asp",
+      "pattern": "[url:value = 'http://www.stracarrara.org/public/photos/image/image.asphttps://www.namchuncheon.co.kr/html/notice/list.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--51d12957-22dc-5d29-9d2c-6f1babd1a94b",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "www.namchuncheon.co.kr",
+      "pattern": "[domain-name:value = 'www.namchuncheon.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

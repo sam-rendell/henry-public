@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--44d6e4b7-300b-5cb6-9d3a-14d7a860e7ff",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2321b8f2-6a43-5ae1-aa31-f9700dce7ef0",
+      "created": "2025-12-16T00:00:00.000Z",
+      "modified": "2025-12-16T00:00:00.000Z",
+      "name": "EtherRAT dissected: How a React2Shell implant delivers 5 payloads through blockchain C2",
+      "published": "2025-12-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1615fbf1-54ac-5b5e-851e-2b05582a2bd2",
+        "indicator--731fbbec-44fb-5cf3-be0f-9ebfe3377417",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1615fbf1-54ac-5b5e-851e-2b05582a2bd2",
+      "created": "2025-12-16T00:00:00.000Z",
+      "modified": "2025-12-16T00:00:00.000Z",
+      "name": "193.24.123.68",
+      "pattern": "[ipv4-addr:value = '193.24.123.68']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--731fbbec-44fb-5cf3-be0f-9ebfe3377417",
+      "created": "2025-12-16T00:00:00.000Z",
+      "modified": "2025-12-16T00:00:00.000Z",
+      "name": "http://193.24.123.68:3001/gfdsgsdfhfsd_ghsfdgsfdgsdfg.sh",
+      "pattern": "[url:value = 'http://193.24.123.68:3001/gfdsgsdfhfsd_ghsfdgsfdgsdfg.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-12-16T00:00:00.000Z",
+      "modified": "2025-12-16T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

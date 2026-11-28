@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--d3c310ee-c995-51a8-917a-2f90e0885f7c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--52e619cb-c6ae-5733-a703-fe0591764951",
+      "created": "2021-06-25T00:00:00.000Z",
+      "modified": "2021-06-25T00:00:00.000Z",
+      "name": "Ministry of Unification disguises itself as the official email address of the Korea Institute for National Unification... North Korea-linked thallium hacking attack warning",
+      "published": "2021-06-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d68b7e64-bfa2-519d-893d-3d9b85698df6",
+        "indicator--62eb5259-4a9a-55ba-bc5b-82453c7a71b2",
+        "indicator--ca434024-de5c-5ff2-9abd-4d900562f80c",
+        "indicator--ffc35d66-d43a-54b9-9982-ba32a8b5bac9",
+        "indicator--785a7294-1622-5d30-af1e-d8a59ac09038",
+        "indicator--74c41d8a-9804-541c-b87e-cd4b78fba2e6",
+        "indicator--1257fba6-f494-5923-9866-b48317a29f08",
+        "indicator--5d9ff026-b471-5dba-b155-11d67542eaaa",
+        "indicator--7f539c89-3c28-5917-98e7-5041536d0ee2",
+        "indicator--a115e6b5-4f3a-5051-9e00-da5d89041510",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d68b7e64-bfa2-519d-893d-3d9b85698df6",
+      "created": "2021-06-25T00:00:00.000Z",
+      "modified": "2021-06-25T00:00:00.000Z",
+      "name": "121.78.88.94",
+      "pattern": "[ipv4-addr:value = '121.78.88.94']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--62eb5259-4a9a-55ba-bc5b-82453c7a71b2",
+      "created": "2021-06-25T00:00:00.000Z",
+      "modified": "2021-06-25T00:00:00.000Z",
+      "name": "analysis@unikorea.go.kr",
+      "pattern": "[email-addr:value = 'analysis@unikorea.go.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca434024-de5c-5ff2-9abd-4d900562f80c",
+      "created": "2021-06-25T00:00:00.000Z",
+      "modified": "2021-06-25T00:00:00.000Z",
+      "name": "http://jyle.co.kr/member/data/download/1.pdf",
+      "pattern": "[url:value = 'http://jyle.co.kr/member/data/download/1.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ffc35d66-d43a-54b9-9982-ba32a8b5bac9",
+      "created": "2021-06-25T00:00:00.000Z",
+      "modified": "2021-06-25T00:00:00.000Z",
+      "name": "http://uandp.co.kr/online/data/download/1.hwp",
+      "pattern": "[url:value = 'http://uandp.co.kr/online/data/download/1.hwp']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--785a7294-1622-5d30-af1e-d8a59ac09038",
+      "created": "2021-06-25T00:00:00.000Z",
+      "modified": "2021-06-25T00:00:00.000Z",
+      "name": "http://uti.co.kr/member/data/download/1.pdf",
+      "pattern": "[url:value = 'http://uti.co.kr/member/data/download/1.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74c41d8a-9804-541c-b87e-cd4b78fba2e6",
+      "created": "2021-06-25T00:00:00.000Z",
+      "modified": "2021-06-25T00:00:00.000Z",
+      "name": "jyle.co.kr",
+      "pattern": "[domain-name:value = 'jyle.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1257fba6-f494-5923-9866-b48317a29f08",
+      "created": "2021-06-25T00:00:00.000Z",
+      "modified": "2021-06-25T00:00:00.000Z",
+      "name": "mail@kinu.or.kr",
+      "pattern": "[email-addr:value = 'mail@kinu.or.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d9ff026-b471-5dba-b155-11d67542eaaa",
+      "created": "2021-06-25T00:00:00.000Z",
+      "modified": "2021-06-25T00:00:00.000Z",
+      "name": "servera94.opencom.com",
+      "pattern": "[domain-name:value = 'servera94.opencom.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f539c89-3c28-5917-98e7-5041536d0ee2",
+      "created": "2021-06-25T00:00:00.000Z",
+      "modified": "2021-06-25T00:00:00.000Z",
+      "name": "uandp.co.kr",
+      "pattern": "[domain-name:value = 'uandp.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a115e6b5-4f3a-5051-9e00-da5d89041510",
+      "created": "2021-06-25T00:00:00.000Z",
+      "modified": "2021-06-25T00:00:00.000Z",
+      "name": "uti.co.kr",
+      "pattern": "[domain-name:value = 'uti.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-06-25T00:00:00.000Z",
+      "modified": "2021-06-25T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

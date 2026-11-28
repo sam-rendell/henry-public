@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--f7913ee2-e6d2-5a1c-b8c5-6a2f0ca37ce1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--44e6b6eb-1bb8-5a73-8a00-a92e2053c040",
+      "created": "2019-03-07T00:00:00.000Z",
+      "modified": "2019-03-07T00:00:00.000Z",
+      "name": "APT attack ‘Operation Blackhat Voice' that plays voice files",
+      "published": "2019-03-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6fe0a789-92d9-50fe-bf1e-8a0c43162f32",
+        "indicator--0a83ea93-e64d-527d-b614-1014c1325c86",
+        "indicator--23a8120e-44e3-5242-8540-f28f89fe45ec",
+        "indicator--79d3e85e-9609-5825-91ef-054572a9f40c",
+        "indicator--efef4a37-fcb3-5595-a702-cc6e7e72536b",
+        "indicator--e3c3c00c-2be6-5c98-872e-2d892d50b0c9",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fe0a789-92d9-50fe-bf1e-8a0c43162f32",
+      "created": "2019-03-07T00:00:00.000Z",
+      "modified": "2019-03-07T00:00:00.000Z",
+      "name": "195.22.237.54",
+      "pattern": "[ipv4-addr:value = '195.22.237.54']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a83ea93-e64d-527d-b614-1014c1325c86",
+      "created": "2019-03-07T00:00:00.000Z",
+      "modified": "2019-03-07T00:00:00.000Z",
+      "name": "201.236.103.27",
+      "pattern": "[ipv4-addr:value = '201.236.103.27']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23a8120e-44e3-5242-8540-f28f89fe45ec",
+      "created": "2019-03-07T00:00:00.000Z",
+      "modified": "2019-03-07T00:00:00.000Z",
+      "name": "45.76.99.56",
+      "pattern": "[ipv4-addr:value = '45.76.99.56']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79d3e85e-9609-5825-91ef-054572a9f40c",
+      "created": "2019-03-07T00:00:00.000Z",
+      "modified": "2019-03-07T00:00:00.000Z",
+      "name": "72.68.158.37",
+      "pattern": "[ipv4-addr:value = '72.68.158.37']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--efef4a37-fcb3-5595-a702-cc6e7e72536b",
+      "created": "2019-03-07T00:00:00.000Z",
+      "modified": "2019-03-07T00:00:00.000Z",
+      "name": "blackhat.1apps.com",
+      "pattern": "[domain-name:value = 'blackhat.1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3c3c00c-2be6-5c98-872e-2d892d50b0c9",
+      "created": "2019-03-07T00:00:00.000Z",
+      "modified": "2019-03-07T00:00:00.000Z",
+      "name": "ftp.drivehq.com",
+      "pattern": "[domain-name:value = 'ftp.drivehq.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-03-07T00:00:00.000Z",
+      "modified": "2019-03-07T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

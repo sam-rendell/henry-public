@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--3acb3e7f-5bfe-51d2-93cd-55ffe560d080",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8323ef98-e7bb-58b1-8f6a-8338729f13fd",
+      "created": "2020-09-18T00:00:00.000Z",
+      "modified": "2020-09-18T00:00:00.000Z",
+      "name": "APT Group Targeting Cryptocurrency Industries — Debunked",
+      "published": "2020-09-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--484b5f4e-6643-5001-b25d-47fdcbcb546b",
+        "indicator--09198412-9d6f-5c34-97aa-3596fd87c53a",
+        "indicator--ec8a65f6-5685-579e-8c33-1e0fc3df3423",
+        "indicator--2c0c7aef-7641-561b-8022-82aab571d301",
+        "indicator--8b372768-9f50-5c28-b7f2-8d614d852c50",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--484b5f4e-6643-5001-b25d-47fdcbcb546b",
+      "created": "2020-09-18T00:00:00.000Z",
+      "modified": "2020-09-18T00:00:00.000Z",
+      "name": "140.117.91.22",
+      "pattern": "[ipv4-addr:value = '140.117.91.22']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09198412-9d6f-5c34-97aa-3596fd87c53a",
+      "created": "2020-09-18T00:00:00.000Z",
+      "modified": "2020-09-18T00:00:00.000Z",
+      "name": "66.181.166.15",
+      "pattern": "[ipv4-addr:value = '66.181.166.15']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec8a65f6-5685-579e-8c33-1e0fc3df3423",
+      "created": "2020-09-18T00:00:00.000Z",
+      "modified": "2020-09-18T00:00:00.000Z",
+      "name": "blockchaintransparency.institute",
+      "pattern": "[domain-name:value = 'blockchaintransparency.institute']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c0c7aef-7641-561b-8022-82aab571d301",
+      "created": "2020-09-18T00:00:00.000Z",
+      "modified": "2020-09-18T00:00:00.000Z",
+      "name": "digifincx.com",
+      "pattern": "[domain-name:value = 'digifincx.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b372768-9f50-5c28-b7f2-8d614d852c50",
+      "created": "2020-09-18T00:00:00.000Z",
+      "modified": "2020-09-18T00:00:00.000Z",
+      "name": "privacyshield.services",
+      "pattern": "[domain-name:value = 'privacyshield.services']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2020-09-18T00:00:00.000Z",
+      "modified": "2020-09-18T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

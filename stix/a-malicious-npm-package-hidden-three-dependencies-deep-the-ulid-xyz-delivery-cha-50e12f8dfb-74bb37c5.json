@@ -1,0 +1,159 @@
+{
+  "type": "bundle",
+  "id": "bundle--d7776053-1ad2-5298-b3a5-0ce98bd06c55",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--76717595-a052-548c-af7b-d07e4038d320",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "A malicious npm package hidden three dependencies deep: the ulid-xyz delivery chain",
+      "published": "2026-09-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--17e75522-2bb3-56cb-a5aa-f01027f80b8e",
+        "indicator--ef9a8158-a6ef-5a5e-96ee-77bf266daa34",
+        "indicator--5fa2ba45-d213-5784-b107-661698fec1f7",
+        "indicator--1ee6e5fe-b646-53bd-b3c6-2396adfe75ea",
+        "indicator--ab8b43af-9887-53bc-a072-163f7370b9a9",
+        "indicator--6030d6ff-0ece-5f40-a0d7-7be5bd520313",
+        "indicator--9308ac89-f819-5bcd-8ec3-1273ddec54e2",
+        "indicator--e3d3c1eb-d2a1-54b9-b889-43d817923bf1",
+        "indicator--d5aa7739-c616-51bf-8b6a-72cb03ebad3e",
+        "indicator--66152f37-a376-5cd6-ba1d-93e329637562",
+        "indicator--7d2f8cc6-9ad0-537e-b196-18c07fc54a59",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17e75522-2bb3-56cb-a5aa-f01027f80b8e",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "195.201.194.107",
+      "pattern": "[ipv4-addr:value = '195.201.194.107']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef9a8158-a6ef-5a5e-96ee-77bf266daa34",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "3a9089e9db3650dd6d1584fae709022002dc34854b961abfb014a90f0a7c6a50",
+      "pattern": "[file:hashes.'SHA-256' = '3a9089e9db3650dd6d1584fae709022002dc34854b961abfb014a90f0a7c6a50']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5fa2ba45-d213-5784-b107-661698fec1f7",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "65.21.30.171",
+      "pattern": "[ipv4-addr:value = '65.21.30.171']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ee6e5fe-b646-53bd-b3c6-2396adfe75ea",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "95.216.232.162",
+      "pattern": "[ipv4-addr:value = '95.216.232.162']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab8b43af-9887-53bc-a072-163f7370b9a9",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "a3c28435295fed4babdeefedcefdd0ed037ff24ed3ff363a49d080c2768d07f2",
+      "pattern": "[file:hashes.'SHA-256' = 'a3c28435295fed4babdeefedcefdd0ed037ff24ed3ff363a49d080c2768d07f2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6030d6ff-0ece-5f40-a0d7-7be5bd520313",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "aa01a83c7a420c22a719b02ec327451ddd751ab5b189fd0127824ea43533b96a",
+      "pattern": "[file:hashes.'SHA-256' = 'aa01a83c7a420c22a719b02ec327451ddd751ab5b189fd0127824ea43533b96a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9308ac89-f819-5bcd-8ec3-1273ddec54e2",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "copilot-ai.whisdev.org",
+      "pattern": "[domain-name:value = 'copilot-ai.whisdev.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3d3c1eb-d2a1-54b9-b889-43d817923bf1",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "http://65.21.30.171:8010",
+      "pattern": "[url:value = 'http://65.21.30.171:8010']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5aa7739-c616-51bf-8b6a-72cb03ebad3e",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "http://95.216.232.162:8010",
+      "pattern": "[url:value = 'http://95.216.232.162:8010']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66152f37-a376-5cd6-ba1d-93e329637562",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "iloiyxo643@ufiwi.space",
+      "pattern": "[email-addr:value = 'iloiyxo643@ufiwi.space']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d2f8cc6-9ad0-537e-b196-18c07fc54a59",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "qmtijao982@ufiwi.site",
+      "pattern": "[email-addr:value = 'qmtijao982@ufiwi.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

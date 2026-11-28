@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--ffed7108-9fa2-503d-836a-3585d20b1383",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4915cedb-d5bf-55cd-9267-23d4e651c7ce",
+      "created": "2019-04-22T00:00:00.000Z",
+      "modified": "2019-04-22T00:00:00.000Z",
+      "name": "‘Geumseong 121 Organization', APT attack impersonating the Ministry of Unification, spreading malware through Google Drive",
+      "published": "2019-04-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--11061cd1-bec5-5f59-8b18-812d16ffed76",
+        "indicator--bcf098f5-d515-59ca-9613-732291e81307",
+        "indicator--303449e3-d7aa-512e-a6ac-b4dfb7de2a43",
+        "indicator--69a7d4a1-b135-5c11-ba8b-7ae7feef4bd3",
+        "indicator--00a342a0-56a7-53cb-be5f-00a70ddbdbb4",
+        "indicator--0a1eadb2-54c6-5660-a07c-2707ce9ca7d7",
+        "indicator--279205a2-93f7-5d65-88b1-4231aa5a3533",
+        "indicator--88d4a714-c782-5235-9b5a-a84c390b3f25",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11061cd1-bec5-5f59-8b18-812d16ffed76",
+      "created": "2019-04-22T00:00:00.000Z",
+      "modified": "2019-04-22T00:00:00.000Z",
+      "name": "155.138.236.240",
+      "pattern": "[ipv4-addr:value = '155.138.236.240']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bcf098f5-d515-59ca-9613-732291e81307",
+      "created": "2019-04-22T00:00:00.000Z",
+      "modified": "2019-04-22T00:00:00.000Z",
+      "name": "211.197.11.18",
+      "pattern": "[ipv4-addr:value = '211.197.11.18']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--303449e3-d7aa-512e-a6ac-b4dfb7de2a43",
+      "created": "2019-04-22T00:00:00.000Z",
+      "modified": "2019-04-22T00:00:00.000Z",
+      "name": "86f83586c96943ce96309e3017a3500c",
+      "pattern": "[file:hashes.MD5 = '86f83586c96943ce96309e3017a3500c']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69a7d4a1-b135-5c11-ba8b-7ae7feef4bd3",
+      "created": "2019-04-22T00:00:00.000Z",
+      "modified": "2019-04-22T00:00:00.000Z",
+      "name": "88107e3c785d3d30e5f6fc191622a157",
+      "pattern": "[file:hashes.MD5 = '88107e3c785d3d30e5f6fc191622a157']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00a342a0-56a7-53cb-be5f-00a70ddbdbb4",
+      "created": "2019-04-22T00:00:00.000Z",
+      "modified": "2019-04-22T00:00:00.000Z",
+      "name": "kcrc1214@hanmail.net",
+      "pattern": "[email-addr:value = 'kcrc1214@hanmail.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a1eadb2-54c6-5660-a07c-2707ce9ca7d7",
+      "created": "2019-04-22T00:00:00.000Z",
+      "modified": "2019-04-22T00:00:00.000Z",
+      "name": "kpsapress@gmail.com",
+      "pattern": "[email-addr:value = 'kpsapress@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--279205a2-93f7-5d65-88b1-4231aa5a3533",
+      "created": "2019-04-22T00:00:00.000Z",
+      "modified": "2019-04-22T00:00:00.000Z",
+      "name": "smellisgood.top",
+      "pattern": "[domain-name:value = 'smellisgood.top']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88d4a714-c782-5235-9b5a-a84c390b3f25",
+      "created": "2019-04-22T00:00:00.000Z",
+      "modified": "2019-04-22T00:00:00.000Z",
+      "name": "webadmin@smellisgood.top",
+      "pattern": "[email-addr:value = 'webadmin@smellisgood.top']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-04-22T00:00:00.000Z",
+      "modified": "2019-04-22T00:00:00.000Z",
+      "name": "Kimsuky"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2019-04-22T00:00:00.000Z",
+      "modified": "2019-04-22T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--0c8e7e60-e4dc-5ed8-9501-ffbb4daa65a1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d0176b01-f5dd-5235-9890-356dbae07f4b",
+      "created": "2024-03-02T00:00:00.000Z",
+      "modified": "2024-03-02T00:00:00.000Z",
+      "name": "Kimsucky Apt Analysis",
+      "published": "2024-03-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d21312bc-8bb8-5a3c-92d4-1dac49793196",
+        "indicator--b450674d-45ea-5f55-89c3-eee74efb7480",
+        "indicator--dbafe83c-a561-59ab-81ca-3b433865a650",
+        "indicator--45846314-89a2-55e7-8131-5c01fbef0e65",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d21312bc-8bb8-5a3c-92d4-1dac49793196",
+      "created": "2024-03-02T00:00:00.000Z",
+      "modified": "2024-03-02T00:00:00.000Z",
+      "name": "185.176.43.82",
+      "pattern": "[ipv4-addr:value = '185.176.43.82']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b450674d-45ea-5f55-89c3-eee74efb7480",
+      "created": "2024-03-02T00:00:00.000Z",
+      "modified": "2024-03-02T00:00:00.000Z",
+      "name": "1fcd9892532813a27537f4e1a1c21ec0c110d6b3929602750ed77bbba7caa426",
+      "pattern": "[file:hashes.'SHA-256' = '1fcd9892532813a27537f4e1a1c21ec0c110d6b3929602750ed77bbba7caa426']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbafe83c-a561-59ab-81ca-3b433865a650",
+      "created": "2024-03-02T00:00:00.000Z",
+      "modified": "2024-03-02T00:00:00.000Z",
+      "name": "http://mybobo.mygamesonline.org/flower01/flower01.ps1",
+      "pattern": "[url:value = 'http://mybobo.mygamesonline.org/flower01/flower01.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45846314-89a2-55e7-8131-5c01fbef0e65",
+      "created": "2024-03-02T00:00:00.000Z",
+      "modified": "2024-03-02T00:00:00.000Z",
+      "name": "mybobo.mygamesonline.org",
+      "pattern": "[domain-name:value = 'mybobo.mygamesonline.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-03-02T00:00:00.000Z",
+      "modified": "2024-03-02T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-03-02T00:00:00.000Z",
+      "modified": "2024-03-02T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

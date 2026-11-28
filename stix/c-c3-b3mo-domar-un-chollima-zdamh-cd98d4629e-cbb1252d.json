@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--63becd2c-8815-50a1-adbe-bebeb3a08dea",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7ada87ae-6bf1-591a-bd27-883ad286e580",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "Cómo domar un Chollima",
+      "published": "2025-03-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--13b3be92-5173-5d2c-b55e-51c8c9e004d1",
+        "indicator--359e2e1d-f48b-5f0f-afc5-f315b7c00c2d",
+        "indicator--4f882d89-438a-57e6-9a2a-629a4f47006f",
+        "indicator--ae17e571-dfb9-5bda-8d0f-0a00af5f86f6",
+        "indicator--57aa05e0-184b-5bbb-9b17-d14a3e6dac62",
+        "indicator--761b761e-e0ba-54a1-8e3e-0521f36abeb9",
+        "indicator--2aa1d7bf-e410-543f-8d74-155474915fc4",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13b3be92-5173-5d2c-b55e-51c8c9e004d1",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "021efdb311c9ce6101d7f389c08b511e5f9b0ec3dab499b6f135fae9770ef047",
+      "pattern": "[file:hashes.'SHA-256' = '021efdb311c9ce6101d7f389c08b511e5f9b0ec3dab499b6f135fae9770ef047']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--359e2e1d-f48b-5f0f-afc5-f315b7c00c2d",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "09f7acb4dc385a965c7a70ca64faf005f246555a724a9c3d3029288ef085ba6e",
+      "pattern": "[file:hashes.'SHA-256' = '09f7acb4dc385a965c7a70ca64faf005f246555a724a9c3d3029288ef085ba6e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f882d89-438a-57e6-9a2a-629a4f47006f",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "2607:5500:3000:aa0::2",
+      "pattern": "[ipv6-addr:value = '2607:5500:3000:aa0::2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae17e571-dfb9-5bda-8d0f-0a00af5f86f6",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "38.110.228.112",
+      "pattern": "[ipv4-addr:value = '38.110.228.112']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57aa05e0-184b-5bbb-9b17-d14a3e6dac62",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "5.230.252.157",
+      "pattern": "[ipv4-addr:value = '5.230.252.157']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--761b761e-e0ba-54a1-8e3e-0521f36abeb9",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "5.230.44.79",
+      "pattern": "[ipv4-addr:value = '5.230.44.79']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2aa1d7bf-e410-543f-8d74-155474915fc4",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "hostwindsdns.com",
+      "pattern": "[domain-name:value = 'hostwindsdns.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "Golden Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "type": "bundle",
+  "id": "bundle--211696ef-ebf8-585a-baa2-19a2dfd76c10",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e56971a8-6e94-580e-ba75-1f0edcfcb132",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "Lazarus Group (APT38) Explained: Timeline, TTPs, and Major Attacks",
+      "published": "2025-10-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e3f25ac3-7bde-55bd-95ed-350be5fac781",
+        "indicator--0ab681ff-0120-5454-bcef-147606a0aef8",
+        "indicator--12124b96-2a17-54c1-841e-cf6160f64045",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3f25ac3-7bde-55bd-95ed-350be5fac781",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "http://www.celasllc.com/checkupdate.php",
+      "pattern": "[url:value = 'http://www.celasllc.com/checkupdate.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ab681ff-0120-5454-bcef-147606a0aef8",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "palgong-cc.co.kr",
+      "pattern": "[domain-name:value = 'palgong-cc.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12124b96-2a17-54c1-841e-cf6160f64045",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "worker.co.kr",
+      "pattern": "[domain-name:value = 'worker.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--36566098-f2db-5c66-a570-7219c311e19c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2190c158-9b57-580d-83e7-6e09041318c0",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "Phishing Email Created by Kimsuky: [National Tax Service] September Filing and Payment Deadline Notice (2025.8.25)",
+      "published": "2025-09-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f4e9bbb4-b933-5359-ae45-04b838a8374e",
+        "indicator--85406ef3-f328-50fe-8d31-4f9da5a6e423",
+        "indicator--dc1e1bfb-4d2d-5728-9bda-e87685285b1c",
+        "indicator--75828001-268f-5201-ae8a-af889a503be8",
+        "indicator--73718c75-e852-5654-a851-ee1d5466f154",
+        "indicator--22ced0ae-ee3c-5e0d-9b4c-d1fd584ff96d",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4e9bbb4-b933-5359-ae45-04b838a8374e",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "45.32.133.19",
+      "pattern": "[ipv4-addr:value = '45.32.133.19']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85406ef3-f328-50fe-8d31-4f9da5a6e423",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "95.163.59.13",
+      "pattern": "[ipv4-addr:value = '95.163.59.13']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc1e1bfb-4d2d-5728-9bda-e87685285b1c",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "http://n-info.bill-nts.server-on.net/users2/?m=3duggcf%3n(\u0002s%2savq.a=",
+      "pattern": "[url:value = 'http://n-info.bill-nts.server-on.net/users2/?m=3duggcf%3n(\u0002s%2savq.a=']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--75828001-268f-5201-ae8a-af889a503be8",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "list.ru",
+      "pattern": "[domain-name:value = 'list.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73718c75-e852-5654-a851-ee1d5466f154",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "n-info.bill-nts.server-on.net",
+      "pattern": "[domain-name:value = 'n-info.bill-nts.server-on.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22ced0ae-ee3c-5e0d-9b4c-d1fd584ff96d",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "schimmel2025@list.ru",
+      "pattern": "[email-addr:value = 'schimmel2025@list.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--c405a898-b1df-57fb-b3f3-a796f155aded",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5b7e61a9-ff34-5b2b-a8b3-e7369a53d74c",
+      "created": "2023-02-09T00:00:00.000Z",
+      "modified": "2023-02-09T00:00:00.000Z",
+      "name": "Ruleset Update Summary - 2023/02/09 - v10240",
+      "published": "2023-02-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--45c897b9-c562-5bd9-b793-5e4d0678ade3",
+        "indicator--49db1200-573f-559e-b58c-36b558850d76",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45c897b9-c562-5bd9-b793-5e4d0678ade3",
+      "created": "2023-02-09T00:00:00.000Z",
+      "modified": "2023-02-09T00:00:00.000Z",
+      "name": "autoprotect.com.se",
+      "pattern": "[domain-name:value = 'autoprotect.com.se']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49db1200-573f-559e-b58c-36b558850d76",
+      "created": "2023-02-09T00:00:00.000Z",
+      "modified": "2023-02-09T00:00:00.000Z",
+      "name": "safe.doc-share.cloud",
+      "pattern": "[domain-name:value = 'safe.doc-share.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2023-02-09T00:00:00.000Z",
+      "modified": "2023-02-09T00:00:00.000Z",
+      "name": "Bluenoroff"
+    }
+  ]
+}

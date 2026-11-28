@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--1af7f7af-5b2a-5cae-8834-c88f6e49c502",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a1fc3f36-ea37-581b-8cc4-eb4551d1c5fa",
+      "created": "2021-01-06T00:00:00.000Z",
+      "modified": "2021-01-06T00:00:00.000Z",
+      "name": "Retrohunting APT37: North Korean APT used VBA self decode technique to inject RokRat",
+      "published": "2021-01-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c135c0d7-5cd4-5b5b-b5ad-432f1c7b67b1",
+        "indicator--3976b5fc-a3ec-58bd-b3df-31289fb805d4",
+        "indicator--cc8fb630-967a-5858-8433-c6e2ce0297d1",
+        "indicator--1f1ab642-aa76-5f31-8436-7e06af6c46fe",
+        "indicator--8240f3f7-4398-5ff3-a5ae-27ae1ca91583",
+        "indicator--fa2ef557-7414-5d83-b831-25fe70ccd07a",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c135c0d7-5cd4-5b5b-b5ad-432f1c7b67b1",
+      "created": "2021-01-06T00:00:00.000Z",
+      "modified": "2021-01-06T00:00:00.000Z",
+      "name": "2a253c2aa1db3f809c86f410e4bd21f680b7235d951567f24d614d8e4d041576",
+      "pattern": "[file:hashes.'SHA-256' = '2a253c2aa1db3f809c86f410e4bd21f680b7235d951567f24d614d8e4d041576']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3976b5fc-a3ec-58bd-b3df-31289fb805d4",
+      "created": "2021-01-06T00:00:00.000Z",
+      "modified": "2021-01-06T00:00:00.000Z",
+      "name": "3c59ad7c4426e8396369f084c35a2bd3f0caa3ba1d1a91794153507210a77c90",
+      "pattern": "[file:hashes.'SHA-256' = '3c59ad7c4426e8396369f084c35a2bd3f0caa3ba1d1a91794153507210a77c90']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc8fb630-967a-5858-8433-c6e2ce0297d1",
+      "created": "2021-01-06T00:00:00.000Z",
+      "modified": "2021-01-06T00:00:00.000Z",
+      "name": "676ae680967410e0f245df0b6163005d8799c84e2f8f87bad6b5e30295554e08",
+      "pattern": "[file:hashes.'SHA-256' = '676ae680967410e0f245df0b6163005d8799c84e2f8f87bad6b5e30295554e08']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f1ab642-aa76-5f31-8436-7e06af6c46fe",
+      "created": "2021-01-06T00:00:00.000Z",
+      "modified": "2021-01-06T00:00:00.000Z",
+      "name": "a42844fc9cb7f80ca49726b3589700fa47bdacf787202d0461c753e7c73cfd2a",
+      "pattern": "[file:hashes.'SHA-256' = 'a42844fc9cb7f80ca49726b3589700fa47bdacf787202d0461c753e7c73cfd2a']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8240f3f7-4398-5ff3-a5ae-27ae1ca91583",
+      "created": "2021-01-06T00:00:00.000Z",
+      "modified": "2021-01-06T00:00:00.000Z",
+      "name": "c7ccd2aee0bddaf0e6c8f68edba14064e4a9948981231491a87a277e0047c0cb",
+      "pattern": "[file:hashes.'SHA-256' = 'c7ccd2aee0bddaf0e6c8f68edba14064e4a9948981231491a87a277e0047c0cb']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa2ef557-7414-5d83-b831-25fe70ccd07a",
+      "created": "2021-01-06T00:00:00.000Z",
+      "modified": "2021-01-06T00:00:00.000Z",
+      "name": "http://bit.ly/2np1enh",
+      "pattern": "[url:value = 'http://bit.ly/2np1enh']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2021-01-06T00:00:00.000Z",
+      "modified": "2021-01-06T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

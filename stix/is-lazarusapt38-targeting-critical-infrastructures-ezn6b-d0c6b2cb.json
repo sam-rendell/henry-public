@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--fc748831-0c93-53af-87e6-3ef02537d45c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--797eb743-4cbc-5e1a-8336-837242e645c4",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": "Is Lazarus/APT38 Targeting Critical Infrastructures ?",
+      "published": "2019-11-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3a6575ac-5208-52fc-81ce-86842dfd6d21",
+        "indicator--5123063e-e46f-530f-886e-f70899706672",
+        "indicator--1c96fdec-b8ad-5c3f-b212-40670d4250d9",
+        "indicator--8919b96c-66a5-5195-b0bc-a69d60186ebd",
+        "indicator--991853d4-2714-5e96-acdc-799db5685fc4",
+        "indicator--272f82ea-9126-577e-b7ed-26048e00f4b0",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a6575ac-5208-52fc-81ce-86842dfd6d21",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": "3cc9d9a12f3b884582e5c4daf7d83c4a510172a836de90b87439388e3cde3682",
+      "pattern": "[file:hashes.'SHA-256' = '3cc9d9a12f3b884582e5c4daf7d83c4a510172a836de90b87439388e3cde3682']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5123063e-e46f-530f-886e-f70899706672",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": "75171549224b4292974d6ee3cf397db8",
+      "pattern": "[file:hashes.MD5 = '75171549224b4292974d6ee3cf397db8']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c96fdec-b8ad-5c3f-b212-40670d4250d9",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": "93a01fbbdd63943c151679d037d32b1d82a55d66c6cb93c40ff63f2b770e5ca9",
+      "pattern": "[file:hashes.'SHA-256' = '93a01fbbdd63943c151679d037d32b1d82a55d66c6cb93c40ff63f2b770e5ca9']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8919b96c-66a5-5195-b0bc-a69d60186ebd",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": "a0664ac662802905329ec6ab3b3ae843f191e6555b707f305f8f5a0599ca3f68",
+      "pattern": "[file:hashes.'SHA-256' = 'a0664ac662802905329ec6ab3b3ae843f191e6555b707f305f8f5a0599ca3f68']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--991853d4-2714-5e96-acdc-799db5685fc4",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": "bfb39f486372a509f307cde3361795a2f9f759cbeb4cac07562dcbaebc070364",
+      "pattern": "[file:hashes.'SHA-256' = 'bfb39f486372a509f307cde3361795a2f9f759cbeb4cac07562dcbaebc070364']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--272f82ea-9126-577e-b7ed-26048e00f4b0",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": "c5c1ca4382f397481174914b1931e851a9c61f029e6b3eb8a65c9e92ddf7aa4c",
+      "pattern": "[file:hashes.'SHA-256' = 'c5c1ca4382f397481174914b1931e851a9c61f029e6b3eb8a65c9e92ddf7aa4c']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": "Bluenoroff"
+    }
+  ]
+}

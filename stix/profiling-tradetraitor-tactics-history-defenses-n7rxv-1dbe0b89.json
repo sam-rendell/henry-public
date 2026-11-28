@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--63411482-e0db-5ca6-b620-0a8a05ea0e7e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--24456447-36eb-52c8-bf0f-36ff85fbb696",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "Profiling TradeTraitor: Tactics, History & Defenses",
+      "published": "2025-06-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--363b998e-20e4-5292-b3ac-af25f0a4ffb0",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--363b998e-20e4-5292-b3ac-af25f0a4ffb0",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "getstockprice.com",
+      "pattern": "[domain-name:value = 'getstockprice.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

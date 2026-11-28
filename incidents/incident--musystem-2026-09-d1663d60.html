@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MUSystem exploited for $36.9K via deposit function flaw &middot; Henry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../henry.css">
+<link rel="alternate" type="application/rss+xml" title="Reports" href="../reports.xml">
+<link rel="alternate" type="application/rss+xml" title="Incidents" href="../incidents.xml">
+</head><body><div class="shell">
+<header class="top">
+  <a class="id" href="../index.html"><img src="../seal.png" alt=""><span class="wordmark">Henry</span>
+  <span class="caps muted">DPRK Threat Corpus</span></a>
+  <nav class="main caps"><a href="../reports/index.html">Reports</a><a href="../incidents/index.html">Incidents</a><a href="../indicators/index.html">Indicators</a><a href="../search.html">Search</a></nav>
+</header>
+<nav class="crumbs mono-sm"><a href="../index.html">&larr; Archive</a></nav>
+<h1>MUSystem exploited for $36.9K via deposit function flaw</h1>
+<div class="kv mono-sm"><div><span class="k">First reported</span><span>2026-09-30</span></div><div><span class="k">Reported loss</span><span>36_900 USD</span></div></div>
+<p class="confirmed mono-sm">Last confirmed 2026-09-30, from Curated incident record: MUSystem exploited for $36.9K via deposit function flaw</p>
+<section><span class="caps">Summary</span><p>exploit; smart-contract-exploit. Logic flaw in deposit function allowing double-counting of bonus in same transaction. MUSystem&#x27;s deposit() function included the first-deposit bonus in both the immediate ETH refund and the user&#x27;s MUS allocation, allowing same-transaction redemption without limiting total ETH returned to the deposited amount. Sixteen distinct addresses exploited this vulnerability.</p></section>
+<section><span class="caps">Reports describing it (2)</span><ul class="cited"><li><a href="../reports/defendor_eng-2158-30b7bf155d-9ed8dfa7.html">@defendor_eng: 🔁 MUSystem Loses ~$36.9K to Deposit Bonus Double-Count The deposit function counted a first-deposit bonus in both the immediate ETH refund and the user&#x27;s MUS allocation, while wit...</a></li><li><a href="../reports/quillmonitor-221-e9ec9814f0-ebf5e18e.html">@QuillMonitor: 🚨 Hack Alert! Target: MUSystem What happened: 🚨 A security incident has occurred with MUSystem resulting in a loss of approximately $36.9K. The root cause of the exploit was id...</a></li></ul></section>
+<section class="evidence"><span class="caps">Evidence &middot; Reported loss (1)</span><div class="claim"><div><strong>36_900 USD</strong> <span class="mono-sm">machine tier · known 2026-09-30</span></div><div class="mono-sm">from Curated incident record: MUSystem exploited for $36.9K via deposit function flaw</div></div></section>
+<section class="evidence"><span class="caps">Evidence &middot; Summary (2)</span><div class="claim"><div><strong>exploit; smart-contract-exploit. Logic flaw in deposit function allowing double-counting of bonus in same transaction. MUSystem&#x27;s deposit() function included the first-deposit bonus in both the immediate ETH refund and the user&#x27;s MUS allocation, allowing same-transaction redemption without limiting total ETH returned to the deposited amount. Sixteen distinct addresses exploited this vulnerability.</strong> <span class="mono-sm">machine tier · known 2026-09-30</span></div><div class="mono-sm">from Curated incident record: MUSystem exploited for $36.9K via deposit function flaw</div></div><div class="claim"><div><strong>Caveats: Henry curation caveat: Exploited by 16 separate addresses; unclear whether coordinated or opportunistic individual exploitation</strong> <span class="mono-sm">machine tier · known 2026-09-30</span></div><div class="mono-sm">from Curated incident record: MUSystem exploited for $36.9K via deposit function flaw</div></div></section>
+<footer class="mono-sm"><span>HENRY &middot; <a href="../about.html">About</a></span><span>121,396 indicators &middot; 23,274 reports</span></footer>
+</div></body></html>

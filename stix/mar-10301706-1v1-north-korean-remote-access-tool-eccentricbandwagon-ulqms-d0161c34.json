@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--6aa09b3b-dd9f-591b-8a32-5ec0cdcb6a50",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b98e8676-f771-55a6-9f1e-47070b49af4f",
+      "created": "2020-08-26T00:00:00.000Z",
+      "modified": "2020-08-26T00:00:00.000Z",
+      "name": "MAR-10301706-1.v1 - North Korean Remote Access Tool: ECCENTRICBANDWAGON",
+      "published": "2020-08-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--42ff893f-d52b-5187-9342-cf6c11a86605",
+        "indicator--c4629764-9c05-5f8c-be29-2956e163767b",
+        "indicator--e5b2aa65-c30a-5847-b269-2b5790949163",
+        "indicator--6b225b0a-606c-5f2b-bd18-d38adfda28ad",
+        "indicator--b7966965-ccf6-5ea3-93e3-c34bdecf6f90",
+        "indicator--4cbc79f6-a918-52aa-b816-bb4223e62dfd",
+        "indicator--47d2dc91-b399-5274-a1b5-f35baea18e4c",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42ff893f-d52b-5187-9342-cf6c11a86605",
+      "created": "2020-08-26T00:00:00.000Z",
+      "modified": "2020-08-26T00:00:00.000Z",
+      "name": "081d5bd155916f8a7236c1ea2148513c0c2c9a33",
+      "pattern": "[file:hashes.'SHA-1' = '081d5bd155916f8a7236c1ea2148513c0c2c9a33']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4629764-9c05-5f8c-be29-2956e163767b",
+      "created": "2020-08-26T00:00:00.000Z",
+      "modified": "2020-08-26T00:00:00.000Z",
+      "name": "34404a3fb9804977c6ab86cb991fb130",
+      "pattern": "[file:hashes.MD5 = '34404a3fb9804977c6ab86cb991fb130']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5b2aa65-c30a-5847-b269-2b5790949163",
+      "created": "2020-08-26T00:00:00.000Z",
+      "modified": "2020-08-26T00:00:00.000Z",
+      "name": "9ea5aa00e0a738b74066c61b1d35331170a9e0a84df1cc6cef58fd46a8ec5a2e",
+      "pattern": "[file:hashes.'SHA-256' = '9ea5aa00e0a738b74066c61b1d35331170a9e0a84df1cc6cef58fd46a8ec5a2e']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b225b0a-606c-5f2b-bd18-d38adfda28ad",
+      "created": "2020-08-26T00:00:00.000Z",
+      "modified": "2020-08-26T00:00:00.000Z",
+      "name": "b345e6fae155bfaf79c67b38cf488bb17d5be56d",
+      "pattern": "[file:hashes.'SHA-1' = 'b345e6fae155bfaf79c67b38cf488bb17d5be56d']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7966965-ccf6-5ea3-93e3-c34bdecf6f90",
+      "created": "2020-08-26T00:00:00.000Z",
+      "modified": "2020-08-26T00:00:00.000Z",
+      "name": "c6930e298bba86c01d0fe2c8262c46b4fce97c6c5037a193904cfc634246fbec",
+      "pattern": "[file:hashes.'SHA-256' = 'c6930e298bba86c01d0fe2c8262c46b4fce97c6c5037a193904cfc634246fbec']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4cbc79f6-a918-52aa-b816-bb4223e62dfd",
+      "created": "2020-08-26T00:00:00.000Z",
+      "modified": "2020-08-26T00:00:00.000Z",
+      "name": "d45931632ed9e11476325189ccb6b530",
+      "pattern": "[file:hashes.MD5 = 'd45931632ed9e11476325189ccb6b530']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47d2dc91-b399-5274-a1b5-f35baea18e4c",
+      "created": "2020-08-26T00:00:00.000Z",
+      "modified": "2020-08-26T00:00:00.000Z",
+      "name": "efd470cfa90b918e5d558e5c8c3821343af06eedfd484dfeb20c4605f9bdc30e",
+      "pattern": "[file:hashes.'SHA-256' = 'efd470cfa90b918e5d558e5c8c3821343af06eedfd484dfeb20c4605f9bdc30e']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2020-08-26T00:00:00.000Z",
+      "modified": "2020-08-26T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-08-26T00:00:00.000Z",
+      "modified": "2020-08-26T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

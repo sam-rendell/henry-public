@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--f11ccf16-9c83-5de0-9b68-00c6385ae7b3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6abb37aa-64c3-55dc-8a36-7cd231120ec0",
+      "created": "2025-05-13T00:00:00.000Z",
+      "modified": "2025-05-13T00:00:00.000Z",
+      "name": "Malware Created by North Korean Konni Impersonating the Korea Internet & Security Agency - KISA Notice.pdf.lnk (2025.5.8)",
+      "published": "2025-05-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4e507b0b-3ba9-5ce4-844f-78438f4bdef7",
+        "indicator--4effdc2e-989f-5f5c-8b5c-45d6608d81c1",
+        "indicator--3984751c-b345-5a32-8287-4375c4da9941",
+        "indicator--a83de656-9d37-578b-bda0-d1c7feed986c",
+        "indicator--49431780-56af-5b7f-b6f8-51ff33424041",
+        "indicator--c3a9b5b6-ef02-5f41-826e-26f277fb89c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e507b0b-3ba9-5ce4-844f-78438f4bdef7",
+      "created": "2025-05-13T00:00:00.000Z",
+      "modified": "2025-05-13T00:00:00.000Z",
+      "name": "64.20.59.148",
+      "pattern": "[ipv4-addr:value = '64.20.59.148']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4effdc2e-989f-5f5c-8b5c-45d6608d81c1",
+      "created": "2025-05-13T00:00:00.000Z",
+      "modified": "2025-05-13T00:00:00.000Z",
+      "name": "676ddf398f9afbbc583057904579de21",
+      "pattern": "[file:hashes.MD5 = '676ddf398f9afbbc583057904579de21']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3984751c-b345-5a32-8287-4375c4da9941",
+      "created": "2025-05-13T00:00:00.000Z",
+      "modified": "2025-05-13T00:00:00.000Z",
+      "name": "7d997e913766c9b9d163405ce4572bae462020982f1243f9107597d73d565101",
+      "pattern": "[file:hashes.'SHA-256' = '7d997e913766c9b9d163405ce4572bae462020982f1243f9107597d73d565101']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a83de656-9d37-578b-bda0-d1c7feed986c",
+      "created": "2025-05-13T00:00:00.000Z",
+      "modified": "2025-05-13T00:00:00.000Z",
+      "name": "cf9d55508350adeee30606ebb3c31ad66ae15992",
+      "pattern": "[file:hashes.'SHA-1' = 'cf9d55508350adeee30606ebb3c31ad66ae15992']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49431780-56af-5b7f-b6f8-51ff33424041",
+      "created": "2025-05-13T00:00:00.000Z",
+      "modified": "2025-05-13T00:00:00.000Z",
+      "name": "stem.io",
+      "pattern": "[domain-name:value = 'stem.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3a9b5b6-ef02-5f41-826e-26f277fb89c4",
+      "created": "2025-05-13T00:00:00.000Z",
+      "modified": "2025-05-13T00:00:00.000Z",
+      "name": "stem.net",
+      "pattern": "[domain-name:value = 'stem.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-05-13T00:00:00.000Z",
+      "modified": "2025-05-13T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-05-13T00:00:00.000Z",
+      "modified": "2025-05-13T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

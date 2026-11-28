@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--cb24d5d2-fcf9-5cd8-8c37-c51fa9c582d1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--280e40cf-f9b1-5e16-a3f3-eb752ba36d07",
+      "created": "2023-07-26T00:00:00.000Z",
+      "modified": "2023-07-26T00:00:00.000Z",
+      "name": "Detailed analysis of MS Word zero-day vulnerabilities disguised as government reports",
+      "published": "2023-07-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--02dfa58d-ddfb-5a35-b2fa-39bc34057000",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02dfa58d-ddfb-5a35-b2fa-39bc34057000",
+      "created": "2023-07-26T00:00:00.000Z",
+      "modified": "2023-07-26T00:00:00.000Z",
+      "name": "f6906de00a124b9fadee90722bf854c2",
+      "pattern": "[file:hashes.MD5 = 'f6906de00a124b9fadee90722bf854c2']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-07-26T00:00:00.000Z",
+      "modified": "2023-07-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

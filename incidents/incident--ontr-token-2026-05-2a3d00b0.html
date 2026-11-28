@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ONTR token contract exploited via access control flaw, ~$98K drained &middot; Henry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../henry.css">
+<link rel="alternate" type="application/rss+xml" title="Reports" href="../reports.xml">
+<link rel="alternate" type="application/rss+xml" title="Incidents" href="../incidents.xml">
+</head><body><div class="shell">
+<header class="top">
+  <a class="id" href="../index.html"><img src="../seal.png" alt=""><span class="wordmark">Henry</span>
+  <span class="caps muted">DPRK Threat Corpus</span></a>
+  <nav class="main caps"><a href="../reports/index.html">Reports</a><a href="../incidents/index.html">Incidents</a><a href="../indicators/index.html">Indicators</a><a href="../search.html">Search</a></nav>
+</header>
+<nav class="crumbs mono-sm"><a href="../index.html">&larr; Archive</a></nav>
+<h1>ONTR token contract exploited via access control flaw, ~$98K drained</h1>
+<div class="kv mono-sm"><div><span class="k">First reported</span><span>2026-05-29</span></div><div><span class="k">Reported loss</span><span>98_315.16 USD</span></div></div>
+<p class="confirmed mono-sm">Last confirmed 2026-05-29, from Curated incident record: ONTR token contract exploited via access control flaw, ~$98K drained</p>
+<section><span class="caps">Summary</span><p>exploit; credential-compromise. onlyOwner modifier access control bypass via zero address, balance inflation. ONTR token contract was exploited due to access control vulnerability in the onlyOwner modifier. Owner address was set to zero, allowing any caller to bypass authorization. Attacker exploited this to change ownership to their contract, executed hidden balance manipulation (desertJasper, glenFlash, ashBud functions), and swapped 49.4801 WETH for approximately $98,315.16 via PancakeSwap.</p></section>
+<section><span class="caps">Reports describing it (4)</span><ul class="cited"><li><a href="../reports/feed-blog-verichains-io-how-renouncing-ownership-opened-a-5c23980b-95768ac3.html">How Renouncing Ownership Opened a $98K Backdoor on ONTR Token</a></li><li><a href="../reports/feed-en-bloomingbit-io-113125-ca767180-69181e3f.html">SlowMist Says ONTR Token Contract Vulnerability Exploit Caused About $98,315 in Losses</a></li><li><a href="../reports/feed-olympixai-medium-com-ontr-token-lost-98-3k-because-its-safety-signal-w-0d9b-6f87d3ac7e-038287db.html">ONTR Token Lost $98.3K Because Its Safety Signal Was a Lie in the Code</a></li><li><a href="../reports/quillmonitor-112-526d9e0c8c-2da1cae8.html">@QuillMonitor: 🚨 Hack Alert! Target: ONTR What happened: A security incident was reported by SlowMist involving the ONTR token contract. Loss amounted to 49.4801 WETH, approximately $98,315.16. ...</a></li></ul></section>
+<section class="evidence"><span class="caps">Evidence &middot; Reported loss (1)</span><div class="claim"><div><strong>98_315.16 USD</strong> <span class="mono-sm">machine tier · known 2026-05-29</span></div><div class="mono-sm">from Curated incident record: ONTR token contract exploited via access control flaw, ~$98K drained</div></div></section>
+<section class="evidence"><span class="caps">Evidence &middot; Summary (1)</span><div class="claim"><div><strong>exploit; credential-compromise. onlyOwner modifier access control bypass via zero address, balance inflation. ONTR token contract was exploited due to access control vulnerability in the onlyOwner modifier. Owner address was set to zero, allowing any caller to bypass authorization. Attacker exploited this to change ownership to their contract, executed hidden balance manipulation (desertJasper, glenFlash, ashBud functions), and swapped 49.4801 WETH for approximately $98,315.16 via PancakeSwap.</strong> <span class="mono-sm">machine tier · known 2026-05-29</span></div><div class="mono-sm">from Curated incident record: ONTR token contract exploited via access control flaw, ~$98K drained</div></div></section>
+<footer class="mono-sm"><span>HENRY &middot; <a href="../about.html">About</a></span><span>121,396 indicators &middot; 23,274 reports</span></footer>
+</div></body></html>

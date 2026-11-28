@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--59019073-fef8-5bb4-950d-1950925c90ea",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--782c0e93-c4d0-52d8-808f-781512050cbd",
+      "created": "2024-06-18T00:00:00.000Z",
+      "modified": "2024-06-18T00:00:00.000Z",
+      "name": "Konni Malware Disguised as a National Tax Service VAT HWP Lure",
+      "published": "2024-06-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--eeb63e0d-8745-5e78-9334-d8be5caff115",
+        "indicator--6b0effa5-4759-5722-bd89-be5bb3e17552",
+        "indicator--fa87563d-253c-5266-a18c-f83002cfd07c",
+        "indicator--b70b7616-7058-5197-9345-82fb65ece67b",
+        "indicator--d6015fac-640a-5e0c-9020-7dcc66c14991",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eeb63e0d-8745-5e78-9334-d8be5caff115",
+      "created": "2024-06-18T00:00:00.000Z",
+      "modified": "2024-06-18T00:00:00.000Z",
+      "name": "4f24f14172d80b76641b1ff6fe62e677de480fcc",
+      "pattern": "[file:hashes.'SHA-1' = '4f24f14172d80b76641b1ff6fe62e677de480fcc']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b0effa5-4759-5722-bd89-be5bb3e17552",
+      "created": "2024-06-18T00:00:00.000Z",
+      "modified": "2024-06-18T00:00:00.000Z",
+      "name": "7bb236041b91d4cd4fa129267cf109c3",
+      "pattern": "[file:hashes.MD5 = '7bb236041b91d4cd4fa129267cf109c3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa87563d-253c-5266-a18c-f83002cfd07c",
+      "created": "2024-06-18T00:00:00.000Z",
+      "modified": "2024-06-18T00:00:00.000Z",
+      "name": "920a9b49033cd7a7c0406cafc303365e",
+      "pattern": "[file:hashes.MD5 = '920a9b49033cd7a7c0406cafc303365e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b70b7616-7058-5197-9345-82fb65ece67b",
+      "created": "2024-06-18T00:00:00.000Z",
+      "modified": "2024-06-18T00:00:00.000Z",
+      "name": "b3a3e365a0e3c606bb9d7c123f9308e05bff8dd8",
+      "pattern": "[file:hashes.'SHA-1' = 'b3a3e365a0e3c606bb9d7c123f9308e05bff8dd8']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6015fac-640a-5e0c-9020-7dcc66c14991",
+      "created": "2024-06-18T00:00:00.000Z",
+      "modified": "2024-06-18T00:00:00.000Z",
+      "name": "c1035adf7de5a8318e9e45eacc3e8a077abe7a576547cbb67bced9ca3a00af66",
+      "pattern": "[file:hashes.'SHA-256' = 'c1035adf7de5a8318e9e45eacc3e8a077abe7a576547cbb67bced9ca3a00af66']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-06-18T00:00:00.000Z",
+      "modified": "2024-06-18T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

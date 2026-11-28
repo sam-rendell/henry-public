@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--1c1cb45c-b2f1-56f7-95f8-d999d12ade3e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--aa74b14e-4d8a-5814-9b62-26abbe1110e3",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "PowerPoint malware created by North Korean hacking group Konni (2023.5.24)",
+      "published": "2023-05-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8e46c1cf-f9b7-5b0d-82cd-fa4042754cd1",
+        "indicator--453c2545-23dd-54d2-96e9-fba335711149",
+        "indicator--77f6ea6d-ecc0-5097-ba68-e35a0c901258",
+        "indicator--7a5a211f-483f-57ac-8acf-f1088efc2570",
+        "indicator--b92523bc-448d-5bbc-83a3-3b00239ae5eb",
+        "indicator--ba043f2a-435a-51df-96a6-0de654330621",
+        "indicator--78059edd-f329-5879-9e5b-a40f83a7563d",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e46c1cf-f9b7-5b0d-82cd-fa4042754cd1",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "061e17f3b2fd4a4dce1bf4f8a31198273f1abc47c32456d06fd5997ea4363578",
+      "pattern": "[file:hashes.'SHA-256' = '061e17f3b2fd4a4dce1bf4f8a31198273f1abc47c32456d06fd5997ea4363578']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--453c2545-23dd-54d2-96e9-fba335711149",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "3a3ce0a1794b548682167da692052dc2",
+      "pattern": "[file:hashes.MD5 = '3a3ce0a1794b548682167da692052dc2']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77f6ea6d-ecc0-5097-ba68-e35a0c901258",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "9f94236a481b957890cc7f7a85dc90533ba8d70b",
+      "pattern": "[file:hashes.'SHA-1' = '9f94236a481b957890cc7f7a85dc90533ba8d70b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a5a211f-483f-57ac-8acf-f1088efc2570",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "b97e12807dcde2a8fd53d7f8e74336442d0cf8dbed19c0a44fcef359160bdd77",
+      "pattern": "[file:hashes.'SHA-256' = 'b97e12807dcde2a8fd53d7f8e74336442d0cf8dbed19c0a44fcef359160bdd77']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b92523bc-448d-5bbc-83a3-3b00239ae5eb",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "gg1593.c1.biz",
+      "pattern": "[domain-name:value = 'gg1593.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba043f2a-435a-51df-96a6-0de654330621",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "http://gg1593.c1.biz/dn.php",
+      "pattern": "[url:value = 'http://gg1593.c1.biz/dn.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--78059edd-f329-5879-9e5b-a40f83a7563d",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "http://gg1593.c1.biz/dn.php?name=",
+      "pattern": "[url:value = 'http://gg1593.c1.biz/dn.php?name=']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

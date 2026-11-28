@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--820a0165-8cbe-5e62-9e1c-79a3d88e0353",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--495b73a9-84d4-533c-bcc4-902b0d98a109",
+      "created": "2021-10-12T00:00:00.000Z",
+      "modified": "2021-10-12T00:00:00.000Z",
+      "name": "Kimsuky arsenal update: analysis of attacks targeting South Korea using the COVID-19 epidemic as bait",
+      "published": "2021-10-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2b19467a-fc1d-55bb-bf11-9a2b0fe9b1e0",
+        "indicator--6f71ab14-4021-53bc-b8ea-fdefa79db04e",
+        "indicator--1ce90ea4-5939-5a3f-b368-15dfbbe2f58a",
+        "indicator--178e22f7-0aa4-526b-a370-5a2099fcf0ee",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b19467a-fc1d-55bb-bf11-9a2b0fe9b1e0",
+      "created": "2021-10-12T00:00:00.000Z",
+      "modified": "2021-10-12T00:00:00.000Z",
+      "name": "216.189.149.78",
+      "pattern": "[ipv4-addr:value = '216.189.149.78']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f71ab14-4021-53bc-b8ea-fdefa79db04e",
+      "created": "2021-10-12T00:00:00.000Z",
+      "modified": "2021-10-12T00:00:00.000Z",
+      "name": "32beeda8cffc2ecc689ea2529194cf806955879a334ec68176864d1e6c09800c",
+      "pattern": "[file:hashes.'SHA-256' = '32beeda8cffc2ecc689ea2529194cf806955879a334ec68176864d1e6c09800c']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ce90ea4-5939-5a3f-b368-15dfbbe2f58a",
+      "created": "2021-10-12T00:00:00.000Z",
+      "modified": "2021-10-12T00:00:00.000Z",
+      "name": "946f787c129bf469298aa881fb0843f4",
+      "pattern": "[file:hashes.MD5 = '946f787c129bf469298aa881fb0843f4']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--178e22f7-0aa4-526b-a370-5a2099fcf0ee",
+      "created": "2021-10-12T00:00:00.000Z",
+      "modified": "2021-10-12T00:00:00.000Z",
+      "name": "movie.youtoboo.kro.kr",
+      "pattern": "[domain-name:value = 'movie.youtoboo.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-10-12T00:00:00.000Z",
+      "modified": "2021-10-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

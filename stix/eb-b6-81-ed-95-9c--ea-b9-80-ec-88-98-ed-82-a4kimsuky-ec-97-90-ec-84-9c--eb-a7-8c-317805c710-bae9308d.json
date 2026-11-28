@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--5785e1f5-4499-5718-8e76-246e866c3a2a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--73ec1f9f-9d1e-5744-b8a3-010f688d39f2",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "Malware Created by North Korean Kimsuky - KxS North Korea Flood Damage Interview Request (for Chairman Lee X-yeol of Daemun? Academy).lnk (2025.4.5)",
+      "published": "2025-04-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2747de84-2179-581d-a09d-b002628d2bae",
+        "indicator--2faa0e39-8057-57fd-956c-52ac512c4e08",
+        "indicator--f360275b-a8db-59e8-99f1-a87df9b86d68",
+        "indicator--6087788a-663e-5bad-ba97-10736fcf2dbd",
+        "indicator--dbb60315-80b1-51f0-914d-a731feffccb0",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2747de84-2179-581d-a09d-b002628d2bae",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "169aa69557f591296388c6abe81e6ed7e559c6ed",
+      "pattern": "[file:hashes.'SHA-1' = '169aa69557f591296388c6abe81e6ed7e559c6ed']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2faa0e39-8057-57fd-956c-52ac512c4e08",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "6262c5ef438992966eda78d6d58e631592c4b78d09b6dd35fea3b6cdd46ac8d9",
+      "pattern": "[file:hashes.'SHA-256' = '6262c5ef438992966eda78d6d58e631592c4b78d09b6dd35fea3b6cdd46ac8d9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f360275b-a8db-59e8-99f1-a87df9b86d68",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "89bca3a895fc2c0b5e975372675f0049",
+      "pattern": "[file:hashes.MD5 = '89bca3a895fc2c0b5e975372675f0049']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6087788a-663e-5bad-ba97-10736fcf2dbd",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/4q1mszjvl3yqy4r50p8c7/",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/4q1mszjvl3yqy4r50p8c7/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbb60315-80b1-51f0-914d-a731feffccb0",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/indu6yv",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/indu6yv']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

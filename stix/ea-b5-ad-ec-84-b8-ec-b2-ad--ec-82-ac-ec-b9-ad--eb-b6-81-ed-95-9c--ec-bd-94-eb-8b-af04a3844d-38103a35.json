@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--6e25b789-3e73-59bd-b9f9-7c8fe86a5f8f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7a01e9eb-ab8f-52df-b261-0d3d85716580",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "Foreign financial account declaration HWP.LNK produced by North Korean Konni impersonating the National Tax Service",
+      "published": "2025-08-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b68e37c1-7a92-5a62-a81e-6c5c7be414f7",
+        "indicator--390a18b8-7b8b-5ad0-9550-8f60ca703ee3",
+        "indicator--63fd4ad8-6a6d-52b8-a87a-ad174dd4d1d0",
+        "indicator--621f0483-f13f-5ac7-a5d4-915cd496583f",
+        "indicator--ef1d0da0-8ec5-513c-af17-8f1e02b57be2",
+        "indicator--150d7784-694b-5a8a-9a68-b967363c06e2",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b68e37c1-7a92-5a62-a81e-6c5c7be414f7",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "217.60.37.55",
+      "pattern": "[ipv4-addr:value = '217.60.37.55']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--390a18b8-7b8b-5ad0-9550-8f60ca703ee3",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "33057c8c7f277e89872239907792f6f2319713d4",
+      "pattern": "[file:hashes.'SHA-1' = '33057c8c7f277e89872239907792f6f2319713d4']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63fd4ad8-6a6d-52b8-a87a-ad174dd4d1d0",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "8b8fa6c4298d83d78e11b52f22a79100",
+      "pattern": "[file:hashes.MD5 = '8b8fa6c4298d83d78e11b52f22a79100']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--621f0483-f13f-5ac7-a5d4-915cd496583f",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "8d9d5a21d75e14410cc30e15176ecae45d17221c654ccdb94d99d131c14de6e9",
+      "pattern": "[file:hashes.'SHA-256' = '8d9d5a21d75e14410cc30e15176ecae45d17221c654ccdb94d99d131c14de6e9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef1d0da0-8ec5-513c-af17-8f1e02b57be2",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "https://mrtech-solutions.com/dashboard/storage/app/src/upload.php",
+      "pattern": "[url:value = 'https://mrtech-solutions.com/dashboard/storage/app/src/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--150d7784-694b-5a8a-9a68-b967363c06e2",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "mrtech-solutions.com",
+      "pattern": "[domain-name:value = 'mrtech-solutions.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

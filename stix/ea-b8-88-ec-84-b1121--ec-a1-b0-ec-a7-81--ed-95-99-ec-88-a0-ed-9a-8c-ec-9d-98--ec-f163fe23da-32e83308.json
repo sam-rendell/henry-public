@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--e95e3e84-475f-5fed-a248-4e98d9ba042e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--15774acd-b059-58c3-ad2d-9eedeae7cb08",
+      "created": "2019-05-02T00:00:00.000Z",
+      "modified": "2019-05-02T00:00:00.000Z",
+      "name": "Goldstar 121 organization attempts APT attack with ‘printing paper' disguised as academic conference guide",
+      "published": "2019-05-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--288397e1-b557-57a4-a276-8a7a32dbf5eb",
+        "indicator--6782dce4-9b6e-5139-85d2-901eb8a3efc4",
+        "indicator--2668029c-b428-56d8-898f-3ed5dde5c718",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--288397e1-b557-57a4-a276-8a7a32dbf5eb",
+      "created": "2019-05-02T00:00:00.000Z",
+      "modified": "2019-05-02T00:00:00.000Z",
+      "name": "3dbf18a8ae5cd1e9168e572189abac86",
+      "pattern": "[file:hashes.MD5 = '3dbf18a8ae5cd1e9168e572189abac86']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6782dce4-9b6e-5139-85d2-901eb8a3efc4",
+      "created": "2019-05-02T00:00:00.000Z",
+      "modified": "2019-05-02T00:00:00.000Z",
+      "name": "de4b2a970bfab5209c9aa5c1a541ff76",
+      "pattern": "[file:hashes.MD5 = 'de4b2a970bfab5209c9aa5c1a541ff76']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2668029c-b428-56d8-898f-3ed5dde5c718",
+      "created": "2019-05-02T00:00:00.000Z",
+      "modified": "2019-05-02T00:00:00.000Z",
+      "name": "samsungver3.01.03printer.com",
+      "pattern": "[domain-name:value = 'samsungver3.01.03printer.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2019-05-02T00:00:00.000Z",
+      "modified": "2019-05-02T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

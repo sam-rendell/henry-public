@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--720ea16a-0d9e-5666-a756-d5bb8416cc8d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--205329aa-9a57-5638-89c5-d0756b3b4086",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "Lazarus APT’s Operation Interception Uses Signed Binary",
+      "published": "2022-12-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c5a6330e-6df6-55c5-b736-a7ca546ac09a",
+        "indicator--c52d2df8-a136-58a0-b3a7-d0d1da998745",
+        "indicator--284e884e-ffc6-5109-9634-c663135144db",
+        "indicator--9ddf87bf-312a-562e-aeef-e635f8a4e62c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5a6330e-6df6-55c5-b736-a7ca546ac09a",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "4a7a1626b6baf8c917945b8fc414c8b9",
+      "pattern": "[file:hashes.MD5 = '4a7a1626b6baf8c917945b8fc414c8b9']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c52d2df8-a136-58a0-b3a7-d0d1da998745",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "concrecapital.com",
+      "pattern": "[domain-name:value = 'concrecapital.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--284e884e-ffc6-5109-9634-c663135144db",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "dae9f37ae5c2a030c0fb3f55d5731cdb37a4f68560a6f2ba38bb54c9533f8805",
+      "pattern": "[file:hashes.'SHA-256' = 'dae9f37ae5c2a030c0fb3f55d5731cdb37a4f68560a6f2ba38bb54c9533f8805']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ddf87bf-312a-562e-aeef-e635f8a4e62c",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "https://concrecapital.com",
+      "pattern": "[url:value = 'https://concrecapital.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

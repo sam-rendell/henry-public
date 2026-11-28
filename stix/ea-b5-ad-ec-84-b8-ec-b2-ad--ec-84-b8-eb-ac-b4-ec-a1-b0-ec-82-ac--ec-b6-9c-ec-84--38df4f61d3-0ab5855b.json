@@ -1,0 +1,168 @@
+{
+  "type": "bundle",
+  "id": "bundle--0bbbf672-669c-582b-87fb-c3b56df0e83b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e7a83b98-acf1-5762-8746-6d271fb0ee35",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "Tax investigation attendance notice impersonation attack suspected of North Korean backing",
+      "published": "2023-01-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0dd213cd-54b3-59bd-a92a-760313bfa797",
+        "indicator--2423fa6b-98f3-5be8-9f66-5d61e001c408",
+        "indicator--1916027b-4bd5-59e1-9db6-7f315cbb180e",
+        "indicator--2c282f82-5744-54a1-a48c-3f2af41df05d",
+        "indicator--bd4da36a-8aea-53fe-abf3-eb718c52b9b1",
+        "indicator--879fdc54-8a83-57f4-aa8e-19454e5c4b1e",
+        "indicator--685739d0-34fa-5d84-bc98-3d6d73582e8a",
+        "indicator--ce6b552b-f27f-50a0-8cf7-6a4e918078d4",
+        "indicator--09df799b-c2e8-5f5e-845f-b365b1f3db25",
+        "indicator--93543aa2-4773-566b-bbb4-e96eaaa06ca8",
+        "indicator--57567452-da57-5b2e-b74a-aa72b51142bd",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0dd213cd-54b3-59bd-a92a-760313bfa797",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "27.102.101.26",
+      "pattern": "[ipv4-addr:value = '27.102.101.26']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2423fa6b-98f3-5be8-9f66-5d61e001c408",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "goooglesecurity.com",
+      "pattern": "[domain-name:value = 'goooglesecurity.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1916027b-4bd5-59e1-9db6-7f315cbb180e",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "hometaxadmin@nts.go.kr",
+      "pattern": "[email-addr:value = 'hometaxadmin@nts.go.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c282f82-5744-54a1-a48c-3f2af41df05d",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "infonavera.com",
+      "pattern": "[domain-name:value = 'infonavera.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd4da36a-8aea-53fe-abf3-eb718c52b9b1",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "mybox-navers.com",
+      "pattern": "[domain-name:value = 'mybox-navers.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--879fdc54-8a83-57f4-aa8e-19454e5c4b1e",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "naaverascorp.com",
+      "pattern": "[domain-name:value = 'naaverascorp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--685739d0-34fa-5d84-bc98-3d6d73582e8a",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "navearcorps.help",
+      "pattern": "[domain-name:value = 'navearcorps.help']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce6b552b-f27f-50a0-8cf7-6a4e918078d4",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "naversinfo.help",
+      "pattern": "[domain-name:value = 'naversinfo.help']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09df799b-c2e8-5f5e-845f-b365b1f3db25",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "nidnaavers.com",
+      "pattern": "[domain-name:value = 'nidnaavers.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93543aa2-4773-566b-bbb4-e96eaaa06ca8",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "nidnavesecorp.help",
+      "pattern": "[domain-name:value = 'nidnavesecorp.help']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57567452-da57-5b2e-b74a-aa72b51142bd",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "ninavaracorp.site",
+      "pattern": "[domain-name:value = 'ninavaracorp.site']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-01-17T00:00:00.000Z",
+      "modified": "2023-01-17T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

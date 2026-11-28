@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--dfcf75df-653a-5e42-a839-1e1b8580d3a9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--df8b81fb-e6c1-5d48-9382-3131803c2689",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "Beware of spoofing attacks from the Kimsuky organization's 'Mail Online Security' program!",
+      "published": "2023-06-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--382f0e19-ad4d-511d-86b0-5e38b99c8b18",
+        "indicator--8af233b5-459b-55dc-abca-6e1e73f4b54b",
+        "indicator--dabdcc7e-4f42-53d7-aa6c-a50f815812d7",
+        "indicator--341913eb-9a25-523e-8f81-6769eed9a89b",
+        "indicator--0ee1c039-51c3-571c-b66a-15502642a38b",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--382f0e19-ad4d-511d-86b0-5e38b99c8b18",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "042fb52b45f396d7792785d5b2cf0865",
+      "pattern": "[file:hashes.MD5 = '042fb52b45f396d7792785d5b2cf0865']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8af233b5-459b-55dc-abca-6e1e73f4b54b",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "3c165e9f3b996ac5895e2e4aa223ff77",
+      "pattern": "[file:hashes.MD5 = '3c165e9f3b996ac5895e2e4aa223ff77']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dabdcc7e-4f42-53d7-aa6c-a50f815812d7",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "88d09f09a3b717fee194f7b13186a215",
+      "pattern": "[file:hashes.MD5 = '88d09f09a3b717fee194f7b13186a215']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--341913eb-9a25-523e-8f81-6769eed9a89b",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "e8c32a91d00c6dc1eda38efdfdd9a05f",
+      "pattern": "[file:hashes.MD5 = 'e8c32a91d00c6dc1eda38efdfdd9a05f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ee1c039-51c3-571c-b66a-15502642a38b",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "eb063fe691240f22acd8921f47609a3c",
+      "pattern": "[file:hashes.MD5 = 'eb063fe691240f22acd8921f47609a3c']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

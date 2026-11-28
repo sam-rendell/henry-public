@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--f45b239c-79fa-54da-8e67-a1643e1d535a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1648f9b6-ea5d-53ad-8716-755ecf1da500",
+      "created": "2025-11-05T00:00:00.000Z",
+      "modified": "2025-11-05T00:00:00.000Z",
+      "name": "Dissecting the Infection Chain: Technical Analysis of the Kimsuky JavaScript Dropper",
+      "published": "2025-11-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9766a075-ae84-5039-ad1f-bb1bfb0fff38",
+        "indicator--f98608ca-0925-52e1-b733-df362604a330",
+        "indicator--f7659c67-db2e-5b45-a602-0c3fee243b0a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9766a075-ae84-5039-ad1f-bb1bfb0fff38",
+      "created": "2025-11-05T00:00:00.000Z",
+      "modified": "2025-11-05T00:00:00.000Z",
+      "name": "596cd0d30fe035e8be1dd9d78c1f71a8fc0e2c653d1318af26c51758339ca6bd",
+      "pattern": "[file:hashes.'SHA-256' = '596cd0d30fe035e8be1dd9d78c1f71a8fc0e2c653d1318af26c51758339ca6bd']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f98608ca-0925-52e1-b733-df362604a330",
+      "created": "2025-11-05T00:00:00.000Z",
+      "modified": "2025-11-05T00:00:00.000Z",
+      "name": "iuh234.medianewsonline.com",
+      "pattern": "[domain-name:value = 'iuh234.medianewsonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7659c67-db2e-5b45-a602-0c3fee243b0a",
+      "created": "2025-11-05T00:00:00.000Z",
+      "modified": "2025-11-05T00:00:00.000Z",
+      "name": "medianewsonline.com",
+      "pattern": "[domain-name:value = 'medianewsonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-11-05T00:00:00.000Z",
+      "modified": "2025-11-05T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-11-05T00:00:00.000Z",
+      "modified": "2025-11-05T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

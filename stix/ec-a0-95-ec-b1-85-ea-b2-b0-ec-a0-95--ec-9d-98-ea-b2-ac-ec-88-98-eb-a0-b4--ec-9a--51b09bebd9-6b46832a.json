@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--e44edd27-59a8-5b6d-a799-3abdd3c0cbc8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--16760005-164b-582d-bd7d-f12a03ea091e",
+      "created": "2022-03-24T00:00:00.000Z",
+      "modified": "2022-03-24T00:00:00.000Z",
+      "name": "Caution: Phishing Email Disguised as a Request for Opinions on Policy Decisions",
+      "published": "2022-03-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--16c6910f-ae28-5f2b-a48d-90ed25b6dc2d",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16c6910f-ae28-5f2b-a48d-90ed25b6dc2d",
+      "created": "2022-03-24T00:00:00.000Z",
+      "modified": "2022-03-24T00:00:00.000Z",
+      "name": "1xjoikzd.naveicoipa.tech",
+      "pattern": "[domain-name:value = '1xjoikzd.naveicoipa.tech']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-03-24T00:00:00.000Z",
+      "modified": "2022-03-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--b07ecbdf-cda9-5e2b-ab1e-28c40f2031da",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--254961f6-e26d-5933-8111-b512f0d6eb51",
+      "created": "2021-04-02T00:00:00.000Z",
+      "modified": "2021-04-02T00:00:00.000Z",
+      "name": "A malicious word document disguised as a military security monthly magazine (April issue) is being distributed.",
+      "published": "2021-04-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--74964a8a-6bd3-5008-87fc-99b5f2c64531",
+        "indicator--28271ab2-7249-525c-a679-c9c998f0e454",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74964a8a-6bd3-5008-87fc-99b5f2c64531",
+      "created": "2021-04-02T00:00:00.000Z",
+      "modified": "2021-04-02T00:00:00.000Z",
+      "name": "beilksa.scienceontheweb.net",
+      "pattern": "[domain-name:value = 'beilksa.scienceontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28271ab2-7249-525c-a679-c9c998f0e454",
+      "created": "2021-04-02T00:00:00.000Z",
+      "modified": "2021-04-02T00:00:00.000Z",
+      "name": "http://beilksa.scienceontheweb.net/cookie/select/log/tmp?q=6",
+      "pattern": "[url:value = 'http://beilksa.scienceontheweb.net/cookie/select/log/tmp?q=6']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2021-04-02T00:00:00.000Z",
+      "modified": "2021-04-02T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

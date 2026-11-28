@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--8aac3114-0b58-5b13-8555-59a5a4022a6c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b0719198-7ccb-5039-be9d-a18e8edb46b4",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "Lazarus Backdoor with IT Lure",
+      "published": "2025-02-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cfa9eb30-bffe-599b-a0f1-91f63e6cf123",
+        "indicator--1fc68bfd-4f60-5f8e-b001-10cc2f9bd639",
+        "indicator--cdaf85b4-7364-515c-9e8d-48cc632135cc",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfa9eb30-bffe-599b-a0f1-91f63e6cf123",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "6744ca5d49833c9b90aee0f3be39d28dec94579b028b05c647354ec5e1ab53e1",
+      "pattern": "[file:hashes.'SHA-256' = '6744ca5d49833c9b90aee0f3be39d28dec94579b028b05c647354ec5e1ab53e1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1fc68bfd-4f60-5f8e-b001-10cc2f9bd639",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "d0a41dfe8f5b5c8ba6a5d0bdc3754543210ec2d36290564d9a774e9d22e3ad97",
+      "pattern": "[file:hashes.'SHA-256' = 'd0a41dfe8f5b5c8ba6a5d0bdc3754543210ec2d36290564d9a774e9d22e3ad97']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cdaf85b4-7364-515c-9e8d-48cc632135cc",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "http://www.addfriend.kr/board/userfiles/temp/index.html",
+      "pattern": "[url:value = 'http://www.addfriend.kr/board/userfiles/temp/index.html']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

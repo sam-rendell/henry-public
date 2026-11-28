@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--29566efe-1ac5-5f8f-877d-204fbbdb08f2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6d88e659-c8f6-5da0-afbd-b34a4f67e7f7",
+      "created": "2022-05-23T00:00:00.000Z",
+      "modified": "2022-05-23T00:00:00.000Z",
+      "name": "Beware of hacking attacks carried out by North Korea disguised as broadcasting for the KTV YouTube channel under the Ministry of Culture, Sports and Tourism!",
+      "published": "2022-05-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--df55432a-deeb-59e6-a771-d989dd6e4c84",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df55432a-deeb-59e6-a771-d989dd6e4c84",
+      "created": "2022-05-23T00:00:00.000Z",
+      "modified": "2022-05-23T00:00:00.000Z",
+      "name": "work3.b4a.app",
+      "pattern": "[domain-name:value = 'work3.b4a.app']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2022-05-23T00:00:00.000Z",
+      "modified": "2022-05-23T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

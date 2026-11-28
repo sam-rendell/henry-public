@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--244b1669-3aad-580b-9e10-c52e8ae52e88",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ea852399-6d8e-5b80-8f33-a634ee0b26ff",
+      "created": "2024-07-05T00:00:00.000Z",
+      "modified": "2024-07-05T00:00:00.000Z",
+      "name": "GitHub Repository Used by the Kimsuky Group",
+      "published": "2024-07-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5ba12ec6-4d88-596e-b3b1-1c92a4d6f3a7",
+        "indicator--a3416514-6f0c-5ee6-a7bc-b6d1b429a9cb",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ba12ec6-4d88-596e-b3b1-1c92a4d6f3a7",
+      "created": "2024-07-05T00:00:00.000Z",
+      "modified": "2024-07-05T00:00:00.000Z",
+      "name": "106.14.166.53",
+      "pattern": "[ipv4-addr:value = '106.14.166.53']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3416514-6f0c-5ee6-a7bc-b6d1b429a9cb",
+      "created": "2024-07-05T00:00:00.000Z",
+      "modified": "2024-07-05T00:00:00.000Z",
+      "name": "daa2395113772adb0fab0cf0b2028ed2",
+      "pattern": "[file:hashes.MD5 = 'daa2395113772adb0fab0cf0b2028ed2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-07-05T00:00:00.000Z",
+      "modified": "2024-07-05T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

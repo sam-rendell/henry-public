@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--7fee329d-1854-5c34-a996-41f6433d9ce8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7ce4d923-ce17-59f1-9341-ea27546ac9c4",
+      "created": "2026-11-11T00:00:00.000Z",
+      "modified": "2026-11-11T00:00:00.000Z",
+      "name": "A Potential Binance Employee's Mac Was Infected Seconds After a Fake Homebrew Ad",
+      "published": "2026-11-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a2dbf058-d9b8-5030-8df5-a503afd4790e",
+        "indicator--b4149af4-ffc1-5c11-80e0-c02f01ae44f6",
+        "indicator--05d4de46-9c98-5af8-bb9e-3ece86ce6a56",
+        "indicator--b641b2ca-ca58-54e4-a7f6-33b19e3befd7",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2dbf058-d9b8-5030-8df5-a503afd4790e",
+      "created": "2026-11-11T00:00:00.000Z",
+      "modified": "2026-11-11T00:00:00.000Z",
+      "name": "git.toolsfdg.net",
+      "pattern": "[domain-name:value = 'git.toolsfdg.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4149af4-ffc1-5c11-80e0-c02f01ae44f6",
+      "created": "2026-11-11T00:00:00.000Z",
+      "modified": "2026-11-11T00:00:00.000Z",
+      "name": "macdev.slab.com",
+      "pattern": "[domain-name:value = 'macdev.slab.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05d4de46-9c98-5af8-bb9e-3ece86ce6a56",
+      "created": "2026-11-11T00:00:00.000Z",
+      "modified": "2026-11-11T00:00:00.000Z",
+      "name": "pilautfile.com",
+      "pattern": "[domain-name:value = 'pilautfile.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b641b2ca-ca58-54e4-a7f6-33b19e3befd7",
+      "created": "2026-11-11T00:00:00.000Z",
+      "modified": "2026-11-11T00:00:00.000Z",
+      "name": "toolsfdg.net",
+      "pattern": "[domain-name:value = 'toolsfdg.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-11-11T00:00:00.000Z",
+      "modified": "2026-11-11T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-11-11T00:00:00.000Z",
+      "modified": "2026-11-11T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--c30d5cbf-5e6e-51e0-ad83-70dd51d44c4d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c94609a8-fe87-5cbe-9623-b6243a0c88d2",
+      "created": "2026-03-19T00:00:00.000Z",
+      "modified": "2026-03-19T00:00:00.000Z",
+      "name": "February 2026 APT Attack Trends Report (South Korea)",
+      "published": "2026-03-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c3166e16-0298-58c0-8ec6-9a44c9eeb836",
+        "indicator--b4cc0857-2540-5a10-81f6-b97975f12e4c",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3166e16-0298-58c0-8ec6-9a44c9eeb836",
+      "created": "2026-03-19T00:00:00.000Z",
+      "modified": "2026-03-19T00:00:00.000Z",
+      "name": "hypernotepad.com",
+      "pattern": "[domain-name:value = 'hypernotepad.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4cc0857-2540-5a10-81f6-b97975f12e4c",
+      "created": "2026-03-19T00:00:00.000Z",
+      "modified": "2026-03-19T00:00:00.000Z",
+      "name": "newjo-imd.com",
+      "pattern": "[domain-name:value = 'newjo-imd.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2026-03-19T00:00:00.000Z",
+      "modified": "2026-03-19T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

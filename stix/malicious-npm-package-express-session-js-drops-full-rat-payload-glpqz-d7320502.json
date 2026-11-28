@@ -1,0 +1,129 @@
+{
+  "type": "bundle",
+  "id": "bundle--8af232fb-8a83-56f6-b8e7-a5d86960e280",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2fa1b8e2-5bf7-5aac-8116-9524f2d5d108",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "Malicious npm Package express-session-js Drops Full RAT Payload",
+      "published": "2026-04-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--af6f67e4-fe41-50e7-8403-c75f1c23e140",
+        "indicator--bb1afca0-f912-534c-95fc-2566cd45fd2f",
+        "indicator--4594c9f5-0f26-5836-91f6-3fd79e4f3923",
+        "indicator--3e9933f6-0468-5fac-9e50-fd27dfa2fbfa",
+        "indicator--0227ac81-89d7-5e9f-9de9-7f8e4dd3cf82",
+        "indicator--6807f8fb-e5cc-5d1c-9e0d-0df5510c36da",
+        "indicator--22a9e4fc-19ea-5d5f-8e69-3126214107b5",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af6f67e4-fe41-50e7-8403-c75f1c23e140",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "216.126.227.239",
+      "pattern": "[ipv4-addr:value = '216.126.227.239']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb1afca0-f912-534c-95fc-2566cd45fd2f",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "216.126.229.166",
+      "pattern": "[ipv4-addr:value = '216.126.229.166']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4594c9f5-0f26-5836-91f6-3fd79e4f3923",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "216.126.237.71",
+      "pattern": "[ipv4-addr:value = '216.126.237.71']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e9933f6-0468-5fac-9e50-fd27dfa2fbfa",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "a36adbc35e69b22acbf9f834a0deb286",
+      "pattern": "[file:hashes.MD5 = 'a36adbc35e69b22acbf9f834a0deb286']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0227ac81-89d7-5e9f-9de9-7f8e4dd3cf82",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "http://216.126.237.71:4809/upload",
+      "pattern": "[url:value = 'http://216.126.237.71:4809/upload']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6807f8fb-e5cc-5d1c-9e0d-0df5510c36da",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "ukr.net",
+      "pattern": "[domain-name:value = 'ukr.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22a9e4fc-19ea-5d5f-8e69-3126214107b5",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "viktoryavorovskiy@ukr.net",
+      "pattern": "[email-addr:value = 'viktoryavorovskiy@ukr.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

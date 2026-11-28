@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--dd442381-438e-5d35-aace-ffab32f66678",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1b788bed-5ca1-52e5-8ed4-f6ffbd6659f3",
+      "created": "2024-03-01T00:00:00.000Z",
+      "modified": "2024-03-01T00:00:00.000Z",
+      "name": "RE:archive | APT37's ROKRAT HWP Object Linking and Embedding",
+      "published": "2024-03-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--96978023-c90b-5818-9ab5-8a9d3456a384",
+        "indicator--5bb86808-ff8d-5c46-975f-305474f70370",
+        "indicator--9f3aa25a-eb13-5f0c-9bb4-5d0c0c352ae3",
+        "indicator--59641f34-1222-5286-9591-b2f61a9b1bb9",
+        "indicator--6dd58abd-f149-5fd8-bc69-50224c5648cf",
+        "indicator--df55432a-deeb-59e6-a771-d989dd6e4c84",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96978023-c90b-5818-9ab5-8a9d3456a384",
+      "created": "2024-03-01T00:00:00.000Z",
+      "modified": "2024-03-01T00:00:00.000Z",
+      "name": "52.87.80.2",
+      "pattern": "[ipv4-addr:value = '52.87.80.2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5bb86808-ff8d-5c46-975f-305474f70370",
+      "created": "2024-03-01T00:00:00.000Z",
+      "modified": "2024-03-01T00:00:00.000Z",
+      "name": "5fec6e533fb9741997530a3d43b60ee44e2e6dc0fd443ef135b9d311b73d92a8",
+      "pattern": "[file:hashes.'SHA-256' = '5fec6e533fb9741997530a3d43b60ee44e2e6dc0fd443ef135b9d311b73d92a8']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f3aa25a-eb13-5f0c-9bb4-5d0c0c352ae3",
+      "created": "2024-03-01T00:00:00.000Z",
+      "modified": "2024-03-01T00:00:00.000Z",
+      "name": "https://work3.b4a.app/download.html?id=88&search=tuh3m0xez3npqzr4terfd2zhsnzasgt1zed",
+      "pattern": "[url:value = 'https://work3.b4a.app/download.html?id=88&search=tuh3m0xez3npqzr4terfd2zhsnzasgt1zed']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--59641f34-1222-5286-9591-b2f61a9b1bb9",
+      "created": "2024-03-01T00:00:00.000Z",
+      "modified": "2024-03-01T00:00:00.000Z",
+      "name": "https://work3.b4a.app/download.html?id=88&search=tuh3m0xez3npqzr4terfd2zhsnzasgt1zedgawjhvxflazkwyudwewzieglimli1tg5safltegw=",
+      "pattern": "[url:value = 'https://work3.b4a.app/download.html?id=88&search=tuh3m0xez3npqzr4terfd2zhsnzasgt1zedgawjhvxflazkwyudwewzieglimli1tg5safltegw=']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6dd58abd-f149-5fd8-bc69-50224c5648cf",
+      "created": "2024-03-01T00:00:00.000Z",
+      "modified": "2024-03-01T00:00:00.000Z",
+      "name": "kopo1scom98@daum.net",
+      "pattern": "[email-addr:value = 'kopo1scom98@daum.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df55432a-deeb-59e6-a771-d989dd6e4c84",
+      "created": "2024-03-01T00:00:00.000Z",
+      "modified": "2024-03-01T00:00:00.000Z",
+      "name": "work3.b4a.app",
+      "pattern": "[domain-name:value = 'work3.b4a.app']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-03-01T00:00:00.000Z",
+      "modified": "2024-03-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2024-03-01T00:00:00.000Z",
+      "modified": "2024-03-01T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

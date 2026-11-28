@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--08ecb2bb-9317-51b4-a0e0-554841a5769e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0b56a134-de0e-5332-8d8b-4f8d7a88a579",
+      "created": "2026-11-23T00:00:00.000Z",
+      "modified": "2026-11-23T00:00:00.000Z",
+      "name": "United States Files Action to Recover More Than $1 Billion in Cryptocurrency Assets Stolen by North Korean Cyber Actors in Binance Hack",
+      "published": "2026-11-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--226ca24e-0ba0-5a4f-9c3a-46df280cd1f5",
+        "indicator--9054bccf-99b6-5f89-87e5-7ca4a05d312a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--226ca24e-0ba0-5a4f-9c3a-46df280cd1f5",
+      "created": "2026-11-23T00:00:00.000Z",
+      "modified": "2026-11-23T00:00:00.000Z",
+      "name": "0xb3ddec0ccc5c3ba733fcdf5a15f98c95ec5a5fdb",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb3ddec0ccc5c3ba733fcdf5a15f98c95ec5a5fdb']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9054bccf-99b6-5f89-87e5-7ca4a05d312a",
+      "created": "2026-11-23T00:00:00.000Z",
+      "modified": "2026-11-23T00:00:00.000Z",
+      "name": "0xc39e690bea48448cc47e7acddfe30e6453e09824",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc39e690bea48448cc47e7acddfe30e6453e09824']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-11-23T00:00:00.000Z",
+      "modified": "2026-11-23T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-11-23T00:00:00.000Z",
+      "modified": "2026-11-23T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

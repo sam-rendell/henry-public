@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--97ce22e9-fe75-51d8-9002-6eb2697af2d8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--967f2593-be3a-5e14-91e4-b02e1ffa2058",
+      "created": "2022-01-25T00:00:00.000Z",
+      "modified": "2022-01-25T00:00:00.000Z",
+      "name": "Beware of malicious emails disguised as online discussions with experts on Korea's nuclear armament",
+      "published": "2022-01-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--347678c9-a852-50ac-8d5f-b0857aa591b2",
+        "indicator--94430413-e5e4-5874-97d1-6d6220130ec9",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--347678c9-a852-50ac-8d5f-b0857aa591b2",
+      "created": "2022-01-25T00:00:00.000Z",
+      "modified": "2022-01-25T00:00:00.000Z",
+      "name": "koreajjjjj.sportsontheweb.net",
+      "pattern": "[domain-name:value = 'koreajjjjj.sportsontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94430413-e5e4-5874-97d1-6d6220130ec9",
+      "created": "2022-01-25T00:00:00.000Z",
+      "modified": "2022-01-25T00:00:00.000Z",
+      "name": "yulsohnyonsei.medianewsonline.com",
+      "pattern": "[domain-name:value = 'yulsohnyonsei.medianewsonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-01-25T00:00:00.000Z",
+      "modified": "2022-01-25T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

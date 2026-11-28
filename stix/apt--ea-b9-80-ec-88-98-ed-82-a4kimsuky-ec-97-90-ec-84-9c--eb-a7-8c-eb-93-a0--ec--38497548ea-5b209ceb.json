@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--2e0d4404-e19a-5c97-b71a-cec4584b4c46",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--33cfc845-6215-547a-b294-ba086e0c062e",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "Malware Created by APT Kimsuky - pay.bat (2024.11.27)",
+      "published": "2024-12-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cdf58031-53dc-5095-b53e-7609aa5df9e0",
+        "indicator--b57a03b4-3df0-56ac-9318-dc97c011a469",
+        "indicator--e7eac6b7-c22b-58f0-8c30-b9f5ba66e329",
+        "indicator--247b632e-96ba-5f0d-b4d2-a5fef0747e5a",
+        "indicator--9a852675-ab27-5d2f-8d63-4fc370fc0a04",
+        "indicator--234c0bf6-ea67-5337-9b7a-0c7bf04bf276",
+        "indicator--f4d1afe9-45b5-5276-920a-c7c0775313a9",
+        "indicator--3d78d617-2dbb-5dd6-80db-9dabf8b4135a",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cdf58031-53dc-5095-b53e-7609aa5df9e0",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "8e0eb0d36bfd4e28ec6a10acccf899740df7048451229b84715e475e3c91347b",
+      "pattern": "[file:hashes.'SHA-256' = '8e0eb0d36bfd4e28ec6a10acccf899740df7048451229b84715e475e3c91347b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b57a03b4-3df0-56ac-9318-dc97c011a469",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "b262ac518c0114f414aaedbb4ef7c728",
+      "pattern": "[file:hashes.MD5 = 'b262ac518c0114f414aaedbb4ef7c728']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7eac6b7-c22b-58f0-8c30-b9f5ba66e329",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "fd02470c6cc4ceb5fad3589d02e5148a8c738b83",
+      "pattern": "[file:hashes.'SHA-1' = 'fd02470c6cc4ceb5fad3589d02e5148a8c738b83']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--247b632e-96ba-5f0d-b4d2-a5fef0747e5a",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "http://dl.dropboxusercontent.com/scl/fi/dkuamlrlsrbygso1swn8p/santa2-f.txt?rlkey=r8fe0viie(r)1mwv9azk5awy5s9&st=yvqqfdfy&dl=0",
+      "pattern": "[url:value = 'http://dl.dropboxusercontent.com/scl/fi/dkuamlrlsrbygso1swn8p/santa2-f.txt?rlkey=r8fe0viie(r)1mwv9azk5awy5s9&st=yvqqfdfy&dl=0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a852675-ab27-5d2f-8d63-4fc370fc0a04",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "http://dl.dropboxusercontent.com/scl/fi/g7mcshkx3qmo5mvytf2ct/santa2-x.txt?rlkey=5nbbqe(g)c5a77r76hiym6s9y2h&st=727cs1mx&dl=0",
+      "pattern": "[url:value = 'http://dl.dropboxusercontent.com/scl/fi/g7mcshkx3qmo5mvytf2ct/santa2-x.txt?rlkey=5nbbqe(g)c5a77r76hiym6s9y2h&st=727cs1mx&dl=0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--234c0bf6-ea67-5337-9b7a-0c7bf04bf276",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/dkuamlrlsrbygso1swn8p/santa2-f.txt?rlkey=r8fe0viie(r)1mwv9azk5awy5s9&st=yvqqfdfy&dl=0",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/dkuamlrlsrbygso1swn8p/santa2-f.txt?rlkey=r8fe0viie(r)1mwv9azk5awy5s9&st=yvqqfdfy&dl=0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4d1afe9-45b5-5276-920a-c7c0775313a9",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/g7mcshkx3qmo5mvytf2ct/santa2-x.txt",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/g7mcshkx3qmo5mvytf2ct/santa2-x.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d78d617-2dbb-5dd6-80db-9dabf8b4135a",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/g7mcshkx3qmo5mvytf2ct/santa2-x.txt?rlkey=5nbbqegc5a77r76hiy(m)6s9y2h&st=727cs1mx&dl=0",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/g7mcshkx3qmo5mvytf2ct/santa2-x.txt?rlkey=5nbbqegc5a77r76hiy(m)6s9y2h&st=727cs1mx&dl=0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-12-05T00:00:00.000Z",
+      "modified": "2024-12-05T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

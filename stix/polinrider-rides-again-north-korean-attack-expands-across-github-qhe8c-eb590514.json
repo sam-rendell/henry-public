@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--706e535b-9147-5122-9092-43291c565ea2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0d8141a5-d96b-51b3-b466-87d707721adb",
+      "created": "2026-04-12T00:00:00.000Z",
+      "modified": "2026-04-12T00:00:00.000Z",
+      "name": "PolinRider Rides Again: North Korean Attack Expands Across GitHub",
+      "published": "2026-04-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d09022f3-5d06-5154-95c1-92f9e94337bc",
+        "indicator--78cebbdc-58c1-568d-ba21-279f580fb49b",
+        "indicator--81b1d3f3-51c8-505f-99c1-215c264cda29",
+        "indicator--f133eddc-4eed-5181-835c-8558f55b29e9",
+        "indicator--9e259b30-ff2b-5470-b1d6-067a08e12757",
+        "indicator--25e8ce96-658b-59b8-9cbd-3fcae5c94daa",
+        "indicator--38bd8ee9-f075-51ca-b7e1-3ac4312f9da9",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d09022f3-5d06-5154-95c1-92f9e94337bc",
+      "created": "2026-04-12T00:00:00.000Z",
+      "modified": "2026-04-12T00:00:00.000Z",
+      "name": "default-configuration.vercel.app",
+      "pattern": "[domain-name:value = 'default-configuration.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--78cebbdc-58c1-568d-ba21-279f580fb49b",
+      "created": "2026-04-12T00:00:00.000Z",
+      "modified": "2026-04-12T00:00:00.000Z",
+      "name": "https://vscode-extension-260120.vercel.app/task/mac",
+      "pattern": "[url:value = 'https://vscode-extension-260120.vercel.app/task/mac']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81b1d3f3-51c8-505f-99c1-215c264cda29",
+      "created": "2026-04-12T00:00:00.000Z",
+      "modified": "2026-04-12T00:00:00.000Z",
+      "name": "vscode-bootstrapper.vercel.app",
+      "pattern": "[domain-name:value = 'vscode-bootstrapper.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f133eddc-4eed-5181-835c-8558f55b29e9",
+      "created": "2026-04-12T00:00:00.000Z",
+      "modified": "2026-04-12T00:00:00.000Z",
+      "name": "vscode-extension-260120.vercel.app",
+      "pattern": "[domain-name:value = 'vscode-extension-260120.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e259b30-ff2b-5470-b1d6-067a08e12757",
+      "created": "2026-04-12T00:00:00.000Z",
+      "modified": "2026-04-12T00:00:00.000Z",
+      "name": "vscode-load-config.vercel.app",
+      "pattern": "[domain-name:value = 'vscode-load-config.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25e8ce96-658b-59b8-9cbd-3fcae5c94daa",
+      "created": "2026-04-12T00:00:00.000Z",
+      "modified": "2026-04-12T00:00:00.000Z",
+      "name": "vscode-settings-bootstrap.vercel.app",
+      "pattern": "[domain-name:value = 'vscode-settings-bootstrap.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38bd8ee9-f075-51ca-b7e1-3ac4312f9da9",
+      "created": "2026-04-12T00:00:00.000Z",
+      "modified": "2026-04-12T00:00:00.000Z",
+      "name": "vscode-settings-config.vercel.app",
+      "pattern": "[domain-name:value = 'vscode-settings-config.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-04-12T00:00:00.000Z",
+      "modified": "2026-04-12T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-04-12T00:00:00.000Z",
+      "modified": "2026-04-12T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

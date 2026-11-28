@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--fe044df3-ef7c-5af4-8f3d-ce9f3c4f0b5e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7c6a6173-0341-54e8-944d-5ab5715bf854",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "Emulating Kimsuky's Initial Access",
+      "published": "2026-06-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a19cf493-83c3-5ad1-af2a-ecd7f62fc06d",
+        "indicator--344c86ca-8d21-5416-be7d-fa9a38d44a4e",
+        "indicator--75edddb8-a6da-596b-a220-b83846c87ad4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a19cf493-83c3-5ad1-af2a-ecd7f62fc06d",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/6gewcv66294g5rajzf4i5/sample.pdf?rlkey=u77i3v94lbuit7ohc9304t53b&st=oe1qvxlg&dl=0",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/6gewcv66294g5rajzf4i5/sample.pdf?rlkey=u77i3v94lbuit7ohc9304t53b&st=oe1qvxlg&dl=0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--344c86ca-8d21-5416-be7d-fa9a38d44a4e",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/8dl19w6lcnm14r7u7a42s/task.ps1?rlkey=e09amufzrb3aejgh8jxy00mpr&st=mflycyna&dl=0",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/8dl19w6lcnm14r7u7a42s/task.ps1?rlkey=e09amufzrb3aejgh8jxy00mpr&st=mflycyna&dl=0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--75edddb8-a6da-596b-a220-b83846c87ad4",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/uaeoiljnmcjww6j23g462/browser.pdf?rlkey=s8bx58e6w9gy0r4mxi1i6de3v&st=xd7iy12o&dl=0",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/uaeoiljnmcjww6j23g462/browser.pdf?rlkey=s8bx58e6w9gy0r4mxi1i6de3v&st=xd7iy12o&dl=0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

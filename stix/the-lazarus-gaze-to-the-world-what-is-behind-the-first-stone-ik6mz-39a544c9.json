@@ -1,0 +1,129 @@
+{
+  "type": "bundle",
+  "id": "bundle--70b7e9db-af8a-5e6a-9976-fb5942cda930",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--482f0334-0057-5228-aa1d-0d49e3c34cbc",
+      "created": "2019-11-05T00:00:00.000Z",
+      "modified": "2019-11-05T00:00:00.000Z",
+      "name": "THE LAZARUS’ GAZE TO THE WORLD: WHAT IS BEHIND THE FIRST STONE ?",
+      "published": "2019-11-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9f88f08d-73c2-5001-87a2-38614cc3ad30",
+        "indicator--beb7c40a-979b-548c-8d6e-cc29fc5b0a13",
+        "indicator--bfde6053-cdfe-5349-b22c-1dd1cc58c0fa",
+        "indicator--0ccd26b5-c952-5535-bc75-cd5e4e6cdfb0",
+        "indicator--615b5e1a-fcf2-561f-9c58-d1fa6a204c82",
+        "indicator--8a6f2fa9-ce80-521e-93a4-c2576410c945",
+        "indicator--2e6fe1c8-147e-5ed5-ba66-08c8d69dfedc",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f88f08d-73c2-5001-87a2-38614cc3ad30",
+      "created": "2019-11-05T00:00:00.000Z",
+      "modified": "2019-11-05T00:00:00.000Z",
+      "name": "193.70.64.163",
+      "pattern": "[ipv4-addr:value = '193.70.64.163']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--beb7c40a-979b-548c-8d6e-cc29fc5b0a13",
+      "created": "2019-11-05T00:00:00.000Z",
+      "modified": "2019-11-05T00:00:00.000Z",
+      "name": "1a172d92638e6fdb2858dcca7a78d4b03c424b7f14be75c2fd479f59049bc5f9",
+      "pattern": "[file:hashes.'SHA-256' = '1a172d92638e6fdb2858dcca7a78d4b03c424b7f14be75c2fd479f59049bc5f9']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bfde6053-cdfe-5349-b22c-1dd1cc58c0fa",
+      "created": "2019-11-05T00:00:00.000Z",
+      "modified": "2019-11-05T00:00:00.000Z",
+      "name": "26a2fa7b45a455c311fd57875d8231c853ea4399be7b9344f2136030b2edc4aa",
+      "pattern": "[file:hashes.'SHA-256' = '26a2fa7b45a455c311fd57875d8231c853ea4399be7b9344f2136030b2edc4aa']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ccd26b5-c952-5535-bc75-cd5e4e6cdfb0",
+      "created": "2019-11-05T00:00:00.000Z",
+      "modified": "2019-11-05T00:00:00.000Z",
+      "name": "adf86d77eb4064c52a3e4fb3f1c3218ee2b7de2b1780b81c612886d72aa9c923",
+      "pattern": "[file:hashes.'SHA-256' = 'adf86d77eb4064c52a3e4fb3f1c3218ee2b7de2b1780b81c612886d72aa9c923']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--615b5e1a-fcf2-561f-9c58-d1fa6a204c82",
+      "created": "2019-11-05T00:00:00.000Z",
+      "modified": "2019-11-05T00:00:00.000Z",
+      "name": "b018639e9a5f3b2b9c257b83ee51a3f77bbec1a984db13d1c00e0cc77704abb4",
+      "pattern": "[file:hashes.'SHA-256' = 'b018639e9a5f3b2b9c257b83ee51a3f77bbec1a984db13d1c00e0cc77704abb4']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a6f2fa9-ce80-521e-93a4-c2576410c945",
+      "created": "2019-11-05T00:00:00.000Z",
+      "modified": "2019-11-05T00:00:00.000Z",
+      "name": "curiofirenze.com",
+      "pattern": "[domain-name:value = 'curiofirenze.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e6fe1c8-147e-5ed5-ba66-08c8d69dfedc",
+      "created": "2019-11-05T00:00:00.000Z",
+      "modified": "2019-11-05T00:00:00.000Z",
+      "name": "ec254c40abff00b104a949f07b7b64235fc395ecb9311eb4020c1c4da0e6b5c4",
+      "pattern": "[file:hashes.'SHA-256' = 'ec254c40abff00b104a949f07b7b64235fc395ecb9311eb4020c1c4da0e6b5c4']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2019-11-05T00:00:00.000Z",
+      "modified": "2019-11-05T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2019-11-05T00:00:00.000Z",
+      "modified": "2019-11-05T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-11-05T00:00:00.000Z",
+      "modified": "2019-11-05T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

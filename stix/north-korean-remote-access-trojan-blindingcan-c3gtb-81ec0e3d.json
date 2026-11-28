@@ -1,0 +1,168 @@
+{
+  "type": "bundle",
+  "id": "bundle--4872cc25-2fcc-5090-b1e9-a069c746b5be",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--88cd7541-0e76-5639-bc76-6bc71bbd6181",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "North Korean Remote Access Trojan: BLINDINGCAN",
+      "published": "2020-08-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ffcc1e7e-1d42-5a87-b4a8-1b70ce31c47a",
+        "indicator--85af9750-483d-5c6c-bde0-3a19469b6b6c",
+        "indicator--bf22f768-c2d5-5905-90e8-bf809b3952a5",
+        "indicator--69160a4e-9cc7-5fa3-bbf4-172d832dd44c",
+        "indicator--427bb5cb-186a-5843-ab29-2c7777eb8360",
+        "indicator--f8cd36d2-518a-575f-aec8-237b8c44405a",
+        "indicator--abab1776-e2bf-593f-8d83-47417cd29a82",
+        "indicator--8a6f2fa9-ce80-521e-93a4-c2576410c945",
+        "indicator--0073b2d9-babf-582d-a400-f6c25163fab9",
+        "indicator--1bc42e15-e1d8-5da7-9470-7e43a607c8a4",
+        "indicator--474eb900-9cc4-502e-9a82-5ba39b0fead9",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ffcc1e7e-1d42-5a87-b4a8-1b70ce31c47a",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "54.241.91.49",
+      "pattern": "[ipv4-addr:value = '54.241.91.49']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85af9750-483d-5c6c-bde0-3a19469b6b6c",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "58027c80c6502327863ddca28c31d352e5707f5903340b9e6ccc0997fcb9631d",
+      "pattern": "[file:hashes.'SHA-256' = '58027c80c6502327863ddca28c31d352e5707f5903340b9e6ccc0997fcb9631d']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf22f768-c2d5-5905-90e8-bf809b3952a5",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "6a3446b8a47f0ab4f536015218b22653fff8b18c595fbc5b0c09d857eba7c7a1",
+      "pattern": "[file:hashes.'SHA-256' = '6a3446b8a47f0ab4f536015218b22653fff8b18c595fbc5b0c09d857eba7c7a1']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69160a4e-9cc7-5fa3-bbf4-172d832dd44c",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "7933716892e0d6053057f5f2df0ccadf5b06dc739fea79ee533dd0cec98ca971",
+      "pattern": "[file:hashes.'SHA-256' = '7933716892e0d6053057f5f2df0ccadf5b06dc739fea79ee533dd0cec98ca971']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--427bb5cb-186a-5843-ab29-2c7777eb8360",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "anca-aste.it",
+      "pattern": "[domain-name:value = 'anca-aste.it']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8cd36d2-518a-575f-aec8-237b8c44405a",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "automercado.co.cr",
+      "pattern": "[domain-name:value = 'automercado.co.cr']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abab1776-e2bf-593f-8d83-47417cd29a82",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "b70e66d387e42f5f04b69b9eb15306036702ab8a50b16f5403289b5388292db9",
+      "pattern": "[file:hashes.'SHA-256' = 'b70e66d387e42f5f04b69b9eb15306036702ab8a50b16f5403289b5388292db9']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a6f2fa9-ce80-521e-93a4-c2576410c945",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "curiofirenze.com",
+      "pattern": "[domain-name:value = 'curiofirenze.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0073b2d9-babf-582d-a400-f6c25163fab9",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "e7aa0237fc3db67a96ebd877806a2c88",
+      "pattern": "[file:hashes.MD5 = 'e7aa0237fc3db67a96ebd877806a2c88']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bc42e15-e1d8-5da7-9470-7e43a607c8a4",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "https://www.automercado.co.cr/empleo/css/main.jsp",
+      "pattern": "[url:value = 'https://www.automercado.co.cr/empleo/css/main.jsp']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--474eb900-9cc4-502e-9a82-5ba39b0fead9",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "https://www.curiofirenze.com/include/inc-site.asp",
+      "pattern": "[url:value = 'https://www.curiofirenze.com/include/inc-site.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2020-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-08-19T00:00:00.000Z",
+      "modified": "2020-08-19T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

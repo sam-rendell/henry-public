@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--c4e624ae-b768-50d0-badb-c370643afd51",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--144674f3-f936-5784-8f89-809dbe8a407c",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "Axios npm Supply Chain Attack - Cross-Platform RAT Deployed via Compromised Maintainer Account",
+      "published": "2026-04-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+        "indicator--0db5a78d-87bf-5695-9184-f909810d4159",
+        "indicator--41f24d15-0526-542c-aa2e-8aae186397c9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "142.11.206.73",
+      "pattern": "[ipv4-addr:value = '142.11.206.73']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0db5a78d-87bf-5695-9184-f909810d4159",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "ifstap@proton.me",
+      "pattern": "[email-addr:value = 'ifstap@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "sfrclak.com",
+      "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    }
+  ]
+}

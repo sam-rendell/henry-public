@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--2d007c9e-5d21-521d-bb44-2bd9097f3e9a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--82058717-205f-5d83-8893-44ccbeacb91a",
+      "created": "2022-03-30T00:00:00.000Z",
+      "modified": "2022-03-30T00:00:00.000Z",
+      "name": "Word document APT attack disguised as donation receipt for Uljin forest fire damage (Kimsuky)",
+      "published": "2022-03-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e69d5afe-2242-5af7-95c6-49ec8d0d909e",
+        "indicator--ac8fb9ad-a5da-51ca-880a-2d3211635434",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e69d5afe-2242-5af7-95c6-49ec8d0d909e",
+      "created": "2022-03-30T00:00:00.000Z",
+      "modified": "2022-03-30T00:00:00.000Z",
+      "name": "http://nomonth-man.com/dfg04/%computername%.txt",
+      "pattern": "[url:value = 'http://nomonth-man.com/dfg04/%computername%.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac8fb9ad-a5da-51ca-880a-2d3211635434",
+      "created": "2022-03-30T00:00:00.000Z",
+      "modified": "2022-03-30T00:00:00.000Z",
+      "name": "nomonth-man.com",
+      "pattern": "[domain-name:value = 'nomonth-man.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-03-30T00:00:00.000Z",
+      "modified": "2022-03-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

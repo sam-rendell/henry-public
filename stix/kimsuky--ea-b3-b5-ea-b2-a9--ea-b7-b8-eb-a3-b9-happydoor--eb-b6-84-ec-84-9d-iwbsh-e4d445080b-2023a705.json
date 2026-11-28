@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--b04d0417-bd02-5f90-8548-73a8ce7cabc1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cf849568-ef1d-5429-bb80-a2cf0fc81ba8",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "Analysis of Kimsuky attack group HappyDoor",
+      "published": "2025-08-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--57f2a972-1dc1-5f04-bc11-abeb273e50ef",
+        "indicator--c3326e5e-be2d-52e0-af69-829008595b6a",
+        "indicator--708e5e68-bc02-5f8d-af88-390406c319ac",
+        "indicator--c44a999e-7f50-5687-954c-7ddac25888fe",
+        "indicator--2cc49ea8-befa-5332-ad9e-8bfd8e07674d",
+        "indicator--d48ae713-8c2b-5a1d-ba7e-9f0cff47be0f",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57f2a972-1dc1-5f04-bc11-abeb273e50ef",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "67.217.62.222",
+      "pattern": "[ipv4-addr:value = '67.217.62.222']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3326e5e-be2d-52e0-af69-829008595b6a",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "d.appz.p-e.kr",
+      "pattern": "[domain-name:value = 'd.appz.p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--708e5e68-bc02-5f8d-af88-390406c319ac",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "http://67.217.62.222",
+      "pattern": "[url:value = 'http://67.217.62.222']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c44a999e-7f50-5687-954c-7ddac25888fe",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "http://d.appz.p-e.kr/index.php",
+      "pattern": "[url:value = 'http://d.appz.p-e.kr/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2cc49ea8-befa-5332-ad9e-8bfd8e07674d",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "http://u.appw.p-e.kr/index.php",
+      "pattern": "[url:value = 'http://u.appw.p-e.kr/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d48ae713-8c2b-5a1d-ba7e-9f0cff47be0f",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "u.appw.p-e.kr",
+      "pattern": "[domain-name:value = 'u.appw.p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

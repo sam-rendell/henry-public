@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--79a4929c-8b86-5320-bde9-8fe78024869f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9122d167-5fe7-5013-b0a2-b33e326cd57d",
+      "created": "2019-06-04T00:00:00.000Z",
+      "modified": "2019-06-04T00:00:00.000Z",
+      "name": "Lazarus Group: a mahjong game played with different sets of tiles",
+      "published": "2019-06-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--700651a5-f06d-588e-9467-3d7951805960",
+        "indicator--4797aab0-9778-5ba5-a322-fb7d1bce3144",
+        "indicator--b8595441-1b69-5ac8-8028-9b84ec4f5e3f",
+        "indicator--33eacdc6-c61c-57f0-8e06-8475d9b7f68e",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--700651a5-f06d-588e-9467-3d7951805960",
+      "created": "2019-06-04T00:00:00.000Z",
+      "modified": "2019-06-04T00:00:00.000Z",
+      "name": "http://vip95.ddns.net:7310",
+      "pattern": "[url:value = 'http://vip95.ddns.net:7310']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4797aab0-9778-5ba5-a322-fb7d1bce3144",
+      "created": "2019-06-04T00:00:00.000Z",
+      "modified": "2019-06-04T00:00:00.000Z",
+      "name": "lovebet.publicvm.com",
+      "pattern": "[domain-name:value = 'lovebet.publicvm.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8595441-1b69-5ac8-8028-9b84ec4f5e3f",
+      "created": "2019-06-04T00:00:00.000Z",
+      "modified": "2019-06-04T00:00:00.000Z",
+      "name": "vip95.ddns.com",
+      "pattern": "[domain-name:value = 'vip95.ddns.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33eacdc6-c61c-57f0-8e06-8475d9b7f68e",
+      "created": "2019-06-04T00:00:00.000Z",
+      "modified": "2019-06-04T00:00:00.000Z",
+      "name": "vip95.ddns.net",
+      "pattern": "[domain-name:value = 'vip95.ddns.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2019-06-04T00:00:00.000Z",
+      "modified": "2019-06-04T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-06-04T00:00:00.000Z",
+      "modified": "2019-06-04T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

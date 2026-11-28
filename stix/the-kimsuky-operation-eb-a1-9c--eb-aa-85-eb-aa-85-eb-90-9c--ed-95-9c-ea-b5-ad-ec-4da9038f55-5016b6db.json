@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--2c8f3da0-cf72-50a0-a011-64d66cf8b6b8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d5ecf686-75f1-5fa4-ab39-6ff60149186d",
+      "created": "2013-09-12T00:00:00.000Z",
+      "modified": "2013-09-12T00:00:00.000Z",
+      "name": "APT attack targeting South Korea named The \"Kimsuky\" Operation",
+      "published": "2013-09-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c74055fb-b57d-5f86-8580-f8216e4589da",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c74055fb-b57d-5f86-8580-f8216e4589da",
+      "created": "2013-09-12T00:00:00.000Z",
+      "modified": "2013-09-12T00:00:00.000Z",
+      "name": "mail.bg",
+      "pattern": "[domain-name:value = 'mail.bg']",
+      "pattern_type": "stix",
+      "valid_from": "2013-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2013-09-12T00:00:00.000Z",
+      "modified": "2013-09-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

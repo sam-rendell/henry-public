@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--8106dd0a-b386-5bf8-9cdc-1c1c7e951ed4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--20b0f26f-932b-5589-ae1d-3242804f33b7",
+      "created": "2021-01-26T00:00:00.000Z",
+      "modified": "2021-01-26T00:00:00.000Z",
+      "name": "Operation Breaking the Shell – Revealing the Lazarus (APT-C-26) group's targeted attacks against security researchers",
+      "published": "2021-01-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--06016065-0338-514e-8e76-e2706b3ea3f2",
+        "indicator--b4270721-1e7b-5987-8134-a13911f845a8",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06016065-0338-514e-8e76-e2706b3ea3f2",
+      "created": "2021-01-26T00:00:00.000Z",
+      "modified": "2021-01-26T00:00:00.000Z",
+      "name": "35545d891ea9370dfef9a8a2ab1cf95d",
+      "pattern": "[file:hashes.MD5 = '35545d891ea9370dfef9a8a2ab1cf95d']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4270721-1e7b-5987-8134-a13911f845a8",
+      "created": "2021-01-26T00:00:00.000Z",
+      "modified": "2021-01-26T00:00:00.000Z",
+      "name": "blog.br0vvnn.io",
+      "pattern": "[domain-name:value = 'blog.br0vvnn.io']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2021-01-26T00:00:00.000Z",
+      "modified": "2021-01-26T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-01-26T00:00:00.000Z",
+      "modified": "2021-01-26T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

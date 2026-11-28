@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--d0d408f1-f04e-56b9-858a-87e0ed27251f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f79bd5b7-c61d-56f5-a6d3-f5d5bcc4ccd0",
+      "created": "2022-07-29T00:00:00.000Z",
+      "modified": "2022-07-29T00:00:00.000Z",
+      "name": "North Korean hacking group conducts APT attacks targeting South Korean defense and security experts",
+      "published": "2022-07-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e8d9f644-4361-5129-9d99-a03849b04fa0",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8d9f644-4361-5129-9d99-a03849b04fa0",
+      "created": "2022-07-29T00:00:00.000Z",
+      "modified": "2022-07-29T00:00:00.000Z",
+      "name": "freunkown1.sportsontheweb.net",
+      "pattern": "[domain-name:value = 'freunkown1.sportsontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-07-29T00:00:00.000Z",
+      "modified": "2022-07-29T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-07-29T00:00:00.000Z",
+      "modified": "2022-07-29T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "type": "bundle",
+  "id": "bundle--12d226a3-5e2e-5e65-9bcd-8740bfbe475e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2fcabd55-bef5-5a8b-98f9-c5843bf6a126",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "140+ Mastra npm Packages Compromised in Coordinated Supply Chain Attack",
+      "published": "2026-06-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c2c459e4-d36a-5d77-a233-08a0cb8e8c9a",
+        "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
+        "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+        "indicator--644725eb-bd79-54a3-819f-463e29c00622",
+        "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2c459e4-d36a-5d77-a233-08a0cb8e8c9a",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "221c45a790dec2a296af57969e1165a16f8f49733aeab64c0bbd768d9943badf",
+      "pattern": "[file:hashes.'SHA-256' = '221c45a790dec2a296af57969e1165a16f8f49733aeab64c0bbd768d9943badf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "23.254.164.123",
+      "pattern": "[ipv4-addr:value = '23.254.164.123']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "23.254.164.92",
+      "pattern": "[ipv4-addr:value = '23.254.164.92']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--644725eb-bd79-54a3-819f-463e29c00622",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "b122a9873bedf145ae2a7fd024b5f309007dbb025149f4dc4ac3f7e4f32a36a4",
+      "pattern": "[file:hashes.'SHA-256' = 'b122a9873bedf145ae2a7fd024b5f309007dbb025149f4dc4ac3f7e4f32a36a4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "https://23.254.164.92:8000/update/49890878",
+      "pattern": "[url:value = 'https://23.254.164.92:8000/update/49890878']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    }
+  ]
+}

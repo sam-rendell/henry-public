@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--7c351732-06c7-5a16-804a-f455dd1fe3cd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d998005c-31f4-5dbd-bcca-142665c3472f",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "Malware by North Korea's Kimsuky Disguised as a Capital Gains Tax Base Return and Payment Calculation Form - out.lnk (2024.11.26)",
+      "published": "2024-11-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--26f15b0d-1db7-51e4-91bf-3655bcf0929f",
+        "indicator--09bd06ed-6cdb-5da9-8578-0de2790674a5",
+        "indicator--0edb9879-f486-5c2f-aefd-6b7f96060dcc",
+        "indicator--49258e85-d0b0-55af-9404-85e57c2862a3",
+        "indicator--d5781198-85a8-5e16-9761-1265e2f6f136",
+        "indicator--9ddd58e2-8646-5d77-a020-73a707e4cdca",
+        "indicator--3ef9ff4f-0ca2-5a1d-afd0-33e2f0175de6",
+        "indicator--e2219357-ff29-5f09-95e9-8bf7a566fbbe",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26f15b0d-1db7-51e4-91bf-3655bcf0929f",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "4bdbf8733e178d50f1763d5999b58bb889138f43",
+      "pattern": "[file:hashes.'SHA-1' = '4bdbf8733e178d50f1763d5999b58bb889138f43']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09bd06ed-6cdb-5da9-8578-0de2790674a5",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "adcd2bcd43a6f495facfe31e71d4e2b8",
+      "pattern": "[file:hashes.MD5 = 'adcd2bcd43a6f495facfe31e71d4e2b8']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0edb9879-f486-5c2f-aefd-6b7f96060dcc",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "f5740e4027ad48231f199b18b8ae15a1343b282693ca98ae4b913fdd46472171",
+      "pattern": "[file:hashes.'SHA-256' = 'f5740e4027ad48231f199b18b8ae15a1343b282693ca98ae4b913fdd46472171']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49258e85-d0b0-55af-9404-85e57c2862a3",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/4qmp7p8fkmfwfsltt6imb/0607online.pdf",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/4qmp7p8fkmfwfsltt6imb/0607online.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5781198-85a8-5e16-9761-1265e2f6f136",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/d4s8robtqd5evj0mr9hga/0607online-f.txt",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/d4s8robtqd5evj0mr9hga/0607online-f.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ddd58e2-8646-5d77-a020-73a707e4cdca",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/g5g",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/g5g']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ef9ff4f-0ca2-5a1d-afd0-33e2f0175de6",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/g5gd7cl9g07slntq91qys/0607online-(x.)txt",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/g5gd7cl9g07slntq91qys/0607online-(x.)txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2219357-ff29-5f09-95e9-8bf7a566fbbe",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/g5gd7cl9g07slntq91qys/0607online-x.txt?rlkey=5z93p4sa0tvm0ueqg884ip9gy&st=fxiijkll&dl=0",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/g5gd7cl9g07slntq91qys/0607online-x.txt?rlkey=5z93p4sa0tvm0ueqg884ip9gy&st=fxiijkll&dl=0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

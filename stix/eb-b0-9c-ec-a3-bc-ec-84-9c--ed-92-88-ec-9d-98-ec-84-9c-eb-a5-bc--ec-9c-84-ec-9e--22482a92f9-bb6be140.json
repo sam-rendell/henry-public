@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--bc01071c-bee8-55fe-bc85-39d5f64d1ce3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--eae69e03-4f98-5bde-b966-65479b20ce4a",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "AppleSeed distribution disguised as purchase orders and approval documents",
+      "published": "2022-06-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bf367105-434c-5806-8f6b-497ce335e31d",
+        "indicator--8ada76d3-cf31-582f-95e0-f0dc25bb6448",
+        "indicator--0258abb6-71e1-590c-9cbc-2fabfea3781e",
+        "indicator--26f98bcb-1c17-555f-829e-817978811eb0",
+        "indicator--03da9d5b-f92f-53c0-bc19-47e5077dc2e7",
+        "indicator--32415701-0727-58a5-8dde-d019174edd0c",
+        "indicator--d66c512d-b300-5b75-a643-483e675181c8",
+        "indicator--151ad508-2c3b-5d27-95bb-7c56fc97d032",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf367105-434c-5806-8f6b-497ce335e31d",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "1ae2e46aac55e7f92c72b56b387bc945",
+      "pattern": "[file:hashes.MD5 = '1ae2e46aac55e7f92c72b56b387bc945']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ada76d3-cf31-582f-95e0-f0dc25bb6448",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "67e7e8600a57e9430a43bf8c5f98c6bd",
+      "pattern": "[file:hashes.MD5 = '67e7e8600a57e9430a43bf8c5f98c6bd']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0258abb6-71e1-590c-9cbc-2fabfea3781e",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "7d445b39a090b486aaa002b282b4d8cb",
+      "pattern": "[file:hashes.MD5 = '7d445b39a090b486aaa002b282b4d8cb']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26f98bcb-1c17-555f-829e-817978811eb0",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "dirwear.000webhostapp.com",
+      "pattern": "[domain-name:value = 'dirwear.000webhostapp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03da9d5b-f92f-53c0-bc19-47e5077dc2e7",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "ec9dcef04c5c89d6107d23b0668cc1c1",
+      "pattern": "[file:hashes.MD5 = 'ec9dcef04c5c89d6107d23b0668cc1c1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32415701-0727-58a5-8dde-d019174edd0c",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "gerter.getenjoyment.net",
+      "pattern": "[domain-name:value = 'gerter.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d66c512d-b300-5b75-a643-483e675181c8",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "http://dirwear.000webhostapp.com",
+      "pattern": "[url:value = 'http://dirwear.000webhostapp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--151ad508-2c3b-5d27-95bb-7c56fc97d032",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "http://gerter.getenjoyment.net",
+      "pattern": "[url:value = 'http://gerter.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

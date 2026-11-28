@@ -1,0 +1,216 @@
+{
+  "type": "bundle",
+  "id": "bundle--f6fdea84-3f15-50da-844f-24cdae6853ee",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f6615f3d-9003-522f-9412-0cd6476bce8c",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "Warning about a North Korea-linked hacking campaign impersonating Summitz NFT rewards for foreign currency earning",
+      "published": "2022-07-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1b7a4fd9-9f16-5599-bbd9-a80649182c97",
+        "indicator--4768e9d2-174f-55aa-a1fa-d963c7b5820a",
+        "indicator--07435e81-d254-50f7-a762-94720347dd1d",
+        "indicator--4aa5e237-d99a-5b17-a416-d553fea570bc",
+        "indicator--42041675-684f-5a64-9827-0455162d154f",
+        "indicator--a7bf03e0-ddcf-50d8-880e-4699ee1bc8be",
+        "indicator--44c71bef-594f-59d2-9f6d-18fde601ffb6",
+        "indicator--e0d6d7cd-7c9e-5ba6-8a3f-15cb5dc38479",
+        "indicator--bba8c518-9fa3-5b22-b255-dff076123b89",
+        "indicator--b5d653ca-095f-5a1d-a87c-2954f603cbd9",
+        "indicator--587cf36b-507c-569f-8f41-5af52d49f5dd",
+        "indicator--39493972-6e32-5a8d-b3eb-0c8e84534a18",
+        "indicator--8bb758a0-cc04-5792-b859-6d626068ccd6",
+        "indicator--10e33f06-56fb-5ecd-a565-34b0754cdfcc",
+        "indicator--8b829afa-dc5b-5f19-bfe8-83b415d71eec",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b7a4fd9-9f16-5599-bbd9-a80649182c97",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "cdndaum.online",
+      "pattern": "[domain-name:value = 'cdndaum.online']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4768e9d2-174f-55aa-a1fa-d963c7b5820a",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "com-checking.link",
+      "pattern": "[domain-name:value = 'com-checking.link']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07435e81-d254-50f7-a762-94720347dd1d",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "com-info.store",
+      "pattern": "[domain-name:value = 'com-info.store']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4aa5e237-d99a-5b17-a416-d553fea570bc",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "com-pass.online",
+      "pattern": "[domain-name:value = 'com-pass.online']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42041675-684f-5a64-9827-0455162d154f",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "com-password.link",
+      "pattern": "[domain-name:value = 'com-password.link']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7bf03e0-ddcf-50d8-880e-4699ee1bc8be",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "com-silver.site",
+      "pattern": "[domain-name:value = 'com-silver.site']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44c71bef-594f-59d2-9f6d-18fde601ffb6",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "confirm-pw.link",
+      "pattern": "[domain-name:value = 'confirm-pw.link']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0d6d7cd-7c9e-5ba6-8a3f-15cb5dc38479",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "fullget888@gmail.com",
+      "pattern": "[email-addr:value = 'fullget888@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bba8c518-9fa3-5b22-b255-dff076123b89",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "lion.simba21@protonmail.com",
+      "pattern": "[email-addr:value = 'lion.simba21@protonmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5d653ca-095f-5a1d-a87c-2954f603cbd9",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "naveos.online",
+      "pattern": "[domain-name:value = 'naveos.online']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--587cf36b-507c-569f-8f41-5af52d49f5dd",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "navers.online",
+      "pattern": "[domain-name:value = 'navers.online']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39493972-6e32-5a8d-b3eb-0c8e84534a18",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "navers.store",
+      "pattern": "[domain-name:value = 'navers.store']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bb758a0-cc04-5792-b859-6d626068ccd6",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "nonghyup.website",
+      "pattern": "[domain-name:value = 'nonghyup.website']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10e33f06-56fb-5ecd-a565-34b0754cdfcc",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "private-banking-group.com",
+      "pattern": "[domain-name:value = 'private-banking-group.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b829afa-dc5b-5f19-bfe8-83b415d71eec",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "sslnaver.online",
+      "pattern": "[domain-name:value = 'sslnaver.online']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--722afc6b-041a-5a10-9985-69ab2af0129e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f4bf46f7-2ed0-584d-a1ec-6e4baea72476",
+      "created": "2021-03-10T00:00:00.000Z",
+      "modified": "2021-03-10T00:00:00.000Z",
+      "name": "Warning of rapid increase in targeted attacks targeting diplomatic and security experts, ‘Thallium' organization implicated",
+      "published": "2021-03-10T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d1d07575-c5d0-5363-a78d-11452396f9f4",
+        "indicator--6de3c2e9-3aac-517d-9fca-919908ecfdb4",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1d07575-c5d0-5363-a78d-11452396f9f4",
+      "created": "2021-03-10T00:00:00.000Z",
+      "modified": "2021-03-10T00:00:00.000Z",
+      "name": "quarez.atwebpages.com",
+      "pattern": "[domain-name:value = 'quarez.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6de3c2e9-3aac-517d-9fca-919908ecfdb4",
+      "created": "2021-03-10T00:00:00.000Z",
+      "modified": "2021-03-10T00:00:00.000Z",
+      "name": "yezu212.myartsonline.com",
+      "pattern": "[domain-name:value = 'yezu212.myartsonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-03-10T00:00:00.000Z",
+      "modified": "2021-03-10T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

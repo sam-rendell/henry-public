@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--866547b7-84bb-51ce-8984-5485bece8f8a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--565a63bf-a15a-5981-85e7-1117ec470b1a",
+      "created": "2024-08-24T00:00:00.000Z",
+      "modified": "2024-08-24T00:00:00.000Z",
+      "name": "Software Supply Chain Threat Landscape July 2024: PyPI, NPM, GitHub and macOS",
+      "published": "2024-08-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--795bdc4e-9766-543b-b735-7ede77ba7330",
+        "indicator--7e266171-a273-563e-be5f-cd5c19b6b2c4",
+        "indicator--e1e44396-7df0-5dd8-8840-6606c960c4d2",
+        "indicator--1042d2fe-8906-579e-ac10-37aed6fa4e79",
+        "indicator--5cd4d59b-1d75-5f6f-a2af-9a552bf5fae9",
+        "indicator--0dbc8b29-bb43-58c6-a846-1697f14fc3d3",
+        "indicator--7c36031e-6c5a-519f-babd-6cec1d11e5fc",
+        "indicator--1410e852-91bc-5308-9137-fc2bc69a34e2",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--795bdc4e-9766-543b-b735-7ede77ba7330",
+      "created": "2024-08-24T00:00:00.000Z",
+      "modified": "2024-08-24T00:00:00.000Z",
+      "name": "142.111.77.196",
+      "pattern": "[ipv4-addr:value = '142.111.77.196']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e266171-a273-563e-be5f-cd5c19b6b2c4",
+      "created": "2024-08-24T00:00:00.000Z",
+      "modified": "2024-08-24T00:00:00.000Z",
+      "name": "cryptocopedia.com",
+      "pattern": "[domain-name:value = 'cryptocopedia.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1e44396-7df0-5dd8-8840-6606c960c4d2",
+      "created": "2024-08-24T00:00:00.000Z",
+      "modified": "2024-08-24T00:00:00.000Z",
+      "name": "http://142.111.77.196/manage/manage.asp?id=745681",
+      "pattern": "[url:value = 'http://142.111.77.196/manage/manage.asp?id=745681']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1042d2fe-8906-579e-ac10-37aed6fa4e79",
+      "created": "2024-08-24T00:00:00.000Z",
+      "modified": "2024-08-24T00:00:00.000Z",
+      "name": "http://142.111.77.196/user/user.asp?id=237596",
+      "pattern": "[url:value = 'http://142.111.77.196/user/user.asp?id=237596']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5cd4d59b-1d75-5f6f-a2af-9a552bf5fae9",
+      "created": "2024-08-24T00:00:00.000Z",
+      "modified": "2024-08-24T00:00:00.000Z",
+      "name": "http://142.111.77.196/user/user.asp?id=518437",
+      "pattern": "[url:value = 'http://142.111.77.196/user/user.asp?id=518437']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0dbc8b29-bb43-58c6-a846-1697f14fc3d3",
+      "created": "2024-08-24T00:00:00.000Z",
+      "modified": "2024-08-24T00:00:00.000Z",
+      "name": "http://142.111.77.196/user/user.asp?id=g6a822b",
+      "pattern": "[url:value = 'http://142.111.77.196/user/user.asp?id=g6a822b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c36031e-6c5a-519f-babd-6cec1d11e5fc",
+      "created": "2024-08-24T00:00:00.000Z",
+      "modified": "2024-08-24T00:00:00.000Z",
+      "name": "https://cryptocopedia.com/explorer/search.asp?token=5032",
+      "pattern": "[url:value = 'https://cryptocopedia.com/explorer/search.asp?token=5032']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1410e852-91bc-5308-9137-fc2bc69a34e2",
+      "created": "2024-08-24T00:00:00.000Z",
+      "modified": "2024-08-24T00:00:00.000Z",
+      "name": "lucid.zeniths.0j@icloud.com",
+      "pattern": "[email-addr:value = 'lucid.zeniths.0j@icloud.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-08-24T00:00:00.000Z",
+      "modified": "2024-08-24T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

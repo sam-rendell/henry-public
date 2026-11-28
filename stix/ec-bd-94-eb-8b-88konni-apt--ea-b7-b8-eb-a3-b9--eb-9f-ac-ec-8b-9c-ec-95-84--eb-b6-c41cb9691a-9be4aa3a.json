@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--3deb7d29-e361-5c20-8c9a-b4047c332bc7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--256f8af8-5acb-568d-adc0-b83c857d95cf",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "Konni APT group carries out attacks using Russia-North Korea-South Korea trade and economic relations investment documents",
+      "published": "2019-09-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--91668f62-2d3c-590b-a0f4-2a9f21000cc0",
+        "indicator--e66411b8-46aa-51a8-8a09-dc2abf6c1305",
+        "indicator--297962b0-c00b-58f9-8a92-2cfe1e840240",
+        "indicator--715b61e9-45ca-5e10-983b-af573db091ba",
+        "indicator--d6bc354d-b786-53b9-a491-28a962e973db",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91668f62-2d3c-590b-a0f4-2a9f21000cc0",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "0c81b761f75047ccc4f41371fd8106d4",
+      "pattern": "[file:hashes.MD5 = '0c81b761f75047ccc4f41371fd8106d4']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e66411b8-46aa-51a8-8a09-dc2abf6c1305",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "clean.1apps.com",
+      "pattern": "[domain-name:value = 'clean.1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--297962b0-c00b-58f9-8a92-2cfe1e840240",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "handicap.eu5.org",
+      "pattern": "[domain-name:value = 'handicap.eu5.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--715b61e9-45ca-5e10-983b-af573db091ba",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "http://panda2019.eu5.org/1.txt",
+      "pattern": "[url:value = 'http://panda2019.eu5.org/1.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6bc354d-b786-53b9-a491-28a962e973db",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "panda2019.eu5.org",
+      "pattern": "[domain-name:value = 'panda2019.eu5.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

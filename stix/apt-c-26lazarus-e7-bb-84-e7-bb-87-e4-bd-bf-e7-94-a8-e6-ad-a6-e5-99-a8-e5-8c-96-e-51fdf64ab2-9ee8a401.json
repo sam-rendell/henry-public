@@ -1,0 +1,189 @@
+{
+  "type": "bundle",
+  "id": "bundle--b1b34355-d6ef-53c2-b33d-31b9717e76c4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--53374d6b-b436-54c4-abe6-cca1735d3a12",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "Analysis of attack activities of APT-C-26 (Lazarus) group using weaponized open source PDF readers",
+      "published": "2024-01-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3de3fc48-7fbc-54b5-8e95-d06c9a825610",
+        "indicator--d1fb0448-364b-545d-8391-c7778d268acd",
+        "indicator--01ad95e0-0c50-521b-aeff-24bf620ce693",
+        "indicator--f369f5fd-1d38-5c3f-aef5-0ab7f602e45a",
+        "indicator--c204f3f4-e775-580e-81d8-aaecff03acb8",
+        "indicator--6d4774bf-191c-5766-860c-c8b651b383b0",
+        "indicator--5d60f4ac-464a-58fe-8ae4-bc1b05ba2108",
+        "indicator--dc10ec52-8cef-5ada-a492-aafe8509c363",
+        "indicator--54cdb2a0-2c0d-5f0d-a1cf-cbc980a6bbdd",
+        "indicator--cd295b9a-575d-5ae6-b851-2636d72e3aec",
+        "indicator--ad749caf-1b79-539f-97eb-8853ab8e8fae",
+        "indicator--d1f81478-e27e-5e3c-9575-0156f5c5708c",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3de3fc48-7fbc-54b5-8e95-d06c9a825610",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "103.179.142.171",
+      "pattern": "[ipv4-addr:value = '103.179.142.171']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1fb0448-364b-545d-8391-c7778d268acd",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "1bdf2e0bf8671f1993cd65ed37bbb148",
+      "pattern": "[file:hashes.MD5 = '1bdf2e0bf8671f1993cd65ed37bbb148']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01ad95e0-0c50-521b-aeff-24bf620ce693",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "44bdb53d1e9fec419063b04ae83944b6",
+      "pattern": "[file:hashes.MD5 = '44bdb53d1e9fec419063b04ae83944b6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f369f5fd-1d38-5c3f-aef5-0ab7f602e45a",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "46127a35b73b714a9c5c58aaa43cb51f",
+      "pattern": "[file:hashes.MD5 = '46127a35b73b714a9c5c58aaa43cb51f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c204f3f4-e775-580e-81d8-aaecff03acb8",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "bdfe5eb86ffc3880d6ab770c2b69c2f6",
+      "pattern": "[file:hashes.MD5 = 'bdfe5eb86ffc3880d6ab770c2b69c2f6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d4774bf-191c-5766-860c-c8b651b383b0",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "be976dd57877fa2242b0bf76cf8671c0",
+      "pattern": "[file:hashes.MD5 = 'be976dd57877fa2242b0bf76cf8671c0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d60f4ac-464a-58fe-8ae4-bc1b05ba2108",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "blockchain-newtech.com",
+      "pattern": "[domain-name:value = 'blockchain-newtech.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc10ec52-8cef-5ada-a492-aafe8509c363",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "codevexillium.org",
+      "pattern": "[domain-name:value = 'codevexillium.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54cdb2a0-2c0d-5f0d-a1cf-cbc980a6bbdd",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "d8a8cc25bf5ef5b96ff7a64f663cbd29",
+      "pattern": "[file:hashes.MD5 = 'd8a8cc25bf5ef5b96ff7a64f663cbd29']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd295b9a-575d-5ae6-b851-2636d72e3aec",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "da505bb6a3d54c2a0778c4a04179da0b",
+      "pattern": "[file:hashes.MD5 = 'da505bb6a3d54c2a0778c4a04179da0b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad749caf-1b79-539f-97eb-8853ab8e8fae",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "http://103.179.142.171/files/npm.mov",
+      "pattern": "[url:value = 'http://103.179.142.171/files/npm.mov']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1f81478-e27e-5e3c-9575-0156f5c5708c",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "https://blockchain-newtech.com/download/download.asp",
+      "pattern": "[url:value = 'https://blockchain-newtech.com/download/download.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

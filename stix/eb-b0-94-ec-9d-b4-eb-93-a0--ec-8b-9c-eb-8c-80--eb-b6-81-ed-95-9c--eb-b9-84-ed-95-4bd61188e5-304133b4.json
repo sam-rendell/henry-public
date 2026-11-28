@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--d806df50-8269-5bb2-b783-f462ab311ea7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bac7cdbb-844d-5b34-b11e-dc2541b03aa5",
+      "created": "2020-11-17T00:00:00.000Z",
+      "modified": "2020-11-17T00:00:00.000Z",
+      "name": "In the Biden era, signs of APT attacks were discovered containing ‘North Korea denuclearization negotiations and regime security details'",
+      "published": "2020-11-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4dd1a9ac-3e7d-588e-99ed-013defe2c301",
+        "indicator--d60e1d7f-39fb-5b51-88fb-411b13dafdb7",
+        "indicator--5864111f-ddb3-517a-93d2-06d213ec717f",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4dd1a9ac-3e7d-588e-99ed-013defe2c301",
+      "created": "2020-11-17T00:00:00.000Z",
+      "modified": "2020-11-17T00:00:00.000Z",
+      "name": "http://naver.midsecurity.org/attache/20201112/",
+      "pattern": "[url:value = 'http://naver.midsecurity.org/attache/20201112/']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d60e1d7f-39fb-5b51-88fb-411b13dafdb7",
+      "created": "2020-11-17T00:00:00.000Z",
+      "modified": "2020-11-17T00:00:00.000Z",
+      "name": "http://naver.midsecurity.org/attache/index.php",
+      "pattern": "[url:value = 'http://naver.midsecurity.org/attache/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5864111f-ddb3-517a-93d2-06d213ec717f",
+      "created": "2020-11-17T00:00:00.000Z",
+      "modified": "2020-11-17T00:00:00.000Z",
+      "name": "naver.midsecurity.org",
+      "pattern": "[domain-name:value = 'naver.midsecurity.org']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-11-17T00:00:00.000Z",
+      "modified": "2020-11-17T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

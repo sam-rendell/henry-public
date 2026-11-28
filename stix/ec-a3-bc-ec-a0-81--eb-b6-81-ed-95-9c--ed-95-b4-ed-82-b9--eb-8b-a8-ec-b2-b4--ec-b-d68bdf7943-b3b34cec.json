@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--031a507a-7f47-5cb1-80c9-0bb8ef102946",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2f13151a-6033-508a-9f1c-2ee5eab6ba54",
+      "created": "2025-07-21T00:00:00.000Z",
+      "modified": "2025-07-21T00:00:00.000Z",
+      "name": "Malware Created by North Korean Hostile Hacking Group Konni - Statement of Source of Funds.lnk (2025.5.28)",
+      "published": "2025-07-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e3cbfcb5-747e-526b-8074-568b0bc84260",
+        "indicator--2a2207d8-1a95-505d-9720-215e7bfea7d0",
+        "indicator--6de9229b-4a1f-5660-99cc-6504c4a8f448",
+        "indicator--ae01081a-b6c1-5396-8a19-3563eb858d6a",
+        "indicator--fc526061-2dd8-5f69-ad3a-d9540dfb2678",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3cbfcb5-747e-526b-8074-568b0bc84260",
+      "created": "2025-07-21T00:00:00.000Z",
+      "modified": "2025-07-21T00:00:00.000Z",
+      "name": "066ef37379b12dcd9e1524b936d65c0f4cca9a4a",
+      "pattern": "[file:hashes.'SHA-1' = '066ef37379b12dcd9e1524b936d65c0f4cca9a4a']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a2207d8-1a95-505d-9720-215e7bfea7d0",
+      "created": "2025-07-21T00:00:00.000Z",
+      "modified": "2025-07-21T00:00:00.000Z",
+      "name": "24hrkpop.com",
+      "pattern": "[domain-name:value = '24hrkpop.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6de9229b-4a1f-5660-99cc-6504c4a8f448",
+      "created": "2025-07-21T00:00:00.000Z",
+      "modified": "2025-07-21T00:00:00.000Z",
+      "name": "ba708acd2ea044fd8076dfd1bb540e77",
+      "pattern": "[file:hashes.MD5 = 'ba708acd2ea044fd8076dfd1bb540e77']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae01081a-b6c1-5396-8a19-3563eb858d6a",
+      "created": "2025-07-21T00:00:00.000Z",
+      "modified": "2025-07-21T00:00:00.000Z",
+      "name": "d5b59f06c2505cb28d1e7e52138b40ee5af7c1fc22a1b882e026fb187dd91be5",
+      "pattern": "[file:hashes.'SHA-256' = 'd5b59f06c2505cb28d1e7e52138b40ee5af7c1fc22a1b882e026fb187dd91be5']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc526061-2dd8-5f69-ad3a-d9540dfb2678",
+      "created": "2025-07-21T00:00:00.000Z",
+      "modified": "2025-07-21T00:00:00.000Z",
+      "name": "https://24hrkpop.com/wp-includes/js/src/lib/upload.php",
+      "pattern": "[url:value = 'https://24hrkpop.com/wp-includes/js/src/lib/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-07-21T00:00:00.000Z",
+      "modified": "2025-07-21T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-07-21T00:00:00.000Z",
+      "modified": "2025-07-21T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

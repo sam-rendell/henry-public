@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--aa9ff4ec-05d3-5a17-9bcf-25f881baaba9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6b44fc3f-45e3-5bc9-b660-0a0ecfeba43d",
+      "created": "2026-04-08T00:00:00.000Z",
+      "modified": "2026-04-08T00:00:00.000Z",
+      "name": "North Korea-Linked Hackers Use GitHub as C2 Infrastructure to Attack South Korea",
+      "published": "2026-04-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6d204f08-8e24-5e60-a4b6-2835150e0fc4",
+        "indicator--868d9a82-2d8d-5815-8325-9e37d546dc3f",
+        "indicator--44de9fd6-6874-5e5f-ba01-517de5a746df",
+        "indicator--d16c9b91-8b2e-5ec8-b57c-d30c0c1cfca1",
+        "indicator--0520f134-fb1f-5b5a-8c4a-ae4a3f4b7e47",
+        "indicator--4dc1647b-9864-5789-b167-b1fc6aba0ffb",
+        "indicator--4dc99aca-4f9a-5272-b2d3-23261b8d59a5",
+        "indicator--b2d9a56b-6fb9-57af-ba59-6576176ef254",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d204f08-8e24-5e60-a4b6-2835150e0fc4",
+      "created": "2026-04-08T00:00:00.000Z",
+      "modified": "2026-04-08T00:00:00.000Z",
+      "name": "484a16d779d67c7339125ceac10b9abf1aa47f561f40058789bfe2acda548282",
+      "pattern": "[file:hashes.'SHA-256' = '484a16d779d67c7339125ceac10b9abf1aa47f561f40058789bfe2acda548282']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--868d9a82-2d8d-5815-8325-9e37d546dc3f",
+      "created": "2026-04-08T00:00:00.000Z",
+      "modified": "2026-04-08T00:00:00.000Z",
+      "name": "9c3f2bd300ad2ef8584cc48adc47aab61bf85fc653d923e106c73fc6ec3ea1dc",
+      "pattern": "[file:hashes.'SHA-256' = '9c3f2bd300ad2ef8584cc48adc47aab61bf85fc653d923e106c73fc6ec3ea1dc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44de9fd6-6874-5e5f-ba01-517de5a746df",
+      "created": "2026-04-08T00:00:00.000Z",
+      "modified": "2026-04-08T00:00:00.000Z",
+      "name": "af0309aa38d067373c54b2a7774a32f68ab72cb2dbf5aed74ac784b079830184",
+      "pattern": "[file:hashes.'SHA-256' = 'af0309aa38d067373c54b2a7774a32f68ab72cb2dbf5aed74ac784b079830184']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d16c9b91-8b2e-5ec8-b57c-d30c0c1cfca1",
+      "created": "2026-04-08T00:00:00.000Z",
+      "modified": "2026-04-08T00:00:00.000Z",
+      "name": "c0866bb72c7a12a0288f434e16ba14eeaa35d3c4cff4a86046c553c15679c0b5",
+      "pattern": "[file:hashes.'SHA-256' = 'c0866bb72c7a12a0288f434e16ba14eeaa35d3c4cff4a86046c553c15679c0b5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0520f134-fb1f-5b5a-8c4a-ae4a3f4b7e47",
+      "created": "2026-04-08T00:00:00.000Z",
+      "modified": "2026-04-08T00:00:00.000Z",
+      "name": "f20fde3a9381c22034f7ecd4fef2396a85c05bfd54f7db3ad6bcd00c9e09d421",
+      "pattern": "[file:hashes.'SHA-256' = 'f20fde3a9381c22034f7ecd4fef2396a85c05bfd54f7db3ad6bcd00c9e09d421']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4dc1647b-9864-5789-b167-b1fc6aba0ffb",
+      "created": "2026-04-08T00:00:00.000Z",
+      "modified": "2026-04-08T00:00:00.000Z",
+      "name": "https://api.github.com/repos/motoralis",
+      "pattern": "[url:value = 'https://api.github.com/repos/motoralis']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4dc99aca-4f9a-5272-b2d3-23261b8d59a5",
+      "created": "2026-04-08T00:00:00.000Z",
+      "modified": "2026-04-08T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/motoralis/singled/main/kcca/paper.jim",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/motoralis/singled/main/kcca/paper.jim']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2d9a56b-6fb9-57af-ba59-6576176ef254",
+      "created": "2026-04-08T00:00:00.000Z",
+      "modified": "2026-04-08T00:00:00.000Z",
+      "name": "quickcon.store",
+      "pattern": "[domain-name:value = 'quickcon.store']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-04-08T00:00:00.000Z",
+      "modified": "2026-04-08T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

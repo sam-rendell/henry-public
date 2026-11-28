@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--045b8c62-79c6-50d7-9b3e-55b32198de2c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0571f886-beec-5cad-964a-5f20b0d6aad0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "e4-bb-a5-e7-be-8e-e5-9b-bd-e5-92-8c-e9-9f-a9-e5-9b-bd-e4-b8-ba-e7-9b-ae-e6-a0-87-3eacfc785d",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--20b017fa-d171-51f8-802a-8681b68d0d78",
+        "indicator--163a4e78-83af-5d40-a5a2-67d10ddd3771",
+        "indicator--9b759953-ceb7-51c5-b529-6b38cf1f4a2e",
+        "indicator--7d8ef585-2579-5e58-80b6-30edfe831268",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20b017fa-d171-51f8-802a-8681b68d0d78",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "152.32.243.152",
+      "pattern": "[ipv4-addr:value = '152.32.243.152']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--163a4e78-83af-5d40-a5a2-67d10ddd3771",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "nid.oksite.eu",
+      "pattern": "[domain-name:value = 'nid.oksite.eu']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b759953-ceb7-51c5-b529-6b38cf1f4a2e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "no-reply@sisileae.com",
+      "pattern": "[email-addr:value = 'no-reply@sisileae.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d8ef585-2579-5e58-80b6-30edfe831268",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "sisileae.com",
+      "pattern": "[domain-name:value = 'sisileae.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

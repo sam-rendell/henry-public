@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--03b912a0-d7e1-5200-aae6-2fb145eb9a4c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9b0bbf30-97de-5494-9a3a-81d9f48ccc9c",
+      "created": "2024-10-24T00:00:00.000Z",
+      "modified": "2024-10-24T00:00:00.000Z",
+      "name": "North Korean APT Kimsuky aka Black Banshee – Active IOCs",
+      "published": "2024-10-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e4c9df92-b015-59e9-94c1-6fd32afab4d1",
+        "indicator--47ed7c1a-508e-58dd-bc64-acac59cccead",
+        "indicator--32c04468-75d7-57bf-87af-24f2878ab697",
+        "indicator--7b31b57c-4e54-50b7-a076-5ee0a984b4c6",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e4c9df92-b015-59e9-94c1-6fd32afab4d1",
+      "created": "2024-10-24T00:00:00.000Z",
+      "modified": "2024-10-24T00:00:00.000Z",
+      "name": "154.90.62.152",
+      "pattern": "[ipv4-addr:value = '154.90.62.152']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47ed7c1a-508e-58dd-bc64-acac59cccead",
+      "created": "2024-10-24T00:00:00.000Z",
+      "modified": "2024-10-24T00:00:00.000Z",
+      "name": "3bc549b5b59a5f6f98d53bb9059667b8954b038641630fd68455155acbb25af7",
+      "pattern": "[file:hashes.'SHA-256' = '3bc549b5b59a5f6f98d53bb9059667b8954b038641630fd68455155acbb25af7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32c04468-75d7-57bf-87af-24f2878ab697",
+      "created": "2024-10-24T00:00:00.000Z",
+      "modified": "2024-10-24T00:00:00.000Z",
+      "name": "6b9c1f4fff75be430f3e76c28d50493ab30e751e",
+      "pattern": "[file:hashes.'SHA-1' = '6b9c1f4fff75be430f3e76c28d50493ab30e751e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b31b57c-4e54-50b7-a076-5ee0a984b4c6",
+      "created": "2024-10-24T00:00:00.000Z",
+      "modified": "2024-10-24T00:00:00.000Z",
+      "name": "95d13d6054d18f48328bc31e2eee68f7",
+      "pattern": "[file:hashes.MD5 = '95d13d6054d18f48328bc31e2eee68f7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-10-24T00:00:00.000Z",
+      "modified": "2024-10-24T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-10-24T00:00:00.000Z",
+      "modified": "2024-10-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--21de4302-6044-5239-b42b-ea73e3085136",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--722a9548-039d-5e6d-b95d-425a7280c471",
+      "created": "2022-01-26T00:00:00.000Z",
+      "modified": "2022-01-26T00:00:00.000Z",
+      "name": "KONNI evolves into stealthier RAT",
+      "published": "2022-01-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--882938d5-bd70-5b39-8af2-42babfaf665c",
+        "indicator--2c7a2c6f-ce22-5740-89c5-87f3ab8e7e23",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--882938d5-bd70-5b39-8af2-42babfaf665c",
+      "created": "2022-01-26T00:00:00.000Z",
+      "modified": "2022-01-26T00:00:00.000Z",
+      "name": "a3cd08afd7317d1619fba83c109f268b4b60429b4eb7c97fc274f92ff4fe17a2",
+      "pattern": "[file:hashes.'SHA-256' = 'a3cd08afd7317d1619fba83c109f268b4b60429b4eb7c97fc274f92ff4fe17a2']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c7a2c6f-ce22-5740-89c5-87f3ab8e7e23",
+      "created": "2022-01-26T00:00:00.000Z",
+      "modified": "2022-01-26T00:00:00.000Z",
+      "name": "f702dfddbc5b4f1d5a5a9db0a2c013900d30515e69a09420a7c3f6eaac901b12",
+      "pattern": "[file:hashes.'SHA-256' = 'f702dfddbc5b4f1d5a5a9db0a2c013900d30515e69a09420a7c3f6eaac901b12']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-01-26T00:00:00.000Z",
+      "modified": "2022-01-26T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-01-26T00:00:00.000Z",
+      "modified": "2022-01-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

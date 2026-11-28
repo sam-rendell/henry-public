@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--ad0cb20d-43dc-5512-b93f-44285ca46935",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c5a714d4-7409-5267-aa0f-e3ee9f2b5988",
+      "created": "2023-11-01T00:00:00.000Z",
+      "modified": "2023-11-01T00:00:00.000Z",
+      "name": "Warning Against HWP Documents Embedded with Malicious OLE Objects",
+      "published": "2023-11-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9781699a-4d09-5ca9-a42d-ff6d7e3ba134",
+        "indicator--0a66a7d9-6865-5a7c-8cb2-3cd529ca8956",
+        "indicator--905f5f88-1d4d-50a3-9423-b51ea164fa53",
+        "indicator--cc147b93-85cb-5ed9-a0e7-fee40824392a",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9781699a-4d09-5ca9-a42d-ff6d7e3ba134",
+      "created": "2023-11-01T00:00:00.000Z",
+      "modified": "2023-11-01T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/babaramam/repo/main/down.txt",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/babaramam/repo/main/down.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a66a7d9-6865-5a7c-8cb2-3cd529ca8956",
+      "created": "2023-11-01T00:00:00.000Z",
+      "modified": "2023-11-01T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/babaramam/repo/main/info.txt",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/babaramam/repo/main/info.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--905f5f88-1d4d-50a3-9423-b51ea164fa53",
+      "created": "2023-11-01T00:00:00.000Z",
+      "modified": "2023-11-01T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/babaramam/repo/main/pq.txt",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/babaramam/repo/main/pq.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc147b93-85cb-5ed9-a0e7-fee40824392a",
+      "created": "2023-11-01T00:00:00.000Z",
+      "modified": "2023-11-01T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/babaramam/repo/main/upload.txt",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/babaramam/repo/main/upload.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-11-01T00:00:00.000Z",
+      "modified": "2023-11-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--214dd9e4-b953-51bc-b8d9-58d96175c34c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2d3c7375-10e8-56ad-b98a-cc9a780f788d",
+      "created": "2018-01-31T00:00:00.000Z",
+      "modified": "2018-01-31T00:00:00.000Z",
+      "name": "Operation Arabian Nights Attack Group Global Expansion",
+      "published": "2018-01-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--57c72706-6b7c-5a07-b141-3dd62f0d1d54",
+        "indicator--12124b96-2a17-54c1-841e-cf6160f64045",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57c72706-6b7c-5a07-b141-3dd62f0d1d54",
+      "created": "2018-01-31T00:00:00.000Z",
+      "modified": "2018-01-31T00:00:00.000Z",
+      "name": "210.122.7.129",
+      "pattern": "[ipv4-addr:value = '210.122.7.129']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12124b96-2a17-54c1-841e-cf6160f64045",
+      "created": "2018-01-31T00:00:00.000Z",
+      "modified": "2018-01-31T00:00:00.000Z",
+      "name": "worker.co.kr",
+      "pattern": "[domain-name:value = 'worker.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2018-01-31T00:00:00.000Z",
+      "modified": "2018-01-31T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

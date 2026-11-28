@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--06b54cb5-9006-5a03-bfff-74b43f5fc1e3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8e17777f-3069-5076-bc52-02c13d8f0ea7",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "Tracking ‘Kimsuky’, the North Korea-based cyber espionage group: Part 1",
+      "published": "2020-02-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a995d5de-73a8-5540-a3e0-670293a9f50a",
+        "indicator--0f8d41d9-0743-58ff-a51e-624c6edb3029",
+        "indicator--048d1054-6025-5940-9a19-1883e6597de6",
+        "indicator--52f548af-0066-5482-900a-c934cae46edd",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a995d5de-73a8-5540-a3e0-670293a9f50a",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "185.224.137.164",
+      "pattern": "[ipv4-addr:value = '185.224.137.164']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f8d41d9-0743-58ff-a51e-624c6edb3029",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "kakao-check.esy.es",
+      "pattern": "[domain-name:value = 'kakao-check.esy.es']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--048d1054-6025-5940-9a19-1883e6597de6",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "nortice-centre.esy.es",
+      "pattern": "[domain-name:value = 'nortice-centre.esy.es']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52f548af-0066-5482-900a-c934cae46edd",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "rrnaver.com",
+      "pattern": "[domain-name:value = 'rrnaver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

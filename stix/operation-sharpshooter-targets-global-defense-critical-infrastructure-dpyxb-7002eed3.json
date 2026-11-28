@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--e64a67c4-58c9-5d89-932e-d1438d4ab834",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--541a2ce5-f312-57df-82ab-4cd54ebee57d",
+      "created": "2018-12-12T00:00:00.000Z",
+      "modified": "2018-12-12T00:00:00.000Z",
+      "name": "‘Operation Sharpshooter’ Targets Global Defense, Critical Infrastructure",
+      "published": "2018-12-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--08a82b0d-8214-52ee-9eb9-91059011dae9",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08a82b0d-8214-52ee-9eb9-91059011dae9",
+      "created": "2018-12-12T00:00:00.000Z",
+      "modified": "2018-12-12T00:00:00.000Z",
+      "name": "http://www.dropbox.com/s/2shp23ogs113hnd/customer",
+      "pattern": "[url:value = 'http://www.dropbox.com/s/2shp23ogs113hnd/customer']",
+      "pattern_type": "stix",
+      "valid_from": "2018-12-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2018-12-12T00:00:00.000Z",
+      "modified": "2018-12-12T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    }
+  ]
+}

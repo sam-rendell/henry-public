@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--5e330330-03e1-57f5-a16e-6a4c6b22ff22",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1a1b5022-67b4-53f1-bf0c-dbcab57d6d23",
+      "created": "2024-03-30T00:00:00.000Z",
+      "modified": "2024-03-30T00:00:00.000Z",
+      "name": "Unmasking the Kimsuky Hackers",
+      "published": "2024-03-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2e8d9cd4-e254-57b5-b724-6b2af041833b",
+        "indicator--818ad0df-6bb5-541b-8bd4-cce6e29ffd0b",
+        "indicator--8ad778f0-6658-58d6-b38e-0aa77f8ead6f",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e8d9cd4-e254-57b5-b724-6b2af041833b",
+      "created": "2024-03-30T00:00:00.000Z",
+      "modified": "2024-03-30T00:00:00.000Z",
+      "name": "52b898adaaf2da71c5ad6b3dfd3ecf64623bedf505eae51f9769918dbfb6b731",
+      "pattern": "[file:hashes.'SHA-256' = '52b898adaaf2da71c5ad6b3dfd3ecf64623bedf505eae51f9769918dbfb6b731']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--818ad0df-6bb5-541b-8bd4-cce6e29ffd0b",
+      "created": "2024-03-30T00:00:00.000Z",
+      "modified": "2024-03-30T00:00:00.000Z",
+      "name": "53d5d5890514cd89fb4fd773da22badf",
+      "pattern": "[file:hashes.MD5 = '53d5d5890514cd89fb4fd773da22badf']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ad778f0-6658-58d6-b38e-0aa77f8ead6f",
+      "created": "2024-03-30T00:00:00.000Z",
+      "modified": "2024-03-30T00:00:00.000Z",
+      "name": "tdalpacafarm.com",
+      "pattern": "[domain-name:value = 'tdalpacafarm.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-03-30T00:00:00.000Z",
+      "modified": "2024-03-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

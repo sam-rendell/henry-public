@@ -1,0 +1,69 @@
+{
+  "type": "bundle",
+  "id": "bundle--21a669da-5e1c-5b75-ae66-889d4e05b811",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2f27f4a5-5ffc-530c-9db4-286d5df76880",
+      "created": "2026-02-20T00:00:00.000Z",
+      "modified": "2026-02-20T00:00:00.000Z",
+      "name": "UNC1069 Uses New Tools to Target Crypto Entities",
+      "published": "2026-02-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--55d5e1c0-8883-5ba4-b85e-6140d460bcf2",
+        "indicator--b1a9a9f0-76aa-57f9-a552-5e179957140b",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55d5e1c0-8883-5ba4-b85e-6140d460bcf2",
+      "created": "2026-02-20T00:00:00.000Z",
+      "modified": "2026-02-20T00:00:00.000Z",
+      "name": "1a30d6cdb0b98feed62563be8050db55ae0156ed437701d36a7b46aabf086ede",
+      "pattern": "[file:hashes.'SHA-256' = '1a30d6cdb0b98feed62563be8050db55ae0156ed437701d36a7b46aabf086ede']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1a9a9f0-76aa-57f9-a552-5e179957140b",
+      "created": "2026-02-20T00:00:00.000Z",
+      "modified": "2026-02-20T00:00:00.000Z",
+      "name": "b525837273dde06b86b5f93f9aec2c29665324105b0b66f6df81884754f8080d",
+      "pattern": "[file:hashes.'SHA-256' = 'b525837273dde06b86b5f93f9aec2c29665324105b0b66f6df81884754f8080d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-02-20T00:00:00.000Z",
+      "modified": "2026-02-20T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-02-20T00:00:00.000Z",
+      "modified": "2026-02-20T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-02-20T00:00:00.000Z",
+      "modified": "2026-02-20T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

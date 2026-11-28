@@ -1,0 +1,78 @@
+{
+  "type": "bundle",
+  "id": "bundle--5a129673-5464-5e32-83be-c66dd3dd58b8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ac3dfac0-612e-5fb1-8b51-3f981790d798",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "A Forgotten Contributor Account Compromised the Entire Mastra npm Package Scope",
+      "published": "2026-06-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c2c459e4-d36a-5d77-a233-08a0cb8e8c9a",
+        "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
+        "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+        "indicator--0cdf5ded-df75-5b9d-9781-cd13525594a4",
+        "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2c459e4-d36a-5d77-a233-08a0cb8e8c9a",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "221c45a790dec2a296af57969e1165a16f8f49733aeab64c0bbd768d9943badf",
+      "pattern": "[file:hashes.'SHA-256' = '221c45a790dec2a296af57969e1165a16f8f49733aeab64c0bbd768d9943badf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "23.254.164.123",
+      "pattern": "[ipv4-addr:value = '23.254.164.123']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "23.254.164.92",
+      "pattern": "[ipv4-addr:value = '23.254.164.92']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0cdf5ded-df75-5b9d-9781-cd13525594a4",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "ehindero2016@tutamail.com",
+      "pattern": "[email-addr:value = 'ehindero2016@tutamail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "https://23.254.164.92:8000/update/49890878",
+      "pattern": "[url:value = 'https://23.254.164.92:8000/update/49890878']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    }
+  ]
+}

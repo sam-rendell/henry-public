@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--674944df-f3a0-5cbb-89ac-2fda2c009097",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f0ed6109-5a9c-58b9-adb1-62499cffdbc2",
+      "created": "2023-03-03T00:00:00.000Z",
+      "modified": "2023-03-03T00:00:00.000Z",
+      "name": "CHM malware impersonating security mail from domestic financial companies: RedEyes (ScarCruft)",
+      "published": "2023-03-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ba61c0de-8ed3-54c7-a4dc-6a39c42502b3",
+        "indicator--d151aa08-150f-56eb-a74d-2d6ea311b967",
+        "indicator--a9e70de7-f108-5f1e-83f7-8b684fd32e84",
+        "indicator--a4468006-c213-53af-af1b-e759e511c4ba",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba61c0de-8ed3-54c7-a4dc-6a39c42502b3",
+      "created": "2023-03-03T00:00:00.000Z",
+      "modified": "2023-03-03T00:00:00.000Z",
+      "name": "806fad8aac92164f971c04bb4877c00f",
+      "pattern": "[file:hashes.MD5 = '806fad8aac92164f971c04bb4877c00f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d151aa08-150f-56eb-a74d-2d6ea311b967",
+      "created": "2023-03-03T00:00:00.000Z",
+      "modified": "2023-03-03T00:00:00.000Z",
+      "name": "8d2eebd10d90953cfada64575328ae24",
+      "pattern": "[file:hashes.MD5 = '8d2eebd10d90953cfada64575328ae24']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9e70de7-f108-5f1e-83f7-8b684fd32e84",
+      "created": "2023-03-03T00:00:00.000Z",
+      "modified": "2023-03-03T00:00:00.000Z",
+      "name": "http://shacc.kr/skin/product/1.html",
+      "pattern": "[url:value = 'http://shacc.kr/skin/product/1.html']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4468006-c213-53af-af1b-e759e511c4ba",
+      "created": "2023-03-03T00:00:00.000Z",
+      "modified": "2023-03-03T00:00:00.000Z",
+      "name": "shacc.kr",
+      "pattern": "[domain-name:value = 'shacc.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-03-03T00:00:00.000Z",
+      "modified": "2023-03-03T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

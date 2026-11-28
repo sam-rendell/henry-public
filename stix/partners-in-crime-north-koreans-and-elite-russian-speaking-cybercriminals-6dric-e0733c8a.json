@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--82ab905e-a33d-5a71-bd64-57f0f9386bd5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--24ed4923-d92d-54b0-857b-34f6bc952356",
+      "created": "2020-09-16T00:00:00.000Z",
+      "modified": "2020-09-16T00:00:00.000Z",
+      "name": "Partners in crime: North Koreans and elite Russian-speaking cybercriminals",
+      "published": "2020-09-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4dcff9ed-2454-570e-af67-3d5ae10fcfeb",
+        "indicator--45828c7d-a4c2-54dd-b78d-af2f1a7438ef",
+        "indicator--5072631c-22d4-567b-a4ba-18be5ef774fe",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4dcff9ed-2454-570e-af67-3d5ae10fcfeb",
+      "created": "2020-09-16T00:00:00.000Z",
+      "modified": "2020-09-16T00:00:00.000Z",
+      "name": "ecombox.store",
+      "pattern": "[domain-name:value = 'ecombox.store']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45828c7d-a4c2-54dd-b78d-af2f1a7438ef",
+      "created": "2020-09-16T00:00:00.000Z",
+      "modified": "2020-09-16T00:00:00.000Z",
+      "name": "https://ecombox.store/tbl_add.php?action=agetpsb",
+      "pattern": "[url:value = 'https://ecombox.store/tbl_add.php?action=agetpsb']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5072631c-22d4-567b-a4ba-18be5ef774fe",
+      "created": "2020-09-16T00:00:00.000Z",
+      "modified": "2020-09-16T00:00:00.000Z",
+      "name": "https://ecombox.store/tbl_add.php?action=cgetpsa",
+      "pattern": "[url:value = 'https://ecombox.store/tbl_add.php?action=cgetpsa']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2020-09-16T00:00:00.000Z",
+      "modified": "2020-09-16T00:00:00.000Z",
+      "name": "Bluenoroff"
+    }
+  ]
+}

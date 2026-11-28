@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--ff4835e6-9b83-5cf7-addf-16755d6d652c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3c8da97e-4403-514d-bf01-ec57879034ee",
+      "created": "2018-02-12T00:00:00.000Z",
+      "modified": "2018-02-12T00:00:00.000Z",
+      "name": "Operation Kimsuky's covert activities and Korean-tailored APT attacks are currently in progress.",
+      "published": "2018-02-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--40dd8e48-3acf-5411-8089-866227b138f4",
+        "indicator--01520372-8652-5753-83a6-efbba8d5dce7",
+        "indicator--0aacc8a3-6ce6-5894-9879-4ea61010316d",
+        "indicator--eb6d09ee-fcc6-5575-ab45-05508e4284da",
+        "indicator--a49b18a9-da60-5e8f-b3f3-435a1487dbbd",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40dd8e48-3acf-5411-8089-866227b138f4",
+      "created": "2018-02-12T00:00:00.000Z",
+      "modified": "2018-02-12T00:00:00.000Z",
+      "name": "followgho.byethost7.com",
+      "pattern": "[domain-name:value = 'followgho.byethost7.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01520372-8652-5753-83a6-efbba8d5dce7",
+      "created": "2018-02-12T00:00:00.000Z",
+      "modified": "2018-02-12T00:00:00.000Z",
+      "name": "ink.inkboom.co.kr",
+      "pattern": "[domain-name:value = 'ink.inkboom.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0aacc8a3-6ce6-5894-9879-4ea61010316d",
+      "created": "2018-02-12T00:00:00.000Z",
+      "modified": "2018-02-12T00:00:00.000Z",
+      "name": "maii-daum-net.atwebpages.com",
+      "pattern": "[domain-name:value = 'maii-daum-net.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb6d09ee-fcc6-5575-ab45-05508e4284da",
+      "created": "2018-02-12T00:00:00.000Z",
+      "modified": "2018-02-12T00:00:00.000Z",
+      "name": "nate-on.bugs3.com",
+      "pattern": "[domain-name:value = 'nate-on.bugs3.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a49b18a9-da60-5e8f-b3f3-435a1487dbbd",
+      "created": "2018-02-12T00:00:00.000Z",
+      "modified": "2018-02-12T00:00:00.000Z",
+      "name": "www.braveprince.com",
+      "pattern": "[domain-name:value = 'www.braveprince.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2018-02-12T00:00:00.000Z",
+      "modified": "2018-02-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

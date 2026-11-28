@@ -1,0 +1,93 @@
+{
+  "type": "bundle",
+  "id": "bundle--b674e079-9960-506f-8724-c44c82f4e2d0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e576e165-f972-5ee3-8d56-bc3395937f2d",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "Cross-Platform NPM Stealer",
+      "published": "2026-05-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0059fdd8-a976-5839-8c47-181ca3ba3aae",
+        "indicator--5e59f3f5-e04a-57fa-a7ed-71296c4b0dd3",
+        "indicator--a2b48033-6f7a-59b4-95e7-b93099bf84c1",
+        "indicator--cd6c4fc1-f391-5ee7-aeaa-5e456a9608c0",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0059fdd8-a976-5839-8c47-181ca3ba3aae",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "049300aa5dd774d6c984779a0570f59610399c71864b5d5c2605906db46ddeb9",
+      "pattern": "[file:hashes.'SHA-256' = '049300aa5dd774d6c984779a0570f59610399c71864b5d5c2605906db46ddeb9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e59f3f5-e04a-57fa-a7ed-71296c4b0dd3",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "216.126.225.243",
+      "pattern": "[ipv4-addr:value = '216.126.225.243']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2b48033-6f7a-59b4-95e7-b93099bf84c1",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "http://216.126.225.243:8086/upload",
+      "pattern": "[url:value = 'http://216.126.225.243:8086/upload']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd6c4fc1-f391-5ee7-aeaa-5e456a9608c0",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "http://216.126.225.243:8087/api/notify",
+      "pattern": "[url:value = 'http://216.126.225.243:8087/api/notify']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-05-22T00:00:00.000Z",
+      "modified": "2026-05-22T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

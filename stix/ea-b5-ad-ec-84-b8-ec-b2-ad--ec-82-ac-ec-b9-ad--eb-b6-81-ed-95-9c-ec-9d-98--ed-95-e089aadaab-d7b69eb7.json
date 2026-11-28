@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--f2bf5dac-683f-51d2-8045-a6f41c896b88",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ca7ff5f5-7f7a-5be6-a8af-5f2db17ee664",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "Konni Malware Disguised as a National Tax Service VAT Correction Notice LNK",
+      "published": "2024-07-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0bfc2a78-26c0-58b5-85cd-c2228f5e724c",
+        "indicator--5bb1dbf3-1be2-5d20-8496-e53e1587521a",
+        "indicator--cae683e4-5df7-5aa2-96ba-99f5b44bcdce",
+        "indicator--96c2ff3a-4044-548a-bc5e-a09fec968ac0",
+        "indicator--63bc1023-09e3-5882-8948-411bbdbf0bf2",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0bfc2a78-26c0-58b5-85cd-c2228f5e724c",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "183fb85fc915017104cd473f8f3ad515a54603e38fd4463214adcbf84b421183",
+      "pattern": "[file:hashes.'SHA-256' = '183fb85fc915017104cd473f8f3ad515a54603e38fd4463214adcbf84b421183']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5bb1dbf3-1be2-5d20-8496-e53e1587521a",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "6eee6fa92a270b1f32390eec50512eea",
+      "pattern": "[file:hashes.MD5 = '6eee6fa92a270b1f32390eec50512eea']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cae683e4-5df7-5aa2-96ba-99f5b44bcdce",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "e8b471c3d383fd44e53029676df3370f0504555f",
+      "pattern": "[file:hashes.'SHA-1' = 'e8b471c3d383fd44e53029676df3370f0504555f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96c2ff3a-4044-548a-bc5e-a09fec968ac0",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "http://stvse.com/upload.php",
+      "pattern": "[url:value = 'http://stvse.com/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63bc1023-09e3-5882-8948-411bbdbf0bf2",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "stvse.com",
+      "pattern": "[domain-name:value = 'stvse.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

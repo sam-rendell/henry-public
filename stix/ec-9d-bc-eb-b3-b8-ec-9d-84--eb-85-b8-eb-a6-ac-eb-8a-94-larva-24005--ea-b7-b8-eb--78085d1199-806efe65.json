@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--1cbc3889-8d58-55bd-b0c2-896ae09dddea",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--14d7f775-821f-5548-b6c4-e3b6a96d814c",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "Cyber threat report on Phishing, Larva-24005",
+      "published": "2025-02-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--96b9d18b-edd0-59ca-b4c6-ec8d7ca126b7",
+        "indicator--c7e61ab8-fb58-5d02-82eb-ad5ad8e1b239",
+        "indicator--c90429f0-321e-51fc-824b-bbefef6aec8d",
+        "indicator--e7b6b9c1-561a-56e5-a71c-4b73b9c99565",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96b9d18b-edd0-59ca-b4c6-ec8d7ca126b7",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "from.teamzoom_reply@daum.net",
+      "pattern": "[email-addr:value = 'from.teamzoom_reply@daum.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7e61ab8-fb58-5d02-82eb-ad5ad8e1b239",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "noreply_microprotect@naver.com",
+      "pattern": "[email-addr:value = 'noreply_microprotect@naver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c90429f0-321e-51fc-824b-bbefef6aec8d",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "office365_service@naver.com",
+      "pattern": "[email-addr:value = 'office365_service@naver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7b6b9c1-561a-56e5-a71c-4b73b9c99565",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "polypheou.jp",
+      "pattern": "[domain-name:value = 'polypheou.jp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

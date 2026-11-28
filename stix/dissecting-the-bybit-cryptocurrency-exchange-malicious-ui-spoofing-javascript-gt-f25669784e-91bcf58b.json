@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--58220030-1eb4-5038-9669-152143bb983e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2afc594b-7d47-5eec-8636-29aa7eb2c056",
+      "created": "2025-02-26T00:00:00.000Z",
+      "modified": "2025-02-26T00:00:00.000Z",
+      "name": "Dissecting the Bybit Cryptocurrency Exchange Malicious UI Spoofing Javascript",
+      "published": "2025-02-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4ad38b42-30a8-5cda-840a-a4557b6756c4",
+        "indicator--4e6397f4-7638-5b45-b8b9-d00d6d5164ca",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ad38b42-30a8-5cda-840a-a4557b6756c4",
+      "created": "2025-02-26T00:00:00.000Z",
+      "modified": "2025-02-26T00:00:00.000Z",
+      "name": "app.safe.global",
+      "pattern": "[domain-name:value = 'app.safe.global']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e6397f4-7638-5b45-b8b9-d00d6d5164ca",
+      "created": "2025-02-26T00:00:00.000Z",
+      "modified": "2025-02-26T00:00:00.000Z",
+      "name": "safe-client.safe.global",
+      "pattern": "[domain-name:value = 'safe-client.safe.global']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2025-02-26T00:00:00.000Z",
+      "modified": "2025-02-26T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

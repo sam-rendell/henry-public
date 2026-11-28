@@ -1,0 +1,207 @@
+{
+  "type": "bundle",
+  "id": "bundle--f189157e-8a44-5d33-a71a-608e57abbc59",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b81d8d54-37b9-53b7-bfc5-4c7e425b3969",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "Analysis of attack activities of Kimsuky APT organization using blogspot to distribute malicious payloads",
+      "published": "2021-07-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fa97a70b-a08c-5158-9739-dadf881ce583",
+        "indicator--ea203545-9901-5e09-bc5b-087914ebe592",
+        "indicator--db9685fe-d247-5389-a032-0d8c69f0d1d0",
+        "indicator--48b9590d-c778-5c5a-9302-9742d5679e94",
+        "indicator--438fcc1a-cb8d-51a2-bf66-e590a1d6e652",
+        "indicator--bdea7717-10da-5549-8272-29fa1665b684",
+        "indicator--592a14a6-2d24-54c5-bc2e-75b150447002",
+        "indicator--941a8447-c60a-5439-b62b-9a7bffd9f70b",
+        "indicator--43ee63c9-884d-5500-a73f-e494802a18df",
+        "indicator--1c2040dd-3aac-56b9-80a5-3addcd1feae7",
+        "indicator--921440f8-853b-501b-86eb-26809a2e9a34",
+        "indicator--596272fc-a189-55db-a245-44a036cbb729",
+        "indicator--e4e458b8-37f5-5e88-bf46-7b3a76fdf04a",
+        "indicator--3920e60b-f52a-5523-9c79-cc35244916e7",
+        "indicator--4a693e9f-7fe8-586c-bf1f-4309ff7a17fc",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa97a70b-a08c-5158-9739-dadf881ce583",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "0821884168a644f3c27176a52763acc9",
+      "pattern": "[file:hashes.MD5 = '0821884168a644f3c27176a52763acc9']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ea203545-9901-5e09-bc5b-087914ebe592",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "1213rt.atwebpages.com",
+      "pattern": "[domain-name:value = '1213rt.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db9685fe-d247-5389-a032-0d8c69f0d1d0",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "811b42bb169f02d1b0b3527e2ca6c00630bebd676b235cd4e391e9e595f9dfa8",
+      "pattern": "[file:hashes.'SHA-256' = '811b42bb169f02d1b0b3527e2ca6c00630bebd676b235cd4e391e9e595f9dfa8']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48b9590d-c778-5c5a-9302-9742d5679e94",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "8de75256d0e579416263cb3c61fc6c55",
+      "pattern": "[file:hashes.MD5 = '8de75256d0e579416263cb3c61fc6c55']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--438fcc1a-cb8d-51a2-bf66-e590a1d6e652",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "alyssalove.getenjoyment.net",
+      "pattern": "[domain-name:value = 'alyssalove.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bdea7717-10da-5549-8272-29fa1665b684",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "d3138e7b0dcf5e916834b045c1b006a1cd223dca75626bd1354b47dbd0c63ae2",
+      "pattern": "[file:hashes.'SHA-256' = 'd3138e7b0dcf5e916834b045c1b006a1cd223dca75626bd1354b47dbd0c63ae2']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--592a14a6-2d24-54c5-bc2e-75b150447002",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "e7fae41c0bd8d3d95253bd75dce99015599ecc404bd8d737cec305fc3e4dd018",
+      "pattern": "[file:hashes.'SHA-256' = 'e7fae41c0bd8d3d95253bd75dce99015599ecc404bd8d737cec305fc3e4dd018']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--941a8447-c60a-5439-b62b-9a7bffd9f70b",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "http://1213rt.atwebpages.com/cohb/d.php?filename=corona",
+      "pattern": "[url:value = 'http://1213rt.atwebpages.com/cohb/d.php?filename=corona']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43ee63c9-884d-5500-a73f-e494802a18df",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "http://alyssalove.getenjoyment.net/0423/v.php",
+      "pattern": "[url:value = 'http://alyssalove.getenjoyment.net/0423/v.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c2040dd-3aac-56b9-80a5-3addcd1feae7",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "http://wbg0909.scienceontheweb.net/0412/download.php?filename=corona",
+      "pattern": "[url:value = 'http://wbg0909.scienceontheweb.net/0412/download.php?filename=corona']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--921440f8-853b-501b-86eb-26809a2e9a34",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "https://kimshan600000.blogspot.com/2021/07/1.html",
+      "pattern": "[url:value = 'https://kimshan600000.blogspot.com/2021/07/1.html']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--596272fc-a189-55db-a245-44a036cbb729",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "https://smyun0272.blogspot.com/2021/06/dootakim.html",
+      "pattern": "[url:value = 'https://smyun0272.blogspot.com/2021/06/dootakim.html']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e4e458b8-37f5-5e88-bf46-7b3a76fdf04a",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "kimshan600000.blogspot.com",
+      "pattern": "[domain-name:value = 'kimshan600000.blogspot.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3920e60b-f52a-5523-9c79-cc35244916e7",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "smyun0272.blogspot.com",
+      "pattern": "[domain-name:value = 'smyun0272.blogspot.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a693e9f-7fe8-586c-bf1f-4309ff7a17fc",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "wbg0909.scienceontheweb.net",
+      "pattern": "[domain-name:value = 'wbg0909.scienceontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-07-19T00:00:00.000Z",
+      "modified": "2021-07-19T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

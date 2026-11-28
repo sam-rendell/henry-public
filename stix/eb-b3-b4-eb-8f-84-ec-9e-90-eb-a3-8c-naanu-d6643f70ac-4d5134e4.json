@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--5d3a7f02-dd0c-5863-a996-ce3e283e49ac",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--726f8177-a9dc-5382-85c1-76f8861c517a",
+      "created": "2025-04-16T00:00:00.000Z",
+      "modified": "2025-04-16T00:00:00.000Z",
+      "name": "Cyber threat report on News, Phishing",
+      "published": "2025-04-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a2419852-1629-5ea3-92d2-a0c9ea872bdb",
+        "indicator--444eda73-7fd5-5ed6-872c-595bea8203eb",
+        "indicator--7b8aa0f9-6953-56fc-8e98-3f1f542b2a5f",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2419852-1629-5ea3-92d2-a0c9ea872bdb",
+      "created": "2025-04-16T00:00:00.000Z",
+      "modified": "2025-04-16T00:00:00.000Z",
+      "name": "googlauth.com",
+      "pattern": "[domain-name:value = 'googlauth.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--444eda73-7fd5-5ed6-872c-595bea8203eb",
+      "created": "2025-04-16T00:00:00.000Z",
+      "modified": "2025-04-16T00:00:00.000Z",
+      "name": "kakao-auth.com",
+      "pattern": "[domain-name:value = 'kakao-auth.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b8aa0f9-6953-56fc-8e98-3f1f542b2a5f",
+      "created": "2025-04-16T00:00:00.000Z",
+      "modified": "2025-04-16T00:00:00.000Z",
+      "name": "naver-auth.com",
+      "pattern": "[domain-name:value = 'naver-auth.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-04-16T00:00:00.000Z",
+      "modified": "2025-04-16T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

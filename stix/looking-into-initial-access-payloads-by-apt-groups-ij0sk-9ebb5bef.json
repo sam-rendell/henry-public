@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--f146098e-95af-50d7-946a-a9bf652ba1c4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--51f0ff15-8863-5fe5-b5e0-04500150215f",
+      "created": "2025-02-21T00:00:00.000Z",
+      "modified": "2025-02-21T00:00:00.000Z",
+      "name": "Looking into Initial Access Payloads by APT Groups",
+      "published": "2025-02-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b2a3c33c-7580-5d36-8933-a28071ddf76b",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2a3c33c-7580-5d36-8933-a28071ddf76b",
+      "created": "2025-02-21T00:00:00.000Z",
+      "modified": "2025-02-21T00:00:00.000Z",
+      "name": "268640934dd1f0cfe3a3653221858851a33cbf49a71adfb4d54a04641df11547",
+      "pattern": "[file:hashes.'SHA-256' = '268640934dd1f0cfe3a3653221858851a33cbf49a71adfb4d54a04641df11547']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-02-21T00:00:00.000Z",
+      "modified": "2025-02-21T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

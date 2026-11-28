@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--a386c2e6-d1d9-51b5-bca3-39ae3c56b3ff",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8d15f25a-81ae-541a-aa7e-d42a568cc9a6",
+      "created": "2021-03-26T00:00:00.000Z",
+      "modified": "2021-03-26T00:00:00.000Z",
+      "name": "Malicious word disguised as a reward request (External connection + VBA macro)",
+      "published": "2021-03-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f7f80923-d9bb-509d-b4c0-d992befbf18f",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7f80923-d9bb-509d-b4c0-d992befbf18f",
+      "created": "2021-03-26T00:00:00.000Z",
+      "modified": "2021-03-26T00:00:00.000Z",
+      "name": "ftcpark59.getenjoyment.net",
+      "pattern": "[domain-name:value = 'ftcpark59.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-03-26T00:00:00.000Z",
+      "modified": "2021-03-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

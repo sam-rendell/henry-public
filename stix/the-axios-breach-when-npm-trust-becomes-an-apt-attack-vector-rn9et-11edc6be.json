@@ -1,0 +1,81 @@
+{
+  "type": "bundle",
+  "id": "bundle--3ecf9e5f-a895-5587-b6b4-28eb255dfb71",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--88c3e802-0dab-5605-8146-0fcafab58665",
+      "created": "2026-04-06T00:00:00.000Z",
+      "modified": "2026-04-06T00:00:00.000Z",
+      "name": "The Axios Breach: When npm Trust Becomes an APT Attack Vector",
+      "published": "2026-04-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b0261f7d-62a8-5cad-b06a-ec1f224058fd",
+        "indicator--98dc1791-2ef7-5a9c-9001-f147a6eb910e",
+        "indicator--89666d12-c2be-5a78-b8a2-dc7fe6b5ce23",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0261f7d-62a8-5cad-b06a-ec1f224058fd",
+      "created": "2026-04-06T00:00:00.000Z",
+      "modified": "2026-04-06T00:00:00.000Z",
+      "name": "617b67a8e1210e4fc87c92d1d1da45a2f311c08d26e89b12307cf583c900d101",
+      "pattern": "[file:hashes.'SHA-256' = '617b67a8e1210e4fc87c92d1d1da45a2f311c08d26e89b12307cf583c900d101']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98dc1791-2ef7-5a9c-9001-f147a6eb910e",
+      "created": "2026-04-06T00:00:00.000Z",
+      "modified": "2026-04-06T00:00:00.000Z",
+      "name": "92ff08773995ebc8d55ec4b8e1a225d0d1e51efa4ef88b8849d0071230c9645a",
+      "pattern": "[file:hashes.'SHA-256' = '92ff08773995ebc8d55ec4b8e1a225d0d1e51efa4ef88b8849d0071230c9645a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89666d12-c2be-5a78-b8a2-dc7fe6b5ce23",
+      "created": "2026-04-06T00:00:00.000Z",
+      "modified": "2026-04-06T00:00:00.000Z",
+      "name": "fcb81618bb15edfdedfb638b4c08a2af9cac9ecfa551af135a8402bf980375cf",
+      "pattern": "[file:hashes.'SHA-256' = 'fcb81618bb15edfdedfb638b4c08a2af9cac9ecfa551af135a8402bf980375cf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-04-06T00:00:00.000Z",
+      "modified": "2026-04-06T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-04-06T00:00:00.000Z",
+      "modified": "2026-04-06T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-04-06T00:00:00.000Z",
+      "modified": "2026-04-06T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

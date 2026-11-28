@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--26516b83-5058-5cf5-8987-6865f51827d9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9d7e08af-82e2-5961-9895-d1ca74172bd5",
+      "created": "2021-12-21T00:00:00.000Z",
+      "modified": "2021-12-21T00:00:00.000Z",
+      "name": "APT attack case by Kimsuky group (PebbleDash)",
+      "published": "2021-12-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3862365d-08f5-5e57-8ce3-8e3d8d1642ee",
+        "indicator--401b1915-f1ec-5e60-a976-f18bc65a5e50",
+        "indicator--e30ba44e-6dfa-5dd6-a417-e7c14480ab92",
+        "indicator--d989a0de-1f81-5ff3-87a1-9a443fe4fb0d",
+        "indicator--4925a90c-2376-59c3-864f-1d8afb384862",
+        "indicator--650cadf7-56d4-5b30-835c-3bad9b218f0e",
+        "indicator--cc069d67-b53a-56cb-9c88-cd9483c0daa7",
+        "indicator--0364a38c-a81c-57ef-9898-6f285584c3b1",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3862365d-08f5-5e57-8ce3-8e3d8d1642ee",
+      "created": "2021-12-21T00:00:00.000Z",
+      "modified": "2021-12-21T00:00:00.000Z",
+      "name": "25f057bff7de9d3bc2fb325697c56334",
+      "pattern": "[file:hashes.MD5 = '25f057bff7de9d3bc2fb325697c56334']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--401b1915-f1ec-5e60-a976-f18bc65a5e50",
+      "created": "2021-12-21T00:00:00.000Z",
+      "modified": "2021-12-21T00:00:00.000Z",
+      "name": "269ded557281d38b5966d6227c757e92",
+      "pattern": "[file:hashes.MD5 = '269ded557281d38b5966d6227c757e92']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e30ba44e-6dfa-5dd6-a417-e7c14480ab92",
+      "created": "2021-12-21T00:00:00.000Z",
+      "modified": "2021-12-21T00:00:00.000Z",
+      "name": "71fe5695bd45b72a8bb864636d92944b",
+      "pattern": "[file:hashes.MD5 = '71fe5695bd45b72a8bb864636d92944b']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d989a0de-1f81-5ff3-87a1-9a443fe4fb0d",
+      "created": "2021-12-21T00:00:00.000Z",
+      "modified": "2021-12-21T00:00:00.000Z",
+      "name": "7211fed2e2ec624c87782926200d61fd",
+      "pattern": "[file:hashes.MD5 = '7211fed2e2ec624c87782926200d61fd']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4925a90c-2376-59c3-864f-1d8afb384862",
+      "created": "2021-12-21T00:00:00.000Z",
+      "modified": "2021-12-21T00:00:00.000Z",
+      "name": "http://m.sharing.p-e.kr/index.php?query=me",
+      "pattern": "[url:value = 'http://m.sharing.p-e.kr/index.php?query=me']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--650cadf7-56d4-5b30-835c-3bad9b218f0e",
+      "created": "2021-12-21T00:00:00.000Z",
+      "modified": "2021-12-21T00:00:00.000Z",
+      "name": "http://tools.macbook.kro.kr/update.php",
+      "pattern": "[url:value = 'http://tools.macbook.kro.kr/update.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc069d67-b53a-56cb-9c88-cd9483c0daa7",
+      "created": "2021-12-21T00:00:00.000Z",
+      "modified": "2021-12-21T00:00:00.000Z",
+      "name": "m.sharing.p-e.kr",
+      "pattern": "[domain-name:value = 'm.sharing.p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0364a38c-a81c-57ef-9898-6f285584c3b1",
+      "created": "2021-12-21T00:00:00.000Z",
+      "modified": "2021-12-21T00:00:00.000Z",
+      "name": "tools.macbook.kro.kr",
+      "pattern": "[domain-name:value = 'tools.macbook.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-12-21T00:00:00.000Z",
+      "modified": "2021-12-21T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

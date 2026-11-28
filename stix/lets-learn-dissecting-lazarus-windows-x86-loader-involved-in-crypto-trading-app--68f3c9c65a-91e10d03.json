@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--8fd28662-7332-5d71-801a-5d3c8ecdee09",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7a52332f-578b-5f7a-b9f2-2f7ce68331e6",
+      "created": "2019-10-17T00:00:00.000Z",
+      "modified": "2019-10-17T00:00:00.000Z",
+      "name": "Let's Learn: Dissecting Lazarus Windows x86 Loader Involved in Crypto Trading App Distribution: \"snowman\" & ADVObfuscator",
+      "published": "2019-10-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3428c08b-ccce-5134-85f6-dfe9abd3d2b5",
+        "indicator--2c75c6e7-fbc5-5d1f-ac54-d23f0e4b6fc5",
+        "indicator--2cc9196b-3324-53e3-92ee-4815359d7e93",
+        "indicator--ce91ee79-8952-5246-8064-0d1e9ac09899",
+        "indicator--476566e4-3d19-552d-a990-7d7ea18979c1",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3428c08b-ccce-5134-85f6-dfe9abd3d2b5",
+      "created": "2019-10-17T00:00:00.000Z",
+      "modified": "2019-10-17T00:00:00.000Z",
+      "name": "07c38ca1e0370421f74c949507fc0d21f4cfcb5866a4f9c0751aefa0d6e97542",
+      "pattern": "[file:hashes.'SHA-256' = '07c38ca1e0370421f74c949507fc0d21f4cfcb5866a4f9c0751aefa0d6e97542']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c75c6e7-fbc5-5d1f-ac54-d23f0e4b6fc5",
+      "created": "2019-10-17T00:00:00.000Z",
+      "modified": "2019-10-17T00:00:00.000Z",
+      "name": "4d6078fc1ea6d3cd65c3ceabf65961689c5bc2d81f18c55b859211a60c141806",
+      "pattern": "[file:hashes.'SHA-256' = '4d6078fc1ea6d3cd65c3ceabf65961689c5bc2d81f18c55b859211a60c141806']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2cc9196b-3324-53e3-92ee-4815359d7e93",
+      "created": "2019-10-17T00:00:00.000Z",
+      "modified": "2019-10-17T00:00:00.000Z",
+      "name": "9bf8e8ac82b8f7c3707eb12e77f94cd0e06a972658610d136993235cbfa53641",
+      "pattern": "[file:hashes.'SHA-256' = '9bf8e8ac82b8f7c3707eb12e77f94cd0e06a972658610d136993235cbfa53641']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce91ee79-8952-5246-8064-0d1e9ac09899",
+      "created": "2019-10-17T00:00:00.000Z",
+      "modified": "2019-10-17T00:00:00.000Z",
+      "name": "e352d6ea4da596abfdf51f617584611fc9321d5a6d1c22aff243aecdef8e7e55",
+      "pattern": "[file:hashes.'SHA-256' = 'e352d6ea4da596abfdf51f617584611fc9321d5a6d1c22aff243aecdef8e7e55']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--476566e4-3d19-552d-a990-7d7ea18979c1",
+      "created": "2019-10-17T00:00:00.000Z",
+      "modified": "2019-10-17T00:00:00.000Z",
+      "name": "https://www.jmttrading.org/",
+      "pattern": "[url:value = 'https://www.jmttrading.org/']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2019-10-17T00:00:00.000Z",
+      "modified": "2019-10-17T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

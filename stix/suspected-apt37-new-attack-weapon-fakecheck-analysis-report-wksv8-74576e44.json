@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--007f64d0-85ac-535f-999b-b2b11b3f26c7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f0aad137-e9bd-5575-ba2e-a227101cb929",
+      "created": "2023-08-25T00:00:00.000Z",
+      "modified": "2023-08-25T00:00:00.000Z",
+      "name": "Suspected APT37 New Attack Weapon Fakecheck Analysis Report",
+      "published": "2023-08-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--072adfa0-d912-5505-81ae-92caf5b3a7ed",
+        "indicator--67f8b0ae-4cac-5ab2-9921-f0d30b8d9ba1",
+        "indicator--2d11ce62-1eb5-57e0-b6de-2aed9af4c714",
+        "indicator--fa9a6821-3c9a-5872-baf0-295625eb1ecf",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--072adfa0-d912-5505-81ae-92caf5b3a7ed",
+      "created": "2023-08-25T00:00:00.000Z",
+      "modified": "2023-08-25T00:00:00.000Z",
+      "name": "crilts.cfd",
+      "pattern": "[domain-name:value = 'crilts.cfd']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--67f8b0ae-4cac-5ab2-9921-f0d30b8d9ba1",
+      "created": "2023-08-25T00:00:00.000Z",
+      "modified": "2023-08-25T00:00:00.000Z",
+      "name": "https://crilts.cfd/cdeeb",
+      "pattern": "[url:value = 'https://crilts.cfd/cdeeb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d11ce62-1eb5-57e0-b6de-2aed9af4c714",
+      "created": "2023-08-25T00:00:00.000Z",
+      "modified": "2023-08-25T00:00:00.000Z",
+      "name": "https://tosals.ink/ueh5j.html",
+      "pattern": "[url:value = 'https://tosals.ink/ueh5j.html']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa9a6821-3c9a-5872-baf0-295625eb1ecf",
+      "created": "2023-08-25T00:00:00.000Z",
+      "modified": "2023-08-25T00:00:00.000Z",
+      "name": "tosals.ink",
+      "pattern": "[domain-name:value = 'tosals.ink']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-08-25T00:00:00.000Z",
+      "modified": "2023-08-25T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

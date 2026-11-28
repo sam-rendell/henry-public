@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--f371fb52-9f72-5ec2-9a34-4d24b7850538",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7dc46aee-56c4-58fc-8105-4b6e3c837d70",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "Malware by Kimsuky Disguised as Coin Futures Trading - Coin Futures Trading Guide, Core Principles for Amplifying Returns.pdf.lnk (2024.10.14)",
+      "published": "2024-10-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0e942c31-dfb5-5d26-9484-01fa42980052",
+        "indicator--9bbd3867-3163-57e1-acbf-e5dbe9a1fbe0",
+        "indicator--2d4f04f1-7879-5fcd-9c8e-bca3c907a84e",
+        "indicator--cdf6b9b5-12d7-5544-a41d-93e510cbdc9c",
+        "indicator--b9c46a76-7d7b-5819-a0ef-f335419e5845",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e942c31-dfb5-5d26-9484-01fa42980052",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "4e317495e0c2ae3e46a9f7a810184b30",
+      "pattern": "[file:hashes.MD5 = '4e317495e0c2ae3e46a9f7a810184b30']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bbd3867-3163-57e1-acbf-e5dbe9a1fbe0",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "6.6.4.1",
+      "pattern": "[ipv4-addr:value = '6.6.4.1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d4f04f1-7879-5fcd-9c8e-bca3c907a84e",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "af0b9aea91b2ea6567fbd4ba19839b42b05e0a7ef0da4f497505f998ca3c0503",
+      "pattern": "[file:hashes.'SHA-256' = 'af0b9aea91b2ea6567fbd4ba19839b42b05e0a7ef0da4f497505f998ca3c0503']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cdf6b9b5-12d7-5544-a41d-93e510cbdc9c",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "d47fe15d4f1176e1952d11b2cfeaebb1b8e2f2b7",
+      "pattern": "[file:hashes.'SHA-1' = 'd47fe15d4f1176e1952d11b2cfeaebb1b8e2f2b7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9c46a76-7d7b-5819-a0ef-f335419e5845",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "ontent.com",
+      "pattern": "[domain-name:value = 'ontent.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

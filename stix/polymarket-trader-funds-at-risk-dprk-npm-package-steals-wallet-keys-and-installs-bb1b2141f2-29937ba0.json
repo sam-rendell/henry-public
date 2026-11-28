@@ -1,0 +1,81 @@
+{
+  "type": "bundle",
+  "id": "bundle--342dc936-7a26-5ef4-868e-46381e067791",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--32ba4a8d-caf0-531d-9bef-13a9fabd5763",
+      "created": "2026-04-10T00:00:00.000Z",
+      "modified": "2026-04-10T00:00:00.000Z",
+      "name": "Polymarket Trader Funds at Risk: DPRK npm Package Steals Wallet Keys and Installs SSH Backdoor",
+      "published": "2026-04-10T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--eccbc366-7d4c-5d88-bf38-1d1bafdf7840",
+        "indicator--43458dfc-be33-5723-84c7-16c88f9e6ced",
+        "indicator--d59ab20f-d5fe-52ba-b55b-1f2b4fcdd660",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eccbc366-7d4c-5d88-bf38-1d1bafdf7840",
+      "created": "2026-04-10T00:00:00.000Z",
+      "modified": "2026-04-10T00:00:00.000Z",
+      "name": "api.mywalletsss.store",
+      "pattern": "[domain-name:value = 'api.mywalletsss.store']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43458dfc-be33-5723-84c7-16c88f9e6ced",
+      "created": "2026-04-10T00:00:00.000Z",
+      "modified": "2026-04-10T00:00:00.000Z",
+      "name": "mywalletsss.store",
+      "pattern": "[domain-name:value = 'mywalletsss.store']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d59ab20f-d5fe-52ba-b55b-1f2b4fcdd660",
+      "created": "2026-04-10T00:00:00.000Z",
+      "modified": "2026-04-10T00:00:00.000Z",
+      "name": "pro.bull02@outlook.com",
+      "pattern": "[email-addr:value = 'pro.bull02@outlook.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-04-10T00:00:00.000Z",
+      "modified": "2026-04-10T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-04-10T00:00:00.000Z",
+      "modified": "2026-04-10T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-04-10T00:00:00.000Z",
+      "modified": "2026-04-10T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "type": "bundle",
+  "id": "bundle--96fb87c8-ffab-572e-bb62-88d4f11140a1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9f79b140-cc4c-5c80-bd3d-9b8d365cfda3",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "Fake recruiter campaign targets crypto developers with RAT",
+      "published": "2026-02-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--61135782-0e08-5ea4-ab7a-5446c0c82fdc",
+        "indicator--2906c87d-072b-50d1-b65e-2b7d1114c0e3",
+        "indicator--b40066c1-8cd9-531b-b594-20a4c1127201",
+        "indicator--27f6c1f9-13e7-57d3-b7ea-373d2415167a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61135782-0e08-5ea4-ab7a-5446c0c82fdc",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "033bbdfb4d956483bb646cfe818d588eb6e0c5be038bb81bca0eb4b6a0d907cb",
+      "pattern": "[file:hashes.'SHA-256' = '033bbdfb4d956483bb646cfe818d588eb6e0c5be038bb81bca0eb4b6a0d907cb']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2906c87d-072b-50d1-b65e-2b7d1114c0e3",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "2aaf4c62372fb1c84178d258576561d35d2a437341905db0c7c7a3d75219333f",
+      "pattern": "[file:hashes.'SHA-256' = '2aaf4c62372fb1c84178d258576561d35d2a437341905db0c7c7a3d75219333f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b40066c1-8cd9-531b-b594-20a4c1127201",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "aurevian.cloud",
+      "pattern": "[domain-name:value = 'aurevian.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27f6c1f9-13e7-57d3-b7ea-373d2415167a",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "codepool.cloud",
+      "pattern": "[domain-name:value = 'codepool.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

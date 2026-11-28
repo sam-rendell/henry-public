@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--429d24cc-3b76-571b-bea9-055e86c6fc22",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ed6d1040-2738-5ba3-ab56-4475200ae237",
+      "created": "2022-03-23T00:00:00.000Z",
+      "modified": "2022-03-23T00:00:00.000Z",
+      "name": "VBS Script Distributed Disguised as a PDF Document (Kimsuky)",
+      "published": "2022-03-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--238406a3-e9dd-5866-9674-c2d58416d585",
+        "indicator--1d62c139-c94b-59c4-85c2-ee5523f9bd3f",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--238406a3-e9dd-5866-9674-c2d58416d585",
+      "created": "2022-03-23T00:00:00.000Z",
+      "modified": "2022-03-23T00:00:00.000Z",
+      "name": "64cbd6f435538175dc06ea4b84cba46d",
+      "pattern": "[file:hashes.MD5 = '64cbd6f435538175dc06ea4b84cba46d']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d62c139-c94b-59c4-85c2-ee5523f9bd3f",
+      "created": "2022-03-23T00:00:00.000Z",
+      "modified": "2022-03-23T00:00:00.000Z",
+      "name": "regular.winupdate.kro.kr",
+      "pattern": "[domain-name:value = 'regular.winupdate.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-03-23T00:00:00.000Z",
+      "modified": "2022-03-23T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

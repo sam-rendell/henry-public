@@ -1,0 +1,219 @@
+{
+  "type": "bundle",
+  "id": "bundle--dc856987-abc9-52a3-a8c3-6d82e1c6ab77",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d97cdc49-1bff-5ece-8618-3e8dbe80a51f",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "From Endpoint to Funhouse: Evolution of a Ransomware Family and a Kimsuky-Linked Distribution Case",
+      "published": "2026-10-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8de32538-f9f6-5f84-befd-d68da0e801b6",
+        "indicator--816dc672-acd4-5604-b24c-adfd21242785",
+        "indicator--7cab5357-b7a6-5826-bace-93ed946fb3c3",
+        "indicator--e2b91726-098c-5680-b687-018f2810e98c",
+        "indicator--db677a39-b0bc-5971-95d1-8c86837acda2",
+        "indicator--572d3f9e-24bb-52a0-90d3-41f9a9c46471",
+        "indicator--e439c5d8-f30e-5d1d-8891-f2a4de583a4d",
+        "indicator--4280ef0c-3b82-5bdb-8bea-8d4b04d87045",
+        "indicator--6af9b485-f6cb-5e54-95a6-d181945508ce",
+        "indicator--3d6b3988-0365-5a3f-9c30-a4f308b4cb53",
+        "indicator--c55abfec-5be5-5acd-8fa9-925cc5fcf9b5",
+        "indicator--1c97d138-f8d2-5363-a23e-8292db01a718",
+        "indicator--aaf48640-523c-58ae-8ca3-c657ded954c8",
+        "indicator--eea99450-9e44-5b0f-bea9-cdf791ba2ae7",
+        "indicator--02da1180-8854-5c7c-90b0-224f921fb376",
+        "indicator--a0769ce7-d26d-5813-9c56-997b8dee74e9",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8de32538-f9f6-5f84-befd-d68da0e801b6",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "17d97e3ee3185d82812a4014444c36f3",
+      "pattern": "[file:hashes.MD5 = '17d97e3ee3185d82812a4014444c36f3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--816dc672-acd4-5604-b24c-adfd21242785",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "327617e977eefd15708568f43140e595",
+      "pattern": "[file:hashes.MD5 = '327617e977eefd15708568f43140e595']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7cab5357-b7a6-5826-bace-93ed946fb3c3",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "3d802ceaf891ea57ecd7d1d786d96a0d",
+      "pattern": "[file:hashes.MD5 = '3d802ceaf891ea57ecd7d1d786d96a0d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2b91726-098c-5680-b687-018f2810e98c",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "45.43.60.53",
+      "pattern": "[ipv4-addr:value = '45.43.60.53']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db677a39-b0bc-5971-95d1-8c86837acda2",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "45.95.186.232",
+      "pattern": "[ipv4-addr:value = '45.95.186.232']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--572d3f9e-24bb-52a0-90d3-41f9a9c46471",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "5be7578bfe633fb268ad97a520abb4e1",
+      "pattern": "[file:hashes.MD5 = '5be7578bfe633fb268ad97a520abb4e1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e439c5d8-f30e-5d1d-8891-f2a4de583a4d",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "70.36.97.236",
+      "pattern": "[ipv4-addr:value = '70.36.97.236']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4280ef0c-3b82-5bdb-8bea-8d4b04d87045",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "78c219a6bec5fc30f43b62e4934646eb",
+      "pattern": "[file:hashes.MD5 = '78c219a6bec5fc30f43b62e4934646eb']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6af9b485-f6cb-5e54-95a6-d181945508ce",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "funhouse8764@tutamail.com",
+      "pattern": "[email-addr:value = 'funhouse8764@tutamail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d6b3988-0365-5a3f-9c30-a4f308b4cb53",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "funhouseraas@proton.me",
+      "pattern": "[email-addr:value = 'funhouseraas@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c55abfec-5be5-5acd-8fa9-925cc5fcf9b5",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "http://daejin.makeway2017.gethompy.com/lib/cache/adminer/logo.php?au=tt",
+      "pattern": "[url:value = 'http://daejin.makeway2017.gethompy.com/lib/cache/adminer/logo.php?au=tt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c97d138-f8d2-5363-a23e-8292db01a718",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "http://daejin.makeway2017.gethompy.com/lib/cache/enter/logo.php",
+      "pattern": "[url:value = 'http://daejin.makeway2017.gethompy.com/lib/cache/enter/logo.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aaf48640-523c-58ae-8ca3-c657ded954c8",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "http://kgbrazing.makeway2017.gethompy.com/skin/board/pym/logo-man.php",
+      "pattern": "[url:value = 'http://kgbrazing.makeway2017.gethompy.com/skin/board/pym/logo-man.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eea99450-9e44-5b0f-bea9-cdf791ba2ae7",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "http://koocpt.site/meta/logo.php",
+      "pattern": "[url:value = 'http://koocpt.site/meta/logo.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02da1180-8854-5c7c-90b0-224f921fb376",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "http://masonparkpg.dothome.co.kr/gorg04/a/logo-man.php",
+      "pattern": "[url:value = 'http://masonparkpg.dothome.co.kr/gorg04/a/logo-man.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0769ce7-d26d-5813-9c56-997b8dee74e9",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "schipkealfred@gmail.com",
+      "pattern": "[email-addr:value = 'schipkealfred@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

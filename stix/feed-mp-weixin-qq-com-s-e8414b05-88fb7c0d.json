@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--32dafc35-b05e-5f70-ac2a-77845db9ae28",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9679c876-bf87-5b4e-9020-cdf9e087f5a4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Kimsuky（APT-Q-2）组织近期 Endoor 恶意软件分析",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4f7cb9df-93c7-5a30-8153-9a04e74839eb",
+        "indicator--d4ca90e7-fbd3-500a-acd6-b852088e6bb2",
+        "indicator--cdd8920d-f13b-592f-b093-54a1e194cd4d",
+        "indicator--8e2b8375-b3d6-50ee-aff7-73e6eccd067b",
+        "indicator--038534fe-059f-5c25-8e93-506837aaa529",
+        "indicator--514b65b9-0c9f-50d9-9bae-85a79f16c00f",
+        "indicator--6482b71a-a20e-529b-bb37-3c3357f1b24a",
+        "indicator--14ac1a67-f52a-56f8-bb0d-79e183a051f9",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f7cb9df-93c7-5a30-8153-9a04e74839eb",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "162.216.114.133",
+      "pattern": "[ipv4-addr:value = '162.216.114.133']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4ca90e7-fbd3-500a-acd6-b852088e6bb2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "b15cadf2a4e6670c075f80d618b26093",
+      "pattern": "[file:hashes.MD5 = 'b15cadf2a4e6670c075f80d618b26093']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cdd8920d-f13b-592f-b093-54a1e194cd4d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "d4db59139f2ae0b5c5da192d8c6c5fa0",
+      "pattern": "[file:hashes.MD5 = 'd4db59139f2ae0b5c5da192d8c6c5fa0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e2b8375-b3d6-50ee-aff7-73e6eccd067b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "e5c4f8ad27df5aa60ceb36972e29a5fb",
+      "pattern": "[file:hashes.MD5 = 'e5c4f8ad27df5aa60ceb36972e29a5fb']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--038534fe-059f-5c25-8e93-506837aaa529",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://june.drydate.p-e.kr:53/",
+      "pattern": "[url:value = 'http://june.drydate.p-e.kr:53/']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--514b65b9-0c9f-50d9-9bae-85a79f16c00f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "june.drydate.p-e.kr",
+      "pattern": "[domain-name:value = 'june.drydate.p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6482b71a-a20e-529b-bb37-3c3357f1b24a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "summer.cooldate.p-e.kr",
+      "pattern": "[domain-name:value = 'summer.cooldate.p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14ac1a67-f52a-56f8-bb0d-79e183a051f9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "uni.oxford.p-e.kr",
+      "pattern": "[domain-name:value = 'uni.oxford.p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

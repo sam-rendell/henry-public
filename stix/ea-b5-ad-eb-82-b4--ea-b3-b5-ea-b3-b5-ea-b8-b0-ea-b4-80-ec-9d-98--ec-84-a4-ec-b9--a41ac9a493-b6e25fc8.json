@@ -1,0 +1,195 @@
+{
+  "type": "bundle",
+  "id": "bundle--c8b9f9d2-e1bd-5805-87ee-a03b9e4fff3c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7305809c-2235-54ea-8db7-d5783e29dfa4",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "Malicious code disguised as installation files of domestic public institutions (Kimsuky group)",
+      "published": "2024-03-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--affa02a4-b062-55de-aecd-3a22da580f3d",
+        "indicator--b63d5e8d-12cf-51a2-9d23-4420688d76dc",
+        "indicator--7bb0baf4-9d43-5e03-b730-7e50f93cc842",
+        "indicator--fc73d222-1779-5ba2-b9d3-4d77a8fb9710",
+        "indicator--65291d7f-3002-5fa1-99dc-c0d6c29ceede",
+        "indicator--95950dd2-fc02-5578-831f-84b4a42b062c",
+        "indicator--d4bbd4f1-a4df-5fc3-8ced-c89c86ee8b3d",
+        "indicator--8e134358-812b-5b99-911b-dd5d70972c65",
+        "indicator--519958b0-f232-5b5e-8b37-bbd8a2af6c8f",
+        "indicator--21f5c019-9c09-5672-ba7e-79bb7b7302f7",
+        "indicator--b4b210e3-919e-5f4f-b22d-7b9d9ba33465",
+        "indicator--93faa082-a606-51f4-83a8-3a1d414d8a51",
+        "indicator--6e5604d3-1705-5e67-b3f0-c1fd2b654aeb",
+        "indicator--470269fb-df53-5049-8d19-fe25be1e87de",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--affa02a4-b062-55de-aecd-3a22da580f3d",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "210.16.120.210",
+      "pattern": "[ipv4-addr:value = '210.16.120.210']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b63d5e8d-12cf-51a2-9d23-4420688d76dc",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "7034268d1c52539ea0cd48fd33ae43c4",
+      "pattern": "[file:hashes.MD5 = '7034268d1c52539ea0cd48fd33ae43c4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7bb0baf4-9d43-5e03-b730-7e50f93cc842",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "7bd723b5e4f7b3c645ac04e763dfc913060eaf6e136eecc4ee0653ad2056f3a0",
+      "pattern": "[file:hashes.'SHA-256' = '7bd723b5e4f7b3c645ac04e763dfc913060eaf6e136eecc4ee0653ad2056f3a0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc73d222-1779-5ba2-b9d3-4d77a8fb9710",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "7beaf468765b2f1f346d43115c894d4b",
+      "pattern": "[file:hashes.MD5 = '7beaf468765b2f1f346d43115c894d4b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65291d7f-3002-5fa1-99dc-c0d6c29ceede",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "b74efd8470206a20175d723c14c2e872",
+      "pattern": "[file:hashes.MD5 = 'b74efd8470206a20175d723c14c2e872']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95950dd2-fc02-5578-831f-84b4a42b062c",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "b8ffb0b5bc3c66b7f1b0ec5cc4aadafc",
+      "pattern": "[file:hashes.MD5 = 'b8ffb0b5bc3c66b7f1b0ec5cc4aadafc']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4bbd4f1-a4df-5fc3-8ced-c89c86ee8b3d",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "f03618281092b02589bca833f674e8a0",
+      "pattern": "[file:hashes.MD5 = 'f03618281092b02589bca833f674e8a0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e134358-812b-5b99-911b-dd5d70972c65",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "http://minish.wiki.gd/c.pdf",
+      "pattern": "[url:value = 'http://minish.wiki.gd/c.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--519958b0-f232-5b5e-8b37-bbd8a2af6c8f",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "http://minish.wiki.gd/eng.db",
+      "pattern": "[url:value = 'http://minish.wiki.gd/eng.db']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21f5c019-9c09-5672-ba7e-79bb7b7302f7",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "http://minish.wiki.gd/index.php",
+      "pattern": "[url:value = 'http://minish.wiki.gd/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4b210e3-919e-5f4f-b22d-7b9d9ba33465",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "http://minish.wiki.gd/upload.php",
+      "pattern": "[url:value = 'http://minish.wiki.gd/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93faa082-a606-51f4-83a8-3a1d414d8a51",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "https://fitting-discrete-lemur.ngrok-free.app/minish/index.php",
+      "pattern": "[url:value = 'https://fitting-discrete-lemur.ngrok-free.app/minish/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e5604d3-1705-5e67-b3f0-c1fd2b654aeb",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "https://real-joey-nicely.ngrok-free.app/mir/index.php",
+      "pattern": "[url:value = 'https://real-joey-nicely.ngrok-free.app/mir/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--470269fb-df53-5049-8d19-fe25be1e87de",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "minish.wiki.gd",
+      "pattern": "[domain-name:value = 'minish.wiki.gd']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-03-19T00:00:00.000Z",
+      "modified": "2024-03-19T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

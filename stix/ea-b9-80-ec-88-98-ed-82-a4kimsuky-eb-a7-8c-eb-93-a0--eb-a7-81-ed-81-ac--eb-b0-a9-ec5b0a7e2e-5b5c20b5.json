@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--4ccad346-67dd-5014-af6f-9d7eb098fb91",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--558586f2-eb28-5b7f-b3b4-371cac2e2ad5",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "Link-based malware created by Kimsuky - Pipelines Profile (2023,01,31)",
+      "published": "2023-06-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e47e5c45-cd6e-5a74-be4b-58d09252c8c5",
+        "indicator--1b9e2fb1-962e-5b42-83f1-4fe357d7d3e7",
+        "indicator--19e80d6d-6fd4-5145-a568-94dc5200d64d",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e47e5c45-cd6e-5a74-be4b-58d09252c8c5",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "6753933cd54e4eba497c48d63c7418a8946b4b6c44170105d489d29f1fe11494",
+      "pattern": "[file:hashes.'SHA-256' = '6753933cd54e4eba497c48d63c7418a8946b4b6c44170105d489d29f1fe11494']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b9e2fb1-962e-5b42-83f1-4fe357d7d3e7",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "aa8ba9a029fa98b868be66b7d46e927b",
+      "pattern": "[file:hashes.MD5 = 'aa8ba9a029fa98b868be66b7d46e927b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19e80d6d-6fd4-5145-a568-94dc5200d64d",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "df84ef49d7a50bd04c695489ec5a528155c6caec",
+      "pattern": "[file:hashes.'SHA-1' = 'df84ef49d7a50bd04c695489ec5a528155c6caec']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

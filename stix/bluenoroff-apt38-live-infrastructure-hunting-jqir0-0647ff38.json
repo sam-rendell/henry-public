@@ -1,0 +1,240 @@
+{
+  "type": "bundle",
+  "id": "bundle--68e6c5f6-d32f-5d6d-811c-15be99580112",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ea7d6ebb-e4b8-57a1-ae08-d1936c6cacf7",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "Bluenoroff (APT38) Live Infrastructure Hunting",
+      "published": "2025-06-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--50454ae1-e0e8-50a9-8bd3-5c21096cc66b",
+        "indicator--132671b0-d4cd-5c6d-9e71-6aa0b7bad1f4",
+        "indicator--9a7203c6-6975-560c-9fe2-975ae0087c45",
+        "indicator--9a2aaaa0-1076-5f05-bd92-c7dbeac1a7c0",
+        "indicator--5f35cd4e-16c0-54e2-b2c9-a5cb6699d04f",
+        "indicator--cabf8c79-68f6-5324-82de-38779862cbf7",
+        "indicator--7e7dc10e-d04d-5284-a4e6-b865aa03f9de",
+        "indicator--b4f0e5f8-98fe-501f-bd9a-549651752907",
+        "indicator--a1e7750c-cc58-57b2-a2a7-1251f616a14b",
+        "indicator--a54e6c65-035d-5fdb-b71e-7f2ca9b7d7bd",
+        "indicator--4fa47c0d-f9b0-5b84-8336-7de6838797ad",
+        "indicator--265dd15c-dce2-59f2-9a6b-f24fd0562ce7",
+        "indicator--1b772c0b-7821-573a-9589-6df4e62074dd",
+        "indicator--f7337960-9b44-537f-ba20-6a0b9e5020b3",
+        "indicator--aac5c2ac-bb52-5818-8c4a-4a279dadf2d0",
+        "indicator--3fa499cf-a88b-55d3-9b5b-0627877d038e",
+        "indicator--347656ba-035e-5e25-9383-622bfb2dafc5",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50454ae1-e0e8-50a9-8bd3-5c21096cc66b",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "104.168.136.24",
+      "pattern": "[ipv4-addr:value = '104.168.136.24']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--132671b0-d4cd-5c6d-9e71-6aa0b7bad1f4",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "104.168.151.116",
+      "pattern": "[ipv4-addr:value = '104.168.151.116']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a7203c6-6975-560c-9fe2-975ae0087c45",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "140.82.20.246",
+      "pattern": "[ipv4-addr:value = '140.82.20.246']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a2aaaa0-1076-5f05-bd92-c7dbeac1a7c0",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "156.154.132.200",
+      "pattern": "[ipv4-addr:value = '156.154.132.200']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5f35cd4e-16c0-54e2-b2c9-a5cb6699d04f",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "192.119.116.231",
+      "pattern": "[ipv4-addr:value = '192.119.116.231']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cabf8c79-68f6-5324-82de-38779862cbf7",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "192.64.119.169",
+      "pattern": "[ipv4-addr:value = '192.64.119.169']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e7dc10e-d04d-5284-a4e6-b865aa03f9de",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "198.54.117.242",
+      "pattern": "[ipv4-addr:value = '198.54.117.242']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4f0e5f8-98fe-501f-bd9a-549651752907",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "198.57.247.218",
+      "pattern": "[ipv4-addr:value = '198.57.247.218']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1e7750c-cc58-57b2-a2a7-1251f616a14b",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "amirani.chat",
+      "pattern": "[domain-name:value = 'amirani.chat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a54e6c65-035d-5fdb-b71e-7f2ca9b7d7bd",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "bellezalatam.com",
+      "pattern": "[domain-name:value = 'bellezalatam.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fa47c0d-f9b0-5b84-8336-7de6838797ad",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "dbe48dc08216850e93082b4d27868a7ca51656d9e55366f2642fc5106e3af980",
+      "pattern": "[file:hashes.'SHA-256' = 'dbe48dc08216850e93082b4d27868a7ca51656d9e55366f2642fc5106e3af980']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--265dd15c-dce2-59f2-9a6b-f24fd0562ce7",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "firstfromsep.online",
+      "pattern": "[domain-name:value = 'firstfromsep.online']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b772c0b-7821-573a-9589-6df4e62074dd",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "gost.run",
+      "pattern": "[domain-name:value = 'gost.run']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7337960-9b44-537f-ba20-6a0b9e5020b3",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "hwsrv-587720.hostwindsdns.com",
+      "pattern": "[domain-name:value = 'hwsrv-587720.hostwindsdns.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aac5c2ac-bb52-5818-8c4a-4a279dadf2d0",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "instant-update.online",
+      "pattern": "[domain-name:value = 'instant-update.online']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3fa499cf-a88b-55d3-9b5b-0627877d038e",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "nicrft.site",
+      "pattern": "[domain-name:value = 'nicrft.site']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--347656ba-035e-5e25-9383-622bfb2dafc5",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "socialsuport.com",
+      "pattern": "[domain-name:value = 'socialsuport.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

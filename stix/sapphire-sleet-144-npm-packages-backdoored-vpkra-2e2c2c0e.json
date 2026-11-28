@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--66997aec-9ab1-5874-920f-951dd1b6f7f4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cae9d2f1-f342-524d-bcc3-dc702829a281",
+      "created": "2026-06-24T00:00:00.000Z",
+      "modified": "2026-06-24T00:00:00.000Z",
+      "name": "Sapphire Sleet: 144 npm Packages Backdoored",
+      "published": "2026-06-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
+        "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+        "indicator--b8295f7c-5f09-5363-9a42-9abf54b4f693",
+        "indicator--644725eb-bd79-54a3-819f-463e29c00622",
+        "indicator--42909bf5-c74c-56dd-b19f-6c4ba1f4818d",
+        "indicator--b43fe1d6-5cd1-5606-b3ab-3c3e9fb08b5a",
+        "indicator--1f4f21f3-13f8-5eae-859c-d0450ece6d9b",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
+      "created": "2026-06-24T00:00:00.000Z",
+      "modified": "2026-06-24T00:00:00.000Z",
+      "name": "23.254.164.123",
+      "pattern": "[ipv4-addr:value = '23.254.164.123']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+      "created": "2026-06-24T00:00:00.000Z",
+      "modified": "2026-06-24T00:00:00.000Z",
+      "name": "23.254.164.92",
+      "pattern": "[ipv4-addr:value = '23.254.164.92']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8295f7c-5f09-5363-9a42-9abf54b4f693",
+      "created": "2026-06-24T00:00:00.000Z",
+      "modified": "2026-06-24T00:00:00.000Z",
+      "name": "ae70dd4f6bc0d1c8c2848e4e6b51934626c4818dcb5af99d080ddbd7dc337185",
+      "pattern": "[file:hashes.'SHA-256' = 'ae70dd4f6bc0d1c8c2848e4e6b51934626c4818dcb5af99d080ddbd7dc337185']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--644725eb-bd79-54a3-819f-463e29c00622",
+      "created": "2026-06-24T00:00:00.000Z",
+      "modified": "2026-06-24T00:00:00.000Z",
+      "name": "b122a9873bedf145ae2a7fd024b5f309007dbb025149f4dc4ac3f7e4f32a36a4",
+      "pattern": "[file:hashes.'SHA-256' = 'b122a9873bedf145ae2a7fd024b5f309007dbb025149f4dc4ac3f7e4f32a36a4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42909bf5-c74c-56dd-b19f-6c4ba1f4818d",
+      "created": "2026-06-24T00:00:00.000Z",
+      "modified": "2026-06-24T00:00:00.000Z",
+      "name": "b73de25c053c3225a077738a1fcbd9ca6966d7b3cd6f5494a30f0aa0eae55c7e",
+      "pattern": "[file:hashes.'SHA-256' = 'b73de25c053c3225a077738a1fcbd9ca6966d7b3cd6f5494a30f0aa0eae55c7e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b43fe1d6-5cd1-5606-b3ab-3c3e9fb08b5a",
+      "created": "2026-06-24T00:00:00.000Z",
+      "modified": "2026-06-24T00:00:00.000Z",
+      "name": "maskasd.com",
+      "pattern": "[domain-name:value = 'maskasd.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f4f21f3-13f8-5eae-859c-d0450ece6d9b",
+      "created": "2026-06-24T00:00:00.000Z",
+      "modified": "2026-06-24T00:00:00.000Z",
+      "name": "teams.onweblive.org",
+      "pattern": "[domain-name:value = 'teams.onweblive.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-06-24T00:00:00.000Z",
+      "modified": "2026-06-24T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-06-24T00:00:00.000Z",
+      "modified": "2026-06-24T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

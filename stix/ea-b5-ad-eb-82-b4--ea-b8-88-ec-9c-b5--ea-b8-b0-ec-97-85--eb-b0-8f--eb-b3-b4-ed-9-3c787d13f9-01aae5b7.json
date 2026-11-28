@@ -1,0 +1,171 @@
+{
+  "type": "bundle",
+  "id": "bundle--3fbc6d71-2207-5393-88fa-1a4bcc760251",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b9e4546d-a96e-5bd6-8f10-16a65f329496",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "CHM malware impersonating domestic financial companies and insurance companies",
+      "published": "2023-07-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6314ee06-ff84-575b-b05c-c7c522c5f20c",
+        "indicator--5e0bb2bc-4782-57aa-adb8-5ead19eefc0e",
+        "indicator--40ff74a6-2302-5e7f-b70f-757e14ee6ebc",
+        "indicator--6c232cfc-748b-5c77-8f3b-d55e33eaa69f",
+        "indicator--bc8e0db6-0e6d-5ad4-a64a-7f6f3df358e5",
+        "indicator--072adfa0-d912-5505-81ae-92caf5b3a7ed",
+        "indicator--816b3834-8423-5d8f-bafa-fa9378bfa43a",
+        "indicator--67f8b0ae-4cac-5ab2-9921-f0d30b8d9ba1",
+        "indicator--4fbce7a5-2381-5fd0-a96f-9e00f35f0a97",
+        "indicator--20541459-c4d8-54ab-a513-42fae6b3aaa6",
+        "indicator--3b01a7e7-3050-5854-aad9-f85fb4a1e2b4",
+        "indicator--254f6729-abe9-596b-897d-f171e46f966e",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6314ee06-ff84-575b-b05c-c7c522c5f20c",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "0f27c6e760c2a530ee59d955c566f6da",
+      "pattern": "[file:hashes.MD5 = '0f27c6e760c2a530ee59d955c566f6da']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e0bb2bc-4782-57aa-adb8-5ead19eefc0e",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "59a924bb5cb286420edebf8d30ee424b",
+      "pattern": "[file:hashes.MD5 = '59a924bb5cb286420edebf8d30ee424b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40ff74a6-2302-5e7f-b70f-757e14ee6ebc",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "aaeb059d62c448cbea4cf96f1bbf9efa",
+      "pattern": "[file:hashes.MD5 = 'aaeb059d62c448cbea4cf96f1bbf9efa']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c232cfc-748b-5c77-8f3b-d55e33eaa69f",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "atusay.lat",
+      "pattern": "[domain-name:value = 'atusay.lat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc8e0db6-0e6d-5ad4-a64a-7f6f3df358e5",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "bfe2a0504f7fb1326128763644c88d37",
+      "pattern": "[file:hashes.MD5 = 'bfe2a0504f7fb1326128763644c88d37']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--072adfa0-d912-5505-81ae-92caf5b3a7ed",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "crilts.cfd",
+      "pattern": "[domain-name:value = 'crilts.cfd']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--816b3834-8423-5d8f-bafa-fa9378bfa43a",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "https://atusay.lat/kxydo",
+      "pattern": "[url:value = 'https://atusay.lat/kxydo']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--67f8b0ae-4cac-5ab2-9921-f0d30b8d9ba1",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "https://crilts.cfd/cdeeb",
+      "pattern": "[url:value = 'https://crilts.cfd/cdeeb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fbce7a5-2381-5fd0-a96f-9e00f35f0a97",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "https://labimy.ink/rskme",
+      "pattern": "[url:value = 'https://labimy.ink/rskme']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20541459-c4d8-54ab-a513-42fae6b3aaa6",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "https://ppangz.mom/mjifi",
+      "pattern": "[url:value = 'https://ppangz.mom/mjifi']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b01a7e7-3050-5854-aad9-f85fb4a1e2b4",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "labimy.ink",
+      "pattern": "[domain-name:value = 'labimy.ink']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--254f6729-abe9-596b-897d-f171e46f966e",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "ppangz.mom",
+      "pattern": "[domain-name:value = 'ppangz.mom']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-07-20T00:00:00.000Z",
+      "modified": "2023-07-20T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--97ef97e8-93a7-5389-a34e-df18fe103af6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--827ed84f-17a7-56c7-9a36-cb221781a871",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "North Korean APT Kimsuky aka Black Banshee – Active IOCs",
+      "published": "2024-12-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d090958b-6305-5cd4-8b99-1db17522703c",
+        "indicator--436fd9b2-a27f-5db1-8f25-ebc2f899de3a",
+        "indicator--198d83c7-d509-55f3-9a3f-fe3d04fa3654",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d090958b-6305-5cd4-8b99-1db17522703c",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "72.14.155.62",
+      "pattern": "[ipv4-addr:value = '72.14.155.62']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--436fd9b2-a27f-5db1-8f25-ebc2f899de3a",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "http://72.14.155.62/dash/index.php?ati=kur-55502ecd073cb632_55502ecd073cb632",
+      "pattern": "[url:value = 'http://72.14.155.62/dash/index.php?ati=kur-55502ecd073cb632_55502ecd073cb632']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--198d83c7-d509-55f3-9a3f-fe3d04fa3654",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "revoults.online",
+      "pattern": "[domain-name:value = 'revoults.online']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

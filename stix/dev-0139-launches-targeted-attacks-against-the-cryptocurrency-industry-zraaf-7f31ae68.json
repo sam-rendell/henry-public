@@ -1,0 +1,195 @@
+{
+  "type": "bundle",
+  "id": "bundle--4f781c46-5eba-56fd-9709-de6b90077711",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--01ba8067-9657-5d24-a2ef-2709f6fd5c28",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "DEV-0139 launches targeted attacks against the cryptocurrency industry",
+      "published": "2022-12-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d7bea3cc-dd8c-5d9b-b4c2-04b696ce1171",
+        "indicator--24213c3b-7da1-5d36-b887-9339341fe5b6",
+        "indicator--52d70da2-d87f-55df-8a0c-a6dc62c17116",
+        "indicator--4309ee10-c714-54d2-a490-e457195ff493",
+        "indicator--bd31e127-71c9-535e-97a2-89ddf4cbfbfc",
+        "indicator--725937ee-7e15-5856-9bd2-23f1beb14dcf",
+        "indicator--e207c587-0b61-5e7b-84d4-61669a022db0",
+        "indicator--a1b99b79-d4b5-5796-8bbb-89659a532521",
+        "indicator--a2e53d50-743a-509a-a155-38b1be75c7e7",
+        "indicator--1af91929-dd6d-5949-b17a-ef8b4984fed7",
+        "indicator--e2fd2978-e02b-5f01-b0f0-87f25402a71e",
+        "indicator--d98f0b7e-854f-5055-a52e-b74a6c2a24d6",
+        "indicator--56a46a08-df41-5cca-a3ec-d7c0ebb33e3b",
+        "indicator--e8071a0e-58d1-5fb6-9612-2ea0b5fabf0e",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7bea3cc-dd8c-5d9b-b4c2-04b696ce1171",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "17e6189c19dedea678969e042c64de2a51dd9fba69ff521571d63fd92e48601b",
+      "pattern": "[file:hashes.'SHA-256' = '17e6189c19dedea678969e042c64de2a51dd9fba69ff521571d63fd92e48601b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24213c3b-7da1-5d36-b887-9339341fe5b6",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "198.54.115.248",
+      "pattern": "[ipv4-addr:value = '198.54.115.248']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52d70da2-d87f-55df-8a0c-a6dc62c17116",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "2e8d2525a523b0a47a22a1e9cc9219d6526840d8b819d40d24046b17db8ea3fb",
+      "pattern": "[file:hashes.'SHA-256' = '2e8d2525a523b0a47a22a1e9cc9219d6526840d8b819d40d24046b17db8ea3fb']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4309ee10-c714-54d2-a490-e457195ff493",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "82e67114d632795edf29ce1d50a4c1c444846d9e16cd121ce26e63c8dc4a1629",
+      "pattern": "[file:hashes.'SHA-256' = '82e67114d632795edf29ce1d50a4c1c444846d9e16cd121ce26e63c8dc4a1629']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd31e127-71c9-535e-97a2-89ddf4cbfbfc",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "8400f2674892cdfff27b0dfe98a2a77673ce5e76b06438ac6110f0d768459942",
+      "pattern": "[file:hashes.'SHA-256' = '8400f2674892cdfff27b0dfe98a2a77673ce5e76b06438ac6110f0d768459942']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--725937ee-7e15-5856-9bd2-23f1beb14dcf",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "90b0a4c9fe8fd0084a5d50ed781c7c8908f6ade44e5654acffea922e281c6b33",
+      "pattern": "[file:hashes.'SHA-256' = '90b0a4c9fe8fd0084a5d50ed781c7c8908f6ade44e5654acffea922e281c6b33']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e207c587-0b61-5e7b-84d4-61669a022db0",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "a2d3c41e6812044573a939a51a22d659ec32aea00c26c1a2fdf7466f5c7e1ee9",
+      "pattern": "[file:hashes.'SHA-256' = 'a2d3c41e6812044573a939a51a22d659ec32aea00c26c1a2fdf7466f5c7e1ee9']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1b99b79-d4b5-5796-8bbb-89659a532521",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "abca3253c003af67113f83df2242a7078d5224870b619489015e4fde060acad0",
+      "pattern": "[file:hashes.'SHA-256' = 'abca3253c003af67113f83df2242a7078d5224870b619489015e4fde060acad0']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2e53d50-743a-509a-a155-38b1be75c7e7",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "d021d412be456a6f78a0052a1f0e3557dcfa14bf25f9d0f1d0d2d7dcdac86c73",
+      "pattern": "[file:hashes.'SHA-256' = 'd021d412be456a6f78a0052a1f0e3557dcfa14bf25f9d0f1d0d2d7dcdac86c73']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1af91929-dd6d-5949-b17a-ef8b4984fed7",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "e5980e18319027f0c28cd2f581e75e755a0dace72f10748852ba5f63a0c99487",
+      "pattern": "[file:hashes.'SHA-256' = 'e5980e18319027f0c28cd2f581e75e755a0dace72f10748852ba5f63a0c99487']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2fd2978-e02b-5f01-b0f0-87f25402a71e",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "ea31e626368b923419e8966747ca33473e583376095c48e815916ff90382dda5",
+      "pattern": "[file:hashes.'SHA-256' = 'ea31e626368b923419e8966747ca33473e583376095c48e815916ff90382dda5']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d98f0b7e-854f-5055-a52e-b74a6c2a24d6",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "eee4e3612af96b694e28e3794c4ee4af2579768e8ec6b21daf71acfc6e22d52b",
+      "pattern": "[file:hashes.'SHA-256' = 'eee4e3612af96b694e28e3794c4ee4af2579768e8ec6b21daf71acfc6e22d52b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56a46a08-df41-5cca-a3ec-d7c0ebb33e3b",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "https://od.lk/d/d021d412be456a6f78a0052a1f0e3557dcfa14bf25f9d0f1d0d2d7dcdac86c73/background.png",
+      "pattern": "[url:value = 'https://od.lk/d/d021d412be456a6f78a0052a1f0e3557dcfa14bf25f9d0f1d0d2d7dcdac86c73/background.png']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8071a0e-58d1-5fb6-9612-2ea0b5fabf0e",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "strainservice.com",
+      "pattern": "[domain-name:value = 'strainservice.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2022-12-06T00:00:00.000Z",
+      "modified": "2022-12-06T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

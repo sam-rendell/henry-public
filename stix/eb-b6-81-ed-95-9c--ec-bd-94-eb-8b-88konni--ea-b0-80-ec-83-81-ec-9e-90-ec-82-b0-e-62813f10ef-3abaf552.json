@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--8b9a1b53-475b-5950-ae76-1d1c4ba53b2f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--755a6781-dfc3-5a97-8f6e-f318f40462ad",
+      "created": "2025-03-06T00:00:00.000Z",
+      "modified": "2025-03-06T00:00:00.000Z",
+      "name": "Konni Malware Disguised as a Virtual Asset AML Supervision Document",
+      "published": "2025-03-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--81edba91-bbea-5fb1-9b53-bd7f522e6aea",
+        "indicator--f44b3bad-a6c7-57a3-9d80-e2190dbbc15e",
+        "indicator--58738fca-ad7f-54f2-953c-405f908eff01",
+        "indicator--746e1561-b2ce-537c-890b-8f46b24cc370",
+        "indicator--6f4cc838-497b-5568-84ff-c89e3d37270f",
+        "indicator--6137ab39-f00b-5625-9938-5228d00e71c7",
+        "indicator--763f6ea0-8ba1-50ce-9be7-b830865b075e",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81edba91-bbea-5fb1-9b53-bd7f522e6aea",
+      "created": "2025-03-06T00:00:00.000Z",
+      "modified": "2025-03-06T00:00:00.000Z",
+      "name": "2dcb83b80eef4018e85d56c2e19fd176b2a77042239d730aac055fc74a6aaba9",
+      "pattern": "[file:hashes.'SHA-256' = '2dcb83b80eef4018e85d56c2e19fd176b2a77042239d730aac055fc74a6aaba9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f44b3bad-a6c7-57a3-9d80-e2190dbbc15e",
+      "created": "2025-03-06T00:00:00.000Z",
+      "modified": "2025-03-06T00:00:00.000Z",
+      "name": "6467861415139a1ee35f2b036e57c494",
+      "pattern": "[file:hashes.MD5 = '6467861415139a1ee35f2b036e57c494']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58738fca-ad7f-54f2-953c-405f908eff01",
+      "created": "2025-03-06T00:00:00.000Z",
+      "modified": "2025-03-06T00:00:00.000Z",
+      "name": "86c4315e90a5950e7ae87e3eca991274dd420459",
+      "pattern": "[file:hashes.'SHA-1' = '86c4315e90a5950e7ae87e3eca991274dd420459']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--746e1561-b2ce-537c-890b-8f46b24cc370",
+      "created": "2025-03-06T00:00:00.000Z",
+      "modified": "2025-03-06T00:00:00.000Z",
+      "name": "forum.flasholr-app.com",
+      "pattern": "[domain-name:value = 'forum.flasholr-app.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f4cc838-497b-5568-84ff-c89e3d37270f",
+      "created": "2025-03-06T00:00:00.000Z",
+      "modified": "2025-03-06T00:00:00.000Z",
+      "name": "http://forum.flasholr-app.com/wp-admin/src/upload.php",
+      "pattern": "[url:value = 'http://forum.flasholr-app.com/wp-admin/src/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6137ab39-f00b-5625-9938-5228d00e71c7",
+      "created": "2025-03-06T00:00:00.000Z",
+      "modified": "2025-03-06T00:00:00.000Z",
+      "name": "https://teamfuels.com/modules/inc/get.php?ra=iew&zw=lk0100",
+      "pattern": "[url:value = 'https://teamfuels.com/modules/inc/get.php?ra=iew&zw=lk0100']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--763f6ea0-8ba1-50ce-9be7-b830865b075e",
+      "created": "2025-03-06T00:00:00.000Z",
+      "modified": "2025-03-06T00:00:00.000Z",
+      "name": "teamfuels.com",
+      "pattern": "[domain-name:value = 'teamfuels.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-03-06T00:00:00.000Z",
+      "modified": "2025-03-06T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-03-06T00:00:00.000Z",
+      "modified": "2025-03-06T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

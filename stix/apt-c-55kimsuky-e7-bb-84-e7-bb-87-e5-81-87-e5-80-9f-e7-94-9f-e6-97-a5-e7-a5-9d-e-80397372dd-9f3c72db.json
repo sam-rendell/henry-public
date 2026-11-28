@@ -1,0 +1,231 @@
+{
+  "type": "bundle",
+  "id": "bundle--3150dc15-6bcb-5c10-8e4d-22f917c82bfd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a32ba0e9-5242-5851-bbf6-476f64524e96",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "Analysis of the attack activities of the APT-C-55 (Kimsuky) organization distributing Quasar RAT under the guise of \"birthday greetings\" as bait",
+      "published": "2023-06-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d4b40def-bbb4-5ff2-a991-5a1c760ccfa7",
+        "indicator--3679d1fb-1cb7-50ae-8e02-790108cc6902",
+        "indicator--8d003c6c-0d84-5554-a585-ab604437fa4b",
+        "indicator--d1d7d662-fec6-5d63-900c-ddc47a1111d3",
+        "indicator--ff0b3ae8-e84b-522a-b19e-d6428ac709d3",
+        "indicator--0ec9aee1-4c7f-5928-9f9a-a84f08978b72",
+        "indicator--425729b1-0c6f-5b00-9864-186f5545ea31",
+        "indicator--acd42cec-269f-55dc-9aca-14dc525a7dfb",
+        "indicator--37243f42-050e-512e-ae29-e957a163b6a7",
+        "indicator--e73be87d-0fe0-580d-886b-3eaf6be561c1",
+        "indicator--002b879e-bdbe-5a97-8994-16691a5208de",
+        "indicator--8c25af0d-41b1-567b-8b30-93de26295705",
+        "indicator--2970b424-354e-5822-9634-a37b1449a868",
+        "indicator--68b32efe-05cd-5808-be73-8a1caab3b431",
+        "indicator--acb997a2-1d5d-5d69-95fa-9e84cba96676",
+        "indicator--ddc97e2e-d4d1-5cf3-b195-20f1c1240fdd",
+        "indicator--0b281bcf-8a01-5066-902c-27bbcc7e5738",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4b40def-bbb4-5ff2-a991-5a1c760ccfa7",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "29652a5599aab8088d8bfd453471fefd",
+      "pattern": "[file:hashes.MD5 = '29652a5599aab8088d8bfd453471fefd']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3679d1fb-1cb7-50ae-8e02-790108cc6902",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "2da5816578795be004ad5d4190276a7f",
+      "pattern": "[file:hashes.MD5 = '2da5816578795be004ad5d4190276a7f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d003c6c-0d84-5554-a585-ab604437fa4b",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "5dd86a895d7d4d70dbb29887604941b670047cfa2d1a3f5cc778627b7b4f9b99",
+      "pattern": "[file:hashes.'SHA-256' = '5dd86a895d7d4d70dbb29887604941b670047cfa2d1a3f5cc778627b7b4f9b99']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1d7d662-fec6-5d63-900c-ddc47a1111d3",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "81424820bdf139b1fe3de3faa4e98ae6",
+      "pattern": "[file:hashes.MD5 = '81424820bdf139b1fe3de3faa4e98ae6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff0b3ae8-e84b-522a-b19e-d6428ac709d3",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "86a2cf6525c30c9d39cd6a4b0f67670b",
+      "pattern": "[file:hashes.MD5 = '86a2cf6525c30c9d39cd6a4b0f67670b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ec9aee1-4c7f-5928-9f9a-a84f08978b72",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "8e35c04988a1ff196a12624139918f94",
+      "pattern": "[file:hashes.MD5 = '8e35c04988a1ff196a12624139918f94']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--425729b1-0c6f-5b00-9864-186f5545ea31",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "9d8c438b710b314b2dc2e003b2f177b7",
+      "pattern": "[file:hashes.MD5 = '9d8c438b710b314b2dc2e003b2f177b7']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acd42cec-269f-55dc-9aca-14dc525a7dfb",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "9e2d09f47cc48dd3e84205376a8f9ecb",
+      "pattern": "[file:hashes.MD5 = '9e2d09f47cc48dd3e84205376a8f9ecb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37243f42-050e-512e-ae29-e957a163b6a7",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "a9106a7c36418b9e4a19d0c7cc654e46",
+      "pattern": "[file:hashes.MD5 = 'a9106a7c36418b9e4a19d0c7cc654e46']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e73be87d-0fe0-580d-886b-3eaf6be561c1",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "c26e3c33d2f3a5a13282eee6e764bd79",
+      "pattern": "[file:hashes.MD5 = 'c26e3c33d2f3a5a13282eee6e764bd79']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--002b879e-bdbe-5a97-8994-16691a5208de",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "c63336057f756c711c594e8b59b0265f",
+      "pattern": "[file:hashes.MD5 = 'c63336057f756c711c594e8b59b0265f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c25af0d-41b1-567b-8b30-93de26295705",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "ce161ed698c71ad9bebb737f301b2b89",
+      "pattern": "[file:hashes.MD5 = 'ce161ed698c71ad9bebb737f301b2b89']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2970b424-354e-5822-9634-a37b1449a868",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "f667bf120d5760845fcdd2f02254eff4",
+      "pattern": "[file:hashes.MD5 = 'f667bf120d5760845fcdd2f02254eff4']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68b32efe-05cd-5808-be73-8a1caab3b431",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "https://drive.google.com/uc?export=download&id=1fjt46ezrfwakdam-mn64_ped54hvjiao&confirm=t",
+      "pattern": "[url:value = 'https://drive.google.com/uc?export=download&id=1fjt46ezrfwakdam-mn64_ped54hvjiao&confirm=t']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acb997a2-1d5d-5d69-95fa-9e84cba96676",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "https://drive.google.com/uc?export=download&id=1gufzch1fsssqz_xf8hwolgqhsygbtnk9&confirm=t",
+      "pattern": "[url:value = 'https://drive.google.com/uc?export=download&id=1gufzch1fsssqz_xf8hwolgqhsygbtnk9&confirm=t']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddc97e2e-d4d1-5cf3-b195-20f1c1240fdd",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "https://drive.google.com/uc?export=download&id=1ovbe1se3rh9wh1lyt1ob1ngpdtjjw1yf&confirm=t",
+      "pattern": "[url:value = 'https://drive.google.com/uc?export=download&id=1ovbe1se3rh9wh1lyt1ob1ngpdtjjw1yf&confirm=t']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b281bcf-8a01-5066-902c-27bbcc7e5738",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "https://drive.google.com/uc?export=download&id=1wkzc_xz_qdqdwnircl3kmmpxffkaesg8&confirm=t",
+      "pattern": "[url:value = 'https://drive.google.com/uc?export=download&id=1wkzc_xz_qdqdwnircl3kmmpxffkaesg8&confirm=t']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

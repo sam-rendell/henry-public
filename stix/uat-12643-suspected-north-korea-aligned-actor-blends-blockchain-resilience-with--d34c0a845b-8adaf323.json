@@ -1,0 +1,195 @@
+{
+  "type": "bundle",
+  "id": "bundle--0c763771-c096-50ee-9a2a-aae602e06a75",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bc10c4c6-79af-54b1-87d7-13b29c0792ee",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
+      "published": "2026-11-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5ef90320-a69e-5480-9377-6fc01c7633db",
+        "indicator--a827ace3-04a4-5a86-bf45-b913cab1fca5",
+        "indicator--aeb99a54-21ba-582b-8eac-e42fdaf9ed60",
+        "indicator--d6f26ff5-93a1-5763-b0ba-91b7cda22ae4",
+        "indicator--24b51db9-9703-5827-adc2-9f716b1dba01",
+        "indicator--551f71fe-1a48-5999-9585-1922483ab267",
+        "indicator--1fbfd442-00da-596a-9c45-2b1ea26c79bb",
+        "indicator--0c7fb723-50fb-56df-9ac8-d7b7844081e9",
+        "indicator--b3f988d8-3350-566b-8176-6f11620df040",
+        "indicator--0f30b3e3-0f1b-5ced-a46a-4ce9357a9505",
+        "indicator--6805924e-aaf3-5b1e-af53-ab72a498258a",
+        "indicator--b444874c-da2e-5b9e-a850-6ef80e5db90d",
+        "indicator--1e257e47-ccea-509a-a23e-6cbe3732bea5",
+        "indicator--04aa85c4-4882-5ae2-a3d5-9263ffad6ea8",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ef90320-a69e-5480-9377-6fc01c7633db",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "16622bb8df60403217ccf8e326e2e9e718e01c85d7b52fe5c5e1cf44d62d25c8",
+      "pattern": "[file:hashes.'SHA-256' = '16622bb8df60403217ccf8e326e2e9e718e01c85d7b52fe5c5e1cf44d62d25c8']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a827ace3-04a4-5a86-bf45-b913cab1fca5",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "19ca4e0e8e7dd62d130afbfed49646f1566dce2633cf937b848d990da3e3e9a2",
+      "pattern": "[file:hashes.'SHA-256' = '19ca4e0e8e7dd62d130afbfed49646f1566dce2633cf937b848d990da3e3e9a2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aeb99a54-21ba-582b-8eac-e42fdaf9ed60",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "1b268a08e83839f6e89acf0987657776398de2ba5a323b04b1dd3925ce3a5b45",
+      "pattern": "[file:hashes.'SHA-256' = '1b268a08e83839f6e89acf0987657776398de2ba5a323b04b1dd3925ce3a5b45']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6f26ff5-93a1-5763-b0ba-91b7cda22ae4",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "41.216.188.11",
+      "pattern": "[ipv4-addr:value = '41.216.188.11']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24b51db9-9703-5827-adc2-9f716b1dba01",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "5a52d6773840fd5ab45d781d572d9fbd6a8dacb08dcda65036ce8b28548a5224",
+      "pattern": "[file:hashes.'SHA-256' = '5a52d6773840fd5ab45d781d572d9fbd6a8dacb08dcda65036ce8b28548a5224']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--551f71fe-1a48-5999-9585-1922483ab267",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "68786345f67152eb0d52bb198b5904924cfbdbf50c078432e5329e5d02fc6659",
+      "pattern": "[file:hashes.'SHA-256' = '68786345f67152eb0d52bb198b5904924cfbdbf50c078432e5329e5d02fc6659']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1fbfd442-00da-596a-9c45-2b1ea26c79bb",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "b0b636f5c7e40af94aacf9ebd9a696dac57debcd628127414248908562380d33",
+      "pattern": "[file:hashes.'SHA-256' = 'b0b636f5c7e40af94aacf9ebd9a696dac57debcd628127414248908562380d33']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c7fb723-50fb-56df-9ac8-d7b7844081e9",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "b7dfd524b305f476eebf5fc05c4689ed105df44e66353b0d21212a2192c9c26c",
+      "pattern": "[file:hashes.'SHA-256' = 'b7dfd524b305f476eebf5fc05c4689ed105df44e66353b0d21212a2192c9c26c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3f988d8-3350-566b-8176-6f11620df040",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "c8f9ce4b58acec3ce5640041cbc6d4802e30b2dded4a88766ee2de2cefde45f7",
+      "pattern": "[file:hashes.'SHA-256' = 'c8f9ce4b58acec3ce5640041cbc6d4802e30b2dded4a88766ee2de2cefde45f7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f30b3e3-0f1b-5ced-a46a-4ce9357a9505",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "eb5730784e7d63e1fe38a0bc28be8f2210666662e9a660efcc3282f0489ef870",
+      "pattern": "[file:hashes.'SHA-256' = 'eb5730784e7d63e1fe38a0bc28be8f2210666662e9a660efcc3282f0489ef870']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6805924e-aaf3-5b1e-af53-ab72a498258a",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "f1e5174084bfded283b9dcf081615478e6941d12b652793197556beb72cc7588",
+      "pattern": "[file:hashes.'SHA-256' = 'f1e5174084bfded283b9dcf081615478e6941d12b652793197556beb72cc7588']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b444874c-da2e-5b9e-a850-6ef80e5db90d",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "f7951b11be06d59a3e8fdd9bde4f19869978de8385c9107129c635b2cdba5082",
+      "pattern": "[file:hashes.'SHA-256' = 'f7951b11be06d59a3e8fdd9bde4f19869978de8385c9107129c635b2cdba5082']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e257e47-ccea-509a-a23e-6cbe3732bea5",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "gofile.io",
+      "pattern": "[domain-name:value = 'gofile.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04aa85c4-4882-5ae2-a3d5-9263ffad6ea8",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "https://upload.gofile.io/uploadfile",
+      "pattern": "[url:value = 'https://upload.gofile.io/uploadfile']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

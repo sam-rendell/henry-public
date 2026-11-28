@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--1f572884-5065-5c5d-9e3b-c232f068e389",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f5d0081d-601b-5b3b-9e23-c604d3814320",
+      "created": "2024-05-22T00:00:00.000Z",
+      "modified": "2024-05-22T00:00:00.000Z",
+      "name": "Malware Created by Konni Disguised as the xxx Token Circulation and Lockup Schedule - xxx Token Circulation and Lockup Schedule (2024.5.13)",
+      "published": "2024-05-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--55245d4f-2b9e-550f-ad26-97ebcc234840",
+        "indicator--50b112e0-fa94-55c5-9d94-bc2cc0f9c6c9",
+        "indicator--078348bc-c0e2-5f5d-8c7a-70fbacde3ac8",
+        "indicator--5dec305e-5445-5a40-b5ff-0203a07ee773",
+        "indicator--65530879-c9c9-5ca5-a68b-1400d4371ed7",
+        "indicator--49431780-56af-5b7f-b6f8-51ff33424041",
+        "indicator--47ffeac6-4cac-5935-b892-585042659a68",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55245d4f-2b9e-550f-ad26-97ebcc234840",
+      "created": "2024-05-22T00:00:00.000Z",
+      "modified": "2024-05-22T00:00:00.000Z",
+      "name": "2bd0260ae7b0a9e6131063243209d9c6348aaa3e",
+      "pattern": "[file:hashes.'SHA-1' = '2bd0260ae7b0a9e6131063243209d9c6348aaa3e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50b112e0-fa94-55c5-9d94-bc2cc0f9c6c9",
+      "created": "2024-05-22T00:00:00.000Z",
+      "modified": "2024-05-22T00:00:00.000Z",
+      "name": "77d05cc623f860ca2e6d47cdafc517aa0612de88291de7f2a3d95c5d04f1658a",
+      "pattern": "[file:hashes.'SHA-256' = '77d05cc623f860ca2e6d47cdafc517aa0612de88291de7f2a3d95c5d04f1658a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--078348bc-c0e2-5f5d-8c7a-70fbacde3ac8",
+      "created": "2024-05-22T00:00:00.000Z",
+      "modified": "2024-05-22T00:00:00.000Z",
+      "name": "a0483db3725f8a50078daee7fd10f9bb",
+      "pattern": "[file:hashes.MD5 = 'a0483db3725f8a50078daee7fd10f9bb']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5dec305e-5445-5a40-b5ff-0203a07ee773",
+      "created": "2024-05-22T00:00:00.000Z",
+      "modified": "2024-05-22T00:00:00.000Z",
+      "name": "http://storkse.com/list.php?f=%computername%.txt",
+      "pattern": "[url:value = 'http://storkse.com/list.php?f=%computername%.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65530879-c9c9-5ca5-a68b-1400d4371ed7",
+      "created": "2024-05-22T00:00:00.000Z",
+      "modified": "2024-05-22T00:00:00.000Z",
+      "name": "http://storkse.com/upload.php",
+      "pattern": "[url:value = 'http://storkse.com/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49431780-56af-5b7f-b6f8-51ff33424041",
+      "created": "2024-05-22T00:00:00.000Z",
+      "modified": "2024-05-22T00:00:00.000Z",
+      "name": "stem.io",
+      "pattern": "[domain-name:value = 'stem.io']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47ffeac6-4cac-5935-b892-585042659a68",
+      "created": "2024-05-22T00:00:00.000Z",
+      "modified": "2024-05-22T00:00:00.000Z",
+      "name": "storkse.com",
+      "pattern": "[domain-name:value = 'storkse.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-05-22T00:00:00.000Z",
+      "modified": "2024-05-22T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-05-22T00:00:00.000Z",
+      "modified": "2024-05-22T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

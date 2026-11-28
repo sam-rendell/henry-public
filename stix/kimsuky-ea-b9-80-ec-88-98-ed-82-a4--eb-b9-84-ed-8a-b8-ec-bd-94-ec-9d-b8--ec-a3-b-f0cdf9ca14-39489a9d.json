@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--8da278c5-9bab-58b4-9fac-aa4d0a4d9705",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3b550e43-37a1-5160-9ad2-a12de0a1774e",
+      "created": "2023-06-07T00:00:00.000Z",
+      "modified": "2023-06-07T00:00:00.000Z",
+      "name": "Kimsuky Bitcoin Address Tracking",
+      "published": "2023-06-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e8ee19b1-c310-59a6-91bd-f9021afa29f3",
+        "indicator--156ad781-1c8f-584a-ac01-b394047eba5f",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8ee19b1-c310-59a6-91bd-f9021afa29f3",
+      "created": "2023-06-07T00:00:00.000Z",
+      "modified": "2023-06-07T00:00:00.000Z",
+      "name": "freewallet.org",
+      "pattern": "[domain-name:value = 'freewallet.org']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--156ad781-1c8f-584a-ac01-b394047eba5f",
+      "created": "2023-06-07T00:00:00.000Z",
+      "modified": "2023-06-07T00:00:00.000Z",
+      "name": "totalcoin.io",
+      "pattern": "[domain-name:value = 'totalcoin.io']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-06-07T00:00:00.000Z",
+      "modified": "2023-06-07T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-06-07T00:00:00.000Z",
+      "modified": "2023-06-07T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

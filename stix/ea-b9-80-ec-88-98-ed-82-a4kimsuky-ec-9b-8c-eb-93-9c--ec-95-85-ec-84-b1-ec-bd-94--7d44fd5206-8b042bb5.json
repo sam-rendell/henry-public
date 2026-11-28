@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--c951addb-63f5-51eb-a118-d1dfbc667bb8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f285eb0c-b329-52e5-a01e-d02ba44837ca",
+      "created": "2023-06-30T00:00:00.000Z",
+      "modified": "2023-06-30T00:00:00.000Z",
+      "name": "Kimsuky word malware - application for confirmation of intention to divorce by agreement.doc (2023.06.28)",
+      "published": "2023-06-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--42ca684b-79e7-52b3-b6f1-d3365ef332b1",
+        "indicator--e9be7378-092d-5cfd-88fe-ee091586392e",
+        "indicator--7234a345-a928-54bb-af19-fcec996308f8",
+        "indicator--690ccc77-1c07-5824-8c67-307441913d14",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42ca684b-79e7-52b3-b6f1-d3365ef332b1",
+      "created": "2023-06-30T00:00:00.000Z",
+      "modified": "2023-06-30T00:00:00.000Z",
+      "name": "716b5e039177f7f6d50404bde0be9e4b",
+      "pattern": "[file:hashes.MD5 = '716b5e039177f7f6d50404bde0be9e4b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9be7378-092d-5cfd-88fe-ee091586392e",
+      "created": "2023-06-30T00:00:00.000Z",
+      "modified": "2023-06-30T00:00:00.000Z",
+      "name": "b4635d3d6adbe3c0674032db712e26cfeb0669e3",
+      "pattern": "[file:hashes.'SHA-1' = 'b4635d3d6adbe3c0674032db712e26cfeb0669e3']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7234a345-a928-54bb-af19-fcec996308f8",
+      "created": "2023-06-30T00:00:00.000Z",
+      "modified": "2023-06-30T00:00:00.000Z",
+      "name": "ea451e5c064f79f66433d2311e90b965d1ee26cabc411f633d826cdb6920b83e",
+      "pattern": "[file:hashes.'SHA-256' = 'ea451e5c064f79f66433d2311e90b965d1ee26cabc411f633d826cdb6920b83e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--690ccc77-1c07-5824-8c67-307441913d14",
+      "created": "2023-06-30T00:00:00.000Z",
+      "modified": "2023-06-30T00:00:00.000Z",
+      "name": "https://drive.google.com/uc?export=download&id=1sodzdxjed9t-ypcpxxi1hwkypwgq7-00&confirm=t",
+      "pattern": "[url:value = 'https://drive.google.com/uc?export=download&id=1sodzdxjed9t-ypcpxxi1hwkypwgq7-00&confirm=t']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-06-30T00:00:00.000Z",
+      "modified": "2023-06-30T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-06-30T00:00:00.000Z",
+      "modified": "2023-06-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

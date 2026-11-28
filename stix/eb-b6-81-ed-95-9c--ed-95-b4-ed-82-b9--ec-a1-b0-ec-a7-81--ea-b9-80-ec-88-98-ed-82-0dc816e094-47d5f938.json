@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--fc6a983a-0b34-51fe-9347-1680df254619",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d0b479f6-ed25-5583-9d1c-d8128adf300d",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "Kimsuky phishing site impersonating Yonsei University drive",
+      "published": "2024-09-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--00d20567-4253-54cc-9f2e-b38dcc5017c2",
+        "indicator--480a99dc-8d7c-5878-856f-c36bf4dc8572",
+        "indicator--05ca9e31-67e3-5da7-87b6-868cbbb41058",
+        "indicator--2153eaf7-1aff-52df-90bc-ba0369904ed3",
+        "indicator--5f766678-91e4-5e8e-8dba-2a3f09eec746",
+        "indicator--92fd7e48-9a3f-5e04-8f42-0a8355ae247e",
+        "indicator--8ab62c2e-7ff4-511b-89b9-a449f9f089e1",
+        "indicator--f41cb0a7-6251-550a-a43c-129b8db83c71",
+        "indicator--003ed0b1-eb78-5d2b-a6a8-bf05b70e1401",
+        "indicator--5e77a9db-fe13-55ce-81f1-bf06ea6185fc",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00d20567-4253-54cc-9f2e-b38dcc5017c2",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "216.189.154.6",
+      "pattern": "[ipv4-addr:value = '216.189.154.6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--480a99dc-8d7c-5878-856f-c36bf4dc8572",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "39a61c4d9d25c8ed1b38b1a51a8ef0b5cf51ce10",
+      "pattern": "[file:hashes.'SHA-1' = '39a61c4d9d25c8ed1b38b1a51a8ef0b5cf51ce10']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05ca9e31-67e3-5da7-87b6-868cbbb41058",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "db18e23bebb8581ba5670201cea98ccf71ecea70d64856b96c56c63c61b91bbe",
+      "pattern": "[file:hashes.'SHA-256' = 'db18e23bebb8581ba5670201cea98ccf71ecea70d64856b96c56c63c61b91bbe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2153eaf7-1aff-52df-90bc-ba0369904ed3",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "drive-yonsei-ac-kr.bit-albania.com",
+      "pattern": "[domain-name:value = 'drive-yonsei-ac-kr.bit-albania.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5f766678-91e4-5e8e-8dba-2a3f09eec746",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "http://qwert.mine.bz/index.php",
+      "pattern": "[url:value = 'http://qwert.mine.bz/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92fd7e48-9a3f-5e04-8f42-0a8355ae247e",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "https://drive-yonsei-ac-kr.bit-albania.com/kelley/chrome/continue.php",
+      "pattern": "[url:value = 'https://drive-yonsei-ac-kr.bit-albania.com/kelley/chrome/continue.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ab62c2e-7ff4-511b-89b9-a449f9f089e1",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "https://protected-onlinestorage.store/rrw",
+      "pattern": "[url:value = 'https://protected-onlinestorage.store/rrw']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f41cb0a7-6251-550a-a43c-129b8db83c71",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "https://protected-onlinestorage.store/rrwy(r)hbwndhghj/:5e",
+      "pattern": "[url:value = 'https://protected-onlinestorage.store/rrwy(r)hbwndhghj/:5e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--003ed0b1-eb78-5d2b-a6a8-bf05b70e1401",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "protected-onlinestorage.store",
+      "pattern": "[domain-name:value = 'protected-onlinestorage.store']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e77a9db-fe13-55ce-81f1-bf06ea6185fc",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "qwert.mine.bz",
+      "pattern": "[domain-name:value = 'qwert.mine.bz']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

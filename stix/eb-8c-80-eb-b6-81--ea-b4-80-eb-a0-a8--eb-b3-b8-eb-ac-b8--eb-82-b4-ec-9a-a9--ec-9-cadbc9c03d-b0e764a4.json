@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--3a293c8d-9aab-51e9-b719-ce9a6953d0bd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8cb63fd4-8728-50ad-a94e-873a745462c9",
+      "created": "2021-10-29T00:00:00.000Z",
+      "modified": "2021-10-29T00:00:00.000Z",
+      "name": "Confirming the continued distribution of malicious words related to North Korea",
+      "published": "2021-10-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--00ec284b-59bf-5c6c-b350-fd3607dd85ea",
+        "indicator--f965b1bc-7397-58c4-9bdc-e83798160bf4",
+        "indicator--16b6c3d0-06a1-5769-8e3e-33207762350f",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00ec284b-59bf-5c6c-b350-fd3607dd85ea",
+      "created": "2021-10-29T00:00:00.000Z",
+      "modified": "2021-10-29T00:00:00.000Z",
+      "name": "bipaf.org",
+      "pattern": "[domain-name:value = 'bipaf.org']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f965b1bc-7397-58c4-9bdc-e83798160bf4",
+      "created": "2021-10-29T00:00:00.000Z",
+      "modified": "2021-10-29T00:00:00.000Z",
+      "name": "http://bipaf.org/bbs/zipcode/style/css/list.php?query=1",
+      "pattern": "[url:value = 'http://bipaf.org/bbs/zipcode/style/css/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16b6c3d0-06a1-5769-8e3e-33207762350f",
+      "created": "2021-10-29T00:00:00.000Z",
+      "modified": "2021-10-29T00:00:00.000Z",
+      "name": "sendlucky.scienceontheweb.net",
+      "pattern": "[domain-name:value = 'sendlucky.scienceontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-10-29T00:00:00.000Z",
+      "modified": "2021-10-29T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

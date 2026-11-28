@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--db300116-9313-5a39-b08c-d5b42a9c821a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7e538a52-11d3-5d32-b35c-aa738b12195e",
+      "created": "2025-02-26T00:00:00.000Z",
+      "modified": "2025-02-26T00:00:00.000Z",
+      "name": "Cyber threat report on Kimsuky, LNK",
+      "published": "2025-02-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c821b54e-6744-5409-86b5-596eaf19e151",
+        "indicator--71728a48-58e8-5888-b4dc-45c6c43a9cbd",
+        "indicator--4e507b0b-3ba9-5ce4-844f-78438f4bdef7",
+        "indicator--98fd948d-5066-58b7-8071-6fc8b5f0b15b",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c821b54e-6744-5409-86b5-596eaf19e151",
+      "created": "2025-02-26T00:00:00.000Z",
+      "modified": "2025-02-26T00:00:00.000Z",
+      "name": "0a40d68cf5342a9b9fdc5fbc2900d6ed",
+      "pattern": "[file:hashes.MD5 = '0a40d68cf5342a9b9fdc5fbc2900d6ed']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71728a48-58e8-5888-b4dc-45c6c43a9cbd",
+      "created": "2025-02-26T00:00:00.000Z",
+      "modified": "2025-02-26T00:00:00.000Z",
+      "name": "563a1cfd8788542cc19db91a52b87540e9ff2512f3e78c855ffa243b0b530a5d",
+      "pattern": "[file:hashes.'SHA-256' = '563a1cfd8788542cc19db91a52b87540e9ff2512f3e78c855ffa243b0b530a5d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e507b0b-3ba9-5ce4-844f-78438f4bdef7",
+      "created": "2025-02-26T00:00:00.000Z",
+      "modified": "2025-02-26T00:00:00.000Z",
+      "name": "64.20.59.148",
+      "pattern": "[ipv4-addr:value = '64.20.59.148']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98fd948d-5066-58b7-8071-6fc8b5f0b15b",
+      "created": "2025-02-26T00:00:00.000Z",
+      "modified": "2025-02-26T00:00:00.000Z",
+      "name": "b54fdd6e637315cb0a24a9b1ae5563cab13a48d8e26fd4ec006a11bd004efd4e",
+      "pattern": "[file:hashes.'SHA-256' = 'b54fdd6e637315cb0a24a9b1ae5563cab13a48d8e26fd4ec006a11bd004efd4e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-02-26T00:00:00.000Z",
+      "modified": "2025-02-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

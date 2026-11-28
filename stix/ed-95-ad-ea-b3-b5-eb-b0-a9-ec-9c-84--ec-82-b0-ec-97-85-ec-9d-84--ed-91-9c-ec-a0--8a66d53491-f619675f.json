@@ -1,0 +1,216 @@
+{
+  "type": "bundle",
+  "id": "bundle--7e6fc577-97fa-5ee9-a054-002b5a54da9a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--47543dc9-d5fd-5384-972e-937904c76290",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "Lazarus Group Comebacker variant attack targeting the aerospace and defense industries",
+      "published": "2025-11-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--588fbad7-6c36-5e7e-b34d-0b2906ce0b3d",
+        "indicator--500b34d5-0fe1-5b36-9ea2-d1b0bc53b8e1",
+        "indicator--b7652074-d0db-50c1-82b0-e9b7dbe89ba2",
+        "indicator--08e865a5-2322-5fa1-b267-27ee329b5fb6",
+        "indicator--50a58313-c3f5-5a02-a9f2-5a7a9f0a782b",
+        "indicator--3969abd7-aea2-52a6-a20d-75aadd7e08fe",
+        "indicator--24f1e346-2731-5d21-a650-0b6f5b2bc220",
+        "indicator--c16cabe9-b8cb-5fff-827d-3e82c92ca5ab",
+        "indicator--e0628806-b546-5561-bef4-aaca4b0d2229",
+        "indicator--96b41f1e-bc16-5c8d-aa52-5922309b78ac",
+        "indicator--0c89200d-97fa-54dc-896c-e062033767cc",
+        "indicator--13c34529-e50d-5ae4-bafe-eda3662c2a1d",
+        "indicator--12dcc3c0-597d-5cc4-802d-af2b0f375110",
+        "indicator--e36e2c75-33de-5101-a0d9-bd21ae62d7d0",
+        "indicator--1af576cb-c11f-5c6d-aeaa-5b5a3125cc16",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--588fbad7-6c36-5e7e-b34d-0b2906ce0b3d",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "046caa2db6cd14509741890e971ddc8c64ef4cc0e369bd5ba039c40c907d1a1f",
+      "pattern": "[file:hashes.'SHA-256' = '046caa2db6cd14509741890e971ddc8c64ef4cc0e369bd5ba039c40c907d1a1f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--500b34d5-0fe1-5b36-9ea2-d1b0bc53b8e1",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "14213c013d79ea4bc8309f730e26d52ff23c10654197b8d2d10c82bbbcd88382",
+      "pattern": "[file:hashes.'SHA-256' = '14213c013d79ea4bc8309f730e26d52ff23c10654197b8d2d10c82bbbcd88382']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7652074-d0db-50c1-82b0-e9b7dbe89ba2",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "7e61c884ce5207839e0df7a22f08f0ab7d483bfa1828090aa260a2f14a0c942c",
+      "pattern": "[file:hashes.'SHA-256' = '7e61c884ce5207839e0df7a22f08f0ab7d483bfa1828090aa260a2f14a0c942c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08e865a5-2322-5fa1-b267-27ee329b5fb6",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "96b973e577458e5b912715171070c0a0171a3e02154eff487a2dcea4da9fb149",
+      "pattern": "[file:hashes.'SHA-256' = '96b973e577458e5b912715171070c0a0171a3e02154eff487a2dcea4da9fb149']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50a58313-c3f5-5a02-a9f2-5a7a9f0a782b",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "a75886b016d84c3eaacaf01a3c61e04953a7a3adf38acf77a4a2e3a8f544f855",
+      "pattern": "[file:hashes.'SHA-256' = 'a75886b016d84c3eaacaf01a3c61e04953a7a3adf38acf77a4a2e3a8f544f855']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3969abd7-aea2-52a6-a20d-75aadd7e08fe",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "ad9c5aca9977d04c73be579199a827049b6dd9840091ffe8e23acc05e1d4a657",
+      "pattern": "[file:hashes.'SHA-256' = 'ad9c5aca9977d04c73be579199a827049b6dd9840091ffe8e23acc05e1d4a657']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24f1e346-2731-5d21-a650-0b6f5b2bc220",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "b357b3882cf8107b1cb59015c4be3e0b8b4de80fd7b80ce3cd05081cd3f6a8ff",
+      "pattern": "[file:hashes.'SHA-256' = 'b357b3882cf8107b1cb59015c4be3e0b8b4de80fd7b80ce3cd05081cd3f6a8ff']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c16cabe9-b8cb-5fff-827d-3e82c92ca5ab",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "b7d625679fbcc86510119920ffdd6d21005427bf49c015697c69ae1ee27e6bab",
+      "pattern": "[file:hashes.'SHA-256' = 'b7d625679fbcc86510119920ffdd6d21005427bf49c015697c69ae1ee27e6bab']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0628806-b546-5561-bef4-aaca4b0d2229",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "birancearea.com",
+      "pattern": "[domain-name:value = 'birancearea.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96b41f1e-bc16-5c8d-aa52-5922309b78ac",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "c4a5179a42d9ff2774f7f1f937086c88c4bc7c098963b82cc28a2d41c4449f9e",
+      "pattern": "[file:hashes.'SHA-256' = 'c4a5179a42d9ff2774f7f1f937086c88c4bc7c098963b82cc28a2d41c4449f9e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c89200d-97fa-54dc-896c-e062033767cc",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "f2b3867aa06fb38d1505b3c2b9e523d83f906995dcdd1bb384a1087b385bfc50",
+      "pattern": "[file:hashes.'SHA-256' = 'f2b3867aa06fb38d1505b3c2b9e523d83f906995dcdd1bb384a1087b385bfc50']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13c34529-e50d-5ae4-bafe-eda3662c2a1d",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "hiremployee.com",
+      "pattern": "[domain-name:value = 'hiremployee.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12dcc3c0-597d-5cc4-802d-af2b0f375110",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "https://birancearea.com/adminv2",
+      "pattern": "[url:value = 'https://birancearea.com/adminv2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e36e2c75-33de-5101-a0d9-bd21ae62d7d0",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "https://hiremployee.com",
+      "pattern": "[url:value = 'https://hiremployee.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1af576cb-c11f-5c6d-aeaa-5b5a3125cc16",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "office-theme.com",
+      "pattern": "[domain-name:value = 'office-theme.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

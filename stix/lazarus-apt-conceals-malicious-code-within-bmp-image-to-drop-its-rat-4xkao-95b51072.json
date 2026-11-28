@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--75afdab3-102e-56e0-aa01-981111a8895e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e1b3f1f6-a262-53bc-bbdd-d89591e2906e",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "Lazarus APT conceals malicious code within BMP image to drop its RAT",
+      "published": "2021-04-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--16d89b92-754b-5264-9b59-9a3c2edfa9aa",
+        "indicator--0b0cde5e-40a3-57a5-9ae8-ef2b8e875ff7",
+        "indicator--99a420fd-1cd6-55e1-88cc-90a7f55392c1",
+        "indicator--22cf577e-fe6f-5e70-8c0e-5d07bfbd8d2f",
+        "indicator--9b0bdac5-9c77-5128-ab67-66003916e31c",
+        "indicator--8420f64a-a39b-513a-86d5-947a2560d7b4",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16d89b92-754b-5264-9b59-9a3c2edfa9aa",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "ed5fbefd61a72ec9f8a5ebd7fa7bcd632ec55f04bdd4a4e24686edccb0268e05",
+      "pattern": "[file:hashes.'SHA-256' = 'ed5fbefd61a72ec9f8a5ebd7fa7bcd632ec55f04bdd4a4e24686edccb0268e05']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b0cde5e-40a3-57a5-9ae8-ef2b8e875ff7",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "f1eed93e555a0a33c7fef74084a6f8d06a92079e9f57114f523353d877226d72",
+      "pattern": "[file:hashes.'SHA-256' = 'f1eed93e555a0a33c7fef74084a6f8d06a92079e9f57114f523353d877226d72']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99a420fd-1cd6-55e1-88cc-90a7f55392c1",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "http://mail.namusoft.kr/jsp/user/eam/board.jsp",
+      "pattern": "[url:value = 'http://mail.namusoft.kr/jsp/user/eam/board.jsp']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22cf577e-fe6f-5e70-8c0e-5d07bfbd8d2f",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "http://www.jinjinpig.co.kr/anyboard/skin/board.php",
+      "pattern": "[url:value = 'http://www.jinjinpig.co.kr/anyboard/skin/board.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b0bdac5-9c77-5128-ab67-66003916e31c",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "jinjinpig.co.kr",
+      "pattern": "[domain-name:value = 'jinjinpig.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8420f64a-a39b-513a-86d5-947a2560d7b4",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "mail.namusoft.kr",
+      "pattern": "[domain-name:value = 'mail.namusoft.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

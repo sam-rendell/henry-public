@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--889fb248-e770-52ee-97a7-fde0fb6127fc",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--75b01af2-205a-5a0e-8f46-d9d2f3913eff",
+      "created": "2023-04-28T00:00:00.000Z",
+      "modified": "2023-04-28T00:00:00.000Z",
+      "name": "Analysis of APT37's secret theft activities against RokRAT issued by the Ministry of Foreign Affairs of South Korea",
+      "published": "2023-04-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--405b3d02-5df0-57ca-92dc-09db3df37f2f",
+        "indicator--6aa17714-63bb-549e-b4d1-6432d549e90e",
+        "indicator--194990dd-170a-506b-b046-280e118e596b",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--405b3d02-5df0-57ca-92dc-09db3df37f2f",
+      "created": "2023-04-28T00:00:00.000Z",
+      "modified": "2023-04-28T00:00:00.000Z",
+      "name": "2cd04d9e11c6e458ec16db1ab810d625",
+      "pattern": "[file:hashes.MD5 = '2cd04d9e11c6e458ec16db1ab810d625']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6aa17714-63bb-549e-b4d1-6432d549e90e",
+      "created": "2023-04-28T00:00:00.000Z",
+      "modified": "2023-04-28T00:00:00.000Z",
+      "name": "6234ef67435dfcb65bd661b5f3bb0b77b82fe6cdd2109b6dfb9dea1b65a17d5d",
+      "pattern": "[file:hashes.'SHA-256' = '6234ef67435dfcb65bd661b5f3bb0b77b82fe6cdd2109b6dfb9dea1b65a17d5d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--194990dd-170a-506b-b046-280e118e596b",
+      "created": "2023-04-28T00:00:00.000Z",
+      "modified": "2023-04-28T00:00:00.000Z",
+      "name": "sandbox@dbappsecurity.com.cn",
+      "pattern": "[email-addr:value = 'sandbox@dbappsecurity.com.cn']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-04-28T00:00:00.000Z",
+      "modified": "2023-04-28T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

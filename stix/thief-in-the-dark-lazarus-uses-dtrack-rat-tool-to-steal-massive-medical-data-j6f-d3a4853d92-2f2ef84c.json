@@ -1,0 +1,144 @@
+{
+  "type": "bundle",
+  "id": "bundle--d3dfb22d-7b0a-5887-a485-b107781c026e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d3ebb13e-aa1c-5924-a790-484a09ce12a7",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "Thief in the Dark: Lazarus Uses Dtrack RAT Tool to Steal Massive Medical Data",
+      "published": "2020-12-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--7f359129-ca6a-582e-a51a-25c20fdf9845",
+        "indicator--d7c728b4-658f-5d36-967d-270f1bad6940",
+        "indicator--fd7c4f46-f550-5c53-957d-a441210bd50b",
+        "indicator--385b5363-b69d-572d-b477-ac800a412d38",
+        "indicator--8bcf68d9-4dc9-51a5-b540-39a9333d0d54",
+        "indicator--4962bb7e-5653-58a7-8a1a-a00e9b8cca59",
+        "indicator--8a9cb560-1536-5fcf-9a7e-a3513a63f011",
+        "indicator--be6f1f58-e16e-5084-87fb-5ec8d8f1c7e4",
+        "indicator--b6fa522b-e3ce-535a-bceb-ac8c6dbe8b83",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f359129-ca6a-582e-a51a-25c20fdf9845",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "145.232.235.222",
+      "pattern": "[ipv4-addr:value = '145.232.235.222']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7c728b4-658f-5d36-967d-270f1bad6940",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "36.99.136.129",
+      "pattern": "[ipv4-addr:value = '36.99.136.129']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd7c4f46-f550-5c53-957d-a441210bd50b",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "36.99.136.136",
+      "pattern": "[ipv4-addr:value = '36.99.136.136']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--385b5363-b69d-572d-b477-ac800a412d38",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "46.14.68.202",
+      "pattern": "[ipv4-addr:value = '46.14.68.202']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bcf68d9-4dc9-51a5-b540-39a9333d0d54",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "68.183.78.131",
+      "pattern": "[ipv4-addr:value = '68.183.78.131']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4962bb7e-5653-58a7-8a1a-a00e9b8cca59",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "f5b338d6bca36d47ee04d93d08c57861",
+      "pattern": "[file:hashes.MD5 = 'f5b338d6bca36d47ee04d93d08c57861']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a9cb560-1536-5fcf-9a7e-a3513a63f011",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "http://145.232.235.222/usr/users/common.php",
+      "pattern": "[url:value = 'http://145.232.235.222/usr/users/common.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be6f1f58-e16e-5084-87fb-5ec8d8f1c7e4",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "http://46.14.68.202/editor/common.php",
+      "pattern": "[url:value = 'http://46.14.68.202/editor/common.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6fa522b-e3ce-535a-bceb-ac8c6dbe8b83",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "http://www.bwaprzemysl.pl/formularz/form_zgloszenie_uk.php",
+      "pattern": "[url:value = 'http://www.bwaprzemysl.pl/formularz/form_zgloszenie_uk.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

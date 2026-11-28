@@ -1,0 +1,93 @@
+{
+  "type": "bundle",
+  "id": "bundle--0a25fef9-e06b-5168-8bae-918ec1031b15",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c5af2d20-0e5e-5548-bf26-5f15da0fd65a",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "PowerShell Backdoor Tool Created by the North Korean Hacking Group Kimsuky (2024.2.29)",
+      "published": "2024-08-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8bc1eb2d-eb79-5772-a226-502422ad4553",
+        "indicator--9ae07be9-3b9e-591f-aa97-d52e8305af0a",
+        "indicator--55102951-31d4-53b6-9e46-35ba55350e0d",
+        "indicator--d0693a91-d253-5285-b336-b7dc1a5c2f87",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bc1eb2d-eb79-5772-a226-502422ad4553",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "21d12dc7f08752293847af6ed19df0e3",
+      "pattern": "[file:hashes.MD5 = '21d12dc7f08752293847af6ed19df0e3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ae07be9-3b9e-591f-aa97-d52e8305af0a",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "5074647737b8b996b597c1719b571ccf423a110c",
+      "pattern": "[file:hashes.'SHA-1' = '5074647737b8b996b597c1719b571ccf423a110c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55102951-31d4-53b6-9e46-35ba55350e0d",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "87b5a1f79a2be17401d8b2d354c61619ce6195b57e8a5183f78b98e233036062",
+      "pattern": "[file:hashes.'SHA-256' = '87b5a1f79a2be17401d8b2d354c61619ce6195b57e8a5183f78b98e233036062']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0693a91-d253-5285-b336-b7dc1a5c2f87",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "fd23177a4481f39fe53a306e2d7fe282cb30a87d",
+      "pattern": "[file:hashes.'SHA-1' = 'fd23177a4481f39fe53a306e2d7fe282cb30a87d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

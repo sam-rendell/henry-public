@@ -1,0 +1,90 @@
+{
+  "type": "bundle",
+  "id": "bundle--e24f857c-2fed-5128-ab72-bd76cd7fab36",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2c13d00e-6d74-55de-940f-0f74d743f486",
+      "created": "2026-04-27T00:00:00.000Z",
+      "modified": "2026-04-27T00:00:00.000Z",
+      "name": "Beware of cold reachouts - Infostealer malware campaigns targeting crypto",
+      "published": "2026-04-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4293264a-755f-5a8f-83cb-983dcd696241",
+        "indicator--d14555f3-6534-5678-b9fd-7106dfa8919f",
+        "indicator--97cf95ec-891a-5625-973f-1ca4fa137b1a",
+        "indicator--be0ccd2a-a502-58c1-ae4a-6785ffb0b073",
+        "indicator--8c089e27-7a19-556c-846e-15d1280707c2",
+        "indicator--cc5fb2c1-b7af-5fb0-b3b0-d84ad2ad8e7c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4293264a-755f-5a8f-83cb-983dcd696241",
+      "created": "2026-04-27T00:00:00.000Z",
+      "modified": "2026-04-27T00:00:00.000Z",
+      "name": "ca05web.com",
+      "pattern": "[domain-name:value = 'ca05web.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d14555f3-6534-5678-b9fd-7106dfa8919f",
+      "created": "2026-04-27T00:00:00.000Z",
+      "modified": "2026-04-27T00:00:00.000Z",
+      "name": "us05web.site",
+      "pattern": "[domain-name:value = 'us05web.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97cf95ec-891a-5625-973f-1ca4fa137b1a",
+      "created": "2026-04-27T00:00:00.000Z",
+      "modified": "2026-04-27T00:00:00.000Z",
+      "name": "us15webs.us",
+      "pattern": "[domain-name:value = 'us15webs.us']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be0ccd2a-a502-58c1-ae4a-6785ffb0b073",
+      "created": "2026-04-27T00:00:00.000Z",
+      "modified": "2026-04-27T00:00:00.000Z",
+      "name": "us25webs.us",
+      "pattern": "[domain-name:value = 'us25webs.us']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c089e27-7a19-556c-846e-15d1280707c2",
+      "created": "2026-04-27T00:00:00.000Z",
+      "modified": "2026-04-27T00:00:00.000Z",
+      "name": "us95webs.us",
+      "pattern": "[domain-name:value = 'us95webs.us']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc5fb2c1-b7af-5fb0-b3b0-d84ad2ad8e7c",
+      "created": "2026-04-27T00:00:00.000Z",
+      "modified": "2026-04-27T00:00:00.000Z",
+      "name": "web05us.online",
+      "pattern": "[domain-name:value = 'web05us.online']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-27T00:00:00.000Z"
+    }
+  ]
+}

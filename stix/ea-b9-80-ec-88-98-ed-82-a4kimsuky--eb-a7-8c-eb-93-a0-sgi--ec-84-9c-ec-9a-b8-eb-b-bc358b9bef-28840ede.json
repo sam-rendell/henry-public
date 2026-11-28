@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--1f39584d-18b6-561e-89c3-b2a18b5c2b32",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f0f45ddf-513f-5b61-9aa7-327c3449e3a7",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "SGI Seoul Guarantee impersonation malware created by Kimsuky - sgic_info.chm (2023.8.14)",
+      "published": "2023-08-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bdc9978e-84d1-56c4-bfad-bd9e0eb126f5",
+        "indicator--b0f62ed2-5079-554d-aeb2-74d4581653c7",
+        "indicator--c0c201d1-32a5-5af1-ae90-4038a3f1c90b",
+        "indicator--9d0538f9-235b-5de3-a242-8e26a070f2fc",
+        "indicator--810bcb99-2bdb-5b69-be17-242345517053",
+        "indicator--a8b8a1d7-6a86-5c80-ae05-8f623336133c",
+        "indicator--07213aee-531f-580f-8ebd-8751854fe5f1",
+        "indicator--311fb674-7f69-5bbf-b609-0a66060fbf47",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bdc9978e-84d1-56c4-bfad-bd9e0eb126f5",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "4474f7c8b1ee45d868e201de900f6a3d85e75ca4",
+      "pattern": "[file:hashes.'SHA-1' = '4474f7c8b1ee45d868e201de900f6a3d85e75ca4']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0f62ed2-5079-554d-aeb2-74d4581653c7",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "4cc6398973af2a0041283357cee19245",
+      "pattern": "[file:hashes.MD5 = '4cc6398973af2a0041283357cee19245']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c0c201d1-32a5-5af1-ae90-4038a3f1c90b",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "5071a29f42689c6d83de6fc16bbc6272b50ff06a53c721f34b0d94a29112bba6",
+      "pattern": "[file:hashes.'SHA-256' = '5071a29f42689c6d83de6fc16bbc6272b50ff06a53c721f34b0d94a29112bba6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d0538f9-235b-5de3-a242-8e26a070f2fc",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "548e6a6d4c349b36b6f46949ac7e6e3b",
+      "pattern": "[file:hashes.MD5 = '548e6a6d4c349b36b6f46949ac7e6e3b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--810bcb99-2bdb-5b69-be17-242345517053",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "793ae915ab19520cb3508630b51e289e",
+      "pattern": "[file:hashes.MD5 = '793ae915ab19520cb3508630b51e289e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8b8a1d7-6a86-5c80-ae05-8f623336133c",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "b0bed133fa08e36d05f0361aefa5cbd1",
+      "pattern": "[file:hashes.MD5 = 'b0bed133fa08e36d05f0361aefa5cbd1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07213aee-531f-580f-8ebd-8751854fe5f1",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "drimby.top",
+      "pattern": "[domain-name:value = 'drimby.top']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--311fb674-7f69-5bbf-b609-0a66060fbf47",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "https://drimby.top/wndfi",
+      "pattern": "[url:value = 'https://drimby.top/wndfi']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--15bf49ba-01c7-5b9c-ab30-0b6ada45fdc6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fb7b4819-46d3-569e-a5d7-79bde24ebc9b",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "Analysis of North Korean Hackers’ Targeted Phishing Scams on Telegram",
+      "published": "2023-12-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--42160f2e-df40-545d-b7dc-eec2c2ad9dc1",
+        "indicator--9b733421-3ab0-5d1d-ae93-a8efc3598f0a",
+        "indicator--ce8959c3-23ab-50f3-adf3-67010b2843de",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42160f2e-df40-545d-b7dc-eec2c2ad9dc1",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "104.168.137.21",
+      "pattern": "[ipv4-addr:value = '104.168.137.21']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b733421-3ab0-5d1d-ae93-a8efc3598f0a",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "https://support.group-meeting.online/778188/request-for-troubleshooting",
+      "pattern": "[url:value = 'https://support.group-meeting.online/778188/request-for-troubleshooting']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce8959c3-23ab-50f3-adf3-67010b2843de",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "support.group-meeting.online",
+      "pattern": "[domain-name:value = 'support.group-meeting.online']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

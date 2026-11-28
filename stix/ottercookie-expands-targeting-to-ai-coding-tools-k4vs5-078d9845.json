@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--5576f240-621a-56e0-a84c-d2d21192ded2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6432f0e8-d948-5067-bada-20dfbcebfc95",
+      "created": "2026-04-04T00:00:00.000Z",
+      "modified": "2026-04-04T00:00:00.000Z",
+      "name": "OtterCookie Expands Targeting to AI Coding Tools",
+      "published": "2026-04-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4594c9f5-0f26-5836-91f6-3fd79e4f3923",
+        "indicator--d6aa0e07-6eee-5a6c-8359-5ef2e7ae193d",
+        "indicator--671a82e7-515d-5b2f-aa41-bef39a53d838",
+        "indicator--b113cda8-6cd7-5c4a-8a6b-75f06ed77a26",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4594c9f5-0f26-5836-91f6-3fd79e4f3923",
+      "created": "2026-04-04T00:00:00.000Z",
+      "modified": "2026-04-04T00:00:00.000Z",
+      "name": "216.126.237.71",
+      "pattern": "[ipv4-addr:value = '216.126.237.71']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6aa0e07-6eee-5a6c-8359-5ef2e7ae193d",
+      "created": "2026-04-04T00:00:00.000Z",
+      "modified": "2026-04-04T00:00:00.000Z",
+      "name": "d26da2d0f14d8a160f2f937a6081dae0c4b31bb4e5539187a56d658372f33b22",
+      "pattern": "[file:hashes.'SHA-256' = 'd26da2d0f14d8a160f2f937a6081dae0c4b31bb4e5539187a56d658372f33b22']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--671a82e7-515d-5b2f-aa41-bef39a53d838",
+      "created": "2026-04-04T00:00:00.000Z",
+      "modified": "2026-04-04T00:00:00.000Z",
+      "name": "http://server-check-genimi.vercel.app/defy/v3",
+      "pattern": "[url:value = 'http://server-check-genimi.vercel.app/defy/v3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b113cda8-6cd7-5c4a-8a6b-75f06ed77a26",
+      "created": "2026-04-04T00:00:00.000Z",
+      "modified": "2026-04-04T00:00:00.000Z",
+      "name": "server-check-genimi.vercel.app",
+      "pattern": "[domain-name:value = 'server-check-genimi.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-04-04T00:00:00.000Z",
+      "modified": "2026-04-04T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-04-04T00:00:00.000Z",
+      "modified": "2026-04-04T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

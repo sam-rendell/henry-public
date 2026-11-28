@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--2b9fe5bd-ab7d-5a0d-af9c-cc98f7cbb941",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6d6f78ec-43de-572c-b78f-eabc26897d02",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "Blurred Lines of Cyber Threat Attribution: The Evolving Tactics of North Korean Cyber Threat Actors",
+      "published": "2026-04-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--49482f30-5d85-5600-872f-b95315b10ef6",
+        "indicator--30625a4b-80fe-5802-8725-217c705174e5",
+        "indicator--db510e35-ba52-571d-8fb8-809124a3624b",
+        "indicator--e3f056f1-9680-5f67-be27-948b093c1775",
+        "indicator--95512b57-5b08-5372-8272-de33487818c2",
+        "indicator--123a1a82-bc31-5bdb-8383-b8cd83653d82",
+        "indicator--2ba166a7-8563-5859-a9ed-d4c51e20db09",
+        "indicator--40ba8867-9b08-5dec-9c23-373d41615c26",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49482f30-5d85-5600-872f-b95315b10ef6",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "9e94126e8a26efd10b2a5b179d64be90",
+      "pattern": "[file:hashes.MD5 = '9e94126e8a26efd10b2a5b179d64be90']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30625a4b-80fe-5802-8725-217c705174e5",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "buly.kr",
+      "pattern": "[domain-name:value = 'buly.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db510e35-ba52-571d-8fb8-809124a3624b",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "ca93591a9441a2ade70821f67292d982",
+      "pattern": "[file:hashes.MD5 = 'ca93591a9441a2ade70821f67292d982']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3f056f1-9680-5f67-be27-948b093c1775",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "gsegse.dasfesfgsegsefsede.o-r.kr",
+      "pattern": "[domain-name:value = 'gsegse.dasfesfgsegsefsede.o-r.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95512b57-5b08-5372-8272-de33487818c2",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "gtfydu.surfnet.ca",
+      "pattern": "[domain-name:value = 'gtfydu.surfnet.ca']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--123a1a82-bc31-5bdb-8383-b8cd83653d82",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "http://gsegse.dasfesfgsegsefsede.o-r.kr/login.php",
+      "pattern": "[url:value = 'http://gsegse.dasfesfgsegsefsede.o-r.kr/login.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ba166a7-8563-5859-a9ed-d4c51e20db09",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "http://gtfydu.surfnet.ca/index.php",
+      "pattern": "[url:value = 'http://gtfydu.surfnet.ca/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40ba8867-9b08-5dec-9c23-373d41615c26",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "secure.naverdomain.r-e.kr",
+      "pattern": "[domain-name:value = 'secure.naverdomain.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

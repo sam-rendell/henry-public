@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--9f1d3849-fe79-5a89-8a66-9cbda849eefb",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7758ebe7-c58c-5551-8b22-01dca08ec346",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "Quick and dirty over APT37 (aka Group123, aka ScarCruft) Android spying backdoor",
+      "published": "2019-08-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f86c0424-3bc7-54b8-8a33-358377555291",
+        "indicator--3dc09195-8a9d-586c-9e06-346ce0fe98bb",
+        "indicator--0dd5ca20-28ca-59c2-882e-23bec5978908",
+        "indicator--2cd8b8e0-130e-5325-b0a9-0c62ca8971f9",
+        "indicator--f2ff2eb2-b1b2-53f3-992b-bef3ee097f8d",
+        "indicator--3f65e28e-5eb0-5083-af09-b5aeec377bf7",
+        "indicator--aafa7f8b-059d-552a-b1d8-10226c1213d9",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f86c0424-3bc7-54b8-8a33-358377555291",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "14397769f1ae34622757b6b4247562027c4402454af4c925b0d9da22c2e325ee",
+      "pattern": "[file:hashes.'SHA-256' = '14397769f1ae34622757b6b4247562027c4402454af4c925b0d9da22c2e325ee']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3dc09195-8a9d-586c-9e06-346ce0fe98bb",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "396eaff05bf3eebd90e8a4981b79ee9acfed0e95365f2d3151aefa3cd5aefbaa",
+      "pattern": "[file:hashes.'SHA-256' = '396eaff05bf3eebd90e8a4981b79ee9acfed0e95365f2d3151aefa3cd5aefbaa']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0dd5ca20-28ca-59c2-882e-23bec5978908",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "8863dc53aba8dbaa7a76ab4653d54a4a7412dc9bb986b8fe1d3d8350bbb730f1",
+      "pattern": "[file:hashes.'SHA-256' = '8863dc53aba8dbaa7a76ab4653d54a4a7412dc9bb986b8fe1d3d8350bbb730f1']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2cd8b8e0-130e-5325-b0a9-0c62ca8971f9",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "de61e1a79b2ef010c4196cd0aaa4e470045b5b45",
+      "pattern": "[file:hashes.'SHA-1' = 'de61e1a79b2ef010c4196cd0aaa4e470045b5b45']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2ff2eb2-b1b2-53f3-992b-bef3ee097f8d",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "https://www.dropbox.com/s/5prgwypzkfilz6p/android_jpge_viewer.apk?dl=1",
+      "pattern": "[url:value = 'https://www.dropbox.com/s/5prgwypzkfilz6p/android_jpge_viewer.apk?dl=1']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f65e28e-5eb0-5083-af09-b5aeec377bf7",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "https://www.dropbox.com/s/hve5jjvlsxzl60i/jpge_viewer.zip?dl=1",
+      "pattern": "[url:value = 'https://www.dropbox.com/s/hve5jjvlsxzl60i/jpge_viewer.zip?dl=1']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aafa7f8b-059d-552a-b1d8-10226c1213d9",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "https://www.dropbox.com/upgrade?oqa=upeaoq",
+      "pattern": "[url:value = 'https://www.dropbox.com/upgrade?oqa=upeaoq']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

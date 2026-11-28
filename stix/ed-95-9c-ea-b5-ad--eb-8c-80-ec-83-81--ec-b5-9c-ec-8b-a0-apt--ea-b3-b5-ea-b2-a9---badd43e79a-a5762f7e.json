@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--a1597991-d006-5dfa-ac83-c6b0d856b1cc",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--36abe867-e6a3-5e1f-b926-05150f4a0407",
+      "created": "2018-11-02T00:00:00.000Z",
+      "modified": "2018-11-02T00:00:00.000Z",
+      "name": "The latest APT attack targeting Korea, Operation Mystery Baby. Be careful!",
+      "published": "2018-11-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e3c08a39-69a4-5462-9b84-ca678720f83c",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3c08a39-69a4-5462-9b84-ca678720f83c",
+      "created": "2018-11-02T00:00:00.000Z",
+      "modified": "2018-11-02T00:00:00.000Z",
+      "name": "update.ca",
+      "pattern": "[domain-name:value = 'update.ca']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2018-11-02T00:00:00.000Z",
+      "modified": "2018-11-02T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

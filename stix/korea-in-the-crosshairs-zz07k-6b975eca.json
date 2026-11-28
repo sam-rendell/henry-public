@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--a7b40de4-3ef5-5b57-babd-f5e700e98edd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8d68c469-dfe1-5b15-a042-b13679a63ff7",
+      "created": "2018-01-16T00:00:00.000Z",
+      "modified": "2018-01-16T00:00:00.000Z",
+      "name": "Korea In The Crosshairs",
+      "published": "2018-01-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4f10b1b2-287e-511e-aa47-bd0a7cdaad8a",
+        "indicator--3a1c9b0b-e5a3-5d21-b41e-d142ecaeb806",
+        "indicator--a9c671ef-c61a-54f4-b2d8-b323b14d2360",
+        "indicator--50dc8f44-4a8e-571f-aef0-97f0efb1fe49",
+        "indicator--58ffe816-63ae-5e58-9613-80a863d6e8a3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f10b1b2-287e-511e-aa47-bd0a7cdaad8a",
+      "created": "2018-01-16T00:00:00.000Z",
+      "modified": "2018-01-16T00:00:00.000Z",
+      "name": "60chicken.co.kr",
+      "pattern": "[domain-name:value = '60chicken.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a1c9b0b-e5a3-5d21-b41e-d142ecaeb806",
+      "created": "2018-01-16T00:00:00.000Z",
+      "modified": "2018-01-16T00:00:00.000Z",
+      "name": "acddesigns.com.au",
+      "pattern": "[domain-name:value = 'acddesigns.com.au']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9c671ef-c61a-54f4-b2d8-b323b14d2360",
+      "created": "2018-01-16T00:00:00.000Z",
+      "modified": "2018-01-16T00:00:00.000Z",
+      "name": "http://www.imuz.com/admin/data/bbs/review2/board/02bc6b26_put.jpg",
+      "pattern": "[url:value = 'http://www.imuz.com/admin/data/bbs/review2/board/02bc6b26_put.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50dc8f44-4a8e-571f-aef0-97f0efb1fe49",
+      "created": "2018-01-16T00:00:00.000Z",
+      "modified": "2018-01-16T00:00:00.000Z",
+      "name": "http://www.kgls.or.kr/news2/news_dir/02bc6b26_put.jpg",
+      "pattern": "[url:value = 'http://www.kgls.or.kr/news2/news_dir/02bc6b26_put.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58ffe816-63ae-5e58-9613-80a863d6e8a3",
+      "created": "2018-01-16T00:00:00.000Z",
+      "modified": "2018-01-16T00:00:00.000Z",
+      "name": "http://www.wildrush.co.kr/bbs/data/image/work/02bc6b26_put.jpg",
+      "pattern": "[url:value = 'http://www.wildrush.co.kr/bbs/data/image/work/02bc6b26_put.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2018-01-16T00:00:00.000Z",
+      "modified": "2018-01-16T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2018-01-16T00:00:00.000Z",
+      "modified": "2018-01-16T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--38e7b202-9ba1-5d3f-8898-72aaca096175",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--925d3fb7-e8ee-597b-927b-cf44b291c621",
+      "created": "2026-04-24T00:00:00.000Z",
+      "modified": "2026-04-24T00:00:00.000Z",
+      "name": "Supply chain attacks hit Checkmarx and Bitwarden developer tools",
+      "published": "2026-04-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--886a9887-31a1-5964-a143-35437213f31d",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--886a9887-31a1-5964-a143-35437213f31d",
+      "created": "2026-04-24T00:00:00.000Z",
+      "modified": "2026-04-24T00:00:00.000Z",
+      "name": "audit.checkmarx.cx",
+      "pattern": "[domain-name:value = 'audit.checkmarx.cx']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2026-04-24T00:00:00.000Z",
+      "modified": "2026-04-24T00:00:00.000Z",
+      "name": "Andariel"
+    }
+  ]
+}

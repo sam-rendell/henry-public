@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--fc42c5ad-0d59-5dd7-ae54-07c6e72cfe81",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2b23ddb1-9fdf-5554-b789-73d14ce1b3f2",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "As Bitcoin exceeds 15 million won, Kimsuky APT organization is attacking from all directions.",
+      "published": "2019-06-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ed609fd5-7307-574d-baba-321e361db61c",
+        "indicator--dcd4569e-31e7-5d29-844f-67bb3056d1e2",
+        "indicator--f7f7296a-4dbc-5392-951f-97e1f241e2a9",
+        "indicator--2ad1fee8-779e-5d77-9fe5-c3f684124764",
+        "indicator--f74c563b-e7c4-581a-b191-987ed7666260",
+        "indicator--35fedb77-8a87-5c03-9079-169c2dbe2804",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed609fd5-7307-574d-baba-321e361db61c",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "1b2a58dcbc4ca6dddd5ad213012243b7",
+      "pattern": "[file:hashes.MD5 = '1b2a58dcbc4ca6dddd5ad213012243b7']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcd4569e-31e7-5d29-844f-67bb3056d1e2",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "21184bbf26f4e8317d61114f5bbe093d",
+      "pattern": "[file:hashes.MD5 = '21184bbf26f4e8317d61114f5bbe093d']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7f7296a-4dbc-5392-951f-97e1f241e2a9",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "86f5322c672fd57af092c0489da3bea5",
+      "pattern": "[file:hashes.MD5 = '86f5322c672fd57af092c0489da3bea5']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ad1fee8-779e-5d77-9fe5-c3f684124764",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "http://smalldeal.mypressonline.com/post/download.php",
+      "pattern": "[url:value = 'http://smalldeal.mypressonline.com/post/download.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f74c563b-e7c4-581a-b191-987ed7666260",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "http://smalldeal.mypressonline.com/post/post.php",
+      "pattern": "[url:value = 'http://smalldeal.mypressonline.com/post/post.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35fedb77-8a87-5c03-9079-169c2dbe2804",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "smalldeal.mypressonline.com",
+      "pattern": "[domain-name:value = 'smalldeal.mypressonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

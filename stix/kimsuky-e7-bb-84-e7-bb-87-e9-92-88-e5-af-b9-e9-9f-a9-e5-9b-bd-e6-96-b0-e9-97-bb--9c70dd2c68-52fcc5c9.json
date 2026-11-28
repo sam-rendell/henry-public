@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--a21a23a3-c791-5db7-8c99-6113c5742f40",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--232907d6-62c3-5b51-8f02-ecf667d25847",
+      "created": "2021-12-30T00:00:00.000Z",
+      "modified": "2021-12-30T00:00:00.000Z",
+      "name": "Analysis of Kimsuky Organization's Phishing Campaign Targeting Korean News Industry",
+      "published": "2021-12-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--24cef108-efd6-59f2-8258-999f435614ed",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24cef108-efd6-59f2-8258-999f435614ed",
+      "created": "2021-12-30T00:00:00.000Z",
+      "modified": "2021-12-30T00:00:00.000Z",
+      "name": "kimkisa11@daum.net",
+      "pattern": "[email-addr:value = 'kimkisa11@daum.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-12-30T00:00:00.000Z",
+      "modified": "2021-12-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--c547bd1f-1abe-5768-9514-8c097b78f37a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c8cd3b69-40f2-5640-a531-890dd127bbeb",
+      "created": "2015-10-26T00:00:00.000Z",
+      "modified": "2015-10-26T00:00:00.000Z",
+      "name": "Duuzer back door Trojan targets South Korea to take over computers",
+      "published": "2015-10-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3722f4ed-7b2f-5d6b-a188-a415205c325f",
+        "indicator--b22ff6a6-679c-5c63-9599-cb26546616d0",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3722f4ed-7b2f-5d6b-a188-a415205c325f",
+      "created": "2015-10-26T00:00:00.000Z",
+      "modified": "2015-10-26T00:00:00.000Z",
+      "name": "4613f51087f01715bf9132c704aea2c2",
+      "pattern": "[file:hashes.MD5 = '4613f51087f01715bf9132c704aea2c2']",
+      "pattern_type": "stix",
+      "valid_from": "2015-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b22ff6a6-679c-5c63-9599-cb26546616d0",
+      "created": "2015-10-26T00:00:00.000Z",
+      "modified": "2015-10-26T00:00:00.000Z",
+      "name": "a1c483b0ee740291b91b11e18dd05f0a460127acfc19d47b446d11cd0e26d717",
+      "pattern": "[file:hashes.'SHA-256' = 'a1c483b0ee740291b91b11e18dd05f0a460127acfc19d47b446d11cd0e26d717']",
+      "pattern_type": "stix",
+      "valid_from": "2015-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2015-10-26T00:00:00.000Z",
+      "modified": "2015-10-26T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

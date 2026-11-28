@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--40dd6547-d5da-5918-833e-8a107ff0ef16",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dc25912c-0aee-526e-b447-b7df526a33b2",
+      "created": "2025-07-16T00:00:00.000Z",
+      "modified": "2025-07-16T00:00:00.000Z",
+      "name": "Hangro: Investigating North Korean VPN Infrastructure Part 2",
+      "published": "2025-07-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1caabcc8-6909-55b0-a669-2c24ed590c96",
+        "indicator--6c367034-870f-527c-a420-17e96d577dd6",
+        "indicator--963c87ba-8d9f-5612-a3a4-e52953190150",
+        "indicator--fadf3149-e1e5-509a-9432-c7c0913af388",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1caabcc8-6909-55b0-a669-2c24ed590c96",
+      "created": "2025-07-16T00:00:00.000Z",
+      "modified": "2025-07-16T00:00:00.000Z",
+      "name": "175.45.176.21",
+      "pattern": "[ipv4-addr:value = '175.45.176.21']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c367034-870f-527c-a420-17e96d577dd6",
+      "created": "2025-07-16T00:00:00.000Z",
+      "modified": "2025-07-16T00:00:00.000Z",
+      "name": "175.45.176.22",
+      "pattern": "[ipv4-addr:value = '175.45.176.22']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--963c87ba-8d9f-5612-a3a4-e52953190150",
+      "created": "2025-07-16T00:00:00.000Z",
+      "modified": "2025-07-16T00:00:00.000Z",
+      "name": "188.43.136.115",
+      "pattern": "[ipv4-addr:value = '188.43.136.115']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fadf3149-e1e5-509a-9432-c7c0913af388",
+      "created": "2025-07-16T00:00:00.000Z",
+      "modified": "2025-07-16T00:00:00.000Z",
+      "name": "188.43.136.116",
+      "pattern": "[ipv4-addr:value = '188.43.136.116']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2025-07-16T00:00:00.000Z",
+      "modified": "2025-07-16T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    }
+  ]
+}

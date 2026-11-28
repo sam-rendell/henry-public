@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--ee998cc3-0c92-5e04-8aa1-5bf343cfc945",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ab1907be-3a55-5491-b54a-145ba4651452",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "Radiant Capital Incident Update",
+      "published": "2024-12-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f3ad05fe-63ef-507a-8afc-884a5f5885d4",
+        "indicator--d0fb205a-cb78-5084-87a3-9d000ce09a0b",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3ad05fe-63ef-507a-8afc-884a5f5885d4",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "atokyonews.com",
+      "pattern": "[domain-name:value = 'atokyonews.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0fb205a-cb78-5084-87a3-9d000ce09a0b",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "https://atokyonews.com/cloudcheck.php",
+      "pattern": "[url:value = 'https://atokyonews.com/cloudcheck.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

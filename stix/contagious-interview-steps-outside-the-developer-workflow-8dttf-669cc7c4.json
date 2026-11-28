@@ -1,0 +1,153 @@
+{
+  "type": "bundle",
+  "id": "bundle--e25c5d81-63f3-5ece-b4fa-8aa3200baba6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bc58c1ab-8333-5a3a-b75c-163b31b7a273",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "Contagious Interview steps outside the developer workflow",
+      "published": "2026-09-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--db46946f-aff0-5ab3-affe-fb2c643ea0ab",
+        "indicator--2796f2f8-c96e-553a-b0bd-b28e04debb22",
+        "indicator--70029e0d-867f-504e-9536-854d8a3fb07f",
+        "indicator--5aa1d462-d807-56fe-a5f3-8419c5fda688",
+        "indicator--d37f583f-4aff-5378-8588-8e4cee2b53ae",
+        "indicator--c46a9071-232c-5b64-8861-5443cabf773d",
+        "indicator--a79a44cd-aa92-5d29-bce4-9cd4f7302dc7",
+        "indicator--94429258-c445-5983-8b5c-0941931fe52b",
+        "indicator--c3cbafb9-1c90-5b79-907b-421944e3d783",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db46946f-aff0-5ab3-affe-fb2c643ea0ab",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "147.124.202.205",
+      "pattern": "[ipv4-addr:value = '147.124.202.205']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2796f2f8-c96e-553a-b0bd-b28e04debb22",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "162.0.239.85",
+      "pattern": "[ipv4-addr:value = '162.0.239.85']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--70029e0d-867f-504e-9536-854d8a3fb07f",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "kikaiverse.com",
+      "pattern": "[domain-name:value = 'kikaiverse.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5aa1d462-d807-56fe-a5f3-8419c5fda688",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "lalitae.com",
+      "pattern": "[domain-name:value = 'lalitae.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d37f583f-4aff-5378-8588-8e4cee2b53ae",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "miniapp.w3pi.social",
+      "pattern": "[domain-name:value = 'miniapp.w3pi.social']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c46a9071-232c-5b64-8861-5443cabf773d",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "pobel.studio",
+      "pattern": "[domain-name:value = 'pobel.studio']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a79a44cd-aa92-5d29-bce4-9cd4f7302dc7",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "pobelstudio.com",
+      "pattern": "[domain-name:value = 'pobelstudio.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94429258-c445-5983-8b5c-0941931fe52b",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "softcus.net",
+      "pattern": "[domain-name:value = 'softcus.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3cbafb9-1c90-5b79-907b-421944e3d783",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "w3pi.social",
+      "pattern": "[domain-name:value = 'w3pi.social']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

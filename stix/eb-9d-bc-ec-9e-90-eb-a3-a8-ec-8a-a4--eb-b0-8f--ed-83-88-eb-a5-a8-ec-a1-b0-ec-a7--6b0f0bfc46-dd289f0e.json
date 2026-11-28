@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--71fc6324-7fb5-5d92-b265-c57db4943cab",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bfb1349f-d3bd-5d0e-9507-b556e27f067a",
+      "created": "2021-04-20T00:00:00.000Z",
+      "modified": "2021-04-20T00:00:00.000Z",
+      "name": "Advisory on rapid increase in targeted attacks targeting experts in the fields of diplomacy, security, defense, and unification by Lazarus and Thallium organizations",
+      "published": "2021-04-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--81c51571-988c-56dd-a2d1-049d2050a3c3",
+        "indicator--b591c9f3-6439-53d1-9e98-1e6b699ed11a",
+        "indicator--99a420fd-1cd6-55e1-88cc-90a7f55392c1",
+        "indicator--cffdc835-1aac-56a1-b0b3-1cce2f334c54",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81c51571-988c-56dd-a2d1-049d2050a3c3",
+      "created": "2021-04-20T00:00:00.000Z",
+      "modified": "2021-04-20T00:00:00.000Z",
+      "name": "http://ddjm.co.kr/bbs/icon/skin/skin.php",
+      "pattern": "[url:value = 'http://ddjm.co.kr/bbs/icon/skin/skin.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b591c9f3-6439-53d1-9e98-1e6b699ed11a",
+      "created": "2021-04-20T00:00:00.000Z",
+      "modified": "2021-04-20T00:00:00.000Z",
+      "name": "http://jinjinpig.co.kr/Anyboard/skin/board.php",
+      "pattern": "[url:value = 'http://jinjinpig.co.kr/Anyboard/skin/board.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99a420fd-1cd6-55e1-88cc-90a7f55392c1",
+      "created": "2021-04-20T00:00:00.000Z",
+      "modified": "2021-04-20T00:00:00.000Z",
+      "name": "http://mail.namusoft.kr/jsp/user/eam/board.jsp",
+      "pattern": "[url:value = 'http://mail.namusoft.kr/jsp/user/eam/board.jsp']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cffdc835-1aac-56a1-b0b3-1cce2f334c54",
+      "created": "2021-04-20T00:00:00.000Z",
+      "modified": "2021-04-20T00:00:00.000Z",
+      "name": "http://snum.or.kr/skin_img/skin.php",
+      "pattern": "[url:value = 'http://snum.or.kr/skin_img/skin.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-04-20T00:00:00.000Z",
+      "modified": "2021-04-20T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-04-20T00:00:00.000Z",
+      "modified": "2021-04-20T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

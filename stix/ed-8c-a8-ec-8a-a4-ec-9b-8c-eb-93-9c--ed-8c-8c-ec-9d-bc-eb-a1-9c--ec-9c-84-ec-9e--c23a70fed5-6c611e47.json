@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--fa389d83-5185-520c-bade-3cfadf8949f1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3fa6dffe-d219-54fb-851e-10c4d8e4f409",
+      "created": "2023-03-10T00:00:00.000Z",
+      "modified": "2023-03-10T00:00:00.000Z",
+      "name": "Malware distributed disguised as a password file",
+      "published": "2023-03-10T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fedbf9b3-0dfc-5921-9ebb-9928c85dc743",
+        "indicator--ab6a372b-45dd-5381-acc4-c387cbfe563a",
+        "indicator--d33a87eb-ee0a-5708-986d-eb646120a5b0",
+        "indicator--a9e70de7-f108-5f1e-83f7-8b684fd32e84",
+        "indicator--a4468006-c213-53af-af1b-e759e511c4ba",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fedbf9b3-0dfc-5921-9ebb-9928c85dc743",
+      "created": "2023-03-10T00:00:00.000Z",
+      "modified": "2023-03-10T00:00:00.000Z",
+      "name": "141.105.65.165",
+      "pattern": "[ipv4-addr:value = '141.105.65.165']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab6a372b-45dd-5381-acc4-c387cbfe563a",
+      "created": "2023-03-10T00:00:00.000Z",
+      "modified": "2023-03-10T00:00:00.000Z",
+      "name": "hondes.getenjoyment.net",
+      "pattern": "[domain-name:value = 'hondes.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d33a87eb-ee0a-5708-986d-eb646120a5b0",
+      "created": "2023-03-10T00:00:00.000Z",
+      "modified": "2023-03-10T00:00:00.000Z",
+      "name": "http://hondes.getenjoyment.net/denak/info/list.php?query=1",
+      "pattern": "[url:value = 'http://hondes.getenjoyment.net/denak/info/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9e70de7-f108-5f1e-83f7-8b684fd32e84",
+      "created": "2023-03-10T00:00:00.000Z",
+      "modified": "2023-03-10T00:00:00.000Z",
+      "name": "http://shacc.kr/skin/product/1.html",
+      "pattern": "[url:value = 'http://shacc.kr/skin/product/1.html']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4468006-c213-53af-af1b-e759e511c4ba",
+      "created": "2023-03-10T00:00:00.000Z",
+      "modified": "2023-03-10T00:00:00.000Z",
+      "name": "shacc.kr",
+      "pattern": "[domain-name:value = 'shacc.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-03-10T00:00:00.000Z",
+      "modified": "2023-03-10T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

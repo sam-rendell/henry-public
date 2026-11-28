@@ -1,0 +1,141 @@
+{
+  "type": "bundle",
+  "id": "bundle--5adbdff0-d087-5b45-8b9f-94d275ff7e0d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9f54e505-76e1-5229-8522-e8d64edeb89a",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "Lazarus APT attacks targeting cryptocurrency traders accelerate",
+      "published": "2019-07-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5c112a01-5e2b-57e4-a29f-312162bf7384",
+        "indicator--fff7092a-0782-5247-810c-ac0d0fb47bad",
+        "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
+        "indicator--6a536f69-4e24-5550-bb06-24f06c63c7ef",
+        "indicator--b5e842e5-d1ff-5d05-a123-5c9bec1368fe",
+        "indicator--f0768e8a-9a27-5b71-baf9-bbbfd9d605f3",
+        "indicator--92769f20-fbbb-57e0-ae65-303fd8d37f39",
+        "indicator--90ca57de-7d81-541b-8edb-a512e0d7a312",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c112a01-5e2b-57e4-a29f-312162bf7384",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "35c6cf8858c2516b151dce81b7473bff",
+      "pattern": "[file:hashes.MD5 = '35c6cf8858c2516b151dce81b7473bff']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fff7092a-0782-5247-810c-ac0d0fb47bad",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "bb157732cb52b6d30c624dfb111d0264",
+      "pattern": "[file:hashes.MD5 = 'bb157732cb52b6d30c624dfb111d0264']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "bin0001.ps",
+      "pattern": "[domain-name:value = 'bin0001.ps']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a536f69-4e24-5550-bb06-24f06c63c7ef",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "darvishkhan.net",
+      "pattern": "[domain-name:value = 'darvishkhan.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5e842e5-d1ff-5d05-a123-5c9bec1368fe",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "https://darvishkhan.net/wp-content/uploads/2017/06/update3.dat",
+      "pattern": "[url:value = 'https://darvishkhan.net/wp-content/uploads/2017/06/update3.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0768e8a-9a27-5b71-baf9-bbbfd9d605f3",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "https://darvishkhan.net/wp-content/uploads/2017/06/update6.dat",
+      "pattern": "[url:value = 'https://darvishkhan.net/wp-content/uploads/2017/06/update6.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92769f20-fbbb-57e0-ae65-303fd8d37f39",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "https://www.calderonflooring.com/wp-content/uploads/2018/webfont1.dat",
+      "pattern": "[url:value = 'https://www.calderonflooring.com/wp-content/uploads/2018/webfont1.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90ca57de-7d81-541b-8edb-a512e0d7a312",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "https://www.calderonflooring.com/wp-content/uploads/2018/webfont2.dat",
+      "pattern": "[url:value = 'https://www.calderonflooring.com/wp-content/uploads/2018/webfont2.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "Golden Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

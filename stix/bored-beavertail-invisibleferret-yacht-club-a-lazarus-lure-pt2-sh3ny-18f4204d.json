@@ -1,0 +1,135 @@
+{
+  "type": "bundle",
+  "id": "bundle--4ad9c339-8c5f-51ef-a777-49a839696769",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--84930f28-e92e-5466-bc4a-b67648b18667",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "Bored BeaverTail & InvisibleFerret Yacht Club – A Lazarus Lure Pt.2",
+      "published": "2024-11-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e34cd1fb-1620-557d-af8d-b34d60c78ae4",
+        "indicator--555024a2-f4d3-59bd-a210-a89b53260d06",
+        "indicator--955a06a2-b24a-5243-9bf5-1b00cdf26ea4",
+        "indicator--ef7e7c46-7f87-5a35-ba61-2984228edd13",
+        "indicator--9c4bc4f4-c89f-5f68-b931-1fc0c3eef06a",
+        "indicator--582264ba-ac4f-51f5-a152-617e34907e6d",
+        "indicator--412a2217-f055-5f3b-8079-484331e1196a",
+        "indicator--ad274239-cbb3-5626-81a0-444825023ab5",
+        "indicator--80e41176-e727-5801-982d-e8a2a1891f02",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e34cd1fb-1620-557d-af8d-b34d60c78ae4",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "185.235.241.208",
+      "pattern": "[ipv4-addr:value = '185.235.241.208']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--555024a2-f4d3-59bd-a210-a89b53260d06",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "95.164.7.171",
+      "pattern": "[ipv4-addr:value = '95.164.7.171']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--955a06a2-b24a-5243-9bf5-1b00cdf26ea4",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "http://185.235.241.208:1224/brow/99/29",
+      "pattern": "[url:value = 'http://185.235.241.208:1224/brow/99/29']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef7e7c46-7f87-5a35-ba61-2984228edd13",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "http://185.235.241.208:1224/client/99/29",
+      "pattern": "[url:value = 'http://185.235.241.208:1224/client/99/29']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c4bc4f4-c89f-5f68-b931-1fc0c3eef06a",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "http://185.235.241.208:1224/keys",
+      "pattern": "[url:value = 'http://185.235.241.208:1224/keys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--582264ba-ac4f-51f5-a152-617e34907e6d",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "http://185.235.241.208:1224/mclip/99/29",
+      "pattern": "[url:value = 'http://185.235.241.208:1224/mclip/99/29']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--412a2217-f055-5f3b-8079-484331e1196a",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "http://185.235.241.208:1224/payload/99/29",
+      "pattern": "[url:value = 'http://185.235.241.208:1224/payload/99/29']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad274239-cbb3-5626-81a0-444825023ab5",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "http://185.235.241.208:1224/uploads",
+      "pattern": "[url:value = 'http://185.235.241.208:1224/uploads']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80e41176-e727-5801-982d-e8a2a1891f02",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "http://95.164.7.171:8637/api/clip",
+      "pattern": "[url:value = 'http://95.164.7.171:8637/api/clip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2024-11-14T00:00:00.000Z",
+      "modified": "2024-11-14T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

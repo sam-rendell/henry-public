@@ -1,0 +1,144 @@
+{
+  "type": "bundle",
+  "id": "bundle--3d2caebd-fea4-5c58-a64c-15726fbd9b07",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--585e0fff-7511-5060-91a9-270a0ac685aa",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "Lazarus Group Goes 'Fileless'",
+      "published": "2019-12-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0a3d1a41-f74d-5781-8efa-6f5021068de6",
+        "indicator--8fb25449-41ab-5d2e-9879-899679aee368",
+        "indicator--e428fa0b-e0ae-591e-a6e4-d45dad96da26",
+        "indicator--89b7bf5b-12dc-511f-980e-910cdb5e30bb",
+        "indicator--23ae7279-3a27-5821-bb3c-3b11748920af",
+        "indicator--6524aac5-2d8b-5d03-91ba-c07f90abb596",
+        "indicator--23525d10-0616-5c63-be76-dab1628d734e",
+        "indicator--961f127f-9b7e-50a2-b05a-1817c9a97cbd",
+        "indicator--7dcf8528-dfc9-5c02-935c-90cc75dbf8c6",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a3d1a41-f74d-5781-8efa-6f5021068de6",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "104.168.167.16",
+      "pattern": "[ipv4-addr:value = '104.168.167.16']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fb25449-41ab-5d2e-9879-899679aee368",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "2ab58b7ce583402bf4cbc90bee643ba5f9503461f91574845264d4f7e3ccb390",
+      "pattern": "[file:hashes.'SHA-256' = '2ab58b7ce583402bf4cbc90bee643ba5f9503461f91574845264d4f7e3ccb390']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e428fa0b-e0ae-591e-a6e4-d45dad96da26",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "55554944ee2cb96a1f5132ce8788c3fe0dfe7392",
+      "pattern": "[file:hashes.'SHA-1' = '55554944ee2cb96a1f5132ce8788c3fe0dfe7392']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89b7bf5b-12dc-511f-980e-910cdb5e30bb",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "6588d262529dc372c400bef8478c2eec",
+      "pattern": "[file:hashes.MD5 = '6588d262529dc372c400bef8478c2eec']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23ae7279-3a27-5821-bb3c-3b11748920af",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "8d204e5b7ae08e80b728de675aeb8cc735ccf6e7",
+      "pattern": "[file:hashes.'SHA-1' = '8d204e5b7ae08e80b728de675aeb8cc735ccf6e7']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6524aac5-2d8b-5d03-91ba-c07f90abb596",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "https://unioncrypto.vip/",
+      "pattern": "[url:value = 'https://unioncrypto.vip/']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23525d10-0616-5c63-be76-dab1628d734e",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "https://unioncrypto.vip/update",
+      "pattern": "[url:value = 'https://unioncrypto.vip/update']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--961f127f-9b7e-50a2-b05a-1817c9a97cbd",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "https://www.unioncrypto.vip/download/w6c2dq8by7lumhcmya2v97yen",
+      "pattern": "[url:value = 'https://www.unioncrypto.vip/download/w6c2dq8by7lumhcmya2v97yen']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7dcf8528-dfc9-5c02-935c-90cc75dbf8c6",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "unioncrypto.vip",
+      "pattern": "[domain-name:value = 'unioncrypto.vip']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--136072d0-2a9e-5c62-a86f-992f87d4e601",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4d0af183-f009-5193-b642-decc96c250fd",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "Axios NPM & LiteLLM PyPI Supply Chain Attacks 2026 | ThreatLabz",
+      "published": "2026-04-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+        "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "142.11.206.73",
+      "pattern": "[ipv4-addr:value = '142.11.206.73']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "sfrclak.com",
+      "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

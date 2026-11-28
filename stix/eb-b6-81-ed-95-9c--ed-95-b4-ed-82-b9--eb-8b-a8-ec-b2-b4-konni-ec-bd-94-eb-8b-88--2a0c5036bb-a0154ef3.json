@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--4ec8995c-1b85-5514-a101-28cee0a0fa08",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2f62d163-a97c-5463-9aa7-855d7f5dca7e",
+      "created": "2024-04-12T00:00:00.000Z",
+      "modified": "2024-04-12T00:00:00.000Z",
+      "name": "Malware Created by the North Korean Hacking Group Konni - Internal Trends and Prices Related to North Korean Internal Information Market Control.hwp.lnk (2024.4.4)",
+      "published": "2024-04-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b0f47ba0-b280-5ae5-94a1-49513cfbd605",
+        "indicator--c60466cb-ea01-568b-b842-d3b0cfdb7bdc",
+        "indicator--d4e4eeeb-21b3-59c6-9930-91cdad091118",
+        "indicator--2f907eb2-d97c-523f-9eb1-ad70a8d36213",
+        "indicator--9618e0a1-ef9a-5658-a789-a453d887371e",
+        "indicator--1e1ab680-cbb9-523c-8a17-89919f2c8bf4",
+        "indicator--922de3d4-4427-52cd-b545-c92d2daf7206",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0f47ba0-b280-5ae5-94a1-49513cfbd605",
+      "created": "2024-04-12T00:00:00.000Z",
+      "modified": "2024-04-12T00:00:00.000Z",
+      "name": "3334d2605c0df26536058f73a43cb074",
+      "pattern": "[file:hashes.MD5 = '3334d2605c0df26536058f73a43cb074']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c60466cb-ea01-568b-b842-d3b0cfdb7bdc",
+      "created": "2024-04-12T00:00:00.000Z",
+      "modified": "2024-04-12T00:00:00.000Z",
+      "name": "ba59f1ece68fa051400fd46467b0dc0a5294b8644c107646e75d225a45fff015",
+      "pattern": "[file:hashes.'SHA-256' = 'ba59f1ece68fa051400fd46467b0dc0a5294b8644c107646e75d225a45fff015']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4e4eeeb-21b3-59c6-9930-91cdad091118",
+      "created": "2024-04-12T00:00:00.000Z",
+      "modified": "2024-04-12T00:00:00.000Z",
+      "name": "ebcd247c5ff2babe6ad1f001b4827549391c515c",
+      "pattern": "[file:hashes.'SHA-1' = 'ebcd247c5ff2babe6ad1f001b4827549391c515c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f907eb2-d97c-523f-9eb1-ad70a8d36213",
+      "created": "2024-04-12T00:00:00.000Z",
+      "modified": "2024-04-12T00:00:00.000Z",
+      "name": "https://www.cammirando.com/wp-admin/css/temp/movement/",
+      "pattern": "[url:value = 'https://www.cammirando.com/wp-admin/css/temp/movement/']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9618e0a1-ef9a-5658-a789-a453d887371e",
+      "created": "2024-04-12T00:00:00.000Z",
+      "modified": "2024-04-12T00:00:00.000Z",
+      "name": "https://www.cammirando.com/wp-admin/css/temp/movement/?ra=aaaaaa^&zw=default0",
+      "pattern": "[url:value = 'https://www.cammirando.com/wp-admin/css/temp/movement/?ra=aaaaaa^&zw=default0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e1ab680-cbb9-523c-8a17-89919f2c8bf4",
+      "created": "2024-04-12T00:00:00.000Z",
+      "modified": "2024-04-12T00:00:00.000Z",
+      "name": "irando.com",
+      "pattern": "[domain-name:value = 'irando.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--922de3d4-4427-52cd-b545-c92d2daf7206",
+      "created": "2024-04-12T00:00:00.000Z",
+      "modified": "2024-04-12T00:00:00.000Z",
+      "name": "www.cammirando.com",
+      "pattern": "[domain-name:value = 'www.cammirando.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-04-12T00:00:00.000Z",
+      "modified": "2024-04-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

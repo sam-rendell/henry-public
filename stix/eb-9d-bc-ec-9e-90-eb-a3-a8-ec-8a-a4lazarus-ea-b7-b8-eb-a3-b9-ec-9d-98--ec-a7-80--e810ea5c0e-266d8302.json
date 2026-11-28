@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--66f2e3ad-be78-53c1-acd9-d288618f03d3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b56dd467-c364-5190-a715-00f0a21e6384",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "Continuous targeting of foreign defense companies detected by Lazarus Group",
+      "published": "2020-05-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--427bb5cb-186a-5843-ab29-2c7777eb8360",
+        "indicator--a20c92ca-6bb5-5da2-945a-6d3217fc42bf",
+        "indicator--e40dbf3f-014d-5473-b0ec-2e7a808506af",
+        "indicator--74fef707-b61a-586f-8367-9cd337379142",
+        "indicator--b4ad640d-c6a7-5634-b89d-22a866a5a3b3",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--427bb5cb-186a-5843-ab29-2c7777eb8360",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "anca-aste.it",
+      "pattern": "[domain-name:value = 'anca-aste.it']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a20c92ca-6bb5-5da2-945a-6d3217fc42bf",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "astedams.it",
+      "pattern": "[domain-name:value = 'astedams.it']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e40dbf3f-014d-5473-b0ec-2e7a808506af",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "https://www.astedams.it/newsl/offerte-news.asp",
+      "pattern": "[url:value = 'https://www.astedams.it/newsl/offerte-news.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74fef707-b61a-586f-8367-9cd337379142",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "https://www.astedams.it/uploads/frame/61.dotm",
+      "pattern": "[url:value = 'https://www.astedams.it/uploads/frame/61.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4ad640d-c6a7-5634-b89d-22a866a5a3b3",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "sanlorenzoyacht.com",
+      "pattern": "[domain-name:value = 'sanlorenzoyacht.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--9e3b637f-15c1-5794-8edf-d5bb1dd54dfb",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7c362fdd-07d7-5eb7-843a-406062805a4f",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "Inside the computers of DPRK IT workers",
+      "published": "2026-04-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9e5d8bd4-3288-5353-a649-af80fa0433f8",
+        "indicator--4f829d4a-b62e-5a97-8866-ffb5e408fc36",
+        "indicator--5192990a-912c-55bf-9d4f-8fc4f5d7f12e",
+        "indicator--c07880b2-ba08-5c26-9dd6-4928fee7aa6d",
+        "indicator--591f2bd6-75ac-5a2a-9a18-d56a13e0ca4c",
+        "indicator--307aaa35-efd6-5f09-be58-aad6a27351ac",
+        "indicator--6644a7b6-f12a-5881-ac85-e833a62f9b76",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e5d8bd4-3288-5353-a649-af80fa0433f8",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "bcgame.li",
+      "pattern": "[domain-name:value = 'bcgame.li']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f829d4a-b62e-5a97-8866-ffb5e408fc36",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "bcvn2.com",
+      "pattern": "[domain-name:value = 'bcvn2.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5192990a-912c-55bf-9d4f-8fc4f5d7f12e",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "http://www.box12ksa.com/",
+      "pattern": "[url:value = 'http://www.box12ksa.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c07880b2-ba08-5c26-9dd6-4928fee7aa6d",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "https://3daysksa.com/",
+      "pattern": "[url:value = 'https://3daysksa.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--591f2bd6-75ac-5a2a-9a18-d56a13e0ca4c",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "luckyguys.site",
+      "pattern": "[domain-name:value = 'luckyguys.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--307aaa35-efd6-5f09-be58-aad6a27351ac",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "shijazi.me",
+      "pattern": "[domain-name:value = 'shijazi.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6644a7b6-f12a-5881-ac85-e833a62f9b76",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "slotstemple.com",
+      "pattern": "[domain-name:value = 'slotstemple.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--664a3914-692b-520c-b045-54982df20975",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--99921fc5-20eb-52b0-9427-9982f2769c39",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "기업 사용자 타겟의 악성 워드문서 유포 중",
+      "published": "2022-03-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1350c6eb-ce99-5a3e-8025-40ca1881f284",
+        "indicator--a34d159f-f3ce-5dc5-be4a-db9169bfc2f0",
+        "indicator--90c0149b-2e17-5f2a-a308-8e5d4d1144f4",
+        "indicator--63d3a11e-f254-5b61-bd7d-231e2f4dfdd3",
+        "indicator--f66d36e2-fec2-5534-9e2d-86bfe2973b89",
+        "indicator--c7c456d2-a8ae-5d8c-808c-a7b296938fec",
+        "indicator--c32b9688-203b-56aa-9219-820353f7153f",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1350c6eb-ce99-5a3e-8025-40ca1881f284",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "37505b6ff02a679e70885ccd60c13f3b",
+      "pattern": "[file:hashes.MD5 = '37505b6ff02a679e70885ccd60c13f3b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a34d159f-f3ce-5dc5-be4a-db9169bfc2f0",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "4w9h8ps9.naveicoipc.tech",
+      "pattern": "[domain-name:value = '4w9h8ps9.naveicoipc.tech']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90c0149b-2e17-5f2a-a308-8e5d4d1144f4",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "c156572dd81c3b0072f62484e90e47a0",
+      "pattern": "[file:hashes.MD5 = 'c156572dd81c3b0072f62484e90e47a0']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63d3a11e-f254-5b61-bd7d-231e2f4dfdd3",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "http://uzzmuqwv.naveicoipc.tech/acms/1ufnvppj/1ufnvppj32.acm",
+      "pattern": "[url:value = 'http://uzzmuqwv.naveicoipc.tech/acms/1ufnvppj/1ufnvppj32.acm']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f66d36e2-fec2-5534-9e2d-86bfe2973b89",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "momls4ii.naveicoipa.tech",
+      "pattern": "[domain-name:value = 'momls4ii.naveicoipa.tech']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7c456d2-a8ae-5d8c-808c-a7b296938fec",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "naveicoipc.tech",
+      "pattern": "[domain-name:value = 'naveicoipc.tech']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c32b9688-203b-56aa-9219-820353f7153f",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "uzzmuqwv.naveicoipc.tech",
+      "pattern": "[domain-name:value = 'uzzmuqwv.naveicoipc.tech']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

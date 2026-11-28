@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--4c579a38-6e18-5874-8bf9-74fe352c3140",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--aeeff7a2-e341-541e-9b15-32abfde20cce",
+      "created": "2023-10-26T00:00:00.000Z",
+      "modified": "2023-10-26T00:00:00.000Z",
+      "name": "State-Sponsored Financially Motivated Attacks",
+      "published": "2023-10-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d3db4a07-b837-5968-9d25-04078b99ffdb",
+        "indicator--e8071a0e-58d1-5fb6-9612-2ea0b5fabf0e",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3db4a07-b837-5968-9d25-04078b99ffdb",
+      "created": "2023-10-26T00:00:00.000Z",
+      "modified": "2023-10-26T00:00:00.000Z",
+      "name": "https://strainservice.com/resources?a=1666860077&v=1666527365",
+      "pattern": "[url:value = 'https://strainservice.com/resources?a=1666860077&v=1666527365']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8071a0e-58d1-5fb6-9612-2ea0b5fabf0e",
+      "created": "2023-10-26T00:00:00.000Z",
+      "modified": "2023-10-26T00:00:00.000Z",
+      "name": "strainservice.com",
+      "pattern": "[domain-name:value = 'strainservice.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-10-26T00:00:00.000Z",
+      "modified": "2023-10-26T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2023-10-26T00:00:00.000Z",
+      "modified": "2023-10-26T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

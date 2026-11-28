@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--bb65d5d9-75ed-5167-a4eb-5dfa966724d3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fa015e0d-f237-5af7-a0e1-9b8937ec3c5c",
+      "created": "2023-06-14T00:00:00.000Z",
+      "modified": "2023-06-14T00:00:00.000Z",
+      "name": "Macro malware created by Kimsuky - document.doc (copy).doc (2023.6.12)",
+      "published": "2023-06-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a2064498-6c8f-51df-ab0d-e17ca3ac1c0b",
+        "indicator--79007e50-1e75-5b42-bca6-1431336bed24",
+        "indicator--1cdcf72d-d655-5d1a-aa4e-886174d9abc2",
+        "indicator--4ab07daa-4b17-5e89-8eb5-1a2d2bf855ce",
+        "indicator--ee310eb3-c8b5-56a7-93b9-5b57f2b71b3c",
+        "indicator--19953649-790f-5c38-b93b-cfe4f706c42f",
+        "indicator--0da2850f-444f-5e8a-86ad-debf96ee1c6d",
+        "indicator--0f9fbe1c-3971-594d-8732-0f33c7699c05",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2064498-6c8f-51df-ab0d-e17ca3ac1c0b",
+      "created": "2023-06-14T00:00:00.000Z",
+      "modified": "2023-06-14T00:00:00.000Z",
+      "name": "107f319f6a0f9cfc054aa725553a0452b0125da10784d0270befc5d0b75549a8",
+      "pattern": "[file:hashes.'SHA-256' = '107f319f6a0f9cfc054aa725553a0452b0125da10784d0270befc5d0b75549a8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79007e50-1e75-5b42-bca6-1431336bed24",
+      "created": "2023-06-14T00:00:00.000Z",
+      "modified": "2023-06-14T00:00:00.000Z",
+      "name": "121.78.88.79",
+      "pattern": "[ipv4-addr:value = '121.78.88.79']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1cdcf72d-d655-5d1a-aa4e-886174d9abc2",
+      "created": "2023-06-14T00:00:00.000Z",
+      "modified": "2023-06-14T00:00:00.000Z",
+      "name": "20695355bf0d88a3f81b8adf45c5f0bd6bf9dcce",
+      "pattern": "[file:hashes.'SHA-1' = '20695355bf0d88a3f81b8adf45c5f0bd6bf9dcce']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ab07daa-4b17-5e89-8eb5-1a2d2bf855ce",
+      "created": "2023-06-14T00:00:00.000Z",
+      "modified": "2023-06-14T00:00:00.000Z",
+      "name": "8.238.42.126",
+      "pattern": "[ipv4-addr:value = '8.238.42.126']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee310eb3-c8b5-56a7-93b9-5b57f2b71b3c",
+      "created": "2023-06-14T00:00:00.000Z",
+      "modified": "2023-06-14T00:00:00.000Z",
+      "name": "e.de",
+      "pattern": "[domain-name:value = 'e.de']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19953649-790f-5c38-b93b-cfe4f706c42f",
+      "created": "2023-06-14T00:00:00.000Z",
+      "modified": "2023-06-14T00:00:00.000Z",
+      "name": "eabac2151828caacfa7c253d84a7b891",
+      "pattern": "[file:hashes.MD5 = 'eabac2151828caacfa7c253d84a7b891']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0da2850f-444f-5e8a-86ad-debf96ee1c6d",
+      "created": "2023-06-14T00:00:00.000Z",
+      "modified": "2023-06-14T00:00:00.000Z",
+      "name": "http://miracle.designsoup.co.kr/user/views/resort/controller/css/update/list.php?query=1",
+      "pattern": "[url:value = 'http://miracle.designsoup.co.kr/user/views/resort/controller/css/update/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f9fbe1c-3971-594d-8732-0f33c7699c05",
+      "created": "2023-06-14T00:00:00.000Z",
+      "modified": "2023-06-14T00:00:00.000Z",
+      "name": "miracle.designsoup.co.kr",
+      "pattern": "[domain-name:value = 'miracle.designsoup.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-06-14T00:00:00.000Z",
+      "modified": "2023-06-14T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

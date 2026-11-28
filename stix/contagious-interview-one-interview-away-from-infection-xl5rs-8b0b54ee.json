@@ -1,0 +1,225 @@
+{
+  "type": "bundle",
+  "id": "bundle--2b820859-aa48-5895-85f7-de7c5947278c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--543861b8-3fc4-5671-a171-69bced4ab8d9",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "Contagious Interview - One Interview Away From Infection",
+      "published": "2026-11-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4a6de8b8-9358-5b11-9f24-2bca5508f0a1",
+        "indicator--c8bacb1b-8811-5bd5-b2d4-df02f024cab7",
+        "indicator--65d561da-09cd-5a46-bd8f-ef13975e5f67",
+        "indicator--09ceecb2-9061-5937-aa38-4f07a3321304",
+        "indicator--54f35e83-f003-59e9-8256-6ad67b113145",
+        "indicator--9200a3d7-7454-5ef2-ba61-93bb462d152a",
+        "indicator--3f005667-826c-556c-ad60-4f79ab03b7a5",
+        "indicator--5928a53e-faff-51da-a520-14263c444835",
+        "indicator--3e0035ed-e2df-5709-a8c7-55f8534a88fd",
+        "indicator--0428067c-c0b3-5e56-8703-d5eac0db8a7f",
+        "indicator--df3fc23d-2559-5313-a245-c786540e5e26",
+        "indicator--2da4bde8-682f-5d44-b836-172b98b1dee1",
+        "indicator--174caa2e-6e60-5a9a-87f5-41f4502572fb",
+        "indicator--9c881b7f-9122-5c5b-920a-97eb4da29f21",
+        "indicator--be095238-8b63-530e-a8a4-2414fbeeab97",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a6de8b8-9358-5b11-9f24-2bca5508f0a1",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "0xa322e5f3d311d3080e6f0121063e9adc2490ef1a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa322e5f3d311d3080e6f0121063e9adc2490ef1a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c8bacb1b-8811-5bd5-b2d4-df02f024cab7",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "103.179.142.155",
+      "pattern": "[ipv4-addr:value = '103.179.142.155']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65d561da-09cd-5a46-bd8f-ef13975e5f67",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "accurasofthire.com",
+      "pattern": "[domain-name:value = 'accurasofthire.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09ceecb2-9061-5937-aa38-4f07a3321304",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "antongoss11995@gmail.com",
+      "pattern": "[email-addr:value = 'antongoss11995@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54f35e83-f003-59e9-8256-6ad67b113145",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "handy.apple117@gmail.com",
+      "pattern": "[email-addr:value = 'handy.apple117@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9200a3d7-7454-5ef2-ba61-93bb462d152a",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "http://103.179.142.155:443/0x/cls",
+      "pattern": "[url:value = 'http://103.179.142.155:443/0x/cls']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f005667-826c-556c-ad60-4f79ab03b7a5",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "http://103.179.142.155:443/0x/ls",
+      "pattern": "[url:value = 'http://103.179.142.155:443/0x/ls']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5928a53e-faff-51da-a520-14263c444835",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "https://accurasofthire.com/camera-driver/ack",
+      "pattern": "[url:value = 'https://accurasofthire.com/camera-driver/ack']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e0035ed-e2df-5709-a8c7-55f8534a88fd",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "https://accurasofthire.com/camera-driver/payload.js",
+      "pattern": "[url:value = 'https://accurasofthire.com/camera-driver/payload.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0428067c-c0b3-5e56-8703-d5eac0db8a7f",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "https://accurasofthire.com/camera-driver/setup-linux",
+      "pattern": "[url:value = 'https://accurasofthire.com/camera-driver/setup-linux']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df3fc23d-2559-5313-a245-c786540e5e26",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "https://accurasofthire.com/camera-driver/setup-mac",
+      "pattern": "[url:value = 'https://accurasofthire.com/camera-driver/setup-mac']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2da4bde8-682f-5d44-b836-172b98b1dee1",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "https://accurasofthire.com/camera-driver/setup-win",
+      "pattern": "[url:value = 'https://accurasofthire.com/camera-driver/setup-win']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--174caa2e-6e60-5a9a-87f5-41f4502572fb",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "oleksandr.hryniuk@accurasofthire.com",
+      "pattern": "[email-addr:value = 'oleksandr.hryniuk@accurasofthire.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c881b7f-9122-5c5b-920a-97eb4da29f21",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "seo.theconnectivemediagroup@gmail.com",
+      "pattern": "[email-addr:value = 'seo.theconnectivemediagroup@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be095238-8b63-530e-a8a4-2414fbeeab97",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "support@accurasofthire.com",
+      "pattern": "[email-addr:value = 'support@accurasofthire.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-11-09T00:00:00.000Z",
+      "modified": "2026-11-09T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

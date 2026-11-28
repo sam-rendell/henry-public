@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--343e1c6c-306f-5fd2-b4a8-eaea85f15b01",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--60c90f80-79b2-5815-85e4-4dcaa273ff4e",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "Tracking traces of malicious code being distributed disguised as Hancom Office document files (RedEyes)",
+      "published": "2023-05-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a6d91f49-2d98-57ec-aa9b-1a3c1b287b31",
+        "indicator--d6354e4f-811d-50f3-a9ed-e5d8d093789d",
+        "indicator--b27a243d-6176-5572-92ef-ebf0cec43936",
+        "indicator--6cb2af79-3ec8-599b-a569-e37dcbdd951e",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6d91f49-2d98-57ec-aa9b-1a3c1b287b31",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "93fc0fb9b87a00b38f18c1cc4ee02e50",
+      "pattern": "[file:hashes.MD5 = '93fc0fb9b87a00b38f18c1cc4ee02e50']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6354e4f-811d-50f3-a9ed-e5d8d093789d",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "http://ingarchi.com/bbs/data/culture",
+      "pattern": "[url:value = 'http://ingarchi.com/bbs/data/culture']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b27a243d-6176-5572-92ef-ebf0cec43936",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "http://ingarchi.com/bbs/data/culture/getcfg.php",
+      "pattern": "[url:value = 'http://ingarchi.com/bbs/data/culture/getcfg.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6cb2af79-3ec8-599b-a569-e37dcbdd951e",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "ingarchi.com",
+      "pattern": "[domain-name:value = 'ingarchi.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

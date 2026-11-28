@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--010a5018-bd16-5042-ab9a-1b5b11f24d45",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f313f2ea-d8ea-5d17-91c3-d32f0b457704",
+      "created": "2020-03-02T00:00:00.000Z",
+      "modified": "2020-03-02T00:00:00.000Z",
+      "name": "Beware of ‘Blue Estimate Part 5' APT attacks by the Kimsuky organization disguised as resumes",
+      "published": "2020-03-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--53a70f41-a2bb-5f6b-9a60-3fe0f29c3020",
+        "indicator--311f4706-1bcc-53eb-9c8d-0dd876a9aae5",
+        "indicator--70e2386f-8be1-5cb2-9389-94603da0f6f0",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53a70f41-a2bb-5f6b-9a60-3fe0f29c3020",
+      "created": "2020-03-02T00:00:00.000Z",
+      "modified": "2020-03-02T00:00:00.000Z",
+      "name": "20add5eb5fbe527a8b6090a08e7636a6",
+      "pattern": "[file:hashes.MD5 = '20add5eb5fbe527a8b6090a08e7636a6']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--311f4706-1bcc-53eb-9c8d-0dd876a9aae5",
+      "created": "2020-03-02T00:00:00.000Z",
+      "modified": "2020-03-02T00:00:00.000Z",
+      "name": "35d60d2723c649c97b414b3cb701df1c",
+      "pattern": "[file:hashes.MD5 = '35d60d2723c649c97b414b3cb701df1c']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--70e2386f-8be1-5cb2-9389-94603da0f6f0",
+      "created": "2020-03-02T00:00:00.000Z",
+      "modified": "2020-03-02T00:00:00.000Z",
+      "name": "da799d16aed24cf4f8ec62d5048afd1a",
+      "pattern": "[file:hashes.MD5 = 'da799d16aed24cf4f8ec62d5048afd1a']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-03-02T00:00:00.000Z",
+      "modified": "2020-03-02T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

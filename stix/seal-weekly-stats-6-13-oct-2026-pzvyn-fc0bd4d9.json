@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--d244024e-891e-5bc4-951a-284d61ada0b4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5fa08722-5121-5ad3-b6e0-259e334176c6",
+      "created": "2026-10-13T00:00:00.000Z",
+      "modified": "2026-10-13T00:00:00.000Z",
+      "name": "SEAL weekly stats: 6-13 Oct, 2026",
+      "published": "2026-10-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--329715ad-adaf-5344-ac4a-fbf312268974",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--329715ad-adaf-5344-ac4a-fbf312268974",
+      "created": "2026-10-13T00:00:00.000Z",
+      "modified": "2026-10-13T00:00:00.000Z",
+      "name": "check02id.com",
+      "pattern": "[domain-name:value = 'check02id.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-10-13T00:00:00.000Z",
+      "modified": "2026-10-13T00:00:00.000Z",
+      "name": "Bluenoroff"
+    }
+  ]
+}

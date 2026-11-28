@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--d7cef761-aa11-5582-9952-e498aaf76da4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8ae14a4a-c11f-51b1-a028-780a3095fa26",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "A North Korean-linked hacking attack disguised as a Google questionnaire from the National Diplomatic Academy appears!",
+      "published": "2022-10-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--115bf09a-9f17-5687-a036-349a219dd5b4",
+        "indicator--45c88e87-4663-577d-a09c-c31633f2436e",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--115bf09a-9f17-5687-a036-349a219dd5b4",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "accounts.qocple.epizy.com",
+      "pattern": "[domain-name:value = 'accounts.qocple.epizy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45c88e87-4663-577d-a09c-c31633f2436e",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "docxooqle.epizy.com",
+      "pattern": "[domain-name:value = 'docxooqle.epizy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

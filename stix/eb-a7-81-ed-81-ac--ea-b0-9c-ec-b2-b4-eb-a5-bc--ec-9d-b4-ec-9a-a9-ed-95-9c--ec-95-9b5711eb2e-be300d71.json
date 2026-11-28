@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--3f52662b-0e13-557a-87b2-947f0f257980",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dc7c8e60-8902-5a22-85d7-082e4ca1e010",
+      "created": "2020-07-14T00:00:00.000Z",
+      "modified": "2020-07-14T00:00:00.000Z",
+      "name": "Warning on malicious HWP document using a linked object and impersonating a coin company",
+      "published": "2020-07-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0d3a4039-ec8b-5220-812b-ee6134133e68",
+        "indicator--381cfe87-815b-59fc-8814-497dd6bcf8f8",
+        "indicator--444bb492-02e8-5da4-afb0-0489e3e18e3d",
+        "indicator--9e49d55c-a75f-58bb-bb0c-872b335250b7",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d3a4039-ec8b-5220-812b-ee6134133e68",
+      "created": "2020-07-14T00:00:00.000Z",
+      "modified": "2020-07-14T00:00:00.000Z",
+      "name": "5a7ef48fe0e8ae65733db64ddb7f2478",
+      "pattern": "[file:hashes.MD5 = '5a7ef48fe0e8ae65733db64ddb7f2478']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--381cfe87-815b-59fc-8814-497dd6bcf8f8",
+      "created": "2020-07-14T00:00:00.000Z",
+      "modified": "2020-07-14T00:00:00.000Z",
+      "name": "c155f49f0a9042d6df68fb593968e110",
+      "pattern": "[file:hashes.MD5 = 'c155f49f0a9042d6df68fb593968e110']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--444bb492-02e8-5da4-afb0-0489e3e18e3d",
+      "created": "2020-07-14T00:00:00.000Z",
+      "modified": "2020-07-14T00:00:00.000Z",
+      "name": "http://kjdnc.gp114.net/data/log/do.php",
+      "pattern": "[url:value = 'http://kjdnc.gp114.net/data/log/do.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e49d55c-a75f-58bb-bb0c-872b335250b7",
+      "created": "2020-07-14T00:00:00.000Z",
+      "modified": "2020-07-14T00:00:00.000Z",
+      "name": "kjdnc.gp114.net",
+      "pattern": "[domain-name:value = 'kjdnc.gp114.net']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2020-07-14T00:00:00.000Z",
+      "modified": "2020-07-14T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

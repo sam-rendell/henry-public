@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--8f21cf8a-ee22-5b78-a196-8427c092f364",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1fd53144-c640-556a-830d-c59ad43cd249",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "“DC 북인권단체에 북한 추정 사이버 공격 잇따라 포착”",
+      "published": "2020-05-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a91c8294-c87e-5c8f-9198-0d498ead83a0",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a91c8294-c87e-5c8f-9198-0d498ead83a0",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "drive.cloud.com-download.work",
+      "pattern": "[domain-name:value = 'drive.cloud.com-download.work']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

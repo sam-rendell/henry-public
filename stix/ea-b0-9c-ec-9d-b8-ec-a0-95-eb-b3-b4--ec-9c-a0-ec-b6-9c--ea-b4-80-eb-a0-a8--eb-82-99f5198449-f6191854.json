@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--fb5f0e6c-17b0-5352-94a3-a0548ef3a189",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--73541b69-b776-5259-8828-ac36fb5eef47",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "Distribution of phishing emails disguised as content related to personal information leakage (Konni)",
+      "published": "2023-12-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8756de0f-be2b-5633-bf88-72267749acd2",
+        "indicator--b27576a1-e380-581b-84c0-bfd76af2379c",
+        "indicator--1a160b6b-2b3d-5740-bad9-f2dd911023b7",
+        "indicator--6585a991-957f-5fcc-b563-8b41d15009c0",
+        "indicator--48a52218-dfcc-57c8-a71a-a941ed2a3e88",
+        "indicator--d3c1e933-6a1c-5348-ba68-58b161a87167",
+        "indicator--91f691c8-066b-5b41-bd82-299f43b093bd",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8756de0f-be2b-5633-bf88-72267749acd2",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "682b5a3c93e107511fdd2cdb8e50389a",
+      "pattern": "[file:hashes.MD5 = '682b5a3c93e107511fdd2cdb8e50389a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b27576a1-e380-581b-84c0-bfd76af2379c",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "78ea811850e01544ca961f181030b584",
+      "pattern": "[file:hashes.MD5 = '78ea811850e01544ca961f181030b584']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a160b6b-2b3d-5740-bad9-f2dd911023b7",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "a93474c3978609c8480b34299bf482b7",
+      "pattern": "[file:hashes.MD5 = 'a93474c3978609c8480b34299bf482b7']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6585a991-957f-5fcc-b563-8b41d15009c0",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "b58eb8a3797d3a52aba30d91d207b688",
+      "pattern": "[file:hashes.MD5 = 'b58eb8a3797d3a52aba30d91d207b688']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48a52218-dfcc-57c8-a71a-a941ed2a3e88",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "d06d1c2ec1490710133dea445f33bd19",
+      "pattern": "[file:hashes.MD5 = 'd06d1c2ec1490710133dea445f33bd19']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3c1e933-6a1c-5348-ba68-58b161a87167",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "d634cb7b45217ca4fd7eca5685a64f50",
+      "pattern": "[file:hashes.MD5 = 'd634cb7b45217ca4fd7eca5685a64f50']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91f691c8-066b-5b41-bd82-299f43b093bd",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "gjdow.atwebpages.com",
+      "pattern": "[domain-name:value = 'gjdow.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

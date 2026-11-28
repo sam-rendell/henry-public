@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--c7235d32-df98-54c6-9193-a70cb6e8dcf6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cfdf3dcb-3c94-5bc5-bf8d-72c4fda5b874",
+      "created": "2026-03-18T00:00:00.000Z",
+      "modified": "2026-03-18T00:00:00.000Z",
+      "name": "GlassWorm Hides a RAT Inside a Malicious Chrome Extension",
+      "published": "2026-03-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--911d33e1-d655-59ff-865b-7a8786a39dd6",
+        "indicator--6d1ff537-485d-5f9c-a54f-8bd9d361a196",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--911d33e1-d655-59ff-865b-7a8786a39dd6",
+      "created": "2026-03-18T00:00:00.000Z",
+      "modified": "2026-03-18T00:00:00.000Z",
+      "name": "217.69.0.159",
+      "pattern": "[ipv4-addr:value = '217.69.0.159']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d1ff537-485d-5f9c-a54f-8bd9d361a196",
+      "created": "2026-03-18T00:00:00.000Z",
+      "modified": "2026-03-18T00:00:00.000Z",
+      "name": "217.69.3.152",
+      "pattern": "[ipv4-addr:value = '217.69.3.152']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-03-18T00:00:00.000Z",
+      "modified": "2026-03-18T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

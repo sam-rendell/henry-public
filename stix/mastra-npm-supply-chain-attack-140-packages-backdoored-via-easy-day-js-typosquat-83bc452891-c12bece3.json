@@ -1,0 +1,66 @@
+{
+  "type": "bundle",
+  "id": "bundle--9d514860-09fd-5d6f-b368-26a21f61dd8c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dc5f3a64-3b6b-5225-825a-01f254f3f5a5",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "Mastra npm Supply Chain Attack: 140+ Packages Backdoored via easy-day-js Typosquat",
+      "published": "2026-06-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
+        "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+        "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
+        "indicator--cfcd97d0-ed4e-573b-a4a2-c26579abc104"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "23.254.164.123",
+      "pattern": "[ipv4-addr:value = '23.254.164.123']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "23.254.164.92",
+      "pattern": "[ipv4-addr:value = '23.254.164.92']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "https://23.254.164.92:8000/update/49890878",
+      "pattern": "[url:value = 'https://23.254.164.92:8000/update/49890878']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfcd97d0-ed4e-573b-a4a2-c26579abc104",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "sergey2016@tutamail.com",
+      "pattern": "[email-addr:value = 'sergey2016@tutamail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    }
+  ]
+}

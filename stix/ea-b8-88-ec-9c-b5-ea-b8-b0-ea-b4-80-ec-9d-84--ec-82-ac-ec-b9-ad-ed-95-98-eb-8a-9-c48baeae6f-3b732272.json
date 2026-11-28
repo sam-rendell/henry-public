@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--2b2068a4-9cb2-51cb-bcc6-9644979a78a1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5f6c3d6f-d31e-5db9-956e-07a67f1a9431",
+      "created": "2023-08-01T00:00:00.000Z",
+      "modified": "2023-08-01T00:00:00.000Z",
+      "name": "Beware of phishing emails impersonating financial institutions",
+      "published": "2023-08-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--07213aee-531f-580f-8ebd-8751854fe5f1",
+        "indicator--311fb674-7f69-5bbf-b609-0a66060fbf47",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07213aee-531f-580f-8ebd-8751854fe5f1",
+      "created": "2023-08-01T00:00:00.000Z",
+      "modified": "2023-08-01T00:00:00.000Z",
+      "name": "drimby.top",
+      "pattern": "[domain-name:value = 'drimby.top']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--311fb674-7f69-5bbf-b609-0a66060fbf47",
+      "created": "2023-08-01T00:00:00.000Z",
+      "modified": "2023-08-01T00:00:00.000Z",
+      "name": "https://drimby.top/wndfi",
+      "pattern": "[url:value = 'https://drimby.top/wndfi']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-08-01T00:00:00.000Z",
+      "modified": "2023-08-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

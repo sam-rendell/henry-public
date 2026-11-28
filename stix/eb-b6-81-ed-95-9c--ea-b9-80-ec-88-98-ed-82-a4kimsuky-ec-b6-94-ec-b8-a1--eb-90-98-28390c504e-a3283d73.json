@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--413061df-2c56-56c8-83c8-09680cb10629",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a1fcea17-f690-5754-8ad9-f87275957f30",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "Malware Suspected to Be North Korean Kimsuky, Disguised as a Bonus Calculation Excel File - Bonus Processing Formula.xls (2022.11.04)",
+      "published": "2025-07-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--99a582c2-443c-559a-8fa2-dcb579597e10",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99a582c2-443c-559a-8fa2-dcb579597e10",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "soubtcevent.com",
+      "pattern": "[domain-name:value = 'soubtcevent.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

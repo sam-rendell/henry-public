@@ -1,0 +1,78 @@
+{
+  "type": "bundle",
+  "id": "bundle--6fc2da54-ad34-5691-9047-65a23925a0b6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9f4756c8-ca07-57bd-bcd4-5e6fd54cb135",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "Malicious npm Package js-logger-pack Ships a Multi-Platform WebSocket Stealer",
+      "published": "2026-04-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--17e75522-2bb3-56cb-a5aa-f01027f80b8e",
+        "indicator--d8bedcc9-b0bf-5e5d-a48c-0f22116afef1",
+        "indicator--9308ac89-f819-5bcd-8ec3-1273ddec54e2",
+        "indicator--6c9b99b5-e231-5ccf-8d84-cbf793a9dab0",
+        "indicator--391e15d1-b569-590d-896b-d8ef408193d8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17e75522-2bb3-56cb-a5aa-f01027f80b8e",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "195.201.194.107",
+      "pattern": "[ipv4-addr:value = '195.201.194.107']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8bedcc9-b0bf-5e5d-a48c-0f22116afef1",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "api-sub.jrodacooker.dev",
+      "pattern": "[domain-name:value = 'api-sub.jrodacooker.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9308ac89-f819-5bcd-8ec3-1273ddec54e2",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "copilot-ai.whisdev.org",
+      "pattern": "[domain-name:value = 'copilot-ai.whisdev.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c9b99b5-e231-5ccf-8d84-cbf793a9dab0",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "http://195.201.194.107:8010",
+      "pattern": "[url:value = 'http://195.201.194.107:8010']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--391e15d1-b569-590d-896b-d8ef408193d8",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "jrodacooker.dev",
+      "pattern": "[domain-name:value = 'jrodacooker.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    }
+  ]
+}

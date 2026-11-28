@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--81ffc767-ebee-576b-a2ea-08f610a6cf30",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e7292c0d-b3bd-5410-bbd1-324bb4b2d747",
+      "created": "2026-06-15T00:00:00.000Z",
+      "modified": "2026-06-15T00:00:00.000Z",
+      "name": "A backdoor in a LinkedIn job offer",
+      "published": "2026-06-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1c8c6e82-5ff1-5870-aef4-55fdae14dd9a",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c8c6e82-5ff1-5870-aef4-55fdae14dd9a",
+      "created": "2026-06-15T00:00:00.000Z",
+      "modified": "2026-06-15T00:00:00.000Z",
+      "name": "rest-icon-handler.store",
+      "pattern": "[domain-name:value = 'rest-icon-handler.store']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-06-15T00:00:00.000Z",
+      "modified": "2026-06-15T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

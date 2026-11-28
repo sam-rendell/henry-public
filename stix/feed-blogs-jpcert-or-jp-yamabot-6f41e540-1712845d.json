@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--057d410a-5372-5197-9903-eb8df213d649",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8b06bf2d-ba11-544d-b9f3-a205f9a403df",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "YamaBot Malware Used by Lazarus - JPCERT/CC Eyes",
+      "published": "2022-07-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ae13c836-0dbb-574f-aeb0-c9374eaf780b",
+        "indicator--5cdc0009-06c8-5ee4-af65-5a810287f42b",
+        "indicator--eb030e30-e705-584d-b3e7-0fc1635db97d",
+        "indicator--3bdc33c6-663a-5535-8d8e-12e14c1aff0d",
+        "indicator--857343f0-a347-59ad-9584-48a187ad3628",
+        "indicator--05886ac1-8eb0-5bc0-b8f1-6ce65914b3a9",
+        "indicator--717c5887-d623-5228-8b27-eca56b1501b0",
+        "indicator--8e9d227c-1091-52ca-ac51-c1f4734d7cc5",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae13c836-0dbb-574f-aeb0-c9374eaf780b",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "213.180.180.154",
+      "pattern": "[ipv4-addr:value = '213.180.180.154']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5cdc0009-06c8-5ee4-af65-5a810287f42b",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "6db57bbc2d07343dd6ceba0f53c73756af78f09fe1cb5ce8e8008e5e7242eae1",
+      "pattern": "[file:hashes.'SHA-256' = '6db57bbc2d07343dd6ceba0f53c73756af78f09fe1cb5ce8e8008e5e7242eae1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb030e30-e705-584d-b3e7-0fc1635db97d",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "f226086b5959eb96bd30dec0ffcbf0f09186cd11721507f416f1c39901addafb",
+      "pattern": "[file:hashes.'SHA-256' = 'f226086b5959eb96bd30dec0ffcbf0f09186cd11721507f416f1c39901addafb']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3bdc33c6-663a-5535-8d8e-12e14c1aff0d",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "http://213.180.180.154/editor/session/aaa000/support.php",
+      "pattern": "[url:value = 'http://213.180.180.154/editor/session/aaa000/support.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--857343f0-a347-59ad-9584-48a187ad3628",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "http://www.karin-store.com/recaptcha.php",
+      "pattern": "[url:value = 'http://www.karin-store.com/recaptcha.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05886ac1-8eb0-5bc0-b8f1-6ce65914b3a9",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "http://yoshinorihirano.net/wp-includes/feed-xml.php",
+      "pattern": "[url:value = 'http://yoshinorihirano.net/wp-includes/feed-xml.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--717c5887-d623-5228-8b27-eca56b1501b0",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "www.karin-store.com",
+      "pattern": "[domain-name:value = 'www.karin-store.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e9d227c-1091-52ca-ac51-c1f4734d7cc5",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "yoshinorihirano.net",
+      "pattern": "[domain-name:value = 'yoshinorihirano.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

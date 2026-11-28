@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--5ad1e080-ea86-5d44-a2e1-9a87e333a9c7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--821fe9c7-a6d4-5a7f-8dc3-fdb3ebcf6151",
+      "created": "2021-10-13T00:00:00.000Z",
+      "modified": "2021-10-13T00:00:00.000Z",
+      "name": "RTF malware disguised as a specific airline resume",
+      "published": "2021-10-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3032276a-0fe3-5fde-982f-58bc9b36e798",
+        "indicator--bf596c47-1f2b-56c5-bcec-69ec3b01c88c",
+        "indicator--274a94bd-8f44-52d8-abac-81a51e5ba4ec",
+        "indicator--682457ed-a58b-5b2e-a3d9-f16d21d527f6",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3032276a-0fe3-5fde-982f-58bc9b36e798",
+      "created": "2021-10-13T00:00:00.000Z",
+      "modified": "2021-10-13T00:00:00.000Z",
+      "name": "dd8bb1686f16924ac797620092776022",
+      "pattern": "[file:hashes.MD5 = 'dd8bb1686f16924ac797620092776022']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf596c47-1f2b-56c5-bcec-69ec3b01c88c",
+      "created": "2021-10-13T00:00:00.000Z",
+      "modified": "2021-10-13T00:00:00.000Z",
+      "name": "gozdeelektronik.net",
+      "pattern": "[domain-name:value = 'gozdeelektronik.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--274a94bd-8f44-52d8-abac-81a51e5ba4ec",
+      "created": "2021-10-13T00:00:00.000Z",
+      "modified": "2021-10-13T00:00:00.000Z",
+      "name": "https://gozdeelektronik.net/wp-content/themes/0111/movie.jpg",
+      "pattern": "[url:value = 'https://gozdeelektronik.net/wp-content/themes/0111/movie.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--682457ed-a58b-5b2e-a3d9-f16d21d527f6",
+      "created": "2021-10-13T00:00:00.000Z",
+      "modified": "2021-10-13T00:00:00.000Z",
+      "name": "https://gozdeelektronik.net/wp-content/themes/0111/movie.png",
+      "pattern": "[url:value = 'https://gozdeelektronik.net/wp-content/themes/0111/movie.png']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2021-10-13T00:00:00.000Z",
+      "modified": "2021-10-13T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-10-13T00:00:00.000Z",
+      "modified": "2021-10-13T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

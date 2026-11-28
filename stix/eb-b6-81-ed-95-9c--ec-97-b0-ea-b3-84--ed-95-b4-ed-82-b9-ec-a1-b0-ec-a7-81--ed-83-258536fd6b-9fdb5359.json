@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--3b1ec5d2-abd5-5a3c-b99d-6a675f33f567",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--56be43f0-b84a-567e-8516-59da4a8e842a",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "North Korea-linked hacking organization Thallium carries out APT attacks disguised as press documents predicting the US presidential election",
+      "published": "2020-11-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--95619303-8a89-5db3-a76a-e4e9ec4e1bc8",
+        "indicator--9077e86b-0c38-5040-b9b7-a51c8604cf9d",
+        "indicator--129cd6fa-2fad-5f0a-a5f6-b0fce86df6df",
+        "indicator--7eea48fe-a4ed-596b-b969-537f30e5d008",
+        "indicator--97ba127e-8aa8-5c9f-aee5-1137ca73b9f2",
+        "indicator--dbd21510-1984-5d79-a62d-98e5cbab6d28",
+        "indicator--5e6adde2-d9c0-594a-88a3-df1dbaec9523",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95619303-8a89-5db3-a76a-e4e9ec4e1bc8",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "http://xeoskin.co.kr/wp/wp-includes/SimplePie/Net/",
+      "pattern": "[url:value = 'http://xeoskin.co.kr/wp/wp-includes/SimplePie/Net/']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9077e86b-0c38-5040-b9b7-a51c8604cf9d",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "http://xeoskin.co.kr/wp/wp-includes/simplepie/net/cross.php?op=1",
+      "pattern": "[url:value = 'http://xeoskin.co.kr/wp/wp-includes/simplepie/net/cross.php?op=1']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--129cd6fa-2fad-5f0a-a5f6-b0fce86df6df",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "http://xeoskin.co.kr/wp/wp-includes/simplepie/net/cross.php?op=2",
+      "pattern": "[url:value = 'http://xeoskin.co.kr/wp/wp-includes/simplepie/net/cross.php?op=2']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7eea48fe-a4ed-596b-b969-537f30e5d008",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "http://xeoskin.co.kr/wp/wp-includes/simplepie/net/cross.php?op=3",
+      "pattern": "[url:value = 'http://xeoskin.co.kr/wp/wp-includes/simplepie/net/cross.php?op=3']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97ba127e-8aa8-5c9f-aee5-1137ca73b9f2",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "http://xeoskin.co.kr/wp/wp-includes/simplepie/net/pre.hta",
+      "pattern": "[url:value = 'http://xeoskin.co.kr/wp/wp-includes/simplepie/net/pre.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbd21510-1984-5d79-a62d-98e5cbab6d28",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "http://xeoskin.co.kr/wp/wp-includes/simplepie/net/suf.hta",
+      "pattern": "[url:value = 'http://xeoskin.co.kr/wp/wp-includes/simplepie/net/suf.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e6adde2-d9c0-594a-88a3-df1dbaec9523",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "xeoskin.co.kr",
+      "pattern": "[domain-name:value = 'xeoskin.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--ec43522c-afac-5a1d-af96-708b9b3e98fe",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2763c9a6-7c72-578b-8201-bb1ba73cb56b",
+      "created": "2022-01-13T00:00:00.000Z",
+      "modified": "2022-01-13T00:00:00.000Z",
+      "name": "Beware of the increase in hacking behind North Korea, misleading people with internal information from financial companies or North Korea.",
+      "published": "2022-01-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ab6c4fe3-c76c-5c95-bcf3-34c2a713af62",
+        "indicator--df55432a-deeb-59e6-a771-d989dd6e4c84",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab6c4fe3-c76c-5c95-bcf3-34c2a713af62",
+      "created": "2022-01-13T00:00:00.000Z",
+      "modified": "2022-01-13T00:00:00.000Z",
+      "name": "bigfilemail.net",
+      "pattern": "[domain-name:value = 'bigfilemail.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df55432a-deeb-59e6-a771-d989dd6e4c84",
+      "created": "2022-01-13T00:00:00.000Z",
+      "modified": "2022-01-13T00:00:00.000Z",
+      "name": "work3.b4a.app",
+      "pattern": "[domain-name:value = 'work3.b4a.app']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-01-13T00:00:00.000Z",
+      "modified": "2022-01-13T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

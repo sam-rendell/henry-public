@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--32311260-09b5-5705-ab16-ebb55538563b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0a6b38e0-a167-5bf1-be35-d637f9ee2945",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bsc.js",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--22eaad7c-378f-5c6d-9da2-3bb05d4fed9d",
+        "indicator--9f0e0077-0f59-55a5-8b90-bea8696916e2",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22eaad7c-378f-5c6d-9da2-3bb05d4fed9d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bsc-dataseed.binance.org",
+      "pattern": "[domain-name:value = 'bsc-dataseed.binance.org']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f0e0077-0f59-55a5-8b90-bea8696916e2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bsc-rpc.publicnode.com",
+      "pattern": "[domain-name:value = 'bsc-rpc.publicnode.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

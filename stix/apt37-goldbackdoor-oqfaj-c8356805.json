@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--fa717009-cefd-5b46-9e09-52b007e903a6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--93ef6ffd-fa0a-568b-8555-93639ab41dc7",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "APT37-GOLDBACKDOOR",
+      "published": "2022-04-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c5adbf7d-7fe9-593e-9521-3c7136e609e5",
+        "indicator--84d9fc65-18a2-5ed4-b8a4-ea0b3bf9ad31",
+        "indicator--3c3d5875-f9ef-50fc-97b9-c9b88b95db5c",
+        "indicator--6a10f372-44fd-5b60-bd08-c3b7baf21d42",
+        "indicator--43d9338a-684c-52dd-ae86-8a969b196f53",
+        "indicator--9b912de4-630a-516e-8c5e-5d7eeec766dc",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5adbf7d-7fe9-593e-9521-3c7136e609e5",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "3f209fa947acfa93d67d40de9fa32fb2",
+      "pattern": "[file:hashes.MD5 = '3f209fa947acfa93d67d40de9fa32fb2']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84d9fc65-18a2-5ed4-b8a4-ea0b3bf9ad31",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "40hotmail.com",
+      "pattern": "[domain-name:value = '40hotmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c3d5875-f9ef-50fc-97b9-c9b88b95db5c",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "99fb399c9b121ef6e60e9bdff8b324b2",
+      "pattern": "[file:hashes.MD5 = '99fb399c9b121ef6e60e9bdff8b324b2']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a10f372-44fd-5b60-bd08-c3b7baf21d42",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "api.onedrive.com",
+      "pattern": "[domain-name:value = 'api.onedrive.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43d9338a-684c-52dd-ae86-8a969b196f53",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "https://1drv.ms/u/s!ar9zfrwxwweoas5xiw9me14ia",
+      "pattern": "[url:value = 'https://1drv.ms/u/s!ar9zfrwxwweoas5xiw9me14ia']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b912de4-630a-516e-8c5e-5d7eeec766dc",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "https://api.onedrive.com/v1.0/shares/u!ahr0chm6ly8xzhj2lm1zl3uvcyfbcjl6znj3efdxrw9h",
+      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/shares/u!ahr0chm6ly8xzhj2lm1zl3uvcyfbcjl6znj3efdxrw9h']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

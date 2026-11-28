@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--dd402628-652c-5c4a-ae06-c35ffe642ed1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f51face3-8438-5e57-b821-ac9d2a2418e4",
+      "created": "2024-01-16T00:00:00.000Z",
+      "modified": "2024-01-16T00:00:00.000Z",
+      "name": "2024 Webinar invitation impersonation APT attack detected",
+      "published": "2024-01-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--52856770-57c7-56f0-9f38-f471fe11229b",
+        "indicator--8b0b86d4-fcc6-53f1-9d76-6b6729bb07cd",
+        "indicator--d613a241-eb42-5b9c-ae9b-e1d7231040cc",
+        "indicator--8f6ceed2-def6-5276-90a7-589ce4dd0bf7",
+        "indicator--e8b81b63-3258-5392-96ce-5f72a357ebc0",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52856770-57c7-56f0-9f38-f471fe11229b",
+      "created": "2024-01-16T00:00:00.000Z",
+      "modified": "2024-01-16T00:00:00.000Z",
+      "name": "2304183c6738e42ba89fc29f881b0684",
+      "pattern": "[file:hashes.MD5 = '2304183c6738e42ba89fc29f881b0684']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b0b86d4-fcc6-53f1-9d76-6b6729bb07cd",
+      "created": "2024-01-16T00:00:00.000Z",
+      "modified": "2024-01-16T00:00:00.000Z",
+      "name": "300fb8e4294e902efe736e42ea262266",
+      "pattern": "[file:hashes.MD5 = '300fb8e4294e902efe736e42ea262266']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d613a241-eb42-5b9c-ae9b-e1d7231040cc",
+      "created": "2024-01-16T00:00:00.000Z",
+      "modified": "2024-01-16T00:00:00.000Z",
+      "name": "4825fc554f9565ad356501293363c901",
+      "pattern": "[file:hashes.MD5 = '4825fc554f9565ad356501293363c901']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f6ceed2-def6-5276-90a7-589ce4dd0bf7",
+      "created": "2024-01-16T00:00:00.000Z",
+      "modified": "2024-01-16T00:00:00.000Z",
+      "name": "485af6ea63bbec8ae02f8a6184cae96f",
+      "pattern": "[file:hashes.MD5 = '485af6ea63bbec8ae02f8a6184cae96f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8b81b63-3258-5392-96ce-5f72a357ebc0",
+      "created": "2024-01-16T00:00:00.000Z",
+      "modified": "2024-01-16T00:00:00.000Z",
+      "name": "nanhaii815@gmail.com",
+      "pattern": "[email-addr:value = 'nanhaii815@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2024-01-16T00:00:00.000Z",
+      "modified": "2024-01-16T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

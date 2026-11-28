@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--a1343d13-228a-50f0-ab97-7364bc0087e9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fc14709e-a03a-5156-a149-6072ee811b34",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "[단독] 지방세입 고지서·네이버 포인트 위장 해킹 공격, ‘대북 관계자’ 노렸다",
+      "published": "2022-03-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bcc7bc3a-3437-5ce1-8ecd-716c422e8cdf",
+        "indicator--4ac0b601-e7d5-51bc-98a5-68fafe4cedcb",
+        "indicator--416e9b09-6a63-5219-b038-f7c51211eaa0",
+        "indicator--8ed28a83-3c83-52ee-9da1-47c69e3b0b66",
+        "indicator--4d8bde14-ee55-5514-8513-b5eaaf2a6c27",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bcc7bc3a-3437-5ce1-8ecd-716c422e8cdf",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "naveruser.com",
+      "pattern": "[domain-name:value = 'naveruser.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ac0b601-e7d5-51bc-98a5-68fafe4cedcb",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "nid.naver.com.pe",
+      "pattern": "[domain-name:value = 'nid.naver.com.pe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--416e9b09-6a63-5219-b038-f7c51211eaa0",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "pay.naver.com.pe",
+      "pattern": "[domain-name:value = 'pay.naver.com.pe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ed28a83-3c83-52ee-9da1-47c69e3b0b66",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "report.mailnotification.xyz",
+      "pattern": "[domain-name:value = 'report.mailnotification.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d8bde14-ee55-5514-8513-b5eaaf2a6c27",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "star.mailnotification.xyz",
+      "pattern": "[domain-name:value = 'star.mailnotification.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

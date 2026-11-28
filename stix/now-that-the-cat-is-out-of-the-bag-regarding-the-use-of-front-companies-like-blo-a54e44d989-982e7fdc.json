@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--a8a566fd-9766-5af2-9244-67c92be2e756",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7ca2314c-91f0-5aba-997b-cd102b28b117",
+      "created": "2025-04-25T00:00:00.000Z",
+      "modified": "2025-04-25T00:00:00.000Z",
+      "name": "Now that the cat is out of the bag regarding the use of front companies like BlockNovas LLC",
+      "published": "2025-04-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f30e8d2f-8b30-540b-9c92-8965ce96b119",
+        "indicator--a8e84a3b-ba79-5c1e-8509-40ed0897d1d5",
+        "indicator--e6346c8a-07b5-5c42-bf10-07e10f20ea3d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f30e8d2f-8b30-540b-9c92-8965ce96b119",
+      "created": "2025-04-25T00:00:00.000Z",
+      "modified": "2025-04-25T00:00:00.000Z",
+      "name": "188.43.33.250",
+      "pattern": "[ipv4-addr:value = '188.43.33.250']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8e84a3b-ba79-5c1e-8509-40ed0897d1d5",
+      "created": "2025-04-25T00:00:00.000Z",
+      "modified": "2025-04-25T00:00:00.000Z",
+      "name": "188.43.33.251",
+      "pattern": "[ipv4-addr:value = '188.43.33.251']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e6346c8a-07b5-5c42-bf10-07e10f20ea3d",
+      "created": "2025-04-25T00:00:00.000Z",
+      "modified": "2025-04-25T00:00:00.000Z",
+      "name": "blocknovas.com",
+      "pattern": "[domain-name:value = 'blocknovas.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-25T00:00:00.000Z"
+    }
+  ]
+}

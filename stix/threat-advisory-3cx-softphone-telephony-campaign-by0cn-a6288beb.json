@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--0afbf5e0-7ca4-517e-94ba-cce3b55951c3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9b5df9a3-ea7b-5856-90a6-9045fb944798",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "Threat Advisory: 3CX Softphone Telephony Campaign",
+      "published": "2023-03-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--eeff5ab5-1541-58ac-93ff-e44f86a865c1",
+        "indicator--4a80f703-45ba-59cd-9238-624531c7dfc7",
+        "indicator--5537b0cd-c5ec-5967-a4e0-2e0cb66aa874",
+        "indicator--1df0ad44-fa2f-55e1-8b53-5f543fc0d82a",
+        "indicator--e5dd9986-22db-5b46-a388-b21485267e49",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eeff5ab5-1541-58ac-93ff-e44f86a865c1",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "5d99efa36f34aa6b43cd81e77544961c5c8d692c96059fef92c2df2624550734",
+      "pattern": "[file:hashes.'SHA-256' = '5d99efa36f34aa6b43cd81e77544961c5c8d692c96059fef92c2df2624550734']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a80f703-45ba-59cd-9238-624531c7dfc7",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "72349cf4971607c1bc66314069f0c864e8aa4336a663f2afbc2cb7e852465430",
+      "pattern": "[file:hashes.'SHA-256' = '72349cf4971607c1bc66314069f0c864e8aa4336a663f2afbc2cb7e852465430']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5537b0cd-c5ec-5967-a4e0-2e0cb66aa874",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "aa124a4b4df12b34e74ee7f6c683b2ebec4ce9a8edcf9be345823b4fdcf5d868",
+      "pattern": "[file:hashes.'SHA-256' = 'aa124a4b4df12b34e74ee7f6c683b2ebec4ce9a8edcf9be345823b4fdcf5d868']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1df0ad44-fa2f-55e1-8b53-5f543fc0d82a",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "fad482ded2e25ce9e1dd3d3ecc3227af714bdfbbde04347dbc1b21d6a3670405",
+      "pattern": "[file:hashes.'SHA-256' = 'fad482ded2e25ce9e1dd3d3ecc3227af714bdfbbde04347dbc1b21d6a3670405']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5dd9986-22db-5b46-a388-b21485267e49",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "https://github.com/iconstorages/images",
+      "pattern": "[url:value = 'https://github.com/iconstorages/images']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    }
+  ]
+}

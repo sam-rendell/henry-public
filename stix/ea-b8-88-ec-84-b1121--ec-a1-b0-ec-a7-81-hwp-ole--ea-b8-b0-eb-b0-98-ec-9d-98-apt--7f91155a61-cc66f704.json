@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--22188978-b50b-54db-a2a6-09a0b07a16c3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e918c7a2-4899-5265-aa56-69d14fd4d722",
+      "created": "2020-12-16T00:00:00.000Z",
+      "modified": "2020-12-16T00:00:00.000Z",
+      "name": "Geumseong 121 organization conducts APT attack based on HWP OLE",
+      "published": "2020-12-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b4e2ac5a-738d-5785-8b6e-719190a71f35",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4e2ac5a-738d-5785-8b6e-719190a71f35",
+      "created": "2020-12-16T00:00:00.000Z",
+      "modified": "2020-12-16T00:00:00.000Z",
+      "name": "price365.co.kr",
+      "pattern": "[domain-name:value = 'price365.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2020-12-16T00:00:00.000Z",
+      "modified": "2020-12-16T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

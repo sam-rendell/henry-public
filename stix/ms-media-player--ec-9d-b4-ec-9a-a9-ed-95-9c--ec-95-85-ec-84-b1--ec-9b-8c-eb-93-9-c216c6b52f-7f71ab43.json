@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--278ffebf-817d-5fe8-8849-3df376c3d463",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--eba9e68a-999d-5854-83a5-d34a39c2fad5",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "Malicious word document using MS Media Player (impersonating AhnLab)",
+      "published": "2022-03-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--64566d84-401d-5760-822b-fb25e65436d3",
+        "indicator--714e1574-b7f4-5842-b0e9-5db3bda6c698",
+        "indicator--c7c456d2-a8ae-5d8c-808c-a7b296938fec",
+        "indicator--3a4f8112-e99b-530d-8472-6e27a05e5519",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--64566d84-401d-5760-822b-fb25e65436d3",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "6df608342938f0d30a058c48bb9d8d4d",
+      "pattern": "[file:hashes.MD5 = '6df608342938f0d30a058c48bb9d8d4d']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--714e1574-b7f4-5842-b0e9-5db3bda6c698",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "783e7c3ba39daa28301b841785794d76",
+      "pattern": "[file:hashes.MD5 = '783e7c3ba39daa28301b841785794d76']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7c456d2-a8ae-5d8c-808c-a7b296938fec",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "naveicoipc.tech",
+      "pattern": "[domain-name:value = 'naveicoipc.tech']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a4f8112-e99b-530d-8472-6e27a05e5519",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "zvc1ijau.naveicoipc.tech",
+      "pattern": "[domain-name:value = 'zvc1ijau.naveicoipc.tech']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

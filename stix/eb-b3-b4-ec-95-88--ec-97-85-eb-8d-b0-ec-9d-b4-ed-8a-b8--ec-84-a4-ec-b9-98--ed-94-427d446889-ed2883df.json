@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--3d289e3e-f3b7-5819-a98c-7b5ec0601a5e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a2416dec-63d8-5a43-80a2-50c79a3f013f",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "Beware of spreading malware disguised as a security update installation program",
+      "published": "2023-06-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6ad8a955-095c-56b7-a63d-562600f5c30a",
+        "indicator--1c191d03-250c-5488-a78d-671417146dff",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ad8a955-095c-56b7-a63d-562600f5c30a",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "c5e0a2b881a60fb3440bb78e9920dccd",
+      "pattern": "[file:hashes.MD5 = 'c5e0a2b881a60fb3440bb78e9920dccd']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c191d03-250c-5488-a78d-671417146dff",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "pita1.sportsontheweb.net",
+      "pattern": "[domain-name:value = 'pita1.sportsontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

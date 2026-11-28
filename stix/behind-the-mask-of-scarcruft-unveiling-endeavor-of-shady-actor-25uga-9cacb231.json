@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--38edf853-c25a-53a5-b5a4-5e00045750a5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--57fe0e01-9c8b-5509-986b-22a734ded786",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "Behind the mask of ScarCruft: Unveiling endeavor of shady actor",
+      "published": "2019-10-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c334b2c1-0bba-5753-9ffd-8d211ec6488e",
+        "indicator--5408e7d1-89b0-554a-b161-633a340a5fcb",
+        "indicator--4a637054-9d81-53d6-978d-8cc5985abb01",
+        "indicator--a8f047ee-abbb-5018-b77f-6852b391c38f",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c334b2c1-0bba-5753-9ffd-8d211ec6488e",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "34.13.42.35",
+      "pattern": "[ipv4-addr:value = '34.13.42.35']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5408e7d1-89b0-554a-b161-633a340a5fcb",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "kmbr1.nitesbr1.org",
+      "pattern": "[domain-name:value = 'kmbr1.nitesbr1.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a637054-9d81-53d6-978d-8cc5985abb01",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "lotusprintgroup.com",
+      "pattern": "[domain-name:value = 'lotusprintgroup.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8f047ee-abbb-5018-b77f-6852b391c38f",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "www.stjohns-burscough.org",
+      "pattern": "[domain-name:value = 'www.stjohns-burscough.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

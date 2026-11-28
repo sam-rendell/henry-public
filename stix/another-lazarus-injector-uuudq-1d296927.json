@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--c454f53b-b521-5dd2-b0e9-d67f6ba8a775",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0d3dc135-e16e-59bf-a274-2085a66cdfb9",
+      "created": "2019-10-02T00:00:00.000Z",
+      "modified": "2019-10-02T00:00:00.000Z",
+      "name": "Another Lazarus Injector",
+      "published": "2019-10-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b7f89d69-f25f-5dff-b6d0-bee1bbf0aa7d",
+        "indicator--1a8e2723-e33b-594f-8cd5-ffff5481e2cc",
+        "indicator--a5c45cf8-8834-5592-b838-97066508d319",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7f89d69-f25f-5dff-b6d0-bee1bbf0aa7d",
+      "created": "2019-10-02T00:00:00.000Z",
+      "modified": "2019-10-02T00:00:00.000Z",
+      "name": "39cbad3b2aac6298537a85f0463453d54ab2660c913f4f35ba98fffeb0b15655",
+      "pattern": "[file:hashes.'SHA-256' = '39cbad3b2aac6298537a85f0463453d54ab2660c913f4f35ba98fffeb0b15655']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a8e2723-e33b-594f-8cd5-ffff5481e2cc",
+      "created": "2019-10-02T00:00:00.000Z",
+      "modified": "2019-10-02T00:00:00.000Z",
+      "name": "730c1b9e950932736fc4b02cbdb4e4e891485ac2",
+      "pattern": "[file:hashes.'SHA-1' = '730c1b9e950932736fc4b02cbdb4e4e891485ac2']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5c45cf8-8834-5592-b838-97066508d319",
+      "created": "2019-10-02T00:00:00.000Z",
+      "modified": "2019-10-02T00:00:00.000Z",
+      "name": "89081f2e14e9266de8c042629b764926",
+      "pattern": "[file:hashes.MD5 = '89081f2e14e9266de8c042629b764926']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2019-10-02T00:00:00.000Z",
+      "modified": "2019-10-02T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-10-02T00:00:00.000Z",
+      "modified": "2019-10-02T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

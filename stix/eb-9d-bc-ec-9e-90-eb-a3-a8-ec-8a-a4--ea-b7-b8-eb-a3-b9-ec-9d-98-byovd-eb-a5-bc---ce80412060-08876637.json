@@ -1,0 +1,141 @@
+{
+  "type": "bundle",
+  "id": "bundle--639e7674-86a7-56cf-9673-bc300226da51",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2370f3d7-13ce-5580-91f9-8fa45f955a50",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "Rootkit malware analysis report using Lazarus Group's BYOVD",
+      "published": "2022-09-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--38e1d9ff-2f95-5fbf-9988-3d6dab21cdd6",
+        "indicator--fb9e8a5f-3b5c-548b-80ef-c556479dfe85",
+        "indicator--f6f6cf8e-7059-5c6a-b256-3722accb4f22",
+        "indicator--33c2e604-115d-5bea-8e88-79456dc43f54",
+        "indicator--a196669b-6b54-5de3-b5e7-d4700ffdca33",
+        "indicator--1eaa5f57-1e8f-5f2a-bb16-420ffaea004a",
+        "indicator--ed348b9d-f23d-5fa1-8435-1c5e7a6389ed",
+        "indicator--3494ed23-1e6f-5c4c-b75c-efb5f3c776b3",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38e1d9ff-2f95-5fbf-9988-3d6dab21cdd6",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "013b4c4e9387d8fe1eab738c42c451da",
+      "pattern": "[file:hashes.MD5 = '013b4c4e9387d8fe1eab738c42c451da']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb9e8a5f-3b5c-548b-80ef-c556479dfe85",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "98e58a39ede26af7980ed4de2873caab",
+      "pattern": "[file:hashes.MD5 = '98e58a39ede26af7980ed4de2873caab']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6f6cf8e-7059-5c6a-b256-3722accb4f22",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "a6e309f97ffada2d4d0d4aecfb255a91",
+      "pattern": "[file:hashes.MD5 = 'a6e309f97ffada2d4d0d4aecfb255a91']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33c2e604-115d-5bea-8e88-79456dc43f54",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "c40643751b426dec01bd390e192b4542",
+      "pattern": "[file:hashes.MD5 = 'c40643751b426dec01bd390e192b4542']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a196669b-6b54-5de3-b5e7-d4700ffdca33",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "cbd1634cf7c638f2faf5e3ec79137db6704ec9de8df798fc46aeeed38de3da9b",
+      "pattern": "[file:hashes.'SHA-256' = 'cbd1634cf7c638f2faf5e3ec79137db6704ec9de8df798fc46aeeed38de3da9b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1eaa5f57-1e8f-5f2a-bb16-420ffaea004a",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "https://public.cnotools.studio/bring-your-own-vulnerable-kernel-driver-byovkd/utilities/loading-device-",
+      "pattern": "[url:value = 'https://public.cnotools.studio/bring-your-own-vulnerable-kernel-driver-byovkd/utilities/loading-device-']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed348b9d-f23d-5fa1-8435-1c5e7a6389ed",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "https://public.cnotools.studio/bring-your-own-vulnerable-kernel-driver-byovkd/utilities/loading-devicedriver",
+      "pattern": "[url:value = 'https://public.cnotools.studio/bring-your-own-vulnerable-kernel-driver-byovkd/utilities/loading-devicedriver']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3494ed23-1e6f-5c4c-b75c-efb5f3c776b3",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "public.cnotools.studio",
+      "pattern": "[domain-name:value = 'public.cnotools.studio']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

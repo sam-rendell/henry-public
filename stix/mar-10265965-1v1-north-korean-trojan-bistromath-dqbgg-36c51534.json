@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--9cd1d9e0-eaa0-5d42-a49e-358692a590fe",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a87e10f7-6f10-5477-a3c8-ef88a6d93045",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "MAR-10265965-1.v1 – North Korean Trojan: BISTROMATH",
+      "published": "2020-02-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--64983df8-e316-54a1-ba09-75f1dbdc084c",
+        "indicator--e62edc55-15d3-5f91-ad50-c30a00213848",
+        "indicator--4f26b152-b5fe-52aa-b42f-d6309ff80397",
+        "indicator--48d47af8-07fd-5f99-b616-a174ba62dffb",
+        "indicator--5f28cb89-25e7-5afd-9d56-d48acf12130e",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--64983df8-e316-54a1-ba09-75f1dbdc084c",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "04d70bb249206a006f83db39bbe49ff6e520ea329e5fbb9c758d426b1c8dec30",
+      "pattern": "[file:hashes.'SHA-256' = '04d70bb249206a006f83db39bbe49ff6e520ea329e5fbb9c758d426b1c8dec30']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e62edc55-15d3-5f91-ad50-c30a00213848",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "159.100.250.231",
+      "pattern": "[ipv4-addr:value = '159.100.250.231']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f26b152-b5fe-52aa-b42f-d6309ff80397",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "1ea6b3e99bbb67719c56ad07f5a12501855068a4a866f92db8dcdefaffa48a39",
+      "pattern": "[file:hashes.'SHA-256' = '1ea6b3e99bbb67719c56ad07f5a12501855068a4a866f92db8dcdefaffa48a39']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48d47af8-07fd-5f99-b616-a174ba62dffb",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "618a67048d0a9217317c1d1790ad5f6b044eaa58a433bd46ec2fb9f9ff563dc6",
+      "pattern": "[file:hashes.'SHA-256' = '618a67048d0a9217317c1d1790ad5f6b044eaa58a433bd46ec2fb9f9ff563dc6']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5f28cb89-25e7-5afd-9d56-d48acf12130e",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "738ba44188a93de6b5ca7e0bf0a77f66f677a0dda2b2e9ef4b91b1c8257da790",
+      "pattern": "[file:hashes.'SHA-256' = '738ba44188a93de6b5ca7e0bf0a77f66f677a0dda2b2e9ef4b91b1c8257da790']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

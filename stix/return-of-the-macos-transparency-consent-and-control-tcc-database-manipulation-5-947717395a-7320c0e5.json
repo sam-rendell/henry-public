@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--58d66113-da03-5a21-a7e7-7ff702d8155d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a82923de-f889-580f-8eaa-2dba2f84594e",
+      "created": "2024-04-11T00:00:00.000Z",
+      "modified": "2024-04-11T00:00:00.000Z",
+      "name": "Return of the mac(OS): Transparency, Consent, and Control (TCC) Database Manipulation",
+      "published": "2024-04-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c9d24696-6d7b-50ba-b787-c56ef906249f",
+        "indicator--367f612c-16c5-52ee-982f-b6ef85aa5a26",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9d24696-6d7b-50ba-b787-c56ef906249f",
+      "created": "2024-04-11T00:00:00.000Z",
+      "modified": "2024-04-11T00:00:00.000Z",
+      "name": "6d3eff4e029db9d7b8dc076cfed5e2315fd54cb1ff9c6533954569f9e2397d4c",
+      "pattern": "[file:hashes.'SHA-256' = '6d3eff4e029db9d7b8dc076cfed5e2315fd54cb1ff9c6533954569f9e2397d4c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--367f612c-16c5-52ee-982f-b6ef85aa5a26",
+      "created": "2024-04-11T00:00:00.000Z",
+      "modified": "2024-04-11T00:00:00.000Z",
+      "name": "b8a61adccefb13b7058e47edcd10a127c483403cf38f7ece126954e95e86f2bd",
+      "pattern": "[file:hashes.'SHA-256' = 'b8a61adccefb13b7058e47edcd10a127c483403cf38f7ece126954e95e86f2bd']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-04-11T00:00:00.000Z",
+      "modified": "2024-04-11T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2024-04-11T00:00:00.000Z",
+      "modified": "2024-04-11T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

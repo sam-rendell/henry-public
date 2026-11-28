@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arcadia Finance exploited via reentrancy in Liquidator contract &middot; Henry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../henry.css">
+<link rel="alternate" type="application/rss+xml" title="Reports" href="../reports.xml">
+<link rel="alternate" type="application/rss+xml" title="Incidents" href="../incidents.xml">
+</head><body><div class="shell">
+<header class="top">
+  <a class="id" href="../index.html"><img src="../seal.png" alt=""><span class="wordmark">Henry</span>
+  <span class="caps muted">DPRK Threat Corpus</span></a>
+  <nav class="main caps"><a href="../reports/index.html">Reports</a><a href="../incidents/index.html">Incidents</a><a href="../indicators/index.html">Indicators</a><a href="../search.html">Search</a></nav>
+</header>
+<nav class="crumbs mono-sm"><a href="../index.html">&larr; Archive</a></nav>
+<h1>Arcadia Finance exploited via reentrancy in Liquidator contract</h1>
+<div class="kv mono-sm"><div><span class="k">First reported</span><span>2023-07-11</span></div><div><span class="k">Reported loss</span><span>459_000 USD</span></div></div>
+<p class="confirmed mono-sm">Last confirmed 2023-07-11, from Curated incident record: Arcadia Finance exploited via reentrancy in Liquidator contract</p>
+<section><span class="caps">Summary</span><p>exploit; smart-contract-exploit. Arcadia Finance was exploited on 2023-10-07 via a reentrancy vulnerability in the Liquidator contract. Attacker used a 2.4 WETH and 20,672 USDC flash loan combined with reentrancy to bypass health checks, create a vault with accumulated debt, and exploit missing reentrancy protection during liquidation to drain assets</p></section>
+<section><span class="caps">Reports describing it (7)</span><ul class="cited"><li><a href="../reports/feed-arcadiafinance-medium-com-post-mortem-72e9d24a79b0-3fb6d63c-384dea7b.html">Post Mortem</a></li><li><a href="../reports/feed-cointelegraph-com-arcadia-finance-hacked-on-ethereum-and-optimism-for--e624-d83f3ed641-86d6b81d.html">DeFi protocol Arcadia Finance hacked on Ethereum and Optimism for $455K</a></li><li><a href="../reports/feed-cointelegraph-com-arcadia-finance-hacker-used-reentrancy-exploit-team--c156-5fd5f1e800-34e41f9f.html">Arcadia Finance hacker used reentrancy exploit, team demands return of funds</a></li><li><a href="../reports/feed-cryptobriefing-com-defi-protocol-hack-drains-455k-a87e98c4-ec259360.html">DeFi Protocol Hack Drains $455K from Arcadia Finance</a></li><li><a href="../reports/feed-finance-yahoo-com-arcadia-finance-lost-455k-hack-025826365-e56bfe89-36a8ab72.html">Arcadia Finance Lost $455K in Hack, Exploiter Contacted</a></li><li><a href="../reports/kotyasec-139-9ef5ada433-e95ce3a5.html">@kotyaSec: Type: #reentrancy #flashLoan Project: Arcadia Finance Date: 10/07/23 Blockchain: Multichain Problem: No reentrancy protection in the Liquidator contract. The function vaultManagementActi...</a></li><li><a href="../reports/officer_cia-1480-281079b760-aa3508e9.html">@officer_cia: Message to the thief from Monday’s $459k @ ArcadiaFi exploit: https://etherscan.io/tx/0xcba66a42d43e83eab777fa6111a165fcdb6a8b14a6210956213eb50b42e881b0 https://optimistic.etherscan...</a></li></ul></section>
+<section class="evidence"><span class="caps">Evidence &middot; Reported loss (1)</span><div class="claim"><div><strong>459_000 USD</strong> <span class="mono-sm">machine tier · known 2023-07-11</span></div><div class="mono-sm">from Curated incident record: Arcadia Finance exploited via reentrancy in Liquidator contract</div></div></section>
+<section class="evidence"><span class="caps">Evidence &middot; Summary (2)</span><div class="claim"><div><strong>exploit; smart-contract-exploit. Arcadia Finance was exploited on 2023-10-07 via a reentrancy vulnerability in the Liquidator contract. Attacker used a 2.4 WETH and 20,672 USDC flash loan combined with reentrancy to bypass health checks, create a vault with accumulated debt, and exploit missing reentrancy protection during liquidation to drain assets</strong> <span class="mono-sm">machine tier · known 2023-07-11</span></div><div class="mono-sm">from Curated incident record: Arcadia Finance exploited via reentrancy in Liquidator contract</div></div><div class="claim"><div><strong>Caveats: Henry curation caveat: &#x27;Discoverer: NaN, was hacked&#x27; phrase is ambiguous; no USD loss stated; token amounts given but not converted to USD</strong> <span class="mono-sm">machine tier · known 2023-07-11</span></div><div class="mono-sm">from Curated incident record: Arcadia Finance exploited via reentrancy in Liquidator contract</div></div></section>
+<footer class="mono-sm"><span>HENRY &middot; <a href="../about.html">About</a></span><span>121,396 indicators &middot; 23,274 reports</span></footer>
+</div></body></html>

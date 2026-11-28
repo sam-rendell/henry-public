@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--f3e69693-8562-5d2c-9f2d-f4a3d44a8517",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--93abcc0c-0abf-592e-bf6c-ec48c662a10f",
+      "created": "2022-03-01T00:00:00.000Z",
+      "modified": "2022-03-01T00:00:00.000Z",
+      "name": "Targeted APT Activity: BABYSHARK Is Out for Blood",
+      "published": "2022-03-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--44926319-9cb8-5f7f-b98a-2acd661ee60c",
+        "indicator--dc06b592-07d6-547a-8377-bf796d62eb42",
+        "indicator--d39fab0e-a64d-5268-8ee1-e46acf9b0d3a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44926319-9cb8-5f7f-b98a-2acd661ee60c",
+      "created": "2022-03-01T00:00:00.000Z",
+      "modified": "2022-03-01T00:00:00.000Z",
+      "name": "beastmodser.club",
+      "pattern": "[domain-name:value = 'beastmodser.club']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc06b592-07d6-547a-8377-bf796d62eb42",
+      "created": "2022-03-01T00:00:00.000Z",
+      "modified": "2022-03-01T00:00:00.000Z",
+      "name": "http://beastmodser.club/sil/0304/voa_korea.docx",
+      "pattern": "[url:value = 'http://beastmodser.club/sil/0304/voa_korea.docx']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d39fab0e-a64d-5268-8ee1-e46acf9b0d3a",
+      "created": "2022-03-01T00:00:00.000Z",
+      "modified": "2022-03-01T00:00:00.000Z",
+      "name": "worldinfocontact.club",
+      "pattern": "[domain-name:value = 'worldinfocontact.club']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-03-01T00:00:00.000Z",
+      "modified": "2022-03-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-03-01T00:00:00.000Z",
+      "modified": "2022-03-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

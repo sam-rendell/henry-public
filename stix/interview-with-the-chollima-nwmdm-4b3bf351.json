@@ -1,0 +1,165 @@
+{
+  "type": "bundle",
+  "id": "bundle--192dbed6-bffc-5058-91fa-5ef3234cf45f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4dddb98e-c4b8-5638-841b-dd84de909aac",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "Interview with the Chollima",
+      "published": "2025-04-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--11598f2c-55b8-56c3-a7c6-e63dbc97e1a3",
+        "indicator--7c3578d9-08c2-5386-9026-3231f58fb549",
+        "indicator--f66ad6f2-2cf0-5562-992f-e38ff7ca9cbb",
+        "indicator--2878bc43-7175-542d-86ac-098179f760b4",
+        "indicator--646f2b42-601b-5965-9f7c-50b4ea304f2b",
+        "indicator--05366a65-2fee-5fee-80f5-e6e42ea1ed1c",
+        "indicator--3934dc03-54cc-5474-8eb6-9d5cb75e1d1a",
+        "indicator--193f3ff2-83f2-5958-bd38-6a58f8504a4b",
+        "indicator--ecadb068-3bfc-5c0e-b322-e10786b121f0",
+        "indicator--a490073d-515e-5413-8d31-d68f04e4154c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11598f2c-55b8-56c3-a7c6-e63dbc97e1a3",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "071aff6941dc388516d8ca0215b757f9bee7584dea6c27c4c6993da192df1ab9",
+      "pattern": "[file:hashes.'SHA-256' = '071aff6941dc388516d8ca0215b757f9bee7584dea6c27c4c6993da192df1ab9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c3578d9-08c2-5386-9026-3231f58fb549",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "135.181.123.177",
+      "pattern": "[ipv4-addr:value = '135.181.123.177']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f66ad6f2-2cf0-5562-992f-e38ff7ca9cbb",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "486f305bdd09a3ef6636e92c6a9e01689b8fa977ed7ffb898453c43d47b5386d",
+      "pattern": "[file:hashes.'SHA-256' = '486f305bdd09a3ef6636e92c6a9e01689b8fa977ed7ffb898453c43d47b5386d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2878bc43-7175-542d-86ac-098179f760b4",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "56e15ef3b5e5f169fc063f8d3e88288e",
+      "pattern": "[file:hashes.MD5 = '56e15ef3b5e5f169fc063f8d3e88288e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--646f2b42-601b-5965-9f7c-50b4ea304f2b",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "aa0d64c39680027d56a32ffd4ceb7870b05bdd497a3a7c902f23639cb3b43ba1",
+      "pattern": "[file:hashes.'SHA-256' = 'aa0d64c39680027d56a32ffd4ceb7870b05bdd497a3a7c902f23639cb3b43ba1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05366a65-2fee-5fee-80f5-e6e42ea1ed1c",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "chainlink-api-v3.cloud",
+      "pattern": "[domain-name:value = 'chainlink-api-v3.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3934dc03-54cc-5474-8eb6-9d5cb75e1d1a",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "ec234419fc512baded05f7b29fefbf12f898a505f62c43d3481aed90fef33687",
+      "pattern": "[file:hashes.'SHA-256' = 'ec234419fc512baded05f7b29fefbf12f898a505f62c43d3481aed90fef33687']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--193f3ff2-83f2-5958-bd38-6a58f8504a4b",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "http://chainlink-api-v3.cloud/api/",
+      "pattern": "[url:value = 'http://chainlink-api-v3.cloud/api/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ecadb068-3bfc-5c0e-b322-e10786b121f0",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "http://chainlink-api-v3.cloud/api/service/token/56e15ef3b5e5f169fc063f8d3e88288e",
+      "pattern": "[url:value = 'http://chainlink-api-v3.cloud/api/service/token/56e15ef3b5e5f169fc063f8d3e88288e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a490073d-515e-5413-8d31-d68f04e4154c",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "https://bitbucket.org/0xhpenvynb/mvp_gamba/downloads/",
+      "pattern": "[url:value = 'https://bitbucket.org/0xhpenvynb/mvp_gamba/downloads/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-04-11T00:00:00.000Z",
+      "modified": "2025-04-11T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "type": "bundle",
+  "id": "bundle--d95aabd1-aeb8-5a02-8572-ecf3d6c741a4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--34311bd5-0dd4-5c2d-b5aa-41bda5671e84",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "Malicious Node Package Deploys OtterCookie",
+      "published": "2025-10-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e913d7ef-16f3-5e40-b131-49dde402a329",
+        "indicator--20ccb357-b82f-5a4b-8944-4ce7e8a84682",
+        "indicator--6f02f59c-0a19-5a92-8f06-ddbab87f600f",
+        "indicator--8f0e851d-a3eb-5d3d-9061-91a9a3262fe6",
+        "indicator--8bd16c9c-f47a-5d5f-aa56-986aa8f5dcaf",
+        "indicator--5b780453-2444-599f-9a21-640df4f293b1",
+        "indicator--72bf8b8c-e857-573f-b142-9e14691108f2",
+        "indicator--50a60829-f4f0-57c0-8955-b8595112214b",
+        "indicator--98f26c3c-ffc2-51ef-bb95-2d7863c217c8",
+        "indicator--1c02a0e1-0b99-55cc-89db-6fece0cfe034",
+        "indicator--1f5fc920-14a0-5186-814c-e5fe5f21e794",
+        "indicator--ec8c4451-21c8-5327-82f6-5226529b18de",
+        "indicator--d51c8a72-e314-5231-ad9f-34a3fc9cca65",
+        "indicator--de754808-ad4d-53a3-b366-496be82a794f",
+        "indicator--37c8feab-e622-5514-ba66-c92b874a429a",
+        "indicator--03d44cec-04ad-592e-a52e-3014c7c51d1b",
+        "indicator--f8437251-ba26-5018-80a2-b21a92d91d2a",
+        "indicator--b45dd6e7-215b-5ebe-8caa-a84e4cd9331a",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e913d7ef-16f3-5e40-b131-49dde402a329",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "146.70.87.202",
+      "pattern": "[ipv4-addr:value = '146.70.87.202']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20ccb357-b82f-5a4b-8944-4ce7e8a84682",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "193.187.148.116",
+      "pattern": "[ipv4-addr:value = '193.187.148.116']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f02f59c-0a19-5a92-8f06-ddbab87f600f",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "193.27.14.208",
+      "pattern": "[ipv4-addr:value = '193.27.14.208']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f0e851d-a3eb-5d3d-9061-91a9a3262fe6",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "51322339b720d6e81bef2b7d415c242e222939c0a3624c5edc791db9472f7ec8",
+      "pattern": "[file:hashes.'SHA-256' = '51322339b720d6e81bef2b7d415c242e222939c0a3624c5edc791db9472f7ec8']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bd16c9c-f47a-5d5f-aa56-986aa8f5dcaf",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "57533e0bf2a9857bf1e603039b6b3e9eeb9cb5b53bb490d4ecdaa57efad0d27c",
+      "pattern": "[file:hashes.'SHA-256' = '57533e0bf2a9857bf1e603039b6b3e9eeb9cb5b53bb490d4ecdaa57efad0d27c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b780453-2444-599f-9a21-640df4f293b1",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "78.46.94.230",
+      "pattern": "[ipv4-addr:value = '78.46.94.230']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72bf8b8c-e857-573f-b142-9e14691108f2",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "86.106.85.234",
+      "pattern": "[ipv4-addr:value = '86.106.85.234']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50a60829-f4f0-57c0-8955-b8595112214b",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "86.106.85.90",
+      "pattern": "[ipv4-addr:value = '86.106.85.90']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98f26c3c-ffc2-51ef-bb95-2d7863c217c8",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "8b3deb9426b405eb8e08ac2a9868e55980a3a24b7f033e4040a08c029d721894",
+      "pattern": "[file:hashes.'SHA-256' = '8b3deb9426b405eb8e08ac2a9868e55980a3a24b7f033e4040a08c029d721894']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c02a0e1-0b99-55cc-89db-6fece0cfe034",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "8d3b4d38914029c2b9cf83f6ded99fa1e73f89fc390fff369bddedab4729f04d",
+      "pattern": "[file:hashes.'SHA-256' = '8d3b4d38914029c2b9cf83f6ded99fa1e73f89fc390fff369bddedab4729f04d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f5fc920-14a0-5186-814c-e5fe5f21e794",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "adee6c5cc15432f0e4a5202b2653aeb057d988dc18ecdcded7038b91bd8212b2",
+      "pattern": "[file:hashes.'SHA-256' = 'adee6c5cc15432f0e4a5202b2653aeb057d988dc18ecdcded7038b91bd8212b2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec8c4451-21c8-5327-82f6-5226529b18de",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "c077f24e0c8fd9b10af046f7811046bc97fe9723a354fae129fd49720da5c87e",
+      "pattern": "[file:hashes.'SHA-256' = 'c077f24e0c8fd9b10af046f7811046bc97fe9723a354fae129fd49720da5c87e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d51c8a72-e314-5231-ad9f-34a3fc9cca65",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "c0cec1ca432eb8ae0cb43325ca10c25b436ee88edd6f08e4b74bc1ee27e83766",
+      "pattern": "[file:hashes.'SHA-256' = 'c0cec1ca432eb8ae0cb43325ca10c25b436ee88edd6f08e4b74bc1ee27e83766']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de754808-ad4d-53a3-b366-496be82a794f",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "cc.pid",
+      "pattern": "[domain-name:value = 'cc.pid']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37c8feab-e622-5514-ba66-c92b874a429a",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "http://86.106.85.234/api/service/makelog",
+      "pattern": "[url:value = 'http://86.106.85.234/api/service/makelog']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03d44cec-04ad-592e-a52e-3014c7c51d1b",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "http://86.106.85.234:4552",
+      "pattern": "[url:value = 'http://86.106.85.234:4552']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8437251-ba26-5018-80a2-b21a92d91d2a",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "http://86.106.85.234:4558/upload",
+      "pattern": "[url:value = 'http://86.106.85.234:4558/upload']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b45dd6e7-215b-5ebe-8caa-a84e4cd9331a",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "serve-cookie.vercel.app",
+      "pattern": "[domain-name:value = 'serve-cookie.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2025-10-06T00:00:00.000Z",
+      "modified": "2025-10-06T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

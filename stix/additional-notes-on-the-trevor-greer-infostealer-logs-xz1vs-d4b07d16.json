@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--02693a7e-6874-531c-ba20-77174ce0af1f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a516f6cf-4260-5374-a7a0-5decff972e39",
+      "created": "2025-12-16T00:00:00.000Z",
+      "modified": "2025-12-16T00:00:00.000Z",
+      "name": "Additional Notes on the Trevor Greer Infostealer Logs",
+      "published": "2025-12-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--37cf7da6-3aa1-59e8-8636-75441ec90904",
+        "indicator--e1ffd05f-7b60-59f1-972f-73d18aee0a0c",
+        "indicator--08af1435-ea6c-500c-a509-40a33f085988",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37cf7da6-3aa1-59e8-8636-75441ec90904",
+      "created": "2025-12-16T00:00:00.000Z",
+      "modified": "2025-12-16T00:00:00.000Z",
+      "name": "blockbounce.org",
+      "pattern": "[domain-name:value = 'blockbounce.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1ffd05f-7b60-59f1-972f-73d18aee0a0c",
+      "created": "2025-12-16T00:00:00.000Z",
+      "modified": "2025-12-16T00:00:00.000Z",
+      "name": "jaider@blockbounce.org",
+      "pattern": "[email-addr:value = 'jaider@blockbounce.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08af1435-ea6c-500c-a509-40a33f085988",
+      "created": "2025-12-16T00:00:00.000Z",
+      "modified": "2025-12-16T00:00:00.000Z",
+      "name": "trevorgreer9312@gmail.com",
+      "pattern": "[email-addr:value = 'trevorgreer9312@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-12-16T00:00:00.000Z",
+      "modified": "2025-12-16T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

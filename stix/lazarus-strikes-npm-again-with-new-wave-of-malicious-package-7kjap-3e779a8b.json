@@ -1,0 +1,168 @@
+{
+  "type": "bundle",
+  "id": "bundle--fdd62974-5f5c-51c4-830a-0031b1a5d883",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6dfb1b79-5a65-53ac-85c4-34c0299735cd",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "Lazarus Strikes npm Again with New Wave of Malicious Package",
+      "published": "2025-03-10T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9703c0ad-136e-5d83-9f14-3666f270ec11",
+        "indicator--fdf663ad-6226-59f7-b0ca-943a5cb20454",
+        "indicator--68692ecc-3120-5100-b3b4-2ba7be933b82",
+        "indicator--217b5e70-f714-5665-9869-2258ab57c309",
+        "indicator--2c7414b0-3321-50e6-ad9b-10d3de348f7e",
+        "indicator--176649fe-ce72-5f19-9022-ab5720ba4db4",
+        "indicator--5a3373d8-da40-5a7b-b1ed-e25a49899008",
+        "indicator--00ad6bf5-adac-5071-a849-ef258b899cf1",
+        "indicator--36b4535e-e95d-57d8-942e-ff28eb000d4e",
+        "indicator--5e5cd3ed-855e-5969-bfb3-4bbcbdd07859",
+        "indicator--6a5e5135-315a-5424-af1f-5f6b3e040c60",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9703c0ad-136e-5d83-9f14-3666f270ec11",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "172.86.84.38",
+      "pattern": "[ipv4-addr:value = '172.86.84.38']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fdf663ad-6226-59f7-b0ca-943a5cb20454",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "6a104f07ab6c5711b6bc8bf6ff956ab8cd597a388002a966e980c5ec9678b5b0",
+      "pattern": "[file:hashes.'SHA-256' = '6a104f07ab6c5711b6bc8bf6ff956ab8cd597a388002a966e980c5ec9678b5b0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68692ecc-3120-5100-b3b4-2ba7be933b82",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "alextucker@softworldnet.com",
+      "pattern": "[email-addr:value = 'alextucker@softworldnet.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--217b5e70-f714-5665-9869-2258ab57c309",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "edanjohn1991@gmail.com",
+      "pattern": "[email-addr:value = 'edanjohn1991@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c7414b0-3321-50e6-ad9b-10d3de348f7e",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "elondavid888@gmail.com",
+      "pattern": "[email-addr:value = 'elondavid888@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--176649fe-ce72-5f19-9022-ab5720ba4db4",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "hottblaze012@gmail.com",
+      "pattern": "[email-addr:value = 'hottblaze012@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a3373d8-da40-5a7b-b1ed-e25a49899008",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "http://172.86.84.38:1224/pdown",
+      "pattern": "[url:value = 'http://172.86.84.38:1224/pdown']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00ad6bf5-adac-5071-a849-ef258b899cf1",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "http://172.86.84.38:1224/uploads",
+      "pattern": "[url:value = 'http://172.86.84.38:1224/uploads']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36b4535e-e95d-57d8-942e-ff28eb000d4e",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "ricardoalexis0629@gmail.com",
+      "pattern": "[email-addr:value = 'ricardoalexis0629@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e5cd3ed-855e-5969-bfb3-4bbcbdd07859",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "robustplutus@gmail.com",
+      "pattern": "[email-addr:value = 'robustplutus@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a5e5135-315a-5424-af1f-5f6b3e040c60",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "softworldnet.com",
+      "pattern": "[domain-name:value = 'softworldnet.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

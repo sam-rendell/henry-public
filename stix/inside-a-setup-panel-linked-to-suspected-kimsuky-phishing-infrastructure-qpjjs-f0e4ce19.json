@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--bb75a462-d612-5444-956a-98d614ff6aef",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5626922b-2df3-52bc-a518-568510a38271",
+      "created": "2026-11-12T00:00:00.000Z",
+      "modified": "2026-11-12T00:00:00.000Z",
+      "name": "Inside a setup panel linked to suspected Kimsuky phishing infrastructure",
+      "published": "2026-11-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--69a86f7a-b83c-5f3e-81d8-3e2fce6aa8e7",
+        "indicator--b82121fb-61d5-5fc3-926b-c88760f78e10",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69a86f7a-b83c-5f3e-81d8-3e2fce6aa8e7",
+      "created": "2026-11-12T00:00:00.000Z",
+      "modified": "2026-11-12T00:00:00.000Z",
+      "name": "118.193.68.242",
+      "pattern": "[ipv4-addr:value = '118.193.68.242']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b82121fb-61d5-5fc3-926b-c88760f78e10",
+      "created": "2026-11-12T00:00:00.000Z",
+      "modified": "2026-11-12T00:00:00.000Z",
+      "name": "27.102.137.144",
+      "pattern": "[ipv4-addr:value = '27.102.137.144']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-11-12T00:00:00.000Z",
+      "modified": "2026-11-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

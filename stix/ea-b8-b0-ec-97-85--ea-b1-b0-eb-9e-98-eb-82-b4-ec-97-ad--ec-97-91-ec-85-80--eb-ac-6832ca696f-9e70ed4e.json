@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--863abb8e-15ef-5475-b1c2-e5497e453fd8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c3ffd2e2-367e-5fb5-aa29-1a3ecdbacfa6",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "Beware of APT targeted attacks disguised as corporate transaction details Excel document files",
+      "published": "2018-08-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f68b7268-d2a8-5b6b-b92b-8c143140a632",
+        "indicator--3185c940-86c9-5475-9dba-ad82e8f44b6b",
+        "indicator--50158360-788e-5200-aa4c-f52c44672a48",
+        "indicator--38f26712-baf5-5bbf-99d7-3f6a5609be7f",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f68b7268-d2a8-5b6b-b92b-8c143140a632",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "071790.000webhostapp.com",
+      "pattern": "[domain-name:value = '071790.000webhostapp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3185c940-86c9-5475-9dba-ad82e8f44b6b",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "111.90.138.41",
+      "pattern": "[ipv4-addr:value = '111.90.138.41']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50158360-788e-5200-aa4c-f52c44672a48",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "https://071790.000webhostapp.com/vic/setup.txt",
+      "pattern": "[url:value = 'https://071790.000webhostapp.com/vic/setup.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38f26712-baf5-5bbf-99d7-3f6a5609be7f",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "https://071790.000webhostapp.com/vic/setup2.txt",
+      "pattern": "[url:value = 'https://071790.000webhostapp.com/vic/setup2.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

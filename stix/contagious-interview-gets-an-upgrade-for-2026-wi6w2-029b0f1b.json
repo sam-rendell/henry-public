@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--d161060c-601c-51f0-8de8-1fb640e585e5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--adb2a576-3439-5da7-b47d-9fa1619aacc1",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "Contagious Interview gets an upgrade for 2026",
+      "published": "2026-01-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--dc4371ec-6951-535b-95eb-c1241f30b8ba",
+        "indicator--2ea8d97f-7237-5816-bcb2-c49a7a65a0d9",
+        "indicator--aabd1eba-39ae-5769-ae96-dc787da5fa9e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc4371ec-6951-535b-95eb-c1241f30b8ba",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "95.164.17.24",
+      "pattern": "[ipv4-addr:value = '95.164.17.24']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ea8d97f-7237-5816-bcb2-c49a7a65a0d9",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "95.216.37.186",
+      "pattern": "[ipv4-addr:value = '95.216.37.186']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aabd1eba-39ae-5769-ae96-dc787da5fa9e",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "eba9fdb2f077f9a3e14cf428162b967b5e6c189db19c33c5b11601efcd02b3d3",
+      "pattern": "[file:hashes.'SHA-256' = 'eba9fdb2f077f9a3e14cf428162b967b5e6c189db19c33c5b11601efcd02b3d3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-20T00:00:00.000Z"
+    }
+  ]
+}

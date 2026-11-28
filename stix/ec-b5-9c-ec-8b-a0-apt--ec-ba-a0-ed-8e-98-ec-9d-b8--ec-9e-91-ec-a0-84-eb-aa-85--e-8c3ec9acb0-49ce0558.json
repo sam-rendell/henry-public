@@ -1,0 +1,207 @@
+{
+  "type": "bundle",
+  "id": "bundle--6ec91e18-8e9d-5c56-9bd1-ac2c8e564d5f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--93f4d57c-cde7-5b8d-a938-b0c0e95f9422",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "Latest APT campaign, Operation Ghost Puppet",
+      "published": "2018-09-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--95ab6c28-01e8-5d1b-a55b-997693ff92e1",
+        "indicator--df0b70b1-f195-5524-bcc7-fddc4bb3b83b",
+        "indicator--ee48dbaa-afe5-55b4-8519-cd7b0dab74fe",
+        "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
+        "indicator--c4e449f1-b455-54d2-b202-df3cdb341640",
+        "indicator--84f1b4fd-2ccb-5fa0-a751-2c90a62d6c24",
+        "indicator--7131fbaf-67e7-5d5f-958b-1705c929afdd",
+        "indicator--ff961eac-7646-5c70-9729-23d7eb5749a9",
+        "indicator--e24e6555-1f01-5c0b-9adb-6eed460edfb7",
+        "indicator--8d1311d5-01f0-546c-a399-7bdea48d6e74",
+        "indicator--80564a83-752d-5d54-ad4e-e0bce62fbb3d",
+        "indicator--4c593dae-358d-521d-bbd8-7b6cd3ef5cbb",
+        "indicator--e2e35439-48ea-59e8-b3ba-4daeeb58f793",
+        "indicator--b864ae52-7910-5675-8237-fca7c51afeab",
+        "indicator--18956116-3ce0-53bd-818e-7388e44353e4",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95ab6c28-01e8-5d1b-a55b-997693ff92e1",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "4c2efe2f1253b94f16a1cab032f36c7883e4f6c8d9fc17d0ee553b5afb16330c",
+      "pattern": "[file:hashes.'SHA-256' = '4c2efe2f1253b94f16a1cab032f36c7883e4f6c8d9fc17d0ee553b5afb16330c']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df0b70b1-f195-5524-bcc7-fddc4bb3b83b",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "5831e614d79f3259fd48cfd5cd3c7e8e2c00491107d2c7d327970945afcb577d",
+      "pattern": "[file:hashes.'SHA-256' = '5831e614d79f3259fd48cfd5cd3c7e8e2c00491107d2c7d327970945afcb577d']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee48dbaa-afe5-55b4-8519-cd7b0dab74fe",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "a7c804b62ae93d708478949f498342f9",
+      "pattern": "[file:hashes.MD5 = 'a7c804b62ae93d708478949f498342f9']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "bin0001.ps",
+      "pattern": "[domain-name:value = 'bin0001.ps']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4e449f1-b455-54d2-b202-df3cdb341640",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "e904bf93403c0fb08b9683a9e858c73e",
+      "pattern": "[file:hashes.MD5 = 'e904bf93403c0fb08b9683a9e858c73e']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84f1b4fd-2ccb-5fa0-a751-2c90a62d6c24",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "fa6ee9e969df5ca4524daa77c172a1a7",
+      "pattern": "[file:hashes.MD5 = 'fa6ee9e969df5ca4524daa77c172a1a7']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7131fbaf-67e7-5d5f-958b-1705c929afdd",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "http://www.nuokejs.com/contactus/about.php",
+      "pattern": "[url:value = 'http://www.nuokejs.com/contactus/about.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff961eac-7646-5c70-9729-23d7eb5749a9",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "http://www.pakteb.com/include/left.php",
+      "pattern": "[url:value = 'http://www.pakteb.com/include/left.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e24e6555-1f01-5c0b-9adb-6eed460edfb7",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "http://www.qdbazaar.com/include/footer.php",
+      "pattern": "[url:value = 'http://www.qdbazaar.com/include/footer.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d1311d5-01f0-546c-a399-7bdea48d6e74",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "https://tpddata.com/flash/gcoin2.swf",
+      "pattern": "[url:value = 'https://tpddata.com/flash/gcoin2.swf']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80564a83-752d-5d54-ad4e-e0bce62fbb3d",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "https://tpddata.com/flash/gcoin4.swf",
+      "pattern": "[url:value = 'https://tpddata.com/flash/gcoin4.swf']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4c593dae-358d-521d-bbd8-7b6cd3ef5cbb",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "tpddata.com",
+      "pattern": "[domain-name:value = 'tpddata.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2e35439-48ea-59e8-b3ba-4daeeb58f793",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "www.nuokejs.com",
+      "pattern": "[domain-name:value = 'www.nuokejs.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b864ae52-7910-5675-8237-fca7c51afeab",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "www.pakteb.com",
+      "pattern": "[domain-name:value = 'www.pakteb.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--18956116-3ce0-53bd-818e-7388e44353e4",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "www.qdbazaar.com",
+      "pattern": "[domain-name:value = 'www.qdbazaar.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2018-09-24T00:00:00.000Z",
+      "modified": "2018-09-24T00:00:00.000Z",
+      "name": "Andariel"
+    }
+  ]
+}

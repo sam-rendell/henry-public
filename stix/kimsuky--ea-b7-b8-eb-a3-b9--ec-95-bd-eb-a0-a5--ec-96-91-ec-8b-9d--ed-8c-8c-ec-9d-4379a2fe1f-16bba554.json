@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--3e374bf2-861a-5288-aca6-8316d3f4ab7e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--45320010-9ca6-529b-be4c-121a3c9b351f",
+      "created": "2023-03-23T00:00:00.000Z",
+      "modified": "2023-03-23T00:00:00.000Z",
+      "name": "Kimsuky group spreads malware disguised as a profile file (GitHub)",
+      "published": "2023-03-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--18593525-3976-562d-8954-5e906d23b9fe",
+        "indicator--5d1a46ea-8c80-5959-848e-162981a7df1e",
+        "indicator--3f958833-1b4f-51b2-8def-d23decc92612",
+        "indicator--c25c981e-9441-5283-8d8a-fa90606ae1fc",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--18593525-3976-562d-8954-5e906d23b9fe",
+      "created": "2023-03-23T00:00:00.000Z",
+      "modified": "2023-03-23T00:00:00.000Z",
+      "name": "393cba61a23bf8159053e352abdd1a76",
+      "pattern": "[file:hashes.MD5 = '393cba61a23bf8159053e352abdd1a76']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d1a46ea-8c80-5959-848e-162981a7df1e",
+      "created": "2023-03-23T00:00:00.000Z",
+      "modified": "2023-03-23T00:00:00.000Z",
+      "name": "a25acc6c420a1bb0fdc9456b4834c1b4",
+      "pattern": "[file:hashes.MD5 = 'a25acc6c420a1bb0fdc9456b4834c1b4']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f958833-1b4f-51b2-8def-d23decc92612",
+      "created": "2023-03-23T00:00:00.000Z",
+      "modified": "2023-03-23T00:00:00.000Z",
+      "name": "hmcks.realma.r-e.kr",
+      "pattern": "[domain-name:value = 'hmcks.realma.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c25c981e-9441-5283-8d8a-fa90606ae1fc",
+      "created": "2023-03-23T00:00:00.000Z",
+      "modified": "2023-03-23T00:00:00.000Z",
+      "name": "http://hmcks.realma.r-e.kr/gl/ee.txt",
+      "pattern": "[url:value = 'http://hmcks.realma.r-e.kr/gl/ee.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-03-23T00:00:00.000Z",
+      "modified": "2023-03-23T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

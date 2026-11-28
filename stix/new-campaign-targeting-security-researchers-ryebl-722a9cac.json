@@ -1,0 +1,156 @@
+{
+  "type": "bundle",
+  "id": "bundle--c6a291e2-3814-5ee4-af26-369e89cac72a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8b860452-c338-5bcb-a82e-ce6844411507",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "New campaign targeting security researchers",
+      "published": "2021-01-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--50a58313-c3f5-5a02-a9f2-5a7a9f0a782b",
+        "indicator--1b4b8b2f-0383-5985-8b86-2febbeb35f6d",
+        "indicator--b4270721-1e7b-5987-8134-a13911f845a8",
+        "indicator--dc10ec52-8cef-5ada-a492-aafe8509c363",
+        "indicator--9a0093fd-db90-52fc-a0ea-2c44e31be86a",
+        "indicator--7be9e32d-5d7e-541b-a119-ff1fc646f9c4",
+        "indicator--0ca91d31-dd7a-574f-b6c5-9b4d9c68078c",
+        "indicator--e7313b49-3e2a-51f4-bff2-ef81c2590f82",
+        "indicator--b3db681c-7a4a-56db-b98e-cd04db84a6b9",
+        "indicator--4b016b33-f499-5077-9391-16de398349fb",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50a58313-c3f5-5a02-a9f2-5a7a9f0a782b",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "a75886b016d84c3eaacaf01a3c61e04953a7a3adf38acf77a4a2e3a8f544f855",
+      "pattern": "[file:hashes.'SHA-256' = 'a75886b016d84c3eaacaf01a3c61e04953a7a3adf38acf77a4a2e3a8f544f855']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b4b8b2f-0383-5985-8b86-2febbeb35f6d",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "angeldonationblog.com",
+      "pattern": "[domain-name:value = 'angeldonationblog.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4270721-1e7b-5987-8134-a13911f845a8",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "blog.br0vvnn.io",
+      "pattern": "[domain-name:value = 'blog.br0vvnn.io']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc10ec52-8cef-5ada-a492-aafe8509c363",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "codevexillium.org",
+      "pattern": "[domain-name:value = 'codevexillium.org']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a0093fd-db90-52fc-a0ea-2c44e31be86a",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "http://trophylab.com/notice/images/renewal/upload.asp",
+      "pattern": "[url:value = 'http://trophylab.com/notice/images/renewal/upload.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7be9e32d-5d7e-541b-a119-ff1fc646f9c4",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "investbooking.de",
+      "pattern": "[domain-name:value = 'investbooking.de']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ca91d31-dd7a-574f-b6c5-9b4d9c68078c",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "krakenfolio.com",
+      "pattern": "[domain-name:value = 'krakenfolio.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7313b49-3e2a-51f4-bff2-ef81c2590f82",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "opsonew3org.sg",
+      "pattern": "[domain-name:value = 'opsonew3org.sg']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3db681c-7a4a-56db-b98e-cd04db84a6b9",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "transferwiser.io",
+      "pattern": "[domain-name:value = 'transferwiser.io']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b016b33-f499-5077-9391-16de398349fb",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "transplugin.io",
+      "pattern": "[domain-name:value = 'transplugin.io']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-01-25T00:00:00.000Z",
+      "modified": "2021-01-25T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

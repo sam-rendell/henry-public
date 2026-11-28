@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--b013fa65-c8d5-5e23-9953-6a90db2e5860",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--61f27778-b109-5a5c-b15d-89a17c666693",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "DPRK IT Worker Scam: Mitigation Steps for Hiring Teams",
+      "published": "2025-03-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0011d0fb-4d97-5485-a87b-1c5112cc1981",
+        "indicator--4e87045b-1bb1-50df-8200-d229ee16e0be",
+        "indicator--2f68aaf5-342a-5eb2-87e1-d4f3485d34fd",
+        "indicator--ca1d4b0d-e785-555a-8430-283ebfd0c9ff",
+        "indicator--032ebdd1-bfd9-56ba-8327-d60d275917d3",
+        "indicator--023a73f1-c72f-5f42-aaf5-c85f8b42fdcc",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0011d0fb-4d97-5485-a87b-1c5112cc1981",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "https://laborx.com/freelancers/users/id100369",
+      "pattern": "[url:value = 'https://laborx.com/freelancers/users/id100369']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e87045b-1bb1-50df-8200-d229ee16e0be",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "https://remoteok.com/@karlchong",
+      "pattern": "[url:value = 'https://remoteok.com/@karlchong']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f68aaf5-342a-5eb2-87e1-d4f3485d34fd",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "https://www.remotehub.com/karl.chong",
+      "pattern": "[url:value = 'https://www.remotehub.com/karl.chong']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca1d4b0d-e785-555a-8430-283ebfd0c9ff",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "kanbei0605@gmail.com",
+      "pattern": "[email-addr:value = 'kanbei0605@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--032ebdd1-bfd9-56ba-8327-d60d275917d3",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "laborx.com",
+      "pattern": "[domain-name:value = 'laborx.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--023a73f1-c72f-5f42-aaf5-c85f8b42fdcc",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "remoteok.com",
+      "pattern": "[domain-name:value = 'remoteok.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

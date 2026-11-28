@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--35b23438-06fd-5762-a9e2-ae5f3c6cd0d0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9332ea90-5a18-5d53-9d8d-e89aec4ee24f",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "PolinRider Loader Reappears in Hijacked npm Packages",
+      "published": "2026-11-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+        "indicator--ad7627ff-b587-5e76-ab2f-d492588308c2",
+        "indicator--7c584397-b48c-51b7-a1b5-afa00811346b",
+        "indicator--f8838571-f0a4-5543-803b-f2b435f65977",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad7627ff-b587-5e76-ab2f-d492588308c2",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "95.135.181.151",
+      "pattern": "[ipv4-addr:value = '95.135.181.151']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c584397-b48c-51b7-a1b5-afa00811346b",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "http://95.135.181.151:443/0x/cls",
+      "pattern": "[url:value = 'http://95.135.181.151:443/0x/cls']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8838571-f0a4-5543-803b-f2b435f65977",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "http://95.135.181.151:443/0x/ls",
+      "pattern": "[url:value = 'http://95.135.181.151:443/0x/ls']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

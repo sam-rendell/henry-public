@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--4965768f-5e96-5e82-816a-2c5462ee7247",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2ab8d4f3-89de-5a87-8243-829d92893d44",
+      "created": "2024-06-27T00:00:00.000Z",
+      "modified": "2024-06-27T00:00:00.000Z",
+      "name": "Gomir Malware Analysis Report",
+      "published": "2024-06-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--deef8010-f407-5a49-87c5-244983eecbbe",
+        "indicator--159ab454-427e-54b1-99d8-14561d343fc1",
+        "indicator--6684fe3b-962e-5373-bf47-34747f60f380",
+        "indicator--c98494e6-a910-5cb5-aff8-05915c05f03b",
+        "indicator--9024e9d7-0a9e-5669-be78-dda43396acd9",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--deef8010-f407-5a49-87c5-244983eecbbe",
+      "created": "2024-06-27T00:00:00.000Z",
+      "modified": "2024-06-27T00:00:00.000Z",
+      "name": "216.189.159.34",
+      "pattern": "[ipv4-addr:value = '216.189.159.34']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--159ab454-427e-54b1-99d8-14561d343fc1",
+      "created": "2024-06-27T00:00:00.000Z",
+      "modified": "2024-06-27T00:00:00.000Z",
+      "name": "30584f13c0a9d0c86562c803de350432d5a0607a06b24481ad4d92cdf7288213",
+      "pattern": "[file:hashes.'SHA-256' = '30584f13c0a9d0c86562c803de350432d5a0607a06b24481ad4d92cdf7288213']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6684fe3b-962e-5373-bf47-34747f60f380",
+      "created": "2024-06-27T00:00:00.000Z",
+      "modified": "2024-06-27T00:00:00.000Z",
+      "name": "93edc15a20aac8b5193e5b22e35dbb09848e2ca0",
+      "pattern": "[file:hashes.'SHA-1' = '93edc15a20aac8b5193e5b22e35dbb09848e2ca0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c98494e6-a910-5cb5-aff8-05915c05f03b",
+      "created": "2024-06-27T00:00:00.000Z",
+      "modified": "2024-06-27T00:00:00.000Z",
+      "name": "e562cf30d17d47347c7e6ffd249fc190",
+      "pattern": "[file:hashes.MD5 = 'e562cf30d17d47347c7e6ffd249fc190']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9024e9d7-0a9e-5669-be78-dda43396acd9",
+      "created": "2024-06-27T00:00:00.000Z",
+      "modified": "2024-06-27T00:00:00.000Z",
+      "name": "http://216.189.159.34/mir/index.php",
+      "pattern": "[url:value = 'http://216.189.159.34/mir/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-06-27T00:00:00.000Z",
+      "modified": "2024-06-27T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-06-27T00:00:00.000Z",
+      "modified": "2024-06-27T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--3c3cc540-8564-5dbc-97ac-e8d3d2d5e32a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8df2665e-56fa-58ae-a7ad-dae95afdd097",
+      "created": "2025-09-29T00:00:00.000Z",
+      "modified": "2025-09-29T00:00:00.000Z",
+      "name": "North Korea/Lazarus cyber threat report",
+      "published": "2025-09-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--077023b8-2b61-5e1d-8202-88ef3eb2ccd2",
+        "indicator--9d1d312f-3d7b-5d77-967d-fcaa5fe02935",
+        "indicator--92eea686-b195-5402-b0e3-94cca8262793",
+        "indicator--8f0d2f3d-a17d-59ba-8b29-7118b6495c45",
+        "indicator--bb138385-c4b6-5ed0-9354-536c185029e8",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--077023b8-2b61-5e1d-8202-88ef3eb2ccd2",
+      "created": "2025-09-29T00:00:00.000Z",
+      "modified": "2025-09-29T00:00:00.000Z",
+      "name": "151.243.101.229",
+      "pattern": "[ipv4-addr:value = '151.243.101.229']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d1d312f-3d7b-5d77-967d-fcaa5fe02935",
+      "created": "2025-09-29T00:00:00.000Z",
+      "modified": "2025-09-29T00:00:00.000Z",
+      "name": "70132499c4b5a0cad01a261758036e5827fe0488",
+      "pattern": "[file:hashes.'SHA-1' = '70132499c4b5a0cad01a261758036e5827fe0488']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92eea686-b195-5402-b0e3-94cca8262793",
+      "created": "2025-09-29T00:00:00.000Z",
+      "modified": "2025-09-29T00:00:00.000Z",
+      "name": "c7ecf8be40c1e9a9a8c3d148eb2ae2c0c64119ab46f51f603a00b812a7be3b45",
+      "pattern": "[file:hashes.'SHA-256' = 'c7ecf8be40c1e9a9a8c3d148eb2ae2c0c64119ab46f51f603a00b812a7be3b45']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f0d2f3d-a17d-59ba-8b29-7118b6495c45",
+      "created": "2025-09-29T00:00:00.000Z",
+      "modified": "2025-09-29T00:00:00.000Z",
+      "name": "ef9c744288d17f53d85f9fbeeea587e2",
+      "pattern": "[file:hashes.MD5 = 'ef9c744288d17f53d85f9fbeeea587e2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb138385-c4b6-5ed0-9354-536c185029e8",
+      "created": "2025-09-29T00:00:00.000Z",
+      "modified": "2025-09-29T00:00:00.000Z",
+      "name": "http://151.243.101.229:8080",
+      "pattern": "[url:value = 'http://151.243.101.229:8080']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-09-29T00:00:00.000Z",
+      "modified": "2025-09-29T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-09-29T00:00:00.000Z",
+      "modified": "2025-09-29T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

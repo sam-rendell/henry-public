@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--857bad36-dceb-59e6-a8af-683e707b841a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dda6e4ca-62b0-5a3c-90c2-6abac1817330",
+      "created": "2022-03-14T00:00:00.000Z",
+      "modified": "2022-03-14T00:00:00.000Z",
+      "name": "Malicious Word Document Disguised as a Product Introduction",
+      "published": "2022-03-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--7ba8afc1-a36b-5af9-b74b-2bb6710fa4d6",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ba8afc1-a36b-5af9-b74b-2bb6710fa4d6",
+      "created": "2022-03-14T00:00:00.000Z",
+      "modified": "2022-03-14T00:00:00.000Z",
+      "name": "manage-box.com",
+      "pattern": "[domain-name:value = 'manage-box.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2022-03-14T00:00:00.000Z",
+      "modified": "2022-03-14T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

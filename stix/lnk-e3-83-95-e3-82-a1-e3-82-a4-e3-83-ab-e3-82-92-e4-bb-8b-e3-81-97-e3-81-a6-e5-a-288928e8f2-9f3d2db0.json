@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--f404b29d-7c97-51eb-9f6b-5d7cfe43ae3f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ffa7516c-756d-5db8-8396-abdfc63c4eac",
+      "created": "2026-01-22T00:00:00.000Z",
+      "modified": "2026-01-22T00:00:00.000Z",
+      "name": "MoonPeak Malware Executed Through LNK Files",
+      "published": "2026-01-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--96b33b79-610b-536f-8bf4-f8ca138a901d",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96b33b79-610b-536f-8bf4-f8ca138a901d",
+      "created": "2026-01-22T00:00:00.000Z",
+      "modified": "2026-01-22T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/macsim-gun/finaldocu/main/octobor.docx",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/macsim-gun/finaldocu/main/octobor.docx']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-01-22T00:00:00.000Z",
+      "modified": "2026-01-22T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

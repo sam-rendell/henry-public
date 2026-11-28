@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--dffdbeae-a561-5b27-9e3b-0704dba4c6cb",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f6c788f5-cdad-5227-8458-85bd46f8dcf0",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "Brief Analysis of a Yonsei University Webmail Phishing Site Created by Kimsuky (2024.8.11)",
+      "published": "2024-08-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8851aa3d-40d4-5249-a884-b31552df04ee",
+        "indicator--f7ecd854-4187-59c9-8716-23073ec040df",
+        "indicator--4af20c66-b363-5b42-adc0-109ff472a282",
+        "indicator--de539ba3-286f-5702-a1d3-482f6064fbf2",
+        "indicator--258cf44c-7b47-5f29-b638-bb5306b9a884",
+        "indicator--be0438fb-808c-500a-8d2d-f2cfcd904949",
+        "indicator--6745d6f5-37fa-5793-ad26-929aaf945b87",
+        "indicator--9a0bdc7f-6dcb-56ec-b7cb-b870760c7bcf",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8851aa3d-40d4-5249-a884-b31552df04ee",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "audko.store",
+      "pattern": "[domain-name:value = 'audko.store']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7ecd854-4187-59c9-8716-23073ec040df",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "avist.store",
+      "pattern": "[domain-name:value = 'avist.store']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4af20c66-b363-5b42-adc0-109ff472a282",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "nlsie.store",
+      "pattern": "[domain-name:value = 'nlsie.store']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de539ba3-286f-5702-a1d3-482f6064fbf2",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "nusiu.live",
+      "pattern": "[domain-name:value = 'nusiu.live']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--258cf44c-7b47-5f29-b638-bb5306b9a884",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "simos.online",
+      "pattern": "[domain-name:value = 'simos.online']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be0438fb-808c-500a-8d2d-f2cfcd904949",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "sorsi.online",
+      "pattern": "[domain-name:value = 'sorsi.online']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6745d6f5-37fa-5793-ad26-929aaf945b87",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "wodods.online",
+      "pattern": "[domain-name:value = 'wodods.online']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a0bdc7f-6dcb-56ec-b7cb-b870760c7bcf",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "wodods.xyz",
+      "pattern": "[domain-name:value = 'wodods.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

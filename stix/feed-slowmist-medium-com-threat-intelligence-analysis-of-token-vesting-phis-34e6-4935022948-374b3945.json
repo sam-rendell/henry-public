@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--3853b790-d050-5782-94c6-a5be0724c8d1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--50a4600d-1e66-5eed-adea-4e507eda0844",
+      "created": "2026-02-02T00:00:00.000Z",
+      "modified": "2026-02-02T00:00:00.000Z",
+      "name": "Threat Intelligence | Analysis of Token Vesting Phishing Poisoning",
+      "published": "2026-02-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3c9caee6-247c-5783-9326-429fa58f16f7",
+        "indicator--184a0cca-a6e2-599a-84d2-9b3efc50fa0d",
+        "indicator--4f6b77dc-fed2-560c-96ad-0d90efa433f5",
+        "indicator--88409b43-d2da-5d6c-807d-d503e200d415",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c9caee6-247c-5783-9326-429fa58f16f7",
+      "created": "2026-02-02T00:00:00.000Z",
+      "modified": "2026-02-02T00:00:00.000Z",
+      "name": "3e4d35903c51db3da8d4bd77491b5c181b7361aaf152609d03a1e2bb86faee43",
+      "pattern": "[file:hashes.'SHA-256' = '3e4d35903c51db3da8d4bd77491b5c181b7361aaf152609d03a1e2bb86faee43']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--184a0cca-a6e2-599a-84d2-9b3efc50fa0d",
+      "created": "2026-02-02T00:00:00.000Z",
+      "modified": "2026-02-02T00:00:00.000Z",
+      "name": "sevrrhst.com",
+      "pattern": "[domain-name:value = 'sevrrhst.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f6b77dc-fed2-560c-96ad-0d90efa433f5",
+      "created": "2026-02-02T00:00:00.000Z",
+      "modified": "2026-02-02T00:00:00.000Z",
+      "name": "stomcs.com",
+      "pattern": "[domain-name:value = 'stomcs.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88409b43-d2da-5d6c-807d-d503e200d415",
+      "created": "2026-02-02T00:00:00.000Z",
+      "modified": "2026-02-02T00:00:00.000Z",
+      "name": "tattomc.com",
+      "pattern": "[domain-name:value = 'tattomc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-02-02T00:00:00.000Z",
+      "modified": "2026-02-02T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

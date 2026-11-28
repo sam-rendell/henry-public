@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--21fd79fb-cc0e-5595-ba42-b90ad4dc390a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c1b919f5-906a-56c9-80a7-06cdf45bfb22",
+      "created": "2025-07-01T00:00:00.000Z",
+      "modified": "2025-07-01T00:00:00.000Z",
+      "name": "Kimsuky Passport-Themed Attack: Analysis of Malware for Stealing Personal Information (2025.6.18)",
+      "published": "2025-07-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0f4205aa-9f4f-54a6-839f-2637db6979fc",
+        "indicator--166e93cf-344a-5c55-a188-651c415e835a",
+        "indicator--a274f908-c6d6-5058-916a-9c426273540e",
+        "indicator--ef3f6069-a8a4-5049-9a49-adf7e28bd6f2",
+        "indicator--bf7b12f5-36fe-5060-9749-de66ff616e80",
+        "indicator--2073e12b-c76b-565d-b7b4-6304d6efcfc0",
+        "indicator--994148bb-01f6-500f-855e-39b72486f638",
+        "indicator--92a00b6e-ef33-57ec-a7d9-eac3baa61534",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f4205aa-9f4f-54a6-839f-2637db6979fc",
+      "created": "2025-07-01T00:00:00.000Z",
+      "modified": "2025-07-01T00:00:00.000Z",
+      "name": "0e75a7d2077c13eb5c8b1329ea3b254d56b1b9210bacf5998ead7c17e62d1247",
+      "pattern": "[file:hashes.'SHA-256' = '0e75a7d2077c13eb5c8b1329ea3b254d56b1b9210bacf5998ead7c17e62d1247']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--166e93cf-344a-5c55-a188-651c415e835a",
+      "created": "2025-07-01T00:00:00.000Z",
+      "modified": "2025-07-01T00:00:00.000Z",
+      "name": "3480dd059adb53a6be9d063d16f6f22692c009d1",
+      "pattern": "[file:hashes.'SHA-1' = '3480dd059adb53a6be9d063d16f6f22692c009d1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a274f908-c6d6-5058-916a-9c426273540e",
+      "created": "2025-07-01T00:00:00.000Z",
+      "modified": "2025-07-01T00:00:00.000Z",
+      "name": "c0b47dc97cf9552b564cb227b6de12c3",
+      "pattern": "[file:hashes.MD5 = 'c0b47dc97cf9552b564cb227b6de12c3']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef3f6069-a8a4-5049-9a49-adf7e28bd6f2",
+      "created": "2025-07-01T00:00:00.000Z",
+      "modified": "2025-07-01T00:00:00.000Z",
+      "name": "http://knees.nidnaver.cloud/free0510/view.php?name=",
+      "pattern": "[url:value = 'http://knees.nidnaver.cloud/free0510/view.php?name=']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf7b12f5-36fe-5060-9749-de66ff616e80",
+      "created": "2025-07-01T00:00:00.000Z",
+      "modified": "2025-07-01T00:00:00.000Z",
+      "name": "http://toes.nidnaver.cloud/free0510/dn.php",
+      "pattern": "[url:value = 'http://toes.nidnaver.cloud/free0510/dn.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2073e12b-c76b-565d-b7b4-6304d6efcfc0",
+      "created": "2025-07-01T00:00:00.000Z",
+      "modified": "2025-07-01T00:00:00.000Z",
+      "name": "http://toes.nidnaver.cloud/free0510/dn.php?",
+      "pattern": "[url:value = 'http://toes.nidnaver.cloud/free0510/dn.php?']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--994148bb-01f6-500f-855e-39b72486f638",
+      "created": "2025-07-01T00:00:00.000Z",
+      "modified": "2025-07-01T00:00:00.000Z",
+      "name": "knees.nidnaver.cloud",
+      "pattern": "[domain-name:value = 'knees.nidnaver.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92a00b6e-ef33-57ec-a7d9-eac3baa61534",
+      "created": "2025-07-01T00:00:00.000Z",
+      "modified": "2025-07-01T00:00:00.000Z",
+      "name": "toes.nidnaver.cloud",
+      "pattern": "[domain-name:value = 'toes.nidnaver.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-07-01T00:00:00.000Z",
+      "modified": "2025-07-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-07-01T00:00:00.000Z",
+      "modified": "2025-07-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

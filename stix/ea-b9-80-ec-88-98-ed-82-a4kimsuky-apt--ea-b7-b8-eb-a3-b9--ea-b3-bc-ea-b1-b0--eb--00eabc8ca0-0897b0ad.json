@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--f203bc51-cedf-554d-ba7e-9306c7993a9d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0fafb23b-fb93-524c-b65b-6f4c43b874fa",
+      "created": "2020-06-11T00:00:00.000Z",
+      "modified": "2020-06-11T00:00:00.000Z",
+      "name": "Kimsuky APT group uses past Lazarus doc attack methods",
+      "published": "2020-06-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--55d02b15-b28e-5f30-bc39-73da66d9d600",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55d02b15-b28e-5f30-bc39-73da66d9d600",
+      "created": "2020-06-11T00:00:00.000Z",
+      "modified": "2020-06-11T00:00:00.000Z",
+      "name": "wave.posadadesantiago.com",
+      "pattern": "[domain-name:value = 'wave.posadadesantiago.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-06-11T00:00:00.000Z",
+      "modified": "2020-06-11T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

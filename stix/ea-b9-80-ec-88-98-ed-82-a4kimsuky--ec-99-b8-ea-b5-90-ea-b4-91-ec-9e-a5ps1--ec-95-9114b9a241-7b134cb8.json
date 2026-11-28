@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--4f778d24-ea29-5e3f-847a-c0f39cd7c8f2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--68b0a3de-3975-53c5-a995-0a69ba91a614",
+      "created": "2025-09-03T00:00:00.000Z",
+      "modified": "2025-09-03T00:00:00.000Z",
+      "name": "Kimsuky Diplomatic Plaza.ps1 Malware Analysis and Security Guidelines, ESET Detection PowerShell/Kimsuky.AX",
+      "published": "2025-09-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d1555997-dd1b-5168-bcbe-0d7be182678d",
+        "indicator--0e717e2f-4aee-578a-8e9f-0595ce5ff0c0",
+        "indicator--feccdd14-2449-5dc7-aa1a-864eaba41c43",
+        "indicator--8f7311f5-131d-5fbd-922d-c31fbe52e1cc",
+        "indicator--dfb9323e-fd73-5570-b21a-282e8ce1e407",
+        "indicator--4eb844cc-6305-5e73-ab62-f2dfdd4f497c",
+        "indicator--f17a2492-0ea1-5fac-a264-731efcd9fb7d",
+        "indicator--32c2c5a4-b2c5-5ce3-9e76-8397cd999128",
+        "indicator--7554d14c-56bc-51b2-a75b-8acbccb45c40",
+        "indicator--f4850935-0afe-5d85-8e3b-fe01e1e504dc",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1555997-dd1b-5168-bcbe-0d7be182678d",
+      "created": "2025-09-03T00:00:00.000Z",
+      "modified": "2025-09-03T00:00:00.000Z",
+      "name": "208.67.222.220",
+      "pattern": "[ipv4-addr:value = '208.67.222.220']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e717e2f-4aee-578a-8e9f-0595ce5ff0c0",
+      "created": "2025-09-03T00:00:00.000Z",
+      "modified": "2025-09-03T00:00:00.000Z",
+      "name": "3f0a89e8b1d4ab1b901c3bce93a8eae460ff1420",
+      "pattern": "[file:hashes.'SHA-1' = '3f0a89e8b1d4ab1b901c3bce93a8eae460ff1420']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--feccdd14-2449-5dc7-aa1a-864eaba41c43",
+      "created": "2025-09-03T00:00:00.000Z",
+      "modified": "2025-09-03T00:00:00.000Z",
+      "name": "89a6d3392668ba1b765a5ebcc8ac5045fffe8b6ef431004cba352868424a5cc3",
+      "pattern": "[file:hashes.'SHA-256' = '89a6d3392668ba1b765a5ebcc8ac5045fffe8b6ef431004cba352868424a5cc3']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f7311f5-131d-5fbd-922d-c31fbe52e1cc",
+      "created": "2025-09-03T00:00:00.000Z",
+      "modified": "2025-09-03T00:00:00.000Z",
+      "name": "8ef331da6a71931c8843488c6d13a1a2",
+      "pattern": "[file:hashes.MD5 = '8ef331da6a71931c8843488c6d13a1a2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dfb9323e-fd73-5570-b21a-282e8ce1e407",
+      "created": "2025-09-03T00:00:00.000Z",
+      "modified": "2025-09-03T00:00:00.000Z",
+      "name": "https://koreadiplomacyplaza.kro.kr/pprb/pm/d(.0php?newpa=myappfest",
+      "pattern": "[url:value = 'https://koreadiplomacyplaza.kro.kr/pprb/pm/d(.0php?newpa=myappfest']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4eb844cc-6305-5e73-ab62-f2dfdd4f497c",
+      "created": "2025-09-03T00:00:00.000Z",
+      "modified": "2025-09-03T00:00:00.000Z",
+      "name": "https://koreadiplomacyplaza.kro.kr/pprb/pm/d.php?newpa=attach",
+      "pattern": "[url:value = 'https://koreadiplomacyplaza.kro.kr/pprb/pm/d.php?newpa=attach']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f17a2492-0ea1-5fac-a264-731efcd9fb7d",
+      "created": "2025-09-03T00:00:00.000Z",
+      "modified": "2025-09-03T00:00:00.000Z",
+      "name": "https://koreadiplomacyplaza.kro.kr/pprb/pm/d.php?newpa=myapp",
+      "pattern": "[url:value = 'https://koreadiplomacyplaza.kro.kr/pprb/pm/d.php?newpa=myapp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32c2c5a4-b2c5-5ce3-9e76-8397cd999128",
+      "created": "2025-09-03T00:00:00.000Z",
+      "modified": "2025-09-03T00:00:00.000Z",
+      "name": "https://koreadiplomacyplaza.kro.kr/pprb/pm/d.php?newpa=sch",
+      "pattern": "[url:value = 'https://koreadiplomacyplaza.kro.kr/pprb/pm/d.php?newpa=sch']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7554d14c-56bc-51b2-a75b-8acbccb45c40",
+      "created": "2025-09-03T00:00:00.000Z",
+      "modified": "2025-09-03T00:00:00.000Z",
+      "name": "koreadiplomacyplaza.kro.kr",
+      "pattern": "[domain-name:value = 'koreadiplomacyplaza.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4850935-0afe-5d85-8e3b-fe01e1e504dc",
+      "created": "2025-09-03T00:00:00.000Z",
+      "modified": "2025-09-03T00:00:00.000Z",
+      "name": "oxapi.com",
+      "pattern": "[domain-name:value = 'oxapi.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-09-03T00:00:00.000Z",
+      "modified": "2025-09-03T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

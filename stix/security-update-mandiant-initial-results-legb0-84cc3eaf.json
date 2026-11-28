@@ -1,0 +1,105 @@
+{
+  "type": "bundle",
+  "id": "bundle--0f3f14dc-67ee-5075-9440-7acca956d152",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f50af712-10c6-50ec-b501-e72b9279479a",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "Security Update Mandiant Initial Results",
+      "published": "2023-04-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--eede465e-e83e-5b2e-a741-d1b20bf15ae8",
+        "indicator--726bab2d-d4a8-5543-9c50-91ee41331d1e",
+        "indicator--8a2c4d3d-e277-53e6-8635-e72ebf3e7c3b",
+        "indicator--8fd2904e-730f-5939-aede-38f9f5ab4773",
+        "indicator--649e102a-e0ea-5439-b36d-53e51c082087",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eede465e-e83e-5b2e-a741-d1b20bf15ae8",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "akamaicontainer.com",
+      "pattern": "[domain-name:value = 'akamaicontainer.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--726bab2d-d4a8-5543-9c50-91ee41331d1e",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "azureonlinecloud.com",
+      "pattern": "[domain-name:value = 'azureonlinecloud.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a2c4d3d-e277-53e6-8635-e72ebf3e7c3b",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "d9d19abffc2c7dac11a16745f4aea44f",
+      "pattern": "[file:hashes.MD5 = 'd9d19abffc2c7dac11a16745f4aea44f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fd2904e-730f-5939-aede-38f9f5ab4773",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "journalide.org",
+      "pattern": "[domain-name:value = 'journalide.org']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--649e102a-e0ea-5439-b36d-53e51c082087",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "msboxonline.com",
+      "pattern": "[domain-name:value = 'msboxonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "Golden Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

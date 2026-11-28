@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--68f632aa-ab7e-54f5-a7c6-b8878d42360e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cd5aca7b-1df6-5fa6-9978-f6dd81d9826d",
+      "created": "2025-02-19T00:00:00.000Z",
+      "modified": "2025-02-19T00:00:00.000Z",
+      "name": "DPRK DriverEasy & ChromeUpdate Deep Dive",
+      "published": "2025-02-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5e512e44-5ca5-5600-b7cc-835472dfe1dd",
+        "indicator--b2804e65-f7dd-5e0d-9723-01985a24046f",
+        "indicator--81e6419d-1672-542a-b0cb-61aa00a522c7",
+        "indicator--a5d4614a-1ad7-503f-bfc7-dce3fdf3e3fa",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e512e44-5ca5-5600-b7cc-835472dfe1dd",
+      "created": "2025-02-19T00:00:00.000Z",
+      "modified": "2025-02-19T00:00:00.000Z",
+      "name": "3c4becde20e618efb209f97581e9ab6bf00cbd63f51f4ebd5677e352c57e992a",
+      "pattern": "[file:hashes.'SHA-256' = '3c4becde20e618efb209f97581e9ab6bf00cbd63f51f4ebd5677e352c57e992a']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2804e65-f7dd-5e0d-9723-01985a24046f",
+      "created": "2025-02-19T00:00:00.000Z",
+      "modified": "2025-02-19T00:00:00.000Z",
+      "name": "8df4d196cea4b10fe5b3e3086a9b0e3cbfb522ee6c9ddb3777b621d942ed9e2f",
+      "pattern": "[file:hashes.'SHA-256' = '8df4d196cea4b10fe5b3e3086a9b0e3cbfb522ee6c9ddb3777b621d942ed9e2f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81e6419d-1672-542a-b0cb-61aa00a522c7",
+      "created": "2025-02-19T00:00:00.000Z",
+      "modified": "2025-02-19T00:00:00.000Z",
+      "name": "b72653bf747b962c67a5999afbc1d9156e1758e4ad959412ed7385abaedb21b6",
+      "pattern": "[file:hashes.'SHA-256' = 'b72653bf747b962c67a5999afbc1d9156e1758e4ad959412ed7385abaedb21b6']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5d4614a-1ad7-503f-bfc7-dce3fdf3e3fa",
+      "created": "2025-02-19T00:00:00.000Z",
+      "modified": "2025-02-19T00:00:00.000Z",
+      "name": "e1bdb6a878dc5a81a74f7178259571d6c1c89fd8163185e6ccc61732d64b6338",
+      "pattern": "[file:hashes.'SHA-256' = 'e1bdb6a878dc5a81a74f7178259571d6c1c89fd8163185e6ccc61732d64b6338']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-02-19T00:00:00.000Z",
+      "modified": "2025-02-19T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-02-19T00:00:00.000Z",
+      "modified": "2025-02-19T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

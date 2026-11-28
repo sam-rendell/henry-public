@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--bb883687-f993-59c1-9fbc-588c3b747b42",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--41b26965-34a1-5775-bce6-cb0be44f1bf3",
+      "created": "2026-09-02T00:00:00.000Z",
+      "modified": "2026-09-02T00:00:00.000Z",
+      "name": "Malicious code executed on clone between 2026-08-29 and 2026-09-02",
+      "published": "2026-09-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--212a2e61-0bef-5c89-a112-c2a9a2f563d7",
+        "indicator--b387ab77-aba9-5c5f-bc10-bb8f798ed363",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--212a2e61-0bef-5c89-a112-c2a9a2f563d7",
+      "created": "2026-09-02T00:00:00.000Z",
+      "modified": "2026-09-02T00:00:00.000Z",
+      "name": "9cb1eab50557991212b84ea52977257f8392274e",
+      "pattern": "[file:hashes.'SHA-1' = '9cb1eab50557991212b84ea52977257f8392274e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b387ab77-aba9-5c5f-bc10-bb8f798ed363",
+      "created": "2026-09-02T00:00:00.000Z",
+      "modified": "2026-09-02T00:00:00.000Z",
+      "name": "cc50ab807e333f55192150c14fd0116407d45ff0",
+      "pattern": "[file:hashes.'SHA-1' = 'cc50ab807e333f55192150c14fd0116407d45ff0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-09-02T00:00:00.000Z",
+      "modified": "2026-09-02T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

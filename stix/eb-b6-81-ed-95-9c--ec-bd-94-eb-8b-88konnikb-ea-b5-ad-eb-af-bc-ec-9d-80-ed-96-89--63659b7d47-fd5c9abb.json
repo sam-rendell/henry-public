@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--c48db868-c8d5-5813-9719-3997f7a139df",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7a919721-b009-5c1e-b4d3-e10eab69b59d",
+      "created": "2025-05-26T00:00:00.000Z",
+      "modified": "2025-05-26T00:00:00.000Z",
+      "name": "namestring: hwp File",
+      "published": "2025-05-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e0cf2345-65e7-5c06-8f9b-35d272238c87",
+        "indicator--05736af2-3458-50fb-bf7d-02f81768e10c",
+        "indicator--5e9fcf36-e054-5019-965c-259e9c2ead3d",
+        "indicator--df553423-9a1e-5cbb-8fd7-f323f8480496",
+        "indicator--d82e6e97-2da7-5cbc-9188-145af77a4d3c",
+        "indicator--039def6d-d936-57aa-b6dd-1510e27d84d6",
+        "indicator--eb03c547-7d86-5446-ba1d-7aad61c0f35d",
+        "indicator--5234ba33-2f9f-5bf8-bc1e-9341dc6f9522",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0cf2345-65e7-5c06-8f9b-35d272238c87",
+      "created": "2025-05-26T00:00:00.000Z",
+      "modified": "2025-05-26T00:00:00.000Z",
+      "name": "135696c7a5b543ce2ab4a6aac7615d4fdce261c3c7097bea738ba46bcd948660",
+      "pattern": "[file:hashes.'SHA-256' = '135696c7a5b543ce2ab4a6aac7615d4fdce261c3c7097bea738ba46bcd948660']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05736af2-3458-50fb-bf7d-02f81768e10c",
+      "created": "2025-05-26T00:00:00.000Z",
+      "modified": "2025-05-26T00:00:00.000Z",
+      "name": "305246b52f043f021761f7010fe5794fca3c88bc",
+      "pattern": "[file:hashes.'SHA-1' = '305246b52f043f021761f7010fe5794fca3c88bc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e9fcf36-e054-5019-965c-259e9c2ead3d",
+      "created": "2025-05-26T00:00:00.000Z",
+      "modified": "2025-05-26T00:00:00.000Z",
+      "name": "6a4c3256ff063f67d3251d6dd8229931",
+      "pattern": "[file:hashes.MD5 = '6a4c3256ff063f67d3251d6dd8229931']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df553423-9a1e-5cbb-8fd7-f323f8480496",
+      "created": "2025-05-26T00:00:00.000Z",
+      "modified": "2025-05-26T00:00:00.000Z",
+      "name": "di3726.zip",
+      "pattern": "[domain-name:value = 'di3726.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d82e6e97-2da7-5cbc-9188-145af77a4d3c",
+      "created": "2025-05-26T00:00:00.000Z",
+      "modified": "2025-05-26T00:00:00.000Z",
+      "name": "https://www.rayanlynch.com/wp-includes/js/common/inc/get.php?ra=iew&zw=lk0100",
+      "pattern": "[url:value = 'https://www.rayanlynch.com/wp-includes/js/common/inc/get.php?ra=iew&zw=lk0100']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--039def6d-d936-57aa-b6dd-1510e27d84d6",
+      "created": "2025-05-26T00:00:00.000Z",
+      "modified": "2025-05-26T00:00:00.000Z",
+      "name": "https://www.rayanlynch.com/wp-includes/js/common/src/list.php?f=%computername%.txt",
+      "pattern": "[url:value = 'https://www.rayanlynch.com/wp-includes/js/common/src/list.php?f=%computername%.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb03c547-7d86-5446-ba1d-7aad61c0f35d",
+      "created": "2025-05-26T00:00:00.000Z",
+      "modified": "2025-05-26T00:00:00.000Z",
+      "name": "https://www.rayanlynch.com/wp-includes/js/common/src/upload.php",
+      "pattern": "[url:value = 'https://www.rayanlynch.com/wp-includes/js/common/src/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5234ba33-2f9f-5bf8-bc1e-9341dc6f9522",
+      "created": "2025-05-26T00:00:00.000Z",
+      "modified": "2025-05-26T00:00:00.000Z",
+      "name": "rayanlynch.com",
+      "pattern": "[domain-name:value = 'rayanlynch.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-05-26T00:00:00.000Z",
+      "modified": "2025-05-26T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-05-26T00:00:00.000Z",
+      "modified": "2025-05-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

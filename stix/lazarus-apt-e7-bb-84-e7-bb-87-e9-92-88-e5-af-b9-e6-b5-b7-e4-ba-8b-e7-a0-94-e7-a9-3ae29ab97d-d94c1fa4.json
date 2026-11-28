@@ -1,0 +1,69 @@
+{
+  "type": "bundle",
+  "id": "bundle--1ec99aa4-a26a-5223-9d0e-aba01fba5167",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8c3c1941-2fdd-5a0c-bfa5-d646f375e5d4",
+      "created": "2024-02-27T00:00:00.000Z",
+      "modified": "2024-02-27T00:00:00.000Z",
+      "name": "Lazarus APT cyberattack campaign against maritime research organizations",
+      "published": "2024-02-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8173298b-65b5-5e79-a756-6adf505e27df",
+        "indicator--6c6f9ab6-9303-5b68-bb14-0699adfafd39",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8173298b-65b5-5e79-a756-6adf505e27df",
+      "created": "2024-02-27T00:00:00.000Z",
+      "modified": "2024-02-27T00:00:00.000Z",
+      "name": "connection.lockscreen.kro.kr",
+      "pattern": "[domain-name:value = 'connection.lockscreen.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c6f9ab6-9303-5b68-bb14-0699adfafd39",
+      "created": "2024-02-27T00:00:00.000Z",
+      "modified": "2024-02-27T00:00:00.000Z",
+      "name": "lockscreen.kro.kr",
+      "pattern": "[domain-name:value = 'lockscreen.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2024-02-27T00:00:00.000Z",
+      "modified": "2024-02-27T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2024-02-27T00:00:00.000Z",
+      "modified": "2024-02-27T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-02-27T00:00:00.000Z",
+      "modified": "2024-02-27T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

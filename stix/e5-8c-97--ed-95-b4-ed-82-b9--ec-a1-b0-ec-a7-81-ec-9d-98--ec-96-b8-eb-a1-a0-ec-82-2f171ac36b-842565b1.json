@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--31c1a29d-e887-56ba-ac79-e4f522896a16",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f03cf29c-d9b4-5715-804f-eeba51bbb9ae",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "Warning on spear-phishing attacks by a North Korean hacking group impersonating media organizations",
+      "published": "2025-08-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d6bc4334-a113-5a61-b078-e69b3de1738a",
+        "indicator--d40ab1fe-68ff-5f3c-8c4c-ddb4af588f5c",
+        "indicator--8f55cd82-f635-5742-9844-fda15259bacf",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6bc4334-a113-5a61-b078-e69b3de1738a",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "08ea68fba0a2bed73b44d962712d0371",
+      "pattern": "[file:hashes.MD5 = '08ea68fba0a2bed73b44d962712d0371']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d40ab1fe-68ff-5f3c-8c4c-ddb4af588f5c",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "8e6298c3b0ed49dc37cc4c9995f4a7c2",
+      "pattern": "[file:hashes.MD5 = '8e6298c3b0ed49dc37cc4c9995f4a7c2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f55cd82-f635-5742-9844-fda15259bacf",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "f9221d81b6c672ebebd2e1a1f59ad1cc",
+      "pattern": "[file:hashes.MD5 = 'f9221d81b6c672ebebd2e1a1f59ad1cc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

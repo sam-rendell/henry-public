@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--0f1480b8-38fe-5687-8675-3ac1523ab5b3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bd1c4844-55fd-5430-9eb6-1123c415ab22",
+      "created": "2024-12-18T00:00:00.000Z",
+      "modified": "2024-12-18T00:00:00.000Z",
+      "name": "Sample Analysis of Kimsuky's Attacks - iso",
+      "published": "2024-12-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2e759611-83bc-5f51-916f-5886a60ac567",
+        "indicator--adf8559e-2e69-544c-8847-9c378a65b0e6",
+        "indicator--5c904bbd-d2da-5c65-a741-142979905d9c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e759611-83bc-5f51-916f-5886a60ac567",
+      "created": "2024-12-18T00:00:00.000Z",
+      "modified": "2024-12-18T00:00:00.000Z",
+      "name": "296650b7faefae250ba871f043551b91",
+      "pattern": "[file:hashes.MD5 = '296650b7faefae250ba871f043551b91']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--adf8559e-2e69-544c-8847-9c378a65b0e6",
+      "created": "2024-12-18T00:00:00.000Z",
+      "modified": "2024-12-18T00:00:00.000Z",
+      "name": "http://trusteer.ink/rapport/d.php?na=battmp",
+      "pattern": "[url:value = 'http://trusteer.ink/rapport/d.php?na=battmp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c904bbd-d2da-5c65-a741-142979905d9c",
+      "created": "2024-12-18T00:00:00.000Z",
+      "modified": "2024-12-18T00:00:00.000Z",
+      "name": "trusteer.ink",
+      "pattern": "[domain-name:value = 'trusteer.ink']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-12-18T00:00:00.000Z",
+      "modified": "2024-12-18T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-12-18T00:00:00.000Z",
+      "modified": "2024-12-18T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--06f53fa4-a072-5474-a94c-8fe52170410d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2a3c55fa-e51c-5b4f-a85e-5e5f021dadbe",
+      "created": "2020-07-24T00:00:00.000Z",
+      "modified": "2020-07-24T00:00:00.000Z",
+      "name": "HWP malware distributed as an origin investigation self-inspection checklist",
+      "published": "2020-07-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9d5756d6-5bc5-5b38-8e50-15c6e115639a",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d5756d6-5bc5-5b38-8e50-15c6e115639a",
+      "created": "2020-07-24T00:00:00.000Z",
+      "modified": "2020-07-24T00:00:00.000Z",
+      "name": "http://nextlevelliving.pro/wp-content/uploads/js_composer/images/8c206b81-f5b1-4242-84d3-237ce728ff35.php",
+      "pattern": "[url:value = 'http://nextlevelliving.pro/wp-content/uploads/js_composer/images/8c206b81-f5b1-4242-84d3-237ce728ff35.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-07-24T00:00:00.000Z",
+      "modified": "2020-07-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--428c0c47-ed90-52fe-9316-b825b78227af",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a813023e-3280-53f9-b5e8-9505f1abfd23",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "Malware Created by North Korea's APT Kimsuky - system_first.ps1 (2024.11.27)",
+      "published": "2024-12-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--17f93b52-1ee9-581b-9bf8-246201ffc085",
+        "indicator--08320339-fb39-50b7-8d05-ef70207c508f",
+        "indicator--48d51fda-a907-5ef3-91b0-613e1a6eaffd",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17f93b52-1ee9-581b-9bf8-246201ffc085",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "60cdedb45513069a5d67310529966681bd0b4663",
+      "pattern": "[file:hashes.'SHA-1' = '60cdedb45513069a5d67310529966681bd0b4663']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08320339-fb39-50b7-8d05-ef70207c508f",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "e598db51ddee48b7c351b68aebf76ebf",
+      "pattern": "[file:hashes.MD5 = 'e598db51ddee48b7c351b68aebf76ebf']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48d51fda-a907-5ef3-91b0-613e1a6eaffd",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "ed55bb081d0e4dfeefd7af35dbb0a0481be192d3d0759631c951f7d6d5737749",
+      "pattern": "[file:hashes.'SHA-256' = 'ed55bb081d0e4dfeefd7af35dbb0a0481be192d3d0759631c951f7d6d5737749']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

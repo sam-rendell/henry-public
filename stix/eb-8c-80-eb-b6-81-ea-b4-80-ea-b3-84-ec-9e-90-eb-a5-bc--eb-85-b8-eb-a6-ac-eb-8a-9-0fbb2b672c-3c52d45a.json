@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--80929053-0d60-583c-8749-74db7a15153a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c075d97b-934f-50bb-99f4-63561673e6f1",
+      "created": "2025-06-09T00:00:00.000Z",
+      "modified": "2025-06-09T00:00:00.000Z",
+      "name": "Malware Created by North Korean Hacking Group Reaper Targeting People Involved in North Korea Affairs - National Intelligence and Counterintelligence Manuscript.lnk (2025.6.3)",
+      "published": "2025-06-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0f7f9f40-ac4c-5528-bd8e-b2b7993bb782",
+        "indicator--27fe351f-b156-5947-8b05-76b731aa4c5b",
+        "indicator--4922dbb3-f4fe-592f-bbd1-412e923ed662",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f7f9f40-ac4c-5528-bd8e-b2b7993bb782",
+      "created": "2025-06-09T00:00:00.000Z",
+      "modified": "2025-06-09T00:00:00.000Z",
+      "name": "543e3b4b74257c3ffcd45dcdd8c842489a82bc07",
+      "pattern": "[file:hashes.'SHA-1' = '543e3b4b74257c3ffcd45dcdd8c842489a82bc07']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27fe351f-b156-5947-8b05-76b731aa4c5b",
+      "created": "2025-06-09T00:00:00.000Z",
+      "modified": "2025-06-09T00:00:00.000Z",
+      "name": "90bf1f20f962d04f8ae3f936d0f9046da28a75fa2fb37f267ff0453f272c60a0",
+      "pattern": "[file:hashes.'SHA-256' = '90bf1f20f962d04f8ae3f936d0f9046da28a75fa2fb37f267ff0453f272c60a0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4922dbb3-f4fe-592f-bbd1-412e923ed662",
+      "created": "2025-06-09T00:00:00.000Z",
+      "modified": "2025-06-09T00:00:00.000Z",
+      "name": "f6d72abf9ca654a20bbaf23ea1c10a55",
+      "pattern": "[file:hashes.MD5 = 'f6d72abf9ca654a20bbaf23ea1c10a55']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-06-09T00:00:00.000Z",
+      "modified": "2025-06-09T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-06-09T00:00:00.000Z",
+      "modified": "2025-06-09T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

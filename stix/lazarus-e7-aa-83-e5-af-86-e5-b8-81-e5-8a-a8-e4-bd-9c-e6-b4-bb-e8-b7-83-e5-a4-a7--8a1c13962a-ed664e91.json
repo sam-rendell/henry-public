@@ -1,0 +1,177 @@
+{
+  "type": "bundle",
+  "id": "bundle--462c570c-61e4-5aa1-b7ef-dbb35817f4ed",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fccecbfc-0ee6-51fd-a6c6-541adc5c5a7f",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "Lazarus Cryptocurrency Theft Activity Remains Active, with Many Assets Still Alive",
+      "published": "2024-10-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e34cd1fb-1620-557d-af8d-b34d60c78ae4",
+        "indicator--15390844-255f-5156-a26a-51a4d2df62d3",
+        "indicator--973d5e0d-c77c-5898-80f5-a4da31902ad3",
+        "indicator--b99a4de2-83dd-590a-9bac-5d9d79312117",
+        "indicator--4bf24cc4-5ce6-5f97-bfc7-350065eb05b7",
+        "indicator--4fe6deb8-c62f-54dd-bedd-51ce744f4bd3",
+        "indicator--b960b251-b370-5e1a-82a2-2b4ef0a78480",
+        "indicator--ba33e00f-0d4e-5955-9b1b-ef31d5639da2",
+        "indicator--16ecef40-1ca5-532c-b141-e751a30e9189",
+        "indicator--58bb925b-e421-50d3-af77-210c587c1e19",
+        "indicator--ad274239-cbb3-5626-81a0-444825023ab5",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e34cd1fb-1620-557d-af8d-b34d60c78ae4",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "185.235.241.208",
+      "pattern": "[ipv4-addr:value = '185.235.241.208']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15390844-255f-5156-a26a-51a4d2df62d3",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "36cac29ff3c503c2123514ea903836d5ad81067508a8e16f7947e3e675a08670",
+      "pattern": "[file:hashes.'SHA-256' = '36cac29ff3c503c2123514ea903836d5ad81067508a8e16f7947e3e675a08670']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--973d5e0d-c77c-5898-80f5-a4da31902ad3",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "5cce14436b3ae5315feec2e12ce6121186f597b3",
+      "pattern": "[file:hashes.'SHA-1' = '5cce14436b3ae5315feec2e12ce6121186f597b3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b99a4de2-83dd-590a-9bac-5d9d79312117",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "8ebca0b7ef7dbfc14da3ee39f478e880",
+      "pattern": "[file:hashes.MD5 = '8ebca0b7ef7dbfc14da3ee39f478e880']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4bf24cc4-5ce6-5f97-bfc7-350065eb05b7",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "hirog.io",
+      "pattern": "[domain-name:value = 'hirog.io']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fe6deb8-c62f-54dd-bedd-51ce744f4bd3",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "http://185.235.241.208:1224",
+      "pattern": "[url:value = 'http://185.235.241.208:1224']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b960b251-b370-5e1a-82a2-2b4ef0a78480",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "http://185.235.241.208:1224/brow/99/root",
+      "pattern": "[url:value = 'http://185.235.241.208:1224/brow/99/root']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba33e00f-0d4e-5955-9b1b-ef31d5639da2",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "http://185.235.241.208:1224/client/99",
+      "pattern": "[url:value = 'http://185.235.241.208:1224/client/99']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16ecef40-1ca5-532c-b141-e751a30e9189",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "http://185.235.241.208:1224/mclip/99/root",
+      "pattern": "[url:value = 'http://185.235.241.208:1224/mclip/99/root']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58bb925b-e421-50d3-af77-210c587c1e19",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "http://185.235.241.208:1224/payload/99/root",
+      "pattern": "[url:value = 'http://185.235.241.208:1224/payload/99/root']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad274239-cbb3-5626-81a0-444825023ab5",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "http://185.235.241.208:1224/uploads",
+      "pattern": "[url:value = 'http://185.235.241.208:1224/uploads']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

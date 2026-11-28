@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--0796ee64-daa1-5f2c-bc19-1d5953edb556",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--43e247a4-914d-5d1f-b7ff-3a635370116a",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "VS Code Tasks Abuse by Contagious Interview (DPRK)",
+      "published": "2026-01-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ad0335c6-10f9-5fb0-95f9-fca029c0a54a",
+        "indicator--c922e6c9-ad96-501d-b67d-c4934deb148e",
+        "indicator--debac7cf-afe7-5282-957c-fb4454ff29e0",
+        "indicator--7974e11b-cf5d-589a-8dd8-5c9ab976a807",
+        "indicator--ceb0b03f-e2d4-5f44-9ed8-294bcd0f724d",
+        "indicator--212dca0b-0964-5455-abf3-ec662db966e8",
+        "indicator--7a82eaf0-a37d-58f1-b4d4-22574daaf6d1",
+        "indicator--51ea0cbe-379f-5172-9a5b-304da5801420",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad0335c6-10f9-5fb0-95f9-fca029c0a54a",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "146.70.253.107",
+      "pattern": "[ipv4-addr:value = '146.70.253.107']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c922e6c9-ad96-501d-b67d-c4934deb148e",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "172.86.116.178",
+      "pattern": "[ipv4-addr:value = '172.86.116.178']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--debac7cf-afe7-5282-957c-fb4454ff29e0",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "b2040f01294c183945fdbe487022cf8e",
+      "pattern": "[file:hashes.MD5 = 'b2040f01294c183945fdbe487022cf8e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7974e11b-cf5d-589a-8dd8-5c9ab976a807",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "b38de9527e8ead69a8ead5ce52a9202d2b58b5b7",
+      "pattern": "[file:hashes.'SHA-1' = 'b38de9527e8ead69a8ead5ce52a9202d2b58b5b7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ceb0b03f-e2d4-5f44-9ed8-294bcd0f724d",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "chainlink-api-v3.com",
+      "pattern": "[domain-name:value = 'chainlink-api-v3.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--212dca0b-0964-5455-abf3-ec662db966e8",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "http://chainlink-api-v3.com/",
+      "pattern": "[url:value = 'http://chainlink-api-v3.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a82eaf0-a37d-58f1-b4d4-22574daaf6d1",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "http://chainlink-api-v3.com/api/service/token/b2040f01294c183945fdbe487022cf8e",
+      "pattern": "[url:value = 'http://chainlink-api-v3.com/api/service/token/b2040f01294c183945fdbe487022cf8e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--51ea0cbe-379f-5172-9a5b-304da5801420",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "https://bitbucket.org/0xmvptechlab/ctrading",
+      "pattern": "[url:value = 'https://bitbucket.org/0xmvptechlab/ctrading']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

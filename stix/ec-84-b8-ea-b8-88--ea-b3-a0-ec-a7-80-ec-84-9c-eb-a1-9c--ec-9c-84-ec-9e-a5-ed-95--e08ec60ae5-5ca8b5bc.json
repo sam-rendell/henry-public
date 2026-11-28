@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--53800c8c-5f11-5049-a1cd-6645d9b6db30",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e1560318-1058-5128-a7c3-99892b749124",
+      "created": "2025-05-27T00:00:00.000Z",
+      "modified": "2025-05-27T00:00:00.000Z",
+      "name": "( Document No : DT-20250527-001 )",
+      "published": "2025-05-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9bdeb0ec-d441-5094-8075-89be27e50afc",
+        "indicator--49447e38-371e-5b68-be19-619dc023d216",
+        "indicator--3c750e4d-436e-5cbf-8cb2-cdaf83099b10",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bdeb0ec-d441-5094-8075-89be27e50afc",
+      "created": "2025-05-27T00:00:00.000Z",
+      "modified": "2025-05-27T00:00:00.000Z",
+      "name": "cdn.glitch.global",
+      "pattern": "[domain-name:value = 'cdn.glitch.global']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49447e38-371e-5b68-be19-619dc023d216",
+      "created": "2025-05-27T00:00:00.000Z",
+      "modified": "2025-05-27T00:00:00.000Z",
+      "name": "lntzz.hopto.org",
+      "pattern": "[domain-name:value = 'lntzz.hopto.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c750e4d-436e-5cbf-8cb2-cdaf83099b10",
+      "created": "2025-05-27T00:00:00.000Z",
+      "modified": "2025-05-27T00:00:00.000Z",
+      "name": "qokfqb.freedynamicdns.org",
+      "pattern": "[domain-name:value = 'qokfqb.freedynamicdns.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-05-27T00:00:00.000Z",
+      "modified": "2025-05-27T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

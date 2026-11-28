@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--60f1b0a5-91ac-5f5f-b35d-c705bed238cd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c21bbc97-15b2-57c8-a854-28aad516207c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Investigator",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ce0d0c19-9dd9-51e8-9218-c935f193c5e2",
+        "indicator--65eb05b2-7bef-5ebf-8010-a8fc94cca149",
+        "indicator--a7d3afe1-7b48-558c-8d9c-3246e65e000a",
+        "indicator--1220a1da-4985-5a72-9b1a-70fa98704b6d",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce0d0c19-9dd9-51e8-9218-c935f193c5e2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http-cdoc.mail-service.r-e.kr",
+      "pattern": "[domain-name:value = 'http-cdoc.mail-service.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65eb05b2-7bef-5ebf-8010-a8fc94cca149",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http-ndoc.mail-service.r-e.kr",
+      "pattern": "[domain-name:value = 'http-ndoc.mail-service.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7d3afe1-7b48-558c-8d9c-3246e65e000a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https-cdoc.mail-service.r-e.kr",
+      "pattern": "[domain-name:value = 'https-cdoc.mail-service.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1220a1da-4985-5a72-9b1a-70fa98704b6d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https-ndoc.mail-service.r-e.kr",
+      "pattern": "[domain-name:value = 'https-ndoc.mail-service.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

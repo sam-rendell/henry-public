@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--ca5a25db-d7ff-53a2-82f1-664bd67b1b1f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--687f7152-578c-5490-b875-3004b1d00d2c",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "Suspected APT-C-55 (Kimsuky) organization uses commercial software Web Browser Password Viewer to carry out attacks",
+      "published": "2021-11-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8577b390-810c-517c-bf7f-4f80f095151a",
+        "indicator--d4cd1c9d-0edf-5cc1-b759-bd9a7c1db2aa",
+        "indicator--ed84f228-fb3a-5c9d-9b47-f4ff4b9a4c91",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8577b390-810c-517c-bf7f-4f80f095151a",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "5498c3eb2fb335aadcaf6c5d60560c5d2525997ba6af39b191f6092cb70a3aa6",
+      "pattern": "[file:hashes.'SHA-256' = '5498c3eb2fb335aadcaf6c5d60560c5d2525997ba6af39b191f6092cb70a3aa6']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4cd1c9d-0edf-5cc1-b759-bd9a7c1db2aa",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "56df55ef50e9b9c891437c7148a0764a",
+      "pattern": "[file:hashes.MD5 = '56df55ef50e9b9c891437c7148a0764a']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed84f228-fb3a-5c9d-9b47-f4ff4b9a4c91",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "6ae81464fa07cbe9ff288b05f3aefe50",
+      "pattern": "[file:hashes.MD5 = '6ae81464fa07cbe9ff288b05f3aefe50']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

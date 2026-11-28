@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--00693fc8-024e-5636-b134-e58ab9771a7e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2078ffbc-264a-522a-8f69-54865ee75d6d",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "New Kimsuky LNK Malware Uses Function-Specific C2 Servers",
+      "published": "2026-09-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f6a5e59b-3c60-5ae7-a021-c6b99d62d455",
+        "indicator--090c9bb6-3a7f-594b-8096-a0eeca74e02a",
+        "indicator--39bac419-f511-5e62-8079-6981b8ad8256",
+        "indicator--e420f8dc-4a13-59ba-b814-407554f2c983",
+        "indicator--c115a2d9-9663-52d1-b055-5de0388ea967",
+        "indicator--1c69f49e-defc-535f-aa51-7d63699d8f71",
+        "indicator--17c1c844-0c2b-5a28-abf4-488bc2f17627",
+        "indicator--f6f3c3ee-eb8e-532c-8120-c0471f2aec83",
+        "indicator--6bee56ce-7b8e-5fed-aa9b-a074c8fa111c",
+        "indicator--0e04c864-43a7-53e3-be02-d456437ca894",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6a5e59b-3c60-5ae7-a021-c6b99d62d455",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "0fc425836eb854914525302b59cb8300b709c3e51ad776455a7eb5e29356d4f3",
+      "pattern": "[file:hashes.'SHA-256' = '0fc425836eb854914525302b59cb8300b709c3e51ad776455a7eb5e29356d4f3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--090c9bb6-3a7f-594b-8096-a0eeca74e02a",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "5fe869d0d68086a231574f83a6c8c35e",
+      "pattern": "[file:hashes.MD5 = '5fe869d0d68086a231574f83a6c8c35e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39bac419-f511-5e62-8079-6981b8ad8256",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "a253fa2200e4ba4d64592d87db81b8f6",
+      "pattern": "[file:hashes.MD5 = 'a253fa2200e4ba4d64592d87db81b8f6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e420f8dc-4a13-59ba-b814-407554f2c983",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "a405090029b6b95a65a8884593dfe30d",
+      "pattern": "[file:hashes.MD5 = 'a405090029b6b95a65a8884593dfe30d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c115a2d9-9663-52d1-b055-5de0388ea967",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "c7d258f44b4a09850d7cb9a0142ea88e",
+      "pattern": "[file:hashes.MD5 = 'c7d258f44b4a09850d7cb9a0142ea88e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c69f49e-defc-535f-aa51-7d63699d8f71",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "free.pinggy.io",
+      "pattern": "[domain-name:value = 'free.pinggy.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17c1c844-0c2b-5a28-abf4-488bc2f17627",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "https://nafwo.wasmer.app/wp-content/uploads/init/?token=",
+      "pattern": "[url:value = 'https://nafwo.wasmer.app/wp-content/uploads/init/?token=']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6f3c3ee-eb8e-532c-8120-c0471f2aec83",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/pasco80/config/refs/heads/main",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/pasco80/config/refs/heads/main']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6bee56ce-7b8e-5fed-aa9b-a074c8fa111c",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/philipshub/download/refs/heads/main/",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/philipshub/download/refs/heads/main/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e04c864-43a7-53e3-be02-d456437ca894",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/philipshub/linkable/refs/heads/main",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/philipshub/linkable/refs/heads/main']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

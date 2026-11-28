@@ -1,0 +1,135 @@
+{
+  "type": "bundle",
+  "id": "bundle--a253732d-1a39-5358-92d6-3db115dedf52",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--59ece54f-3e23-5250-9488-0e907c7275e7",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "All the way north: The Konni APT organization uses themes related to the \"North Korea situation\" as bait to carry out continuous targeted attacks against Russia.",
+      "published": "2021-05-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e78315bd-5d50-5907-a2ff-084d6793102b",
+        "indicator--d3814f90-49aa-5e96-bd5d-6ac4a56093ef",
+        "indicator--b4a39e74-6968-5c36-b857-0de0ccfad2dc",
+        "indicator--b2235614-78e6-51e6-bef8-534c85855220",
+        "indicator--d202f72f-2da2-5768-81fe-79358ced3098",
+        "indicator--498c1745-a2bc-55d0-9925-ed85ad0cfa8f",
+        "indicator--79f86120-78f0-5a7b-a5a2-5c7377c1434a",
+        "indicator--2d11588f-97a3-5a1c-a6b0-d76f10cc02f0",
+        "indicator--f30d315d-bbcc-58f1-84f3-89bfc2287962",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e78315bd-5d50-5907-a2ff-084d6793102b",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "61594306ad5492e1d61f4f42387066a7",
+      "pattern": "[file:hashes.MD5 = '61594306ad5492e1d61f4f42387066a7']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3814f90-49aa-5e96-bd5d-6ac4a56093ef",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "7b13aa205a32cccb8d149e72cadeaeb2",
+      "pattern": "[file:hashes.MD5 = '7b13aa205a32cccb8d149e72cadeaeb2']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4a39e74-6968-5c36-b857-0de0ccfad2dc",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "879b5fca0f4e3d1769e37e738f3b89ba6de81d0f5f34b8bba6267f905b85318a",
+      "pattern": "[file:hashes.'SHA-256' = '879b5fca0f4e3d1769e37e738f3b89ba6de81d0f5f34b8bba6267f905b85318a']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2235614-78e6-51e6-bef8-534c85855220",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "b89e79ee9c4834177cbabba9b265910a6a55c7defd2863cc1699753dbfa342b8",
+      "pattern": "[file:hashes.'SHA-256' = 'b89e79ee9c4834177cbabba9b265910a6a55c7defd2863cc1699753dbfa342b8']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d202f72f-2da2-5768-81fe-79358ced3098",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "baboivan.scienceontheweb.net",
+      "pattern": "[domain-name:value = 'baboivan.scienceontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--498c1745-a2bc-55d0-9925-ed85ad0cfa8f",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "dragon-pig.onlinewebshop.net",
+      "pattern": "[domain-name:value = 'dragon-pig.onlinewebshop.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79f86120-78f0-5a7b-a5a2-5c7377c1434a",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "http://baboivan.scienceontheweb.net",
+      "pattern": "[url:value = 'http://baboivan.scienceontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d11588f-97a3-5a1c-a6b0-d76f10cc02f0",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "http://dragon-pig.onlinewebshop.net/kb2999379.txt",
+      "pattern": "[url:value = 'http://dragon-pig.onlinewebshop.net/kb2999379.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f30d315d-bbcc-58f1-84f3-89bfc2287962",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "little-dragon.mypressonline.com",
+      "pattern": "[domain-name:value = 'little-dragon.mypressonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

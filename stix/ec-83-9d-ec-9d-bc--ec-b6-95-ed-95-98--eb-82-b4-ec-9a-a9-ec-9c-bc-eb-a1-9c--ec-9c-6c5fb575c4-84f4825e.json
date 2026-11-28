@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--8707485b-532c-5635-b644-03b274a497d7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6aa84a86-1066-5317-ae6d-dd8e30f7e6e7",
+      "created": "2022-08-23T00:00:00.000Z",
+      "modified": "2022-08-23T00:00:00.000Z",
+      "name": "Malicious Hangul document disguised as happy birthday content (OLE object)",
+      "published": "2022-08-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--84733a19-35bc-53d0-a941-7ac23590b6d0",
+        "indicator--bc1bf093-551b-5220-b3fe-5c1938755514",
+        "indicator--54679a29-11f8-566f-84f7-306c5417e0e3",
+        "indicator--477d0595-076d-55f8-9668-fdc5432e37c4",
+        "indicator--9d235447-a42b-5a44-a937-39ed37088c49",
+        "indicator--8f456da3-f0bd-5887-9f9a-ceb94475f1e2",
+        "indicator--6c5e7af7-10f2-5eb8-95ec-4b7c131b6b85",
+        "indicator--d56cd475-c79d-5b1d-b43c-99a22991a713",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84733a19-35bc-53d0-a941-7ac23590b6d0",
+      "created": "2022-08-23T00:00:00.000Z",
+      "modified": "2022-08-23T00:00:00.000Z",
+      "name": "6083a1af637d9dd2b2a16538a17e1f45",
+      "pattern": "[file:hashes.MD5 = '6083a1af637d9dd2b2a16538a17e1f45']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc1bf093-551b-5220-b3fe-5c1938755514",
+      "created": "2022-08-23T00:00:00.000Z",
+      "modified": "2022-08-23T00:00:00.000Z",
+      "name": "ca2917006eb29171c9e5f374e789f53a",
+      "pattern": "[file:hashes.MD5 = 'ca2917006eb29171c9e5f374e789f53a']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54679a29-11f8-566f-84f7-306c5417e0e3",
+      "created": "2022-08-23T00:00:00.000Z",
+      "modified": "2022-08-23T00:00:00.000Z",
+      "name": "d86d57c1d8670d510e7b7a1ad7db9fd2",
+      "pattern": "[file:hashes.MD5 = 'd86d57c1d8670d510e7b7a1ad7db9fd2']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--477d0595-076d-55f8-9668-fdc5432e37c4",
+      "created": "2022-08-23T00:00:00.000Z",
+      "modified": "2022-08-23T00:00:00.000Z",
+      "name": "datarium.epizy.com",
+      "pattern": "[domain-name:value = 'datarium.epizy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d235447-a42b-5a44-a937-39ed37088c49",
+      "created": "2022-08-23T00:00:00.000Z",
+      "modified": "2022-08-23T00:00:00.000Z",
+      "name": "driver.googledocs.cloudns.nz",
+      "pattern": "[domain-name:value = 'driver.googledocs.cloudns.nz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f456da3-f0bd-5887-9f9a-ceb94475f1e2",
+      "created": "2022-08-23T00:00:00.000Z",
+      "modified": "2022-08-23T00:00:00.000Z",
+      "name": "http://datarium.epizy.com/2vbs",
+      "pattern": "[url:value = 'http://datarium.epizy.com/2vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c5e7af7-10f2-5eb8-95ec-4b7c131b6b85",
+      "created": "2022-08-23T00:00:00.000Z",
+      "modified": "2022-08-23T00:00:00.000Z",
+      "name": "https://datarium.epizy.com/2vbs",
+      "pattern": "[url:value = 'https://datarium.epizy.com/2vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d56cd475-c79d-5b1d-b43c-99a22991a713",
+      "created": "2022-08-23T00:00:00.000Z",
+      "modified": "2022-08-23T00:00:00.000Z",
+      "name": "https://driver.googledocs.cloudns.nz/yb/yb",
+      "pattern": "[url:value = 'https://driver.googledocs.cloudns.nz/yb/yb']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-08-23T00:00:00.000Z",
+      "modified": "2022-08-23T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

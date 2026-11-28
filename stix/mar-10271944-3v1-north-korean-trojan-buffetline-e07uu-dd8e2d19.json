@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--dd8666bf-ba15-5b6f-88e8-cdb6df2fd077",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--33768a28-5583-511a-8f76-59b22e371155",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "MAR-10271944-3.v1 – North Korean Trojan: BUFFETLINE",
+      "published": "2020-02-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--62d09b3a-26c1-53da-871c-eb847137e1d1",
+        "indicator--98371171-9cef-5a51-b88b-d3099a9e4557",
+        "indicator--9c61872f-3d19-54d2-b616-e3f29ef52c94",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--62d09b3a-26c1-53da-871c-eb847137e1d1",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "107.6.12.135",
+      "pattern": "[ipv4-addr:value = '107.6.12.135']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98371171-9cef-5a51-b88b-d3099a9e4557",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "210.202.40.35",
+      "pattern": "[ipv4-addr:value = '210.202.40.35']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c61872f-3d19-54d2-b616-e3f29ef52c94",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "52f83cdaefd194fff3d387631d5693a709cd7b3a20a072e7827c4d4218d57695",
+      "pattern": "[file:hashes.'SHA-256' = '52f83cdaefd194fff3d387631d5693a709cd7b3a20a072e7827c4d4218d57695']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-02-14T00:00:00.000Z",
+      "modified": "2020-02-14T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

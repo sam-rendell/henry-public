@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAYAChain exploited via slash subsidy vulnerability, ~1.7M USD lost &middot; Henry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../henry.css">
+<link rel="alternate" type="application/rss+xml" title="Reports" href="../reports.xml">
+<link rel="alternate" type="application/rss+xml" title="Incidents" href="../incidents.xml">
+</head><body><div class="shell">
+<header class="top">
+  <a class="id" href="../index.html"><img src="../seal.png" alt=""><span class="wordmark">Henry</span>
+  <span class="caps muted">DPRK Threat Corpus</span></a>
+  <nav class="main caps"><a href="../reports/index.html">Reports</a><a href="../incidents/index.html">Incidents</a><a href="../indicators/index.html">Indicators</a><a href="../search.html">Search</a></nav>
+</header>
+<nav class="crumbs mono-sm"><a href="../index.html">&larr; Archive</a></nav>
+<h1>MAYAChain exploited via slash subsidy vulnerability, ~1.7M USD lost</h1>
+<div class="kv mono-sm"><div><span class="k">First reported</span><span>2026-08-19</span></div><div><span class="k">Reported loss</span><span>1_400_000 USD; 1_700_000 USD</span></div></div>
+<p class="confirmed mono-sm">Last confirmed 2026-08-19, from Curated incident record: MAYAChain exploited via slash subsidy vulnerability, ~1.7M USD lost</p>
+<section><span class="caps">Summary</span><p>exploit; unknown. Exploited batched deposit message handling to overwrite transaction voter state, causing fraudulent token inflation. A batched deposit&#x27;s final message overwrote a shared transaction voter, triggering a false theft alert that credited a thin LINK pool with uncapped CACAO tokens. The inflated balance was saved to state before the funding transfer failed, allowing an attacker to withdraw approximately 48.87M CACAO and swap it for BTC, ETH, and stablecoins.</p></section>
+<section><span class="caps">Reports describing it (5)</span><ul class="cited"><li><a href="../reports/decryptnews-33261-f89d330e46-0f958e84.html">@DecryptNews: Six-Bug Exploit Halts Maya Protocol After $1.4 Million in Bitcoin Stolen The cross-chain protocol said an attacker exploited six software flaws to drain Bitcoin and other assets, send...</a></li><li><a href="../reports/defendor_eng-1989-49620b7b7e-4457bac2.html">@defendor_eng: 🚨 Maya Protocol Exploited for ~$1.7M via False Subsidy Inflation An attacker inflated ARB[.]LINK accounting with a fake subsidy, then used add/remove liquidity to extract ~48.87M ...</a></li><li><a href="../reports/ethsecurity1-1291-60d42d835f-f8661ebe.html">@EthSecurity1: Maya protocol hacked for $1.3M ClaudeAI report: https://claude.ai/code/artifact/469af51b-8f6c-44f0-a213-f7520c9f4b2d @EthSecurity1</a></li><li><a href="../reports/feed-gncrypto-news-mayachain-halts-after-1-7m-exploit-20-btc-cacao-e498a07a-2c5e13a7.html">MAYAChain Halts After $1.7M Exploit</a></li><li><a href="../reports/unfolded_defi-6317-72ed87c991-ee06be31.html">@unfolded_defi: Maya Protocol exploit drains Bitcoin and other assets as pool value drops $11 million — link | AI comment</a></li></ul></section>
+<section class="evidence"><span class="caps">Evidence &middot; Reported loss (2)</span><div class="claim"><div><strong>1_700_000 USD</strong> <span class="mono-sm">machine tier · known 2026-08-19</span></div><div class="mono-sm">from Curated incident record: MAYAChain exploited via slash subsidy vulnerability, ~1.7M USD lost</div></div><div class="claim"><div><strong>1_400_000 USD</strong> <span class="mono-sm">machine tier · known 2026-08-19</span></div><div class="mono-sm">from Curated incident record: MAYAChain exploited via slash subsidy vulnerability, ~1.7M USD lost</div></div></section>
+<section class="evidence"><span class="caps">Evidence &middot; Summary (2)</span><div class="claim"><div><strong>exploit; unknown. Exploited batched deposit message handling to overwrite transaction voter state, causing fraudulent token inflation. A batched deposit&#x27;s final message overwrote a shared transaction voter, triggering a false theft alert that credited a thin LINK pool with uncapped CACAO tokens. The inflated balance was saved to state before the funding transfer failed, allowing an attacker to withdraw approximately 48.87M CACAO and swap it for BTC, ETH, and stablecoins.</strong> <span class="mono-sm">machine tier · known 2026-08-19</span></div><div class="mono-sm">from Curated incident record: MAYAChain exploited via slash subsidy vulnerability, ~1.7M USD lost</div></div><div class="claim"><div><strong>Caveats: Henry curation caveat: Title states $1.7M USD loss but detail describes ~48.87M CACAO withdrawal; the correspondence between these figures and actual USD impact is unclear</strong> <span class="mono-sm">machine tier · known 2026-08-19</span></div><div class="mono-sm">from Curated incident record: MAYAChain exploited via slash subsidy vulnerability, ~1.7M USD lost</div></div></section>
+<footer class="mono-sm"><span>HENRY &middot; <a href="../about.html">About</a></span><span>121,396 indicators &middot; 23,274 reports</span></footer>
+</div></body></html>

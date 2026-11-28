@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--059de8af-f648-579a-afbd-8ea7dfe420db",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--db820cf4-7a38-5648-a1d0-6a7e4c72a04b",
+      "created": "2020-09-04T00:00:00.000Z",
+      "modified": "2020-09-04T00:00:00.000Z",
+      "name": "Malware Disguised as Normal Document Files Distributed by the Kimsuky Group",
+      "published": "2020-09-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--11af791c-74d8-5eae-8ad1-b1cddc20109c",
+        "indicator--39386e10-6df8-5d8a-aa47-af1f0670c2ab",
+        "indicator--bc450fd9-e4e3-5a7b-92f7-e4534d400bec",
+        "indicator--f10a3485-cd8b-56f4-a1fa-45bf579641c5",
+        "indicator--178fb922-fd07-5088-990f-0677ef4027f5",
+        "indicator--e0e89954-d156-5e43-88f0-113c31492acb",
+        "indicator--708b16ba-1667-54b7-8b6f-360420b66159",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11af791c-74d8-5eae-8ad1-b1cddc20109c",
+      "created": "2020-09-04T00:00:00.000Z",
+      "modified": "2020-09-04T00:00:00.000Z",
+      "name": "http://pingguo2.atwebpages.com/home/jpg/download.php?filename=button01",
+      "pattern": "[url:value = 'http://pingguo2.atwebpages.com/home/jpg/download.php?filename=button01']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39386e10-6df8-5d8a-aa47-af1f0670c2ab",
+      "created": "2020-09-04T00:00:00.000Z",
+      "modified": "2020-09-04T00:00:00.000Z",
+      "name": "http://pingguo2.atwebpages.com/home/jpg/post.php",
+      "pattern": "[url:value = 'http://pingguo2.atwebpages.com/home/jpg/post.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc450fd9-e4e3-5a7b-92f7-e4534d400bec",
+      "created": "2020-09-04T00:00:00.000Z",
+      "modified": "2020-09-04T00:00:00.000Z",
+      "name": "http://portable.epizy.com/img/png/download.png/?filename=images0",
+      "pattern": "[url:value = 'http://portable.epizy.com/img/png/download.png/?filename=images0']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f10a3485-cd8b-56f4-a1fa-45bf579641c5",
+      "created": "2020-09-04T00:00:00.000Z",
+      "modified": "2020-09-04T00:00:00.000Z",
+      "name": "http://upgrad.atwebpages.com/img/png/post.php",
+      "pattern": "[url:value = 'http://upgrad.atwebpages.com/img/png/post.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--178fb922-fd07-5088-990f-0677ef4027f5",
+      "created": "2020-09-04T00:00:00.000Z",
+      "modified": "2020-09-04T00:00:00.000Z",
+      "name": "pingguo2.atwebpages.com",
+      "pattern": "[domain-name:value = 'pingguo2.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0e89954-d156-5e43-88f0-113c31492acb",
+      "created": "2020-09-04T00:00:00.000Z",
+      "modified": "2020-09-04T00:00:00.000Z",
+      "name": "portable.epizy.com",
+      "pattern": "[domain-name:value = 'portable.epizy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--708b16ba-1667-54b7-8b6f-360420b66159",
+      "created": "2020-09-04T00:00:00.000Z",
+      "modified": "2020-09-04T00:00:00.000Z",
+      "name": "upgrad.atwebpages.com",
+      "pattern": "[domain-name:value = 'upgrad.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-09-04T00:00:00.000Z",
+      "modified": "2020-09-04T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

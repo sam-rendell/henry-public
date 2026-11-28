@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--c392b56a-7cfe-5105-b4b1-1675d147dc5d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cd54d976-f30f-5992-9b26-b1f4730a8de0",
+      "created": "2023-04-22T00:00:00.000Z",
+      "modified": "2023-04-22T00:00:00.000Z",
+      "name": "Updates and Timeline for 3CX and X_Trader Hacks",
+      "published": "2023-04-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6875ad72-0d59-575a-a5a1-e3cd923aa487",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6875ad72-0d59-575a-a5a1-e3cd923aa487",
+      "created": "2023-04-22T00:00:00.000Z",
+      "modified": "2023-04-22T00:00:00.000Z",
+      "name": "www.tradingtechnologies.com",
+      "pattern": "[domain-name:value = 'www.tradingtechnologies.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-04-22T00:00:00.000Z",
+      "modified": "2023-04-22T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

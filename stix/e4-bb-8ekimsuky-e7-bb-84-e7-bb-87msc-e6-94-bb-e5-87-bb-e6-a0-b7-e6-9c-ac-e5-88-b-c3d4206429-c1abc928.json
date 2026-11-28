@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--cc027533-db49-524d-93fa-16e0ac4a20d3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8dad4e91-9df6-5d12-b886-b44c4cb1cda7",
+      "created": "2024-09-14T00:00:00.000Z",
+      "modified": "2024-09-14T00:00:00.000Z",
+      "name": "From Kimsuky MSC attack samples to GrimResource",
+      "published": "2024-09-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--27397739-5c1b-5331-977c-07ca74943ee7",
+        "indicator--2ef50fb1-e5c1-5ec5-9eaa-33a879fdd0f3",
+        "indicator--cf367227-cc26-5492-a6f0-d4a5e58451c0",
+        "indicator--cea0d549-09ca-5024-b6cf-6e0a361ea2b7",
+        "indicator--713e08df-6ca2-59ab-9868-3c69360ac3db",
+        "indicator--79b392f3-360f-56ac-83d1-e6e4210be30b",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27397739-5c1b-5331-977c-07ca74943ee7",
+      "created": "2024-09-14T00:00:00.000Z",
+      "modified": "2024-09-14T00:00:00.000Z",
+      "name": "57e9b7d1c18684a4e8b3688c454e832833e063019ed808fd69186c4e20df930a",
+      "pattern": "[file:hashes.'SHA-256' = '57e9b7d1c18684a4e8b3688c454e832833e063019ed808fd69186c4e20df930a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ef50fb1-e5c1-5ec5-9eaa-33a879fdd0f3",
+      "created": "2024-09-14T00:00:00.000Z",
+      "modified": "2024-09-14T00:00:00.000Z",
+      "name": "https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=sam1",
+      "pattern": "[url:value = 'https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=sam1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf367227-cc26-5492-a6f0-d4a5e58451c0",
+      "created": "2024-09-14T00:00:00.000Z",
+      "modified": "2024-09-14T00:00:00.000Z",
+      "name": "https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=sam2",
+      "pattern": "[url:value = 'https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=sam2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cea0d549-09ca-5024-b6cf-6e0a361ea2b7",
+      "created": "2024-09-14T00:00:00.000Z",
+      "modified": "2024-09-14T00:00:00.000Z",
+      "name": "https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=xam1",
+      "pattern": "[url:value = 'https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=xam1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--713e08df-6ca2-59ab-9868-3c69360ac3db",
+      "created": "2024-09-14T00:00:00.000Z",
+      "modified": "2024-09-14T00:00:00.000Z",
+      "name": "https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=xam2",
+      "pattern": "[url:value = 'https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=xam2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79b392f3-360f-56ac-83d1-e6e4210be30b",
+      "created": "2024-09-14T00:00:00.000Z",
+      "modified": "2024-09-14T00:00:00.000Z",
+      "name": "petssecondchance.larcity.dev",
+      "pattern": "[domain-name:value = 'petssecondchance.larcity.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-09-14T00:00:00.000Z",
+      "modified": "2024-09-14T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--43d8317a-016e-5abb-b1eb-3481bbf1f0ac",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--70f25aa9-1ba9-5268-85ce-7e84d9fc1519",
+      "created": "2019-08-05T00:00:00.000Z",
+      "modified": "2019-08-05T00:00:00.000Z",
+      "name": "Geumseong121 APT organization carries out steganography techniques and fusion attack targeting smartphones",
+      "published": "2019-08-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--46dbf85b-356b-5549-8366-a34dde09b2fc",
+        "indicator--fdcb68e9-5265-5cf9-92ae-ee30271d1829",
+        "indicator--9bfbd036-ca2a-5d6b-b427-8db8e7690c33",
+        "indicator--41de3664-37e1-57a1-ac78-5b83acc93208",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--46dbf85b-356b-5549-8366-a34dde09b2fc",
+      "created": "2019-08-05T00:00:00.000Z",
+      "modified": "2019-08-05T00:00:00.000Z",
+      "name": "99b18c6a0072eb97801b630da5e44bf7",
+      "pattern": "[file:hashes.MD5 = '99b18c6a0072eb97801b630da5e44bf7']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fdcb68e9-5265-5cf9-92ae-ee30271d1829",
+      "created": "2019-08-05T00:00:00.000Z",
+      "modified": "2019-08-05T00:00:00.000Z",
+      "name": "a495caa03c3ce55bd6f68f6839065dff",
+      "pattern": "[file:hashes.MD5 = 'a495caa03c3ce55bd6f68f6839065dff']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bfbd036-ca2a-5d6b-b427-8db8e7690c33",
+      "created": "2019-08-05T00:00:00.000Z",
+      "modified": "2019-08-05T00:00:00.000Z",
+      "name": "https://bit.ly/2fwb5oc",
+      "pattern": "[url:value = 'https://bit.ly/2fwb5oc']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41de3664-37e1-57a1-ac78-5b83acc93208",
+      "created": "2019-08-05T00:00:00.000Z",
+      "modified": "2019-08-05T00:00:00.000Z",
+      "name": "https://www.dropbox.com/s/dl/5prgwypzkfilz6p/android_jpge_viewer.apk",
+      "pattern": "[url:value = 'https://www.dropbox.com/s/dl/5prgwypzkfilz6p/android_jpge_viewer.apk']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2019-08-05T00:00:00.000Z",
+      "modified": "2019-08-05T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

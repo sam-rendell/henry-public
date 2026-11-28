@@ -1,0 +1,237 @@
+{
+  "type": "bundle",
+  "id": "bundle--19848f7b-8b0d-5fd4-8950-dad5c9aa1e4a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3944bba2-ed03-571c-8aef-ca4bebbfc905",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "From package to postinstall payload: Inside the Mastra npm supply chain compromise by Sapphire Sleet",
+      "published": "2026-06-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--828d69b9-9b3f-58fc-95c9-7bb7552cf26d",
+        "indicator--c2c459e4-d36a-5d77-a233-08a0cb8e8c9a",
+        "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
+        "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+        "indicator--377e3efe-903e-530b-bda2-8d56f1751747",
+        "indicator--26b92a93-675a-5876-a987-94cae33b7587",
+        "indicator--b8295f7c-5f09-5363-9a42-9abf54b4f693",
+        "indicator--644725eb-bd79-54a3-819f-463e29c00622",
+        "indicator--42909bf5-c74c-56dd-b19f-6c4ba1f4818d",
+        "indicator--0cdf5ded-df75-5b9d-9781-cd13525594a4",
+        "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
+        "indicator--0761a886-5998-55e7-a8cb-24e1c1a5d21c",
+        "indicator--4f66d7c8-2024-5238-a64a-30dedf2f4dd5",
+        "indicator--b43fe1d6-5cd1-5606-b3ab-3c3e9fb08b5a",
+        "indicator--cfcd97d0-ed4e-573b-a4a2-c26579abc104",
+        "indicator--1f4f21f3-13f8-5eae-859c-d0450ece6d9b",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--828d69b9-9b3f-58fc-95c9-7bb7552cf26d",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "1d1bf5e8c1539d2f05b1429235b8f4990f87036774be95157b315a7803dd5526",
+      "pattern": "[file:hashes.'SHA-256' = '1d1bf5e8c1539d2f05b1429235b8f4990f87036774be95157b315a7803dd5526']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2c459e4-d36a-5d77-a233-08a0cb8e8c9a",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "221c45a790dec2a296af57969e1165a16f8f49733aeab64c0bbd768d9943badf",
+      "pattern": "[file:hashes.'SHA-256' = '221c45a790dec2a296af57969e1165a16f8f49733aeab64c0bbd768d9943badf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "23.254.164.123",
+      "pattern": "[ipv4-addr:value = '23.254.164.123']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "23.254.164.92",
+      "pattern": "[ipv4-addr:value = '23.254.164.92']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--377e3efe-903e-530b-bda2-8d56f1751747",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "4a8860240e4231c3a74c81949be655a28e096a7d72f38fbe84e5b37636b98417",
+      "pattern": "[file:hashes.'SHA-256' = '4a8860240e4231c3a74c81949be655a28e096a7d72f38fbe84e5b37636b98417']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26b92a93-675a-5876-a987-94cae33b7587",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "50eae63d3e24be9ca8803f4b5a0408aef97ee3fab7af018d8c2dde7c359edd65",
+      "pattern": "[file:hashes.'SHA-256' = '50eae63d3e24be9ca8803f4b5a0408aef97ee3fab7af018d8c2dde7c359edd65']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8295f7c-5f09-5363-9a42-9abf54b4f693",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "ae70dd4f6bc0d1c8c2848e4e6b51934626c4818dcb5af99d080ddbd7dc337185",
+      "pattern": "[file:hashes.'SHA-256' = 'ae70dd4f6bc0d1c8c2848e4e6b51934626c4818dcb5af99d080ddbd7dc337185']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--644725eb-bd79-54a3-819f-463e29c00622",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "b122a9873bedf145ae2a7fd024b5f309007dbb025149f4dc4ac3f7e4f32a36a4",
+      "pattern": "[file:hashes.'SHA-256' = 'b122a9873bedf145ae2a7fd024b5f309007dbb025149f4dc4ac3f7e4f32a36a4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42909bf5-c74c-56dd-b19f-6c4ba1f4818d",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "b73de25c053c3225a077738a1fcbd9ca6966d7b3cd6f5494a30f0aa0eae55c7e",
+      "pattern": "[file:hashes.'SHA-256' = 'b73de25c053c3225a077738a1fcbd9ca6966d7b3cd6f5494a30f0aa0eae55c7e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0cdf5ded-df75-5b9d-9781-cd13525594a4",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "ehindero2016@tutamail.com",
+      "pattern": "[email-addr:value = 'ehindero2016@tutamail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "https://23.254.164.92:8000/update/49890878",
+      "pattern": "[url:value = 'https://23.254.164.92:8000/update/49890878']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0761a886-5998-55e7-a8cb-24e1c1a5d21c",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "https://maskasd.com/8555575039",
+      "pattern": "[url:value = 'https://maskasd.com/8555575039']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f66d7c8-2024-5238-a64a-30dedf2f4dd5",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "https://teams.onweblive.org/api/update/8555575039/4",
+      "pattern": "[url:value = 'https://teams.onweblive.org/api/update/8555575039/4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b43fe1d6-5cd1-5606-b3ab-3c3e9fb08b5a",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "maskasd.com",
+      "pattern": "[domain-name:value = 'maskasd.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfcd97d0-ed4e-573b-a4a2-c26579abc104",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "sergey2016@tutamail.com",
+      "pattern": "[email-addr:value = 'sergey2016@tutamail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f4f21f3-13f8-5eae-859c-d0450ece6d9b",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "teams.onweblive.org",
+      "pattern": "[domain-name:value = 'teams.onweblive.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

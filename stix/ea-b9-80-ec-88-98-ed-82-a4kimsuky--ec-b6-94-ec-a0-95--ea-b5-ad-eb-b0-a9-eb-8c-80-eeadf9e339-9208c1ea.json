@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--e8c4dbb4-9d07-5959-9ebc-1e47f0b1337f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ca87fc2f-d967-5b39-b030-5d37a044c5e6",
+      "created": "2025-09-24T00:00:00.000Z",
+      "modified": "2025-09-24T00:00:00.000Z",
+      "name": "Kimsuky-themed malware analysis report",
+      "published": "2025-09-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--42e6ecbb-00af-55cc-bd91-29de81ae7295",
+        "indicator--9ebf2a61-6dc7-5a7b-b040-deeffc9f409c",
+        "indicator--f65f86a7-a4ba-55ac-ae72-54fad2b4910b",
+        "indicator--f5acee56-84eb-58e9-aa2a-270f7be4b1dd",
+        "indicator--2c8f1d1f-d844-5d66-a5ad-e34c5cad684a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42e6ecbb-00af-55cc-bd91-29de81ae7295",
+      "created": "2025-09-24T00:00:00.000Z",
+      "modified": "2025-09-24T00:00:00.000Z",
+      "name": "25f648c7d0d4867bd3635cbb8099582a3fb0704f",
+      "pattern": "[file:hashes.'SHA-1' = '25f648c7d0d4867bd3635cbb8099582a3fb0704f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ebf2a61-6dc7-5a7b-b040-deeffc9f409c",
+      "created": "2025-09-24T00:00:00.000Z",
+      "modified": "2025-09-24T00:00:00.000Z",
+      "name": "55fc6e5127e9409d10f57f7e5abca50b",
+      "pattern": "[file:hashes.MD5 = '55fc6e5127e9409d10f57f7e5abca50b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f65f86a7-a4ba-55ac-ae72-54fad2b4910b",
+      "created": "2025-09-24T00:00:00.000Z",
+      "modified": "2025-09-24T00:00:00.000Z",
+      "name": "74e10df9726c953692fefc468b724c78c7d08ad934a2acbcd1971a877aa3c2e7",
+      "pattern": "[file:hashes.'SHA-256' = '74e10df9726c953692fefc468b724c78c7d08ad934a2acbcd1971a877aa3c2e7']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5acee56-84eb-58e9-aa2a-270f7be4b1dd",
+      "created": "2025-09-24T00:00:00.000Z",
+      "modified": "2025-09-24T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/aeufff/econd/refs/heads/main/note",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/aeufff/econd/refs/heads/main/note']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c8f1d1f-d844-5d66-a5ad-e34c5cad684a",
+      "created": "2025-09-24T00:00:00.000Z",
+      "modified": "2025-09-24T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/aeufff/econd/refs/heads/main/p.ico",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/aeufff/econd/refs/heads/main/p.ico']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-09-24T00:00:00.000Z",
+      "modified": "2025-09-24T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-09-24T00:00:00.000Z",
+      "modified": "2025-09-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

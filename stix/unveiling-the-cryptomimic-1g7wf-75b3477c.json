@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--b3e88043-b73a-5ce4-8867-45339fafcdb1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e7106278-fa79-536b-98cf-f5ba712b6507",
+      "created": "2020-09-30T00:00:00.000Z",
+      "modified": "2020-09-30T00:00:00.000Z",
+      "name": "UNVEILING THE CRYPTOMIMIC",
+      "published": "2020-09-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e53e5e5d-14b9-5042-b8a2-d12824c63ac7",
+        "indicator--efb63bde-b085-515b-86bb-b1996ac610a3",
+        "indicator--975f6c85-cfea-5b56-92ca-cc8f68c6eb86",
+        "indicator--dd40c85d-721c-530f-bb7c-ee6c81d8c945",
+        "indicator--176aba85-d2cd-5453-9e8f-8f0d084c7b1c",
+        "indicator--3afab7b6-4783-5f7b-82b0-914d3703a0b7",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e53e5e5d-14b9-5042-b8a2-d12824c63ac7",
+      "created": "2020-09-30T00:00:00.000Z",
+      "modified": "2020-09-30T00:00:00.000Z",
+      "name": "777f03eda81f380b0da33d96968dcf9476e6e10459a457f107fec019bc26734b",
+      "pattern": "[file:hashes.'SHA-256' = '777f03eda81f380b0da33d96968dcf9476e6e10459a457f107fec019bc26734b']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--efb63bde-b085-515b-86bb-b1996ac610a3",
+      "created": "2020-09-30T00:00:00.000Z",
+      "modified": "2020-09-30T00:00:00.000Z",
+      "name": "docs.gdriveshare.top",
+      "pattern": "[domain-name:value = 'docs.gdriveshare.top']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--975f6c85-cfea-5b56-92ca-cc8f68c6eb86",
+      "created": "2020-09-30T00:00:00.000Z",
+      "modified": "2020-09-30T00:00:00.000Z",
+      "name": "drives.googlecloud.live",
+      "pattern": "[domain-name:value = 'drives.googlecloud.live']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd40c85d-721c-530f-bb7c-ee6c81d8c945",
+      "created": "2020-09-30T00:00:00.000Z",
+      "modified": "2020-09-30T00:00:00.000Z",
+      "name": "mail.gdrvup.xyz",
+      "pattern": "[domain-name:value = 'mail.gdrvup.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--176aba85-d2cd-5453-9e8f-8f0d084c7b1c",
+      "created": "2020-09-30T00:00:00.000Z",
+      "modified": "2020-09-30T00:00:00.000Z",
+      "name": "office.onedriveglobal.com",
+      "pattern": "[domain-name:value = 'office.onedriveglobal.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3afab7b6-4783-5f7b-82b0-914d3703a0b7",
+      "created": "2020-09-30T00:00:00.000Z",
+      "modified": "2020-09-30T00:00:00.000Z",
+      "name": "onedrive.onedriveglobal.com",
+      "pattern": "[domain-name:value = 'onedrive.onedriveglobal.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2020-09-30T00:00:00.000Z",
+      "modified": "2020-09-30T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2020-09-30T00:00:00.000Z",
+      "modified": "2020-09-30T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

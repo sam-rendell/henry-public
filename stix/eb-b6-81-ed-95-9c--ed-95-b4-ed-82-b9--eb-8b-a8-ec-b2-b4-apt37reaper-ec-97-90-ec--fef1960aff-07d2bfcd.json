@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--84220b14-b7a4-5568-ac56-b50841706f1c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2b5c9a35-0fdc-5a99-bec7-bd6c5c8a2fd4",
+      "created": "2025-03-31T00:00:00.000Z",
+      "modified": "2025-03-31T00:00:00.000Z",
+      "name": "APT37 Reaper malware disguised as Korean military studies journal material, March 26 2025",
+      "published": "2025-03-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--46e873d8-8274-52ff-8a21-92c6420b2e05",
+        "indicator--c3ac2a27-6bda-5abb-9ea4-b87b40c41182",
+        "indicator--4ce50ad2-44e4-5639-ad64-ed95e5622a05",
+        "indicator--d324a6cd-efa7-54a4-be9f-75cc3caffcd2",
+        "indicator--05e9eb4c-3074-57eb-a48e-d2e96b932f97",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--46e873d8-8274-52ff-8a21-92c6420b2e05",
+      "created": "2025-03-31T00:00:00.000Z",
+      "modified": "2025-03-31T00:00:00.000Z",
+      "name": "2f431c4e65af9908d2182c6a093bf262",
+      "pattern": "[file:hashes.MD5 = '2f431c4e65af9908d2182c6a093bf262']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3ac2a27-6bda-5abb-9ea4-b87b40c41182",
+      "created": "2025-03-31T00:00:00.000Z",
+      "modified": "2025-03-31T00:00:00.000Z",
+      "name": "blessdayservices.org",
+      "pattern": "[domain-name:value = 'blessdayservices.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ce50ad2-44e4-5639-ad64-ed95e5622a05",
+      "created": "2025-03-31T00:00:00.000Z",
+      "modified": "2025-03-31T00:00:00.000Z",
+      "name": "caller.3utilities.com",
+      "pattern": "[domain-name:value = 'caller.3utilities.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d324a6cd-efa7-54a4-be9f-75cc3caffcd2",
+      "created": "2025-03-31T00:00:00.000Z",
+      "modified": "2025-03-31T00:00:00.000Z",
+      "name": "d182834a984c9f5b44ea0aca5786223a78138ff23d33362ab699c76bf6987261",
+      "pattern": "[file:hashes.'SHA-256' = 'd182834a984c9f5b44ea0aca5786223a78138ff23d33362ab699c76bf6987261']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05e9eb4c-3074-57eb-a48e-d2e96b932f97",
+      "created": "2025-03-31T00:00:00.000Z",
+      "modified": "2025-03-31T00:00:00.000Z",
+      "name": "d4f15c892cc8c56fba4756526871b2b5f9def840",
+      "pattern": "[file:hashes.'SHA-1' = 'd4f15c892cc8c56fba4756526871b2b5f9def840']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-03-31T00:00:00.000Z",
+      "modified": "2025-03-31T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-03-31T00:00:00.000Z",
+      "modified": "2025-03-31T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

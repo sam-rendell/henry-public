@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--c39d1bda-102c-512f-96d1-b69cd50abece",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--738c1659-a83f-5dde-9d23-9ff88414be71",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "Blockchain Security and AML Annual Report 2023",
+      "published": "2024-01-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1808a9b8-5fd5-57dd-bd44-73126b0a6711",
+        "indicator--5dcb658e-ee3c-5ce5-8316-fcd28b2aa45e",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1808a9b8-5fd5-57dd-bd44-73126b0a6711",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "0x2e16edc742de42c2d3425ef249045c5b.in",
+      "pattern": "[domain-name:value = '0x2e16edc742de42c2d3425ef249045c5b.in']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5dcb658e-ee3c-5ce5-8316-fcd28b2aa45e",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "2929e9d0055a431e1879b996d0d6f70aa607bb123d12bfad42e1f507d1d200a5",
+      "pattern": "[file:hashes.'SHA-256' = '2929e9d0055a431e1879b996d0d6f70aa607bb123d12bfad42e1f507d1d200a5']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    }
+  ]
+}

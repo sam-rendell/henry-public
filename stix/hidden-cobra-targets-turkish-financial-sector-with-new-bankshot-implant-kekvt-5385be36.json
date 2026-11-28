@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--84dbbf4c-e387-533a-b5f3-d4722070844e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3bd90c10-3720-5119-9cee-9108106b0a43",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "Hidden Cobra Targets Turkish Financial Sector With New Bankshot Implant",
+      "published": "2018-03-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c6335368-6f89-553a-8be1-f29c5010d204",
+        "indicator--1a27a262-a0f3-5c25-9115-090c7f16d3dc",
+        "indicator--8d77f79b-8403-5144-83d9-af8855c49dbb",
+        "indicator--7f885d2d-cf73-5753-a466-5a2fdba1bbd9",
+        "indicator--e9bdbaae-5129-5ff2-91f2-39c13cb0097e",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6335368-6f89-553a-8be1-f29c5010d204",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "d8af45210bf931bc5b03215ed30fb731e067e91f25eda02a404bd55169e3e3c3",
+      "pattern": "[file:hashes.'SHA-256' = 'd8af45210bf931bc5b03215ed30fb731e067e91f25eda02a404bd55169e3e3c3']",
+      "pattern_type": "stix",
+      "valid_from": "2018-03-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a27a262-a0f3-5c25-9115-090c7f16d3dc",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "falcancoin.io",
+      "pattern": "[domain-name:value = 'falcancoin.io']",
+      "pattern_type": "stix",
+      "valid_from": "2018-03-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d77f79b-8403-5144-83d9-af8855c49dbb",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "http://028xmz.com/include/common.php",
+      "pattern": "[url:value = 'http://028xmz.com/include/common.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-03-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f885d2d-cf73-5753-a466-5a2fdba1bbd9",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "http://168wangpi.com/include/charset.php",
+      "pattern": "[url:value = 'http://168wangpi.com/include/charset.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-03-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9bdbaae-5129-5ff2-91f2-39c13cb0097e",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "http://530hr.com/data/common.php",
+      "pattern": "[url:value = 'http://530hr.com/data/common.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-03-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2018-03-08T00:00:00.000Z",
+      "modified": "2018-03-08T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

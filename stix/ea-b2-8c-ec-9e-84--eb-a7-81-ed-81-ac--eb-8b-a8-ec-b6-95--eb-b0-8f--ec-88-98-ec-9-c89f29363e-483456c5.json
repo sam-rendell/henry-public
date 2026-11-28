@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--73578c7a-7e6c-5b83-a77a-c6bdac04964f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5ea06cca-4b30-5913-b051-eb21d2d2e813",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "Kimsuky malware suspected of impersonating LootLabs game link monetization",
+      "published": "2024-09-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--18531ab8-f87f-532a-adae-36db1e2839aa",
+        "indicator--5f8bcb12-ca63-521f-a6dc-9067a816bd07",
+        "indicator--6cca983a-99d3-5085-9743-dd332712be7b",
+        "indicator--438eb464-9ce6-5832-8664-13152903855a",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--18531ab8-f87f-532a-adae-36db1e2839aa",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "41c656c497d7ec24de57a9927c13e81c",
+      "pattern": "[file:hashes.MD5 = '41c656c497d7ec24de57a9927c13e81c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5f8bcb12-ca63-521f-a6dc-9067a816bd07",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "4bf38af3605e439d2de62f353c5829c47501c197",
+      "pattern": "[file:hashes.'SHA-1' = '4bf38af3605e439d2de62f353c5829c47501c197']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6cca983a-99d3-5085-9743-dd332712be7b",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "5042f64c0c5b1325964279106f0afa330fb2810416043784f5b4deeef0e93aa4",
+      "pattern": "[file:hashes.'SHA-256' = '5042f64c0c5b1325964279106f0afa330fb2810416043784f5b4deeef0e93aa4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--438eb464-9ce6-5832-8664-13152903855a",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "https://oshi.at/ptgx/jiml.txt",
+      "pattern": "[url:value = 'https://oshi.at/ptgx/jiml.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

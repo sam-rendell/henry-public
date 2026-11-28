@@ -1,0 +1,192 @@
+{
+  "type": "bundle",
+  "id": "bundle--86c62fb3-42f5-58c3-afec-81afccd5c8cd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4dcf5215-64bd-53a9-afae-ab50c9e34281",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "Diamond Sleet supply chain compromise distributes a modified CyberLink installer",
+      "published": "2023-11-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--641991d2-cb23-5582-8d30-1c7f9d827fcc",
+        "indicator--90cc4ffd-44f6-5d19-b4de-b58230acc784",
+        "indicator--b34c9322-c214-5909-84fa-e504a572e9c0",
+        "indicator--1a9fb1e1-6fa0-5312-8a26-a44ae67f49e8",
+        "indicator--523aeada-a214-5424-88ea-b6adf924dccb",
+        "indicator--d82e6221-dff8-5b53-b28c-05c85a3e9599",
+        "indicator--b79ec84f-ae9d-542e-937d-6d4ae5dfc53a",
+        "indicator--07d31939-e06e-5465-891a-e3347f63abc4",
+        "indicator--7cf0d7a4-d40a-536a-b4d4-daf0b20610dc",
+        "indicator--fb5483bc-92ab-57f5-a8e8-7eafd2dbd27c",
+        "indicator--724e5925-2214-5ba7-8c98-4c0ea3a63681",
+        "indicator--4f031ba9-16b6-5173-bfd0-71a638d50973",
+        "indicator--3525986b-e74d-506f-960e-3c96dd49e1fa",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--641991d2-cb23-5582-8d30-1c7f9d827fcc",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "089573b3a1167f387dcdad5e014a5132e998b2c89bff29bcf8b06dd497d4e63d",
+      "pattern": "[file:hashes.'SHA-256' = '089573b3a1167f387dcdad5e014a5132e998b2c89bff29bcf8b06dd497d4e63d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90cc4ffd-44f6-5d19-b4de-b58230acc784",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "0a08d3601636378f0a7d64fd09e4a13b",
+      "pattern": "[file:hashes.MD5 = '0a08d3601636378f0a7d64fd09e4a13b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b34c9322-c214-5909-84fa-e504a572e9c0",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "166d1a6ddcde4e859a89c2c825cd3c8c953a86bfa92b343de7e5bfbfb5afb8be",
+      "pattern": "[file:hashes.'SHA-256' = '166d1a6ddcde4e859a89c2c825cd3c8c953a86bfa92b343de7e5bfbfb5afb8be']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a9fb1e1-6fa0-5312-8a26-a44ae67f49e8",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "8aa3877ab68ba56dabc2f2802e813dc36678aef4",
+      "pattern": "[file:hashes.'SHA-1' = '8aa3877ab68ba56dabc2f2802e813dc36678aef4']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--523aeada-a214-5424-88ea-b6adf924dccb",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "915c2495e03ff7408f11a2a197f23344004c533ff87db4b807cc937f80c217a1",
+      "pattern": "[file:hashes.'SHA-256' = '915c2495e03ff7408f11a2a197f23344004c533ff87db4b807cc937f80c217a1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d82e6221-dff8-5b53-b28c-05c85a3e9599",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "cldownloader.github.io",
+      "pattern": "[domain-name:value = 'cldownloader.github.io']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b79ec84f-ae9d-542e-937d-6d4ae5dfc53a",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "https://cldownloader.github.io/logo.png",
+      "pattern": "[url:value = 'https://cldownloader.github.io/logo.png']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07d31939-e06e-5465-891a-e3347f63abc4",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "https://mantis.jancom.pl/bluemantis/image/addon/addin.php",
+      "pattern": "[url:value = 'https://mantis.jancom.pl/bluemantis/image/addon/addin.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7cf0d7a4-d40a-536a-b4d4-daf0b20610dc",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "https://www.webville.net/images/cl202966126.png",
+      "pattern": "[url:value = 'https://www.webville.net/images/cl202966126.png']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb5483bc-92ab-57f5-a8e8-7eafd2dbd27c",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "https://zeduzeventos.busqueabuse.com/wp-admin/js/widgets/sub/wids.php",
+      "pattern": "[url:value = 'https://zeduzeventos.busqueabuse.com/wp-admin/js/widgets/sub/wids.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--724e5925-2214-5ba7-8c98-4c0ea3a63681",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "https://zeduzeventos.busqueabuse.com/wpadmin/js/widgets/sub/wids.php",
+      "pattern": "[url:value = 'https://zeduzeventos.busqueabuse.com/wpadmin/js/widgets/sub/wids.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f031ba9-16b6-5173-bfd0-71a638d50973",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "mantis.jancom.pl",
+      "pattern": "[domain-name:value = 'mantis.jancom.pl']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3525986b-e74d-506f-960e-3c96dd49e1fa",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "zeduzeventos.busqueabuse.com",
+      "pattern": "[domain-name:value = 'zeduzeventos.busqueabuse.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-11-22T00:00:00.000Z",
+      "modified": "2023-11-22T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--fa340d9d-bbfc-511d-9213-cbd007f412c8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--08da18c4-beb9-54b2-a4aa-b31d1b45d9bb",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "Group-IB researchers noticed a Windows version of BeaverTail, which was attributed to Lazarus",
+      "published": "2024-08-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0c591d02-6cc1-5b7b-ba58-5ab1b5154734",
+        "indicator--e34cd1fb-1620-557d-af8d-b34d60c78ae4",
+        "indicator--15390844-255f-5156-a26a-51a4d2df62d3",
+        "indicator--b99a4de2-83dd-590a-9bac-5d9d79312117",
+        "indicator--dc4371ec-6951-535b-95eb-c1241f30b8ba",
+        "indicator--37571b43-2901-59d0-9b30-94845d5d19f7",
+        "indicator--f2736c39-97ea-58fe-9d8b-299d898f08ab",
+        "indicator--fd9afe17-2766-5981-bbce-a8eb67a3fe0e",
+        "indicator--0ba19f33-70d6-5300-a838-704295710f88",
+        "indicator--3057bdc8-6be2-5ae7-a64c-a5702fb44068",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c591d02-6cc1-5b7b-ba58-5ab1b5154734",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "0621d37818c35e2557fdd8a729e50ea662ba518df8ca61a44cc3add5c6deb3cd",
+      "pattern": "[file:hashes.'SHA-256' = '0621d37818c35e2557fdd8a729e50ea662ba518df8ca61a44cc3add5c6deb3cd']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e34cd1fb-1620-557d-af8d-b34d60c78ae4",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "185.235.241.208",
+      "pattern": "[ipv4-addr:value = '185.235.241.208']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15390844-255f-5156-a26a-51a4d2df62d3",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "36cac29ff3c503c2123514ea903836d5ad81067508a8e16f7947e3e675a08670",
+      "pattern": "[file:hashes.'SHA-256' = '36cac29ff3c503c2123514ea903836d5ad81067508a8e16f7947e3e675a08670']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b99a4de2-83dd-590a-9bac-5d9d79312117",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "8ebca0b7ef7dbfc14da3ee39f478e880",
+      "pattern": "[file:hashes.MD5 = '8ebca0b7ef7dbfc14da3ee39f478e880']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc4371ec-6951-535b-95eb-c1241f30b8ba",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "95.164.17.24",
+      "pattern": "[ipv4-addr:value = '95.164.17.24']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37571b43-2901-59d0-9b30-94845d5d19f7",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "b9693b6541a22d01b100b867375279e6",
+      "pattern": "[file:hashes.MD5 = 'b9693b6541a22d01b100b867375279e6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2736c39-97ea-58fe-9d8b-299d898f08ab",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "d5c0b89e1dfbe9f5e5b2c3f745af895a36adf772f0b72a22052ae6dfa045cea6",
+      "pattern": "[file:hashes.'SHA-256' = 'd5c0b89e1dfbe9f5e5b2c3f745af895a36adf772f0b72a22052ae6dfa045cea6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd9afe17-2766-5981-bbce-a8eb67a3fe0e",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "dc77044fe8d35882015eaa99ca31f826",
+      "pattern": "[file:hashes.MD5 = 'dc77044fe8d35882015eaa99ca31f826']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ba19f33-70d6-5300-a838-704295710f88",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "ed60b3913e6694f4a0ed2fe25551bd1f",
+      "pattern": "[file:hashes.MD5 = 'ed60b3913e6694f4a0ed2fe25551bd1f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3057bdc8-6be2-5ae7-a64c-a5702fb44068",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "fd9e8fcc5bda88870b12b47cbb1cc8775ccff285f980c4a2b683463b26e36bf0",
+      "pattern": "[file:hashes.'SHA-256' = 'fd9e8fcc5bda88870b12b47cbb1cc8775ccff285f980c4a2b683463b26e36bf0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

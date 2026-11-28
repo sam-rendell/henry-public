@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--f43b5f78-027c-5dc6-a198-9e53691d3de0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8600bafd-c9ee-5233-a943-e8d46c16dec8",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "Malware Presumed to Have Been Created by the North Korean Hacking Group Konni - Domestic COVID-19 Reinfection Case Status.pdf.lnk (2024.10.5)",
+      "published": "2024-10-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fc07e874-48c2-51ef-a8b6-6b81a6ade4d9",
+        "indicator--2715df5b-d90d-5f48-a060-5dccb4be633b",
+        "indicator--9bbd3867-3163-57e1-acbf-e5dbe9a1fbe0",
+        "indicator--6ebf3bd4-0051-5d20-8325-46b677c875b8",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc07e874-48c2-51ef-a8b6-6b81a6ade4d9",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "02cf6a1a8b6a06eaa92d3f0302a56507e0bd55b3",
+      "pattern": "[file:hashes.'SHA-1' = '02cf6a1a8b6a06eaa92d3f0302a56507e0bd55b3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2715df5b-d90d-5f48-a060-5dccb4be633b",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "1f96ef9c871f24720c7c05055ad99c78",
+      "pattern": "[file:hashes.MD5 = '1f96ef9c871f24720c7c05055ad99c78']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bbd3867-3163-57e1-acbf-e5dbe9a1fbe0",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "6.6.4.1",
+      "pattern": "[ipv4-addr:value = '6.6.4.1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ebf3bd4-0051-5d20-8325-46b677c875b8",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "b9766b61ab05673e2945476d2cf5209345c06edbb4a90d6885de96ec03ff69b9",
+      "pattern": "[file:hashes.'SHA-256' = 'b9766b61ab05673e2945476d2cf5209345c06edbb4a90d6885de96ec03ff69b9']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

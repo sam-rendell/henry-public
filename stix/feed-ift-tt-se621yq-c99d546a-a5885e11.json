@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--28099ea9-7b89-5b16-9273-2044ce342d12",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c8382bc9-10f9-564d-869b-6d2b6970fb7c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "The Mac Malware of 2022 👾",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--367f612c-16c5-52ee-982f-b6ef85aa5a26",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--367f612c-16c5-52ee-982f-b6ef85aa5a26",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "b8a61adccefb13b7058e47edcd10a127c483403cf38f7ece126954e95e86f2bd",
+      "pattern": "[file:hashes.'SHA-256' = 'b8a61adccefb13b7058e47edcd10a127c483403cf38f7ece126954e95e86f2bd']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

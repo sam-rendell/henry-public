@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--9b221570-1170-50ee-921a-c5aa99fa52b7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d5bd5816-d510-5dbb-a8ee-cd6542974046",
+      "created": "2017-02-23T00:00:00.000Z",
+      "modified": "2017-02-23T00:00:00.000Z",
+      "name": "Korean MalDoc Drops Evil New Years Presents",
+      "published": "2017-02-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a9c671ef-c61a-54f4-b2d8-b323b14d2360",
+        "indicator--50dc8f44-4a8e-571f-aef0-97f0efb1fe49",
+        "indicator--58ffe816-63ae-5e58-9613-80a863d6e8a3",
+        "indicator--dd0a54b9-e26f-5d75-99ed-7861643c002e",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9c671ef-c61a-54f4-b2d8-b323b14d2360",
+      "created": "2017-02-23T00:00:00.000Z",
+      "modified": "2017-02-23T00:00:00.000Z",
+      "name": "http://www.imuz.com/admin/data/bbs/review2/board/02bc6b26_put.jpg",
+      "pattern": "[url:value = 'http://www.imuz.com/admin/data/bbs/review2/board/02bc6b26_put.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50dc8f44-4a8e-571f-aef0-97f0efb1fe49",
+      "created": "2017-02-23T00:00:00.000Z",
+      "modified": "2017-02-23T00:00:00.000Z",
+      "name": "http://www.kgls.or.kr/news2/news_dir/02bc6b26_put.jpg",
+      "pattern": "[url:value = 'http://www.kgls.or.kr/news2/news_dir/02bc6b26_put.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58ffe816-63ae-5e58-9613-80a863d6e8a3",
+      "created": "2017-02-23T00:00:00.000Z",
+      "modified": "2017-02-23T00:00:00.000Z",
+      "name": "http://www.wildrush.co.kr/bbs/data/image/work/02bc6b26_put.jpg",
+      "pattern": "[url:value = 'http://www.wildrush.co.kr/bbs/data/image/work/02bc6b26_put.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd0a54b9-e26f-5d75-99ed-7861643c002e",
+      "created": "2017-02-23T00:00:00.000Z",
+      "modified": "2017-02-23T00:00:00.000Z",
+      "name": "imuz.com",
+      "pattern": "[domain-name:value = 'imuz.com']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2017-02-23T00:00:00.000Z",
+      "modified": "2017-02-23T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

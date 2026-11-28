@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--3a505c75-ed08-5736-a315-c7bcab985410",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9225f01a-d563-5389-9a41-363bdefe4158",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "North Korean APT Kimsuky aka Black Banshee – Active IOCs",
+      "published": "2024-11-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--20220b5b-2b1f-5086-838a-03d1986dc137",
+        "indicator--e944c0be-3ff0-5d91-93ce-672e12eec683",
+        "indicator--3c3e0ffc-e7fd-5b93-bf7b-a9be0ff60d55",
+        "indicator--253ef3da-f26c-5a3d-b084-a4c67210dd69",
+        "indicator--df6e0054-2d9b-5e0c-9447-caab1ca32384",
+        "indicator--781bad6f-cbc7-5720-908f-d41cfe4fdd36",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20220b5b-2b1f-5086-838a-03d1986dc137",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "315d3f8ead6f173261c06c04b385737bb7a03c12",
+      "pattern": "[file:hashes.'SHA-1' = '315d3f8ead6f173261c06c04b385737bb7a03c12']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e944c0be-3ff0-5d91-93ce-672e12eec683",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "548c04abddb39c52136d29cf54921fa3",
+      "pattern": "[file:hashes.MD5 = '548c04abddb39c52136d29cf54921fa3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c3e0ffc-e7fd-5b93-bf7b-a9be0ff60d55",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "bit-albania.com",
+      "pattern": "[domain-name:value = 'bit-albania.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--253ef3da-f26c-5a3d-b084-a4c67210dd69",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "d11b41aee220b451393598677d7e62b4ff8fb1989bcdea4a9a25a6d207c5aa39",
+      "pattern": "[file:hashes.'SHA-256' = 'd11b41aee220b451393598677d7e62b4ff8fb1989bcdea4a9a25a6d207c5aa39']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df6e0054-2d9b-5e0c-9447-caab1ca32384",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "https://bit-albania.com/templates/hacker/css.php?na=sam1",
+      "pattern": "[url:value = 'https://bit-albania.com/templates/hacker/css.php?na=sam1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--781bad6f-cbc7-5720-908f-d41cfe4fdd36",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "https://bit-albania.com/templates/hacker/css.php?na=xam1",
+      "pattern": "[url:value = 'https://bit-albania.com/templates/hacker/css.php?na=xam1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

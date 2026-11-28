@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--5ed3d526-e676-5728-8073-a368e322eff6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--33e02695-2d7b-5e43-8390-190d83d8b2ba",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "A Glimpse Behind the Curtain: Unmasking Kimsuky’s Threat Actor Operations, Infrastructure, and Capabilities",
+      "published": "2025-09-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--78a43e87-f901-5d6f-a6de-5076ca9b9aa0",
+        "indicator--7963cbd1-6f4a-5555-b7db-d291e649eb75",
+        "indicator--aac38ba9-c388-58e5-b4b0-9bd66545ca8f",
+        "indicator--4a7071bd-8f2d-588d-a8c8-65c9aa02c397",
+        "indicator--3293322f-94be-5d87-aed1-46dcb435e1e7",
+        "indicator--77400200-6655-5257-a7ad-827baa3ad53f",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--78a43e87-f901-5d6f-a6de-5076ca9b9aa0",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "156.59.13.153",
+      "pattern": "[ipv4-addr:value = '156.59.13.153']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7963cbd1-6f4a-5555-b7db-d291e649eb75",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "appletls.com",
+      "pattern": "[domain-name:value = 'appletls.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aac38ba9-c388-58e5-b4b0-9bd66545ca8f",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "nid-security.com",
+      "pattern": "[domain-name:value = 'nid-security.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a7071bd-8f2d-588d-a8c8-65c9aa02c397",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "nid.navermails.com",
+      "pattern": "[domain-name:value = 'nid.navermails.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3293322f-94be-5d87-aed1-46dcb435e1e7",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "websecuritynotice.com",
+      "pattern": "[domain-name:value = 'websecuritynotice.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77400200-6655-5257-a7ad-827baa3ad53f",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "websecuritynotices.com",
+      "pattern": "[domain-name:value = 'websecuritynotices.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

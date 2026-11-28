@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--e1bf8050-2e13-5890-b9af-4600d3a34997",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f179bc55-dfb7-5fcd-913c-750ba2e9815d",
+      "created": "2025-08-21T00:00:00.000Z",
+      "modified": "2025-08-21T00:00:00.000Z",
+      "name": "RokRAT Malware Created by North Korean Hacking Group APT37 (Reaper) - Academy Operation for Successful Resettlement of North Korean Defectors in South Korea.lnk (2025.7.21)",
+      "published": "2025-08-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a8bb9a9d-d965-5e90-b563-b6d33d24ac23",
+        "indicator--3be7a661-719d-5570-a462-52f9cd90c1ba",
+        "indicator--55150040-719a-5aba-bf3a-f5910e967e01",
+        "indicator--6c54fee3-7819-5ce3-9c95-edf69cd80a67",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8bb9a9d-d965-5e90-b563-b6d33d24ac23",
+      "created": "2025-08-21T00:00:00.000Z",
+      "modified": "2025-08-21T00:00:00.000Z",
+      "name": "443a00feeb3beaea02b2fbcd4302a3c9",
+      "pattern": "[file:hashes.MD5 = '443a00feeb3beaea02b2fbcd4302a3c9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3be7a661-719d-5570-a462-52f9cd90c1ba",
+      "created": "2025-08-21T00:00:00.000Z",
+      "modified": "2025-08-21T00:00:00.000Z",
+      "name": "65f79b9fa476e9aafec16a7995b39c72d4c5e341",
+      "pattern": "[file:hashes.'SHA-1' = '65f79b9fa476e9aafec16a7995b39c72d4c5e341']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55150040-719a-5aba-bf3a-f5910e967e01",
+      "created": "2025-08-21T00:00:00.000Z",
+      "modified": "2025-08-21T00:00:00.000Z",
+      "name": "ccb6ca4cb385db50dad2e3b7c68a90ddee62398edb0fd41afdb793287cfbe8e6",
+      "pattern": "[file:hashes.'SHA-256' = 'ccb6ca4cb385db50dad2e3b7c68a90ddee62398edb0fd41afdb793287cfbe8e6']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c54fee3-7819-5ce3-9c95-edf69cd80a67",
+      "created": "2025-08-21T00:00:00.000Z",
+      "modified": "2025-08-21T00:00:00.000Z",
+      "name": "ystem.io",
+      "pattern": "[domain-name:value = 'ystem.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-08-21T00:00:00.000Z",
+      "modified": "2025-08-21T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-08-21T00:00:00.000Z",
+      "modified": "2025-08-21T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

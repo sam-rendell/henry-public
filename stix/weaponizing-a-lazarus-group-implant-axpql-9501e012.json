@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--15f4f95d-4ef7-5b2a-8ae3-5ff5164e922f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--20acf3ed-be45-5fb0-8e46-07869475d0bb",
+      "created": "2020-02-22T00:00:00.000Z",
+      "modified": "2020-02-22T00:00:00.000Z",
+      "name": "Weaponizing a Lazarus Group Implant",
+      "published": "2020-02-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8fb25449-41ab-5d2e-9879-899679aee368",
+        "indicator--89b7bf5b-12dc-511f-980e-910cdb5e30bb",
+        "indicator--b21d4fd5-a331-531b-bc7a-bff7c994b364",
+        "indicator--6524aac5-2d8b-5d03-91ba-c07f90abb596",
+        "indicator--23525d10-0616-5c63-be76-dab1628d734e",
+        "indicator--7dcf8528-dfc9-5c02-935c-90cc75dbf8c6",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fb25449-41ab-5d2e-9879-899679aee368",
+      "created": "2020-02-22T00:00:00.000Z",
+      "modified": "2020-02-22T00:00:00.000Z",
+      "name": "2ab58b7ce583402bf4cbc90bee643ba5f9503461f91574845264d4f7e3ccb390",
+      "pattern": "[file:hashes.'SHA-256' = '2ab58b7ce583402bf4cbc90bee643ba5f9503461f91574845264d4f7e3ccb390']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89b7bf5b-12dc-511f-980e-910cdb5e30bb",
+      "created": "2020-02-22T00:00:00.000Z",
+      "modified": "2020-02-22T00:00:00.000Z",
+      "name": "6588d262529dc372c400bef8478c2eec",
+      "pattern": "[file:hashes.MD5 = '6588d262529dc372c400bef8478c2eec']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b21d4fd5-a331-531b-bc7a-bff7c994b364",
+      "created": "2020-02-22T00:00:00.000Z",
+      "modified": "2020-02-22T00:00:00.000Z",
+      "name": "ca57054ea39f84a6f5ba0c65539a0762",
+      "pattern": "[file:hashes.MD5 = 'ca57054ea39f84a6f5ba0c65539a0762']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6524aac5-2d8b-5d03-91ba-c07f90abb596",
+      "created": "2020-02-22T00:00:00.000Z",
+      "modified": "2020-02-22T00:00:00.000Z",
+      "name": "https://unioncrypto.vip/",
+      "pattern": "[url:value = 'https://unioncrypto.vip/']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23525d10-0616-5c63-be76-dab1628d734e",
+      "created": "2020-02-22T00:00:00.000Z",
+      "modified": "2020-02-22T00:00:00.000Z",
+      "name": "https://unioncrypto.vip/update",
+      "pattern": "[url:value = 'https://unioncrypto.vip/update']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7dcf8528-dfc9-5c02-935c-90cc75dbf8c6",
+      "created": "2020-02-22T00:00:00.000Z",
+      "modified": "2020-02-22T00:00:00.000Z",
+      "name": "unioncrypto.vip",
+      "pattern": "[domain-name:value = 'unioncrypto.vip']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-02-22T00:00:00.000Z",
+      "modified": "2020-02-22T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2020-02-22T00:00:00.000Z",
+      "modified": "2020-02-22T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

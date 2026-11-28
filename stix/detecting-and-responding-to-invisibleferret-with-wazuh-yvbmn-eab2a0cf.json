@@ -1,0 +1,57 @@
+{
+  "type": "bundle",
+  "id": "bundle--eb03bdf0-96a1-5049-b753-ae22a20328b8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--49fccd06-074c-574f-8bb2-2f51ea97984d",
+      "created": "2025-05-09T00:00:00.000Z",
+      "modified": "2025-05-09T00:00:00.000Z",
+      "name": "Detecting and responding to InvisibleFerret with Wazuh",
+      "published": "2025-05-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--dad0f345-b79e-50bd-b9bb-d398dd781185",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dad0f345-b79e-50bd-b9bb-d398dd781185",
+      "created": "2025-05-09T00:00:00.000Z",
+      "modified": "2025-05-09T00:00:00.000Z",
+      "name": "2012f6f7d8add86ebbc6629815832554fca37cc3e1edab68a51f57e345365f85",
+      "pattern": "[file:hashes.'SHA-256' = '2012f6f7d8add86ebbc6629815832554fca37cc3e1edab68a51f57e345365f85']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-05-09T00:00:00.000Z",
+      "modified": "2025-05-09T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-05-09T00:00:00.000Z",
+      "modified": "2025-05-09T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-05-09T00:00:00.000Z",
+      "modified": "2025-05-09T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

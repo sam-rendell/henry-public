@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--f230734d-4c1c-5544-a414-c3158c74336f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--63f3f0ea-1fcb-57ad-bf1b-6f3a2fc13566",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "ScarCruft uses the topic of Fukushima nuclear wastewater discharge to carry out attacks",
+      "published": "2023-09-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3e09c71a-2033-5677-9456-015d08d60372",
+        "indicator--92a0439e-9d62-5d4b-9ff8-3b0283efd3ef",
+        "indicator--66e025ee-483a-5e7e-82c3-371f0ff502a0",
+        "indicator--aab06b80-6233-536d-aa84-735850ecb782",
+        "indicator--80348e16-8f00-52b8-b40e-7f08bd6ad0b1",
+        "indicator--b6936ed8-5971-55b9-976e-0c353f69486c",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e09c71a-2033-5677-9456-015d08d60372",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "9e6a2914a35256dd450db549fb975f45",
+      "pattern": "[file:hashes.MD5 = '9e6a2914a35256dd450db549fb975f45']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92a0439e-9d62-5d4b-9ff8-3b0283efd3ef",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "a8c06b1f34c430358a2db30988066def",
+      "pattern": "[file:hashes.MD5 = 'a8c06b1f34c430358a2db30988066def']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66e025ee-483a-5e7e-82c3-371f0ff502a0",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "b31b89e646de6e9c5cbe21798e0157fef4d8e612d181085377348c974540760a",
+      "pattern": "[file:hashes.'SHA-256' = 'b31b89e646de6e9c5cbe21798e0157fef4d8e612d181085377348c974540760a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aab06b80-6233-536d-aa84-735850ecb782",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "http://navercorp.ru/dashboard/image/202302/4.html",
+      "pattern": "[url:value = 'http://navercorp.ru/dashboard/image/202302/4.html']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80348e16-8f00-52b8-b40e-7f08bd6ad0b1",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "http://navercorp.ru/dashboard/image/202302/com.php?u=",
+      "pattern": "[url:value = 'http://navercorp.ru/dashboard/image/202302/com.php?u=']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6936ed8-5971-55b9-976e-0c353f69486c",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "navercorp.ru",
+      "pattern": "[domain-name:value = 'navercorp.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

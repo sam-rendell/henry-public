@@ -1,0 +1,156 @@
+{
+  "type": "bundle",
+  "id": "bundle--0e2896c3-d4d2-5290-be58-b31c058afc25",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8bc997ef-2be5-5514-b16e-f60b736dd72c",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "Lazarus APT group conducts Movie Coin operation impersonating cryptocurrency investment contracts",
+      "published": "2019-06-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
+        "indicator--d0eaf9b0-0e0e-5864-90ea-00fbe5382203",
+        "indicator--bf596c47-1f2b-56c5-bcec-69ec3b01c88c",
+        "indicator--1732fda7-3a9e-5c76-8cab-6ce8bad26a91",
+        "indicator--274a94bd-8f44-52d8-abac-81a51e5ba4ec",
+        "indicator--682457ed-a58b-5b2e-a3d9-f16d21d527f6",
+        "indicator--5f498e38-5a41-5005-915a-90d0cc6ae093",
+        "indicator--fb257680-6fca-5183-a9a7-0f07e93966fb",
+        "indicator--a54c270c-2d6d-5eeb-b4e5-7f63731f2aeb",
+        "indicator--d5c689fe-8699-5d0a-bb75-c8c6aa0d40ba",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "bin0001.ps",
+      "pattern": "[domain-name:value = 'bin0001.ps']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0eaf9b0-0e0e-5864-90ea-00fbe5382203",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "creativefishstudio.com",
+      "pattern": "[domain-name:value = 'creativefishstudio.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf596c47-1f2b-56c5-bcec-69ec3b01c88c",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "gozdeelektronik.net",
+      "pattern": "[domain-name:value = 'gozdeelektronik.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1732fda7-3a9e-5c76-8cab-6ce8bad26a91",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "https://creativefishstudio.com/newbiesspeak/left.php",
+      "pattern": "[url:value = 'https://creativefishstudio.com/newbiesspeak/left.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--274a94bd-8f44-52d8-abac-81a51e5ba4ec",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "https://gozdeelektronik.net/wp-content/themes/0111/movie.jpg",
+      "pattern": "[url:value = 'https://gozdeelektronik.net/wp-content/themes/0111/movie.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--682457ed-a58b-5b2e-a3d9-f16d21d527f6",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "https://gozdeelektronik.net/wp-content/themes/0111/movie.png",
+      "pattern": "[url:value = 'https://gozdeelektronik.net/wp-content/themes/0111/movie.png']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5f498e38-5a41-5005-915a-90d0cc6ae093",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "https://rxrenew.us/wp-content/themes/hestias/index.php",
+      "pattern": "[url:value = 'https://rxrenew.us/wp-content/themes/hestias/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb257680-6fca-5183-a9a7-0f07e93966fb",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "https://sensationalsecrets.com/js/left.php",
+      "pattern": "[url:value = 'https://sensationalsecrets.com/js/left.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a54c270c-2d6d-5eeb-b4e5-7f63731f2aeb",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "rxrenew.us",
+      "pattern": "[domain-name:value = 'rxrenew.us']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5c689fe-8699-5d0a-bb75-c8c6aa0d40ba",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "sensationalsecrets.com",
+      "pattern": "[domain-name:value = 'sensationalsecrets.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

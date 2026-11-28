@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--dc564c96-c968-5074-95a9-92fb70d777ca",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--75cdad54-18a6-5848-b4f4-930c122c70ee",
+      "created": "2024-06-20T00:00:00.000Z",
+      "modified": "2024-06-20T00:00:00.000Z",
+      "name": "Fraud Alert: Fake recruiters on GitHub and LinkedIn",
+      "published": "2024-06-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3e32f50f-bef4-5ab1-9047-6ecbf222e541",
+        "indicator--61341f0f-7773-5871-96b6-90f693659be0"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e32f50f-bef4-5ab1-9047-6ecbf222e541",
+      "created": "2024-06-20T00:00:00.000Z",
+      "modified": "2024-06-20T00:00:00.000Z",
+      "name": "goodfriend9290@gmail.com",
+      "pattern": "[email-addr:value = 'goodfriend9290@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61341f0f-7773-5871-96b6-90f693659be0",
+      "created": "2024-06-20T00:00:00.000Z",
+      "modified": "2024-06-20T00:00:00.000Z",
+      "name": "goodfriend9290@skiff.com",
+      "pattern": "[email-addr:value = 'goodfriend9290@skiff.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-20T00:00:00.000Z"
+    }
+  ]
+}

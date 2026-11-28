@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--c19c5583-a188-5415-a0d8-249767329397",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8ba020da-e81c-50d6-bfc5-206817718748",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "Kimsuky Malware Using the Dropbox API",
+      "published": "2026-03-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d1555997-dd1b-5168-bcbe-0d7be182678d",
+        "indicator--4ad93cad-66b9-571f-b5ce-566f91635001",
+        "indicator--888334e3-78da-5725-865c-744c4fb35486",
+        "indicator--1b8290a7-081c-5475-85f0-3e43b1fb760a",
+        "indicator--6941b1c8-2b48-50ce-801c-eaa3de88c63b",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1555997-dd1b-5168-bcbe-0d7be182678d",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "208.67.222.220",
+      "pattern": "[ipv4-addr:value = '208.67.222.220']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ad93cad-66b9-571f-b5ce-566f91635001",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "29afb88a2bbff600799a42ae033e8b49101998e238a1eb568bbb88bd8242cad5",
+      "pattern": "[file:hashes.'SHA-256' = '29afb88a2bbff600799a42ae033e8b49101998e238a1eb568bbb88bd8242cad5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--888334e3-78da-5725-865c-744c4fb35486",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "5aca578dd7894ca29c51ce911fbb78ebaf6b522c71a565be8525111e9a8b515f",
+      "pattern": "[file:hashes.'SHA-256' = '5aca578dd7894ca29c51ce911fbb78ebaf6b522c71a565be8525111e9a8b515f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b8290a7-081c-5475-85f0-3e43b1fb760a",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "afe9a0298d945105ee69e84bdd7c41f35dad869a44098cb7e65a6a32a01cc617",
+      "pattern": "[file:hashes.'SHA-256' = 'afe9a0298d945105ee69e84bdd7c41f35dad869a44098cb7e65a6a32a01cc617']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6941b1c8-2b48-50ce-801c-eaa3de88c63b",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "bedc8bd676a84df2e82f15a42ecec2a001a24725ee269334d46bde2983ea5f6b",
+      "pattern": "[file:hashes.'SHA-256' = 'bedc8bd676a84df2e82f15a42ecec2a001a24725ee269334d46bde2983ea5f6b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

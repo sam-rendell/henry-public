@@ -1,0 +1,66 @@
+{
+  "type": "bundle",
+  "id": "bundle--9c7efa20-72f0-50f6-a818-8c831d27b742",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9b73ff54-a981-5218-955b-6052e0c5998b",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "Malicious Rust Crate arrayref Runs a Build-Time Payload",
+      "published": "2026-08-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--eb71cfee-9803-5f68-b4ca-ef1bc803aa09",
+        "indicator--eb290241-0e1a-5268-a9a9-7a7cb444d70e",
+        "indicator--9469ccd1-a46d-5880-80fe-ac214dce207e",
+        "indicator--ee6ba787-5fb5-5efa-992b-078abbc784fb"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb71cfee-9803-5f68-b4ca-ef1bc803aa09",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "23.254.165.112",
+      "pattern": "[ipv4-addr:value = '23.254.165.112']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb290241-0e1a-5268-a9a9-7a7cb444d70e",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "61198155da51b838772eecf5bfaac6cbc4dcc388dccc56658fc28a8e831b34d4",
+      "pattern": "[file:hashes.'SHA-256' = '61198155da51b838772eecf5bfaac6cbc4dcc388dccc56658fc28a8e831b34d4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9469ccd1-a46d-5880-80fe-ac214dce207e",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "https://23.254.165.112:9089/",
+      "pattern": "[url:value = 'https://23.254.165.112:9089/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee6ba787-5fb5-5efa-992b-078abbc784fb",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "rchaitm@gmail.com",
+      "pattern": "[email-addr:value = 'rchaitm@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    }
+  ]
+}

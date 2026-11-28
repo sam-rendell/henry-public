@@ -1,0 +1,141 @@
+{
+  "type": "bundle",
+  "id": "bundle--9c33f839-3813-5849-9a6e-5ef20706ca7f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4944dc12-94c8-59fb-99f6-d4a6215ed94d",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "APT37: Rust Backdoor & Python Loader",
+      "published": "2025-09-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e7f866fa-07d1-58b8-9acf-376363141e16",
+        "indicator--7d547a98-ab04-5752-8421-bef3f39ec40f",
+        "indicator--1b5bc20b-0f59-5a5b-9d80-e98779ce7055",
+        "indicator--d8f75aeb-52d9-5f63-9f63-596f6b976724",
+        "indicator--b9618fd0-aec6-5e0a-871c-80c74002f701",
+        "indicator--bad24a32-a252-52ef-b454-b9f385bd1c70",
+        "indicator--760293ea-b236-5b5c-8bbf-b3cbab4b3380",
+        "indicator--1fd96c26-2e2d-579e-97c6-f12c00824249",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7f866fa-07d1-58b8-9acf-376363141e16",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "04b5e068e6f0079c2c205a42df8a3a84",
+      "pattern": "[file:hashes.MD5 = '04b5e068e6f0079c2c205a42df8a3a84']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d547a98-ab04-5752-8421-bef3f39ec40f",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "3d6b999d65c775c1d27c8efa615ee520",
+      "pattern": "[file:hashes.MD5 = '3d6b999d65c775c1d27c8efa615ee520']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b5bc20b-0f59-5a5b-9d80-e98779ce7055",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "4caa44930e5587a0c9914bda9d240acc",
+      "pattern": "[file:hashes.MD5 = '4caa44930e5587a0c9914bda9d240acc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8f75aeb-52d9-5f63-9f63-596f6b976724",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "77a70e87429c4e552649235a9a2cf11a",
+      "pattern": "[file:hashes.MD5 = '77a70e87429c4e552649235a9a2cf11a']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9618fd0-aec6-5e0a-871c-80c74002f701",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "7967156e138a66f3ee1bfce81836d8d0",
+      "pattern": "[file:hashes.MD5 = '7967156e138a66f3ee1bfce81836d8d0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bad24a32-a252-52ef-b454-b9f385bd1c70",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "89986806a298ffd6367cf43f36136311",
+      "pattern": "[file:hashes.MD5 = '89986806a298ffd6367cf43f36136311']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--760293ea-b236-5b5c-8bbf-b3cbab4b3380",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "b9900bef33c6cc9911a5cd7eeda8e093",
+      "pattern": "[file:hashes.MD5 = 'b9900bef33c6cc9911a5cd7eeda8e093']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1fd96c26-2e2d-579e-97c6-f12c00824249",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "d2b34b8bfafd6b17b1cf931bb3fdd3db",
+      "pattern": "[file:hashes.MD5 = 'd2b34b8bfafd6b17b1cf931bb3fdd3db']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "Kimsuky"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

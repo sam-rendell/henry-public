@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DIP token double-transfer bug exploited for $111K on PancakeSwap &middot; Henry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../henry.css">
+<link rel="alternate" type="application/rss+xml" title="Reports" href="../reports.xml">
+<link rel="alternate" type="application/rss+xml" title="Incidents" href="../incidents.xml">
+</head><body><div class="shell">
+<header class="top">
+  <a class="id" href="../index.html"><img src="../seal.png" alt=""><span class="wordmark">Henry</span>
+  <span class="caps muted">DPRK Threat Corpus</span></a>
+  <nav class="main caps"><a href="../reports/index.html">Reports</a><a href="../incidents/index.html">Incidents</a><a href="../indicators/index.html">Indicators</a><a href="../search.html">Search</a></nav>
+</header>
+<nav class="crumbs mono-sm"><a href="../index.html">&larr; Archive</a></nav>
+<h1>DIP token double-transfer bug exploited for $111K on PancakeSwap</h1>
+<div class="kv mono-sm"><div><span class="k">First reported</span><span>2026-06-17</span></div><div><span class="k">Reported loss</span><span>111_000 USD</span></div></div>
+<p class="confirmed mono-sm">Last confirmed 2026-06-17, from Curated incident record: DIP token double-transfer bug exploited for $111K on PancakeSwap</p>
+<section><span class="caps">Summary</span><p>exploit; smart-contract-exploit. Smart contract double-transfer bug. An attacker exploited a bug in the DIP token&#x27;s _transfer() function where a missing return statement caused transfers involving the PancakeSwap Router to execute twice. The attacker used this flaw to distort the pool&#x27;s reserves via skim(router) and sync() calls, manipulating the AMM price and draining approximately $111,097.60 USDC from the liquidity pool.</p></section>
+<section><span class="caps">Reports describing it (4)</span><ul class="cited"><li><a href="../reports/defendor_eng-1733-9fe0eb55e6-3f63dd17.html">@defendor_eng: 🚨 DIP Token Double-Transfer Bug Drained ~$111K USDC An attacker stole approximately $111,097.6 USDC from a PancakeSwap DIP liquidity pool by exploiting a bug in the DIP token&#x27;s &quot;_...</a></li><li><a href="../reports/feed-cryptotimes-io-dip-token-bug-drains-111k-from-pancakeswap-pool-836ee5c4-6af4b18a.html">DIP Token Bug Drains $111K From PancakeSwap Pool</a></li><li><a href="../reports/feed-gncrypto-news-missing-return-attacker-drain-111098-dip-token-494f81dd-0397bac9.html">Missing return let attacker drain $111,098 from DIP token</a></li><li><a href="../reports/feed-news-bitcoin-com-dip-token-exploit-slowmist-usdc-9d52beeb-e2ad30d7.html">Slowmist: A Single Missing Line of Code Drained $111,000 From the DIP Token</a></li></ul></section>
+<section class="evidence"><span class="caps">Evidence &middot; Reported loss (1)</span><div class="claim"><div><strong>111_000 USD</strong> <span class="mono-sm">machine tier · known 2026-06-17</span></div><div class="mono-sm">from Curated incident record: DIP token double-transfer bug exploited for $111K on PancakeSwap</div></div></section>
+<section class="evidence"><span class="caps">Evidence &middot; Summary (2)</span><div class="claim"><div><strong>exploit; smart-contract-exploit. Smart contract double-transfer bug. An attacker exploited a bug in the DIP token&#x27;s _transfer() function where a missing return statement caused transfers involving the PancakeSwap Router to execute twice. The attacker used this flaw to distort the pool&#x27;s reserves via skim(router) and sync() calls, manipulating the AMM price and draining approximately $111,097.60 USDC from the liquidity pool.</strong> <span class="mono-sm">machine tier · known 2026-06-17</span></div><div class="mono-sm">from Curated incident record: DIP token double-transfer bug exploited for $111K on PancakeSwap</div></div><div class="claim"><div><strong>Caveats: Henry curation caveat: Blockchain implied (PancakeSwap) but not explicitly stated; token contract flaw was unpatched at time of exploit</strong> <span class="mono-sm">machine tier · known 2026-06-17</span></div><div class="mono-sm">from Curated incident record: DIP token double-transfer bug exploited for $111K on PancakeSwap</div></div></section>
+<footer class="mono-sm"><span>HENRY &middot; <a href="../about.html">About</a></span><span>121,396 indicators &middot; 23,274 reports</span></footer>
+</div></body></html>

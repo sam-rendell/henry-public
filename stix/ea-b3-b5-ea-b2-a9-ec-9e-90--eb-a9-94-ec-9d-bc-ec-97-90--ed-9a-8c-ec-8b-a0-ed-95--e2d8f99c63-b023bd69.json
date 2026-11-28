@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--3c3e3a69-b3eb-5833-b9e0-02bf48ce07df",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7a4c2843-325f-58a3-87bc-fc5c02e86a55",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "Word documents delivered through external links after replying to attacker emails (Kimsuky)",
+      "published": "2022-07-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f3d021a4-f125-5801-8c94-91f613f90b8e",
+        "indicator--ef48c2f1-d7fe-59ca-afb0-b72302cc7bf0",
+        "indicator--87be054e-314c-5be3-9070-11255f3045c3",
+        "indicator--44995165-cc95-53a8-aeae-553e7c6a95e6",
+        "indicator--e8d9f644-4361-5129-9d99-a03849b04fa0",
+        "indicator--dea82731-cdb8-5035-81ea-4eaeec906042",
+        "indicator--c0480818-2350-556d-b0e7-0b76facfa0ed",
+        "indicator--9a4fd733-fdd3-59b3-9131-c13149fabb86",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3d021a4-f125-5801-8c94-91f613f90b8e",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "7fe055d5aa72bd50470da61985e12a8a",
+      "pattern": "[file:hashes.MD5 = '7fe055d5aa72bd50470da61985e12a8a']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef48c2f1-d7fe-59ca-afb0-b72302cc7bf0",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "accounts.serviceprotect.eu",
+      "pattern": "[domain-name:value = 'accounts.serviceprotect.eu']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87be054e-314c-5be3-9070-11255f3045c3",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "asssambly.mywebcommunity.org",
+      "pattern": "[domain-name:value = 'asssambly.mywebcommunity.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44995165-cc95-53a8-aeae-553e7c6a95e6",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "e59f0aa13e2da2a0cd5c07e882014d9b37927b9bd9a493f83c2bcb103e5a739c",
+      "pattern": "[file:hashes.'SHA-256' = 'e59f0aa13e2da2a0cd5c07e882014d9b37927b9bd9a493f83c2bcb103e5a739c']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8d9f644-4361-5129-9d99-a03849b04fa0",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "freunkown1.sportsontheweb.net",
+      "pattern": "[domain-name:value = 'freunkown1.sportsontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dea82731-cdb8-5035-81ea-4eaeec906042",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "http://asssambly.mywebcommunity.org/file/upload/list.php?query=1",
+      "pattern": "[url:value = 'http://asssambly.mywebcommunity.org/file/upload/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c0480818-2350-556d-b0e7-0b76facfa0ed",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "http://freunkown1.sportsontheweb.net/h.php",
+      "pattern": "[url:value = 'http://freunkown1.sportsontheweb.net/h.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a4fd733-fdd3-59b3-9131-c13149fabb86",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "https://accounts.serviceprotect.eu/signin/v2/identifier?hl=kr&passive=true&",
+      "pattern": "[url:value = 'https://accounts.serviceprotect.eu/signin/v2/identifier?hl=kr&passive=true&']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

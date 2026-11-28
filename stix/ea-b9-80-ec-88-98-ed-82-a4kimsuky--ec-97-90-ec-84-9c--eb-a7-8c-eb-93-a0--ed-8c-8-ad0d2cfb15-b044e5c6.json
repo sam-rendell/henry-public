@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--d512a151-9804-5303-8fa9-9acdf57ae5ff",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d117b39d-04a9-5bb8-8b21-8a5520ad1f63",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "PowerShell Malware Created by Kimsuky - 1.ps1 (tentative name, 2025.3.13)",
+      "published": "2025-03-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--08a11ed1-2d6a-5ce4-aca9-caf635616b1b",
+        "indicator--89fee013-3ade-5ffd-84f0-bb6908f5952b",
+        "indicator--05cb78d4-b876-588b-9a4f-9dcfe0e33308",
+        "indicator--c8c51668-0137-5ce5-a0ab-81056fc77aeb",
+        "indicator--9334cf87-5bda-5e9e-80e3-7efbf021c2e0",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08a11ed1-2d6a-5ce4-aca9-caf635616b1b",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "101.36.114.190",
+      "pattern": "[ipv4-addr:value = '101.36.114.190']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89fee013-3ade-5ffd-84f0-bb6908f5952b",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "6ffb5106d912e582bde2c095365fa37a441741e4b9ea7f856b2ecad9516b74c2",
+      "pattern": "[file:hashes.'SHA-256' = '6ffb5106d912e582bde2c095365fa37a441741e4b9ea7f856b2ecad9516b74c2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05cb78d4-b876-588b-9a4f-9dcfe0e33308",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "85f5075610661c9706571a33548d7585",
+      "pattern": "[file:hashes.MD5 = '85f5075610661c9706571a33548d7585']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c8c51668-0137-5ce5-a0ab-81056fc77aeb",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "bc36b9e8cf23dc0287f090a5c0bad3b391d00f86",
+      "pattern": "[file:hashes.'SHA-1' = 'bc36b9e8cf23dc0287f090a5c0bad3b391d00f86']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9334cf87-5bda-5e9e-80e3-7efbf021c2e0",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "http://101.36.114.190/accounts.kakao.comwebloginfind_account/showheader/nate.php",
+      "pattern": "[url:value = 'http://101.36.114.190/accounts.kakao.comwebloginfind_account/showheader/nate.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "type": "bundle",
+  "id": "bundle--2d8d3ccb-0190-51f8-92c0-f38df0a2adc6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2df35bec-6a5d-5610-8401-d6c0e555b5e6",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "Dissecting the Identity Lifecycle",
+      "published": "2026-08-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8afd9af7-8d04-5fc9-a7dd-1e21c33b9a80",
+        "indicator--6ad73448-d0a4-5b47-9033-38992d330665",
+        "indicator--598ffed0-b07d-52ec-9bc3-89ef21db05c5",
+        "indicator--96869ff6-3e1e-5bda-83a3-be918e91eed0",
+        "indicator--be911fdb-6266-5e2d-9667-4c754d8ef5ce",
+        "indicator--b20f6ffa-e78d-53ee-9883-0bff309ad7ca",
+        "indicator--e3b208e7-1ef0-5953-9735-14d338194f75",
+        "indicator--1d329f99-4e73-5662-9ed9-a02499c8fa44",
+        "indicator--de069137-cd03-5669-aafb-eb5e236e02cd",
+        "indicator--fe40551a-3af9-5781-a331-4389a44c2e47",
+        "indicator--6bef5588-d866-5cc2-807f-9b343db2c096",
+        "indicator--c3b2c12c-7a80-5ed7-bda1-b6a186a0dda1",
+        "indicator--26d04b53-639a-52bc-a2bb-88b01af3abde",
+        "indicator--b80c0f4e-5f7d-5118-b2fd-0a7fc3de7659",
+        "indicator--d985434e-8f61-5996-aa78-e48d4efe412b",
+        "indicator--09b45fcb-5844-55ef-b4ea-20849f4404f4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8afd9af7-8d04-5fc9-a7dd-1e21c33b9a80",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "2fa.live",
+      "pattern": "[domain-name:value = '2fa.live']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ad73448-d0a4-5b47-9033-38992d330665",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "bidpro-ochre.vercel.app",
+      "pattern": "[domain-name:value = 'bidpro-ochre.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--598ffed0-b07d-52ec-9bc3-89ef21db05c5",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "cloudzy.com",
+      "pattern": "[domain-name:value = 'cloudzy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96869ff6-3e1e-5bda-83a3-be918e91eed0",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "faceswapper.ai",
+      "pattern": "[domain-name:value = 'faceswapper.ai']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be911fdb-6266-5e2d-9667-4c754d8ef5ce",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "inquiry.withpersona.com",
+      "pattern": "[domain-name:value = 'inquiry.withpersona.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b20f6ffa-e78d-53ee-9883-0bff309ad7ca",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "instant-portrait.com",
+      "pattern": "[domain-name:value = 'instant-portrait.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3b208e7-1ef0-5953-9735-14d338194f75",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "ishosting.com",
+      "pattern": "[domain-name:value = 'ishosting.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d329f99-4e73-5662-9ed9-a02499c8fa44",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "mailforspam.com",
+      "pattern": "[domain-name:value = 'mailforspam.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de069137-cd03-5669-aafb-eb5e236e02cd",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "oldie.veriftools.ru",
+      "pattern": "[domain-name:value = 'oldie.veriftools.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe40551a-3af9-5781-a331-4389a44c2e47",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "protectedtext.com",
+      "pattern": "[domain-name:value = 'protectedtext.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6bef5588-d866-5cc2-807f-9b343db2c096",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "slynumber.com",
+      "pattern": "[domain-name:value = 'slynumber.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3b2c12c-7a80-5ed7-bda1-b6a186a0dda1",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "sms-activate.org",
+      "pattern": "[domain-name:value = 'sms-activate.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26d04b53-639a-52bc-a2bb-88b01af3abde",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "sms-man.com",
+      "pattern": "[domain-name:value = 'sms-man.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b80c0f4e-5f7d-5118-b2fd-0a7fc3de7659",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "ssn-check.org",
+      "pattern": "[domain-name:value = 'ssn-check.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d985434e-8f61-5996-aa78-e48d4efe412b",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "trustidcard.com",
+      "pattern": "[domain-name:value = 'trustidcard.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09b45fcb-5844-55ef-b4ea-20849f4404f4",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "upworksell.com",
+      "pattern": "[domain-name:value = 'upworksell.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-08-13T00:00:00.000Z",
+      "modified": "2026-08-13T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

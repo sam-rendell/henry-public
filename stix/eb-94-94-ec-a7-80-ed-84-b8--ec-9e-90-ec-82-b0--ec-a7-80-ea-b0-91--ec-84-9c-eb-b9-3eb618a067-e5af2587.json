@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--8db06aa2-137a-541b-b673-ef55a2a33ec4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--833ad9e9-18ac-5562-8856-119464e4c1e4",
+      "created": "2022-02-16T00:00:00.000Z",
+      "modified": "2022-02-16T00:00:00.000Z",
+      "name": "North Korea-Linked APT Attack Found Disguised as a Digital Asset Wallet Service Customer Center",
+      "published": "2022-02-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--74071436-4962-505c-95f0-e064e895266a",
+        "indicator--04db7242-33ce-5bfa-b7cd-55c94e1e5e4c",
+        "indicator--7a373a42-9286-505e-aab7-0be6fde87ef3",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74071436-4962-505c-95f0-e064e895266a",
+      "created": "2022-02-16T00:00:00.000Z",
+      "modified": "2022-02-16T00:00:00.000Z",
+      "name": "asenal.medianewsonline.com",
+      "pattern": "[domain-name:value = 'asenal.medianewsonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04db7242-33ce-5bfa-b7cd-55c94e1e5e4c",
+      "created": "2022-02-16T00:00:00.000Z",
+      "modified": "2022-02-16T00:00:00.000Z",
+      "name": "http://asenal.medianewsonline.com/good/luck/flavor/list.php?query=1",
+      "pattern": "[url:value = 'http://asenal.medianewsonline.com/good/luck/flavor/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a373a42-9286-505e-aab7-0be6fde87ef3",
+      "created": "2022-02-16T00:00:00.000Z",
+      "modified": "2022-02-16T00:00:00.000Z",
+      "name": "http://asenal.medianewsonline.com/good/luck/flavor/show.php",
+      "pattern": "[url:value = 'http://asenal.medianewsonline.com/good/luck/flavor/show.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-02-16T00:00:00.000Z",
+      "modified": "2022-02-16T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

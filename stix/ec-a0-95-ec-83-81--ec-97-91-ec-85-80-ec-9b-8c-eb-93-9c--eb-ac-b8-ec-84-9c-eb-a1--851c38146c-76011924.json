@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--20901edc-f312-570c-ba15-63c6bc171f39",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e382289a-37ac-5a9f-972e-18d46724c9e8",
+      "created": "2021-05-24T00:00:00.000Z",
+      "modified": "2021-05-24T00:00:00.000Z",
+      "name": "Malicious code disguised as a normal Excel/Word document",
+      "published": "2021-05-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5ad56c45-807d-51b5-8d48-217d20e071bd",
+        "indicator--47ab0e2a-6531-5537-9d5d-cdda01ea8cf5",
+        "indicator--1bf14775-4471-5faa-9a8c-86ad8323aa37",
+        "indicator--2ef8c9ee-d003-597d-8e7b-7a29ba1135e4",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ad56c45-807d-51b5-8d48-217d20e071bd",
+      "created": "2021-05-24T00:00:00.000Z",
+      "modified": "2021-05-24T00:00:00.000Z",
+      "name": "0629fd238259d7df7aa22ca82ac6b93e",
+      "pattern": "[file:hashes.MD5 = '0629fd238259d7df7aa22ca82ac6b93e']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47ab0e2a-6531-5537-9d5d-cdda01ea8cf5",
+      "created": "2021-05-24T00:00:00.000Z",
+      "modified": "2021-05-24T00:00:00.000Z",
+      "name": "flower9801@hanmail.net",
+      "pattern": "[email-addr:value = 'flower9801@hanmail.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bf14775-4471-5faa-9a8c-86ad8323aa37",
+      "created": "2021-05-24T00:00:00.000Z",
+      "modified": "2021-05-24T00:00:00.000Z",
+      "name": "http://rukagu.mypressonline.com/le/yj.txt",
+      "pattern": "[url:value = 'http://rukagu.mypressonline.com/le/yj.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ef8c9ee-d003-597d-8e7b-7a29ba1135e4",
+      "created": "2021-05-24T00:00:00.000Z",
+      "modified": "2021-05-24T00:00:00.000Z",
+      "name": "rukagu.mypressonline.com",
+      "pattern": "[domain-name:value = 'rukagu.mypressonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2021-05-24T00:00:00.000Z",
+      "modified": "2021-05-24T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

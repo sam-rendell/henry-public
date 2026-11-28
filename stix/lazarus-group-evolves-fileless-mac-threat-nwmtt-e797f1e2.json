@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--c2b3a0b3-1b4f-5751-bcd0-d761a42834ec",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--28bd1296-685a-5513-874c-d23a3ce34f7a",
+      "created": "2019-12-06T00:00:00.000Z",
+      "modified": "2019-12-06T00:00:00.000Z",
+      "name": "Lazarus Group Evolves Fileless Mac Threat",
+      "published": "2019-12-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8fb25449-41ab-5d2e-9879-899679aee368",
+        "indicator--7dcf8528-dfc9-5c02-935c-90cc75dbf8c6",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fb25449-41ab-5d2e-9879-899679aee368",
+      "created": "2019-12-06T00:00:00.000Z",
+      "modified": "2019-12-06T00:00:00.000Z",
+      "name": "2ab58b7ce583402bf4cbc90bee643ba5f9503461f91574845264d4f7e3ccb390",
+      "pattern": "[file:hashes.'SHA-256' = '2ab58b7ce583402bf4cbc90bee643ba5f9503461f91574845264d4f7e3ccb390']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7dcf8528-dfc9-5c02-935c-90cc75dbf8c6",
+      "created": "2019-12-06T00:00:00.000Z",
+      "modified": "2019-12-06T00:00:00.000Z",
+      "name": "unioncrypto.vip",
+      "pattern": "[domain-name:value = 'unioncrypto.vip']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-12-06T00:00:00.000Z",
+      "modified": "2019-12-06T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2019-12-06T00:00:00.000Z",
+      "modified": "2019-12-06T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

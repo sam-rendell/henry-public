@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--78f0bafa-1ff5-529c-a643-322963ab5a1e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6dfd6921-6958-5986-ad87-a376241ef05b",
+      "created": "2023-07-27T00:00:00.000Z",
+      "modified": "2023-07-27T00:00:00.000Z",
+      "name": "More malicious npm packages found in wake of JumpCloud supply chain hack",
+      "published": "2023-07-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0790abc2-2878-54c2-815d-65e76f2c60fb",
+        "indicator--223a95b5-8ab9-5159-a136-0e6d6d469277",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0790abc2-2878-54c2-815d-65e76f2c60fb",
+      "created": "2023-07-27T00:00:00.000Z",
+      "modified": "2023-07-27T00:00:00.000Z",
+      "name": "https://npmaudit.com/api/v4/init",
+      "pattern": "[url:value = 'https://npmaudit.com/api/v4/init']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--223a95b5-8ab9-5159-a136-0e6d6d469277",
+      "created": "2023-07-27T00:00:00.000Z",
+      "modified": "2023-07-27T00:00:00.000Z",
+      "name": "npmaudit.com",
+      "pattern": "[domain-name:value = 'npmaudit.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-07-27T00:00:00.000Z",
+      "modified": "2023-07-27T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2023-07-27T00:00:00.000Z",
+      "modified": "2023-07-27T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "type": "bundle",
+  "id": "bundle--8d550736-b4ac-54fa-9894-156df1419707",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6c66a09b-f77b-568b-b3ea-50154b5190b0",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "PyLangGhost RAT: Rising Data Stealer from Lazarus Group Targeting Finance and Technology",
+      "published": "2025-08-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b26f4d48-3a4e-5de9-823d-a1707d9a9cca",
+        "indicator--077023b8-2b61-5e1d-8202-88ef3eb2ccd2",
+        "indicator--10ec09e7-b279-55cc-b350-a6526cd03d2c",
+        "indicator--d813ae3a-550e-516e-a1ef-809c28a9d5f3",
+        "indicator--452ba86a-910b-5bd0-b3e4-ca9969df23e9",
+        "indicator--91db0084-f620-5807-a1e3-f8c98351f14a",
+        "indicator--92eea686-b195-5402-b0e3-94cca8262793",
+        "indicator--3184ef96-c094-51d7-bca3-a637211c761a",
+        "indicator--01ccf1cc-7f44-5870-b30f-a8e604547ff3",
+        "indicator--197c7bb9-993d-5f08-a952-46737214439c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b26f4d48-3a4e-5de9-823d-a1707d9a9cca",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "13.107.246.45",
+      "pattern": "[ipv4-addr:value = '13.107.246.45']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--077023b8-2b61-5e1d-8202-88ef3eb2ccd2",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "151.243.101.229",
+      "pattern": "[ipv4-addr:value = '151.243.101.229']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10ec09e7-b279-55cc-b350-a6526cd03d2c",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "360scanner.store",
+      "pattern": "[domain-name:value = '360scanner.store']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d813ae3a-550e-516e-a1ef-809c28a9d5f3",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "a179caf1b7d293f7c14021b80deecd2b42bbd409e052da767e0d383f71625940",
+      "pattern": "[file:hashes.'SHA-256' = 'a179caf1b7d293f7c14021b80deecd2b42bbd409e052da767e0d383f71625940']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--452ba86a-910b-5bd0-b3e4-ca9969df23e9",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "bb794019f8a63966e4a16063dc785fafe8a5f7c7553bcd3da661c7054c6674c7",
+      "pattern": "[file:hashes.'SHA-256' = 'bb794019f8a63966e4a16063dc785fafe8a5f7c7553bcd3da661c7054c6674c7']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91db0084-f620-5807-a1e3-f8c98351f14a",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "c4fd45bb8c33a5b0fa5189306eb65fa3db53a53c1092078ec62f3fc19bc05dcb",
+      "pattern": "[file:hashes.'SHA-256' = 'c4fd45bb8c33a5b0fa5189306eb65fa3db53a53c1092078ec62f3fc19bc05dcb']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92eea686-b195-5402-b0e3-94cca8262793",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "c7ecf8be40c1e9a9a8c3d148eb2ae2c0c64119ab46f51f603a00b812a7be3b45",
+      "pattern": "[file:hashes.'SHA-256' = 'c7ecf8be40c1e9a9a8c3d148eb2ae2c0c64119ab46f51f603a00b812a7be3b45']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3184ef96-c094-51d7-bca3-a637211c761a",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "ef04a839f60911a5df2408aebd6d9af432229d95b4814132ee589f178005c72f",
+      "pattern": "[file:hashes.'SHA-256' = 'ef04a839f60911a5df2408aebd6d9af432229d95b4814132ee589f178005c72f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01ccf1cc-7f44-5870-b30f-a8e604547ff3",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "http://151.243.101.229:8080/",
+      "pattern": "[url:value = 'http://151.243.101.229:8080/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--197c7bb9-993d-5f08-a952-46737214439c",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "https://360scanner.store/cam-v-b74si.fix",
+      "pattern": "[url:value = 'https://360scanner.store/cam-v-b74si.fix']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-08-06T00:00:00.000Z",
+      "modified": "2025-08-06T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

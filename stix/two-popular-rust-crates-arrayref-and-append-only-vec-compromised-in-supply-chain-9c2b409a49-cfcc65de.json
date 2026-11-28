@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--7a5ba217-ff10-5b78-9bd1-a709dc918bac",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--15690512-3fc7-5fa7-b523-e1db27ce6700",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "Two popular Rust crates arrayref and append-only-vec compromised in Supply Chain Attack",
+      "published": "2026-08-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--eb71cfee-9803-5f68-b4ca-ef1bc803aa09",
+        "indicator--9469ccd1-a46d-5880-80fe-ac214dce207e",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb71cfee-9803-5f68-b4ca-ef1bc803aa09",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "23.254.165.112",
+      "pattern": "[ipv4-addr:value = '23.254.165.112']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9469ccd1-a46d-5880-80fe-ac214dce207e",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "https://23.254.165.112:9089/",
+      "pattern": "[url:value = 'https://23.254.165.112:9089/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

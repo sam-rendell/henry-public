@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--de520b6f-5c54-5c0c-bf3d-d514d9ba93ec",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--63d07f9e-5729-5ed9-a517-24e9118b66b9",
+      "created": "2018-04-02T00:00:00.000Z",
+      "modified": "2018-04-02T00:00:00.000Z",
+      "name": "Fake AV Investigation Unearths KevDroid, New Android Malware",
+      "published": "2018-04-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4561766e-f079-521c-ac55-c2562d1adad2",
+        "indicator--0ed32e63-9bac-5f06-b295-f233238c0ec6",
+        "indicator--aee36adc-be33-5507-99ac-d1a191afacb4",
+        "indicator--d9328294-5b2e-5ce0-a52b-a2db860cd8eb",
+        "indicator--0eb955e0-8f45-535a-b05e-e76b50d08a12",
+        "indicator--27ffdc2f-6a24-5674-93dd-a061f0c0c0c6",
+        "indicator--703ad528-3e29-5024-a658-bb34d15297e5",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4561766e-f079-521c-ac55-c2562d1adad2",
+      "created": "2018-04-02T00:00:00.000Z",
+      "modified": "2018-04-02T00:00:00.000Z",
+      "name": "6b1f2dfe805fa0e27139c5a4840042599262dbbf4511a118d3fba3d4ec35f2d7",
+      "pattern": "[file:hashes.'SHA-256' = '6b1f2dfe805fa0e27139c5a4840042599262dbbf4511a118d3fba3d4ec35f2d7']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ed32e63-9bac-5f06-b295-f233238c0ec6",
+      "created": "2018-04-02T00:00:00.000Z",
+      "modified": "2018-04-02T00:00:00.000Z",
+      "name": "86887ce368d9a3e7fdf9aa62418cd68daeea62269d17afb059ab64201047e378",
+      "pattern": "[file:hashes.'SHA-256' = '86887ce368d9a3e7fdf9aa62418cd68daeea62269d17afb059ab64201047e378']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aee36adc-be33-5507-99ac-d1a191afacb4",
+      "created": "2018-04-02T00:00:00.000Z",
+      "modified": "2018-04-02T00:00:00.000Z",
+      "name": "90abfe3e4f21b5a16cd1ff3c485f079f73f5e7bbaca816917204858bb08007fc",
+      "pattern": "[file:hashes.'SHA-256' = '90abfe3e4f21b5a16cd1ff3c485f079f73f5e7bbaca816917204858bb08007fc']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d9328294-5b2e-5ce0-a52b-a2db860cd8eb",
+      "created": "2018-04-02T00:00:00.000Z",
+      "modified": "2018-04-02T00:00:00.000Z",
+      "name": "cgalim.com",
+      "pattern": "[domain-name:value = 'cgalim.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0eb955e0-8f45-535a-b05e-e76b50d08a12",
+      "created": "2018-04-02T00:00:00.000Z",
+      "modified": "2018-04-02T00:00:00.000Z",
+      "name": "f33aedfe5ebc918f5489e1f8a9fe19b160f112726e7ac2687e429695723bca6a",
+      "pattern": "[file:hashes.'SHA-256' = 'f33aedfe5ebc918f5489e1f8a9fe19b160f112726e7ac2687e429695723bca6a']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27ffdc2f-6a24-5674-93dd-a061f0c0c0c6",
+      "created": "2018-04-02T00:00:00.000Z",
+      "modified": "2018-04-02T00:00:00.000Z",
+      "name": "http://cgalim.com/admin/hr/1.apk",
+      "pattern": "[url:value = 'http://cgalim.com/admin/hr/1.apk']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--703ad528-3e29-5024-a658-bb34d15297e5",
+      "created": "2018-04-02T00:00:00.000Z",
+      "modified": "2018-04-02T00:00:00.000Z",
+      "name": "ps.pndsn.com",
+      "pattern": "[domain-name:value = 'ps.pndsn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2018-04-02T00:00:00.000Z",
+      "modified": "2018-04-02T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

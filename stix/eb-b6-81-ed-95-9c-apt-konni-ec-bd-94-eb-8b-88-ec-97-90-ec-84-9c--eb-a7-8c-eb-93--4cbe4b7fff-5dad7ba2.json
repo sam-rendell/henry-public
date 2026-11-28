@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--0fefdfa1-b897-5969-b03b-d4ad9cf3ed18",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--02e2f92d-c47b-5b0b-bfba-2ac4de2457a5",
+      "created": "2024-11-10T00:00:00.000Z",
+      "modified": "2024-11-10T00:00:00.000Z",
+      "name": "Malware Created by North Korea's APT Konni - 1. RTP Engineering Headquarters Business Development Meeting Materials.hwp.lnk (2024.6.28)",
+      "published": "2024-11-10T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5e08531a-ba4e-5f37-aaa6-727d7598c0d8",
+        "indicator--a470bae1-6317-5bd9-8509-0df76d2f4378",
+        "indicator--499bccaa-8dbe-57fc-a141-4d2b8aefc82e",
+        "indicator--e419858a-aba0-5a53-a585-c5f75b8145c6",
+        "indicator--c30414a4-bb26-56e3-b576-d80e5e002c48",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e08531a-ba4e-5f37-aaa6-727d7598c0d8",
+      "created": "2024-11-10T00:00:00.000Z",
+      "modified": "2024-11-10T00:00:00.000Z",
+      "name": "0aaec376904434197bae4f1a10ecfe8d4564d95fdfa8236ea960535710661c5f",
+      "pattern": "[file:hashes.'SHA-256' = '0aaec376904434197bae4f1a10ecfe8d4564d95fdfa8236ea960535710661c5f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a470bae1-6317-5bd9-8509-0df76d2f4378",
+      "created": "2024-11-10T00:00:00.000Z",
+      "modified": "2024-11-10T00:00:00.000Z",
+      "name": "87dc4c8f67cffc8a9699328face923e2",
+      "pattern": "[file:hashes.MD5 = '87dc4c8f67cffc8a9699328face923e2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--499bccaa-8dbe-57fc-a141-4d2b8aefc82e",
+      "created": "2024-11-10T00:00:00.000Z",
+      "modified": "2024-11-10T00:00:00.000Z",
+      "name": "c5d67fb97a7a824168c872f8557eb52f503c9798",
+      "pattern": "[file:hashes.'SHA-1' = 'c5d67fb97a7a824168c872f8557eb52f503c9798']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e419858a-aba0-5a53-a585-c5f75b8145c6",
+      "created": "2024-11-10T00:00:00.000Z",
+      "modified": "2024-11-10T00:00:00.000Z",
+      "name": "cavasa.com.co",
+      "pattern": "[domain-name:value = 'cavasa.com.co']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c30414a4-bb26-56e3-b576-d80e5e002c48",
+      "created": "2024-11-10T00:00:00.000Z",
+      "modified": "2024-11-10T00:00:00.000Z",
+      "name": "https://cavasa.com.co/webpyp/wp-includes/im(a)ges/cryst",
+      "pattern": "[url:value = 'https://cavasa.com.co/webpyp/wp-includes/im(a)ges/cryst']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-10T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-11-10T00:00:00.000Z",
+      "modified": "2024-11-10T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-11-10T00:00:00.000Z",
+      "modified": "2024-11-10T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

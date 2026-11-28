@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--fb0f884d-85a3-528c-81d7-525592bad9b1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c0316197-b216-5e4b-80e7-b94716e8c02b",
+      "created": "2023-07-04T00:00:00.000Z",
+      "modified": "2023-07-04T00:00:00.000Z",
+      "name": "Link-based malware created by Kimsuky - scarcurft.lnk (2023-04-19)",
+      "published": "2023-07-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1b9e2fb1-962e-5b42-83f1-4fe357d7d3e7",
+        "indicator--751b6b9e-9eb2-595a-b17d-0714cfdb7e0e",
+        "indicator--19e80d6d-6fd4-5145-a568-94dc5200d64d",
+        "indicator--e79b2ca0-6292-5aea-9328-9e5210590f43",
+        "indicator--df62f7fb-1b06-587d-b459-e249479e2428",
+        "indicator--79ce9e3e-24ea-55ea-84c4-3ec4e6b9948c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b9e2fb1-962e-5b42-83f1-4fe357d7d3e7",
+      "created": "2023-07-04T00:00:00.000Z",
+      "modified": "2023-07-04T00:00:00.000Z",
+      "name": "aa8ba9a029fa98b868be66b7d46e927b",
+      "pattern": "[file:hashes.MD5 = 'aa8ba9a029fa98b868be66b7d46e927b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--751b6b9e-9eb2-595a-b17d-0714cfdb7e0e",
+      "created": "2023-07-04T00:00:00.000Z",
+      "modified": "2023-07-04T00:00:00.000Z",
+      "name": "d38ed1f834c168e5b8759d534d047e0a40aa9db1",
+      "pattern": "[file:hashes.'SHA-1' = 'd38ed1f834c168e5b8759d534d047e0a40aa9db1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19e80d6d-6fd4-5145-a568-94dc5200d64d",
+      "created": "2023-07-04T00:00:00.000Z",
+      "modified": "2023-07-04T00:00:00.000Z",
+      "name": "df84ef49d7a50bd04c695489ec5a528155c6caec",
+      "pattern": "[file:hashes.'SHA-1' = 'df84ef49d7a50bd04c695489ec5a528155c6caec']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e79b2ca0-6292-5aea-9328-9e5210590f43",
+      "created": "2023-07-04T00:00:00.000Z",
+      "modified": "2023-07-04T00:00:00.000Z",
+      "name": "e233e4da734f75388b40fed1717bfb6a",
+      "pattern": "[file:hashes.MD5 = 'e233e4da734f75388b40fed1717bfb6a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df62f7fb-1b06-587d-b459-e249479e2428",
+      "created": "2023-07-04T00:00:00.000Z",
+      "modified": "2023-07-04T00:00:00.000Z",
+      "name": "https://1drv.ms/i/s!ahxexljsnmptbfzgumxnbinc6",
+      "pattern": "[url:value = 'https://1drv.ms/i/s!ahxexljsnmptbfzgumxnbinc6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79ce9e3e-24ea-55ea-84c4-3ec4e6b9948c",
+      "created": "2023-07-04T00:00:00.000Z",
+      "modified": "2023-07-04T00:00:00.000Z",
+      "name": "https://api.onedrive.com/v1.0/shares/u!ahr0chm6ly8xzhj2lm1zl2kvcyfbafhfwexku05nufriznpnvu14tmjjbkm2q0k_zt1wzellsje/root/content",
+      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/shares/u!ahr0chm6ly8xzhj2lm1zl2kvcyfbafhfwexku05nufriznpnvu14tmjjbkm2q0k_zt1wzellsje/root/content']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-07-04T00:00:00.000Z",
+      "modified": "2023-07-04T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-07-04T00:00:00.000Z",
+      "modified": "2023-07-04T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

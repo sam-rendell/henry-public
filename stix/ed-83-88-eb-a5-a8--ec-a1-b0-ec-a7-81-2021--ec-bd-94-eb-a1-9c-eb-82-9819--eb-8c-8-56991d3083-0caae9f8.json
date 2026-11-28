@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--0569da62-5ceb-554a-9f3f-585412d69d0f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--29cd7823-9f93-5758-8c09-7d11773b5aaa",
+      "created": "2021-01-24T00:00:00.000Z",
+      "modified": "2021-01-24T00:00:00.000Z",
+      "name": "Thallium organization conducts spear phishing attack impersonating 2021 COVID-19 response donation certificate",
+      "published": "2021-01-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--da47685e-0cbb-592b-9360-c5207a5271c6",
+        "indicator--0b32cdf0-1d78-5fa2-8830-0c1506c8dc8c",
+        "indicator--0ca68e16-b456-54e8-81a4-77dc6cf40f10",
+        "indicator--677ff29a-191a-5b02-a854-a72be8e9f098",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da47685e-0cbb-592b-9360-c5207a5271c6",
+      "created": "2021-01-24T00:00:00.000Z",
+      "modified": "2021-01-24T00:00:00.000Z",
+      "name": "23.106.160.32",
+      "pattern": "[ipv4-addr:value = '23.106.160.32']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b32cdf0-1d78-5fa2-8830-0c1506c8dc8c",
+      "created": "2021-01-24T00:00:00.000Z",
+      "modified": "2021-01-24T00:00:00.000Z",
+      "name": "kvz.factorgpu.com",
+      "pattern": "[domain-name:value = 'kvz.factorgpu.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ca68e16-b456-54e8-81a4-77dc6cf40f10",
+      "created": "2021-01-24T00:00:00.000Z",
+      "modified": "2021-01-24T00:00:00.000Z",
+      "name": "search.greenulz.com",
+      "pattern": "[domain-name:value = 'search.greenulz.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--677ff29a-191a-5b02-a854-a72be8e9f098",
+      "created": "2021-01-24T00:00:00.000Z",
+      "modified": "2021-01-24T00:00:00.000Z",
+      "name": "simba@kvz.factorgpu.com",
+      "pattern": "[email-addr:value = 'simba@kvz.factorgpu.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-01-24T00:00:00.000Z",
+      "modified": "2021-01-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

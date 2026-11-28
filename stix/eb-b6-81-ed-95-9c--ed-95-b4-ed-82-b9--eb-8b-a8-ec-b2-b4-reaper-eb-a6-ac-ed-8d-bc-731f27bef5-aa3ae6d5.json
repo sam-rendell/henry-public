@@ -1,0 +1,180 @@
+{
+  "type": "bundle",
+  "id": "bundle--ea615e08-e781-56bd-b282-a5795ed91a74",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--04a65092-125f-5da0-9841-d92b604fec29",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "Malicious code created by the North Korean hacking group Reaper that exploits the contents of Fukushima contaminated water discharge (Fukushima treated water) - 1.chm (2023.9.5)",
+      "published": "2023-09-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b1ff860e-e0ac-56fb-b67b-5bef81ff2e76",
+        "indicator--3ce3bb27-a143-5310-8d77-af4c087fa48e",
+        "indicator--6c832597-7693-5b28-ab87-b36e25d81f8e",
+        "indicator--cf48f7c3-a5ee-5a25-8334-17f0f35fc9d1",
+        "indicator--3e09c71a-2033-5677-9456-015d08d60372",
+        "indicator--6282372b-08fc-51e0-b9b9-6623b591c5cf",
+        "indicator--66e025ee-483a-5e7e-82c3-371f0ff502a0",
+        "indicator--45642f86-bb62-5cd6-9ea4-be6eab49f7bd",
+        "indicator--aab06b80-6233-536d-aa84-735850ecb782",
+        "indicator--61ae00d5-ed04-56a4-af45-fe095fa59be3",
+        "indicator--5d0fca25-776b-54d1-8790-17b5ce6a4662",
+        "indicator--b6936ed8-5971-55b9-976e-0c353f69486c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1ff860e-e0ac-56fb-b67b-5bef81ff2e76",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "0e926d8b6fbf6f14a2a19d4d4af843253f9f5f6de337956a12dde279f3321d78",
+      "pattern": "[file:hashes.'SHA-256' = '0e926d8b6fbf6f14a2a19d4d4af843253f9f5f6de337956a12dde279f3321d78']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ce3bb27-a143-5310-8d77-af4c087fa48e",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "39663e144dc00e3eff004895347a91cb78a6f675",
+      "pattern": "[file:hashes.'SHA-1' = '39663e144dc00e3eff004895347a91cb78a6f675']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c832597-7693-5b28-ab87-b36e25d81f8e",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "5.8.71.81",
+      "pattern": "[ipv4-addr:value = '5.8.71.81']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf48f7c3-a5ee-5a25-8334-17f0f35fc9d1",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "8.247.211.254",
+      "pattern": "[ipv4-addr:value = '8.247.211.254']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e09c71a-2033-5677-9456-015d08d60372",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "9e6a2914a35256dd450db549fb975f45",
+      "pattern": "[file:hashes.MD5 = '9e6a2914a35256dd450db549fb975f45']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6282372b-08fc-51e0-b9b9-6623b591c5cf",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "a7398bdf6d742d8f76219b92893b8c4317435cc1",
+      "pattern": "[file:hashes.'SHA-1' = 'a7398bdf6d742d8f76219b92893b8c4317435cc1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66e025ee-483a-5e7e-82c3-371f0ff502a0",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "b31b89e646de6e9c5cbe21798e0157fef4d8e612d181085377348c974540760a",
+      "pattern": "[file:hashes.'SHA-256' = 'b31b89e646de6e9c5cbe21798e0157fef4d8e612d181085377348c974540760a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45642f86-bb62-5cd6-9ea4-be6eab49f7bd",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "cb675bbebcc4a77cf5a3b341734b84de",
+      "pattern": "[file:hashes.MD5 = 'cb675bbebcc4a77cf5a3b341734b84de']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aab06b80-6233-536d-aa84-735850ecb782",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "http://navercorp.ru/dashboard/image/202302/4.html",
+      "pattern": "[url:value = 'http://navercorp.ru/dashboard/image/202302/4.html']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61ae00d5-ed04-56a4-af45-fe095fa59be3",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "http://navercorp.ru/dashboard/image/202302/com.php",
+      "pattern": "[url:value = 'http://navercorp.ru/dashboard/image/202302/com.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d0fca25-776b-54d1-8790-17b5ce6a4662",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "naver-file.com",
+      "pattern": "[domain-name:value = 'naver-file.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6936ed8-5971-55b9-976e-0c353f69486c",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "navercorp.ru",
+      "pattern": "[domain-name:value = 'navercorp.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

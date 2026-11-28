@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--bab459fc-3ffc-5d65-829a-17fd62253ab5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3509fe3c-91e0-5351-a137-d503c41c478b",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "Analysis of attack activities of Moonstone sleet a division of APT-C-26 (Lazarus) group",
+      "published": "2025-02-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--adc0072d-c95e-502b-ad47-0451016fe201",
+        "indicator--381dc277-7a32-5237-83bb-059e2e5b6f57",
+        "indicator--5d60f4ac-464a-58fe-8ae4-bc1b05ba2108",
+        "indicator--6c9f330d-50e2-534b-a61a-13d32696acab",
+        "indicator--ff9b6bcd-66e4-55b5-b9f2-8977dbb3c607",
+        "indicator--0207fa14-4856-59e2-81f8-0fbef3422ff1",
+        "indicator--faf59920-030f-512d-92e0-a733666d5cd4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--adc0072d-c95e-502b-ad47-0451016fe201",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "00433ebf3b21c1c055d4ab8a599d3e84f03b328496236b54e56042cef2146b1c",
+      "pattern": "[file:hashes.'SHA-256' = '00433ebf3b21c1c055d4ab8a599d3e84f03b328496236b54e56042cef2146b1c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--381dc277-7a32-5237-83bb-059e2e5b6f57",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "63fb47c3b4693409ebadf8a5179141af5cf45a46d1e98e5f763ca0d7d64fb17c",
+      "pattern": "[file:hashes.'SHA-256' = '63fb47c3b4693409ebadf8a5179141af5cf45a46d1e98e5f763ca0d7d64fb17c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d60f4ac-464a-58fe-8ae4-bc1b05ba2108",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "blockchain-newtech.com",
+      "pattern": "[domain-name:value = 'blockchain-newtech.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c9f330d-50e2-534b-a61a-13d32696acab",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "cf1947c7af6581f4a66460ae6d14dc2f",
+      "pattern": "[file:hashes.MD5 = 'cf1947c7af6581f4a66460ae6d14dc2f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff9b6bcd-66e4-55b5-b9f2-8977dbb3c607",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "d65e05c961107c787310c4f369034b096f9484c328b43140d0eb90820c833f9f",
+      "pattern": "[file:hashes.'SHA-256' = 'd65e05c961107c787310c4f369034b096f9484c328b43140d0eb90820c833f9f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0207fa14-4856-59e2-81f8-0fbef3422ff1",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "f59035192098e44b86c4648a0de4078edbe80352260276f4755d15d354f5fc58",
+      "pattern": "[file:hashes.'SHA-256' = 'f59035192098e44b86c4648a0de4078edbe80352260276f4755d15d354f5fc58']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--faf59920-030f-512d-92e0-a733666d5cd4",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "fcb687685f71615c83e9af26087e6036d7dd52a91339ef5c58d3150fd402a586",
+      "pattern": "[file:hashes.'SHA-256' = 'fcb687685f71615c83e9af26087e6036d7dd52a91339ef5c58d3150fd402a586']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

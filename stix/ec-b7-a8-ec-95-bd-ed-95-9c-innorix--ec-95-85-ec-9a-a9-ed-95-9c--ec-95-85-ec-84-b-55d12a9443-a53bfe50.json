@@ -1,0 +1,231 @@
+{
+  "type": "bundle",
+  "id": "bundle--006a4835-0e21-505f-97a1-e973e86ff351",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3f134d81-b400-5903-8298-1caf718e427e",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "Malware distribution exploiting vulnerable Innorix software",
+      "published": "2023-02-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ef7fe05a-b72e-5035-9ade-74465b6e1f67",
+        "indicator--e85f8c59-525c-585c-9a31-0046729069e4",
+        "indicator--467fc5f7-8f8c-5d94-8922-64634d81ecb3",
+        "indicator--e5e15df9-7625-5ebe-abf4-92ce047aff8b",
+        "indicator--de59cafd-6f64-53a1-93db-724f84cdea3a",
+        "indicator--58475f61-6bdd-5b16-a739-2a982e8dbadb",
+        "indicator--9f574904-91ad-59ba-a69f-8983b21674de",
+        "indicator--09deeaf7-d69d-5d4f-b073-b3f343943ead",
+        "indicator--1e6ea411-0861-52e6-a29d-aebda0c9fc30",
+        "indicator--4ad2b594-24eb-5c9a-8a40-de73895e63c6",
+        "indicator--8e422817-7872-5c77-9d77-25f1b677f08a",
+        "indicator--b32a459b-a04e-5851-97a9-893aeadcbe11",
+        "indicator--365b32ad-c344-5b9b-bdc9-ef63bde23815",
+        "indicator--d85eb81c-a11a-5dc1-a0b8-a3d27966c6df",
+        "indicator--b4f181fe-f385-5b5b-af67-a523f5c7941d",
+        "indicator--939aeea4-1a59-533a-a2aa-29b67ddbc7c5",
+        "indicator--12a2b834-a6b5-56c7-aa53-d7e3c273bc2a",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef7fe05a-b72e-5035-9ade-74465b6e1f67",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "0211a3160cc5871cbcd4e5514449162b",
+      "pattern": "[file:hashes.MD5 = '0211a3160cc5871cbcd4e5514449162b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e85f8c59-525c-585c-9a31-0046729069e4",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "0a09b7f2317b3d5f057180be6b6d0755",
+      "pattern": "[file:hashes.MD5 = '0a09b7f2317b3d5f057180be6b6d0755']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--467fc5f7-8f8c-5d94-8922-64634d81ecb3",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "109.248.150.179",
+      "pattern": "[ipv4-addr:value = '109.248.150.179']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5e15df9-7625-5ebe-abf4-92ce047aff8b",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "139.177.190.243",
+      "pattern": "[ipv4-addr:value = '139.177.190.243']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de59cafd-6f64-53a1-93db-724f84cdea3a",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "1b88b939e5ec186b2d19aec8f17792d493d74dd6ab3d5a6ddc42bfe78b01aff1",
+      "pattern": "[file:hashes.'SHA-256' = '1b88b939e5ec186b2d19aec8f17792d493d74dd6ab3d5a6ddc42bfe78b01aff1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58475f61-6bdd-5b16-a739-2a982e8dbadb",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "1ffccc23fef2964e9b1747098c19d956",
+      "pattern": "[file:hashes.MD5 = '1ffccc23fef2964e9b1747098c19d956']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f574904-91ad-59ba-a69f-8983b21674de",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "27.102.107.224",
+      "pattern": "[ipv4-addr:value = '27.102.107.224']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09deeaf7-d69d-5d4f-b073-b3f343943ead",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "27.102.107.234",
+      "pattern": "[ipv4-addr:value = '27.102.107.234']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e6ea411-0861-52e6-a29d-aebda0c9fc30",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "27.102.113.88",
+      "pattern": "[ipv4-addr:value = '27.102.113.88']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ad2b594-24eb-5c9a-8a40-de73895e63c6",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "3098e6e7ae23b3b8637677da7bfc0ba720e557e6df71fa54a8ef1579b6746061",
+      "pattern": "[file:hashes.'SHA-256' = '3098e6e7ae23b3b8637677da7bfc0ba720e557e6df71fa54a8ef1579b6746061']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e422817-7872-5c77-9d77-25f1b677f08a",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "4.246.144.112",
+      "pattern": "[ipv4-addr:value = '4.246.144.112']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b32a459b-a04e-5851-97a9-893aeadcbe11",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "7339cfa5a67f5a4261c18839ef971d7f96eaf60a46190cab590b439c71c4742b",
+      "pattern": "[file:hashes.'SHA-256' = '7339cfa5a67f5a4261c18839ef971d7f96eaf60a46190cab590b439c71c4742b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--365b32ad-c344-5b9b-bdc9-ef63bde23815",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "88a7c84ac7f7ed310b5ee791ec8bd6c5",
+      "pattern": "[file:hashes.MD5 = '88a7c84ac7f7ed310b5ee791ec8bd6c5']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d85eb81c-a11a-5dc1-a0b8-a3d27966c6df",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "8daa6b20caf4bf384cc7912a73f243ce6e2f07a5cb3b3e95303db931c3fe339f",
+      "pattern": "[file:hashes.'SHA-256' = '8daa6b20caf4bf384cc7912a73f243ce6e2f07a5cb3b3e95303db931c3fe339f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4f181fe-f385-5b5b-af67-a523f5c7941d",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "9112efb49cae021abebd3e9a564e6ca4",
+      "pattern": "[file:hashes.MD5 = '9112efb49cae021abebd3e9a564e6ca4']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--939aeea4-1a59-533a-a2aa-29b67ddbc7c5",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "ac0ada011f1544aa3a1cf27a26f2e288",
+      "pattern": "[file:hashes.MD5 = 'ac0ada011f1544aa3a1cf27a26f2e288']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12a2b834-a6b5-56c7-aa53-d7e3c273bc2a",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "e5410abaaac69c88db84ab3d0e9485ac",
+      "pattern": "[file:hashes.MD5 = 'e5410abaaac69c88db84ab3d0e9485ac']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "Andariel"
+    }
+  ]
+}

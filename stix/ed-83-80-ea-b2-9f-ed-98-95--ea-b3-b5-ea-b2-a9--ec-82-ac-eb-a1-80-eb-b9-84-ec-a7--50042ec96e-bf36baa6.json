@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--fccdf2d7-a57c-5b98-a4df-e91f3db5d1ab",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--105d513b-3e88-5f18-9c43-304a92b72522",
+      "created": "2021-06-09T00:00:00.000Z",
+      "modified": "2021-06-09T00:00:00.000Z",
+      "name": "Targeted attack <Request for payment of compensation> Malicious word document distributed",
+      "published": "2021-06-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fa97a70b-a08c-5158-9739-dadf881ce583",
+        "indicator--5cf6da72-d5b9-54ee-87f2-debff285e9d8",
+        "indicator--db9685fe-d247-5389-a032-0d8c69f0d1d0",
+        "indicator--438fcc1a-cb8d-51a2-bf66-e590a1d6e652",
+        "indicator--f7f80923-d9bb-509d-b4c0-d992befbf18f",
+        "indicator--43ee63c9-884d-5500-a73f-e494802a18df",
+        "indicator--0f5036ee-b5c3-5343-9696-cd7cf9c7e52d",
+        "indicator--596272fc-a189-55db-a245-44a036cbb729",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa97a70b-a08c-5158-9739-dadf881ce583",
+      "created": "2021-06-09T00:00:00.000Z",
+      "modified": "2021-06-09T00:00:00.000Z",
+      "name": "0821884168a644f3c27176a52763acc9",
+      "pattern": "[file:hashes.MD5 = '0821884168a644f3c27176a52763acc9']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5cf6da72-d5b9-54ee-87f2-debff285e9d8",
+      "created": "2021-06-09T00:00:00.000Z",
+      "modified": "2021-06-09T00:00:00.000Z",
+      "name": "6a614ca002c5b3a4d7023faffc0546e1",
+      "pattern": "[file:hashes.MD5 = '6a614ca002c5b3a4d7023faffc0546e1']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db9685fe-d247-5389-a032-0d8c69f0d1d0",
+      "created": "2021-06-09T00:00:00.000Z",
+      "modified": "2021-06-09T00:00:00.000Z",
+      "name": "811b42bb169f02d1b0b3527e2ca6c00630bebd676b235cd4e391e9e595f9dfa8",
+      "pattern": "[file:hashes.'SHA-256' = '811b42bb169f02d1b0b3527e2ca6c00630bebd676b235cd4e391e9e595f9dfa8']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--438fcc1a-cb8d-51a2-bf66-e590a1d6e652",
+      "created": "2021-06-09T00:00:00.000Z",
+      "modified": "2021-06-09T00:00:00.000Z",
+      "name": "alyssalove.getenjoyment.net",
+      "pattern": "[domain-name:value = 'alyssalove.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7f80923-d9bb-509d-b4c0-d992befbf18f",
+      "created": "2021-06-09T00:00:00.000Z",
+      "modified": "2021-06-09T00:00:00.000Z",
+      "name": "ftcpark59.getenjoyment.net",
+      "pattern": "[domain-name:value = 'ftcpark59.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43ee63c9-884d-5500-a73f-e494802a18df",
+      "created": "2021-06-09T00:00:00.000Z",
+      "modified": "2021-06-09T00:00:00.000Z",
+      "name": "http://alyssalove.getenjoyment.net/0423/v.php",
+      "pattern": "[url:value = 'http://alyssalove.getenjoyment.net/0423/v.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f5036ee-b5c3-5343-9696-cd7cf9c7e52d",
+      "created": "2021-06-09T00:00:00.000Z",
+      "modified": "2021-06-09T00:00:00.000Z",
+      "name": "http://ftcpark59.getenjoyment.net/1703/v.php",
+      "pattern": "[url:value = 'http://ftcpark59.getenjoyment.net/1703/v.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--596272fc-a189-55db-a245-44a036cbb729",
+      "created": "2021-06-09T00:00:00.000Z",
+      "modified": "2021-06-09T00:00:00.000Z",
+      "name": "https://smyun0272.blogspot.com/2021/06/dootakim.html",
+      "pattern": "[url:value = 'https://smyun0272.blogspot.com/2021/06/dootakim.html']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-06-09T00:00:00.000Z",
+      "modified": "2021-06-09T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--634b4da3-f8a9-5f3c-b18b-b5430205e5e4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--04d941db-a303-556f-9edf-bf64742eee20",
+      "created": "2020-06-01T00:00:00.000Z",
+      "modified": "2020-06-01T00:00:00.000Z",
+      "name": "PebbleDash - Lazarus / HiddenCobra RAT",
+      "published": "2020-06-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--dc1dcd25-262d-5c45-a701-d1d9926f6725",
+        "indicator--843154de-491e-5aae-829d-cefa90db06b5",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc1dcd25-262d-5c45-a701-d1d9926f6725",
+      "created": "2020-06-01T00:00:00.000Z",
+      "modified": "2020-06-01T00:00:00.000Z",
+      "name": "112.217.108.138",
+      "pattern": "[ipv4-addr:value = '112.217.108.138']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--843154de-491e-5aae-829d-cefa90db06b5",
+      "created": "2020-06-01T00:00:00.000Z",
+      "modified": "2020-06-01T00:00:00.000Z",
+      "name": "d2de01858417fa3b580b3a95857847d5",
+      "pattern": "[file:hashes.MD5 = 'd2de01858417fa3b580b3a95857847d5']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2020-06-01T00:00:00.000Z",
+      "modified": "2020-06-01T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-06-01T00:00:00.000Z",
+      "modified": "2020-06-01T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

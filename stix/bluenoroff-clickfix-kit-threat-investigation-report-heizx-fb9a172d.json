@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--9b045675-d866-592c-af1b-48909890e8b0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3317437c-bd4e-5aed-a434-7f450b0e96f0",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "BlueNoroff ClickFix Kit Threat Investigation Report",
+      "published": "2026-07-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bbd5105b-12fc-5c9e-a90b-292719d1d7c1",
+        "indicator--907b6092-5e3c-5e43-9a3f-a1de33b3a657",
+        "indicator--c9f760ea-7cd8-5fba-b81d-26dbd089c591",
+        "indicator--d8e3b670-de67-5786-9ce5-771b9d9dc8b4",
+        "indicator--af211fb0-2724-5c61-b762-8bcb58743c38",
+        "indicator--7981cfde-422f-5b64-a41d-9bf869a49cdb",
+        "indicator--90e5a4ab-55ec-5649-849d-73e95aa9483f",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbd5105b-12fc-5c9e-a90b-292719d1d7c1",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "06webin.us",
+      "pattern": "[domain-name:value = '06webin.us']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--907b6092-5e3c-5e43-9a3f-a1de33b3a657",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "b149e207a3aad68605785710c58e8439aef61f48776c136d5a0ec6682d7dd2c0",
+      "pattern": "[file:hashes.'SHA-256' = 'b149e207a3aad68605785710c58e8439aef61f48776c136d5a0ec6682d7dd2c0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9f760ea-7cd8-5fba-b81d-26dbd089c591",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "callsdk.online",
+      "pattern": "[domain-name:value = 'callsdk.online']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8e3b670-de67-5786-9ce5-771b9d9dc8b4",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "googie.us-gmeet.com",
+      "pattern": "[domain-name:value = 'googie.us-gmeet.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af211fb0-2724-5c61-b762-8bcb58743c38",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "https://us.zoom.06webin.us/j/98527503722?pwd=9jxk14vfm8f0bdkxfkake7td7rphzs.1",
+      "pattern": "[url:value = 'https://us.zoom.06webin.us/j/98527503722?pwd=9jxk14vfm8f0bdkxfkake7td7rphzs.1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7981cfde-422f-5b64-a41d-9bf869a49cdb",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "weekly-up.online",
+      "pattern": "[domain-name:value = 'weekly-up.online']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90e5a4ab-55ec-5649-849d-73e95aa9483f",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "zoom.05ukweb.uk",
+      "pattern": "[domain-name:value = 'zoom.05ukweb.uk']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

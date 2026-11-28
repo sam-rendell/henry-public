@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--4c0e0198-4adf-5bfd-8700-af57e450edfe",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a8fe0d3a-419f-5f9c-b485-5bd832d18648",
+      "created": "2026-11-23T00:00:00.000Z",
+      "modified": "2026-11-23T00:00:00.000Z",
+      "name": "United States Files Action to Recover More Than $1 Billion in Cryptocurrency Assets Related to North Korean Cyber Actors in Binance Hack",
+      "published": "2026-11-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d0b09802-6349-5078-a564-07c3be82b283",
+        "indicator--226ca24e-0ba0-5a4f-9c3a-46df280cd1f5",
+        "indicator--9054bccf-99b6-5f89-87e5-7ca4a05d312a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0b09802-6349-5078-a564-07c3be82b283",
+      "created": "2026-11-23T00:00:00.000Z",
+      "modified": "2026-11-23T00:00:00.000Z",
+      "name": "0x80358c5b8f9b2cc27147a1e0f2a6c9a30eb2c397",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x80358c5b8f9b2cc27147a1e0f2a6c9a30eb2c397']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--226ca24e-0ba0-5a4f-9c3a-46df280cd1f5",
+      "created": "2026-11-23T00:00:00.000Z",
+      "modified": "2026-11-23T00:00:00.000Z",
+      "name": "0xb3ddec0ccc5c3ba733fcdf5a15f98c95ec5a5fdb",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb3ddec0ccc5c3ba733fcdf5a15f98c95ec5a5fdb']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9054bccf-99b6-5f89-87e5-7ca4a05d312a",
+      "created": "2026-11-23T00:00:00.000Z",
+      "modified": "2026-11-23T00:00:00.000Z",
+      "name": "0xc39e690bea48448cc47e7acddfe30e6453e09824",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc39e690bea48448cc47e7acddfe30e6453e09824']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-11-23T00:00:00.000Z",
+      "modified": "2026-11-23T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

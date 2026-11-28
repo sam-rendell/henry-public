@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--f745bc7b-daf1-5295-8a13-e569423f0e81",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7b0210a8-ef52-5ac5-9aa1-74adf7566042",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "Blurring the Lines: Intrusion Shows Connection With Three Major Ransomware Gangs",
+      "published": "2025-09-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5769e2a3-66f9-5112-af2f-003f493c5ff6",
+        "indicator--ff1835aa-0a07-58df-a709-c88e370bd8f3",
+        "indicator--1dc2eb83-f207-5f33-a41d-ee90a4b19908"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5769e2a3-66f9-5112-af2f-003f493c5ff6",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "12011c44955fd6631113f68a99447515",
+      "pattern": "[file:hashes.MD5 = '12011c44955fd6631113f68a99447515']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff1835aa-0a07-58df-a709-c88e370bd8f3",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "4f4f8cf0f9b47d0ad95d159201fe7e72fbc8448d",
+      "pattern": "[file:hashes.'SHA-1' = '4f4f8cf0f9b47d0ad95d159201fe7e72fbc8448d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1dc2eb83-f207-5f33-a41d-ee90a4b19908",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "c92c158d7c37fea795114fa6491fe5f145ad2f8c08776b18ae79db811e8e36a3",
+      "pattern": "[file:hashes.'SHA-256' = 'c92c158d7c37fea795114fa6491fe5f145ad2f8c08776b18ae79db811e8e36a3']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--e1ce686f-51ce-5624-aa95-e3598e59b921",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0bfb8b9a-5283-52a1-a8de-47ec327bd7f7",
+      "created": "2021-03-09T00:00:00.000Z",
+      "modified": "2021-03-09T00:00:00.000Z",
+      "name": "Lazarus group's campaigns Target for defense industry",
+      "published": "2021-03-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b4fe0724-3d6e-58e8-b422-bcc34e4e7589",
+        "indicator--5621abe3-25d9-5453-80c6-65cf9aa1eb71",
+        "indicator--09c38eaf-6260-5f5a-b637-7a13e4c351d2",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4fe0724-3d6e-58e8-b422-bcc34e4e7589",
+      "created": "2021-03-09T00:00:00.000Z",
+      "modified": "2021-03-09T00:00:00.000Z",
+      "name": "kenpa.org",
+      "pattern": "[domain-name:value = 'kenpa.org']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5621abe3-25d9-5453-80c6-65cf9aa1eb71",
+      "created": "2021-03-09T00:00:00.000Z",
+      "modified": "2021-03-09T00:00:00.000Z",
+      "name": "mail.clicktocareers.com",
+      "pattern": "[domain-name:value = 'mail.clicktocareers.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09c38eaf-6260-5f5a-b637-7a13e4c351d2",
+      "created": "2021-03-09T00:00:00.000Z",
+      "modified": "2021-03-09T00:00:00.000Z",
+      "name": "www.gonnelli.it",
+      "pattern": "[domain-name:value = 'www.gonnelli.it']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-03-09T00:00:00.000Z",
+      "modified": "2021-03-09T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

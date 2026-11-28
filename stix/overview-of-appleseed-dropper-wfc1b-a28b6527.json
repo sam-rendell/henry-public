@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--02c12b79-b7e0-56c5-bdb2-557c11ec88dc",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dfeb36b9-73ee-599b-96b5-006ebd13ce17",
+      "created": "2022-06-05T00:00:00.000Z",
+      "modified": "2022-06-05T00:00:00.000Z",
+      "name": "Overview of AppleSeed Dropper",
+      "published": "2022-06-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c37522e4-2586-5110-9ca8-513510c19bea",
+        "indicator--94b52e73-fe3d-56a5-904b-e9e065984a83",
+        "indicator--5136fd1c-b06c-5166-a228-cc18478ef62a",
+        "indicator--8bcbb33d-3002-5e34-8446-b46392354ce4",
+        "indicator--3d983c34-e6f2-5dde-9cbc-a4b65f08534a",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c37522e4-2586-5110-9ca8-513510c19bea",
+      "created": "2022-06-05T00:00:00.000Z",
+      "modified": "2022-06-05T00:00:00.000Z",
+      "name": "851e33373114fef45d0fe28c6934fa73",
+      "pattern": "[file:hashes.MD5 = '851e33373114fef45d0fe28c6934fa73']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94b52e73-fe3d-56a5-904b-e9e065984a83",
+      "created": "2022-06-05T00:00:00.000Z",
+      "modified": "2022-06-05T00:00:00.000Z",
+      "name": "e0ea745b9d6fe7c222a0ee4962905f9cea3754e7b587274ec7ccef59b3825d9f",
+      "pattern": "[file:hashes.'SHA-256' = 'e0ea745b9d6fe7c222a0ee4962905f9cea3754e7b587274ec7ccef59b3825d9f']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5136fd1c-b06c-5166-a228-cc18478ef62a",
+      "created": "2022-06-05T00:00:00.000Z",
+      "modified": "2022-06-05T00:00:00.000Z",
+      "name": "e240465ca0c31373dc7f1af2bfc08bda45a45aaf4466c6a15d3f16f1182147ea",
+      "pattern": "[file:hashes.'SHA-256' = 'e240465ca0c31373dc7f1af2bfc08bda45a45aaf4466c6a15d3f16f1182147ea']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bcbb33d-3002-5e34-8446-b46392354ce4",
+      "created": "2022-06-05T00:00:00.000Z",
+      "modified": "2022-06-05T00:00:00.000Z",
+      "name": "http://leomin.dothome.co.kr/update/?mode=login",
+      "pattern": "[url:value = 'http://leomin.dothome.co.kr/update/?mode=login']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d983c34-e6f2-5dde-9cbc-a4b65f08534a",
+      "created": "2022-06-05T00:00:00.000Z",
+      "modified": "2022-06-05T00:00:00.000Z",
+      "name": "leomin.dothome.co.kr",
+      "pattern": "[domain-name:value = 'leomin.dothome.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-06-05T00:00:00.000Z",
+      "modified": "2022-06-05T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

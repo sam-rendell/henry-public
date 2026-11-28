@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--a6bb0b54-120c-5c81-8a35-81e5e77d2c65",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8edaad66-f8c5-5320-828e-5db06eb90ca0",
+      "created": "2020-02-25T00:00:00.000Z",
+      "modified": "2020-02-25T00:00:00.000Z",
+      "name": "Lazarus group's Brambul worm of the former Wannacry - 1",
+      "published": "2020-02-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5d93f62d-3348-5b79-aa8a-7bd276884e76",
+        "indicator--e652d38b-ea9d-584a-826b-64a12b9cc6ca",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d93f62d-3348-5b79-aa8a-7bd276884e76",
+      "created": "2020-02-25T00:00:00.000Z",
+      "modified": "2020-02-25T00:00:00.000Z",
+      "name": "f024ff4176f0036f97ebc95decfd1d5e",
+      "pattern": "[file:hashes.MD5 = 'f024ff4176f0036f97ebc95decfd1d5e']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e652d38b-ea9d-584a-826b-64a12b9cc6ca",
+      "created": "2020-02-25T00:00:00.000Z",
+      "modified": "2020-02-25T00:00:00.000Z",
+      "name": "whiat1001@gmail.com",
+      "pattern": "[email-addr:value = 'whiat1001@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2020-02-25T00:00:00.000Z",
+      "modified": "2020-02-25T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-02-25T00:00:00.000Z",
+      "modified": "2020-02-25T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

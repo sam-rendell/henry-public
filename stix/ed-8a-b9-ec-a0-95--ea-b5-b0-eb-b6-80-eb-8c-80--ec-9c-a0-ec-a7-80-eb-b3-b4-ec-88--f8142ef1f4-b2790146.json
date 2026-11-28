@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--692c02fc-1808-5b44-97aa-937c60b06ccd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--200136ac-e6aa-548e-9bd7-998f621cf421",
+      "created": "2022-07-21T00:00:00.000Z",
+      "modified": "2022-07-21T00:00:00.000Z",
+      "name": "AppleSeed distribution targeting a specific military unit maintenance contractor",
+      "published": "2022-07-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0ae359b5-0422-54ba-9ca7-8857e071bca1",
+        "indicator--b139f354-14e4-5a10-86b1-c7a86ab18fce",
+        "indicator--a9c96b55-c9ed-5243-a80b-0d053f361d5e",
+        "indicator--26519d08-091c-5bce-8e5c-5d8b693f0478",
+        "indicator--99604e94-5d8a-5853-b43b-0457aee21da5",
+        "indicator--a5322199-4e55-55e8-89ae-61862b56ea69",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ae359b5-0422-54ba-9ca7-8857e071bca1",
+      "created": "2022-07-21T00:00:00.000Z",
+      "modified": "2022-07-21T00:00:00.000Z",
+      "name": "1ac5b803205b1c3464941df2c21958e7",
+      "pattern": "[file:hashes.MD5 = '1ac5b803205b1c3464941df2c21958e7']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b139f354-14e4-5a10-86b1-c7a86ab18fce",
+      "created": "2022-07-21T00:00:00.000Z",
+      "modified": "2022-07-21T00:00:00.000Z",
+      "name": "a3786f14c85842861aa3493ec30be949",
+      "pattern": "[file:hashes.MD5 = 'a3786f14c85842861aa3493ec30be949']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9c96b55-c9ed-5243-a80b-0d053f361d5e",
+      "created": "2022-07-21T00:00:00.000Z",
+      "modified": "2022-07-21T00:00:00.000Z",
+      "name": "hime.dothome.co.kr",
+      "pattern": "[domain-name:value = 'hime.dothome.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26519d08-091c-5bce-8e5c-5d8b693f0478",
+      "created": "2022-07-21T00:00:00.000Z",
+      "modified": "2022-07-21T00:00:00.000Z",
+      "name": "http://hime.dothome.co.kr/exchange/",
+      "pattern": "[url:value = 'http://hime.dothome.co.kr/exchange/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99604e94-5d8a-5853-b43b-0457aee21da5",
+      "created": "2022-07-21T00:00:00.000Z",
+      "modified": "2022-07-21T00:00:00.000Z",
+      "name": "http://sign.dothome.co.kr/login/",
+      "pattern": "[url:value = 'http://sign.dothome.co.kr/login/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5322199-4e55-55e8-89ae-61862b56ea69",
+      "created": "2022-07-21T00:00:00.000Z",
+      "modified": "2022-07-21T00:00:00.000Z",
+      "name": "sign.dothome.co.kr",
+      "pattern": "[domain-name:value = 'sign.dothome.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-07-21T00:00:00.000Z",
+      "modified": "2022-07-21T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

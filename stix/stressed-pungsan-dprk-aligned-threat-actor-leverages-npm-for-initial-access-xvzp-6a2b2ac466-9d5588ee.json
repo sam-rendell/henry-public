@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--e2958f7c-50bc-5d28-8923-89a492979cda",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--edc0cb56-d391-5fae-99fa-3a608a360500",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "Stressed Pungsan: DPRK-aligned threat actor leverages npm for initial access",
+      "published": "2024-08-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--795bdc4e-9766-543b-b735-7ede77ba7330",
+        "indicator--1042d2fe-8906-579e-ac10-37aed6fa4e79",
+        "indicator--0dbc8b29-bb43-58c6-a846-1697f14fc3d3",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--795bdc4e-9766-543b-b735-7ede77ba7330",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "142.111.77.196",
+      "pattern": "[ipv4-addr:value = '142.111.77.196']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1042d2fe-8906-579e-ac10-37aed6fa4e79",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "http://142.111.77.196/user/user.asp?id=237596",
+      "pattern": "[url:value = 'http://142.111.77.196/user/user.asp?id=237596']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0dbc8b29-bb43-58c6-a846-1697f14fc3d3",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "http://142.111.77.196/user/user.asp?id=g6a822b",
+      "pattern": "[url:value = 'http://142.111.77.196/user/user.asp?id=g6a822b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

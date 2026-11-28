@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--f06c3a2a-74c0-5294-8c79-90870055fdf8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3373834d-4c41-5530-a80a-42b39362992a",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "Malware Alert Impersonating Child Welfare Donations: Analysis of Kimsuky Activity",
+      "published": "2025-09-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c6344991-c359-5c10-94d3-202fc2d259e1",
+        "indicator--15631c90-127d-5071-96fd-6cad0794bedb",
+        "indicator--c1938479-8155-58df-8e12-90b7540832f9",
+        "indicator--8e3437e0-1437-5c83-bbf4-de4b4c0553c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6344991-c359-5c10-94d3-202fc2d259e1",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "3e3e9c0242bef0ff898640f50b7837e8",
+      "pattern": "[file:hashes.MD5 = '3e3e9c0242bef0ff898640f50b7837e8']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15631c90-127d-5071-96fd-6cad0794bedb",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "5833392068b7f84ac0b4b1769e4d9ea5f1eed59c67c6926e9c97fa569428bfac",
+      "pattern": "[file:hashes.'SHA-256' = '5833392068b7f84ac0b4b1769e4d9ea5f1eed59c67c6926e9c97fa569428bfac']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1938479-8155-58df-8e12-90b7540832f9",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "fe71887782586e351888b90502a5ec763126ed2f",
+      "pattern": "[file:hashes.'SHA-1' = 'fe71887782586e351888b90502a5ec763126ed2f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e3437e0-1437-5c83-bbf4-de4b4c0553c4",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/.../gibu.pdf",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/.../gibu.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

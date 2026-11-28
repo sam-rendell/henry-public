@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--b47f127f-bbba-5395-af5e-6802d437a089",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--da08d324-aea5-5837-b6c3-67398340172f",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "Lessons Learned from a $67 Million Cryptocurrency Hack",
+      "published": "2019-09-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--300beea4-1263-5abd-91fb-bd913d4a021a",
+        "indicator--5b89d39a-a6a0-58b0-9f87-8ea0003c7129",
+        "indicator--ec4b2d80-7946-5b92-9ca3-eef67f1e2e1c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--300beea4-1263-5abd-91fb-bd913d4a021a",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "coinbroker.linkpc.net",
+      "pattern": "[domain-name:value = 'coinbroker.linkpc.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b89d39a-a6a0-58b0-9f87-8ea0003c7129",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "macintosh.linkpc.net",
+      "pattern": "[domain-name:value = 'macintosh.linkpc.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec4b2d80-7946-5b92-9ca3-eef67f1e2e1c",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "moneymaker.publicvm.com",
+      "pattern": "[domain-name:value = 'moneymaker.publicvm.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-30T00:00:00.000Z"
+    }
+  ]
+}

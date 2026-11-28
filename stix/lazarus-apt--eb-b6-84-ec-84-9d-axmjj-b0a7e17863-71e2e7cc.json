@@ -1,0 +1,216 @@
+{
+  "type": "bundle",
+  "id": "bundle--008f465f-f825-5d71-a8e5-da9ec3b809b3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3754f57b-1fc9-5365-837b-e470459a1717",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "Lazarus APT analysis",
+      "published": "2018-11-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bebc97d3-9384-5105-9cf0-99f4440e515b",
+        "indicator--f324d81e-e5bf-5db2-b6a3-4fa58d98658c",
+        "indicator--43929e67-61f6-57b7-a2c7-db2329bbd909",
+        "indicator--5fa9ad4f-3537-5848-95d8-a77a00e8cf00",
+        "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
+        "indicator--e2df9dfd-d95c-5e7e-8a17-21610b7221e9",
+        "indicator--fbd4f0df-9d2b-56a7-85e3-4788fe44e417",
+        "indicator--3ae6d768-915e-5e8f-bf38-eb33b1805a32",
+        "indicator--31447ff4-b742-59c7-aa2a-461c60f25055",
+        "indicator--47828e14-8ef2-5de7-ad85-2efa2e3e53d1",
+        "indicator--9de7c788-78a5-5586-aca7-bb9fe6162164",
+        "indicator--4007d32d-37e2-53bc-a49b-dae6fb285149",
+        "indicator--c2eb9259-f4a0-5a09-a1a6-470b69494e12",
+        "indicator--6f1cbdf1-a7e0-57f2-8f71-1eee084179de",
+        "indicator--67c2714d-6ecf-52d5-b60a-5b3a387a839f",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bebc97d3-9384-5105-9cf0-99f4440e515b",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "1ff597e8bd590896c17d856188d1f0950a5a4cf4e7d2c0b40a6c1eb95c9586b3",
+      "pattern": "[file:hashes.'SHA-256' = '1ff597e8bd590896c17d856188d1f0950a5a4cf4e7d2c0b40a6c1eb95c9586b3']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f324d81e-e5bf-5db2-b6a3-4fa58d98658c",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "60b56eff7fbc2413d1b755e8b3f2f4e94d000448a3cd16965c9411d88a1ac935",
+      "pattern": "[file:hashes.'SHA-256' = '60b56eff7fbc2413d1b755e8b3f2f4e94d000448a3cd16965c9411d88a1ac935']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43929e67-61f6-57b7-a2c7-db2329bbd909",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "as-brant.ru",
+      "pattern": "[domain-name:value = 'as-brant.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5fa9ad4f-3537-5848-95d8-a77a00e8cf00",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "b2dd7f9bb24428b0e2ed30b9373fe033d981a29415576b4c654c0d999dd109e5",
+      "pattern": "[file:hashes.'SHA-256' = 'b2dd7f9bb24428b0e2ed30b9373fe033d981a29415576b4c654c0d999dd109e5']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "bin0001.ps",
+      "pattern": "[domain-name:value = 'bin0001.ps']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2df9dfd-d95c-5e7e-8a17-21610b7221e9",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "danagloverinteriors.com",
+      "pattern": "[domain-name:value = 'danagloverinteriors.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbd4f0df-9d2b-56a7-85e3-4788fe44e417",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "eee38c632c62ca95b5c66f8d39a18e23b9175845560af84b6a2f69b7f9b6ec1c",
+      "pattern": "[file:hashes.'SHA-256' = 'eee38c632c62ca95b5c66f8d39a18e23b9175845560af84b6a2f69b7f9b6ec1c']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ae6d768-915e-5e8f-bf38-eb33b1805a32",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "f6e1a146543d2903146698da5698b2a214201720c0be756c6e8d2a2f27dcfaff",
+      "pattern": "[file:hashes.'SHA-256' = 'f6e1a146543d2903146698da5698b2a214201720c0be756c6e8d2a2f27dcfaff']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31447ff4-b742-59c7-aa2a-461c60f25055",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "flydashi.com",
+      "pattern": "[domain-name:value = 'flydashi.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47828e14-8ef2-5de7-ad85-2efa2e3e53d1",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "http://danagloverinteriors.com/wp-content/plugins/jetpack/common.php",
+      "pattern": "[url:value = 'http://danagloverinteriors.com/wp-content/plugins/jetpack/common.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9de7c788-78a5-5586-aca7-bb9fe6162164",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "https://as-brant.ru/wp-content/themes/shapely/common.php",
+      "pattern": "[url:value = 'https://as-brant.ru/wp-content/themes/shapely/common.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4007d32d-37e2-53bc-a49b-dae6fb285149",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "https://flydashi.com/wp-content/plugins/askism1.pgi",
+      "pattern": "[url:value = 'https://flydashi.com/wp-content/plugins/askism1.pgi']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2eb9259-f4a0-5a09-a1a6-470b69494e12",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "https://flydashi.com/wp-content/plugins/askism2.pgi",
+      "pattern": "[url:value = 'https://flydashi.com/wp-content/plugins/askism2.pgi']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f1cbdf1-a7e0-57f2-8f71-1eee084179de",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "https://theinspectionconsultant.com/wp-content/plugins/akismet/index1.php",
+      "pattern": "[url:value = 'https://theinspectionconsultant.com/wp-content/plugins/akismet/index1.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--67c2714d-6ecf-52d5-b60a-5b3a387a839f",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "theinspectionconsultant.com",
+      "pattern": "[domain-name:value = 'theinspectionconsultant.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

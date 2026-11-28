@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--00058b3b-eafd-5627-9fee-d5d95f3a543f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--875f32d2-a089-59e0-a71c-64f714dc2b09",
+      "created": "2017-08-30T00:00:00.000Z",
+      "modified": "2017-08-30T00:00:00.000Z",
+      "name": "WALKING IN YOUR ENEMY’S SHADOW: WHEN FOURTH-PARTY COLLECTION BECOMES ATTRIBUTION HELL",
+      "published": "2017-08-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e53b9462-3c69-50bf-901e-9f4c9937ed9c",
+        "indicator--0ecba6d2-ed52-577f-b03d-875e4781b4cf",
+        "indicator--9de9a4bb-29d1-5411-aaed-e5c9f8b5a1be",
+        "indicator--876495f0-be0f-527f-8fa6-372bf1f92a55",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e53b9462-3c69-50bf-901e-9f4c9937ed9c",
+      "created": "2017-08-30T00:00:00.000Z",
+      "modified": "2017-08-30T00:00:00.000Z",
+      "name": "checkupdates.flashserv.net",
+      "pattern": "[domain-name:value = 'checkupdates.flashserv.net']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ecba6d2-ed52-577f-b03d-875e4781b4cf",
+      "created": "2017-08-30T00:00:00.000Z",
+      "modified": "2017-08-30T00:00:00.000Z",
+      "name": "dailynk.com",
+      "pattern": "[domain-name:value = 'dailynk.com']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9de9a4bb-29d1-5411-aaed-e5c9f8b5a1be",
+      "created": "2017-08-30T00:00:00.000Z",
+      "modified": "2017-08-30T00:00:00.000Z",
+      "name": "download.ns360.info",
+      "pattern": "[domain-name:value = 'download.ns360.info']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--876495f0-be0f-527f-8fa6-372bf1f92a55",
+      "created": "2017-08-30T00:00:00.000Z",
+      "modified": "2017-08-30T00:00:00.000Z",
+      "name": "update.craftx.biz",
+      "pattern": "[domain-name:value = 'update.craftx.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2017-08-30T00:00:00.000Z",
+      "modified": "2017-08-30T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

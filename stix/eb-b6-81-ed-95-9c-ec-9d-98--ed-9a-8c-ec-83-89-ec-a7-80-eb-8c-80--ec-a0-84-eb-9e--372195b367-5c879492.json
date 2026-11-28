@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--de77fc78-1536-540c-88ae-f54ef4df8af5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c2a725ec-2d31-59c2-bc0f-d75cb25c875f",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "HWP document titled North Korea’s Gray-Zone Strategy and Countermeasures being distributed",
+      "published": "2020-07-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1aea8a7b-3521-551a-8284-277148b19e72",
+        "indicator--67d64076-ae74-5bc2-9589-c583263c8ae2",
+        "indicator--f7992b30-46b6-5e8e-a3c0-e1304271e206",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1aea8a7b-3521-551a-8284-277148b19e72",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "http://lovelovelove.atwebpages.com/home/jpg/download.php?filename=lover01",
+      "pattern": "[url:value = 'http://lovelovelove.atwebpages.com/home/jpg/download.php?filename=lover01']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--67d64076-ae74-5bc2-9589-c583263c8ae2",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "http://lovelovelove.atwebpages.com/home/jpg/post.php",
+      "pattern": "[url:value = 'http://lovelovelove.atwebpages.com/home/jpg/post.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7992b30-46b6-5e8e-a3c0-e1304271e206",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "lovelovelove.atwebpages.com",
+      "pattern": "[domain-name:value = 'lovelovelove.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

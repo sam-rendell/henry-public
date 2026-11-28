@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--283a6e10-e2a0-5f44-b04c-b12d18ac35c5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cf859e08-b66b-5906-afdc-4bc5fd1c5fae",
+      "created": "2024-04-10T00:00:00.000Z",
+      "modified": "2024-04-10T00:00:00.000Z",
+      "name": "Kimsuky 4",
+      "published": "2024-04-10T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--74b2a2a7-902f-5c8c-84c0-ee855cd72bea",
+        "indicator--49d255c5-8b2a-5a6c-b593-9ea5bb5ba437",
+        "indicator--9f49536c-bc09-5bc1-a014-10fd9819371a",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74b2a2a7-902f-5c8c-84c0-ee855cd72bea",
+      "created": "2024-04-10T00:00:00.000Z",
+      "modified": "2024-04-10T00:00:00.000Z",
+      "name": "075d7249d09f14cbf0a4ffcb077c77512d3ab9a0",
+      "pattern": "[file:hashes.'SHA-1' = '075d7249d09f14cbf0a4ffcb077c77512d3ab9a0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49d255c5-8b2a-5a6c-b593-9ea5bb5ba437",
+      "created": "2024-04-10T00:00:00.000Z",
+      "modified": "2024-04-10T00:00:00.000Z",
+      "name": "a4bd6d00abbd79ab00161ff538cfe703",
+      "pattern": "[file:hashes.MD5 = 'a4bd6d00abbd79ab00161ff538cfe703']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f49536c-bc09-5bc1-a014-10fd9819371a",
+      "created": "2024-04-10T00:00:00.000Z",
+      "modified": "2024-04-10T00:00:00.000Z",
+      "name": "fe156159a26f8b7c140db61dd8b136e1c8103a800748fe9b70a3a3fdf179d3c3",
+      "pattern": "[file:hashes.'SHA-256' = 'fe156159a26f8b7c140db61dd8b136e1c8103a800748fe9b70a3a3fdf179d3c3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-04-10T00:00:00.000Z",
+      "modified": "2024-04-10T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

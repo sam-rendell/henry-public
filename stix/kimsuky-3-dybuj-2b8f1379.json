@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--541c1016-fae3-5eca-a019-34575f89fd5a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b6db680d-5566-584e-ab05-c349949f8671",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "Kimsuky 3",
+      "published": "2024-03-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--00d20567-4253-54cc-9f2e-b38dcc5017c2",
+        "indicator--480a99dc-8d7c-5878-856f-c36bf4dc8572",
+        "indicator--05ca9e31-67e3-5da7-87b6-868cbbb41058",
+        "indicator--5f766678-91e4-5e8e-8dba-2a3f09eec746",
+        "indicator--5e77a9db-fe13-55ce-81f1-bf06ea6185fc",
+        "indicator--f6f5f6c0-bcb5-5bbf-ada8-4ae6de6636d4",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00d20567-4253-54cc-9f2e-b38dcc5017c2",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "216.189.154.6",
+      "pattern": "[ipv4-addr:value = '216.189.154.6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--480a99dc-8d7c-5878-856f-c36bf4dc8572",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "39a61c4d9d25c8ed1b38b1a51a8ef0b5cf51ce10",
+      "pattern": "[file:hashes.'SHA-1' = '39a61c4d9d25c8ed1b38b1a51a8ef0b5cf51ce10']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05ca9e31-67e3-5da7-87b6-868cbbb41058",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "db18e23bebb8581ba5670201cea98ccf71ecea70d64856b96c56c63c61b91bbe",
+      "pattern": "[file:hashes.'SHA-256' = 'db18e23bebb8581ba5670201cea98ccf71ecea70d64856b96c56c63c61b91bbe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5f766678-91e4-5e8e-8dba-2a3f09eec746",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "http://qwert.mine.bz/index.php",
+      "pattern": "[url:value = 'http://qwert.mine.bz/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e77a9db-fe13-55ce-81f1-bf06ea6185fc",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "qwert.mine.bz",
+      "pattern": "[domain-name:value = 'qwert.mine.bz']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6f5f6c0-bcb5-5bbf-ada8-4ae6de6636d4",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "tes.co",
+      "pattern": "[domain-name:value = 'tes.co']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--1d82e565-642f-5083-9e0b-02cd82ef805f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e705fb78-6600-5c92-857b-eb210f6f30c8",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "New attack using Hangul Document (HWP) internal flash vulnerability",
+      "published": "2020-11-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bde98369-30c1-5f84-a745-ef023ff1f4e8",
+        "indicator--ee677fc1-8c3e-56c4-84e0-20a9f0c5d2fe",
+        "indicator--1d6d3cf9-7f05-51c4-a8cc-216e38d5e20e",
+        "indicator--ff5077ae-ee03-5f18-8518-937be6db9eaf",
+        "indicator--bce584b0-6d28-5405-80bc-20a7abcfe6d0",
+        "indicator--d7ad1aad-6936-510e-945e-a70137ad9cfe",
+        "indicator--5d0a21cf-e4b4-5618-80c9-03172dc80263",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bde98369-30c1-5f84-a745-ef023ff1f4e8",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "55afe67b0cd4a01f3a9a6621c26b1a49",
+      "pattern": "[file:hashes.MD5 = '55afe67b0cd4a01f3a9a6621c26b1a49']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee677fc1-8c3e-56c4-84e0-20a9f0c5d2fe",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "haeundaejugong.com",
+      "pattern": "[domain-name:value = 'haeundaejugong.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d6d3cf9-7f05-51c4-a8cc-216e38d5e20e",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "http://haeundaejugong.com/editor/chinotto/do.php",
+      "pattern": "[url:value = 'http://haeundaejugong.com/editor/chinotto/do.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff5077ae-ee03-5f18-8518-937be6db9eaf",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "http://kumdo.org/admin/cont/do.php",
+      "pattern": "[url:value = 'http://kumdo.org/admin/cont/do.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bce584b0-6d28-5405-80bc-20a7abcfe6d0",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "https://onedrive.live.com/download.aspx?cid=94428d8c32faece9&authkey=!amb33hdkdtxdlue&resid=94428d8c32faece9!420&ithint=.dat",
+      "pattern": "[url:value = 'https://onedrive.live.com/download.aspx?cid=94428d8c32faece9&authkey=!amb33hdkdtxdlue&resid=94428d8c32faece9!420&ithint=.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7ad1aad-6936-510e-945e-a70137ad9cfe",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "https://onedrive.live.com/download.aspx?cid=94428d8c32faece9&authkey=%21amb33hdkdtxdlue&resid=94428d8c32faece9%21420&ithint=%2edat",
+      "pattern": "[url:value = 'https://onedrive.live.com/download.aspx?cid=94428d8c32faece9&authkey=%21amb33hdkdtxdlue&resid=94428d8c32faece9%21420&ithint=%2edat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d0a21cf-e4b4-5618-80c9-03172dc80263",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "kumdo.org",
+      "pattern": "[domain-name:value = 'kumdo.org']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

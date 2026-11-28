@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--cc210e50-521f-50f1-b198-524fe273a210",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b547fe33-b415-5c01-9041-3f3ae3c3f9e0",
+      "created": "2023-05-11T00:00:00.000Z",
+      "modified": "2023-05-11T00:00:00.000Z",
+      "name": "Word malware created by Lazarus that is believed to be targeting the European Union (EU) - Interview.doc (2023.4.28)",
+      "published": "2023-05-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bee9d3dc-b6c9-548c-b2f0-13c4fd7a10c0",
+        "indicator--e5499840-9c25-500d-9889-9c1083e1d53e",
+        "indicator--8c08027a-03f1-5338-9bc9-18ab190cb8fa",
+        "indicator--de2d81ce-7f9b-5398-8874-0cd3a860ceaf",
+        "indicator--8f479015-f4e8-5f29-a3fc-755d44c2012b",
+        "indicator--223b861a-adcf-5ef6-b840-0e1d8006d8df",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bee9d3dc-b6c9-548c-b2f0-13c4fd7a10c0",
+      "created": "2023-05-11T00:00:00.000Z",
+      "modified": "2023-05-11T00:00:00.000Z",
+      "name": "69ef7c4cb3849283c03eaa593b02ebbfd1d08d25ef9a58355d2a9909678d6c6d",
+      "pattern": "[file:hashes.'SHA-256' = '69ef7c4cb3849283c03eaa593b02ebbfd1d08d25ef9a58355d2a9909678d6c6d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5499840-9c25-500d-9889-9c1083e1d53e",
+      "created": "2023-05-11T00:00:00.000Z",
+      "modified": "2023-05-11T00:00:00.000Z",
+      "name": "d21add8bee4feefe812b0c16a6a541bbdec14263",
+      "pattern": "[file:hashes.'SHA-1' = 'd21add8bee4feefe812b0c16a6a541bbdec14263']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c08027a-03f1-5338-9bc9-18ab190cb8fa",
+      "created": "2023-05-11T00:00:00.000Z",
+      "modified": "2023-05-11T00:00:00.000Z",
+      "name": "http://share.googlefiledrive.com:8080/open?id=iuexk+objxyycn8(o)2gugey4eah+0x8ljgb1(c)z",
+      "pattern": "[url:value = 'http://share.googlefiledrive.com:8080/open?id=iuexk+objxyycn8(o)2gugey4eah+0x8ljgb1(c)z']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de2d81ce-7f9b-5398-8874-0cd3a860ceaf",
+      "created": "2023-05-11T00:00:00.000Z",
+      "modified": "2023-05-11T00:00:00.000Z",
+      "name": "http://share.googlefiledrive.com:8080/open?id=iuexk+objxyycn8o2gugey4(e)ah+0x8ljgb1cz/7hln3a6t(b)vnowsopjhau5dyi8llxyl182qvbcizrfpmx5vja==",
+      "pattern": "[url:value = 'http://share.googlefiledrive.com:8080/open?id=iuexk+objxyycn8o2gugey4(e)ah+0x8ljgb1cz/7hln3a6t(b)vnowsopjhau5dyi8llxyl182qvbcizrfpmx5vja==']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f479015-f4e8-5f29-a3fc-755d44c2012b",
+      "created": "2023-05-11T00:00:00.000Z",
+      "modified": "2023-05-11T00:00:00.000Z",
+      "name": "https://bit.ly/2hiqrjo",
+      "pattern": "[url:value = 'https://bit.ly/2hiqrjo']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--223b861a-adcf-5ef6-b840-0e1d8006d8df",
+      "created": "2023-05-11T00:00:00.000Z",
+      "modified": "2023-05-11T00:00:00.000Z",
+      "name": "share.googlefiledrive.com",
+      "pattern": "[domain-name:value = 'share.googlefiledrive.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-05-11T00:00:00.000Z",
+      "modified": "2023-05-11T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2023-05-11T00:00:00.000Z",
+      "modified": "2023-05-11T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

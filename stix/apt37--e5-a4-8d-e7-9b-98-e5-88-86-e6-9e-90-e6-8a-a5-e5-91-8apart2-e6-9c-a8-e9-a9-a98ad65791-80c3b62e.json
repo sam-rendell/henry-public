@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--f82c24bf-8050-5d38-a687-6e39465055f2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--499e4eae-798f-5fe4-9be4-2de3198628f6",
+      "created": "2020-03-25T00:00:00.000Z",
+      "modified": "2020-03-25T00:00:00.000Z",
+      "name": "APT37 review analysis report (part2): Trojans and tools",
+      "published": "2020-03-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cc7d61d0-befc-5076-a9a5-3c3d476210da",
+        "indicator--ca798938-eb10-5b00-a784-220789044aa3",
+        "indicator--5524d992-1cba-56ea-b4be-530679a5aecb",
+        "indicator--703ad528-3e29-5024-a658-bb34d15297e5",
+        "indicator--4b3b92a0-8fa9-5d20-a1a1-6f80570be972",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc7d61d0-befc-5076-a9a5-3c3d476210da",
+      "created": "2020-03-25T00:00:00.000Z",
+      "modified": "2020-03-25T00:00:00.000Z",
+      "name": "https://api.pcloud.com/deletefile",
+      "pattern": "[url:value = 'https://api.pcloud.com/deletefile']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca798938-eb10-5b00-a784-220789044aa3",
+      "created": "2020-03-25T00:00:00.000Z",
+      "modified": "2020-03-25T00:00:00.000Z",
+      "name": "https://api.pcloud.com/getfilelink",
+      "pattern": "[url:value = 'https://api.pcloud.com/getfilelink']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5524d992-1cba-56ea-b4be-530679a5aecb",
+      "created": "2020-03-25T00:00:00.000Z",
+      "modified": "2020-03-25T00:00:00.000Z",
+      "name": "https://api.pcloud.com/uploadfile",
+      "pattern": "[url:value = 'https://api.pcloud.com/uploadfile']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--703ad528-3e29-5024-a658-bb34d15297e5",
+      "created": "2020-03-25T00:00:00.000Z",
+      "modified": "2020-03-25T00:00:00.000Z",
+      "name": "ps.pndsn.com",
+      "pattern": "[domain-name:value = 'ps.pndsn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b3b92a0-8fa9-5d20-a1a1-6f80570be972",
+      "created": "2020-03-25T00:00:00.000Z",
+      "modified": "2020-03-25T00:00:00.000Z",
+      "name": "youngs.dgweb.kr",
+      "pattern": "[domain-name:value = 'youngs.dgweb.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2020-03-25T00:00:00.000Z",
+      "modified": "2020-03-25T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

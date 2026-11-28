@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--8dbf608f-4bf9-5853-b427-f8c110b00cbe",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8fdf2ee1-d32e-591f-b37f-a29ad6d106b2",
+      "created": "2021-10-28T00:00:00.000Z",
+      "modified": "2021-10-28T00:00:00.000Z",
+      "name": "Thallium, a North Korean-affiliated APT organization, attempted a hacking attack impersonating Naver News in condolences to the late Roh Tae-woo.",
+      "published": "2021-10-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6f53f6aa-bf13-5fd3-9e54-1ce04b8adc0d",
+        "indicator--a017c7c0-3afc-5a0f-a1cd-d7fa7a069965",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f53f6aa-bf13-5fd3-9e54-1ce04b8adc0d",
+      "created": "2021-10-28T00:00:00.000Z",
+      "modified": "2021-10-28T00:00:00.000Z",
+      "name": "nid.livelogin365.in.net",
+      "pattern": "[domain-name:value = 'nid.livelogin365.in.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a017c7c0-3afc-5a0f-a1cd-d7fa7a069965",
+      "created": "2021-10-28T00:00:00.000Z",
+      "modified": "2021-10-28T00:00:00.000Z",
+      "name": "nnews.naver-con.cloudns.cl",
+      "pattern": "[domain-name:value = 'nnews.naver-con.cloudns.cl']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-10-28T00:00:00.000Z",
+      "modified": "2021-10-28T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

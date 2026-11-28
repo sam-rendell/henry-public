@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--8aa4d64f-b112-5ae6-9b1c-52adb31a1c27",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--21341ecb-44d6-57ed-afd6-2e5637392b4f",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "Finding North Korean IT Workers On GitHub",
+      "published": "2025-04-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--137728b5-a853-52d6-bfa3-241eeb3f311d",
+        "indicator--dd0ed3fc-f7aa-5536-9d98-e680be34e1f0",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--137728b5-a853-52d6-bfa3-241eeb3f311d",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "https://playerpuff.com",
+      "pattern": "[url:value = 'https://playerpuff.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd0ed3fc-f7aa-5536-9d98-e680be34e1f0",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "playerpuff.com",
+      "pattern": "[domain-name:value = 'playerpuff.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

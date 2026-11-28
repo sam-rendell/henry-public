@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--2089d258-0098-5911-af91-5027565abcaf",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--19a9c14b-5aed-51a5-b7b6-b0505cab339b",
+      "created": "2018-04-19T00:00:00.000Z",
+      "modified": "2018-04-19T00:00:00.000Z",
+      "name": "APT attackers targeting overseas victims in 2010 return to Korea with Operation Baby Coin",
+      "published": "2018-04-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cead3205-2198-50ca-bce0-ce27ec7e9b6f",
+        "indicator--e3c08a39-69a4-5462-9b84-ca678720f83c",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cead3205-2198-50ca-bce0-ce27ec7e9b6f",
+      "created": "2018-04-19T00:00:00.000Z",
+      "modified": "2018-04-19T00:00:00.000Z",
+      "name": "221.9.247.17",
+      "pattern": "[ipv4-addr:value = '221.9.247.17']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3c08a39-69a4-5462-9b84-ca678720f83c",
+      "created": "2018-04-19T00:00:00.000Z",
+      "modified": "2018-04-19T00:00:00.000Z",
+      "name": "update.ca",
+      "pattern": "[domain-name:value = 'update.ca']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2018-04-19T00:00:00.000Z",
+      "modified": "2018-04-19T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

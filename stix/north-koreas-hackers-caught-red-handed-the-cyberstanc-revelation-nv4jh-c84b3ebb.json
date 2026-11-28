@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--1a5b9d9e-f41d-5c80-88db-43d1370db025",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--93c0ae12-3f7e-53bc-bbc7-57d112643c7e",
+      "created": "2023-09-15T00:00:00.000Z",
+      "modified": "2023-09-15T00:00:00.000Z",
+      "name": "North Korea's Hackers Caught Red-Handed: The Cyberstanc Revelation",
+      "published": "2023-09-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--7122b0d1-2208-5ec4-9345-987cca6a8d6f",
+        "indicator--f5ca417c-262a-525d-934b-f6b3b14a3a3d",
+        "indicator--611441a6-7ba8-52dd-992c-64887a669d83",
+        "indicator--a516cfb5-18d4-5fba-ad79-32d6a33be361",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7122b0d1-2208-5ec4-9345-987cca6a8d6f",
+      "created": "2023-09-15T00:00:00.000Z",
+      "modified": "2023-09-15T00:00:00.000Z",
+      "name": "282e926eb90960a8a807dd0b9e8668e39b38e6961b0023b09f8b56d287ae11cb",
+      "pattern": "[file:hashes.'SHA-256' = '282e926eb90960a8a807dd0b9e8668e39b38e6961b0023b09f8b56d287ae11cb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5ca417c-262a-525d-934b-f6b3b14a3a3d",
+      "created": "2023-09-15T00:00:00.000Z",
+      "modified": "2023-09-15T00:00:00.000Z",
+      "name": "89.117.139.230",
+      "pattern": "[ipv4-addr:value = '89.117.139.230']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--611441a6-7ba8-52dd-992c-64887a669d83",
+      "created": "2023-09-15T00:00:00.000Z",
+      "modified": "2023-09-15T00:00:00.000Z",
+      "name": "hironchk.com",
+      "pattern": "[domain-name:value = 'hironchk.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a516cfb5-18d4-5fba-ad79-32d6a33be361",
+      "created": "2023-09-15T00:00:00.000Z",
+      "modified": "2023-09-15T00:00:00.000Z",
+      "name": "http://hironchk.com/upload/upload.php",
+      "pattern": "[url:value = 'http://hironchk.com/upload/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-09-15T00:00:00.000Z",
+      "modified": "2023-09-15T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

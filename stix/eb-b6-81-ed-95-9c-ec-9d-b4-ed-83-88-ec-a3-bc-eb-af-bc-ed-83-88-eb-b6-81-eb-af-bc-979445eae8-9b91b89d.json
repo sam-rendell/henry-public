@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--22623b8a-48b4-50d9-82ff-8f73a9f295f5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1f04f007-1d43-55c1-a153-fa64fe16a030",
+      "created": "2022-05-09T00:00:00.000Z",
+      "modified": "2022-05-09T00:00:00.000Z",
+      "name": "Beware of North Korea-linked hacking disguised as a questionnaire to collect opinions from North Korean defectors (defectors) and advisory committee members",
+      "published": "2022-05-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bd8bec0b-a4cd-555c-bf19-0bd15ca2f594",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd8bec0b-a4cd-555c-bf19-0bd15ca2f594",
+      "created": "2022-05-09T00:00:00.000Z",
+      "modified": "2022-05-09T00:00:00.000Z",
+      "name": "hanainternational.net",
+      "pattern": "[domain-name:value = 'hanainternational.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-05-09T00:00:00.000Z",
+      "modified": "2022-05-09T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

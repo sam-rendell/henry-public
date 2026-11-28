@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--72e33878-950a-59c7-9954-338c42c0a54f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1ea3408a-515b-5ad4-9255-6c737e68e4e1",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "Another day another North Korean scammer",
+      "published": "2025-03-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e9eefef8-0c70-59b5-9131-c982e8b2f1aa",
+        "indicator--091ac54f-5a84-54cc-bf56-ffa741f562ab"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9eefef8-0c70-59b5-9131-c982e8b2f1aa",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "businessmeet.xyz",
+      "pattern": "[domain-name:value = 'businessmeet.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--091ac54f-5a84-54cc-bf56-ffa741f562ab",
+      "created": "2025-03-12T00:00:00.000Z",
+      "modified": "2025-03-12T00:00:00.000Z",
+      "name": "openfort.video",
+      "pattern": "[domain-name:value = 'openfort.video']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-12T00:00:00.000Z"
+    }
+  ]
+}

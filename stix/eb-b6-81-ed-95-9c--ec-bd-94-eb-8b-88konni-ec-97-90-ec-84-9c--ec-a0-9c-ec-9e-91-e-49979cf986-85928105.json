@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--f25f98ab-6eac-54ec-be18-2a5a01bf6162",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--95da89c2-7d0d-5d11-9aa3-8e37b4948d4c",
+      "created": "2025-07-07T00:00:00.000Z",
+      "modified": "2025-07-07T00:00:00.000Z",
+      "name": "Malware Suspected to Have Been Created by North Korean Konni, Targeting Woori Bank Users - WooriCard_20231108.html.lnk (2025.5.19)",
+      "published": "2025-07-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--94341896-9104-5664-83a3-d9c824a20461",
+        "indicator--cdabae6c-2c8a-587f-8b5c-923a2ac210b1",
+        "indicator--f74dc9da-65cf-5422-bdd0-f69fa6906b18",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94341896-9104-5664-83a3-d9c824a20461",
+      "created": "2025-07-07T00:00:00.000Z",
+      "modified": "2025-07-07T00:00:00.000Z",
+      "name": "50826fc1142a3442c04576c68478eab4909481f010d5eb19220c1757adb272b9",
+      "pattern": "[file:hashes.'SHA-256' = '50826fc1142a3442c04576c68478eab4909481f010d5eb19220c1757adb272b9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cdabae6c-2c8a-587f-8b5c-923a2ac210b1",
+      "created": "2025-07-07T00:00:00.000Z",
+      "modified": "2025-07-07T00:00:00.000Z",
+      "name": "7672a9bf5a58e2c17925dbb759ea98ce",
+      "pattern": "[file:hashes.MD5 = '7672a9bf5a58e2c17925dbb759ea98ce']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f74dc9da-65cf-5422-bdd0-f69fa6906b18",
+      "created": "2025-07-07T00:00:00.000Z",
+      "modified": "2025-07-07T00:00:00.000Z",
+      "name": "ac56bdd7cead82ede6690355e7c9924b1174a1da",
+      "pattern": "[file:hashes.'SHA-1' = 'ac56bdd7cead82ede6690355e7c9924b1174a1da']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-07-07T00:00:00.000Z",
+      "modified": "2025-07-07T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-07-07T00:00:00.000Z",
+      "modified": "2025-07-07T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

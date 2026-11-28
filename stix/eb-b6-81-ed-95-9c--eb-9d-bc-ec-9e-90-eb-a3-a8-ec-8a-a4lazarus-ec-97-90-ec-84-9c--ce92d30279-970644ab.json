@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--c3b4a7ab-c987-51b2-8242-62c7dde05973",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c0487b0a-6b60-5770-a7b7-6cedeee1b027",
+      "created": "2025-01-06T00:00:00.000Z",
+      "modified": "2025-01-06T00:00:00.000Z",
+      "name": "Browser Malware Created by North Korea's Lazarus - 11.js (2024.12.28)",
+      "published": "2025-01-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--70e22d2a-0bff-5809-a732-aa39ee4b61b3",
+        "indicator--7bc74a30-7173-538e-bc3a-9d732f7c55e1",
+        "indicator--227eae5e-ed5b-5a5a-bb66-13af36492cd8",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--70e22d2a-0bff-5809-a732-aa39ee4b61b3",
+      "created": "2025-01-06T00:00:00.000Z",
+      "modified": "2025-01-06T00:00:00.000Z",
+      "name": "36ebb732ac83309f65dd5f54dc75cce5",
+      "pattern": "[file:hashes.MD5 = '36ebb732ac83309f65dd5f54dc75cce5']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7bc74a30-7173-538e-bc3a-9d732f7c55e1",
+      "created": "2025-01-06T00:00:00.000Z",
+      "modified": "2025-01-06T00:00:00.000Z",
+      "name": "95.164.179.24",
+      "pattern": "[ipv4-addr:value = '95.164.179.24']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--227eae5e-ed5b-5a5a-bb66-13af36492cd8",
+      "created": "2025-01-06T00:00:00.000Z",
+      "modified": "2025-01-06T00:00:00.000Z",
+      "name": "ab754242fe28fa282a9169e47c3e12752fa444c22945cd220c657bcab561b983",
+      "pattern": "[file:hashes.'SHA-256' = 'ab754242fe28fa282a9169e47c3e12752fa444c22945cd220c657bcab561b983']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-01-06T00:00:00.000Z",
+      "modified": "2025-01-06T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-01-06T00:00:00.000Z",
+      "modified": "2025-01-06T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

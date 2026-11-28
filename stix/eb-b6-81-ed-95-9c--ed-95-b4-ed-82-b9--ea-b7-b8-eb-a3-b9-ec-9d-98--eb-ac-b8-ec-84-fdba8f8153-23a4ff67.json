@@ -1,0 +1,222 @@
+{
+  "type": "bundle",
+  "id": "bundle--bcf806f6-88b2-5e77-94a1-6af7c616aa1e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7a319232-c7f2-5764-967c-a3094036b847",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "Analysis of document-type malware attacks by North Korean hacking groups",
+      "published": "2021-11-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d76636ae-7cbd-5ca5-b9e9-a97aed404fdf",
+        "indicator--b3c75740-df1e-594c-a141-391e37a4718f",
+        "indicator--0c2506a0-19bc-5bee-b694-96b90a08a8a9",
+        "indicator--db89dcf7-cc57-5633-a55c-a6763b1cdf37",
+        "indicator--6a10f372-44fd-5b60-bd08-c3b7baf21d42",
+        "indicator--68a8da00-61aa-5ace-8284-879acdbe87a1",
+        "indicator--da45bb6f-fcf3-533f-a524-e79991dd709f",
+        "indicator--45437fb2-a7bc-5afa-8033-060e0001922f",
+        "indicator--741da433-20b1-5e92-aad3-f76ffb932690",
+        "indicator--fe7102c7-ffba-57c9-9acb-fa55d6ef2b4f",
+        "indicator--aec55599-61ff-586c-a0ef-639d4f530b00",
+        "indicator--d1d07575-c5d0-5363-a78d-11452396f9f4",
+        "indicator--d29d2bd8-1f4f-57f2-bfae-27459408a223",
+        "indicator--e1fd2afc-dd0a-562a-98a6-c2274368d4f8",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d76636ae-7cbd-5ca5-b9e9-a97aed404fdf",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "0cfa89348dc6007c89852907e464f3e91060e83665d6d62243be225c0e2e44a9",
+      "pattern": "[file:hashes.'SHA-256' = '0cfa89348dc6007c89852907e464f3e91060e83665d6d62243be225c0e2e44a9']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3c75740-df1e-594c-a141-391e37a4718f",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "6310cd9f8b6ae1fdc1b55fe190026a119f7ea526cd3fc22a215bda51c9c28214",
+      "pattern": "[file:hashes.'SHA-256' = '6310cd9f8b6ae1fdc1b55fe190026a119f7ea526cd3fc22a215bda51c9c28214']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c2506a0-19bc-5bee-b694-96b90a08a8a9",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "79e15cc02c6359cdb84885f6b84facbf91f6df1254551750dd642ff96998db35",
+      "pattern": "[file:hashes.'SHA-256' = '79e15cc02c6359cdb84885f6b84facbf91f6df1254551750dd642ff96998db35']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db89dcf7-cc57-5633-a55c-a6763b1cdf37",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "934731692b12fd182acbc698dd3f8ef59984aa4e7ef56e124f9851852878817e",
+      "pattern": "[file:hashes.'SHA-256' = '934731692b12fd182acbc698dd3f8ef59984aa4e7ef56e124f9851852878817e']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a10f372-44fd-5b60-bd08-c3b7baf21d42",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "api.onedrive.com",
+      "pattern": "[domain-name:value = 'api.onedrive.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68a8da00-61aa-5ace-8284-879acdbe87a1",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "gosiweb.gosiclass.com",
+      "pattern": "[domain-name:value = 'gosiweb.gosiclass.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da45bb6f-fcf3-533f-a524-e79991dd709f",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "http://manct.atwebpages.com/ck/uy.txt",
+      "pattern": "[url:value = 'http://manct.atwebpages.com/ck/uy.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45437fb2-a7bc-5afa-8033-060e0001922f",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "http://quarez.atwebpages.com/ds/le.txt",
+      "pattern": "[url:value = 'http://quarez.atwebpages.com/ds/le.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--741da433-20b1-5e92-aad3-f76ffb932690",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "http://regedit.onlinewebshop.net/hosteste/rownload/list.php?query=1",
+      "pattern": "[url:value = 'http://regedit.onlinewebshop.net/hosteste/rownload/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe7102c7-ffba-57c9-9acb-fa55d6ef2b4f",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "https://1drv.ms/u/s!ajurd9h",
+      "pattern": "[url:value = 'https://1drv.ms/u/s!ajurd9h']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aec55599-61ff-586c-a0ef-639d4f530b00",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "manct.atwebpages.com",
+      "pattern": "[domain-name:value = 'manct.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1d07575-c5d0-5363-a78d-11452396f9f4",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "quarez.atwebpages.com",
+      "pattern": "[domain-name:value = 'quarez.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d29d2bd8-1f4f-57f2-bfae-27459408a223",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "regedit.onlinewebshop.net",
+      "pattern": "[domain-name:value = 'regedit.onlinewebshop.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1fd2afc-dd0a-562a-98a6-c2274368d4f8",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "samsoding.homm7.gethompy.com",
+      "pattern": "[domain-name:value = 'samsoding.homm7.gethompy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2021-11-01T00:00:00.000Z",
+      "modified": "2021-11-01T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--3e93fdcf-62d2-5b79-af46-978443bc457f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a68c313f-f9ea-57b0-90ef-dc69dfa21c31",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "Garnet detection report · jadoonf/npm-analysis-feed",
+      "published": "2026-03-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
+        "indicator--41f24d15-0526-542c-aa2e-8aae186397c9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "http://sfrclak.com:8000/6202033",
+      "pattern": "[url:value = 'http://sfrclak.com:8000/6202033']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "sfrclak.com",
+      "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    }
+  ]
+}

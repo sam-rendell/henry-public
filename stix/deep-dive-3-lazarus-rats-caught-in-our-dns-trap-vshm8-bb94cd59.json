@@ -1,0 +1,216 @@
+{
+  "type": "bundle",
+  "id": "bundle--51c5258e-6a1e-5b41-9fe3-c20517b2a0aa",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--592e3648-0bc1-5885-a6fd-5fc5f6f15ca5",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "Deep Dive: 3 Lazarus RATs Caught in Our DNS Trap",
+      "published": "2025-09-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a284a8c0-9dd6-5449-b917-d27bb2dce798",
+        "indicator--82e4ddf2-14d1-588b-b095-85a88a629829",
+        "indicator--bf131191-d78f-528e-adcc-8af1c15333fc",
+        "indicator--96d33db4-285e-5499-b9e6-b26c9212dd6d",
+        "indicator--e7ddc2f3-a597-5adb-8cd1-6be9cfd280f0",
+        "indicator--7132bc8b-28a8-5eba-b9b7-2ec277976560",
+        "indicator--8f40aaab-f83c-5c01-b8b3-0cf15da568e4",
+        "indicator--6116e14e-b043-537c-9af1-b9dd4f83e350",
+        "indicator--95a17bc3-4484-5edd-8675-9dfb53c3c110",
+        "indicator--644b6154-8fc9-58b8-8f5a-d11044f2e588",
+        "indicator--b1e2ca87-a1f2-5dc5-9676-56278f34f137",
+        "indicator--9096f831-4b8b-50ed-a8fc-a42a38d93873",
+        "indicator--3a64b5a2-0b9b-5c48-beb9-b26ea0f920e8",
+        "indicator--ab798643-c70f-5f9b-878a-295ac44be583",
+        "indicator--c23e149d-a2cc-575a-8b08-bef59e589129",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a284a8c0-9dd6-5449-b917-d27bb2dce798",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "144.172.74.120",
+      "pattern": "[ipv4-addr:value = '144.172.74.120']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82e4ddf2-14d1-588b-b095-85a88a629829",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "192.52.166.253",
+      "pattern": "[ipv4-addr:value = '192.52.166.253']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf131191-d78f-528e-adcc-8af1c15333fc",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "23.227.38.67",
+      "pattern": "[ipv4-addr:value = '23.227.38.67']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96d33db4-285e-5499-b9e6-b26c9212dd6d",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "aes-secure.net",
+      "pattern": "[domain-name:value = 'aes-secure.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7ddc2f3-a597-5adb-8cd1-6be9cfd280f0",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "arcashop.org",
+      "pattern": "[domain-name:value = 'arcashop.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7132bc8b-28a8-5eba-b9b7-2ec277976560",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "azuredeploypackages.net",
+      "pattern": "[domain-name:value = 'azuredeploypackages.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f40aaab-f83c-5c01-b8b3-0cf15da568e4",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "azureglobalaccelerator.com",
+      "pattern": "[domain-name:value = 'azureglobalaccelerator.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6116e14e-b043-537c-9af1-b9dd4f83e350",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "dpkgrepo.com",
+      "pattern": "[domain-name:value = 'dpkgrepo.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95a17bc3-4484-5edd-8675-9dfb53c3c110",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "ftxstock.com",
+      "pattern": "[domain-name:value = 'ftxstock.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--644b6154-8fc9-58b8-8f5a-d11044f2e588",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "jdkgradle.com",
+      "pattern": "[domain-name:value = 'jdkgradle.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1e2ca87-a1f2-5dc5-9676-56278f34f137",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "keondigital.com",
+      "pattern": "[domain-name:value = 'keondigital.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9096f831-4b8b-50ed-a8fc-a42a38d93873",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "lmaxtrd.com",
+      "pattern": "[domain-name:value = 'lmaxtrd.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a64b5a2-0b9b-5c48-beb9-b26ea0f920e8",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "oncehub.co",
+      "pattern": "[domain-name:value = 'oncehub.co']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab798643-c70f-5f9b-878a-295ac44be583",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "paxosfuture.com",
+      "pattern": "[domain-name:value = 'paxosfuture.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c23e149d-a2cc-575a-8b08-bef59e589129",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "pypilibrary.com",
+      "pattern": "[domain-name:value = 'pypilibrary.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-09-23T00:00:00.000Z",
+      "modified": "2025-09-23T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

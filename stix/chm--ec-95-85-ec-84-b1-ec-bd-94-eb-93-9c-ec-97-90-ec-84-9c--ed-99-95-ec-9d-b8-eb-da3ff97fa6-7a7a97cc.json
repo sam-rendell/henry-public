@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--f98c6fbd-9eef-5c92-9309-0c52c1b41601",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--aa63f70e-171f-5a66-b685-786e457a993a",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "Anti-sandbox and enterprise-targeted attacks identified in CHM malware",
+      "published": "2022-06-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--00f604e1-5298-57d9-aeb4-4ecae0b7e72e",
+        "indicator--d0b1a8df-131a-5321-8102-9833798ad817",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00f604e1-5298-57d9-aeb4-4ecae0b7e72e",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "210db61d1b11c1d233fd8a0645946074",
+      "pattern": "[file:hashes.MD5 = '210db61d1b11c1d233fd8a0645946074']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0b1a8df-131a-5321-8102-9833798ad817",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "619649ce3fc1682c702d9159e778f8fd",
+      "pattern": "[file:hashes.MD5 = '619649ce3fc1682c702d9159e778f8fd']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

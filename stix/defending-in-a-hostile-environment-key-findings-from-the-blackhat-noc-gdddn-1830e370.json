@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--1cb469b0-d513-5da7-bac1-cd132261ce94",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c4c63f2f-7b08-57e3-9647-1fdd083aae14",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "Defending in a hostile environment: Key findings from the BlackHat NOC",
+      "published": "2022-08-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--685356e1-5d9f-555b-b6ce-39a26e661bb4",
+        "indicator--ab16087b-fb1d-5612-bdf3-8b2edd02fee6",
+        "indicator--d39fab0e-a64d-5268-8ee1-e46acf9b0d3a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--685356e1-5d9f-555b-b6ce-39a26e661bb4",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "gonamod.com",
+      "pattern": "[domain-name:value = 'gonamod.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab16087b-fb1d-5612-bdf3-8b2edd02fee6",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "siekis.com",
+      "pattern": "[domain-name:value = 'siekis.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d39fab0e-a64d-5268-8ee1-e46acf9b0d3a",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "worldinfocontact.club",
+      "pattern": "[domain-name:value = 'worldinfocontact.club']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--679eda37-c808-5c03-b177-e7a9529d7a30",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0693017a-dd25-5312-bde5-203868e642c0",
+      "created": "2026-08-21T00:00:00.000Z",
+      "modified": "2026-08-21T00:00:00.000Z",
+      "name": "Not Just Spies Anymore: DPRK's Espionage Actors Are Coming for Your Crypto",
+      "published": "2026-08-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--91ca7a9b-e709-59b0-ac1b-b39d5685c0fb",
+        "indicator--2ece4850-732e-54be-8e78-db8955f48685",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91ca7a9b-e709-59b0-ac1b-b39d5685c0fb",
+      "created": "2026-08-21T00:00:00.000Z",
+      "modified": "2026-08-21T00:00:00.000Z",
+      "name": "161.97.113.34",
+      "pattern": "[ipv4-addr:value = '161.97.113.34']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ece4850-732e-54be-8e78-db8955f48685",
+      "created": "2026-08-21T00:00:00.000Z",
+      "modified": "2026-08-21T00:00:00.000Z",
+      "name": "http://161.97.113.34:3001/api/textcontent",
+      "pattern": "[url:value = 'http://161.97.113.34:3001/api/textcontent']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-08-21T00:00:00.000Z",
+      "modified": "2026-08-21T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-08-21T00:00:00.000Z",
+      "modified": "2026-08-21T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

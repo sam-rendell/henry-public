@@ -1,0 +1,144 @@
+{
+  "type": "bundle",
+  "id": "bundle--5fbe3fdf-6fd4-527b-8f33-95dac8ce9a30",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8689d18e-024b-51ad-b618-27cb411a63ff",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "Malware Created by North Korean Hacking Group Kimsuky - SecurityMail.chm (2025.3.31)",
+      "published": "2025-06-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--af448e45-f619-5687-a34c-a06a768d9354",
+        "indicator--e0cba090-9f48-5ec0-9581-8a05cf1bcd3f",
+        "indicator--bcccad87-3209-5306-aec6-1fdbecc5874f",
+        "indicator--98bd6d1b-08f7-5f4d-ac79-0fd00e35791e",
+        "indicator--d4debb38-2b3a-5906-aff3-9e347ec4174a",
+        "indicator--28159bd2-2223-565c-be42-0b566d13f119",
+        "indicator--ad88f86b-f1b6-5b74-879e-c4b6c13ff328",
+        "indicator--77565733-e313-51b9-adb2-3a001ea60d34",
+        "indicator--94938169-1f5d-5b16-a0ac-1f6396935c8b",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af448e45-f619-5687-a34c-a06a768d9354",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "4599ac1bbe483c73064df1353feafd01",
+      "pattern": "[file:hashes.MD5 = '4599ac1bbe483c73064df1353feafd01']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0cba090-9f48-5ec0-9581-8a05cf1bcd3f",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "46.202.158.9",
+      "pattern": "[ipv4-addr:value = '46.202.158.9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bcccad87-3209-5306-aec6-1fdbecc5874f",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "7047878f4fbea323148f6554afe616991eb56cc327653972c4213a9017c5e66b",
+      "pattern": "[file:hashes.'SHA-256' = '7047878f4fbea323148f6554afe616991eb56cc327653972c4213a9017c5e66b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98bd6d1b-08f7-5f4d-ac79-0fd00e35791e",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "a76af8176da28fdab47f9a77d50eb0e89f2b8557",
+      "pattern": "[file:hashes.'SHA-1' = 'a76af8176da28fdab47f9a77d50eb0e89f2b8557']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4debb38-2b3a-5906-aff3-9e347ec4174a",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "http://noreplymail.space/bitj",
+      "pattern": "[url:value = 'http://noreplymail.space/bitj']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28159bd2-2223-565c-be42-0b566d13f119",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "http://noreplymail.space/bitjoker/bootservice.php",
+      "pattern": "[url:value = 'http://noreplymail.space/bitjoker/bootservice.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad88f86b-f1b6-5b74-879e-c4b6c13ff328",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "http://noreplymail.space/bitjoker/bootstrapservice.php",
+      "pattern": "[url:value = 'http://noreplymail.space/bitjoker/bootstrapservice.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77565733-e313-51b9-adb2-3a001ea60d34",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "http://noreplymail.space/bitjoker/bootstrapservice.php?",
+      "pattern": "[url:value = 'http://noreplymail.space/bitjoker/bootstrapservice.php?']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94938169-1f5d-5b16-a0ac-1f6396935c8b",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "noreplymail.space",
+      "pattern": "[domain-name:value = 'noreplymail.space']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

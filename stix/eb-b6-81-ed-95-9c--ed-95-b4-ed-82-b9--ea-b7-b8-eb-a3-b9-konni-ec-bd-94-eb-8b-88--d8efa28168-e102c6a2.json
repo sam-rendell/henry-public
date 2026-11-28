@@ -1,0 +1,117 @@
+{
+  "type": "bundle",
+  "id": "bundle--0c332fb3-8d32-5ffe-b241-23de43439d43",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--544ab527-5a12-5385-9148-b3968370c0b4",
+      "created": "2025-03-14T00:00:00.000Z",
+      "modified": "2025-03-14T00:00:00.000Z",
+      "name": "Malware Created by the North Korean Hacking Group Konni Impersonating the Cybercrime Reporting System - ECRM.hwp.lnk (2025.3.11)",
+      "published": "2025-03-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c7bdb6c3-96cc-51f6-bdb9-371901218e12",
+        "indicator--ff324958-550c-5692-8723-344e869b2ba3",
+        "indicator--4e507b0b-3ba9-5ce4-844f-78438f4bdef7",
+        "indicator--3e220ea2-b926-5214-beb8-4b20794ff184",
+        "indicator--4e95b741-92ac-517f-915e-df0dd885b899",
+        "indicator--480bed72-bb18-530f-9c2c-21b0689fbe14",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7bdb6c3-96cc-51f6-bdb9-371901218e12",
+      "created": "2025-03-14T00:00:00.000Z",
+      "modified": "2025-03-14T00:00:00.000Z",
+      "name": "5bd8cad0e4f14e252056830d16abfbe5",
+      "pattern": "[file:hashes.MD5 = '5bd8cad0e4f14e252056830d16abfbe5']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff324958-550c-5692-8723-344e869b2ba3",
+      "created": "2025-03-14T00:00:00.000Z",
+      "modified": "2025-03-14T00:00:00.000Z",
+      "name": "61bae4c2061e3672eb1d416a2e894f8bd2165502",
+      "pattern": "[file:hashes.'SHA-1' = '61bae4c2061e3672eb1d416a2e894f8bd2165502']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e507b0b-3ba9-5ce4-844f-78438f4bdef7",
+      "created": "2025-03-14T00:00:00.000Z",
+      "modified": "2025-03-14T00:00:00.000Z",
+      "name": "64.20.59.148",
+      "pattern": "[ipv4-addr:value = '64.20.59.148']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e220ea2-b926-5214-beb8-4b20794ff184",
+      "created": "2025-03-14T00:00:00.000Z",
+      "modified": "2025-03-14T00:00:00.000Z",
+      "name": "811d221a1340e64aa1736d9d4e8f80820a5a02fab3d0c9e454f3ed35cd717b81",
+      "pattern": "[file:hashes.'SHA-256' = '811d221a1340e64aa1736d9d4e8f80820a5a02fab3d0c9e454f3ed35cd717b81']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e95b741-92ac-517f-915e-df0dd885b899",
+      "created": "2025-03-14T00:00:00.000Z",
+      "modified": "2025-03-14T00:00:00.000Z",
+      "name": "http://snswf.dropwm.com/",
+      "pattern": "[url:value = 'http://snswf.dropwm.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--480bed72-bb18-530f-9c2c-21b0689fbe14",
+      "created": "2025-03-14T00:00:00.000Z",
+      "modified": "2025-03-14T00:00:00.000Z",
+      "name": "snswf.dropwm.com",
+      "pattern": "[domain-name:value = 'snswf.dropwm.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-03-14T00:00:00.000Z",
+      "modified": "2025-03-14T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-03-14T00:00:00.000Z",
+      "modified": "2025-03-14T00:00:00.000Z",
+      "name": "Kimsuky"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-03-14T00:00:00.000Z",
+      "modified": "2025-03-14T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

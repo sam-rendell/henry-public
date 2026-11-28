@@ -1,0 +1,105 @@
+{
+  "type": "bundle",
+  "id": "bundle--69e72158-31cf-5434-932b-15a4a2d5ffe7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a2e90f0b-28c0-5ca2-8957-878c618ccc93",
+      "created": "2024-09-30T00:00:00.000Z",
+      "modified": "2024-09-30T00:00:00.000Z",
+      "name": "Labyrinth Chollima Using Poisoned Python Packages to Deliver PondRAT",
+      "published": "2024-09-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9c23a846-ea05-51c5-bff0-d15804af94a2",
+        "indicator--9a208683-b78a-51b3-80fe-38aa7a2c3d1a",
+        "indicator--49ed7c1d-7df7-568a-8505-2e970833590a",
+        "indicator--ad03d1ce-1ba9-5fca-b7da-4cf37161445c",
+        "indicator--2ac73162-9aab-5e7a-87f1-f6922fc1cadd",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c23a846-ea05-51c5-bff0-d15804af94a2",
+      "created": "2024-09-30T00:00:00.000Z",
+      "modified": "2024-09-30T00:00:00.000Z",
+      "name": "0b5db31e47b0dccfdec46e74c0e70c6a1684768dbacc9eacbb4fd2ef851994c7",
+      "pattern": "[file:hashes.'SHA-256' = '0b5db31e47b0dccfdec46e74c0e70c6a1684768dbacc9eacbb4fd2ef851994c7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a208683-b78a-51b3-80fe-38aa7a2c3d1a",
+      "created": "2024-09-30T00:00:00.000Z",
+      "modified": "2024-09-30T00:00:00.000Z",
+      "name": "3c8dbfcbb4fccbaf924f9a650a04cb4715f4a58d51ef49cc75bfcef0ac258a3e",
+      "pattern": "[file:hashes.'SHA-256' = '3c8dbfcbb4fccbaf924f9a650a04cb4715f4a58d51ef49cc75bfcef0ac258a3e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49ed7c1d-7df7-568a-8505-2e970833590a",
+      "created": "2024-09-30T00:00:00.000Z",
+      "modified": "2024-09-30T00:00:00.000Z",
+      "name": "5c907b722c53a5be256dc5f96b755bc9e0b032cc30973a52d984d4174bace456",
+      "pattern": "[file:hashes.'SHA-256' = '5c907b722c53a5be256dc5f96b755bc9e0b032cc30973a52d984d4174bace456']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad03d1ce-1ba9-5fca-b7da-4cf37161445c",
+      "created": "2024-09-30T00:00:00.000Z",
+      "modified": "2024-09-30T00:00:00.000Z",
+      "name": "bfd74b4a1b413fa785a49ca4a9c0594441a3e01983fc7f86125376fdbd4acf6b",
+      "pattern": "[file:hashes.'SHA-256' = 'bfd74b4a1b413fa785a49ca4a9c0594441a3e01983fc7f86125376fdbd4acf6b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ac73162-9aab-5e7a-87f1-f6922fc1cadd",
+      "created": "2024-09-30T00:00:00.000Z",
+      "modified": "2024-09-30T00:00:00.000Z",
+      "name": "f3b0da965a4050ab00fce727bb31e0f889a9c05d68d777a8068cfc15a71d3703",
+      "pattern": "[file:hashes.'SHA-256' = 'f3b0da965a4050ab00fce727bb31e0f889a9c05d68d777a8068cfc15a71d3703']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2024-09-30T00:00:00.000Z",
+      "modified": "2024-09-30T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-09-30T00:00:00.000Z",
+      "modified": "2024-09-30T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2024-09-30T00:00:00.000Z",
+      "modified": "2024-09-30T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

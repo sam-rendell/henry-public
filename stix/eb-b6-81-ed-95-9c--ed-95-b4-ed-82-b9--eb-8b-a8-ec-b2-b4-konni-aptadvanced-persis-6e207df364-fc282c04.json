@@ -1,0 +1,144 @@
+{
+  "type": "bundle",
+  "id": "bundle--4836e1d6-7f29-5f15-bd62-e3bf1f66da8b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1434b233-7d55-52cf-bff9-825c430bf4d2",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "Konni APT Malware Disguised as a Tax Collection Act Correction Request LNK File",
+      "published": "2025-01-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e6ee022d-9bd2-5f71-8eac-d2dc87a0f7e0",
+        "indicator--8b4b4502-a572-58a6-b561-ebe6b28a24bf",
+        "indicator--be919d55-2f3f-5b17-a5d4-48e7feb0f201",
+        "indicator--3446ae30-ea3f-5631-a409-2cf992513c68",
+        "indicator--097c6854-ba36-5600-ae10-34a7aa0921b2",
+        "indicator--dad7dc77-3419-5db8-8b47-79808f4cd2dc",
+        "indicator--0510eb53-003e-5ba9-b63a-5c75e956cc50",
+        "indicator--49431780-56af-5b7f-b6f8-51ff33424041",
+        "indicator--27703682-9b4c-55ee-92bc-081444bd3dd4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e6ee022d-9bd2-5f71-8eac-d2dc87a0f7e0",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "3024b5438f5d63cdedb1c473cba07b1825b60a1f",
+      "pattern": "[file:hashes.'SHA-1' = '3024b5438f5d63cdedb1c473cba07b1825b60a1f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b4b4502-a572-58a6-b561-ebe6b28a24bf",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "4cd7e92ac6a3d068683d41beabd82d82267d97aa89603c708c0dd4af637d6d67",
+      "pattern": "[file:hashes.'SHA-256' = '4cd7e92ac6a3d068683d41beabd82d82267d97aa89603c708c0dd4af637d6d67']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be919d55-2f3f-5b17-a5d4-48e7feb0f201",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "c8556d5dd6383b600a459a531beb05ff",
+      "pattern": "[file:hashes.MD5 = 'c8556d5dd6383b600a459a531beb05ff']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3446ae30-ea3f-5631-a409-2cf992513c68",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "http://subscheme.info/list.php?63871788694(0)284577=mzdh60(g)kqsrlx3ijeq7xnnorntv",
+      "pattern": "[url:value = 'http://subscheme.info/list.php?63871788694(0)284577=mzdh60(g)kqsrlx3ijeq7xnnorntv']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--097c6854-ba36-5600-ae10-34a7aa0921b2",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "http://subscheme.info/list.php?638717886947(7)85015=her(m)buwadgarkmxbj3od/yrkmn3r",
+      "pattern": "[url:value = 'http://subscheme.info/list.php?638717886947(7)85015=her(m)buwadgarkmxbj3od/yrkmn3r']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dad7dc77-3419-5db8-8b47-79808f4cd2dc",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "http://subscheme.info/upload.php",
+      "pattern": "[url:value = 'http://subscheme.info/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0510eb53-003e-5ba9-b63a-5c75e956cc50",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "hvil-telegram.org",
+      "pattern": "[domain-name:value = 'hvil-telegram.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49431780-56af-5b7f-b6f8-51ff33424041",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "stem.io",
+      "pattern": "[domain-name:value = 'stem.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27703682-9b4c-55ee-92bc-081444bd3dd4",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "subscheme.info",
+      "pattern": "[domain-name:value = 'subscheme.info']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--5883a47e-80b3-5788-b7fa-0b76b25c00d6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8081c3ef-1bfe-5a3c-a19e-9bdcfb70b175",
+      "created": "2025-10-03T00:00:00.000Z",
+      "modified": "2025-10-03T00:00:00.000Z",
+      "name": "Kimsuky-themed malware analysis report",
+      "published": "2025-10-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--7b48c459-4388-5485-8880-498318cb6722",
+        "indicator--86cb4b7f-cbc7-5791-b994-2c445e52e2de",
+        "indicator--a695aaf2-a41d-5799-88d0-52c945ce98ea",
+        "indicator--8f387175-1fc5-5c47-93fe-c52a700b6e05",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b48c459-4388-5485-8880-498318cb6722",
+      "created": "2025-10-03T00:00:00.000Z",
+      "modified": "2025-10-03T00:00:00.000Z",
+      "name": "26bf7746400d81c4fa11b29a2abac4cf46fc609e3bf3273f632cb496ff0c03aa",
+      "pattern": "[file:hashes.'SHA-256' = '26bf7746400d81c4fa11b29a2abac4cf46fc609e3bf3273f632cb496ff0c03aa']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86cb4b7f-cbc7-5791-b994-2c445e52e2de",
+      "created": "2025-10-03T00:00:00.000Z",
+      "modified": "2025-10-03T00:00:00.000Z",
+      "name": "cb7fc4243f70956ea8c2ba961d4a4b3a14624a6c",
+      "pattern": "[file:hashes.'SHA-1' = 'cb7fc4243f70956ea8c2ba961d4a4b3a14624a6c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a695aaf2-a41d-5799-88d0-52c945ce98ea",
+      "created": "2025-10-03T00:00:00.000Z",
+      "modified": "2025-10-03T00:00:00.000Z",
+      "name": "dea5ea1f43819570b82c95ff2cfef3b4",
+      "pattern": "[file:hashes.MD5 = 'dea5ea1f43819570b82c95ff2cfef3b4']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f387175-1fc5-5c47-93fe-c52a700b6e05",
+      "created": "2025-10-03T00:00:00.000Z",
+      "modified": "2025-10-03T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/correctpo/se/refs/heads/main/h.ico",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/correctpo/se/refs/heads/main/h.ico']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-10-03T00:00:00.000Z",
+      "modified": "2025-10-03T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-10-03T00:00:00.000Z",
+      "modified": "2025-10-03T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

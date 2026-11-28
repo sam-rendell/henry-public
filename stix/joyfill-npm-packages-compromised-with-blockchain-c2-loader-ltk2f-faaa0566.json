@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--4cd75327-51d0-5e54-8bca-0e50e50428c9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--31c72526-cc07-59f6-861f-61099ece8c2e",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "Joyfill npm Packages Compromised with Blockchain C2 Loader",
+      "published": "2026-07-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3069d325-7732-577b-bb27-5b3c6e2655cc",
+        "indicator--4b6a4415-1988-5747-87c3-bc68d64e5fce",
+        "indicator--1001c5ef-dc0d-5d98-b831-ae75297b16ac",
+        "indicator--a092d305-5dd6-52d0-a0df-04f65da1b967",
+        "indicator--b626567c-260c-5595-aaaf-2bcf42e74bfe",
+        "indicator--5ee02d34-eb97-53a7-ae0c-f3f95fdb958b",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3069d325-7732-577b-bb27-5b3c6e2655cc",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "0x9bc1355344b54dedf3e44296916ed15653844509",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9bc1355344b54dedf3e44296916ed15653844509']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b6a4415-1988-5747-87c3-bc68d64e5fce",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "166.88.134.62",
+      "pattern": "[ipv4-addr:value = '166.88.134.62']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1001c5ef-dc0d-5d98-b831-ae75297b16ac",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "198.105.127.210",
+      "pattern": "[ipv4-addr:value = '198.105.127.210']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a092d305-5dd6-52d0-a0df-04f65da1b967",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "23.27.202.27",
+      "pattern": "[ipv4-addr:value = '23.27.202.27']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b626567c-260c-5595-aaaf-2bcf42e74bfe",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "adc4af90540d33cd1e98f44b51482ae9250fbeb97d6f8d7841c81b618cb2c6e6",
+      "pattern": "[file:hashes.'SHA-256' = 'adc4af90540d33cd1e98f44b51482ae9250fbeb97d6f8d7841c81b618cb2c6e6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ee02d34-eb97-53a7-ae0c-f3f95fdb958b",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "bcc93dc55bc7daedf4ca57254f0e7a7f1c40e09851eab98fe10cde801982db17",
+      "pattern": "[file:hashes.'SHA-256' = 'bcc93dc55bc7daedf4ca57254f0e7a7f1c40e09851eab98fe10cde801982db17']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-07-29T00:00:00.000Z",
+      "modified": "2026-07-29T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

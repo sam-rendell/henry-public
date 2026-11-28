@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--69d1e258-7066-5b49-9eed-24aefc926ac4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--704b9307-b8de-5025-bdf4-3cb37eeeb539",
+      "created": "2026-09-30T00:00:00.000Z",
+      "modified": "2026-09-30T00:00:00.000Z",
+      "name": "August 2026 APT Attack Trends Report (South Korea)",
+      "published": "2026-09-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4cef2340-16b5-5f6b-8290-b60e709c3ff6",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4cef2340-16b5-5f6b-8290-b60e709c3ff6",
+      "created": "2026-09-30T00:00:00.000Z",
+      "modified": "2026-09-30T00:00:00.000Z",
+      "name": "https://dpaper.dothome.co.kr/choijaa/?nonce=xpdi&fpt=wxnwam5psnuwn3hpzkw0eq==&fsz=39936",
+      "pattern": "[url:value = 'https://dpaper.dothome.co.kr/choijaa/?nonce=xpdi&fpt=wxnwam5psnuwn3hpzkw0eq==&fsz=39936']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2026-09-30T00:00:00.000Z",
+      "modified": "2026-09-30T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

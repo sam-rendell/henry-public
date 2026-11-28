@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--463ae12c-395a-5897-8e60-43b3bc470845",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--331b018f-6021-5ea6-b475-db16418caf58",
+      "created": "2025-09-12T00:00:00.000Z",
+      "modified": "2025-09-12T00:00:00.000Z",
+      "name": "August 2025 APT Attack Trends Report (Domestic)",
+      "published": "2025-09-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d6bc4334-a113-5a61-b078-e69b3de1738a",
+        "indicator--351bb63b-78cc-544f-8820-936de38182a9",
+        "indicator--6bde2bb3-424c-52f5-a839-692c7517047c",
+        "indicator--bd529363-7f25-52ee-a788-f6fdbee9cd2b",
+        "indicator--72880f58-5ace-542b-bfba-415999656cef",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6bc4334-a113-5a61-b078-e69b3de1738a",
+      "created": "2025-09-12T00:00:00.000Z",
+      "modified": "2025-09-12T00:00:00.000Z",
+      "name": "08ea68fba0a2bed73b44d962712d0371",
+      "pattern": "[file:hashes.MD5 = '08ea68fba0a2bed73b44d962712d0371']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--351bb63b-78cc-544f-8820-936de38182a9",
+      "created": "2025-09-12T00:00:00.000Z",
+      "modified": "2025-09-12T00:00:00.000Z",
+      "name": "77.246.101.72",
+      "pattern": "[ipv4-addr:value = '77.246.101.72']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6bde2bb3-424c-52f5-a839-692c7517047c",
+      "created": "2025-09-12T00:00:00.000Z",
+      "modified": "2025-09-12T00:00:00.000Z",
+      "name": "authlobby.site",
+      "pattern": "[domain-name:value = 'authlobby.site']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd529363-7f25-52ee-a788-f6fdbee9cd2b",
+      "created": "2025-09-12T00:00:00.000Z",
+      "modified": "2025-09-12T00:00:00.000Z",
+      "name": "female-disorder-beta-metropolitan.trycloudflare.com",
+      "pattern": "[domain-name:value = 'female-disorder-beta-metropolitan.trycloudflare.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72880f58-5ace-542b-bfba-415999656cef",
+      "created": "2025-09-12T00:00:00.000Z",
+      "modified": "2025-09-12T00:00:00.000Z",
+      "name": "http://female-disorder-beta-metropolitan.trycloudflare.com/index.php",
+      "pattern": "[url:value = 'http://female-disorder-beta-metropolitan.trycloudflare.com/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-09-12T00:00:00.000Z",
+      "modified": "2025-09-12T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

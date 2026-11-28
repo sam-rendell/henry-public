@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--56b12349-fd8e-527a-bdd0-65a6ce44bba5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bfed6341-f918-5a7a-b455-5e6cf2bc629b",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "Lazarus APT organization attacks ‘TruthGame.xls' malicious file through Telegram messenger",
+      "published": "2019-06-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0f3dd22a-c4ad-56b0-a3b7-db0e7c7a7717",
+        "indicator--068e4a46-c4ed-5285-9335-49f89591583f",
+        "indicator--4c839040-4bf9-569d-aac9-26965a1345e7",
+        "indicator--bdab8c37-bd62-57d4-a0c4-1cd609978229",
+        "indicator--c43109cf-7165-575c-bfc8-0b86546b26fa",
+        "indicator--33c752fd-532e-5515-92d8-b1e163590dc8",
+        "indicator--2a6a06e9-6e31-5071-adf1-4770d87dba3a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f3dd22a-c4ad-56b0-a3b7-db0e7c7a7717",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "64edec1d585ba599354f927249e12e6d",
+      "pattern": "[file:hashes.MD5 = '64edec1d585ba599354f927249e12e6d']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--068e4a46-c4ed-5285-9335-49f89591583f",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "czinfo.club",
+      "pattern": "[domain-name:value = 'czinfo.club']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4c839040-4bf9-569d-aac9-26965a1345e7",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "https://czinfo.club",
+      "pattern": "[url:value = 'https://czinfo.club']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bdab8c37-bd62-57d4-a0c4-1cd609978229",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "https://pegasusco.net",
+      "pattern": "[url:value = 'https://pegasusco.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c43109cf-7165-575c-bfc8-0b86546b26fa",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "https://smilekeepers.co",
+      "pattern": "[url:value = 'https://smilekeepers.co']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33c752fd-532e-5515-92d8-b1e163590dc8",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "pegasusco.net",
+      "pattern": "[domain-name:value = 'pegasusco.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a6a06e9-6e31-5071-adf1-4770d87dba3a",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "smilekeepers.co",
+      "pattern": "[domain-name:value = 'smilekeepers.co']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

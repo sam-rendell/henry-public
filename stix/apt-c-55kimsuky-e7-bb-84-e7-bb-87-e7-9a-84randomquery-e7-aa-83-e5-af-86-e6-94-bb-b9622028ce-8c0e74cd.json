@@ -1,0 +1,183 @@
+{
+  "type": "bundle",
+  "id": "bundle--6d666b33-f0eb-56d3-a3da-b54c798679c1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--526acf4f-74e9-51d0-8671-238c25c2a9d3",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "Analysis of RandomQuery secret stealing attack activities organized by APT-C-55 (Kimsuky)",
+      "published": "2024-03-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d738cc3a-351b-57ff-bdf6-a66603fc86cf",
+        "indicator--b403b1b8-e4b9-5005-a4ea-2ab3dc8b3038",
+        "indicator--a4256d1e-4cf9-543f-afc2-e44fb8e45eb5",
+        "indicator--50b846ea-fb20-5638-983e-781a010cf7af",
+        "indicator--067ab323-3ab7-5a01-95da-256a25e634c0",
+        "indicator--b0ddf939-1a62-590d-bd42-9baf6573eee8",
+        "indicator--de6f4da6-c651-553c-a763-82754a1d783c",
+        "indicator--5a3f57d8-f117-5408-8a62-d1b79b7ed526",
+        "indicator--606c5616-6796-5ae0-aa21-4b320b97d476",
+        "indicator--f926e59b-9ace-512f-841a-c82fae8bfcb0",
+        "indicator--cb4473a4-7783-5063-9d9b-dac7d2b7d081",
+        "indicator--50b4012f-2d06-57f5-bc5f-8a1166b2f9f1",
+        "indicator--839126c7-bb24-5808-8f28-ebc69af37e14",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d738cc3a-351b-57ff-bdf6-a66603fc86cf",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "165.154.230.24",
+      "pattern": "[ipv4-addr:value = '165.154.230.24']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b403b1b8-e4b9-5005-a4ea-2ab3dc8b3038",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "54a11842db77475f2aaab5b2dc8a9319",
+      "pattern": "[file:hashes.MD5 = '54a11842db77475f2aaab5b2dc8a9319']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4256d1e-4cf9-543f-afc2-e44fb8e45eb5",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "67b455be12537a9195b4d614f3d5ac1b",
+      "pattern": "[file:hashes.MD5 = '67b455be12537a9195b4d614f3d5ac1b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50b846ea-fb20-5638-983e-781a010cf7af",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "ba-reum.co.kr",
+      "pattern": "[domain-name:value = 'ba-reum.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--067ab323-3ab7-5a01-95da-256a25e634c0",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "cb9ee0593e822f36a75e428fe9018483",
+      "pattern": "[file:hashes.MD5 = 'cb9ee0593e822f36a75e428fe9018483']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0ddf939-1a62-590d-bd42-9baf6573eee8",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "ec2289a3a53f7979c88d17eb20fed48ba79a9ff7ee448a0dc7c7d2e5a21a2338",
+      "pattern": "[file:hashes.'SHA-256' = 'ec2289a3a53f7979c88d17eb20fed48ba79a9ff7ee448a0dc7c7d2e5a21a2338']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de6f4da6-c651-553c-a763-82754a1d783c",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "http://ba-reum.co.kr/adm/status/down/lib.php?ix=1",
+      "pattern": "[url:value = 'http://ba-reum.co.kr/adm/status/down/lib.php?ix=1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a3f57d8-f117-5408-8a62-d1b79b7ed526",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "http://ba-reum.co.kr/adm/status/down/lib.php?ix=11",
+      "pattern": "[url:value = 'http://ba-reum.co.kr/adm/status/down/lib.php?ix=11']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--606c5616-6796-5ae0-aa21-4b320b97d476",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "http://ba-reum.co.kr/adm/status/down/lib.php?ix=5&iv=",
+      "pattern": "[url:value = 'http://ba-reum.co.kr/adm/status/down/lib.php?ix=5&iv=']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f926e59b-9ace-512f-841a-c82fae8bfcb0",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "http://ba-reum.co.kr/adm/status/down/lib.php?ix=5&iv=http://165.154.230.24/show5/show.php",
+      "pattern": "[url:value = 'http://ba-reum.co.kr/adm/status/down/lib.php?ix=5&iv=http://165.154.230.24/show5/show.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb4473a4-7783-5063-9d9b-dac7d2b7d081",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "http://ba-reum.co.kr/adm/status/down/list.php?query=1",
+      "pattern": "[url:value = 'http://ba-reum.co.kr/adm/status/down/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50b4012f-2d06-57f5-bc5f-8a1166b2f9f1",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "http://ba-reum.co.kr/adm/status/down/list.php?query=6",
+      "pattern": "[url:value = 'http://ba-reum.co.kr/adm/status/down/list.php?query=6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--839126c7-bb24-5808-8f28-ebc69af37e14",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "http://ba-reum.co.kr/adm/status/down/list.php?query=7",
+      "pattern": "[url:value = 'http://ba-reum.co.kr/adm/status/down/list.php?query=7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

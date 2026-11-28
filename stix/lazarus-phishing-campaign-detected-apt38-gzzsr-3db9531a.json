@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--4bedb24a-1c04-5e3b-a3a3-dfff3c253790",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b59f86d3-2df0-52f1-917b-f2beaa4f1eb3",
+      "created": "2025-06-29T00:00:00.000Z",
+      "modified": "2025-06-29T00:00:00.000Z",
+      "name": "Lazarus Phishing Campaign Detected (APT38)",
+      "published": "2025-06-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--221852a1-d4bc-54c6-8946-8d1c35ed3446",
+        "indicator--08af1435-ea6c-500c-a509-40a33f085988"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--221852a1-d4bc-54c6-8946-8d1c35ed3446",
+      "created": "2025-06-29T00:00:00.000Z",
+      "modified": "2025-06-29T00:00:00.000Z",
+      "name": "152.89.61.96",
+      "pattern": "[ipv4-addr:value = '152.89.61.96']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08af1435-ea6c-500c-a509-40a33f085988",
+      "created": "2025-06-29T00:00:00.000Z",
+      "modified": "2025-06-29T00:00:00.000Z",
+      "name": "trevorgreer9312@gmail.com",
+      "pattern": "[email-addr:value = 'trevorgreer9312@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-29T00:00:00.000Z"
+    }
+  ]
+}

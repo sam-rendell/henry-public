@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--15c7c719-2d26-514c-b834-f1498f0f474e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7c6a9188-e86c-5e2f-b65b-2d6a44745628",
+      "created": "2019-01-31T00:00:00.000Z",
+      "modified": "2019-01-31T00:00:00.000Z",
+      "name": "Lazarus APT group conducts attacks through Operation Extreme Job",
+      "published": "2019-01-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3ceddd20-7ceb-5fc3-9c82-8fd256b525f2",
+        "indicator--ee1238a1-63b0-52ad-a49c-44cb9e76f8f3",
+        "indicator--9762051c-1e6f-5053-ac43-0540ed356540",
+        "indicator--7b594bb4-4e40-5b6f-99d2-bd67a3b1af74",
+        "indicator--4249beb5-73ce-521c-9d09-fcf033afbdc0",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ceddd20-7ceb-5fc3-9c82-8fd256b525f2",
+      "created": "2019-01-31T00:00:00.000Z",
+      "modified": "2019-01-31T00:00:00.000Z",
+      "name": "78a5c82eb99266ed981f435d8c919a79",
+      "pattern": "[file:hashes.MD5 = '78a5c82eb99266ed981f435d8c919a79']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee1238a1-63b0-52ad-a49c-44cb9e76f8f3",
+      "created": "2019-01-31T00:00:00.000Z",
+      "modified": "2019-01-31T00:00:00.000Z",
+      "name": "http://ilovesvc.com/HomePage1/Inquiry/privacy.asp",
+      "pattern": "[url:value = 'http://ilovesvc.com/HomePage1/Inquiry/privacy.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9762051c-1e6f-5053-ac43-0540ed356540",
+      "created": "2019-01-31T00:00:00.000Z",
+      "modified": "2019-01-31T00:00:00.000Z",
+      "name": "http://syadplus.com/search/search_00.asp",
+      "pattern": "[url:value = 'http://syadplus.com/search/search_00.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b594bb4-4e40-5b6f-99d2-bd67a3b1af74",
+      "created": "2019-01-31T00:00:00.000Z",
+      "modified": "2019-01-31T00:00:00.000Z",
+      "name": "secuvision.co.kr",
+      "pattern": "[domain-name:value = 'secuvision.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4249beb5-73ce-521c-9d09-fcf033afbdc0",
+      "created": "2019-01-31T00:00:00.000Z",
+      "modified": "2019-01-31T00:00:00.000Z",
+      "name": "syadplus.com",
+      "pattern": "[domain-name:value = 'syadplus.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2019-01-31T00:00:00.000Z",
+      "modified": "2019-01-31T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-01-31T00:00:00.000Z",
+      "modified": "2019-01-31T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

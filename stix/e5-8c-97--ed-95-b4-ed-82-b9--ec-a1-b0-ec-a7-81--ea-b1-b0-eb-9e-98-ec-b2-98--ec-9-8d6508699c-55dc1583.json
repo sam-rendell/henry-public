@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--36d2866c-1669-5c24-aac4-0b9c19e05901",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--060a5794-b9ef-5764-8ac0-a905a5b99b78",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "Warning on North Korean Spear-Phishing Disguised as Business Partner Email",
+      "published": "2025-02-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cfa9eb30-bffe-599b-a0f1-91f63e6cf123",
+        "indicator--f56786e6-e9f1-5b71-8c4c-e1ab7d74d2a3",
+        "indicator--58844605-8649-55d5-a113-c9e8acadf3a5",
+        "indicator--07320132-544e-5500-87fa-1a608c39d60e",
+        "indicator--1fc68bfd-4f60-5f8e-b001-10cc2f9bd639",
+        "indicator--80c47146-2e6e-5465-9478-a288e5295e19",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfa9eb30-bffe-599b-a0f1-91f63e6cf123",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "6744ca5d49833c9b90aee0f3be39d28dec94579b028b05c647354ec5e1ab53e1",
+      "pattern": "[file:hashes.'SHA-256' = '6744ca5d49833c9b90aee0f3be39d28dec94579b028b05c647354ec5e1ab53e1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f56786e6-e9f1-5b71-8c4c-e1ab7d74d2a3",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "7349683077ce4fcac77580848182ead9",
+      "pattern": "[file:hashes.MD5 = '7349683077ce4fcac77580848182ead9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58844605-8649-55d5-a113-c9e8acadf3a5",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "832435d00b097339a19c2a8ad7aca4aa",
+      "pattern": "[file:hashes.MD5 = '832435d00b097339a19c2a8ad7aca4aa']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07320132-544e-5500-87fa-1a608c39d60e",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "a5e159bde52a3bdac3bac9056f316c43",
+      "pattern": "[file:hashes.MD5 = 'a5e159bde52a3bdac3bac9056f316c43']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1fc68bfd-4f60-5f8e-b001-10cc2f9bd639",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "d0a41dfe8f5b5c8ba6a5d0bdc3754543210ec2d36290564d9a774e9d22e3ad97",
+      "pattern": "[file:hashes.'SHA-256' = 'd0a41dfe8f5b5c8ba6a5d0bdc3754543210ec2d36290564d9a774e9d22e3ad97']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80c47146-2e6e-5465-9478-a288e5295e19",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "dd9607913e9c422d6dcf2e8d11be71afbc76f761c8208f76f6ed80a0efa75255",
+      "pattern": "[file:hashes.'SHA-256' = 'dd9607913e9c422d6dcf2e8d11be71afbc76f761c8208f76f6ed80a0efa75255']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--d63ae0c3-046b-59eb-b9c9-5d059a4a41a2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--361e520e-6f2b-593a-8a61-55d47579ff3a",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "Phishing Android Malware Created by the North Korean Hacking Group Kimsuky - 8.aab (2024.3.22)",
+      "published": "2024-06-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--33ad7b92-a06b-51e0-bdd5-6d1c1d4875c8",
+        "indicator--c6677656-639a-5506-88ea-907e90ae3e33",
+        "indicator--42bb37cb-2551-5237-a3d2-49f752540524",
+        "indicator--0770fc35-1aa5-57d2-ae29-8de657a67a50",
+        "indicator--8a9ab2f6-c51f-58c0-8b2f-3dffbcd894f0",
+        "indicator--8a9990fe-7608-580e-ae67-76fb307c869c",
+        "indicator--bf8d9919-fc2d-5b36-806e-7561aaf0304c",
+        "indicator--2ce450d5-198d-5f6e-9637-80de35861953",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33ad7b92-a06b-51e0-bdd5-6d1c1d4875c8",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "3e397e929c92d5f4fd6040cedb2ac6233d37ef29e96085d29dda04acf30b8355",
+      "pattern": "[file:hashes.'SHA-256' = '3e397e929c92d5f4fd6040cedb2ac6233d37ef29e96085d29dda04acf30b8355']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6677656-639a-5506-88ea-907e90ae3e33",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "55d3990e60be2ec0908ca83b2ae07833c20791de",
+      "pattern": "[file:hashes.'SHA-1' = '55d3990e60be2ec0908ca83b2ae07833c20791de']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42bb37cb-2551-5237-a3d2-49f752540524",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "a5d17298ccf0bc07612873819f5bab37",
+      "pattern": "[file:hashes.MD5 = 'a5d17298ccf0bc07612873819f5bab37']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0770fc35-1aa5-57d2-ae29-8de657a67a50",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "hogmasil.lol",
+      "pattern": "[domain-name:value = 'hogmasil.lol']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a9ab2f6-c51f-58c0-8b2f-3dffbcd894f0",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "http://hogmasil.lol/android/",
+      "pattern": "[url:value = 'http://hogmasil.lol/android/']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a9990fe-7608-580e-ae67-76fb307c869c",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "http://hogmasil.lol/android/file.php",
+      "pattern": "[url:value = 'http://hogmasil.lol/android/file.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf8d9919-fc2d-5b36-806e-7561aaf0304c",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "http://hogmasil.lol/android/index.php",
+      "pattern": "[url:value = 'http://hogmasil.lol/android/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ce450d5-198d-5f6e-9637-80de35861953",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "http://hogmasil.lol/android/patch.php",
+      "pattern": "[url:value = 'http://hogmasil.lol/android/patch.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

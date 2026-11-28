@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--e7a01a1f-4641-50ec-8b91-bbe6676679fe",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3beedc34-5d7a-58cd-aeac-092258628b07",
+      "created": "2025-05-02T00:00:00.000Z",
+      "modified": "2025-05-02T00:00:00.000Z",
+      "name": "eXch Remains Active Despite Shutdown: How the Bybit Hack-linked Exchange Continues to Enable Laundering of CSAM Funds",
+      "published": "2025-05-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1afa11dd-0347-543c-9115-24ac51195619",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1afa11dd-0347-543c-9115-24ac51195619",
+      "created": "2025-05-02T00:00:00.000Z",
+      "modified": "2025-05-02T00:00:00.000Z",
+      "name": "exch.cx",
+      "pattern": "[domain-name:value = 'exch.cx']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-05-02T00:00:00.000Z",
+      "modified": "2025-05-02T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2025-05-02T00:00:00.000Z",
+      "modified": "2025-05-02T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--37bd533d-3c03-5214-bde8-34c19d721572",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7972282d-639b-5e90-a1aa-92ddf2f265ad",
+      "created": "2024-06-03T00:00:00.000Z",
+      "modified": "2024-06-03T00:00:00.000Z",
+      "name": "Malware Created by the North Korean Hacking Group Konni - Kim Myung-hee_20240515.xlsx (2024.5.16)",
+      "published": "2024-06-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e3c6e20b-3a5a-5310-808c-625863d65ab7",
+        "indicator--c05cbade-5e8c-5ed7-b325-3e88978e48db",
+        "indicator--cf806d15-f36a-55b0-9f89-2da0d591157a",
+        "indicator--dc0fe303-6653-5ee3-9cf8-29895329805a",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3c6e20b-3a5a-5310-808c-625863d65ab7",
+      "created": "2024-06-03T00:00:00.000Z",
+      "modified": "2024-06-03T00:00:00.000Z",
+      "name": "05b26db4fca3c8a735517b3979962aa1d5125273",
+      "pattern": "[file:hashes.'SHA-1' = '05b26db4fca3c8a735517b3979962aa1d5125273']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c05cbade-5e8c-5ed7-b325-3e88978e48db",
+      "created": "2024-06-03T00:00:00.000Z",
+      "modified": "2024-06-03T00:00:00.000Z",
+      "name": "0993cf18121be84f5b1511318df80f44",
+      "pattern": "[file:hashes.MD5 = '0993cf18121be84f5b1511318df80f44']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf806d15-f36a-55b0-9f89-2da0d591157a",
+      "created": "2024-06-03T00:00:00.000Z",
+      "modified": "2024-06-03T00:00:00.000Z",
+      "name": "21900e37d1184093e2333fe7931a8a5c217aa5fd24cfd7650bc6fadbb31f7d8a",
+      "pattern": "[file:hashes.'SHA-256' = '21900e37d1184093e2333fe7931a8a5c217aa5fd24cfd7650bc6fadbb31f7d8a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc0fe303-6653-5ee3-9cf8-29895329805a",
+      "created": "2024-06-03T00:00:00.000Z",
+      "modified": "2024-06-03T00:00:00.000Z",
+      "name": "tring.fr",
+      "pattern": "[domain-name:value = 'tring.fr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-06-03T00:00:00.000Z",
+      "modified": "2024-06-03T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

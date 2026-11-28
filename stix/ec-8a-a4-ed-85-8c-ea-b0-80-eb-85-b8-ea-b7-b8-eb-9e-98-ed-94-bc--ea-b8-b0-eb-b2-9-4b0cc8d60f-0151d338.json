@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--c3e52ffe-d071-5050-aa60-761678f1dccf",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3dba1db0-8929-5555-9234-f9f28e6836c8",
+      "created": "2023-02-14T00:00:00.000Z",
+      "modified": "2023-02-14T00:00:00.000Z",
+      "name": "RedEyes ScarCruft HWP malware using steganography",
+      "published": "2023-02-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--28ffd995-80c1-5ad1-8b00-c718c9b7b529",
+        "indicator--f46d9ea4-956d-5704-bf76-b5723a69531a",
+        "indicator--e834090f-a01d-5b0b-9ffb-96bbdd4dcfaa",
+        "indicator--47748b9f-ed5d-5785-9ade-4e072ec50419",
+        "indicator--7b1b645a-576e-5a9e-a566-f0fc5ee0c215",
+        "indicator--fa76f88b-1a73-5462-a148-52ababd745f3",
+        "indicator--6d24fdf4-d9da-512d-a8d7-34aca0918496",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28ffd995-80c1-5ad1-8b00-c718c9b7b529",
+      "created": "2023-02-14T00:00:00.000Z",
+      "modified": "2023-02-14T00:00:00.000Z",
+      "name": "4488c709970833b5043c0b0ea2ec9fa9",
+      "pattern": "[file:hashes.MD5 = '4488c709970833b5043c0b0ea2ec9fa9']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f46d9ea4-956d-5704-bf76-b5723a69531a",
+      "created": "2023-02-14T00:00:00.000Z",
+      "modified": "2023-02-14T00:00:00.000Z",
+      "name": "7f5a72be826ea2fe5f11a16da0178e54",
+      "pattern": "[file:hashes.MD5 = '7f5a72be826ea2fe5f11a16da0178e54']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e834090f-a01d-5b0b-9ffb-96bbdd4dcfaa",
+      "created": "2023-02-14T00:00:00.000Z",
+      "modified": "2023-02-14T00:00:00.000Z",
+      "name": "8b666fc04af6de45c804d973583c76e0",
+      "pattern": "[file:hashes.MD5 = '8b666fc04af6de45c804d973583c76e0']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47748b9f-ed5d-5785-9ade-4e072ec50419",
+      "created": "2023-02-14T00:00:00.000Z",
+      "modified": "2023-02-14T00:00:00.000Z",
+      "name": "9083c1ff01ad8fabbcd8af1b63b77e66",
+      "pattern": "[file:hashes.MD5 = '9083c1ff01ad8fabbcd8af1b63b77e66']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b1b645a-576e-5a9e-a566-f0fc5ee0c215",
+      "created": "2023-02-14T00:00:00.000Z",
+      "modified": "2023-02-14T00:00:00.000Z",
+      "name": "93c66ee424daf4c5590e21182592672e",
+      "pattern": "[file:hashes.MD5 = '93c66ee424daf4c5590e21182592672e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa76f88b-1a73-5462-a148-52ababd745f3",
+      "created": "2023-02-14T00:00:00.000Z",
+      "modified": "2023-02-14T00:00:00.000Z",
+      "name": "f2bb03cd2570c2ba1f2f43b2dd70e484881b28bf0ad96306716f6455abef1a06",
+      "pattern": "[file:hashes.'SHA-256' = 'f2bb03cd2570c2ba1f2f43b2dd70e484881b28bf0ad96306716f6455abef1a06']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d24fdf4-d9da-512d-a8d7-34aca0918496",
+      "created": "2023-02-14T00:00:00.000Z",
+      "modified": "2023-02-14T00:00:00.000Z",
+      "name": "wallup.net",
+      "pattern": "[domain-name:value = 'wallup.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-02-14T00:00:00.000Z",
+      "modified": "2023-02-14T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--8a9b196c-0a88-5c0d-b956-5be0f3f46343",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8f196f3a-45bf-5732-a5ad-f0cb06f67437",
+      "created": "2020-12-08T00:00:00.000Z",
+      "modified": "2020-12-08T00:00:00.000Z",
+      "name": "Dissemination of a Korean document titled \"2021 Peace and Unification Story Contest\" Participation Application (APT estimate)",
+      "published": "2020-12-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--085acbfe-bc65-5571-a90d-8bb3995d2d72",
+        "indicator--b4e2ac5a-738d-5785-8b6e-719190a71f35",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--085acbfe-bc65-5571-a90d-8bb3995d2d72",
+      "created": "2020-12-08T00:00:00.000Z",
+      "modified": "2020-12-08T00:00:00.000Z",
+      "name": "http://price365.co.kr/abbi/json/ps/aa.php",
+      "pattern": "[url:value = 'http://price365.co.kr/abbi/json/ps/aa.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4e2ac5a-738d-5785-8b6e-719190a71f35",
+      "created": "2020-12-08T00:00:00.000Z",
+      "modified": "2020-12-08T00:00:00.000Z",
+      "name": "price365.co.kr",
+      "pattern": "[domain-name:value = 'price365.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2020-12-08T00:00:00.000Z",
+      "modified": "2020-12-08T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--d669dc19-efd7-52e4-9795-d821e8492292",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b4682c3e-5c0e-538b-a512-d102b574082f",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "Malicious crypto domains and C2’s",
+      "published": "2025-06-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--265dd15c-dce2-59f2-9a6b-f24fd0562ce7",
+        "indicator--26eb0ff9-2ef7-56da-a2e3-f269d504a19e",
+        "indicator--48d752e3-de16-5c37-9485-7810cf545cda",
+        "indicator--779f9ace-de78-5be8-ba22-246317826b66",
+        "indicator--f7be1074-6e21-5441-9f89-5c3c2bc17bb0",
+        "indicator--cbc0268e-a69b-5763-b70e-f69a7c6537d4",
+        "indicator--6d88b39e-ed85-5758-b2e3-7a6654b25864",
+        "indicator--1d041b53-8a24-5eb2-8409-beae1f97dc9c",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--265dd15c-dce2-59f2-9a6b-f24fd0562ce7",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "firstfromsep.online",
+      "pattern": "[domain-name:value = 'firstfromsep.online']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26eb0ff9-2ef7-56da-a2e3-f269d504a19e",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "metamask.awaitingfor.site",
+      "pattern": "[domain-name:value = 'metamask.awaitingfor.site']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48d752e3-de16-5c37-9485-7810cf545cda",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "productnews.online",
+      "pattern": "[domain-name:value = 'productnews.online']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--779f9ace-de78-5be8-ba22-246317826b66",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "readysafe.xyz",
+      "pattern": "[domain-name:value = 'readysafe.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7be1074-6e21-5441-9f89-5c3c2bc17bb0",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "safefor.xyz",
+      "pattern": "[domain-name:value = 'safefor.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbc0268e-a69b-5763-b70e-f69a7c6537d4",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "safeupload.online",
+      "pattern": "[domain-name:value = 'safeupload.online']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d88b39e-ed85-5758-b2e3-7a6654b25864",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "static.cdnkit.io",
+      "pattern": "[domain-name:value = 'static.cdnkit.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d041b53-8a24-5eb2-8409-beae1f97dc9c",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "support.us05web-zoom.biz",
+      "pattern": "[domain-name:value = 'support.us05web-zoom.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "Bluenoroff"
+    }
+  ]
+}

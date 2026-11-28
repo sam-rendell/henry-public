@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--4a470599-7520-5029-be10-ca95b2b41178",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d8180fed-7ca5-512c-9d60-5371a33db8bc",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "Yonsei University Webmail Phishing Site Created by Kimsuky (2024.10.8)",
+      "published": "2024-10-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--65224493-b4a0-59cc-8ab1-d4835c893559",
+        "indicator--9bbd3867-3163-57e1-acbf-e5dbe9a1fbe0",
+        "indicator--f7f2f0ee-fd16-527b-892e-e7619ea0637c",
+        "indicator--39439d68-5061-5892-a580-eb7c7c99e563",
+        "indicator--ad25c710-8fa9-5740-98be-3f30078b539f",
+        "indicator--9940d09f-2efe-51c2-aa00-1a3bde90b1b1",
+        "indicator--e8577605-26d3-51e1-a073-50686f132dd9",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65224493-b4a0-59cc-8ab1-d4835c893559",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "101.36.114.91",
+      "pattern": "[ipv4-addr:value = '101.36.114.91']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bbd3867-3163-57e1-acbf-e5dbe9a1fbe0",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "6.6.4.1",
+      "pattern": "[ipv4-addr:value = '6.6.4.1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7f2f0ee-fd16-527b-892e-e7619ea0637c",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "https://drive.google.com/file/d/1bzzc9e(2)dupar724t3fjrq0r_dunf1fzc/view",
+      "pattern": "[url:value = 'https://drive.google.com/file/d/1bzzc9e(2)dupar724t3fjrq0r_dunf1fzc/view']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39439d68-5061-5892-a580-eb7c7c99e563",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "https://rfa.lol",
+      "pattern": "[url:value = 'https://rfa.lol']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad25c710-8fa9-5740-98be-3f30078b539f",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "https://rfa.lol/yonsei",
+      "pattern": "[url:value = 'https://rfa.lol/yonsei']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9940d09f-2efe-51c2-aa00-1a3bde90b1b1",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "https://rfa.lol/yonsei/login.php",
+      "pattern": "[url:value = 'https://rfa.lol/yonsei/login.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8577605-26d3-51e1-a073-50686f132dd9",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "rfa.lol",
+      "pattern": "[domain-name:value = 'rfa.lol']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-10-11T00:00:00.000Z",
+      "modified": "2024-10-11T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

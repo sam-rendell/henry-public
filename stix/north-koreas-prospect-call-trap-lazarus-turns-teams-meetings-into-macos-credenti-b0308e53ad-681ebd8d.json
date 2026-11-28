@@ -1,0 +1,192 @@
+{
+  "type": "bundle",
+  "id": "bundle--641a5e59-0ca1-5e83-a61b-203a0a60acb8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3eddd224-1ef2-5620-89ed-023a75fe25c2",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "North Korea’s “Prospect Call” Trap: Lazarus Turns Teams Meetings into macOS Credential Theft",
+      "published": "2026-01-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2e525f8d-2294-5119-aee8-b10bfa7d7f48",
+        "indicator--74b8e39e-5a23-5935-acb1-9418db73c5e3",
+        "indicator--e3c9fc43-97a3-5047-8b55-4f39ab080804",
+        "indicator--3f66509d-751e-5e56-8c47-4fdb424beb87",
+        "indicator--3f1c6c0f-7dba-5e21-be0e-d6b45c64f8f4",
+        "indicator--ceecada8-c568-51d0-aad6-8bf939b675eb",
+        "indicator--7fac7d74-a422-51e4-94f6-d57c0bf4e138",
+        "indicator--ce72f36b-d10a-5b2a-9369-97b22fc82ea6",
+        "indicator--2d3c7683-0eec-5d5b-bd8c-bc64bc923074",
+        "indicator--d8baaacb-4421-5f88-a2a9-f76cdb25ea44",
+        "indicator--dbc8e015-141b-54e6-a479-5512ceb5bd55",
+        "indicator--fba9310f-e964-55fb-9972-c7eb4f4b3d9c",
+        "indicator--036a7f1a-a7b9-54d9-bf25-1b711632622d",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e525f8d-2294-5119-aee8-b10bfa7d7f48",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "18ec3c93e076e16447aee6fa390a44d3cb03e7f46e8466535ee76ed2041a88e5",
+      "pattern": "[file:hashes.'SHA-256' = '18ec3c93e076e16447aee6fa390a44d3cb03e7f46e8466535ee76ed2041a88e5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74b8e39e-5a23-5935-acb1-9418db73c5e3",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "23.254.130.131",
+      "pattern": "[ipv4-addr:value = '23.254.130.131']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3c9fc43-97a3-5047-8b55-4f39ab080804",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "23.254.204.184",
+      "pattern": "[ipv4-addr:value = '23.254.204.184']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f66509d-751e-5e56-8c47-4fdb424beb87",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "75a82b9a2e7cfa0002fbbd1dbcb0bfaf5f6333169fd53507f7119593b9c4482e",
+      "pattern": "[file:hashes.'SHA-256' = '75a82b9a2e7cfa0002fbbd1dbcb0bfaf5f6333169fd53507f7119593b9c4482e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f1c6c0f-7dba-5e21-be0e-d6b45c64f8f4",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "b302be4f9c515eb68d3e8b1ad8388d45b788eca34e7d53726d05c310a8f66af7",
+      "pattern": "[file:hashes.'SHA-256' = 'b302be4f9c515eb68d3e8b1ad8388d45b788eca34e7d53726d05c310a8f66af7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ceecada8-c568-51d0-aad6-8bf939b675eb",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "bluyy.com",
+      "pattern": "[domain-name:value = 'bluyy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7fac7d74-a422-51e4-94f6-d57c0bf4e138",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "de664ae9a35ec7f156962df168d876c01c0262fb91486fc25c27859aa9bfe206",
+      "pattern": "[file:hashes.'SHA-256' = 'de664ae9a35ec7f156962df168d876c01c0262fb91486fc25c27859aa9bfe206']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce72f36b-d10a-5b2a-9369-97b22fc82ea6",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "e3ed631addd7242e8c1f6faa90087742ff5b442e734132d2fe2594d65659eafd",
+      "pattern": "[file:hashes.'SHA-256' = 'e3ed631addd7242e8c1f6faa90087742ff5b442e734132d2fe2594d65659eafd']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d3c7683-0eec-5d5b-bd8c-bc64bc923074",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "ede7f3ece611ba6c1ac4a02cf6a618b4ebd7eec6d9426b2baab3b5e26246e275",
+      "pattern": "[file:hashes.'SHA-256' = 'ede7f3ece611ba6c1ac4a02cf6a618b4ebd7eec6d9426b2baab3b5e26246e275']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8baaacb-4421-5f88-a2a9-f76cdb25ea44",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "https://microsmeet.xyz/",
+      "pattern": "[url:value = 'https://microsmeet.xyz/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbc8e015-141b-54e6-a479-5512ceb5bd55",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "microsmeet.xyz",
+      "pattern": "[domain-name:value = 'microsmeet.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fba9310f-e964-55fb-9972-c7eb4f4b3d9c",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "supportzm.com",
+      "pattern": "[domain-name:value = 'supportzm.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--036a7f1a-a7b9-54d9-bf25-1b711632622d",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "teams.microscall.com",
+      "pattern": "[domain-name:value = 'teams.microscall.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-01-29T00:00:00.000Z",
+      "modified": "2026-01-29T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

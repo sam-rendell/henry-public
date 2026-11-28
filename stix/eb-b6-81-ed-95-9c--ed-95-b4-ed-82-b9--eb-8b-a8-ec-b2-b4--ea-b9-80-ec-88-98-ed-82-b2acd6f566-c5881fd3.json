@@ -1,0 +1,168 @@
+{
+  "type": "bundle",
+  "id": "bundle--2d58b1ed-3f03-5a02-93d7-34e7ba536270",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--93976427-29be-55cc-9a25-873969c3b640",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "Phishing Mail Tool Created by the North Korean Hacking Group Kimsuky - MailSending (Phishing Mail Tool, 2024.4.19)",
+      "published": "2024-04-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b1caab26-6045-53d8-95d2-0c6e5999fcb3",
+        "indicator--928edfda-50f1-5a17-8a5d-4b360ab28ca7",
+        "indicator--889197b0-5e51-53c2-8105-878f147cf2b8",
+        "indicator--6df22b40-74e4-58b2-9fa3-5dc9fae75a49",
+        "indicator--8ae1b991-c03a-52f1-a5a6-034efd14d3fb",
+        "indicator--24a8592a-4db2-53a2-97ab-b4bf72f0d833",
+        "indicator--6ff2160d-d626-5388-982a-018dc477d24b",
+        "indicator--e8b15047-0e5a-5f61-b999-ad08d15277a8",
+        "indicator--f9d79f8d-1d0f-51b4-b697-43bab2099773",
+        "indicator--6e5f252e-a6c0-5305-94c0-f737e86ff91d",
+        "indicator--4232a1b0-6155-5039-a9c3-c700f2689943",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1caab26-6045-53d8-95d2-0c6e5999fcb3",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "67e06fae0cd9c27c29622c79214f92a4",
+      "pattern": "[file:hashes.MD5 = '67e06fae0cd9c27c29622c79214f92a4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--928edfda-50f1-5a17-8a5d-4b360ab28ca7",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "bb9c0396a61fa16d8c482a4a17e520fae908aa826e54243da6473494fa5f2305",
+      "pattern": "[file:hashes.'SHA-256' = 'bb9c0396a61fa16d8c482a4a17e520fae908aa826e54243da6473494fa5f2305']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--889197b0-5e51-53c2-8105-878f147cf2b8",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "c28a5bae3604c4aeece90ea4cd450099a05c0db6",
+      "pattern": "[file:hashes.'SHA-1' = 'c28a5bae3604c4aeece90ea4cd450099a05c0db6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6df22b40-74e4-58b2-9fa3-5dc9fae75a49",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "gunsanvill.co.kr",
+      "pattern": "[domain-name:value = 'gunsanvill.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ae1b991-c03a-52f1-a5a6-034efd14d3fb",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "http://gunsanvill.co.kr/skin/visit/basic/notice.php",
+      "pattern": "[url:value = 'http://gunsanvill.co.kr/skin/visit/basic/notice.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24a8592a-4db2-53a2-97ab-b4bf72f0d833",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "http://jeilhospital1.cafe24.com/skin/visit/basic/notice.php",
+      "pattern": "[url:value = 'http://jeilhospital1.cafe24.com/skin/visit/basic/notice.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ff2160d-d626-5388-982a-018dc477d24b",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "https://uws64-179.cafe24.com",
+      "pattern": "[url:value = 'https://uws64-179.cafe24.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8b15047-0e5a-5f61-b999-ad08d15277a8",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "jeilhospital1.cafe24.com",
+      "pattern": "[domain-name:value = 'jeilhospital1.cafe24.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9d79f8d-1d0f-51b4-b697-43bab2099773",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "kisu1svzbo@mail9602-udlv.com",
+      "pattern": "[email-addr:value = 'kisu1svzbo@mail9602-udlv.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e5f252e-a6c0-5305-94c0-f737e86ff91d",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "mail9602-udlv.com",
+      "pattern": "[domain-name:value = 'mail9602-udlv.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4232a1b0-6155-5039-a9c3-c700f2689943",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "uws64-179.cafe24.com",
+      "pattern": "[domain-name:value = 'uws64-179.cafe24.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-04-22T00:00:00.000Z",
+      "modified": "2024-04-22T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

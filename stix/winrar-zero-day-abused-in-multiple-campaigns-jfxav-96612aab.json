@@ -1,0 +1,90 @@
+{
+  "type": "bundle",
+  "id": "bundle--e49f8b8c-283f-5900-aa4a-4cbd1efe2a9d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--eb467575-a46d-5d71-95ff-e42f6fcafae5",
+      "created": "2019-03-26T00:00:00.000Z",
+      "modified": "2019-03-26T00:00:00.000Z",
+      "name": "WinRAR Zero-day Abused in Multiple Campaigns",
+      "published": "2019-03-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--3ed8233e-1f2e-555f-bf3c-982b7f06c387",
+        "indicator--16ad96a9-0b13-548f-8a2e-5195d4c3556c",
+        "indicator--4ff7b34d-60e5-5b28-aa52-0965a678b884",
+        "indicator--b60921a0-a5b9-5a2a-bc6d-6bbf630cec92",
+        "indicator--e76547cd-894f-571f-8383-055268b26b8c",
+        "indicator--7bb9b73c-58a2-5683-9105-c81d2804a1dd"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ed8233e-1f2e-555f-bf3c-982b7f06c387",
+      "created": "2019-03-26T00:00:00.000Z",
+      "modified": "2019-03-26T00:00:00.000Z",
+      "name": "103.225.168.159",
+      "pattern": "[ipv4-addr:value = '103.225.168.159']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16ad96a9-0b13-548f-8a2e-5195d4c3556c",
+      "created": "2019-03-26T00:00:00.000Z",
+      "modified": "2019-03-26T00:00:00.000Z",
+      "name": "47.91.56.21",
+      "pattern": "[ipv4-addr:value = '47.91.56.21']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ff7b34d-60e5-5b28-aa52-0965a678b884",
+      "created": "2019-03-26T00:00:00.000Z",
+      "modified": "2019-03-26T00:00:00.000Z",
+      "name": "alahbabgroup.com",
+      "pattern": "[domain-name:value = 'alahbabgroup.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b60921a0-a5b9-5a2a-bc6d-6bbf630cec92",
+      "created": "2019-03-26T00:00:00.000Z",
+      "modified": "2019-03-26T00:00:00.000Z",
+      "name": "http://103.225.168.159/admin/verify.php",
+      "pattern": "[url:value = 'http://103.225.168.159/admin/verify.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e76547cd-894f-571f-8383-055268b26b8c",
+      "created": "2019-03-26T00:00:00.000Z",
+      "modified": "2019-03-26T00:00:00.000Z",
+      "name": "http://47.91.56.21/verify.php",
+      "pattern": "[url:value = 'http://47.91.56.21/verify.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7bb9b73c-58a2-5683-9105-c81d2804a1dd",
+      "created": "2019-03-26T00:00:00.000Z",
+      "modified": "2019-03-26T00:00:00.000Z",
+      "name": "khuyay.org",
+      "pattern": "[domain-name:value = 'khuyay.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-26T00:00:00.000Z"
+    }
+  ]
+}

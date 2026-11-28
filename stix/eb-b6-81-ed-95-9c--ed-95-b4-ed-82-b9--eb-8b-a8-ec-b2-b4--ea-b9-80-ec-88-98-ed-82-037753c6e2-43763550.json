@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--9770a0ab-cf5c-53da-8ef7-1075ea9317dc",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a280e71b-c70c-5cc4-9d80-ad5add024b74",
+      "created": "2025-01-15T00:00:00.000Z",
+      "modified": "2025-01-15T00:00:00.000Z",
+      "name": "Malware Attack by the North Korean Hacking Group Kimsuky Targeting the Korea Defense Industry Association - Korea Defense Industry Association Defense Industry Digital Innovation Seminar Plan (2025.1.12)",
+      "published": "2025-01-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--aa65d502-1176-5bed-93ae-bf564261ec3f",
+        "indicator--2dba6da2-52be-5639-961a-78d55a378782",
+        "indicator--b09555f4-0b9f-57c7-83cf-068b3310dbd4",
+        "indicator--0510eb53-003e-5ba9-b63a-5c75e956cc50",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa65d502-1176-5bed-93ae-bf564261ec3f",
+      "created": "2025-01-15T00:00:00.000Z",
+      "modified": "2025-01-15T00:00:00.000Z",
+      "name": "63a119714f01d9ff57c51614c9727f84",
+      "pattern": "[file:hashes.MD5 = '63a119714f01d9ff57c51614c9727f84']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2dba6da2-52be-5639-961a-78d55a378782",
+      "created": "2025-01-15T00:00:00.000Z",
+      "modified": "2025-01-15T00:00:00.000Z",
+      "name": "aa59e1d70ce58c5882b5890d86e63a3d0b3867da",
+      "pattern": "[file:hashes.'SHA-1' = 'aa59e1d70ce58c5882b5890d86e63a3d0b3867da']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b09555f4-0b9f-57c7-83cf-068b3310dbd4",
+      "created": "2025-01-15T00:00:00.000Z",
+      "modified": "2025-01-15T00:00:00.000Z",
+      "name": "d7367d9cc84d794ff73e90dd3cc936b18158bac8935ea4c5f1b7fddd821af430",
+      "pattern": "[file:hashes.'SHA-256' = 'd7367d9cc84d794ff73e90dd3cc936b18158bac8935ea4c5f1b7fddd821af430']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0510eb53-003e-5ba9-b63a-5c75e956cc50",
+      "created": "2025-01-15T00:00:00.000Z",
+      "modified": "2025-01-15T00:00:00.000Z",
+      "name": "hvil-telegram.org",
+      "pattern": "[domain-name:value = 'hvil-telegram.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-01-15T00:00:00.000Z",
+      "modified": "2025-01-15T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-01-15T00:00:00.000Z",
+      "modified": "2025-01-15T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

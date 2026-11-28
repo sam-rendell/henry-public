@@ -1,0 +1,180 @@
+{
+  "type": "bundle",
+  "id": "bundle--e3fb7b82-137a-51e8-be63-feec75025de9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bfe8fba9-3850-50ca-91ba-81554ae3a6f0",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "Jumpy Pisces Engages in Play Ransomware",
+      "published": "2024-10-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--86ca0063-8984-5a3a-ae54-d0a26434f0e5",
+        "indicator--d9e6e0e0-a942-5532-bad6-7d7cd85067ea",
+        "indicator--88142491-d73e-5e59-bc99-c1dfbe006aac",
+        "indicator--bfd37991-76a6-53de-873d-764363244a6a",
+        "indicator--cff0e994-a0ac-554c-a576-8c5ff7d70e5a",
+        "indicator--61a904dc-e05b-5dcd-9603-72a45ac732b7",
+        "indicator--2c8ac08d-4ec6-50e8-81fd-0fe635dece4c",
+        "indicator--787b9469-6c1c-57d8-8e99-646aecb636b4",
+        "indicator--1b80494d-d3c0-5fc7-90cd-9dcdbfc818ce",
+        "indicator--1adb5f0b-c209-5b94-8536-db50981e7bba",
+        "indicator--cf7bb1fe-deaf-51ed-86ac-e02a643b1826",
+        "indicator--44a22a30-44fa-5db4-885d-6b94baa1dfeb",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86ca0063-8984-5a3a-ae54-d0a26434f0e5",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "172.96.137.224",
+      "pattern": "[ipv4-addr:value = '172.96.137.224']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d9e6e0e0-a942-5532-bad6-7d7cd85067ea",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "243ad5458706e5c836f8eb88a9f67e136f1fa76ed44868217dc995a8c7d07bf7",
+      "pattern": "[file:hashes.'SHA-256' = '243ad5458706e5c836f8eb88a9f67e136f1fa76ed44868217dc995a8c7d07bf7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88142491-d73e-5e59-bc99-c1dfbe006aac",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "2b254ae6690c9e37fa7d249e8578ee27393e47db1913816b4982867584be713a",
+      "pattern": "[file:hashes.'SHA-256' = '2b254ae6690c9e37fa7d249e8578ee27393e47db1913816b4982867584be713a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bfd37991-76a6-53de-873d-764363244a6a",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "6624c7b8faac176d1c1cb10b03e7ee58a4853f91",
+      "pattern": "[file:hashes.'SHA-1' = '6624c7b8faac176d1c1cb10b03e7ee58a4853f91']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cff0e994-a0ac-554c-a576-8c5ff7d70e5a",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "6e95d94d5d8ed2275559256c5fb5fc6d01da6b46",
+      "pattern": "[file:hashes.'SHA-1' = '6e95d94d5d8ed2275559256c5fb5fc6d01da6b46']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61a904dc-e05b-5dcd-9603-72a45ac732b7",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "76cb5d1e6c2b6895428115705d9ac765",
+      "pattern": "[file:hashes.MD5 = '76cb5d1e6c2b6895428115705d9ac765']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c8ac08d-4ec6-50e8-81fd-0fe635dece4c",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "879fa942f9f097b74fd6f7dabcf1745a",
+      "pattern": "[file:hashes.MD5 = '879fa942f9f097b74fd6f7dabcf1745a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--787b9469-6c1c-57d8-8e99-646aecb636b4",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "99e2ebf8cec6a0cea57e591ac1ca56dd5d505c2c3fc8f4c3da8fb8ad49f1527e",
+      "pattern": "[file:hashes.'SHA-256' = '99e2ebf8cec6a0cea57e591ac1ca56dd5d505c2c3fc8f4c3da8fb8ad49f1527e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b80494d-d3c0-5fc7-90cd-9dcdbfc818ce",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "americajobmail.site",
+      "pattern": "[domain-name:value = 'americajobmail.site']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1adb5f0b-c209-5b94-8536-db50981e7bba",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "b1ac26dac205973cd1288a38265835eda9b9ff2edc6bd7c6cb9dee4891c9b449",
+      "pattern": "[file:hashes.'SHA-256' = 'b1ac26dac205973cd1288a38265835eda9b9ff2edc6bd7c6cb9dee4891c9b449']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf7bb1fe-deaf-51ed-86ac-e02a643b1826",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "b4f5d37732272f18206242ccd00f6cad9fbfc12fae9173bb69f53fffeba5553f",
+      "pattern": "[file:hashes.'SHA-256' = 'b4f5d37732272f18206242ccd00f6cad9fbfc12fae9173bb69f53fffeba5553f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44a22a30-44fa-5db4-885d-6b94baa1dfeb",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "f64dab23c50e3d131abcc1bdbb35ce9d68a34920dd77677730568c24a84411c5",
+      "pattern": "[file:hashes.'SHA-256' = 'f64dab23c50e3d131abcc1bdbb35ce9d68a34920dd77677730568c24a84411c5']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

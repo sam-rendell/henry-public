@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--381fa82c-6ff6-57ec-b3be-b5cc5b8c27e6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a4f976f8-7328-555a-b8d2-b9858bb9a261",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "Distributing word documents containing diplomatic/security related content.",
+      "published": "2022-04-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--24b1e5cb-9ee3-5194-a135-1529e7aaba53",
+        "indicator--c7e4a81a-e35d-5a57-8320-aebc8d682a5d",
+        "indicator--324b07b9-667c-5559-9db0-2d3ceb461d48",
+        "indicator--f368695f-9e25-57ff-b26e-9ebfa847a46e",
+        "indicator--d43a63ff-9536-5a21-ba26-14ee2791a225",
+        "indicator--bcf75d00-b36b-5a34-9247-acbc94e3cd37",
+        "indicator--971baf6b-8f31-50b0-89ed-0befae36ce53",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24b1e5cb-9ee3-5194-a135-1529e7aaba53",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "0a0f858beeb6914aaf07896b7790a1d4",
+      "pattern": "[file:hashes.MD5 = '0a0f858beeb6914aaf07896b7790a1d4']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7e4a81a-e35d-5a57-8320-aebc8d682a5d",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "657b538698483f43aada2e5e4bc4a91d",
+      "pattern": "[file:hashes.MD5 = '657b538698483f43aada2e5e4bc4a91d']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--324b07b9-667c-5559-9db0-2d3ceb461d48",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "cb2a18028055cdf1582c1c5ac3756203",
+      "pattern": "[file:hashes.MD5 = 'cb2a18028055cdf1582c1c5ac3756203']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f368695f-9e25-57ff-b26e-9ebfa847a46e",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "g00gledrive.mywebcommunity.org",
+      "pattern": "[domain-name:value = 'g00gledrive.mywebcommunity.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d43a63ff-9536-5a21-ba26-14ee2791a225",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "http://g00gledrive.mywebcommunity.org/file/upload/list.php?query=1",
+      "pattern": "[url:value = 'http://g00gledrive.mywebcommunity.org/file/upload/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bcf75d00-b36b-5a34-9247-acbc94e3cd37",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "http://impartment.myartsonline.com/file/upload/list.php?query=1",
+      "pattern": "[url:value = 'http://impartment.myartsonline.com/file/upload/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--971baf6b-8f31-50b0-89ed-0befae36ce53",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "impartment.myartsonline.com",
+      "pattern": "[domain-name:value = 'impartment.myartsonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

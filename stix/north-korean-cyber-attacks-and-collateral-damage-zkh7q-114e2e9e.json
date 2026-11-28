@@ -1,0 +1,156 @@
+{
+  "type": "bundle",
+  "id": "bundle--5a377f72-8d7d-5610-9dbb-ad83a580dda6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0b5eae70-fde1-5fe0-9308-6809f9bf20df",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "North Korean Cyber-Attacks and Collateral Damage",
+      "published": "2018-02-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8ba82241-6724-51cd-a199-de235ab07eb8",
+        "indicator--d5fd8b02-ec0d-5277-a98e-fbd7af960d3c",
+        "indicator--5d93f62d-3348-5b79-aa8a-7bd276884e76",
+        "indicator--1439daea-19f0-532e-ade3-64ee0574cef6",
+        "indicator--fbe745e0-017c-58fc-827e-ec797fe9dd20",
+        "indicator--56058305-22bc-5df7-ab7f-436f378a13fd",
+        "indicator--cee360bc-b946-56fe-b9a9-095201a50a3b",
+        "indicator--24e4c643-0f31-55f9-a74e-a063610b6ab7",
+        "indicator--e652d38b-ea9d-584a-826b-64a12b9cc6ca",
+        "indicator--dfdbc120-b5ae-5ee3-af7a-db31cf2d5558",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ba82241-6724-51cd-a199-de235ab07eb8",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "344d3ec0d84d2853e416c664dd577f44",
+      "pattern": "[file:hashes.MD5 = '344d3ec0d84d2853e416c664dd577f44']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5fd8b02-ec0d-5277-a98e-fbd7af960d3c",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "4b584695ba08e680452be6016886637a",
+      "pattern": "[file:hashes.MD5 = '4b584695ba08e680452be6016886637a']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d93f62d-3348-5b79-aa8a-7bd276884e76",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "f024ff4176f0036f97ebc95decfd1d5e",
+      "pattern": "[file:hashes.MD5 = 'f024ff4176f0036f97ebc95decfd1d5e']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1439daea-19f0-532e-ade3-64ee0574cef6",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "ff4721e6edad7d3bec8e0c4d4a8c1d26",
+      "pattern": "[file:hashes.MD5 = 'ff4721e6edad7d3bec8e0c4d4a8c1d26']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbe745e0-017c-58fc-827e-ec797fe9dd20",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "http://www.vok.rep.kp/cbc/cbc_download/hmsplayer.exe",
+      "pattern": "[url:value = 'http://www.vok.rep.kp/cbc/cbc_download/hmsplayer.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56058305-22bc-5df7-ab7f-436f378a13fd",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "johns203@yahoo.com",
+      "pattern": "[email-addr:value = 'johns203@yahoo.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cee360bc-b946-56fe-b9a9-095201a50a3b",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "kcna.kp",
+      "pattern": "[domain-name:value = 'kcna.kp']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24e4c643-0f31-55f9-a74e-a063610b6ab7",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "vok.rep.kp",
+      "pattern": "[domain-name:value = 'vok.rep.kp']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e652d38b-ea9d-584a-826b-64a12b9cc6ca",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "whiat1001@gmail.com",
+      "pattern": "[email-addr:value = 'whiat1001@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dfdbc120-b5ae-5ee3-af7a-db31cf2d5558",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "xiake722@gmail.com",
+      "pattern": "[email-addr:value = 'xiake722@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2018-02-15T00:00:00.000Z",
+      "modified": "2018-02-15T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

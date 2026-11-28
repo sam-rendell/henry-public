@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--3dace700-8ce6-5e0a-990c-fed95659ed7d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b4355acd-d9c6-50d8-90ca-8bda8a3942c2",
+      "created": "2026-03-01T00:00:00.000Z",
+      "modified": "2026-03-01T00:00:00.000Z",
+      "name": "Hunting for APT37: Zoho WorkDrive Abuse",
+      "published": "2026-03-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--375e6574-050a-559f-b8ce-ec16e67681ca",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--375e6574-050a-559f-b8ce-ec16e67681ca",
+      "created": "2026-03-01T00:00:00.000Z",
+      "modified": "2026-03-01T00:00:00.000Z",
+      "name": "workdrive.zohoexternal.com",
+      "pattern": "[domain-name:value = 'workdrive.zohoexternal.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2026-03-01T00:00:00.000Z",
+      "modified": "2026-03-01T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

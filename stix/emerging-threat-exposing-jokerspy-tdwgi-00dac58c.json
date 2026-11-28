@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--e4a1f2ee-d121-5fe5-9719-3bfeba12a986",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c9122965-708f-586f-9c79-aad02eb350bd",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "Emerging Threat! Exposing JOKERSPY",
+      "published": "2023-06-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ec62c6be-5896-5287-8119-ed0775da4688",
+        "indicator--9ad43a36-7bc2-5e79-9b3d-443d957a7a56",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec62c6be-5896-5287-8119-ed0775da4688",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "aa951c053baf011d08f3a60a10c1d09bbac32f332413db5b38b8737558a08dc1",
+      "pattern": "[file:hashes.'SHA-256' = 'aa951c053baf011d08f3a60a10c1d09bbac32f332413db5b38b8737558a08dc1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ad43a36-7bc2-5e79-9b3d-443d957a7a56",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "d895075057e491b34b0f8c0392b44e43ade425d19eaaacea6ef8c5c9bd3487d8",
+      "pattern": "[file:hashes.'SHA-256' = 'd895075057e491b34b0f8c0392b44e43ade425d19eaaacea6ef8c5c9bd3487d8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

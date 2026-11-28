@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--86ba9d12-70d6-50fd-bfc5-f3dcd608451d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9fea1e30-fbe2-5a5c-9c03-95696672f12d",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "Malicious code created by Kimsuky - North Korea's nuclear threat and Korea's response direction.chm (2023.9.18)",
+      "published": "2023-09-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6e930ebf-00c7-5a69-8c04-9eb5fa81a11e",
+        "indicator--d807ab7b-03a2-5f02-8a3e-0b3c89b68aac",
+        "indicator--568a3697-a1e8-5193-84e0-0e4a6400aa7d",
+        "indicator--c41b90c1-0018-5937-a1bf-a58519926b1d",
+        "indicator--cd482307-b5fe-56d6-85d8-d8547ee28a49",
+        "indicator--5c45dac8-b4de-52ec-a623-9b1f422b1cd8",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e930ebf-00c7-5a69-8c04-9eb5fa81a11e",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "00701111.000webhostapp.com",
+      "pattern": "[domain-name:value = '00701111.000webhostapp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d807ab7b-03a2-5f02-8a3e-0b3c89b68aac",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "59a0b32c22c79e7e48614add0e5cdf846f50d38d46201077309534a093a723ac",
+      "pattern": "[file:hashes.'SHA-256' = '59a0b32c22c79e7e48614add0e5cdf846f50d38d46201077309534a093a723ac']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--568a3697-a1e8-5193-84e0-0e4a6400aa7d",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "b5224224fdbabdea53a91a96e9f816c6f9a8708c",
+      "pattern": "[file:hashes.'SHA-1' = 'b5224224fdbabdea53a91a96e9f816c6f9a8708c']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c41b90c1-0018-5937-a1bf-a58519926b1d",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "bd7527b2809ea227ff5f4107d3aecfd00809c1b6",
+      "pattern": "[file:hashes.'SHA-1' = 'bd7527b2809ea227ff5f4107d3aecfd00809c1b6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd482307-b5fe-56d6-85d8-d8547ee28a49",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "c62677543eeb50e0def44fc75009a7748cdbedd0a3ccf62f50d7f219f6a5aa05",
+      "pattern": "[file:hashes.'SHA-256' = 'c62677543eeb50e0def44fc75009a7748cdbedd0a3ccf62f50d7f219f6a5aa05']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c45dac8-b4de-52ec-a623-9b1f422b1cd8",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "http://00701111.000webhostapp.com/wp-extra/show.php?query=50",
+      "pattern": "[url:value = 'http://00701111.000webhostapp.com/wp-extra/show.php?query=50']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

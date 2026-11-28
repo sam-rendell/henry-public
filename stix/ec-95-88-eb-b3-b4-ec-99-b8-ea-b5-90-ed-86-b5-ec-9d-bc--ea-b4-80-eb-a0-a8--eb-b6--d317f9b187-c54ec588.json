@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--964ae1b4-cf22-514c-89f4-08f5f195dd3c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--feddaff0-ebad-5621-a87c-a7947f63bb2f",
+      "created": "2018-11-27T00:00:00.000Z",
+      "modified": "2018-11-27T00:00:00.000Z",
+      "name": "APT attacks targeting areas related to security, diplomacy, and unification, beware of ‘Operation Black Limousine'",
+      "published": "2018-11-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--54a3aa0f-8a36-58f0-ac13-47f7cb51ceca",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54a3aa0f-8a36-58f0-ac13-47f7cb51ceca",
+      "created": "2018-11-27T00:00:00.000Z",
+      "modified": "2018-11-27T00:00:00.000Z",
+      "name": "rentcartoday.com",
+      "pattern": "[domain-name:value = 'rentcartoday.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2018-11-27T00:00:00.000Z",
+      "modified": "2018-11-27T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

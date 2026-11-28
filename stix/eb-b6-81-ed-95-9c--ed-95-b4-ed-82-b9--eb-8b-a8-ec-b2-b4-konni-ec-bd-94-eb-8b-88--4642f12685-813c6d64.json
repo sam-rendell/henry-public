@@ -1,0 +1,180 @@
+{
+  "type": "bundle",
+  "id": "bundle--e5b51062-a27e-5516-8059-26d9198b984a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dd00c627-2e1b-5f5f-9284-9f420ce232d2",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "Malware from the North Korean Hacking Group Konni Disguised as a Request to Update Information for Cryptocurrency Exchange Bithumb - Request to Confirm Project Information Under Financial Authority Requirements.zip (2024.7.23)",
+      "published": "2024-07-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f10dc169-7c3c-58b7-9804-c37eb14335ce",
+        "indicator--b76551f2-7f12-5579-b6b9-f9825e127fc3",
+        "indicator--6b210ddb-747e-5fcd-bc8c-cd5e7dddbb5d",
+        "indicator--31d02caa-e629-5f3a-95db-f866bed21cfc",
+        "indicator--f058dce4-1bfb-55e1-aea7-e1d05d737350",
+        "indicator--177ff284-ad28-5cb5-bfa9-715f1f566b8a",
+        "indicator--1352e7e4-1f3a-558f-98ec-5593bd05048d",
+        "indicator--b2caecf9-6af7-5403-97ab-4a5f9d35e175",
+        "indicator--0fb220e8-50c3-5444-a2ca-be7a8f05dca8",
+        "indicator--f4c9d932-e322-5cf7-85a1-d7a5943ef586",
+        "indicator--0afacf4a-230e-5567-a3ef-859210030409",
+        "indicator--3c8142c7-4c4d-5e8a-a6f6-67a4c5d1b39b",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f10dc169-7c3c-58b7-9804-c37eb14335ce",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "0e491c00e5c4be460cb4632d96e4963e16c487a2",
+      "pattern": "[file:hashes.'SHA-1' = '0e491c00e5c4be460cb4632d96e4963e16c487a2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b76551f2-7f12-5579-b6b9-f9825e127fc3",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "35.245.79.218",
+      "pattern": "[ipv4-addr:value = '35.245.79.218']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b210ddb-747e-5fcd-bc8c-cd5e7dddbb5d",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "3a2d628db6cd2a526ee908d3a4763b167f517ba18c9af86846e016b8d9221397",
+      "pattern": "[file:hashes.'SHA-256' = '3a2d628db6cd2a526ee908d3a4763b167f517ba18c9af86846e016b8d9221397']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31d02caa-e629-5f3a-95db-f866bed21cfc",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "6155d592e9083937ae5dadb304a69053",
+      "pattern": "[file:hashes.MD5 = '6155d592e9083937ae5dadb304a69053']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f058dce4-1bfb-55e1-aea7-e1d05d737350",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "65bc642b1c454d314ad71c5f4a2348f9fbb5d290f6a21f6a5028d852427f5b1a",
+      "pattern": "[file:hashes.'SHA-256' = '65bc642b1c454d314ad71c5f4a2348f9fbb5d290f6a21f6a5028d852427f5b1a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--177ff284-ad28-5cb5-bfa9-715f1f566b8a",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "d3c78ad4977d486defeb72f888e3f0c4231ef5d8",
+      "pattern": "[file:hashes.'SHA-1' = 'd3c78ad4977d486defeb72f888e3f0c4231ef5d8']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1352e7e4-1f3a-558f-98ec-5593bd05048d",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "e3eeeebb117b7c3128d87b6e027bd85d",
+      "pattern": "[file:hashes.MD5 = 'e3eeeebb117b7c3128d87b6e027bd85d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2caecf9-6af7-5403-97ab-4a5f9d35e175",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "http://shutss.com/list.php?6385730(0)2331562265=bx5rx5t",
+      "pattern": "[url:value = 'http://shutss.com/list.php?6385730(0)2331562265=bx5rx5t']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0fb220e8-50c3-5444-a2ca-be7a8f05dca8",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "http://shutss.com/upload.php",
+      "pattern": "[url:value = 'http://shutss.com/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4c9d932-e322-5cf7-85a1-d7a5943ef586",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "https://thevintagegarage.com",
+      "pattern": "[url:value = 'https://thevintagegarage.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0afacf4a-230e-5567-a3ef-859210030409",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "shutss.com",
+      "pattern": "[domain-name:value = 'shutss.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c8142c7-4c4d-5e8a-a6f6-67a4c5d1b39b",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "thevintagegarage.com",
+      "pattern": "[domain-name:value = 'thevintagegarage.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--30aea92f-4312-5f6d-8b3d-d6eec0f4619b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e7bd0579-39e8-532e-a0b1-b81cb7e50cb1",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "Analysis of thematic relevance of malicious Hangul documents (.hwp)",
+      "published": "2020-05-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6408fee2-3df8-5ad4-a0eb-05530b3788bf",
+        "indicator--d5df0f4a-2ad2-57c0-a24c-e030aa6d3096",
+        "indicator--b494b8a0-ce62-5e21-9179-51128fe921a0",
+        "indicator--23080b52-0905-5bdf-a9a7-6947f8248647",
+        "indicator--de2c262c-0140-5ab9-a29a-459dd9675133",
+        "indicator--5627562e-3eda-52cc-85d3-015e58692b03",
+        "indicator--add23c28-e40b-57bf-a2ad-6124ecbb7ea9",
+        "indicator--ae587b14-96e4-5eb1-a285-8d06e249d0e3",
+        "indicator--37efac4e-8ac3-5e86-b08f-bed95a0f7861",
+        "indicator--d3136bd0-bca0-5830-8e0b-d39c2afb021e",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6408fee2-3df8-5ad4-a0eb-05530b3788bf",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "bc13fc599bb594bc19ac9e6fde0c28c6",
+      "pattern": "[file:hashes.MD5 = 'bc13fc599bb594bc19ac9e6fde0c28c6']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5df0f4a-2ad2-57c0-a24c-e030aa6d3096",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "http://mbrainingevents.com/wp-admin/network/server_test.php",
+      "pattern": "[url:value = 'http://mbrainingevents.com/wp-admin/network/server_test.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b494b8a0-ce62-5e21-9179-51128fe921a0",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "http://www.kingsvc.cc/index.php",
+      "pattern": "[url:value = 'http://www.kingsvc.cc/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23080b52-0905-5bdf-a9a7-6947f8248647",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "http://www.sofa.rs/wp-admin/network/server_test.php",
+      "pattern": "[url:value = 'http://www.sofa.rs/wp-admin/network/server_test.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de2c262c-0140-5ab9-a29a-459dd9675133",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "https://mokawafm.com/wp-content/plugins/ckeditor-for-wordpress/ckeditor/plugins/image/dialog.php",
+      "pattern": "[url:value = 'https://mokawafm.com/wp-content/plugins/ckeditor-for-wordpress/ckeditor/plugins/image/dialog.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5627562e-3eda-52cc-85d3-015e58692b03",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "https://www.afuocolento.it/wp-includes/precess.php",
+      "pattern": "[url:value = 'https://www.afuocolento.it/wp-includes/precess.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--add23c28-e40b-57bf-a2ad-6124ecbb7ea9",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "https://www.afuocolento.it/wp-includes/server_test.php",
+      "pattern": "[url:value = 'https://www.afuocolento.it/wp-includes/server_test.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae587b14-96e4-5eb1-a285-8d06e249d0e3",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "mbrainingevents.com",
+      "pattern": "[domain-name:value = 'mbrainingevents.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37efac4e-8ac3-5e86-b08f-bed95a0f7861",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "mokawafm.com",
+      "pattern": "[domain-name:value = 'mokawafm.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3136bd0-bca0-5830-8e0b-d39c2afb021e",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "tiosuaking.com",
+      "pattern": "[domain-name:value = 'tiosuaking.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-05-29T00:00:00.000Z",
+      "modified": "2020-05-29T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

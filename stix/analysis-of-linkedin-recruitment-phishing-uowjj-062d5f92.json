@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--4c178cd8-9bdc-5906-ac8d-e8673e13ac67",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6d3dc9b8-f3da-59b9-85d8-f4061685bcd5",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "Analysis of LinkedIn Recruitment Phishing",
+      "published": "2025-03-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--40a1290e-80fd-584f-9873-f4c9d75c1186",
+        "indicator--d6412d17-a9a0-58ed-b3c4-c99a30e81993",
+        "indicator--f9162e04-98a2-5a90-9f9b-6a067b54e182",
+        "indicator--ac02c067-fd6a-559e-ae9c-1eb7fc991693",
+        "indicator--bf918554-fc41-57ab-a66b-9039ef435b2e",
+        "indicator--008d0c19-ca58-5da7-ab16-e2930c4299f8",
+        "indicator--176be434-9a32-55b1-bc40-811671d4bec6",
+        "indicator--8c8e8f31-825c-569c-848d-e3f00676e4dd",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40a1290e-80fd-584f-9873-f4c9d75c1186",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "216.173.115.200",
+      "pattern": "[ipv4-addr:value = '216.173.115.200']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6412d17-a9a0-58ed-b3c4-c99a30e81993",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "45.59.163.56",
+      "pattern": "[ipv4-addr:value = '45.59.163.56']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9162e04-98a2-5a90-9f9b-6a067b54e182",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "5.135.5.48",
+      "pattern": "[ipv4-addr:value = '5.135.5.48']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac02c067-fd6a-559e-ae9c-1eb7fc991693",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "95.179.135.133",
+      "pattern": "[ipv4-addr:value = '95.179.135.133']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf918554-fc41-57ab-a66b-9039ef435b2e",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "https://bitbucket.org/ventionteam/gameplatform/src/main/",
+      "pattern": "[url:value = 'https://bitbucket.org/ventionteam/gameplatform/src/main/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--008d0c19-ca58-5da7-ab16-e2930c4299f8",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "https://github.com/daviddev0219",
+      "pattern": "[url:value = 'https://github.com/daviddev0219']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--176be434-9a32-55b1-bc40-811671d4bec6",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "https://github.com/fortunetechworld",
+      "pattern": "[url:value = 'https://github.com/fortunetechworld']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c8e8f31-825c-569c-848d-e3f00676e4dd",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "https://github.com/vention-dev",
+      "pattern": "[url:value = 'https://github.com/vention-dev']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

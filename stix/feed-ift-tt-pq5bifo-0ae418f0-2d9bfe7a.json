@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--23f3e39d-e658-503f-996e-494ab0ba8384",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8ff61768-9697-5596-af27-88740db9db59",
+      "created": "2023-04-03T00:00:00.000Z",
+      "modified": "2023-04-03T00:00:00.000Z",
+      "name": "Malicious ISO File Leads to Domain Wide Ransomware",
+      "published": "2023-04-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--005dd844-09b1-5210-ad51-894aedd037b0",
+        "indicator--7d5d50be-0863-5d20-b672-05de83aabf06"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--005dd844-09b1-5210-ad51-894aedd037b0",
+      "created": "2023-04-03T00:00:00.000Z",
+      "modified": "2023-04-03T00:00:00.000Z",
+      "name": "155.138.159.45",
+      "pattern": "[ipv4-addr:value = '155.138.159.45']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d5d50be-0863-5d20-b672-05de83aabf06",
+      "created": "2023-04-03T00:00:00.000Z",
+      "modified": "2023-04-03T00:00:00.000Z",
+      "name": "www.onlinecloud.cloud",
+      "pattern": "[domain-name:value = 'www.onlinecloud.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-03T00:00:00.000Z"
+    }
+  ]
+}

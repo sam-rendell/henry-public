@@ -1,0 +1,168 @@
+{
+  "type": "bundle",
+  "id": "bundle--256634ec-1abb-5961-af93-8bbafc4c3349",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--984afbdf-723e-59fb-b862-0c820fcd8645",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "ZINC attacks against security researchers",
+      "published": "2021-01-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--50a58313-c3f5-5a02-a9f2-5a7a9f0a782b",
+        "indicator--1b4b8b2f-0383-5985-8b86-2febbeb35f6d",
+        "indicator--b4270721-1e7b-5987-8134-a13911f845a8",
+        "indicator--c62da59b-8ae7-5c0c-9bab-c15ba2d9ebb7",
+        "indicator--dc10ec52-8cef-5ada-a492-aafe8509c363",
+        "indicator--48b434a2-e134-599d-893c-72c705d7b359",
+        "indicator--5c08374f-3a9a-541f-b98b-6fe46788a29a",
+        "indicator--7be9e32d-5d7e-541b-a119-ff1fc646f9c4",
+        "indicator--0ca91d31-dd7a-574f-b6c5-9b4d9c68078c",
+        "indicator--e9e92a95-bc9f-59b5-9b09-4219f3537632",
+        "indicator--8134084e-d2d3-5ae1-82a9-304b0d90a5f4",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50a58313-c3f5-5a02-a9f2-5a7a9f0a782b",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "a75886b016d84c3eaacaf01a3c61e04953a7a3adf38acf77a4a2e3a8f544f855",
+      "pattern": "[file:hashes.'SHA-256' = 'a75886b016d84c3eaacaf01a3c61e04953a7a3adf38acf77a4a2e3a8f544f855']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b4b8b2f-0383-5985-8b86-2febbeb35f6d",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "angeldonationblog.com",
+      "pattern": "[domain-name:value = 'angeldonationblog.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4270721-1e7b-5987-8134-a13911f845a8",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "blog.br0vvnn.io",
+      "pattern": "[domain-name:value = 'blog.br0vvnn.io']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c62da59b-8ae7-5c0c-9bab-c15ba2d9ebb7",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "br0vvnn.io",
+      "pattern": "[domain-name:value = 'br0vvnn.io']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc10ec52-8cef-5ada-a492-aafe8509c363",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "codevexillium.org",
+      "pattern": "[domain-name:value = 'codevexillium.org']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48b434a2-e134-599d-893c-72c705d7b359",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "forums.joycity.com",
+      "pattern": "[domain-name:value = 'forums.joycity.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c08374f-3a9a-541f-b98b-6fe46788a29a",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "https://codevexillium.org",
+      "pattern": "[url:value = 'https://codevexillium.org']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7be9e32d-5d7e-541b-a119-ff1fc646f9c4",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "investbooking.de",
+      "pattern": "[domain-name:value = 'investbooking.de']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ca91d31-dd7a-574f-b6c5-9b4d9c68078c",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "krakenfolio.com",
+      "pattern": "[domain-name:value = 'krakenfolio.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9e92a95-bc9f-59b5-9b09-4219f3537632",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "linelcssplugin.org",
+      "pattern": "[domain-name:value = 'linelcssplugin.org']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8134084e-d2d3-5ae1-82a9-304b0d90a5f4",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "marcodetech.net",
+      "pattern": "[domain-name:value = 'marcodetech.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

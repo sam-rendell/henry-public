@@ -1,0 +1,180 @@
+{
+  "type": "bundle",
+  "id": "bundle--b8dc791e-92c4-59b2-876d-f6f5d191f1a2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--84d3a28e-66b0-5da3-9d09-88639e5db899",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "Malware Created by the North Korean Hacking Group Konni - Direction for Anti-Money Laundering Supervision of Virtual Asset Service Providers (2025.2.18)",
+      "published": "2025-02-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--786cd188-4e30-596c-98ad-6430943a915c",
+        "indicator--8a55e6db-f851-5eec-ad14-191c309347b8",
+        "indicator--41e1d19d-4f64-57dd-a296-9cc0da667dce",
+        "indicator--df553423-9a1e-5cbb-8fd7-f323f8480496",
+        "indicator--aabd3a11-590f-5253-85f9-8ab4cafa2a86",
+        "indicator--3d0aa67c-6049-5752-9a05-ac7a2391caf4",
+        "indicator--753ce823-923d-5628-9c33-e6927b86cb42",
+        "indicator--286f4c95-9002-5cd2-a524-e22da2492290",
+        "indicator--662e4597-7bb1-5dd0-8336-e94e5cb4a088",
+        "indicator--7c34b4d0-8383-5e4b-ad8f-e8339d23a658",
+        "indicator--66491aa6-5d18-5aab-ba75-c1a17fa8437d",
+        "indicator--378e035a-c193-57e9-a09e-3a75f9d81033",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--786cd188-4e30-596c-98ad-6430943a915c",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "11f11d2ae39a35e433fe9c8f1b6a79798c447bc7",
+      "pattern": "[file:hashes.'SHA-1' = '11f11d2ae39a35e433fe9c8f1b6a79798c447bc7']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a55e6db-f851-5eec-ad14-191c309347b8",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "4a6c23e76524364fe9b9f5ecd46dc73e7714cac93849a380f0d1b746fae3650d",
+      "pattern": "[file:hashes.'SHA-256' = '4a6c23e76524364fe9b9f5ecd46dc73e7714cac93849a380f0d1b746fae3650d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41e1d19d-4f64-57dd-a296-9cc0da667dce",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "c09d17e968b250cadd66ec000d656d19",
+      "pattern": "[file:hashes.MD5 = 'c09d17e968b250cadd66ec000d656d19']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df553423-9a1e-5cbb-8fd7-f323f8480496",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "di3726.zip",
+      "pattern": "[domain-name:value = 'di3726.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aabd3a11-590f-5253-85f9-8ab4cafa2a86",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "http://kerkenraad.com/src/list.php?f=%computername%.txt",
+      "pattern": "[url:value = 'http://kerkenraad.com/src/list.php?f=%computername%.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d0aa67c-6049-5752-9a05-ac7a2391caf4",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "http://kerkenraad.com/src/upload.php",
+      "pattern": "[url:value = 'http://kerkenraad.com/src/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--753ce823-923d-5628-9c33-e6927b86cb42",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "http://vetilministry.com/bg/wp-includes/js/inc/get.php",
+      "pattern": "[url:value = 'http://vetilministry.com/bg/wp-includes/js/inc/get.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--286f4c95-9002-5cd2-a524-e22da2492290",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "http://vetilministry.com/bg/wp-includes/js/inc/get.php?ra=iew&zw=lk0100",
+      "pattern": "[url:value = 'http://vetilministry.com/bg/wp-includes/js/inc/get.php?ra=iew&zw=lk0100']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--662e4597-7bb1-5dd0-8336-e94e5cb4a088",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "https://vetilministry.com/bg/wp-includes/js/inc/get.php?ra=iew&(z)w=lk0100",
+      "pattern": "[url:value = 'https://vetilministry.com/bg/wp-includes/js/inc/get.php?ra=iew&(z)w=lk0100']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c34b4d0-8383-5e4b-ad8f-e8339d23a658",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "https://vetilministry.com/bg/wp-includes/js/inc/get.php?ra=iew&zw=lk0100",
+      "pattern": "[url:value = 'https://vetilministry.com/bg/wp-includes/js/inc/get.php?ra=iew&zw=lk0100']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66491aa6-5d18-5aab-ba75-c1a17fa8437d",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "kerkenraad.com",
+      "pattern": "[domain-name:value = 'kerkenraad.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--378e035a-c193-57e9-a09e-3a75f9d81033",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "vetilministry.com",
+      "pattern": "[domain-name:value = 'vetilministry.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-02-24T00:00:00.000Z",
+      "modified": "2025-02-24T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

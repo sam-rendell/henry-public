@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--a9bb7d67-f1cd-5bf2-8716-ff3f839d636d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0c6bc5c2-ef2a-56c1-b87d-0d4c8c6a70fd",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "Security Brief: Artificial Sweetener: SugarGh0st RAT Used to Target American Artificial Intelligence Experts",
+      "published": "2024-05-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--73f83f3c-55fb-5e93-8160-e77610e5aa43",
+        "indicator--0c435986-5295-589f-885e-e9f347a68fdf"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73f83f3c-55fb-5e93-8160-e77610e5aa43",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "account.drive-google-com.tk",
+      "pattern": "[domain-name:value = 'account.drive-google-com.tk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c435986-5295-589f-885e-e9f347a68fdf",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "account.gommask.online",
+      "pattern": "[domain-name:value = 'account.gommask.online']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
+    }
+  ]
+}

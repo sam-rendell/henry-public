@@ -1,0 +1,216 @@
+{
+  "type": "bundle",
+  "id": "bundle--6bdfa1c7-beca-547f-bc26-9ef0684643e1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1bbbc9f7-c264-5e9d-a630-14152f4963c7",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "A Tsunami Sweeping the Cyber Battlefield Analysis of SectorA01’s Hacking Activities",
+      "published": "2025-11-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4b1d26c2-c413-5e6b-8472-209129bacfe1",
+        "indicator--db463ec0-0721-547d-a183-804810242676",
+        "indicator--dc4371ec-6951-535b-95eb-c1241f30b8ba",
+        "indicator--981c08f9-c301-5dfd-8270-20743ec454e6",
+        "indicator--0051864b-705a-5ed2-994a-f268eb525f9d",
+        "indicator--f9eeead1-b209-5ae4-b00c-1d48424e48d4",
+        "indicator--5165dfc6-b979-5018-9c38-1157987743a5",
+        "indicator--7639e784-e7e7-503f-ad2f-31bf0b4b6646",
+        "indicator--c7b4b297-6d25-596b-959f-5596a021415e",
+        "indicator--5fbb4846-174d-5908-90ee-0fbaf27dccf7",
+        "indicator--dcbf3984-b2c7-5e5b-9903-29b486042ff9",
+        "indicator--175e306b-b75e-5e1d-9d54-77d688a5e1cf",
+        "indicator--c0a9e447-f534-5236-a928-7822b6a228cd",
+        "indicator--f1e3ace7-af7e-5437-972d-54ec20cd2f4b",
+        "indicator--389111cc-f806-5ab2-8988-6c3011b19391",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b1d26c2-c413-5e6b-8472-209129bacfe1",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "144.172.105.189",
+      "pattern": "[ipv4-addr:value = '144.172.105.189']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db463ec0-0721-547d-a183-804810242676",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "23.254.164.156",
+      "pattern": "[ipv4-addr:value = '23.254.164.156']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc4371ec-6951-535b-95eb-c1241f30b8ba",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "95.164.17.24",
+      "pattern": "[ipv4-addr:value = '95.164.17.24']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--981c08f9-c301-5dfd-8270-20743ec454e6",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "fashdefi.store",
+      "pattern": "[domain-name:value = 'fashdefi.store']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0051864b-705a-5ed2-994a-f268eb525f9d",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "http://144.172.105.189:1224/adc/3",
+      "pattern": "[url:value = 'http://144.172.105.189:1224/adc/3']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9eeead1-b209-5ae4-b00c-1d48424e48d4",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "http://144.172.105.189:1224/brow/3/102",
+      "pattern": "[url:value = 'http://144.172.105.189:1224/brow/3/102']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5165dfc6-b979-5018-9c38-1157987743a5",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "http://144.172.105.189:1224/client/3/102",
+      "pattern": "[url:value = 'http://144.172.105.189:1224/client/3/102']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7639e784-e7e7-503f-ad2f-31bf0b4b6646",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "http://144.172.105.189:1224/keys",
+      "pattern": "[url:value = 'http://144.172.105.189:1224/keys']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7b4b297-6d25-596b-959f-5596a021415e",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "http://144.172.105.189:1224/payload/3/102",
+      "pattern": "[url:value = 'http://144.172.105.189:1224/payload/3/102']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5fbb4846-174d-5908-90ee-0fbaf27dccf7",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "http://144.172.105.189:1224/pdown",
+      "pattern": "[url:value = 'http://144.172.105.189:1224/pdown']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcbf3984-b2c7-5e5b-9903-29b486042ff9",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "http://144.172.105.189:1224/uploads",
+      "pattern": "[url:value = 'http://144.172.105.189:1224/uploads']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--175e306b-b75e-5e1d-9d54-77d688a5e1cf",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "http://23.254.164.156/introduction-video",
+      "pattern": "[url:value = 'http://23.254.164.156/introduction-video']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c0a9e447-f534-5236-a928-7822b6a228cd",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "http://95.164.17.24:1224/keys",
+      "pattern": "[url:value = 'http://95.164.17.24:1224/keys']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f1e3ace7-af7e-5437-972d-54ec20cd2f4b",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "http://fashdefi.store:6168/defy/v6",
+      "pattern": "[url:value = 'http://fashdefi.store:6168/defy/v6']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--389111cc-f806-5ab2-8988-6c3011b19391",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "http://n34kr3z26f3jzp4ckmwuv5ipqyatumdxhgjgsmucc65jac56khdy5zqd.onion",
+      "pattern": "[url:value = 'http://n34kr3z26f3jzp4ckmwuv5ipqyatumdxhgjgsmucc65jac56khdy5zqd.onion']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

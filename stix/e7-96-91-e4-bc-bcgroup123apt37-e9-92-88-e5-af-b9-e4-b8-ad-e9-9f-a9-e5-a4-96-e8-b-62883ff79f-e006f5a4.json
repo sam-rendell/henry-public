@@ -1,0 +1,207 @@
+{
+  "type": "bundle",
+  "id": "bundle--8fcbfc18-cebc-5af6-9514-0477a81aa413",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fcc4e4f6-f704-5c2a-a944-49927b8082f9",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "Analysis of attacks by suspected Group123 (APT37) targeting foreign trade professionals in China and South Korea",
+      "published": "2019-10-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d81e6b21-6f3f-5ccf-8cc6-980dcae3aace",
+        "indicator--a80c8e3f-f11a-59e1-8de0-3ade09c902eb",
+        "indicator--12b1bd02-53a6-5cb1-ae8a-930ff446bb0a",
+        "indicator--0478e968-d5f2-53e9-9238-3604a2d169d1",
+        "indicator--1c0f961b-1618-5eb5-9b90-c7af00146dd7",
+        "indicator--88d59bdb-522c-5a7d-a777-8e43d98f04ae",
+        "indicator--31772e10-0187-5060-ad81-c55b428a88a8",
+        "indicator--09b52dac-c7d2-52d1-910f-ac888fede762",
+        "indicator--ad0620e9-64ed-5781-b843-5ba5113838c6",
+        "indicator--ac44240b-cbbb-5391-8759-06e4e3c23cdc",
+        "indicator--ab95495a-020f-5213-972d-cfa8e5666e2f",
+        "indicator--3061cd90-13a2-56b7-8b41-01e142234e66",
+        "indicator--ec2d564b-d084-5c3a-8038-c871a27c3f5d",
+        "indicator--d57e0570-b060-5dba-aa22-7728177771ed",
+        "indicator--666b5250-2566-53e9-b821-5cf2be5b8fe1",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d81e6b21-6f3f-5ccf-8cc6-980dcae3aace",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "3cc51847c2b7b20138ad041300d7d722",
+      "pattern": "[file:hashes.MD5 = '3cc51847c2b7b20138ad041300d7d722']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a80c8e3f-f11a-59e1-8de0-3ade09c902eb",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "51da0042fe2466747e6e6bc7ff6012b2",
+      "pattern": "[file:hashes.MD5 = '51da0042fe2466747e6e6bc7ff6012b2']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12b1bd02-53a6-5cb1-ae8a-930ff446bb0a",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "6f29df571ac82cfc99912fdcca3c7b4c",
+      "pattern": "[file:hashes.MD5 = '6f29df571ac82cfc99912fdcca3c7b4c']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0478e968-d5f2-53e9-9238-3604a2d169d1",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "6f37b758a7a015c2abdab7941b416deb508f2ab9143a64f9a8188ed0d0db3d14",
+      "pattern": "[file:hashes.'SHA-256' = '6f37b758a7a015c2abdab7941b416deb508f2ab9143a64f9a8188ed0d0db3d14']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c0f961b-1618-5eb5-9b90-c7af00146dd7",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "94fd9ed97f1bc418a528380b1d0a59c3",
+      "pattern": "[file:hashes.MD5 = '94fd9ed97f1bc418a528380b1d0a59c3']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88d59bdb-522c-5a7d-a777-8e43d98f04ae",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "artmuseums.or.kr",
+      "pattern": "[domain-name:value = 'artmuseums.or.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31772e10-0187-5060-ad81-c55b428a88a8",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "b23a707a8e34d86d5c4902760990e6b1",
+      "pattern": "[file:hashes.MD5 = 'b23a707a8e34d86d5c4902760990e6b1']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09b52dac-c7d2-52d1-910f-ac888fede762",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "casaabadia.es",
+      "pattern": "[domain-name:value = 'casaabadia.es']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad0620e9-64ed-5781-b843-5ba5113838c6",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "ce4614fcf12ef25bcfc47cf68e3d008d",
+      "pattern": "[file:hashes.MD5 = 'ce4614fcf12ef25bcfc47cf68e3d008d']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac44240b-cbbb-5391-8759-06e4e3c23cdc",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "e26c81c569f6407404a726d48aa4d886",
+      "pattern": "[file:hashes.MD5 = 'e26c81c569f6407404a726d48aa4d886']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab95495a-020f-5213-972d-cfa8e5666e2f",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "fjtlephare.fr",
+      "pattern": "[domain-name:value = 'fjtlephare.fr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3061cd90-13a2-56b7-8b41-01e142234e66",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "http://artmuseums.or.kr/swfupload/fla/1.jpg",
+      "pattern": "[url:value = 'http://artmuseums.or.kr/swfupload/fla/1.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec2d564b-d084-5c3a-8038-c871a27c3f5d",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "http://casaabadia.es/",
+      "pattern": "[url:value = 'http://casaabadia.es/']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d57e0570-b060-5dba-aa22-7728177771ed",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "http://fjtlephare.fr/wp-content/uploads/2018/05/null/",
+      "pattern": "[url:value = 'http://fjtlephare.fr/wp-content/uploads/2018/05/null/']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--666b5250-2566-53e9-b821-5cf2be5b8fe1",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "www.chateau-eu.fr",
+      "pattern": "[domain-name:value = 'www.chateau-eu.fr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

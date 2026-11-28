@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--f0af2c9a-df27-5acc-8f1a-836c2722add6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5e8b216d-ad5a-505c-80bf-263389620328",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "Inca Digital Special Report: The $6.3 Billion Binance Hack",
+      "published": "2026-10-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2440a807-096c-5493-9eb9-d609e439ee3d",
+        "indicator--226ca24e-0ba0-5a4f-9c3a-46df280cd1f5",
+        "indicator--df9d88b5-1833-5e66-8fb4-a758001e0027",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2440a807-096c-5493-9eb9-d609e439ee3d",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "0x54401f80da97893a15d43566184635b6674bc942",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x54401f80da97893a15d43566184635b6674bc942']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--226ca24e-0ba0-5a4f-9c3a-46df280cd1f5",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "0xb3ddec0ccc5c3ba733fcdf5a15f98c95ec5a5fdb",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb3ddec0ccc5c3ba733fcdf5a15f98c95ec5a5fdb']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df9d88b5-1833-5e66-8fb4-a758001e0027",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "0xc887af690e0301cd4edbbce8f8d31b4ec65b286a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc887af690e0301cd4edbbce8f8d31b4ec65b286a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

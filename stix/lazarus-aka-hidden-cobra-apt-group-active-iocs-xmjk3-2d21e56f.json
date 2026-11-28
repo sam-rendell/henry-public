@@ -1,0 +1,201 @@
+{
+  "type": "bundle",
+  "id": "bundle--120dd070-6235-5e9e-9981-375ef861076c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4817f1e3-a9ff-5c04-b83c-687f0171c4ec",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "Lazarus aka Hidden Cobra APT Group – Active IOCs",
+      "published": "2024-12-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d3d9751f-3cc6-5f3a-80f6-fa5cd8d26737",
+        "indicator--12991e94-a7ed-5181-96f9-90a0c98c44d3",
+        "indicator--3983987e-f261-5d54-9c9f-bf27c70374df",
+        "indicator--128b93bd-47e6-5c6c-a690-279fe06e1503",
+        "indicator--c6ccf92d-0e1d-5b5a-a6b8-1f08ed32cc0b",
+        "indicator--e7ddc2f3-a597-5adb-8cd1-6be9cfd280f0",
+        "indicator--f3ad05fe-63ef-507a-8afc-884a5f5885d4",
+        "indicator--c8776522-d4d1-5e0a-9ae2-2173bae26952",
+        "indicator--cb7e0abf-67ab-51a9-8535-217ede1aa279",
+        "indicator--09a3c4c2-6b89-5fb9-9719-a191da5ac239",
+        "indicator--8bd415a1-7f38-5751-9d90-199b79b88b41",
+        "indicator--4b2f825f-f3cc-550f-a63b-5d6dfd8c5230",
+        "indicator--9425e1a4-c538-52d3-82c2-190abddd1455",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3d9751f-3cc6-5f3a-80f6-fa5cd8d26737",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "317d733031850427b6738dc9213890e7a4eac51fcb88f7c99b2fbca4cd77a561",
+      "pattern": "[file:hashes.'SHA-256' = '317d733031850427b6738dc9213890e7a4eac51fcb88f7c99b2fbca4cd77a561']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12991e94-a7ed-5181-96f9-90a0c98c44d3",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "34bd23adddc3ca5e252d89fed27225bd",
+      "pattern": "[file:hashes.MD5 = '34bd23adddc3ca5e252d89fed27225bd']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3983987e-f261-5d54-9c9f-bf27c70374df",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "56a666601e66a01cc8dcb53a470d9ea092633c76197cd13919c7749e51ebccbc",
+      "pattern": "[file:hashes.'SHA-256' = '56a666601e66a01cc8dcb53a470d9ea092633c76197cd13919c7749e51ebccbc']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--128b93bd-47e6-5c6c-a690-279fe06e1503",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "785028ccb1763c504626d3678a0c8fe7",
+      "pattern": "[file:hashes.MD5 = '785028ccb1763c504626d3678a0c8fe7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6ccf92d-0e1d-5b5a-a6b8-1f08ed32cc0b",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "92b770b39e51c618a8556e2a5f8989a8",
+      "pattern": "[file:hashes.MD5 = '92b770b39e51c618a8556e2a5f8989a8']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7ddc2f3-a597-5adb-8cd1-6be9cfd280f0",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "arcashop.org",
+      "pattern": "[domain-name:value = 'arcashop.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3ad05fe-63ef-507a-8afc-884a5f5885d4",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "atokyonews.com",
+      "pattern": "[domain-name:value = 'atokyonews.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c8776522-d4d1-5e0a-9ae2-2173bae26952",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "b1f371ef6f978b44258ab235e79de39a8e7f7342eb0b282317cee5f5ebbd0864",
+      "pattern": "[file:hashes.'SHA-256' = 'b1f371ef6f978b44258ab235e79de39a8e7f7342eb0b282317cee5f5ebbd0864']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb7e0abf-67ab-51a9-8535-217ede1aa279",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "b8daba7780619f9a9001cf391c74a5e56682aa94",
+      "pattern": "[file:hashes.'SHA-1' = 'b8daba7780619f9a9001cf391c74a5e56682aa94']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09a3c4c2-6b89-5fb9-9719-a191da5ac239",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "c4ce18cb838eb61d20a857e00589b0a04a06ba52",
+      "pattern": "[file:hashes.'SHA-1' = 'c4ce18cb838eb61d20a857e00589b0a04a06ba52']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bd415a1-7f38-5751-9d90-199b79b88b41",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "d042afa59dd81cc9e0d0e50e3cc8694a3c5f8fb4",
+      "pattern": "[file:hashes.'SHA-1' = 'd042afa59dd81cc9e0d0e50e3cc8694a3c5f8fb4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b2f825f-f3cc-550f-a63b-5d6dfd8c5230",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "wassmestaazh.pro",
+      "pattern": "[domain-name:value = 'wassmestaazh.pro']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9425e1a4-c538-52d3-82c2-190abddd1455",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "yayun88.one",
+      "pattern": "[domain-name:value = 'yayun88.one']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

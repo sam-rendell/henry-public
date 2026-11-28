@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--10015249-3b28-5abb-924d-f7fcaca8830f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9fc1da3c-7393-5a98-8eb4-32daeb2fdcda",
+      "created": "2023-05-18T00:00:00.000Z",
+      "modified": "2023-05-18T00:00:00.000Z",
+      "name": "North Korean hacking organization is conducting an attack using large malicious LNK files!",
+      "published": "2023-05-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--82b63270-d2f0-5409-a98b-cbfdc3a8b2c5",
+        "indicator--e00b9428-eb8f-5832-8294-b17d0f3dbf84",
+        "indicator--ede0fd93-664b-5eb2-aec9-23b0b5d2d6d8",
+        "indicator--e8b9f133-649f-589b-8770-233f58a5484d",
+        "indicator--2ae99139-13ec-5c71-b711-89f4f4dd8263",
+        "indicator--fd8899f3-bc66-58c3-9a5f-f6a29f093ec5",
+        "indicator--57f5c11b-0996-58cb-b564-d8ab75ee6278",
+        "indicator--e652edd5-f8cb-5a95-a9ce-e72b321c5771",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82b63270-d2f0-5409-a98b-cbfdc3a8b2c5",
+      "created": "2023-05-18T00:00:00.000Z",
+      "modified": "2023-05-18T00:00:00.000Z",
+      "name": "02685c2ffc30c55667076cfb01033060",
+      "pattern": "[file:hashes.MD5 = '02685c2ffc30c55667076cfb01033060']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e00b9428-eb8f-5832-8294-b17d0f3dbf84",
+      "created": "2023-05-18T00:00:00.000Z",
+      "modified": "2023-05-18T00:00:00.000Z",
+      "name": "2b2310574eb43608eec2540782e08b35",
+      "pattern": "[file:hashes.MD5 = '2b2310574eb43608eec2540782e08b35']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ede0fd93-664b-5eb2-aec9-23b0b5d2d6d8",
+      "created": "2023-05-18T00:00:00.000Z",
+      "modified": "2023-05-18T00:00:00.000Z",
+      "name": "445e7fd6bb684420d6b8523fe0c55228",
+      "pattern": "[file:hashes.MD5 = '445e7fd6bb684420d6b8523fe0c55228']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8b9f133-649f-589b-8770-233f58a5484d",
+      "created": "2023-05-18T00:00:00.000Z",
+      "modified": "2023-05-18T00:00:00.000Z",
+      "name": "58d726099fdd9fdb8c34e96e13473aa4",
+      "pattern": "[file:hashes.MD5 = '58d726099fdd9fdb8c34e96e13473aa4']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ae99139-13ec-5c71-b711-89f4f4dd8263",
+      "created": "2023-05-18T00:00:00.000Z",
+      "modified": "2023-05-18T00:00:00.000Z",
+      "name": "c0ac380c3dcf94eef84e40ef964a66223be157b7fb36dacbfdfc174e491d6291",
+      "pattern": "[file:hashes.'SHA-256' = 'c0ac380c3dcf94eef84e40ef964a66223be157b7fb36dacbfdfc174e491d6291']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd8899f3-bc66-58c3-9a5f-f6a29f093ec5",
+      "created": "2023-05-18T00:00:00.000Z",
+      "modified": "2023-05-18T00:00:00.000Z",
+      "name": "centhosting.net",
+      "pattern": "[domain-name:value = 'centhosting.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57f5c11b-0996-58cb-b564-d8ab75ee6278",
+      "created": "2023-05-18T00:00:00.000Z",
+      "modified": "2023-05-18T00:00:00.000Z",
+      "name": "http://centhosting.net/upload.php",
+      "pattern": "[url:value = 'http://centhosting.net/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e652edd5-f8cb-5a95-a9ce-e72b321c5771",
+      "created": "2023-05-18T00:00:00.000Z",
+      "modified": "2023-05-18T00:00:00.000Z",
+      "name": "https://1drv.ms/i/s!ahxexljsnmptfmghdlnvosua1",
+      "pattern": "[url:value = 'https://1drv.ms/i/s!ahxexljsnmptfmghdlnvosua1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-05-18T00:00:00.000Z",
+      "modified": "2023-05-18T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-05-18T00:00:00.000Z",
+      "modified": "2023-05-18T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

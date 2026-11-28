@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--5fd460f6-2b56-5869-aa1a-5477f5ff4fc8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c086cde3-773f-5443-8cca-e08e11a7c740",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "Phishing Email Attacks by the Larva-24005 Group Targeting Japan",
+      "published": "2025-02-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--96b9d18b-edd0-59ca-b4c6-ec8d7ca126b7",
+        "indicator--c7e61ab8-fb58-5d02-82eb-ad5ad8e1b239",
+        "indicator--c90429f0-321e-51fc-824b-bbefef6aec8d",
+        "indicator--e7b6b9c1-561a-56e5-a71c-4b73b9c99565",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96b9d18b-edd0-59ca-b4c6-ec8d7ca126b7",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "from.teamzoom_reply@daum.net",
+      "pattern": "[email-addr:value = 'from.teamzoom_reply@daum.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7e61ab8-fb58-5d02-82eb-ad5ad8e1b239",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "noreply_microprotect@naver.com",
+      "pattern": "[email-addr:value = 'noreply_microprotect@naver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c90429f0-321e-51fc-824b-bbefef6aec8d",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "office365_service@naver.com",
+      "pattern": "[email-addr:value = 'office365_service@naver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7b6b9c1-561a-56e5-a71c-4b73b9c99565",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "polypheou.jp",
+      "pattern": "[domain-name:value = 'polypheou.jp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

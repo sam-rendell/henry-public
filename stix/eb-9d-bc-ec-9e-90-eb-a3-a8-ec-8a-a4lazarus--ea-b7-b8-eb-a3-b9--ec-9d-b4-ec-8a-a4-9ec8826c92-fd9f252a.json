@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--13983ecd-2e51-52f8-842e-a144262d1f41",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--681b8f2a-ad55-5407-b5f1-b309572d51f4",
+      "created": "2019-03-27T00:00:00.000Z",
+      "modified": "2019-03-27T00:00:00.000Z",
+      "name": "Lazarus Group counterattacks APT targeting Israeli military companies",
+      "published": "2019-03-27T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--340f0a07-d159-5008-b640-7ade29ef64b2",
+        "indicator--3ed8233e-1f2e-555f-bf3c-982b7f06c387",
+        "indicator--c4ceeb2f-827c-5ac8-98d7-c30ffd7d4e22",
+        "indicator--7801a343-59c4-5256-b8d1-6150a25789c0",
+        "indicator--468e3fb5-f376-555e-8e85-0d3c4eab00eb",
+        "indicator--16ad96a9-0b13-548f-8a2e-5195d4c3556c",
+        "indicator--b60921a0-a5b9-5a2a-bc6d-6bbf630cec92",
+        "indicator--e76547cd-894f-571f-8383-055268b26b8c",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--340f0a07-d159-5008-b640-7ade29ef64b2",
+      "created": "2019-03-27T00:00:00.000Z",
+      "modified": "2019-03-27T00:00:00.000Z",
+      "name": "102d3104a010e49f92a6903adc92c449",
+      "pattern": "[file:hashes.MD5 = '102d3104a010e49f92a6903adc92c449']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ed8233e-1f2e-555f-bf3c-982b7f06c387",
+      "created": "2019-03-27T00:00:00.000Z",
+      "modified": "2019-03-27T00:00:00.000Z",
+      "name": "103.225.168.159",
+      "pattern": "[ipv4-addr:value = '103.225.168.159']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4ceeb2f-827c-5ac8-98d7-c30ffd7d4e22",
+      "created": "2019-03-27T00:00:00.000Z",
+      "modified": "2019-03-27T00:00:00.000Z",
+      "name": "170.239.84.243",
+      "pattern": "[ipv4-addr:value = '170.239.84.243']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7801a343-59c4-5256-b8d1-6150a25789c0",
+      "created": "2019-03-27T00:00:00.000Z",
+      "modified": "2019-03-27T00:00:00.000Z",
+      "name": "198.96.95.58",
+      "pattern": "[ipv4-addr:value = '198.96.95.58']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--468e3fb5-f376-555e-8e85-0d3c4eab00eb",
+      "created": "2019-03-27T00:00:00.000Z",
+      "modified": "2019-03-27T00:00:00.000Z",
+      "name": "314e8105f28530eb0bf54891b9b3ff69",
+      "pattern": "[file:hashes.MD5 = '314e8105f28530eb0bf54891b9b3ff69']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16ad96a9-0b13-548f-8a2e-5195d4c3556c",
+      "created": "2019-03-27T00:00:00.000Z",
+      "modified": "2019-03-27T00:00:00.000Z",
+      "name": "47.91.56.21",
+      "pattern": "[ipv4-addr:value = '47.91.56.21']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b60921a0-a5b9-5a2a-bc6d-6bbf630cec92",
+      "created": "2019-03-27T00:00:00.000Z",
+      "modified": "2019-03-27T00:00:00.000Z",
+      "name": "http://103.225.168.159/admin/verify.php",
+      "pattern": "[url:value = 'http://103.225.168.159/admin/verify.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e76547cd-894f-571f-8383-055268b26b8c",
+      "created": "2019-03-27T00:00:00.000Z",
+      "modified": "2019-03-27T00:00:00.000Z",
+      "name": "http://47.91.56.21/verify.php",
+      "pattern": "[url:value = 'http://47.91.56.21/verify.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2019-03-27T00:00:00.000Z",
+      "modified": "2019-03-27T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-03-27T00:00:00.000Z",
+      "modified": "2019-03-27T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

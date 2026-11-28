@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--17e5469c-f228-5c2a-993e-b5bf161c4dc8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c7c6e05d-8ab5-51ae-94a4-a3021f975a8e",
+      "created": "2023-07-28T00:00:00.000Z",
+      "modified": "2023-07-28T00:00:00.000Z",
+      "name": "Detecting Ongoing STARK#MULE Attack Campaign Targeting Victims Using US Military Document Lures",
+      "published": "2023-07-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5c83018b-8744-52b6-b017-59c4de2fb205",
+        "indicator--ad0eebbf-1031-53d4-90f3-3aa3c56ede97",
+        "indicator--22676d22-f886-5c2b-b569-b6200509ab4e",
+        "indicator--366c258f-35f8-5c7b-bb22-7076af35a21f",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c83018b-8744-52b6-b017-59c4de2fb205",
+      "created": "2023-07-28T00:00:00.000Z",
+      "modified": "2023-07-28T00:00:00.000Z",
+      "name": "6f11c52f01e5696b1ac0faf6c19b0b439ba6f48f1f9851e34f0fa582b09dfa48",
+      "pattern": "[file:hashes.'SHA-256' = '6f11c52f01e5696b1ac0faf6c19b0b439ba6f48f1f9851e34f0fa582b09dfa48']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad0eebbf-1031-53d4-90f3-3aa3c56ede97",
+      "created": "2023-07-28T00:00:00.000Z",
+      "modified": "2023-07-28T00:00:00.000Z",
+      "name": "http://www.jkmusic.co.kr/shop/data/theme/c9665058c3ef16b",
+      "pattern": "[url:value = 'http://www.jkmusic.co.kr/shop/data/theme/c9665058c3ef16b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22676d22-f886-5c2b-b569-b6200509ab4e",
+      "created": "2023-07-28T00:00:00.000Z",
+      "modified": "2023-07-28T00:00:00.000Z",
+      "name": "http://www.jkmusic.co.kr/shop/data/theme/e6a137162c56087",
+      "pattern": "[url:value = 'http://www.jkmusic.co.kr/shop/data/theme/e6a137162c56087']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--366c258f-35f8-5c7b-bb22-7076af35a21f",
+      "created": "2023-07-28T00:00:00.000Z",
+      "modified": "2023-07-28T00:00:00.000Z",
+      "name": "jkmusic.co.kr",
+      "pattern": "[domain-name:value = 'jkmusic.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-07-28T00:00:00.000Z",
+      "modified": "2023-07-28T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--508dd506-6d5b-55b8-bda3-f4e700799fbd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--55da6c9b-c2ca-50c4-80a6-f33a2b850323",
+      "created": "2025-03-21T00:00:00.000Z",
+      "modified": "2025-03-21T00:00:00.000Z",
+      "name": "The Dream Job That Turned into a Nightmare: A C-Suite Scam Unveiled",
+      "published": "2025-03-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5b0aa312-5ed8-5a57-8759-5ccb449d3f36",
+        "indicator--c15d640e-1954-5440-91fd-d44e4ab4431c",
+        "indicator--af93d372-84eb-509e-9240-d8ed7868fce6"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b0aa312-5ed8-5a57-8759-5ccb449d3f36",
+      "created": "2025-03-21T00:00:00.000Z",
+      "modified": "2025-03-21T00:00:00.000Z",
+      "name": "api.camallupdate.cloud",
+      "pattern": "[domain-name:value = 'api.camallupdate.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c15d640e-1954-5440-91fd-d44e4ab4431c",
+      "created": "2025-03-21T00:00:00.000Z",
+      "modified": "2025-03-21T00:00:00.000Z",
+      "name": "camallupdate.cloud",
+      "pattern": "[domain-name:value = 'camallupdate.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af93d372-84eb-509e-9240-d8ed7868fce6",
+      "created": "2025-03-21T00:00:00.000Z",
+      "modified": "2025-03-21T00:00:00.000Z",
+      "name": "quantumnodespro.com",
+      "pattern": "[domain-name:value = 'quantumnodespro.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-21T00:00:00.000Z"
+    }
+  ]
+}

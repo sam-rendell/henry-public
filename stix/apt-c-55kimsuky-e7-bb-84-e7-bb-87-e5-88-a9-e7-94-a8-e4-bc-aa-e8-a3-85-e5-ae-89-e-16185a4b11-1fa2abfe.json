@@ -1,0 +1,159 @@
+{
+  "type": "bundle",
+  "id": "bundle--d0d72fd8-991c-557e-9c9c-ff894b993695",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--82287d72-d918-5f3c-8ecb-2c7d9f73abe4",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "Analysis of APT-C-55 (Kimsuky) Attack Chain Using a Disguised Installer to Deploy a Remote Access Trojan",
+      "published": "2026-09-10T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--71d5616c-0f0f-55aa-840f-0920972d935c",
+        "indicator--7226ff75-f67b-54c7-931f-af310e8e12f3",
+        "indicator--a8c5135b-c0d1-5ca2-b21c-695c95544a50",
+        "indicator--93977f21-4ab8-55e9-920f-e84ec46540c6",
+        "indicator--d632be08-ec84-5be4-9b29-73b9b4f875c3",
+        "indicator--11b9669b-1c96-5ff8-b089-b6220d9ffdd6",
+        "indicator--bc7d36d3-8fe2-524a-87b4-9592c98dbd23",
+        "indicator--eccf8fc6-49bf-58db-b3f9-beb0d6621cba",
+        "indicator--b9ae847d-f6b9-5502-bc6e-f080c7235b20",
+        "indicator--40681174-2d20-5be5-b514-0a3cabd5ac18",
+        "indicator--ce26e1d7-8c69-549f-a367-ccc8ca33fccb",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71d5616c-0f0f-55aa-840f-0920972d935c",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "04272144d33668f99f7cf2255289e351",
+      "pattern": "[file:hashes.MD5 = '04272144d33668f99f7cf2255289e351']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7226ff75-f67b-54c7-931f-af310e8e12f3",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "107.172.249.140",
+      "pattern": "[ipv4-addr:value = '107.172.249.140']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8c5135b-c0d1-5ca2-b21c-695c95544a50",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "217.60.36.94",
+      "pattern": "[ipv4-addr:value = '217.60.36.94']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93977f21-4ab8-55e9-920f-e84ec46540c6",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "38.180.204.13",
+      "pattern": "[ipv4-addr:value = '38.180.204.13']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d632be08-ec84-5be4-9b29-73b9b4f875c3",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "3c64c75c9e6a3da7fbc766deb2081219",
+      "pattern": "[file:hashes.MD5 = '3c64c75c9e6a3da7fbc766deb2081219']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11b9669b-1c96-5ff8-b089-b6220d9ffdd6",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "7479bedf5813a1527199f8958e898d19",
+      "pattern": "[file:hashes.MD5 = '7479bedf5813a1527199f8958e898d19']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc7d36d3-8fe2-524a-87b4-9592c98dbd23",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "9ae48e0ce0dfcac0245237fa220dd52d",
+      "pattern": "[file:hashes.MD5 = '9ae48e0ce0dfcac0245237fa220dd52d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eccf8fc6-49bf-58db-b3f9-beb0d6621cba",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "http://217.60.36.94/unicorn/mort.php",
+      "pattern": "[url:value = 'http://217.60.36.94/unicorn/mort.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9ae847d-f6b9-5502-bc6e-f080c7235b20",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "http://217.60.36.94/unicorn/uni.txt",
+      "pattern": "[url:value = 'http://217.60.36.94/unicorn/uni.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40681174-2d20-5be5-b514-0a3cabd5ac18",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "http://38.180.204.13/unicorn/mort.php",
+      "pattern": "[url:value = 'http://38.180.204.13/unicorn/mort.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce26e1d7-8c69-549f-a367-ccc8ca33fccb",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "http://38.180.204.13/unicorn/uni.txt",
+      "pattern": "[url:value = 'http://38.180.204.13/unicorn/uni.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--f384eda7-cf19-5f9c-ad37-82ccd8552c21",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ec74aa09-f2ae-5a9c-b1bd-dc0a1bccdde9",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "BlueNorOff targeting North Korean officials - Questionnaire.doc (2023.04.06)",
+      "published": "2023-04-10T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0bc4ecd7-1528-5eee-a3fe-e888cfb19dc6",
+        "indicator--c6065387-bff5-5a29-85dd-f0262e77f612",
+        "indicator--a0f2eb68-6acf-5e24-9fe4-40e23700cc10",
+        "indicator--5a7362f8-fba3-5584-be09-214642b4a98c",
+        "indicator--472e3a87-d7ed-5cca-91be-380c949bdb5a",
+        "indicator--95250ae8-907e-52c0-848b-67da81dc6906",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0bc4ecd7-1528-5eee-a3fe-e888cfb19dc6",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "3.222.42.202",
+      "pattern": "[ipv4-addr:value = '3.222.42.202']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6065387-bff5-5a29-85dd-f0262e77f612",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "3252345b2640efc44cdd98667dbd25806ee2316d1e01eec488fd678e885aa960",
+      "pattern": "[file:hashes.'SHA-256' = '3252345b2640efc44cdd98667dbd25806ee2316d1e01eec488fd678e885aa960']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0f2eb68-6acf-5e24-9fe4-40e23700cc10",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "52.7.66.68",
+      "pattern": "[ipv4-addr:value = '52.7.66.68']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a7362f8-fba3-5584-be09-214642b4a98c",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "652af768b1bf3f9730737bdd115bbb88e3a4b977",
+      "pattern": "[file:hashes.'SHA-1' = '652af768b1bf3f9730737bdd115bbb88e3a4b977']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--472e3a87-d7ed-5cca-91be-380c949bdb5a",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "8f106544bfd4755d17a353064666426a",
+      "pattern": "[file:hashes.MD5 = '8f106544bfd4755d17a353064666426a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95250ae8-907e-52c0-848b-67da81dc6906",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "docx1.b4a.app",
+      "pattern": "[domain-name:value = 'docx1.b4a.app']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

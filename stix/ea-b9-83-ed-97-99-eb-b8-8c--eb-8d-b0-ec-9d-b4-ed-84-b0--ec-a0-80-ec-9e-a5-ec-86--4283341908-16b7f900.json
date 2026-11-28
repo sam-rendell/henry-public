@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--a0ebc0cf-c3d3-558c-8ce3-513b34283680",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--de92d8ed-ae0b-5dd0-a431-8e43b4589a31",
+      "created": "2025-07-30T00:00:00.000Z",
+      "modified": "2025-07-30T00:00:00.000Z",
+      "name": "namestring: Type: Hangul Document",
+      "published": "2025-07-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--99a582c2-443c-559a-8fa2-dcb579597e10",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99a582c2-443c-559a-8fa2-dcb579597e10",
+      "created": "2025-07-30T00:00:00.000Z",
+      "modified": "2025-07-30T00:00:00.000Z",
+      "name": "soubtcevent.com",
+      "pattern": "[domain-name:value = 'soubtcevent.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-07-30T00:00:00.000Z",
+      "modified": "2025-07-30T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-07-30T00:00:00.000Z",
+      "modified": "2025-07-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

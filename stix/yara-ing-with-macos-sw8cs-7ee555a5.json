@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--e4aebd8a-267e-5bf5-9b7f-20cf921b9047",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--78f0abaf-470e-5f58-ab4e-b5ce4518b0c2",
+      "created": "2023-01-16T00:00:00.000Z",
+      "modified": "2023-01-16T00:00:00.000Z",
+      "name": "YARA-ing with MacOS",
+      "published": "2023-01-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b803633b-2c2c-52d0-bc7f-b432015d42d8",
+        "indicator--367f612c-16c5-52ee-982f-b6ef85aa5a26",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b803633b-2c2c-52d0-bc7f-b432015d42d8",
+      "created": "2023-01-16T00:00:00.000Z",
+      "modified": "2023-01-16T00:00:00.000Z",
+      "name": "55554944ad0c6122f4393d7a831706fbda3b38ac",
+      "pattern": "[file:hashes.'SHA-1' = '55554944ad0c6122f4393d7a831706fbda3b38ac']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--367f612c-16c5-52ee-982f-b6ef85aa5a26",
+      "created": "2023-01-16T00:00:00.000Z",
+      "modified": "2023-01-16T00:00:00.000Z",
+      "name": "b8a61adccefb13b7058e47edcd10a127c483403cf38f7ece126954e95e86f2bd",
+      "pattern": "[file:hashes.'SHA-256' = 'b8a61adccefb13b7058e47edcd10a127c483403cf38f7ece126954e95e86f2bd']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-01-16T00:00:00.000Z",
+      "modified": "2023-01-16T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

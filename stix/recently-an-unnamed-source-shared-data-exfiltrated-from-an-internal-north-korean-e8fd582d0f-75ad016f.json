@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--2d99ced9-76c4-547f-89e9-2e190dd68386",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a21b9b89-068f-5a26-94a6-67f25e0450d9",
+      "created": "2026-04-09T00:00:00.000Z",
+      "modified": "2026-04-09T00:00:00.000Z",
+      "name": "Recently an unnamed source shared data exfiltrated from an internal North Korean payment server",
+      "published": "2026-04-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--591f2bd6-75ac-5a2a-9a18-d56a13e0ca4c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--591f2bd6-75ac-5a2a-9a18-d56a13e0ca4c",
+      "created": "2026-04-09T00:00:00.000Z",
+      "modified": "2026-04-09T00:00:00.000Z",
+      "name": "luckyguys.site",
+      "pattern": "[domain-name:value = 'luckyguys.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-04-09T00:00:00.000Z",
+      "modified": "2026-04-09T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-04-09T00:00:00.000Z",
+      "modified": "2026-04-09T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

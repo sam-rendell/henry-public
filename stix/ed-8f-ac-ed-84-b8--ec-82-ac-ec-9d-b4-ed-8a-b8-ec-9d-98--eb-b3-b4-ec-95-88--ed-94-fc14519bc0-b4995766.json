@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--77a22fab-86a6-5794-a142-057e2649cfc3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--31143ef2-c62e-5345-8f4f-59de3ce84590",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "Beware of malware disguised as a portal site security program",
+      "published": "2019-11-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b3ac6433-5d90-5762-af20-38fd99112461",
+        "indicator--ffd1269e-bcce-565d-b98e-9c3c58e784ca",
+        "indicator--c38a2b01-522c-59e0-8f84-f18833d9fb97",
+        "indicator--71e688df-ef71-58cf-b010-041ab43ed458",
+        "indicator--e1c1b407-daca-5b2b-a1ee-3a993d586e02",
+        "indicator--3e989b6a-69af-5772-84a8-aadbe8354865",
+        "indicator--eb27695f-198b-5d62-a8be-dfbe9c82f6eb",
+        "indicator--a8d835f8-271e-5ff2-978f-d1e9bdf857a0",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3ac6433-5d90-5762-af20-38fd99112461",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "04f93f726b70613654bc821ace90444d7a97869f578c8b81b08dda28ac815ef5",
+      "pattern": "[file:hashes.'SHA-256' = '04f93f726b70613654bc821ace90444d7a97869f578c8b81b08dda28ac815ef5']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ffd1269e-bcce-565d-b98e-9c3c58e784ca",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "316b5ea01db4171537a89ed97a037ccf471efdb6947d323da5c3569a4b402e96",
+      "pattern": "[file:hashes.'SHA-256' = '316b5ea01db4171537a89ed97a037ccf471efdb6947d323da5c3569a4b402e96']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c38a2b01-522c-59e0-8f84-f18833d9fb97",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "e1338cc07877d4fa9269c2758e63779e194d789d6fb80dd7198aa6ac6d622c81",
+      "pattern": "[file:hashes.'SHA-256' = 'e1338cc07877d4fa9269c2758e63779e194d789d6fb80dd7198aa6ac6d622c81']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71e688df-ef71-58cf-b010-041ab43ed458",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "eb7db6d73af64d8f08a58f7b920a39dd0e74f39a9f6fd35e5ca650a187304a7f",
+      "pattern": "[file:hashes.'SHA-256' = 'eb7db6d73af64d8f08a58f7b920a39dd0e74f39a9f6fd35e5ca650a187304a7f']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1c1b407-daca-5b2b-a1ee-3a993d586e02",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "engine-center.pe.hu",
+      "pattern": "[domain-name:value = 'engine-center.pe.hu']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e989b6a-69af-5772-84a8-aadbe8354865",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "http://engine-center.pe.hu/ping.php?word=com_%5bgetadaptersinfo]&note=[(base64)getversion]",
+      "pattern": "[url:value = 'http://engine-center.pe.hu/ping.php?word=com_%5bgetadaptersinfo]&note=[(base64)getversion]']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb27695f-198b-5d62-a8be-dfbe9c82f6eb",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "http://naver-clinic.drlve.in/protect_base/index.php",
+      "pattern": "[url:value = 'http://naver-clinic.drlve.in/protect_base/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8d835f8-271e-5ff2-978f-d1e9bdf857a0",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "naver-clinic.drlve.in",
+      "pattern": "[domain-name:value = 'naver-clinic.drlve.in']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

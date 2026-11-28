@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--990363b8-78f8-58f0-9b9b-9e4b2043b002",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--03c6b5f5-cd38-50ff-9f97-a3744baded09",
+      "created": "2024-05-20T00:00:00.000Z",
+      "modified": "2024-05-20T00:00:00.000Z",
+      "name": "Investigating an Unfamiliar File with Synapse",
+      "published": "2024-05-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--969fd1da-8721-59d7-9e42-4b12e16c6dc8",
+        "indicator--66b7d97a-c25d-54b2-86d2-5b5b96284c93",
+        "indicator--10f69ee8-435d-5173-b95c-e8b9de5b1b61",
+        "indicator--0d7737d9-46ee-58c6-9836-8f1346c0722b",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--969fd1da-8721-59d7-9e42-4b12e16c6dc8",
+      "created": "2024-05-20T00:00:00.000Z",
+      "modified": "2024-05-20T00:00:00.000Z",
+      "name": "88.119.169.96",
+      "pattern": "[ipv4-addr:value = '88.119.169.96']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66b7d97a-c25d-54b2-86d2-5b5b96284c93",
+      "created": "2024-05-20T00:00:00.000Z",
+      "modified": "2024-05-20T00:00:00.000Z",
+      "name": "d245f208d2a682f4d2c4464557973bf26dee756b251f162adb00b4074b4db3ac",
+      "pattern": "[file:hashes.'SHA-256' = 'd245f208d2a682f4d2c4464557973bf26dee756b251f162adb00b4074b4db3ac']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10f69ee8-435d-5173-b95c-e8b9de5b1b61",
+      "created": "2024-05-20T00:00:00.000Z",
+      "modified": "2024-05-20T00:00:00.000Z",
+      "name": "http://ttzcloud.com/upload.php",
+      "pattern": "[url:value = 'http://ttzcloud.com/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d7737d9-46ee-58c6-9836-8f1346c0722b",
+      "created": "2024-05-20T00:00:00.000Z",
+      "modified": "2024-05-20T00:00:00.000Z",
+      "name": "ttzcloud.com",
+      "pattern": "[domain-name:value = 'ttzcloud.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-05-20T00:00:00.000Z",
+      "modified": "2024-05-20T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

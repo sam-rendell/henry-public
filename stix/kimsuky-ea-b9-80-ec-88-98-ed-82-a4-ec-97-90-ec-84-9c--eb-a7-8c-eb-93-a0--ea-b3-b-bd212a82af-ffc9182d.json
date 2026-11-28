@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--56e6987e-4350-5258-82ad-2cd900bca9fd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--33079d1f-d790-5513-b08b-dda2c107d319",
+      "created": "2025-01-21T00:00:00.000Z",
+      "modified": "2025-01-21T00:00:00.000Z",
+      "name": "Kimsuky Malware Disguised as a Public Service Citation Personal Form",
+      "published": "2025-01-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--203a1a25-ccaf-59d4-9e90-68267631ae15",
+        "indicator--1009c02e-0386-5c7b-aa8d-babc1390fa71",
+        "indicator--51dc435c-3f4e-5525-b6b8-e66ce78756a9",
+        "indicator--0510eb53-003e-5ba9-b63a-5c75e956cc50",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--203a1a25-ccaf-59d4-9e90-68267631ae15",
+      "created": "2025-01-21T00:00:00.000Z",
+      "modified": "2025-01-21T00:00:00.000Z",
+      "name": "5adfa76b72236bf017f7968fd012e968",
+      "pattern": "[file:hashes.MD5 = '5adfa76b72236bf017f7968fd012e968']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1009c02e-0386-5c7b-aa8d-babc1390fa71",
+      "created": "2025-01-21T00:00:00.000Z",
+      "modified": "2025-01-21T00:00:00.000Z",
+      "name": "5f0d09853fb459500237105201bbf33c09da2126",
+      "pattern": "[file:hashes.'SHA-1' = '5f0d09853fb459500237105201bbf33c09da2126']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--51dc435c-3f4e-5525-b6b8-e66ce78756a9",
+      "created": "2025-01-21T00:00:00.000Z",
+      "modified": "2025-01-21T00:00:00.000Z",
+      "name": "7df7ad7b88887a06b559cd453e7b65230d0cccff1a403328a521d8753000c6c9",
+      "pattern": "[file:hashes.'SHA-256' = '7df7ad7b88887a06b559cd453e7b65230d0cccff1a403328a521d8753000c6c9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0510eb53-003e-5ba9-b63a-5c75e956cc50",
+      "created": "2025-01-21T00:00:00.000Z",
+      "modified": "2025-01-21T00:00:00.000Z",
+      "name": "hvil-telegram.org",
+      "pattern": "[domain-name:value = 'hvil-telegram.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-01-21T00:00:00.000Z",
+      "modified": "2025-01-21T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

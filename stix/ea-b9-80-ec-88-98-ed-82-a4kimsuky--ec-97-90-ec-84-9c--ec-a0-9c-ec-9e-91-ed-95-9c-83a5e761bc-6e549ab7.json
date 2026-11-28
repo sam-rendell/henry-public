@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--240c5a59-5994-5f3c-b8cc-a7b07061a499",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b8844c7f-c2d4-5e4c-ba2c-00e2822e4bea",
+      "created": "2025-09-11T00:00:00.000Z",
+      "modified": "2025-09-11T00:00:00.000Z",
+      "name": "Malware Created by Kimsuky - Hyundai Data Recovery and Procedure Establishment",
+      "published": "2025-09-11T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f4e9bbb4-b933-5359-ae45-04b838a8374e",
+        "indicator--1e900351-3a28-58ee-85bd-0ba1aead671b",
+        "indicator--670442fd-c5ab-5cf8-9ae1-1204da8067bf",
+        "indicator--28512124-2157-5d3a-8d64-fc6cae2dcacb",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4e9bbb4-b933-5359-ae45-04b838a8374e",
+      "created": "2025-09-11T00:00:00.000Z",
+      "modified": "2025-09-11T00:00:00.000Z",
+      "name": "45.32.133.19",
+      "pattern": "[ipv4-addr:value = '45.32.133.19']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e900351-3a28-58ee-85bd-0ba1aead671b",
+      "created": "2025-09-11T00:00:00.000Z",
+      "modified": "2025-09-11T00:00:00.000Z",
+      "name": "553616ae94ec7e7fb97f886bb5c4e66f4e4136e9",
+      "pattern": "[file:hashes.'SHA-1' = '553616ae94ec7e7fb97f886bb5c4e66f4e4136e9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--670442fd-c5ab-5cf8-9ae1-1204da8067bf",
+      "created": "2025-09-11T00:00:00.000Z",
+      "modified": "2025-09-11T00:00:00.000Z",
+      "name": "75712ce08f5c6c78b3ba8ff94d8ee264",
+      "pattern": "[file:hashes.MD5 = '75712ce08f5c6c78b3ba8ff94d8ee264']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28512124-2157-5d3a-8d64-fc6cae2dcacb",
+      "created": "2025-09-11T00:00:00.000Z",
+      "modified": "2025-09-11T00:00:00.000Z",
+      "name": "e44f8592680fd14373a51b9667c6e6e4ca47f84d16c1437e20d4d1bea2c6bfee",
+      "pattern": "[file:hashes.'SHA-256' = 'e44f8592680fd14373a51b9667c6e6e4ca47f84d16c1437e20d4d1bea2c6bfee']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-11T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-09-11T00:00:00.000Z",
+      "modified": "2025-09-11T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

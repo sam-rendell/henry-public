@@ -1,0 +1,192 @@
+{
+  "type": "bundle",
+  "id": "bundle--6a592299-1ade-55e5-a7b0-21fb328537c6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--afd7cd57-32c3-58c0-9d8f-51021443a4eb",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "EtherRAT: DPRK uses novel Ethereum implant in React2Shell attacks",
+      "published": "2025-12-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1615fbf1-54ac-5b5e-851e-2b05582a2bd2",
+        "indicator--a6306e0c-eb74-50e8-b4c3-91464628b00b",
+        "indicator--731fbbec-44fb-5cf3-be0f-9ebfe3377417",
+        "indicator--0ebc377c-97ab-5d52-928a-136fec290852",
+        "indicator--ccbd7cd4-9fe2-5db8-8b9b-cc5c1fe910f4",
+        "indicator--bbf88e47-9c1c-5f74-b402-f2f5d9beb8ec",
+        "indicator--8f48d385-8497-5c2f-b7a8-12d0f8fc06c3",
+        "indicator--b25484d4-5d52-5f68-9713-dfbd3200909f",
+        "indicator--324e9b8a-03db-51b4-b250-5c7a159421c8",
+        "indicator--c93ca921-a156-53bc-bd26-3fcb41cb0c7b",
+        "indicator--8aed8e7b-87dc-5d93-9d06-49c9f1784049",
+        "indicator--61236970-3314-57ab-96f0-bc047231e90a",
+        "indicator--e5b4b129-6291-5659-b8f4-cbd5c642790f",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1615fbf1-54ac-5b5e-851e-2b05582a2bd2",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "193.24.123.68",
+      "pattern": "[ipv4-addr:value = '193.24.123.68']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6306e0c-eb74-50e8-b4c3-91464628b00b",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "eth.merkle.io",
+      "pattern": "[domain-name:value = 'eth.merkle.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--731fbbec-44fb-5cf3-be0f-9ebfe3377417",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "http://193.24.123.68:3001/gfdsgsdfhfsd_ghsfdgsfdgsdfg.sh",
+      "pattern": "[url:value = 'http://193.24.123.68:3001/gfdsgsdfhfsd_ghsfdgsfdgsdfg.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ebc377c-97ab-5d52-928a-136fec290852",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "https://eth-mainnet.public.blastapi.io",
+      "pattern": "[url:value = 'https://eth-mainnet.public.blastapi.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ccbd7cd4-9fe2-5db8-8b9b-cc5c1fe910f4",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "https://eth.drpc.org",
+      "pattern": "[url:value = 'https://eth.drpc.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbf88e47-9c1c-5f74-b402-f2f5d9beb8ec",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "https://eth.llamarpc.com",
+      "pattern": "[url:value = 'https://eth.llamarpc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f48d385-8497-5c2f-b7a8-12d0f8fc06c3",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "https://eth.merkle.io",
+      "pattern": "[url:value = 'https://eth.merkle.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b25484d4-5d52-5f68-9713-dfbd3200909f",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "https://ethereum-rpc.publicnode.com",
+      "pattern": "[url:value = 'https://ethereum-rpc.publicnode.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--324e9b8a-03db-51b4-b250-5c7a159421c8",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "https://mainnet.gateway.tenderly.co",
+      "pattern": "[url:value = 'https://mainnet.gateway.tenderly.co']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c93ca921-a156-53bc-bd26-3fcb41cb0c7b",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "https://rpc.flashbots.net/fast",
+      "pattern": "[url:value = 'https://rpc.flashbots.net/fast']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8aed8e7b-87dc-5d93-9d06-49c9f1784049",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "https://rpc.mevblocker.io",
+      "pattern": "[url:value = 'https://rpc.mevblocker.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61236970-3314-57ab-96f0-bc047231e90a",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "https://rpc.payload.de",
+      "pattern": "[url:value = 'https://rpc.payload.de']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5b4b129-6291-5659-b8f4-cbd5c642790f",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "rpc.payload.de",
+      "pattern": "[domain-name:value = 'rpc.payload.de']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

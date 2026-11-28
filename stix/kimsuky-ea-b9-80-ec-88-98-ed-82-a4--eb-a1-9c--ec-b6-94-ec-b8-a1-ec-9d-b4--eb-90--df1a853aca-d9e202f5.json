@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--64f99768-5afd-5843-804f-c0ce0001f65b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--423bfedf-d936-5820-9809-5da257f0d8c7",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "Analysis of a Suspected Kimsuky VAT Payment Notice Phishing Email",
+      "published": "2025-01-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8ff45530-5959-5f17-831a-1b2b4c4ad54c",
+        "indicator--890a7c1e-7236-5698-9530-dc9d33a67eef",
+        "indicator--e030a262-15f0-57b4-9f85-31a91e191fff",
+        "indicator--dcf7873e-c72d-5895-acbb-d86aaec96684",
+        "indicator--61ce78ec-b810-59c4-ade0-220fbb4900b2",
+        "indicator--db11548e-90c9-58db-af1e-a734e3a9b853",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ff45530-5959-5f17-831a-1b2b4c4ad54c",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "89.221.237.244",
+      "pattern": "[ipv4-addr:value = '89.221.237.244']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--890a7c1e-7236-5698-9530-dc9d33a67eef",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "894fb3ac5b9e18e3207b1b73de5b395b",
+      "pattern": "[file:hashes.MD5 = '894fb3ac5b9e18e3207b1b73de5b395b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e030a262-15f0-57b4-9f85-31a91e191fff",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "authurize.niduser.info.dns.cloud.check-info.o-r.kr",
+      "pattern": "[domain-name:value = 'authurize.niduser.info.dns.cloud.check-info.o-r.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcf7873e-c72d-5895-acbb-d86aaec96684",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "health-info@internet.ru",
+      "pattern": "[email-addr:value = 'health-info@internet.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61ce78ec-b810-59c4-ade0-220fbb4900b2",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "http://authurize.niduser.info.dns.cloud.check-info.o-r.kr",
+      "pattern": "[url:value = 'http://authurize.niduser.info.dns.cloud.check-info.o-r.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db11548e-90c9-58db-af1e-a734e3a9b853",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "internet.ru",
+      "pattern": "[domain-name:value = 'internet.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

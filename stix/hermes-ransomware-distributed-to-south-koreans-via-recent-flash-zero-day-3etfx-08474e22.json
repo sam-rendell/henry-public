@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--4c13a5c2-8e88-5be5-8060-770fcc435f5e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--db053dfb-14fc-514c-a8f2-c87f4359cf97",
+      "created": "2018-03-14T00:00:00.000Z",
+      "modified": "2018-03-14T00:00:00.000Z",
+      "name": "Hermes ransomware distributed to South Koreans via recent Flash zero-day",
+      "published": "2018-03-14T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--064b70f4-161e-5407-a605-e2b4f39ed426",
+        "indicator--86249dda-401f-5ba0-a416-816dc7757f1b",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--064b70f4-161e-5407-a605-e2b4f39ed426",
+      "created": "2018-03-14T00:00:00.000Z",
+      "modified": "2018-03-14T00:00:00.000Z",
+      "name": "bcb96251c3e747c0deabadfecc4e0ca4f56ca30f8985cae807ca2ff29099d818",
+      "pattern": "[file:hashes.'SHA-256' = 'bcb96251c3e747c0deabadfecc4e0ca4f56ca30f8985cae807ca2ff29099d818']",
+      "pattern_type": "stix",
+      "valid_from": "2018-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86249dda-401f-5ba0-a416-816dc7757f1b",
+      "created": "2018-03-14T00:00:00.000Z",
+      "modified": "2018-03-14T00:00:00.000Z",
+      "name": "pretty040782@gmail.com",
+      "pattern": "[email-addr:value = 'pretty040782@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-03-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2018-03-14T00:00:00.000Z",
+      "modified": "2018-03-14T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

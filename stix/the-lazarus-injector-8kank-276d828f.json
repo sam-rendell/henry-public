@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--9c7ff65c-4f87-57df-8978-9778b0f782b3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a01e6651-9ae0-594d-a419-be4a120d5381",
+      "created": "2019-07-22T00:00:00.000Z",
+      "modified": "2019-07-22T00:00:00.000Z",
+      "name": "The Lazarus Injector",
+      "published": "2019-07-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0dc9825c-3688-5ffd-9c8c-06f12743cfd3",
+        "indicator--fe04fbb2-71bf-500b-b847-1145a3a79c66",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0dc9825c-3688-5ffd-9c8c-06f12743cfd3",
+      "created": "2019-07-22T00:00:00.000Z",
+      "modified": "2019-07-22T00:00:00.000Z",
+      "name": "1a50a7ea5ca105df504c33af1c0329d36f03715b",
+      "pattern": "[file:hashes.'SHA-1' = '1a50a7ea5ca105df504c33af1c0329d36f03715b']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe04fbb2-71bf-500b-b847-1145a3a79c66",
+      "created": "2019-07-22T00:00:00.000Z",
+      "modified": "2019-07-22T00:00:00.000Z",
+      "name": "db0f102af2d350aa1a63772e6ee9b211d78aa962a34f75c8702e71ccd261243e",
+      "pattern": "[file:hashes.'SHA-256' = 'db0f102af2d350aa1a63772e6ee9b211d78aa962a34f75c8702e71ccd261243e']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2019-07-22T00:00:00.000Z",
+      "modified": "2019-07-22T00:00:00.000Z",
+      "name": "Bluenoroff"
+    }
+  ]
+}

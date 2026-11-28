@@ -1,0 +1,192 @@
+{
+  "type": "bundle",
+  "id": "bundle--171ce6b6-a3d2-50fc-8997-982b30594463",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7b3365d8-2cc6-55c7-b04b-6629bd80ce3a",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "Malware by North Korea's Kimsuky Impersonating the Director of the Sejong Institute's Center for Korean Peninsula Strategy - CHEONG Chang Essay FINAL.msc (2024.9.25)",
+      "published": "2024-10-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2a52987e-ac8d-5f47-a84a-32d646e4aa7d",
+        "indicator--b0465164-52c2-51a4-9698-14c500b792cf",
+        "indicator--c85f07c9-328c-5f44-a915-a4bdcb0b7221",
+        "indicator--d99c1464-90f5-5d66-868c-48ca634cb0ab",
+        "indicator--ce7aeb05-594f-53a8-815a-9eb4e433ba9c",
+        "indicator--b07b3505-95b1-5a01-902f-82a8f4c90916",
+        "indicator--148f9e06-2481-5a35-9df8-d8c728aca040",
+        "indicator--cb787f8d-d062-5a5a-966e-6d845ab75245",
+        "indicator--0b3529d6-0319-568c-a3ef-210b17603321",
+        "indicator--efc8c71f-6d87-513e-959a-b8aa7dc1c7f2",
+        "indicator--69b6687a-918b-547f-afac-acf820cbaa46",
+        "indicator--0f11b8d2-6096-5462-bd0c-3e2450c9bc24",
+        "indicator--8dfc688e-2dde-51f7-9ea8-e1daa04e4ee8",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a52987e-ac8d-5f47-a84a-32d646e4aa7d",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "1080b6fb2060cda252145548d1624a2fd86bd728",
+      "pattern": "[file:hashes.'SHA-1' = '1080b6fb2060cda252145548d1624a2fd86bd728']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0465164-52c2-51a4-9698-14c500b792cf",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "121.66.72.110",
+      "pattern": "[ipv4-addr:value = '121.66.72.110']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c85f07c9-328c-5f44-a915-a4bdcb0b7221",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "fd65c7a42458d05219cd6dad15b8ba28712a2d52e2f10a2060341aa03aedbab8",
+      "pattern": "[file:hashes.'SHA-256' = 'fd65c7a42458d05219cd6dad15b8ba28712a2d52e2f10a2060341aa03aedbab8']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d99c1464-90f5-5d66-868c-48ca634cb0ab",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "http://121.66.72.110/0918_uri_skle/dksdlf?na=comline",
+      "pattern": "[url:value = 'http://121.66.72.110/0918_uri_skle/dksdlf?na=comline']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce7aeb05-594f-53a8-815a-9eb4e433ba9c",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "http://main.dkwis.kro.kr:8000",
+      "pattern": "[url:value = 'http://main.dkwis.kro.kr:8000']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b07b3505-95b1-5a01-902f-82a8f4c90916",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "http://main.dkwis.kro.kr:8000/0",
+      "pattern": "[url:value = 'http://main.dkwis.kro.kr:8000/0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--148f9e06-2481-5a35-9df8-d8c728aca040",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "http://main.dkwis.kro.kr:8000/0918_u(r)i_skle/dk",
+      "pattern": "[url:value = 'http://main.dkwis.kro.kr:8000/0918_u(r)i_skle/dk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb787f8d-d062-5a5a-966e-6d845ab75245",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "http://main.dkwis.kro.kr:8000/0918_uri_skle/dksleks?na=",
+      "pattern": "[url:value = 'http://main.dkwis.kro.kr:8000/0918_uri_skle/dksleks?na=']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b3529d6-0319-568c-a3ef-210b17603321",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "http://main.dkwis.kro.kr:8000/0918_uri_skle/dksleks?na=myapp",
+      "pattern": "[url:value = 'http://main.dkwis.kro.kr:8000/0918_uri_skle/dksleks?na=myapp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--efc8c71f-6d87-513e-959a-b8aa7dc1c7f2",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "http://main.dkwis.kro.kr:8000/0918_uri_skle/dksleks?na=myappfest",
+      "pattern": "[url:value = 'http://main.dkwis.kro.kr:8000/0918_uri_skle/dksleks?na=myappfest']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69b6687a-918b-547f-afac-acf820cbaa46",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "main.dkwis.kro.kr",
+      "pattern": "[domain-name:value = 'main.dkwis.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f11b8d2-6096-5462-bd0c-3e2450c9bc24",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "s.kro.kr",
+      "pattern": "[domain-name:value = 's.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8dfc688e-2dde-51f7-9ea8-e1daa04e4ee8",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "telegram-df.org",
+      "pattern": "[domain-name:value = 'telegram-df.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

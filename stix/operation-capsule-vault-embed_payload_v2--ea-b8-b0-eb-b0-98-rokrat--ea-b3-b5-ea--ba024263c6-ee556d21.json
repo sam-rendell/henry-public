@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--07e9e236-dadb-5aa8-a6d4-1e0f649a7cfe",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b4833319-2b09-55ba-a738-f5c7e942bb74",
+      "created": "2026-07-12T00:00:00.000Z",
+      "modified": "2026-07-12T00:00:00.000Z",
+      "name": "Operation Capsule Vault: Analysis of a RokRAT Attack Chain Based on EMBED_PAYLOAD_v2",
+      "published": "2026-07-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f8b0302c-6ff1-562d-8794-b0a1b9af4e41",
+        "indicator--61f801e9-3d15-5910-ace7-b23285a6b421",
+        "indicator--89729477-37ec-57ca-9b32-ddca2a4cb828",
+        "indicator--0c7f7fea-f689-5766-ac4b-e0f97843fb6c",
+        "indicator--8d916069-bbb3-50ec-817c-dc719ac8904b",
+        "indicator--24f3ae6c-a1a2-5103-8e62-16775e744fad",
+        "indicator--aa60963c-cb25-5560-b487-8e6dac61590e",
+        "indicator--d15f1731-f40c-5348-9fba-da2605311d09",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8b0302c-6ff1-562d-8794-b0a1b9af4e41",
+      "created": "2026-07-12T00:00:00.000Z",
+      "modified": "2026-07-12T00:00:00.000Z",
+      "name": "160.238.37.100",
+      "pattern": "[ipv4-addr:value = '160.238.37.100']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61f801e9-3d15-5910-ace7-b23285a6b421",
+      "created": "2026-07-12T00:00:00.000Z",
+      "modified": "2026-07-12T00:00:00.000Z",
+      "name": "160.238.37.95",
+      "pattern": "[ipv4-addr:value = '160.238.37.95']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89729477-37ec-57ca-9b32-ddca2a4cb828",
+      "created": "2026-07-12T00:00:00.000Z",
+      "modified": "2026-07-12T00:00:00.000Z",
+      "name": "5.180.208.57",
+      "pattern": "[ipv4-addr:value = '5.180.208.57']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c7f7fea-f689-5766-ac4b-e0f97843fb6c",
+      "created": "2026-07-12T00:00:00.000Z",
+      "modified": "2026-07-12T00:00:00.000Z",
+      "name": "5.180.208.60",
+      "pattern": "[ipv4-addr:value = '5.180.208.60']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d916069-bbb3-50ec-817c-dc719ac8904b",
+      "created": "2026-07-12T00:00:00.000Z",
+      "modified": "2026-07-12T00:00:00.000Z",
+      "name": "89.147.101.197",
+      "pattern": "[ipv4-addr:value = '89.147.101.197']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24f3ae6c-a1a2-5103-8e62-16775e744fad",
+      "created": "2026-07-12T00:00:00.000Z",
+      "modified": "2026-07-12T00:00:00.000Z",
+      "name": "89.187.161.220",
+      "pattern": "[ipv4-addr:value = '89.187.161.220']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa60963c-cb25-5560-b487-8e6dac61590e",
+      "created": "2026-07-12T00:00:00.000Z",
+      "modified": "2026-07-12T00:00:00.000Z",
+      "name": "e5c9bb3938f2a24e755ee39073fc3aca",
+      "pattern": "[file:hashes.MD5 = 'e5c9bb3938f2a24e755ee39073fc3aca']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d15f1731-f40c-5348-9fba-da2605311d09",
+      "created": "2026-07-12T00:00:00.000Z",
+      "modified": "2026-07-12T00:00:00.000Z",
+      "name": "johnson8903013@gmail.com",
+      "pattern": "[email-addr:value = 'johnson8903013@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2026-07-12T00:00:00.000Z",
+      "modified": "2026-07-12T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "type": "bundle",
+  "id": "bundle--ac65f43a-acff-5b05-bca3-c51e519aff60",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d7295861-7294-550e-80b9-38848d866730",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "A North Korean Monero Cryptocurrency Miner",
+      "published": "2018-01-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f03016bd-a22a-55bd-b811-d2c0e3e592cd",
+        "indicator--f47771cf-f616-5718-a296-cd8d761ca1bf",
+        "indicator--d4db790d-20ee-551a-9e85-6051c75a3408",
+        "indicator--d16d1323-5e56-505a-9cbf-55eed37967e7",
+        "indicator--0a941496-36de-5325-b0c5-6c638b8c11d3",
+        "indicator--dbff94b3-ce4b-5707-9f0a-e877c51e8fd9",
+        "indicator--c57a61f1-dd9e-5025-b453-b58f8ea79f28",
+        "indicator--958e801e-54f7-5cf2-9832-cb976f74b19c",
+        "indicator--37f23c77-d7e8-5681-b7af-5093605bbe4d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f03016bd-a22a-55bd-b811-d2c0e3e592cd",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "0024e32c0199ded445c0b968601f21cc92fc0c534d2642f2dd64c1c978ff01f3",
+      "pattern": "[file:hashes.'SHA-256' = '0024e32c0199ded445c0b968601f21cc92fc0c534d2642f2dd64c1c978ff01f3']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f47771cf-f616-5718-a296-cd8d761ca1bf",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "175.45.178.19",
+      "pattern": "[ipv4-addr:value = '175.45.178.19']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4db790d-20ee-551a-9e85-6051c75a3408",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "42300b6a09f183ae167d7a11d9c6df21d022a5f02df346350d3d875d557d3b76",
+      "pattern": "[file:hashes.'SHA-256' = '42300b6a09f183ae167d7a11d9c6df21d022a5f02df346350d3d875d557d3b76']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d16d1323-5e56-505a-9cbf-55eed37967e7",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "42344bb45f351757e8638656e12a0135",
+      "pattern": "[file:hashes.MD5 = '42344bb45f351757e8638656e12a0135']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a941496-36de-5325-b0c5-6c638b8c11d3",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "6a261443299788af1467142d5f538b2c",
+      "pattern": "[file:hashes.MD5 = '6a261443299788af1467142d5f538b2c']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbff94b3-ce4b-5707-9f0a-e877c51e8fd9",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "762c3249904a8bf76802effb54426655",
+      "pattern": "[file:hashes.MD5 = '762c3249904a8bf76802effb54426655']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c57a61f1-dd9e-5025-b453-b58f8ea79f28",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "barjuok.ryongnamsan.edu",
+      "pattern": "[domain-name:value = 'barjuok.ryongnamsan.edu']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--958e801e-54f7-5cf2-9832-cb976f74b19c",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "barjuok.ryongnamsan.edu.kp",
+      "pattern": "[domain-name:value = 'barjuok.ryongnamsan.edu.kp']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37f23c77-d7e8-5681-b7af-5093605bbe4d",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "c599f3ca3417169e4a620b8231f8a97ccc63e291b9e09c888e6807dd90f1f17c",
+      "pattern": "[file:hashes.'SHA-256' = 'c599f3ca3417169e4a620b8231f8a97ccc63e291b9e09c888e6807dd90f1f17c']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-08T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--59bb743d-6e2d-5576-b4ee-e10182d06f21",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ae392ac1-0d85-5276-b311-fe83d184d1a4",
+      "created": "2026-11-20T00:00:00.000Z",
+      "modified": "2026-11-20T00:00:00.000Z",
+      "name": "Three Weeks After the $6.4B Binance Hack, Where Is the Money Now?",
+      "published": "2026-11-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b182393e-f8ea-539b-8dd2-b18a301d5a78",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b182393e-f8ea-539b-8dd2-b18a301d5a78",
+      "created": "2026-11-20T00:00:00.000Z",
+      "modified": "2026-11-20T00:00:00.000Z",
+      "name": "coinjoin.kruw.io",
+      "pattern": "[domain-name:value = 'coinjoin.kruw.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-11-20T00:00:00.000Z",
+      "modified": "2026-11-20T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

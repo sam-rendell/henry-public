@@ -1,0 +1,159 @@
+{
+  "type": "bundle",
+  "id": "bundle--59f64101-ca37-58dc-8f70-e454ae990cce",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f29779b4-d397-5464-ab1e-ff9cac84b0f4",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "Hands-on-Keyboard Activity from the DPRK \"PolinRider\" Supply Chain Attack",
+      "published": "2026-09-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c6528d62-d468-58f4-82c2-1509282d09fe",
+        "indicator--2920341a-d57b-5edb-bc1a-1b0c661ff270",
+        "indicator--cadf452b-df30-5293-9cad-d420e703f327",
+        "indicator--36fd6fec-3d98-5bc4-84a9-c78da2478cc6",
+        "indicator--8e05ebd6-5b75-5096-b74d-3097205c9ddf",
+        "indicator--ef7c71d6-f416-5fc3-b82c-f4a2923724cc",
+        "indicator--c7a4e593-4dfc-5cc5-accc-d72d5f72573f",
+        "indicator--a03fab17-a86d-5a9d-86b7-1b9045998177",
+        "indicator--ac2e8d36-849e-5f52-9156-c7550f9c214a",
+        "indicator--f643b4a6-a6d5-5244-afbb-afad1be0d6a0",
+        "indicator--195ce270-013d-5c38-99a2-f40849cd891e",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6528d62-d468-58f4-82c2-1509282d09fe",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "150.251.113.223",
+      "pattern": "[ipv4-addr:value = '150.251.113.223']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2920341a-d57b-5edb-bc1a-1b0c661ff270",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "1rpc.io",
+      "pattern": "[domain-name:value = '1rpc.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cadf452b-df30-5293-9cad-d420e703f327",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "23.27.13.135",
+      "pattern": "[ipv4-addr:value = '23.27.13.135']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36fd6fec-3d98-5bc4-84a9-c78da2478cc6",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "75ad8365fce771294258a792fcd6b92be499714626aba0960aa1c1746e8672fd",
+      "pattern": "[file:hashes.'SHA-256' = '75ad8365fce771294258a792fcd6b92be499714626aba0960aa1c1746e8672fd']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e05ebd6-5b75-5096-b74d-3097205c9ddf",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "7c4029b7f1383e25fb1b1ed10292e0bbe024952df2772c1d14f3bfee6ab29984",
+      "pattern": "[file:hashes.'SHA-256' = '7c4029b7f1383e25fb1b1ed10292e0bbe024952df2772c1d14f3bfee6ab29984']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef7c71d6-f416-5fc3-b82c-f4a2923724cc",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "bc866cfcdda37e24dc2634dc282c7a0e6f55209da17a8fa105b07414c0e7c527",
+      "pattern": "[file:hashes.'SHA-256' = 'bc866cfcdda37e24dc2634dc282c7a0e6f55209da17a8fa105b07414c0e7c527']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7a4e593-4dfc-5cc5-accc-d72d5f72573f",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "c197268f7e7cf2848b8c1ae59bbd0e0c14defe668a2d365302137ea929b47769",
+      "pattern": "[file:hashes.'SHA-256' = 'c197268f7e7cf2848b8c1ae59bbd0e0c14defe668a2d365302137ea929b47769']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a03fab17-a86d-5a9d-86b7-1b9045998177",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "d4688428d0e99fd4f0320d14fdd6ed46445e775b25779cdea8790e6804426ac6",
+      "pattern": "[file:hashes.'SHA-256' = 'd4688428d0e99fd4f0320d14fdd6ed46445e775b25779cdea8790e6804426ac6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac2e8d36-849e-5f52-9156-c7550f9c214a",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "eth.drpc.org",
+      "pattern": "[domain-name:value = 'eth.drpc.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f643b4a6-a6d5-5244-afbb-afad1be0d6a0",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "ethereum-rpc.publicnode.com",
+      "pattern": "[domain-name:value = 'ethereum-rpc.publicnode.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--195ce270-013d-5c38-99a2-f40849cd891e",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "https://gitlab.com/test26330331/test",
+      "pattern": "[url:value = 'https://gitlab.com/test26330331/test']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--fe5e5384-0c6a-5c56-bfb5-348f745d196a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--448f3335-4f6c-5ceb-98a6-98b57958aa8c",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "I see what you did there: A look at the CloudMensis macOS spyware",
+      "published": "2022-07-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--367f612c-16c5-52ee-982f-b6ef85aa5a26",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--367f612c-16c5-52ee-982f-b6ef85aa5a26",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "b8a61adccefb13b7058e47edcd10a127c483403cf38f7ece126954e95e86f2bd",
+      "pattern": "[file:hashes.'SHA-256' = 'b8a61adccefb13b7058e47edcd10a127c483403cf38f7ece126954e95e86f2bd']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--15d2ce4b-65e5-5cb5-a1cd-ee3ddcb4f617",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ebcfbfdb-ed45-59bb-be28-7dba7dd4c4bc",
+      "created": "2026-05-03T00:00:00.000Z",
+      "modified": "2026-05-03T00:00:00.000Z",
+      "name": "정체를 알수 없는 APT 악성코드-NovaCX_Agency_Updated_2026047_091100_version_1_8.docx.lnk",
+      "published": "2026-05-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2ab9493e-eeea-5e8c-a4c8-f63f2b65d235",
+        "indicator--d95d26f6-55d4-54c1-8dff-f8e5a83c7101"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ab9493e-eeea-5e8c-a4c8-f63f2b65d235",
+      "created": "2026-05-03T00:00:00.000Z",
+      "modified": "2026-05-03T00:00:00.000Z",
+      "name": "6e36060854006f9ed029ab7547f4478f0486ba5256ce9cc9027248882deebdc7",
+      "pattern": "[file:hashes.'SHA-256' = '6e36060854006f9ed029ab7547f4478f0486ba5256ce9cc9027248882deebdc7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d95d26f6-55d4-54c1-8dff-f8e5a83c7101",
+      "created": "2026-05-03T00:00:00.000Z",
+      "modified": "2026-05-03T00:00:00.000Z",
+      "name": "totalmassage.site",
+      "pattern": "[domain-name:value = 'totalmassage.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-03T00:00:00.000Z"
+    }
+  ]
+}

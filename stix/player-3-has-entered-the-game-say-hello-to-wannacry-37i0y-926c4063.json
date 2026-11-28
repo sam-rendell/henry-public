@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--bcc73a01-163b-57ee-a888-a3b152581907",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--97a80632-e03a-52e7-9105-baa01e3438cd",
+      "created": "2017-05-12T00:00:00.000Z",
+      "modified": "2017-05-12T00:00:00.000Z",
+      "name": "Player 3 Has Entered the Game: Say Hello to 'WannaCry'",
+      "published": "2017-05-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--19284e87-7580-5cbd-a093-dcf536cd2d09",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19284e87-7580-5cbd-a093-dcf536cd2d09",
+      "created": "2017-05-12T00:00:00.000Z",
+      "modified": "2017-05-12T00:00:00.000Z",
+      "name": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+      "pattern": "[domain-name:value = 'iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2017-05-12T00:00:00.000Z",
+      "modified": "2017-05-12T00:00:00.000Z",
+      "name": "Andariel"
+    }
+  ]
+}

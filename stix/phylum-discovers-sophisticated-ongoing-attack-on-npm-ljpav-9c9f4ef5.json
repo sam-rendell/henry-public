@@ -1,0 +1,78 @@
+{
+  "type": "bundle",
+  "id": "bundle--1355b075-275e-50f3-9d89-9304f1ec55b2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4879d921-d23d-5361-8c2e-21613e647411",
+      "created": "2023-06-23T00:00:00.000Z",
+      "modified": "2023-06-23T00:00:00.000Z",
+      "name": "Phylum Discovers Sophisticated Ongoing Attack on NPM",
+      "published": "2023-06-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e1bf3f39-24a5-59be-a3e9-6a637e14df7c",
+        "indicator--a558553f-a0fe-5340-ac3a-c4bac20d08af",
+        "indicator--4844df22-b30d-5e80-94fc-d743a0049e67",
+        "indicator--495f07ab-0fb9-5388-a079-b87ed17a3f30",
+        "indicator--6e8d21ed-ef3d-52c3-8f73-389c82d47431"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1bf3f39-24a5-59be-a3e9-6a637e14df7c",
+      "created": "2023-06-23T00:00:00.000Z",
+      "modified": "2023-06-23T00:00:00.000Z",
+      "name": "bi2price.com",
+      "pattern": "[domain-name:value = 'bi2price.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a558553f-a0fe-5340-ac3a-c4bac20d08af",
+      "created": "2023-06-23T00:00:00.000Z",
+      "modified": "2023-06-23T00:00:00.000Z",
+      "name": "npmcloudjs.com",
+      "pattern": "[domain-name:value = 'npmcloudjs.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4844df22-b30d-5e80-94fc-d743a0049e67",
+      "created": "2023-06-23T00:00:00.000Z",
+      "modified": "2023-06-23T00:00:00.000Z",
+      "name": "npmjsregister.com",
+      "pattern": "[domain-name:value = 'npmjsregister.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--495f07ab-0fb9-5388-a079-b87ed17a3f30",
+      "created": "2023-06-23T00:00:00.000Z",
+      "modified": "2023-06-23T00:00:00.000Z",
+      "name": "npmrepos.com",
+      "pattern": "[domain-name:value = 'npmrepos.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e8d21ed-ef3d-52c3-8f73-389c82d47431",
+      "created": "2023-06-23T00:00:00.000Z",
+      "modified": "2023-06-23T00:00:00.000Z",
+      "name": "tradingprice.net",
+      "pattern": "[domain-name:value = 'tradingprice.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-23T00:00:00.000Z"
+    }
+  ]
+}

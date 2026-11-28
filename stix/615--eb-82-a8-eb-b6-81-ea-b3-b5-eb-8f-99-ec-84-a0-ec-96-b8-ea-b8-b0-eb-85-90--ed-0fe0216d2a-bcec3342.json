@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--5d14466c-3086-5e06-91a7-299c5b33742c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c7a4c265-9f44-5829-8aaa-d18f3d83359b",
+      "created": "2022-06-15T00:00:00.000Z",
+      "modified": "2022-06-15T00:00:00.000Z",
+      "name": "Beware of North Korean-linked hacking disguised as a presentation at the Unification Policy Forum commemorating the June 15 Inter-Korean Joint Declaration",
+      "published": "2022-06-15T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f08ffbfe-4a30-586b-b0f9-402ce4882913",
+        "indicator--bddacdd7-eb68-595d-a409-d90fd4a503fe",
+        "indicator--f42f9003-1370-5a40-b156-1f12afe6609c",
+        "indicator--eb8f2337-f7b8-58ff-aca2-9ccfcdc10607",
+        "indicator--6a2cebe4-e7d0-56df-a95d-452458b2274d",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f08ffbfe-4a30-586b-b0f9-402ce4882913",
+      "created": "2022-06-15T00:00:00.000Z",
+      "modified": "2022-06-15T00:00:00.000Z",
+      "name": "kakao.cloudfiles.epizy.com",
+      "pattern": "[domain-name:value = 'kakao.cloudfiles.epizy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bddacdd7-eb68-595d-a409-d90fd4a503fe",
+      "created": "2022-06-15T00:00:00.000Z",
+      "modified": "2022-06-15T00:00:00.000Z",
+      "name": "korea.onedviver.epizy.com",
+      "pattern": "[domain-name:value = 'korea.onedviver.epizy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f42f9003-1370-5a40-b156-1f12afe6609c",
+      "created": "2022-06-15T00:00:00.000Z",
+      "modified": "2022-06-15T00:00:00.000Z",
+      "name": "naver.cloudfiles.epizy.com",
+      "pattern": "[domain-name:value = 'naver.cloudfiles.epizy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb8f2337-f7b8-58ff-aca2-9ccfcdc10607",
+      "created": "2022-06-15T00:00:00.000Z",
+      "modified": "2022-06-15T00:00:00.000Z",
+      "name": "snu.cloudfiles.epizy.com",
+      "pattern": "[domain-name:value = 'snu.cloudfiles.epizy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a2cebe4-e7d0-56df-a95d-452458b2274d",
+      "created": "2022-06-15T00:00:00.000Z",
+      "modified": "2022-06-15T00:00:00.000Z",
+      "name": "yonsei.onedviver.epizy.com",
+      "pattern": "[domain-name:value = 'yonsei.onedviver.epizy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-06-15T00:00:00.000Z",
+      "modified": "2022-06-15T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-06-15T00:00:00.000Z",
+      "modified": "2022-06-15T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

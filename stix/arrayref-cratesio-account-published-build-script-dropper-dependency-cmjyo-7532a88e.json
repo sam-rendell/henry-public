@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--6705d0ec-83fa-50aa-aa1d-f1b255cd87d9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--81915d2f-abfe-51eb-9731-fe70741589d6",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "arrayref crates.io account published build-script dropper dependency",
+      "published": "2026-08-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--eb71cfee-9803-5f68-b4ca-ef1bc803aa09",
+        "indicator--dd107ad8-66b6-5e80-bfb3-7e33c9bd95bb",
+        "indicator--255dc344-26b6-5f8e-88e7-995f2941372f",
+        "indicator--9469ccd1-a46d-5880-80fe-ac214dce207e",
+        "indicator--00143d99-c3c7-5fa7-a0e4-3befc3f78efa",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb71cfee-9803-5f68-b4ca-ef1bc803aa09",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "23.254.165.112",
+      "pattern": "[ipv4-addr:value = '23.254.165.112']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd107ad8-66b6-5e80-bfb3-7e33c9bd95bb",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "23.254.167.107",
+      "pattern": "[ipv4-addr:value = '23.254.167.107']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--255dc344-26b6-5f8e-88e7-995f2941372f",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "23.254.167.216",
+      "pattern": "[ipv4-addr:value = '23.254.167.216']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9469ccd1-a46d-5880-80fe-ac214dce207e",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "https://23.254.165.112:9089/",
+      "pattern": "[url:value = 'https://23.254.165.112:9089/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00143d99-c3c7-5fa7-a0e4-3befc3f78efa",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "hwsrv-798836.hostwindsdns.com",
+      "pattern": "[domain-name:value = 'hwsrv-798836.hostwindsdns.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    }
+  ]
+}

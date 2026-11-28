@@ -1,0 +1,240 @@
+{
+  "type": "bundle",
+  "id": "bundle--f3cd2d8d-44f0-58cd-915f-861ce3700932",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--14f90018-247a-594f-a95b-e09a2b0a25bc",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "RoKRAT Shellcode and Steganographic Threats: Analysis and EDR Response Strategies",
+      "published": "2025-08-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--76991523-b704-53fb-bd82-5ba6f7ab5a38",
+        "indicator--a8bb9a9d-d965-5e90-b563-b6d33d24ac23",
+        "indicator--96867b14-8ef6-5c73-b089-adcb11db30dc",
+        "indicator--aa979436-645b-5cd5-ac56-b7a7ab57fa84",
+        "indicator--27fe351f-b156-5947-8b05-76b731aa4c5b",
+        "indicator--e313c151-f459-55b9-ad02-126ae00b32d3",
+        "indicator--84987d66-ae60-53f6-bc2a-5d4cbba2629b",
+        "indicator--55150040-719a-5aba-bf3a-f5910e967e01",
+        "indicator--85626dc9-60ba-5210-835a-82821bd2122c",
+        "indicator--74c06f4a-0fee-55a9-a45e-160640cb587e",
+        "indicator--4b7ee8ca-dd57-542f-8f11-5c867d1edd25",
+        "indicator--4922dbb3-f4fe-592f-bbd1-412e923ed662",
+        "indicator--5dcc4d22-928e-5d31-a266-3ea6ed08d17d",
+        "indicator--6405d9c9-9ce1-59a1-9a67-ad4259955df5",
+        "indicator--9e9bbd07-34bb-5131-b4a3-8512a3b176f9",
+        "indicator--e943aa7a-2342-5f0f-bcd6-f1dd86f6af2a",
+        "indicator--79b721cf-b648-5140-b692-2088991f4d75",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76991523-b704-53fb-bd82-5ba6f7ab5a38",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "16a8aaaf2e3125668e6bfb1705a065f9",
+      "pattern": "[file:hashes.MD5 = '16a8aaaf2e3125668e6bfb1705a065f9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8bb9a9d-d965-5e90-b563-b6d33d24ac23",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "443a00feeb3beaea02b2fbcd4302a3c9",
+      "pattern": "[file:hashes.MD5 = '443a00feeb3beaea02b2fbcd4302a3c9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96867b14-8ef6-5c73-b089-adcb11db30dc",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "5ed95cde6c29432a4f7dc48602f82734",
+      "pattern": "[file:hashes.MD5 = '5ed95cde6c29432a4f7dc48602f82734']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa979436-645b-5cd5-ac56-b7a7ab57fa84",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "64d729d0290e2c8ceaa6e38fa68e80e9",
+      "pattern": "[file:hashes.MD5 = '64d729d0290e2c8ceaa6e38fa68e80e9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27fe351f-b156-5947-8b05-76b731aa4c5b",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "90bf1f20f962d04f8ae3f936d0f9046da28a75fa2fb37f267ff0453f272c60a0",
+      "pattern": "[file:hashes.'SHA-256' = '90bf1f20f962d04f8ae3f936d0f9046da28a75fa2fb37f267ff0453f272c60a0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e313c151-f459-55b9-ad02-126ae00b32d3",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "a2ee8d2aa9f79551eb5dd8f9610ad557",
+      "pattern": "[file:hashes.MD5 = 'a2ee8d2aa9f79551eb5dd8f9610ad557']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84987d66-ae60-53f6-bc2a-5d4cbba2629b",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "ae7e18a62abb7f93b657276dcae985b9",
+      "pattern": "[file:hashes.MD5 = 'ae7e18a62abb7f93b657276dcae985b9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55150040-719a-5aba-bf3a-f5910e967e01",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "ccb6ca4cb385db50dad2e3b7c68a90ddee62398edb0fd41afdb793287cfbe8e6",
+      "pattern": "[file:hashes.'SHA-256' = 'ccb6ca4cb385db50dad2e3b7c68a90ddee62398edb0fd41afdb793287cfbe8e6']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85626dc9-60ba-5210-835a-82821bd2122c",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "d5fe744b9623a0cc7f0ef6464c5530da",
+      "pattern": "[file:hashes.MD5 = 'd5fe744b9623a0cc7f0ef6464c5530da']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74c06f4a-0fee-55a9-a45e-160640cb587e",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "e13c3a38ca58fb0fa9da753e857dd3d5",
+      "pattern": "[file:hashes.MD5 = 'e13c3a38ca58fb0fa9da753e857dd3d5']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b7ee8ca-dd57-542f-8f11-5c867d1edd25",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "e4813c34fe2327de1a94c51e630213d1",
+      "pattern": "[file:hashes.MD5 = 'e4813c34fe2327de1a94c51e630213d1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4922dbb3-f4fe-592f-bbd1-412e923ed662",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "f6d72abf9ca654a20bbaf23ea1c10a55",
+      "pattern": "[file:hashes.MD5 = 'f6d72abf9ca654a20bbaf23ea1c10a55']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5dcc4d22-928e-5d31-a266-3ea6ed08d17d",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "fd9099005f133f95a5b699ab30a2f79b",
+      "pattern": "[file:hashes.MD5 = 'fd9099005f133f95a5b699ab30a2f79b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6405d9c9-9ce1-59a1-9a67-ad4259955df5",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "leon24609@gmail.com",
+      "pattern": "[email-addr:value = 'leon24609@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e9bbd07-34bb-5131-b4a3-8512a3b176f9",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "leon91729@zoho.com",
+      "pattern": "[email-addr:value = 'leon91729@zoho.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e943aa7a-2342-5f0f-bcd6-f1dd86f6af2a",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "nusli.vakil@yandex.com",
+      "pattern": "[email-addr:value = 'nusli.vakil@yandex.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79b721cf-b648-5140-b692-2088991f4d75",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "reddy.kappeta@yandex.com",
+      "pattern": "[email-addr:value = 'reddy.kappeta@yandex.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-08-03T00:00:00.000Z",
+      "modified": "2025-08-03T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "type": "bundle",
+  "id": "bundle--100b79ca-1028-583a-8649-c065d6b10ebe",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--29576aeb-6986-5531-9321-e4f6d3423a1f",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "ReconShark disguised as Zoom access information",
+      "published": "2023-08-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0c24d82a-374c-54e1-8d13-7db0c326bbf4",
+        "indicator--6b5d2bb8-b0c9-5b62-8e5c-002434cf1f31",
+        "indicator--29e65540-80e2-5e6a-9e37-4f2104f1f034",
+        "indicator--20b19fc6-1331-50b3-8272-a3dd87255d10",
+        "indicator--383fce6f-be9c-5424-9f63-1fbe728b267d",
+        "indicator--affb9406-8a9f-5fc6-9dd0-ccefb7dc1231",
+        "indicator--331c0f84-9e88-5eb4-a4c5-9433a7f15fd9",
+        "indicator--6159f1a1-5e1e-5342-9c99-0fd34ff87f4c",
+        "indicator--190fa5bf-7a99-5730-8c0f-7f8f50c3d975",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c24d82a-374c-54e1-8d13-7db0c326bbf4",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "ea986b990b17c7ef847b7abf1b108373",
+      "pattern": "[file:hashes.MD5 = 'ea986b990b17c7ef847b7abf1b108373']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b5d2bb8-b0c9-5b62-8e5c-002434cf1f31",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "http://mngrdp.site/hiro/ca.php?na=dot_avg.gif",
+      "pattern": "[url:value = 'http://mngrdp.site/hiro/ca.php?na=dot_avg.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--29e65540-80e2-5e6a-9e37-4f2104f1f034",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "http://mngrdp.site/hiro/d.php?na=battmp",
+      "pattern": "[url:value = 'http://mngrdp.site/hiro/d.php?na=battmp']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20b19fc6-1331-50b3-8272-a3dd87255d10",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "https://mngrdp.site/hiro/ca.php?na=dot_eset.gif",
+      "pattern": "[url:value = 'https://mngrdp.site/hiro/ca.php?na=dot_eset.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--383fce6f-be9c-5424-9f63-1fbe728b267d",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "https://mngrdp.site/hiro/ca.php?na=dot_kasp.gif",
+      "pattern": "[url:value = 'https://mngrdp.site/hiro/ca.php?na=dot_kasp.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--affb9406-8a9f-5fc6-9dd0-ccefb7dc1231",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "https://mngrdp.site/hiro/r.php",
+      "pattern": "[url:value = 'https://mngrdp.site/hiro/r.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--331c0f84-9e88-5eb4-a4c5-9433a7f15fd9",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "https://mngrdp.site/hiro/re.php",
+      "pattern": "[url:value = 'https://mngrdp.site/hiro/re.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6159f1a1-5e1e-5342-9c99-0fd34ff87f4c",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "https://mngrdp.site/hiro/share.docx",
+      "pattern": "[url:value = 'https://mngrdp.site/hiro/share.docx']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--190fa5bf-7a99-5730-8c0f-7f8f50c3d975",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "mngrdp.site",
+      "pattern": "[domain-name:value = 'mngrdp.site']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

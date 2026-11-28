@@ -1,0 +1,231 @@
+{
+  "type": "bundle",
+  "id": "bundle--e7a5e0fd-225b-53ea-a67f-962d360c5796",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b293506a-f4d2-5f41-98b4-077e470d9fdc",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "Traceability: Analysis of KONNI APT organization's attack activities disguised as Korean Android chat application",
+      "published": "2019-12-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a85763e9-d565-51b3-bef6-d2c09e8477d6",
+        "indicator--4d752e68-d7b3-545e-a8f7-f804cf280313",
+        "indicator--773dc039-1388-539d-a555-0ce4d548c8f6",
+        "indicator--855e14d9-5e22-5377-9e8a-7c8987f797c6",
+        "indicator--adb8443a-55cb-52d4-87c3-565fc56ce4ea",
+        "indicator--a228b95f-80e7-596f-97ce-af98dcce3484",
+        "indicator--0fbf7d86-f69c-5fd5-bbd0-8ec22dba7adf",
+        "indicator--63e4e9ab-21ab-542c-9cae-e28ced578a6c",
+        "indicator--024243c4-a631-5b52-afda-6c8b96164c89",
+        "indicator--c1b9d2ba-16f3-5bcd-8960-610b6a3abba1",
+        "indicator--82de7440-0abc-5a29-b5fc-6df892dba41e",
+        "indicator--2b4a7c12-8d09-57e8-b7c5-cca356069e64",
+        "indicator--99a7c66d-ddd5-50a1-9f6d-6ea639b4cb55",
+        "indicator--2dcf6c9c-9e85-50b0-ac7d-a8819a612d80",
+        "indicator--235921a8-0e45-5c0f-9b6c-0fff442a45d8",
+        "indicator--cb420bf1-0b80-5405-b658-4078fb75d49a",
+        "indicator--522bd895-cd02-56c6-bd5a-a95b100da43d",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a85763e9-d565-51b3-bef6-d2c09e8477d6",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "2.56.151.8",
+      "pattern": "[ipv4-addr:value = '2.56.151.8']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d752e68-d7b3-545e-a8f7-f804cf280313",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "2487a29d1193b5f48d29df02804d8172",
+      "pattern": "[file:hashes.MD5 = '2487a29d1193b5f48d29df02804d8172']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--773dc039-1388-539d-a555-0ce4d548c8f6",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "2cbf145eb39818d2b43b8c03ddb28ddf",
+      "pattern": "[file:hashes.MD5 = '2cbf145eb39818d2b43b8c03ddb28ddf']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--855e14d9-5e22-5377-9e8a-7c8987f797c6",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "9e9745415793488ecf0774c7477bf2ae",
+      "pattern": "[file:hashes.MD5 = '9e9745415793488ecf0774c7477bf2ae']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--adb8443a-55cb-52d4-87c3-565fc56ce4ea",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "download-apks.com",
+      "pattern": "[domain-name:value = 'download-apks.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a228b95f-80e7-596f-97ce-af98dcce3484",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "downmaner15@rambler.ru",
+      "pattern": "[email-addr:value = 'downmaner15@rambler.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0fbf7d86-f69c-5fd5-bbd0-8ec22dba7adf",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "e039be15ddf7334311ee01711ba69481",
+      "pattern": "[file:hashes.MD5 = 'e039be15ddf7334311ee01711ba69481']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63e4e9ab-21ab-542c-9cae-e28ced578a6c",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "http://2.56.151.8/manager",
+      "pattern": "[url:value = 'http://2.56.151.8/manager']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--024243c4-a631-5b52-afda-6c8b96164c89",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "http://bit.ly/2cznaqd",
+      "pattern": "[url:value = 'http://bit.ly/2cznaqd']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1b9d2ba-16f3-5bcd-8960-610b6a3abba1",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "http://bit.ly/37gauoo",
+      "pattern": "[url:value = 'http://bit.ly/37gauoo']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82de7440-0abc-5a29-b5fc-6df892dba41e",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "http://download-apks.com",
+      "pattern": "[url:value = 'http://download-apks.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b4a7c12-8d09-57e8-b7c5-cca356069e64",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "http://download-apks.com/",
+      "pattern": "[url:value = 'http://download-apks.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99a7c66d-ddd5-50a1-9f6d-6ea639b4cb55",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "http://download-apks.com/kakaotalk/kakaotalk.apk",
+      "pattern": "[url:value = 'http://download-apks.com/kakaotalk/kakaotalk.apk']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2dcf6c9c-9e85-50b0-ac7d-a8819a612d80",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "http://download-apks.com/kaokaotalk/",
+      "pattern": "[url:value = 'http://download-apks.com/kaokaotalk/']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--235921a8-0e45-5c0f-9b6c-0fff442a45d8",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "http://oaass-torrent.com",
+      "pattern": "[url:value = 'http://oaass-torrent.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb420bf1-0b80-5405-b658-4078fb75d49a",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "http://oaass-torrent.com/kakaotalk.apk",
+      "pattern": "[url:value = 'http://oaass-torrent.com/kakaotalk.apk']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--522bd895-cd02-56c6-bd5a-a95b100da43d",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "oaass-torrent.com",
+      "pattern": "[domain-name:value = 'oaass-torrent.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-12-23T00:00:00.000Z",
+      "modified": "2019-12-23T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

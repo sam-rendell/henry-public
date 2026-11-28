@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--97c2b4dd-f5a9-56c6-a5cb-da4ca10e3511",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cef127e0-5f66-5771-9835-40c9f9055138",
+      "created": "2024-01-17T00:00:00.000Z",
+      "modified": "2024-01-17T00:00:00.000Z",
+      "name": "Trojan/Win.LazarLoader.C5572843 (2024.01.12.03)",
+      "published": "2024-01-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a770f4e2-99b6-5dea-b361-e180bc4e3159",
+        "indicator--eaed5c41-b900-5514-822a-747e1b1e7f69",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a770f4e2-99b6-5dea-b361-e180bc4e3159",
+      "created": "2024-01-17T00:00:00.000Z",
+      "modified": "2024-01-17T00:00:00.000Z",
+      "name": "21def97a3c5b95df1e1aeb6486881656",
+      "pattern": "[file:hashes.MD5 = '21def97a3c5b95df1e1aeb6486881656']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eaed5c41-b900-5514-822a-747e1b1e7f69",
+      "created": "2024-01-17T00:00:00.000Z",
+      "modified": "2024-01-17T00:00:00.000Z",
+      "name": "edca71eda8650a2c591c37c780b6a0c5",
+      "pattern": "[file:hashes.MD5 = 'edca71eda8650a2c591c37c780b6a0c5']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2024-01-17T00:00:00.000Z",
+      "modified": "2024-01-17T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-01-17T00:00:00.000Z",
+      "modified": "2024-01-17T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "type": "bundle",
+  "id": "bundle--f88ad774-c90f-5cd1-b493-48c343ae1345",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--59f0ccf9-a9d8-5d0f-8fbb-24566f1a7233",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "North Korea’s Contagious Interview Campaign Spreads Across 5 Ecosystems, Delivering Staged RAT Payloads",
+      "published": "2026-04-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d531bd34-2173-5145-b758-f677f48aec0a",
+        "indicator--498d7c66-1c53-5ac9-9ef5-2b052e5cdade",
+        "indicator--a9efc46f-efb8-508f-addf-24ad60c344e8",
+        "indicator--05d1fc28-09ba-558f-b104-231a1ab56eb6",
+        "indicator--bc1f159f-cc7c-5093-9efe-55e9b817bfc9",
+        "indicator--493d3a3e-4a3f-54ae-80b2-f48e3a162033",
+        "indicator--e3c1a446-2376-5bf1-89c0-76e489e45039",
+        "indicator--28db7c85-fd05-506f-a04f-4a59fb3b29a9",
+        "indicator--4bc6fad0-7826-553b-bb6d-55a4c340e2dd",
+        "indicator--ad2607f4-1abb-574f-9713-dd42425ffac6",
+        "indicator--56e4fd50-2e44-587c-b472-5c079f1f61a8",
+        "indicator--43c190c2-6dc6-5ab4-911c-84dab5c2bf3e",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d531bd34-2173-5145-b758-f677f48aec0a",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "66.45.225.94",
+      "pattern": "[ipv4-addr:value = '66.45.225.94']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--498d7c66-1c53-5ac9-9ef5-2b052e5cdade",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "7c5adef4b5aee7a4aa6e795a86f8b7d601618c3bc003f1326ca57d03ec7d6524",
+      "pattern": "[file:hashes.'SHA-256' = '7c5adef4b5aee7a4aa6e795a86f8b7d601618c3bc003f1326ca57d03ec7d6524']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9efc46f-efb8-508f-addf-24ad60c344e8",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "9a541dffb7fc18dc71dbc8523ec6c3a71c224ffeb518ae3a8d7d16377aebee58",
+      "pattern": "[file:hashes.'SHA-256' = '9a541dffb7fc18dc71dbc8523ec6c3a71c224ffeb518ae3a8d7d16377aebee58']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05d1fc28-09ba-558f-b104-231a1ab56eb6",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "aokisasaki1122@gmail.com",
+      "pattern": "[email-addr:value = 'aokisasaki1122@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc1f159f-cc7c-5093-9efe-55e9b817bfc9",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "apachelicense.vercel.app",
+      "pattern": "[domain-name:value = 'apachelicense.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--493d3a3e-4a3f-54ae-80b2-f48e3a162033",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "bb2a89001410fa5a11dea6477d4f5573130261badc67fe952cfad1174c2f0edd",
+      "pattern": "[file:hashes.'SHA-256' = 'bb2a89001410fa5a11dea6477d4f5573130261badc67fe952cfad1174c2f0edd']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3c1a446-2376-5bf1-89c0-76e489e45039",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "https://apachelicense.vercel.app/getaddress?platform=",
+      "pattern": "[url:value = 'https://apachelicense.vercel.app/getaddress?platform=']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28db7c85-fd05-506f-a04f-4a59fb3b29a9",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "logkit-tau.vercel.app",
+      "pattern": "[domain-name:value = 'logkit-tau.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4bc6fad0-7826-553b-bb6d-55a4c340e2dd",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "logkit.onrender.com",
+      "pattern": "[domain-name:value = 'logkit.onrender.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad2607f4-1abb-574f-9713-dd42425ffac6",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "ngrok-free.vercel.app",
+      "pattern": "[domain-name:value = 'ngrok-free.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56e4fd50-2e44-587c-b472-5c079f1f61a8",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "shiningup1996@gmail.com",
+      "pattern": "[email-addr:value = 'shiningup1996@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43c190c2-6dc6-5ab4-911c-84dab5c2bf3e",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "start.py",
+      "pattern": "[domain-name:value = 'start.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--980fdda5-0470-5636-94cb-760a1209ffc1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--90985246-9863-5722-a7e9-9fc5870fb648",
+      "created": "2025-05-12T00:00:00.000Z",
+      "modified": "2025-05-12T00:00:00.000Z",
+      "name": "Analysis of Kimsuky APT Group (Powershell Payloads one of them attributed to XWorm RAT)",
+      "published": "2025-05-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--24d3ea6a-bc32-543a-9ca0-1249c035df77",
+        "indicator--e43b7c85-e74b-556b-8afa-79116949457c",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24d3ea6a-bc32-543a-9ca0-1249c035df77",
+      "created": "2025-05-12T00:00:00.000Z",
+      "modified": "2025-05-12T00:00:00.000Z",
+      "name": "185.235.128.114",
+      "pattern": "[ipv4-addr:value = '185.235.128.114']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e43b7c85-e74b-556b-8afa-79116949457c",
+      "created": "2025-05-12T00:00:00.000Z",
+      "modified": "2025-05-12T00:00:00.000Z",
+      "name": "92.119.114.128",
+      "pattern": "[ipv4-addr:value = '92.119.114.128']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-05-12T00:00:00.000Z",
+      "modified": "2025-05-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

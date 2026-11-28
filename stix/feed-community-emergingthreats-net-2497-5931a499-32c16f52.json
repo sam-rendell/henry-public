@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--143f78f0-b981-5610-be33-10925bd3d68b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9141c12e-55af-55a8-9ea4-99bcfb7202c1",
+      "created": "2025-03-05T00:00:00.000Z",
+      "modified": "2025-03-05T00:00:00.000Z",
+      "name": "Ruleset Update Summary - 2025/03/05 - v10872",
+      "published": "2025-03-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5545e407-c861-51b6-818d-5df2665d998d",
+        "indicator--1b4daff5-5f89-523e-bb38-bf7a82d87e24"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5545e407-c861-51b6-818d-5df2665d998d",
+      "created": "2025-03-05T00:00:00.000Z",
+      "modified": "2025-03-05T00:00:00.000Z",
+      "name": "alchemy-api-v3.cloud",
+      "pattern": "[domain-name:value = 'alchemy-api-v3.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b4daff5-5f89-523e-bb38-bf7a82d87e24",
+      "created": "2025-03-05T00:00:00.000Z",
+      "modified": "2025-03-05T00:00:00.000Z",
+      "name": "blastapi.org",
+      "pattern": "[domain-name:value = 'blastapi.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-05T00:00:00.000Z"
+    }
+  ]
+}

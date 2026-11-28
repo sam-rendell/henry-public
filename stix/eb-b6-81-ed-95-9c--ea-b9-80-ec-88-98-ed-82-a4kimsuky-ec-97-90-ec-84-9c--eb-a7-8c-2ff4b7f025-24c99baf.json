@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--65f0b5a6-15d3-5dc8-987f-8b95bb154dc5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cb1574b0-b386-5ebb-b3a5-8d72d84c8f1a",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "Malware Created by North Korea's Kimsuky - 20241003_20134.docx.lnk (2024.10.3)",
+      "published": "2024-10-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9b161604-3403-59fa-acd7-beb11c25ecac",
+        "indicator--1d44459b-31de-5039-b269-726175049b51",
+        "indicator--9bbd3867-3163-57e1-acbf-e5dbe9a1fbe0",
+        "indicator--ee7dbf11-2af2-53fa-a8c6-b09fe8f3f434",
+        "indicator--564fff3c-a82d-551e-8be7-29ca1c35b8f0",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b161604-3403-59fa-acd7-beb11c25ecac",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "206.206.127.152",
+      "pattern": "[ipv4-addr:value = '206.206.127.152']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d44459b-31de-5039-b269-726175049b51",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "42f3e0840bde6eccd1e17b32b48d6096",
+      "pattern": "[file:hashes.MD5 = '42f3e0840bde6eccd1e17b32b48d6096']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bbd3867-3163-57e1-acbf-e5dbe9a1fbe0",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "6.6.4.1",
+      "pattern": "[ipv4-addr:value = '6.6.4.1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee7dbf11-2af2-53fa-a8c6-b09fe8f3f434",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "aaecb10ca453bec3bb95bedac6d773a593ea984509845eb7b15d8894d4b385ad",
+      "pattern": "[file:hashes.'SHA-256' = 'aaecb10ca453bec3bb95bedac6d773a593ea984509845eb7b15d8894d4b385ad']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--564fff3c-a82d-551e-8be7-29ca1c35b8f0",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "c38a378d4d9af72957183cddebb2a659d024fd0c",
+      "pattern": "[file:hashes.'SHA-1' = 'c38a378d4d9af72957183cddebb2a659d024fd0c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

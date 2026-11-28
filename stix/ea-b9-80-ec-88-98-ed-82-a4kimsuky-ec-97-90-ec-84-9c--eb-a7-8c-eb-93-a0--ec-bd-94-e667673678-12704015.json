@@ -1,0 +1,144 @@
+{
+  "type": "bundle",
+  "id": "bundle--8464db98-b819-5dff-9976-e4bf1f8f3205",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6d3b1664-defc-5d03-800b-1e35515e8710",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "Cobalt Strike Malware Created by Kimsuky - test.zip (2025.1.11)",
+      "published": "2025-01-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f8a1c2c1-4494-523a-a535-f423120922af",
+        "indicator--3ef17155-3f10-58a5-8034-d675b447b8bf",
+        "indicator--52bbd825-9878-5f0e-a0d1-b4255f3f912c",
+        "indicator--e535a81b-f6d6-5fc6-9b6a-67b0899e406b",
+        "indicator--ea27a62c-c741-5d4d-8aeb-f5590f26361d",
+        "indicator--a937c008-16ec-58c6-a104-ebfc252565be",
+        "indicator--3d7d5ca8-cfc0-5f08-bc2c-ecb589abf860",
+        "indicator--80d184cb-a45d-5385-b28d-b8d682f3aa2d",
+        "indicator--0510eb53-003e-5ba9-b63a-5c75e956cc50",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8a1c2c1-4494-523a-a535-f423120922af",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "0950e65c47b3f45d0ab1e9171aa4fa1fe31d8821",
+      "pattern": "[file:hashes.'SHA-1' = '0950e65c47b3f45d0ab1e9171aa4fa1fe31d8821']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ef17155-3f10-58a5-8034-d675b447b8bf",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "7207593087e9fc954d40c212c1d7d715",
+      "pattern": "[file:hashes.MD5 = '7207593087e9fc954d40c212c1d7d715']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52bbd825-9878-5f0e-a0d1-b4255f3f912c",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "8d3dd8b5a883a2080525a11807b2a6e1",
+      "pattern": "[file:hashes.MD5 = '8d3dd8b5a883a2080525a11807b2a6e1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e535a81b-f6d6-5fc6-9b6a-67b0899e406b",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "c-csigns.com",
+      "pattern": "[domain-name:value = 'c-csigns.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ea27a62c-c741-5d4d-8aeb-f5590f26361d",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "c2faf67cab95cba996e6b705e9579ffbc53fec55b09064308c2c38dbf6018077",
+      "pattern": "[file:hashes.'SHA-256' = 'c2faf67cab95cba996e6b705e9579ffbc53fec55b09064308c2c38dbf6018077']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a937c008-16ec-58c6-a104-ebfc252565be",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "ce13fdeb751805770de676f0b387623e590ac17c569c5bc9e81323bdd6213521",
+      "pattern": "[file:hashes.'SHA-256' = 'ce13fdeb751805770de676f0b387623e590ac17c569c5bc9e81323bdd6213521']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d7d5ca8-cfc0-5f08-bc2c-ecb589abf860",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "da3cbfad064e12c4334161a00335c0176011d0c2",
+      "pattern": "[file:hashes.'SHA-1' = 'da3cbfad064e12c4334161a00335c0176011d0c2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80d184cb-a45d-5385-b28d-b8d682f3aa2d",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "http://c-csigns.com:443/686c6c647a_b.gif",
+      "pattern": "[url:value = 'http://c-csigns.com:443/686c6c647a_b.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0510eb53-003e-5ba9-b63a-5c75e956cc50",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "hvil-telegram.org",
+      "pattern": "[domain-name:value = 'hvil-telegram.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

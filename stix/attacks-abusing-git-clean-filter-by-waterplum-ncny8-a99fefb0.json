@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--6bd3c91f-384e-5516-babb-7e3c1614c29e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b1d520e8-3438-5faf-856b-c10d0d5a3edb",
+      "created": "2026-11-25T00:00:00.000Z",
+      "modified": "2026-11-25T00:00:00.000Z",
+      "name": "Attacks abusing Git clean filter by WaterPlum",
+      "published": "2026-11-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a75e55a8-ec97-5bce-8450-36522f7cac88",
+        "indicator--4d0bf551-eaf4-5c87-81d9-c16a31de0101",
+        "indicator--a76e55b5-680d-5f7e-96bf-8d34224a7573",
+        "indicator--6ce1d98d-6240-5403-bba1-9af5e47f9d38",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a75e55a8-ec97-5bce-8450-36522f7cac88",
+      "created": "2026-11-25T00:00:00.000Z",
+      "modified": "2026-11-25T00:00:00.000Z",
+      "name": "gd-git-project.vercel.app",
+      "pattern": "[domain-name:value = 'gd-git-project.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d0bf551-eaf4-5c87-81d9-c16a31de0101",
+      "created": "2026-11-25T00:00:00.000Z",
+      "modified": "2026-11-25T00:00:00.000Z",
+      "name": "script-six-tawny.vercel.app",
+      "pattern": "[domain-name:value = 'script-six-tawny.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a76e55b5-680d-5f7e-96bf-8d34224a7573",
+      "created": "2026-11-25T00:00:00.000Z",
+      "modified": "2026-11-25T00:00:00.000Z",
+      "name": "vercelscript-1.vercel.app",
+      "pattern": "[domain-name:value = 'vercelscript-1.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ce1d98d-6240-5403-bba1-9af5e47f9d38",
+      "created": "2026-11-25T00:00:00.000Z",
+      "modified": "2026-11-25T00:00:00.000Z",
+      "name": "vercelscript.vercel.app",
+      "pattern": "[domain-name:value = 'vercelscript.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-11-25T00:00:00.000Z",
+      "modified": "2026-11-25T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

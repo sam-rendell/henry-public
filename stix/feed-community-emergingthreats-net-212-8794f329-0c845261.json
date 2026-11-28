@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--cd2afb27-e019-5038-8d71-5e2647bc8109",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f2c71fe9-9652-52e2-8b36-819d010dcaa7",
+      "created": "2022-12-19T00:00:00.000Z",
+      "modified": "2022-12-19T00:00:00.000Z",
+      "name": "Ruleset Update Summary - 2022/12/19 - v10199",
+      "published": "2022-12-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ead87c23-0ecc-5413-9f97-e58fbb5a692e",
+        "indicator--30629257-3b3a-57ca-9e27-b48095be2e8c",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ead87c23-0ecc-5413-9f97-e58fbb5a692e",
+      "created": "2022-12-19T00:00:00.000Z",
+      "modified": "2022-12-19T00:00:00.000Z",
+      "name": "cloud.prosec.ink",
+      "pattern": "[domain-name:value = 'cloud.prosec.ink']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30629257-3b3a-57ca-9e27-b48095be2e8c",
+      "created": "2022-12-19T00:00:00.000Z",
+      "modified": "2022-12-19T00:00:00.000Z",
+      "name": "cloudprotect.us.org",
+      "pattern": "[domain-name:value = 'cloudprotect.us.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2022-12-19T00:00:00.000Z",
+      "modified": "2022-12-19T00:00:00.000Z",
+      "name": "Bluenoroff"
+    }
+  ]
+}

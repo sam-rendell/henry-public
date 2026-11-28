@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--d0bebc1b-38fb-53e5-a5aa-4ed5c363a7e3",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c0aabbc2-a321-52bb-9958-357023187a68",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "Malicious Korean documents containing content about the US presidential election are being distributed.",
+      "published": "2020-11-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--95619303-8a89-5db3-a76a-e4e9ec4e1bc8",
+        "indicator--9077e86b-0c38-5040-b9b7-a51c8604cf9d",
+        "indicator--7eea48fe-a4ed-596b-b969-537f30e5d008",
+        "indicator--dbd21510-1984-5d79-a62d-98e5cbab6d28",
+        "indicator--5e6adde2-d9c0-594a-88a3-df1dbaec9523",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95619303-8a89-5db3-a76a-e4e9ec4e1bc8",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "http://xeoskin.co.kr/wp/wp-includes/SimplePie/Net/",
+      "pattern": "[url:value = 'http://xeoskin.co.kr/wp/wp-includes/SimplePie/Net/']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9077e86b-0c38-5040-b9b7-a51c8604cf9d",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "http://xeoskin.co.kr/wp/wp-includes/simplepie/net/cross.php?op=1",
+      "pattern": "[url:value = 'http://xeoskin.co.kr/wp/wp-includes/simplepie/net/cross.php?op=1']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7eea48fe-a4ed-596b-b969-537f30e5d008",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "http://xeoskin.co.kr/wp/wp-includes/simplepie/net/cross.php?op=3",
+      "pattern": "[url:value = 'http://xeoskin.co.kr/wp/wp-includes/simplepie/net/cross.php?op=3']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbd21510-1984-5d79-a62d-98e5cbab6d28",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "http://xeoskin.co.kr/wp/wp-includes/simplepie/net/suf.hta",
+      "pattern": "[url:value = 'http://xeoskin.co.kr/wp/wp-includes/simplepie/net/suf.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e6adde2-d9c0-594a-88a3-df1dbaec9523",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "xeoskin.co.kr",
+      "pattern": "[domain-name:value = 'xeoskin.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2020-11-04T00:00:00.000Z",
+      "modified": "2020-11-04T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

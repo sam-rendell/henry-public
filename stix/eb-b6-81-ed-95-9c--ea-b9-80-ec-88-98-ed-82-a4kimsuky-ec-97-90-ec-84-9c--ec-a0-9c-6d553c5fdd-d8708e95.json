@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--35ad4d26-a1de-5669-98fc-6520fee30b43",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9c89dea5-fb1f-5cbc-9069-d33a529cb1be",
+      "created": "2025-09-16T00:00:00.000Z",
+      "modified": "2025-09-16T00:00:00.000Z",
+      "name": "Malware Created by North Korean Kimsuky - ofx.txt (2025.6.11)",
+      "published": "2025-09-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f4e9bbb4-b933-5359-ae45-04b838a8374e",
+        "indicator--47e050c9-5721-5edb-ae1f-e1b613c1edf3",
+        "indicator--61c530ff-2df9-568e-8483-f3857b25d9a5",
+        "indicator--04de23a8-4424-5a37-9e34-49f07f52493c",
+        "indicator--a4bd12aa-7cd9-5277-b467-9417e7936b6c",
+        "indicator--34143d93-9b61-53a1-a871-24eed91c1a5a",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4e9bbb4-b933-5359-ae45-04b838a8374e",
+      "created": "2025-09-16T00:00:00.000Z",
+      "modified": "2025-09-16T00:00:00.000Z",
+      "name": "45.32.133.19",
+      "pattern": "[ipv4-addr:value = '45.32.133.19']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47e050c9-5721-5edb-ae1f-e1b613c1edf3",
+      "created": "2025-09-16T00:00:00.000Z",
+      "modified": "2025-09-16T00:00:00.000Z",
+      "name": "59ed600b44adc7cb5ac2156e4ff683a7d04ca6ef097678d625764efc2965d0f0",
+      "pattern": "[file:hashes.'SHA-256' = '59ed600b44adc7cb5ac2156e4ff683a7d04ca6ef097678d625764efc2965d0f0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61c530ff-2df9-568e-8483-f3857b25d9a5",
+      "created": "2025-09-16T00:00:00.000Z",
+      "modified": "2025-09-16T00:00:00.000Z",
+      "name": "6bb053ca180dcbc3e1d37b2e6ec1cdf1",
+      "pattern": "[file:hashes.MD5 = '6bb053ca180dcbc3e1d37b2e6ec1cdf1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04de23a8-4424-5a37-9e34-49f07f52493c",
+      "created": "2025-09-16T00:00:00.000Z",
+      "modified": "2025-09-16T00:00:00.000Z",
+      "name": "932f33336632a388c2d2cfb0560c7730361d7203",
+      "pattern": "[file:hashes.'SHA-1' = '932f33336632a388c2d2cfb0560c7730361d7203']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4bd12aa-7cd9-5277-b467-9417e7936b6c",
+      "created": "2025-09-16T00:00:00.000Z",
+      "modified": "2025-09-16T00:00:00.000Z",
+      "name": "https://api.github.com/repos/landjhon/world/contents/tony/",
+      "pattern": "[url:value = 'https://api.github.com/repos/landjhon/world/contents/tony/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--34143d93-9b61-53a1-a871-24eed91c1a5a",
+      "created": "2025-09-16T00:00:00.000Z",
+      "modified": "2025-09-16T00:00:00.000Z",
+      "name": "ub.com",
+      "pattern": "[domain-name:value = 'ub.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-09-16T00:00:00.000Z",
+      "modified": "2025-09-16T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-09-16T00:00:00.000Z",
+      "modified": "2025-09-16T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

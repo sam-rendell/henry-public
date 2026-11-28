@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--ca33d4e4-fabd-50f5-90fe-d934ec509f69",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--73e96964-be44-5a75-b2ed-c171b9578fb7",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "Beware of KimJongRAT Being Distributed via .hta Files",
+      "published": "2025-11-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fc90ffc9-dfcf-50cc-8570-4bc7b66b35a9",
+        "indicator--9a9307c3-dbe4-5afe-a3d7-d52d667ecb59",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc90ffc9-dfcf-50cc-8570-4bc7b66b35a9",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "40947b537b1656f5881070054922d313",
+      "pattern": "[file:hashes.MD5 = '40947b537b1656f5881070054922d313']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a9307c3-dbe4-5afe-a3d7-d52d667ecb59",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "4eb884f8f4fb8f1c675a734418917435",
+      "pattern": "[file:hashes.MD5 = '4eb884f8f4fb8f1c675a734418917435']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

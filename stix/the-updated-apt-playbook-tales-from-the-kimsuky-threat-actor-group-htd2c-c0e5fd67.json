@@ -1,0 +1,192 @@
+{
+  "type": "bundle",
+  "id": "bundle--ea826873-8750-5a4a-ab45-9babd335e753",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2f919829-9d6b-58e3-b36f-52638cc95d14",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "The Updated APT Playbook: Tales from the Kimsuky threat actor group",
+      "published": "2024-03-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6e930ebf-00c7-5a69-8c04-9eb5fa81a11e",
+        "indicator--3c3b5f07-b35e-57b7-9fcf-6bb25cea216c",
+        "indicator--6cb6ad2d-8b01-5d2a-b6c2-8419ee68c592",
+        "indicator--568a3697-a1e8-5193-84e0-0e4a6400aa7d",
+        "indicator--cd482307-b5fe-56d6-85d8-d8547ee28a49",
+        "indicator--07d1cac0-76b8-5f94-85f6-ae15999ec42f",
+        "indicator--15fa7e71-c943-5f76-8924-3c4cc3f10ccf",
+        "indicator--cf8baf5e-00a7-5857-9697-915ff94350e5",
+        "indicator--dcd7070c-fc96-551b-a128-5b19070cb957",
+        "indicator--68a8da00-61aa-5ace-8284-879acdbe87a1",
+        "indicator--6f61ba92-6410-5fe8-a4c1-c036019da197",
+        "indicator--40aea6d5-76fb-5756-a347-d59bacbc0699",
+        "indicator--5051cd6e-1bb3-5f19-8cf9-9fff0b4ee11c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e930ebf-00c7-5a69-8c04-9eb5fa81a11e",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "00701111.000webhostapp.com",
+      "pattern": "[domain-name:value = '00701111.000webhostapp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c3b5f07-b35e-57b7-9fcf-6bb25cea216c",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "5c7b2705155023e6e438399d895d30bf924e0547",
+      "pattern": "[file:hashes.'SHA-1' = '5c7b2705155023e6e438399d895d30bf924e0547']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6cb6ad2d-8b01-5d2a-b6c2-8419ee68c592",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "71db2ae9c36403cec1fd38864d64f239",
+      "pattern": "[file:hashes.MD5 = '71db2ae9c36403cec1fd38864d64f239']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--568a3697-a1e8-5193-84e0-0e4a6400aa7d",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "b5224224fdbabdea53a91a96e9f816c6f9a8708c",
+      "pattern": "[file:hashes.'SHA-1' = 'b5224224fdbabdea53a91a96e9f816c6f9a8708c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd482307-b5fe-56d6-85d8-d8547ee28a49",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "c62677543eeb50e0def44fc75009a7748cdbedd0a3ccf62f50d7f219f6a5aa05",
+      "pattern": "[file:hashes.'SHA-256' = 'c62677543eeb50e0def44fc75009a7748cdbedd0a3ccf62f50d7f219f6a5aa05']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07d1cac0-76b8-5f94-85f6-ae15999ec42f",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "d4fa57f9c9e35222a8cacddc79055c1d76907fb9",
+      "pattern": "[file:hashes.'SHA-1' = 'd4fa57f9c9e35222a8cacddc79055c1d76907fb9']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15fa7e71-c943-5f76-8924-3c4cc3f10ccf",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "da79eea1198a1a10e2ffd50fd949521632d8f252fb1aadb57a45218482b9fd89",
+      "pattern": "[file:hashes.'SHA-256' = 'da79eea1198a1a10e2ffd50fd949521632d8f252fb1aadb57a45218482b9fd89']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf8baf5e-00a7-5857-9697-915ff94350e5",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "e8000ddfddbe120b5f2fb3677abbad901615d1abd01a0de204fade5d2dd5ad0d",
+      "pattern": "[file:hashes.'SHA-256' = 'e8000ddfddbe120b5f2fb3677abbad901615d1abd01a0de204fade5d2dd5ad0d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcd7070c-fc96-551b-a128-5b19070cb957",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "f35b05779e9538cec363ca37ab38e287",
+      "pattern": "[file:hashes.MD5 = 'f35b05779e9538cec363ca37ab38e287']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68a8da00-61aa-5ace-8284-879acdbe87a1",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "gosiweb.gosiclass.com",
+      "pattern": "[domain-name:value = 'gosiweb.gosiclass.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f61ba92-6410-5fe8-a4c1-c036019da197",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "http://gosiweb.gosiclass.com/m/gnu/convert/html/com/list.php?query=6",
+      "pattern": "[url:value = 'http://gosiweb.gosiclass.com/m/gnu/convert/html/com/list.php?query=6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40aea6d5-76fb-5756-a347-d59bacbc0699",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "https://niscarea.com/in.php?cn=[base64]&fn=[datetime]",
+      "pattern": "[url:value = 'https://niscarea.com/in.php?cn=[base64]&fn=[datetime]']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5051cd6e-1bb3-5f19-8cf9-9fff0b4ee11c",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "niscarea.com",
+      "pattern": "[domain-name:value = 'niscarea.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

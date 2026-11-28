@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--0e785eb6-6b4b-5a2e-b81b-e2ded592a82e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--eebfae88-338d-50b7-8e96-3b6a9bc2c9a1",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "Malicious MSC document disguised as content about North Korean suicide drones",
+      "published": "2024-09-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2ef50fb1-e5c1-5ec5-9eaa-33a879fdd0f3",
+        "indicator--cf367227-cc26-5492-a6f0-d4a5e58451c0",
+        "indicator--cea0d549-09ca-5024-b6cf-6e0a361ea2b7",
+        "indicator--79b392f3-360f-56ac-83d1-e6e4210be30b",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ef50fb1-e5c1-5ec5-9eaa-33a879fdd0f3",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=sam1",
+      "pattern": "[url:value = 'https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=sam1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf367227-cc26-5492-a6f0-d4a5e58451c0",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=sam2",
+      "pattern": "[url:value = 'https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=sam2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cea0d549-09ca-5024-b6cf-6e0a361ea2b7",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=xam1",
+      "pattern": "[url:value = 'https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.php?na=xam1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79b392f3-360f-56ac-83d1-e6e4210be30b",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "petssecondchance.larcity.dev",
+      "pattern": "[domain-name:value = 'petssecondchance.larcity.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

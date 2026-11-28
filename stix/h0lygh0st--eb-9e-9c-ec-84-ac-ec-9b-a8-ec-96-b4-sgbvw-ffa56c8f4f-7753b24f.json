@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--c0aaa29a-e810-5810-bc41-89dea52c5e4b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bc2c828d-ec51-5db5-9315-b4867db2e9b6",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "H0lyGh0st ransomware",
+      "published": "2022-08-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--15ba2028-8751-52a4-9b49-e003ffde3987",
+        "indicator--74506c74-4738-5363-8fb4-ce87f9f94c16",
+        "indicator--ee8de56b-a004-5df6-b169-17c620e0ebd3",
+        "indicator--5535471b-56ca-5812-aa8a-76589fd9774a",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15ba2028-8751-52a4-9b49-e003ffde3987",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "99fc54786a72f32fd44c7391c2171ca31e72ca52725c68e2dde94d04c286fccd",
+      "pattern": "[file:hashes.'SHA-256' = '99fc54786a72f32fd44c7391c2171ca31e72ca52725c68e2dde94d04c286fccd']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74506c74-4738-5363-8fb4-ce87f9f94c16",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "bea866b327a2dc2aa104b7ad7307008919c06620771ec3715a059e675d9f40af",
+      "pattern": "[file:hashes.'SHA-256' = 'bea866b327a2dc2aa104b7ad7307008919c06620771ec3715a059e675d9f40af']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee8de56b-a004-5df6-b169-17c620e0ebd3",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "f8fc2445a9814ca8cf48a979bff7f182d6538f4d1ff438cf259268e8b4b76f86",
+      "pattern": "[file:hashes.'SHA-256' = 'f8fc2445a9814ca8cf48a979bff7f182d6538f4d1ff438cf259268e8b4b76f86']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5535471b-56ca-5812-aa8a-76589fd9774a",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "holyghost0228@outlook.com",
+      "pattern": "[email-addr:value = 'holyghost0228@outlook.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "Andariel"
+    }
+  ]
+}

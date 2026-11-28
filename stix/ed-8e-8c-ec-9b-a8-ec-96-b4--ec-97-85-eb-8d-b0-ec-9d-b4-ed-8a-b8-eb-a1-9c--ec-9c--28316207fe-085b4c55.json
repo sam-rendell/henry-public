@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--f9c2153c-3437-576c-a500-4e5144607299",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e5aa89a2-7d81-5631-9ff8-58629e469005",
+      "created": "2022-07-08T00:00:00.000Z",
+      "modified": "2022-07-08T00:00:00.000Z",
+      "name": "Dropper malware disguised as a firmware update",
+      "published": "2022-07-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c37522e4-2586-5110-9ca8-513510c19bea",
+        "indicator--797351c3-c914-51d2-b805-ed90923f44d3",
+        "indicator--94b52e73-fe3d-56a5-904b-e9e065984a83",
+        "indicator--5136fd1c-b06c-5166-a228-cc18478ef62a",
+        "indicator--3f081fd0-3963-51bb-bf5c-71b3d52dbe83",
+        "indicator--3d983c34-e6f2-5dde-9cbc-a4b65f08534a",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c37522e4-2586-5110-9ca8-513510c19bea",
+      "created": "2022-07-08T00:00:00.000Z",
+      "modified": "2022-07-08T00:00:00.000Z",
+      "name": "851e33373114fef45d0fe28c6934fa73",
+      "pattern": "[file:hashes.MD5 = '851e33373114fef45d0fe28c6934fa73']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--797351c3-c914-51d2-b805-ed90923f44d3",
+      "created": "2022-07-08T00:00:00.000Z",
+      "modified": "2022-07-08T00:00:00.000Z",
+      "name": "9ac572bdca96a833a40edcaa91e04c2b",
+      "pattern": "[file:hashes.MD5 = '9ac572bdca96a833a40edcaa91e04c2b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94b52e73-fe3d-56a5-904b-e9e065984a83",
+      "created": "2022-07-08T00:00:00.000Z",
+      "modified": "2022-07-08T00:00:00.000Z",
+      "name": "e0ea745b9d6fe7c222a0ee4962905f9cea3754e7b587274ec7ccef59b3825d9f",
+      "pattern": "[file:hashes.'SHA-256' = 'e0ea745b9d6fe7c222a0ee4962905f9cea3754e7b587274ec7ccef59b3825d9f']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5136fd1c-b06c-5166-a228-cc18478ef62a",
+      "created": "2022-07-08T00:00:00.000Z",
+      "modified": "2022-07-08T00:00:00.000Z",
+      "name": "e240465ca0c31373dc7f1af2bfc08bda45a45aaf4466c6a15d3f16f1182147ea",
+      "pattern": "[file:hashes.'SHA-256' = 'e240465ca0c31373dc7f1af2bfc08bda45a45aaf4466c6a15d3f16f1182147ea']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f081fd0-3963-51bb-bf5c-71b3d52dbe83",
+      "created": "2022-07-08T00:00:00.000Z",
+      "modified": "2022-07-08T00:00:00.000Z",
+      "name": "fedra.p-e.kr",
+      "pattern": "[domain-name:value = 'fedra.p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d983c34-e6f2-5dde-9cbc-a4b65f08534a",
+      "created": "2022-07-08T00:00:00.000Z",
+      "modified": "2022-07-08T00:00:00.000Z",
+      "name": "leomin.dothome.co.kr",
+      "pattern": "[domain-name:value = 'leomin.dothome.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2022-07-08T00:00:00.000Z",
+      "modified": "2022-07-08T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

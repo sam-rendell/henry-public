@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--2ceca708-8ed0-57ce-8792-0f2b85ef86c0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2b73ee8b-d812-53a7-98cc-2eeab5a9f3f4",
+      "created": "2026-06-18T00:00:00.000Z",
+      "modified": "2026-06-18T00:00:00.000Z",
+      "name": "Bybit Heist Case Study: When Billions Vanish",
+      "published": "2026-06-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--363b998e-20e4-5292-b3ac-af25f0a4ffb0",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--363b998e-20e4-5292-b3ac-af25f0a4ffb0",
+      "created": "2026-06-18T00:00:00.000Z",
+      "modified": "2026-06-18T00:00:00.000Z",
+      "name": "getstockprice.com",
+      "pattern": "[domain-name:value = 'getstockprice.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-06-18T00:00:00.000Z",
+      "modified": "2026-06-18T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-06-18T00:00:00.000Z",
+      "modified": "2026-06-18T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

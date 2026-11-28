@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--d5f7b430-af3c-50da-8e6d-0da9eb374cbc",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a151a3d7-af44-551b-8bb7-956f012b6902",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "The operator sent me their hot-patch: capturing PolinRider's py-clean v3 over a live Socket.IO command",
+      "published": "2026-11-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+        "indicator--abb76367-bd90-52f6-ab31-615fab05821f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abb76367-bd90-52f6-ab31-615fab05821f",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "95.135.181.84",
+      "pattern": "[ipv4-addr:value = '95.135.181.84']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--32d3462b-ae81-5d47-bae2-2db89969ce06",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4b8eae07-3b55-5b50-a8cf-47727071d594",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "EtherHiding: The trojan in your toolchain",
+      "published": "2026-03-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fbd5361f-82c8-5612-9430-2abad116e583",
+        "indicator--a1254863-d786-5ac4-9f4d-07dd9f1590b3",
+        "indicator--caf50b71-b26e-5107-b907-b993c35dd460",
+        "indicator--a092d305-5dd6-52d0-a0df-04f65da1b967",
+        "indicator--cf5bb16c-c643-5505-bb72-f252355c9c7b",
+        "indicator--a66bccc0-d1a3-548a-aafe-1741d4fbddbc",
+        "indicator--1e545977-54da-5ed2-8b0a-352f9ec349f7",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbd5361f-82c8-5612-9430-2abad116e583",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "136.0.9.8",
+      "pattern": "[ipv4-addr:value = '136.0.9.8']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1254863-d786-5ac4-9f4d-07dd9f1590b3",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "166.88.4.2",
+      "pattern": "[ipv4-addr:value = '166.88.4.2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--caf50b71-b26e-5107-b907-b993c35dd460",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "23.27.202.143",
+      "pattern": "[ipv4-addr:value = '23.27.202.143']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a092d305-5dd6-52d0-a0df-04f65da1b967",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "23.27.202.27",
+      "pattern": "[ipv4-addr:value = '23.27.202.27']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf5bb16c-c643-5505-bb72-f252355c9c7b",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "7237310e076459d2fce2f531941b5920e451f390a8b8e633787b62b68b1315d5",
+      "pattern": "[file:hashes.'SHA-256' = '7237310e076459d2fce2f531941b5920e451f390a8b8e633787b62b68b1315d5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a66bccc0-d1a3-548a-aafe-1741d4fbddbc",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "91822e59bd642f8e6f321011d0fb45b8a5f0854547ea898dead5d5af1db3ed9b",
+      "pattern": "[file:hashes.'SHA-256' = '91822e59bd642f8e6f321011d0fb45b8a5f0854547ea898dead5d5af1db3ed9b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e545977-54da-5ed2-8b0a-352f9ec349f7",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "d043f264ff5216fa724cad2d35ba4d895c43e295df72be6d46c07a3a46cfbd62",
+      "pattern": "[file:hashes.'SHA-256' = 'd043f264ff5216fa724cad2d35ba4d895c43e295df72be6d46c07a3a46cfbd62']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

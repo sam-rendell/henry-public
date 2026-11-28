@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--68730c26-feca-5e7d-af79-36c4d5276f93",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c3cbaa32-145d-554a-86f1-33bd731187cf",
+      "created": "2026-07-09T00:00:00.000Z",
+      "modified": "2026-07-09T00:00:00.000Z",
+      "name": "nodemon-sudo: an npm Backdoor With No Install Script",
+      "published": "2026-07-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--f5de8ace-9f0a-5dfb-ac5b-c2ceb556ddb7",
+        "indicator--a9af65d6-b548-502b-b68d-a9e75ffb074e",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5de8ace-9f0a-5dfb-ac5b-c2ceb556ddb7",
+      "created": "2026-07-09T00:00:00.000Z",
+      "modified": "2026-07-09T00:00:00.000Z",
+      "name": "hello@jsonspack.com",
+      "pattern": "[email-addr:value = 'hello@jsonspack.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9af65d6-b548-502b-b68d-a9e75ffb074e",
+      "created": "2026-07-09T00:00:00.000Z",
+      "modified": "2026-07-09T00:00:00.000Z",
+      "name": "jsonspack.com",
+      "pattern": "[domain-name:value = 'jsonspack.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-07-09T00:00:00.000Z",
+      "modified": "2026-07-09T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--510f2a3f-28b0-5b8a-a00a-de82ac6c321d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7edb3ace-f351-5615-bdd0-c44ffd9d3a4e",
+      "created": "2023-09-13T00:00:00.000Z",
+      "modified": "2023-09-13T00:00:00.000Z",
+      "name": "CoinEx",
+      "published": "2023-09-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--03772570-312b-537b-9d91-e501e7b9c969",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03772570-312b-537b-9d91-e501e7b9c969",
+      "created": "2023-09-13T00:00:00.000Z",
+      "modified": "2023-09-13T00:00:00.000Z",
+      "name": "a9f3672d7ad7a1e4592702d73b220cbc61db1fa17f89a56131d965bc03959913",
+      "pattern": "[file:hashes.'SHA-256' = 'a9f3672d7ad7a1e4592702d73b220cbc61db1fa17f89a56131d965bc03959913']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-09-13T00:00:00.000Z",
+      "modified": "2023-09-13T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2023-09-13T00:00:00.000Z",
+      "modified": "2023-09-13T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

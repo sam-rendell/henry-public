@@ -1,0 +1,144 @@
+{
+  "type": "bundle",
+  "id": "bundle--5d6cd027-d5f7-56a0-a64b-f3307fc0950d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dae05880-da37-5b47-87d5-047a52b2adb1",
+      "created": "2019-11-20T00:00:00.000Z",
+      "modified": "2019-11-20T00:00:00.000Z",
+      "name": "Mac Backdoor Linked to Lazarus Targets Korean Users",
+      "published": "2019-11-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--317e6c99-3010-5c75-b4aa-94cc16c25e89",
+        "indicator--ece6b07f-e626-5839-bae0-db792b86a9a9",
+        "indicator--731efba0-d8c6-5a70-8b02-7070ab205d82",
+        "indicator--a1d8662f-2b11-549c-bc28-e06b5af9119e",
+        "indicator--61f9c931-494a-5eea-a57b-556ecf5e49a4",
+        "indicator--2118694d-5af7-5a30-9613-3d5266856e0c",
+        "indicator--c2f721b5-affb-5c81-baca-cc7f7c5d80dd",
+        "indicator--d3e9ce2f-be19-55cb-8be0-be4c04b770ee",
+        "indicator--3a7f2b4b-7b6e-5af9-8df1-699c37437cd9",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--317e6c99-3010-5c75-b4aa-94cc16c25e89",
+      "created": "2019-11-20T00:00:00.000Z",
+      "modified": "2019-11-20T00:00:00.000Z",
+      "name": "6f7a5f1d52d3bfc6f175bf2bbb665e4bd99b0453e2d2e27712fe9b71c55962dc",
+      "pattern": "[file:hashes.'SHA-256' = '6f7a5f1d52d3bfc6f175bf2bbb665e4bd99b0453e2d2e27712fe9b71c55962dc']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ece6b07f-e626-5839-bae0-db792b86a9a9",
+      "created": "2019-11-20T00:00:00.000Z",
+      "modified": "2019-11-20T00:00:00.000Z",
+      "name": "735365ef9aa6cca946cfef9a4b85f68e7f9f03011da0cf5f5ab517a381e40d02",
+      "pattern": "[file:hashes.'SHA-256' = '735365ef9aa6cca946cfef9a4b85f68e7f9f03011da0cf5f5ab517a381e40d02']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--731efba0-d8c6-5a70-8b02-7070ab205d82",
+      "created": "2019-11-20T00:00:00.000Z",
+      "modified": "2019-11-20T00:00:00.000Z",
+      "name": "crabbedly.club",
+      "pattern": "[domain-name:value = 'crabbedly.club']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1d8662f-2b11-549c-bc28-e06b5af9119e",
+      "created": "2019-11-20T00:00:00.000Z",
+      "modified": "2019-11-20T00:00:00.000Z",
+      "name": "craypot.live",
+      "pattern": "[domain-name:value = 'craypot.live']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61f9c931-494a-5eea-a57b-556ecf5e49a4",
+      "created": "2019-11-20T00:00:00.000Z",
+      "modified": "2019-11-20T00:00:00.000Z",
+      "name": "d91c233b2f1177357387c29d92bd3f29fab7b90760e59a893a0f447ef2cb4715",
+      "pattern": "[file:hashes.'SHA-256' = 'd91c233b2f1177357387c29d92bd3f29fab7b90760e59a893a0f447ef2cb4715']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2118694d-5af7-5a30-9613-3d5266856e0c",
+      "created": "2019-11-20T00:00:00.000Z",
+      "modified": "2019-11-20T00:00:00.000Z",
+      "name": "https://crabbedly.club/board.php",
+      "pattern": "[url:value = 'https://crabbedly.club/board.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2f721b5-affb-5c81-baca-cc7f7c5d80dd",
+      "created": "2019-11-20T00:00:00.000Z",
+      "modified": "2019-11-20T00:00:00.000Z",
+      "name": "https://craypot.live/board.php",
+      "pattern": "[url:value = 'https://craypot.live/board.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3e9ce2f-be19-55cb-8be0-be4c04b770ee",
+      "created": "2019-11-20T00:00:00.000Z",
+      "modified": "2019-11-20T00:00:00.000Z",
+      "name": "https://indagator.club/board.php",
+      "pattern": "[url:value = 'https://indagator.club/board.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a7f2b4b-7b6e-5af9-8df1-699c37437cd9",
+      "created": "2019-11-20T00:00:00.000Z",
+      "modified": "2019-11-20T00:00:00.000Z",
+      "name": "indagator.club",
+      "pattern": "[domain-name:value = 'indagator.club']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2019-11-20T00:00:00.000Z",
+      "modified": "2019-11-20T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2019-11-20T00:00:00.000Z",
+      "modified": "2019-11-20T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

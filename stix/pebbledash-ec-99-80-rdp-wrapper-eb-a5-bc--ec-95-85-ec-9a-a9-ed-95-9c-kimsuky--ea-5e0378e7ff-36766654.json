@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--79eead5e-af5b-5f35-912b-84b339fe0a15",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5d9cb55d-f012-5f60-a78c-34b16eefce72",
+      "created": "2024-10-23T00:00:00.000Z",
+      "modified": "2024-10-23T00:00:00.000Z",
+      "name": "Analysis of Recent Kimsuky Attacks Abusing PebbleDash and RDP Wrapper",
+      "published": "2024-10-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c05cbade-5e8c-5ed7-b325-3e88978e48db",
+        "indicator--9b161604-3403-59fa-acd7-beb11c25ecac",
+        "indicator--9880d7a4-9503-5889-8f22-f2fd22eb7524",
+        "indicator--fb7be872-6332-5a53-b81c-f80c769ec804",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c05cbade-5e8c-5ed7-b325-3e88978e48db",
+      "created": "2024-10-23T00:00:00.000Z",
+      "modified": "2024-10-23T00:00:00.000Z",
+      "name": "0993cf18121be84f5b1511318df80f44",
+      "pattern": "[file:hashes.MD5 = '0993cf18121be84f5b1511318df80f44']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b161604-3403-59fa-acd7-beb11c25ecac",
+      "created": "2024-10-23T00:00:00.000Z",
+      "modified": "2024-10-23T00:00:00.000Z",
+      "name": "206.206.127.152",
+      "pattern": "[ipv4-addr:value = '206.206.127.152']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9880d7a4-9503-5889-8f22-f2fd22eb7524",
+      "created": "2024-10-23T00:00:00.000Z",
+      "modified": "2024-10-23T00:00:00.000Z",
+      "name": "216.107.137.73",
+      "pattern": "[ipv4-addr:value = '216.107.137.73']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb7be872-6332-5a53-b81c-f80c769ec804",
+      "created": "2024-10-23T00:00:00.000Z",
+      "modified": "2024-10-23T00:00:00.000Z",
+      "name": "64.49.14.181",
+      "pattern": "[ipv4-addr:value = '64.49.14.181']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-10-23T00:00:00.000Z",
+      "modified": "2024-10-23T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

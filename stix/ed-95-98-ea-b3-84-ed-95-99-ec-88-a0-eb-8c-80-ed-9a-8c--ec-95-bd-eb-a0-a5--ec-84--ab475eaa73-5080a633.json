@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--0683da7c-81e0-5d96-b65f-d89d1872d469",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7568e6fb-63e3-581d-82ac-0bf5af89236d",
+      "created": "2021-06-30T00:00:00.000Z",
+      "modified": "2021-06-30T00:00:00.000Z",
+      "name": "Word malware disguised as a summer conference bio template is being distributed.",
+      "published": "2021-06-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2f1b906e-086e-5922-a891-378900109500",
+        "indicator--4670fa0a-e5f4-58f5-a578-ba7505313140",
+        "indicator--596272fc-a189-55db-a245-44a036cbb729",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f1b906e-086e-5922-a891-378900109500",
+      "created": "2021-06-30T00:00:00.000Z",
+      "modified": "2021-06-30T00:00:00.000Z",
+      "name": "daewon3765.cafe24.com",
+      "pattern": "[domain-name:value = 'daewon3765.cafe24.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4670fa0a-e5f4-58f5-a578-ba7505313140",
+      "created": "2021-06-30T00:00:00.000Z",
+      "modified": "2021-06-30T00:00:00.000Z",
+      "name": "http://daewon3765.cafe24.com/about/post/info.php",
+      "pattern": "[url:value = 'http://daewon3765.cafe24.com/about/post/info.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--596272fc-a189-55db-a245-44a036cbb729",
+      "created": "2021-06-30T00:00:00.000Z",
+      "modified": "2021-06-30T00:00:00.000Z",
+      "name": "https://smyun0272.blogspot.com/2021/06/dootakim.html",
+      "pattern": "[url:value = 'https://smyun0272.blogspot.com/2021/06/dootakim.html']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2021-06-30T00:00:00.000Z",
+      "modified": "2021-06-30T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--56977aa6-652a-53ed-bc48-baf40ed1712c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fd107dca-90d2-5b1c-8d5a-2039379973da",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "3CX Supply Chain Attack",
+      "published": "2023-03-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5dfcc031-315b-5145-860a-6c6562643c1d",
+        "indicator--407e75ba-7dbd-5c35-98a9-c5ae61284461",
+        "indicator--108b76fc-d956-5ad8-8043-143c3a174336",
+        "indicator--55607937-2963-5b02-8835-49b5b605fc1e",
+        "indicator--617e87b2-fed0-5335-9ff9-d12bd96b0f7c",
+        "indicator--65b33f1f-af1f-5df1-990b-3f6ff22e6a18",
+        "indicator--ad15fe2b-9dc7-5d06-98d9-15f416ada3d5",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5dfcc031-315b-5145-860a-6c6562643c1d",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "11be1803e2e307b647a8a7e02d128335c448ff741bf06bf52b332e0bbf423b03",
+      "pattern": "[file:hashes.'SHA-256' = '11be1803e2e307b647a8a7e02d128335c448ff741bf06bf52b332e0bbf423b03']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--407e75ba-7dbd-5c35-98a9-c5ae61284461",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "59e1edf4d82fae4978e97512b0331b7eb21dd4b838b850ba46794d9c7a2c0983",
+      "pattern": "[file:hashes.'SHA-256' = '59e1edf4d82fae4978e97512b0331b7eb21dd4b838b850ba46794d9c7a2c0983']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--108b76fc-d956-5ad8-8043-143c3a174336",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "7986bbaee8940da11ce089383521ab420c443ab7b15ed42aed91fd31ce833896",
+      "pattern": "[file:hashes.'SHA-256' = '7986bbaee8940da11ce089383521ab420c443ab7b15ed42aed91fd31ce833896']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55607937-2963-5b02-8835-49b5b605fc1e",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "b56279136d816a11cf4db9fc1b249da04b3fa3aef4ba709b20cdfbe572394812",
+      "pattern": "[file:hashes.'SHA-256' = 'b56279136d816a11cf4db9fc1b249da04b3fa3aef4ba709b20cdfbe572394812']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--617e87b2-fed0-5335-9ff9-d12bd96b0f7c",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "f47c883f59a4802514c57680de3f41f690871e26f250c6e890651ba71027e4d3",
+      "pattern": "[file:hashes.'SHA-256' = 'f47c883f59a4802514c57680de3f41f690871e26f250c6e890651ba71027e4d3']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65b33f1f-af1f-5df1-990b-3f6ff22e6a18",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "https://pbxsources.com/exchange",
+      "pattern": "[url:value = 'https://pbxsources.com/exchange']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad15fe2b-9dc7-5d06-98d9-15f416ada3d5",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "pbxsources.com",
+      "pattern": "[domain-name:value = 'pbxsources.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

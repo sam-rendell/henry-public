@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--24aba242-5cbc-5e22-8a89-aa5b6d1c039a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--95e63a2a-40fe-580d-ad92-b3550f927a68",
+      "created": "2026-11-19T00:00:00.000Z",
+      "modified": "2026-11-19T00:00:00.000Z",
+      "name": "Silent Push Exposes North Korean Fake Construction Company",
+      "published": "2026-11-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a9d4c876-26a9-508f-b85d-a3c27c73cba4",
+        "indicator--1e257e47-ccea-509a-a23e-6cbe3732bea5",
+        "indicator--dcbc2ee6-b17f-5bb8-b5e0-05dc8ad8bdcd",
+        "indicator--63205a7b-7b7e-5c60-a8d4-91833bbe4c82",
+        "indicator--cf0099cf-4040-5fb6-ac1f-4c706526d9b6",
+        "indicator--aa78c005-0e18-5f6e-b64d-7acf5866225c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9d4c876-26a9-508f-b85d-a3c27c73cba4",
+      "created": "2026-11-19T00:00:00.000Z",
+      "modified": "2026-11-19T00:00:00.000Z",
+      "name": "devtop0109@gmail.com",
+      "pattern": "[email-addr:value = 'devtop0109@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e257e47-ccea-509a-a23e-6cbe3732bea5",
+      "created": "2026-11-19T00:00:00.000Z",
+      "modified": "2026-11-19T00:00:00.000Z",
+      "name": "gofile.io",
+      "pattern": "[domain-name:value = 'gofile.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcbc2ee6-b17f-5bb8-b5e0-05dc8ad8bdcd",
+      "created": "2026-11-19T00:00:00.000Z",
+      "modified": "2026-11-19T00:00:00.000Z",
+      "name": "http://t.me/thegreathouse19",
+      "pattern": "[url:value = 'http://t.me/thegreathouse19']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63205a7b-7b7e-5c60-a8d4-91833bbe4c82",
+      "created": "2026-11-19T00:00:00.000Z",
+      "modified": "2026-11-19T00:00:00.000Z",
+      "name": "https://t.me/thegreathouse19",
+      "pattern": "[url:value = 'https://t.me/thegreathouse19']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf0099cf-4040-5fb6-ac1f-4c706526d9b6",
+      "created": "2026-11-19T00:00:00.000Z",
+      "modified": "2026-11-19T00:00:00.000Z",
+      "name": "james@thegreathouse.us",
+      "pattern": "[email-addr:value = 'james@thegreathouse.us']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa78c005-0e18-5f6e-b64d-7acf5866225c",
+      "created": "2026-11-19T00:00:00.000Z",
+      "modified": "2026-11-19T00:00:00.000Z",
+      "name": "thegreathouse.us",
+      "pattern": "[domain-name:value = 'thegreathouse.us']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-11-19T00:00:00.000Z",
+      "modified": "2026-11-19T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-11-19T00:00:00.000Z",
+      "modified": "2026-11-19T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--4b1c146d-71f6-5687-afe9-713b30dbd102",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--711ced87-e7bf-581c-876d-df2f07855c9b",
+      "created": "2022-08-18T00:00:00.000Z",
+      "modified": "2022-08-18T00:00:00.000Z",
+      "name": "Detecting Embedded Content in OOXML Documents",
+      "published": "2022-08-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--250c31ee-3da7-527b-a32a-28db75c77430",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--250c31ee-3da7-527b-a32a-28db75c77430",
+      "created": "2022-08-18T00:00:00.000Z",
+      "modified": "2022-08-18T00:00:00.000Z",
+      "name": "397ba1d0601558dfe34cd5aafaedd18e",
+      "pattern": "[file:hashes.MD5 = '397ba1d0601558dfe34cd5aafaedd18e']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-08-18T00:00:00.000Z",
+      "modified": "2022-08-18T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-08-18T00:00:00.000Z",
+      "modified": "2022-08-18T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

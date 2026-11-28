@@ -1,0 +1,144 @@
+{
+  "type": "bundle",
+  "id": "bundle--c7b97576-5f26-5cee-b32a-72f2ab24f72b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--92a400ec-0ca0-5552-be2d-a4d5563bc2f2",
+      "created": "2024-11-18T00:00:00.000Z",
+      "modified": "2024-11-18T00:00:00.000Z",
+      "name": "Malware Created by North Korean APT Kimsuky Disguised as a Zoom Meeting (2024.9.28)",
+      "published": "2024-11-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--873b4e5d-5b25-56e0-b8ff-ec95903e00d0",
+        "indicator--cc52fde2-2c23-5c6e-be07-9075dd8324d9",
+        "indicator--6c5d8831-c533-5ca8-8826-e8ec214743d9",
+        "indicator--f767da7e-5e50-58d9-a6b5-19800b2c3f25",
+        "indicator--8174c81f-7329-574e-b5ff-c7afc333dc26",
+        "indicator--662e0986-17e1-5129-aacd-29072fa16b04",
+        "indicator--dfa3a9c1-2409-5a02-b17b-cc00af558d95",
+        "indicator--5b87ebe8-eb31-5e3c-84c9-160ae6bb819a",
+        "indicator--694c1b82-1fb9-592c-8343-bda9006c0c05",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--873b4e5d-5b25-56e0-b8ff-ec95903e00d0",
+      "created": "2024-11-18T00:00:00.000Z",
+      "modified": "2024-11-18T00:00:00.000Z",
+      "name": "342c285efb8798fcba80d695cafc9ae1e097cecc72e01f25df85e4210e9fd638",
+      "pattern": "[file:hashes.'SHA-256' = '342c285efb8798fcba80d695cafc9ae1e097cecc72e01f25df85e4210e9fd638']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc52fde2-2c23-5c6e-be07-9075dd8324d9",
+      "created": "2024-11-18T00:00:00.000Z",
+      "modified": "2024-11-18T00:00:00.000Z",
+      "name": "6c701204ca4f75718798ebc4b3ed726f",
+      "pattern": "[file:hashes.MD5 = '6c701204ca4f75718798ebc4b3ed726f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c5d8831-c533-5ca8-8826-e8ec214743d9",
+      "created": "2024-11-18T00:00:00.000Z",
+      "modified": "2024-11-18T00:00:00.000Z",
+      "name": "atlanwelt.de",
+      "pattern": "[domain-name:value = 'atlanwelt.de']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f767da7e-5e50-58d9-a6b5-19800b2c3f25",
+      "created": "2024-11-18T00:00:00.000Z",
+      "modified": "2024-11-18T00:00:00.000Z",
+      "name": "ecb675f2570939d423595202abddf332b5029551",
+      "pattern": "[file:hashes.'SHA-1' = 'ecb675f2570939d423595202abddf332b5029551']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8174c81f-7329-574e-b5ff-c7afc333dc26",
+      "created": "2024-11-18T00:00:00.000Z",
+      "modified": "2024-11-18T00:00:00.000Z",
+      "name": "http://www.atlanwelt.de/modules/mod_articl",
+      "pattern": "[url:value = 'http://www.atlanwelt.de/modules/mod_articl']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--662e0986-17e1-5129-aacd-29072fa16b04",
+      "created": "2024-11-18T00:00:00.000Z",
+      "modified": "2024-11-18T00:00:00.000Z",
+      "name": "http://www.atlanwelt.de/modules/mod_articles_category/tmpl/0910_",
+      "pattern": "[url:value = 'http://www.atlanwelt.de/modules/mod_articles_category/tmpl/0910_']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dfa3a9c1-2409-5a02-b17b-cc00af558d95",
+      "created": "2024-11-18T00:00:00.000Z",
+      "modified": "2024-11-18T00:00:00.000Z",
+      "name": "http://www.atlanwelt.de/modules/mod_articles_category/tmpl/0910_simba",
+      "pattern": "[url:value = 'http://www.atlanwelt.de/modules/mod_articles_category/tmpl/0910_simba']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b87ebe8-eb31-5e3c-84c9-160ae6bb819a",
+      "created": "2024-11-18T00:00:00.000Z",
+      "modified": "2024-11-18T00:00:00.000Z",
+      "name": "www.atlanwelt.de",
+      "pattern": "[domain-name:value = 'www.atlanwelt.de']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--694c1b82-1fb9-592c-8343-bda9006c0c05",
+      "created": "2024-11-18T00:00:00.000Z",
+      "modified": "2024-11-18T00:00:00.000Z",
+      "name": "yydyy.com",
+      "pattern": "[domain-name:value = 'yydyy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-11-18T00:00:00.000Z",
+      "modified": "2024-11-18T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-11-18T00:00:00.000Z",
+      "modified": "2024-11-18T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

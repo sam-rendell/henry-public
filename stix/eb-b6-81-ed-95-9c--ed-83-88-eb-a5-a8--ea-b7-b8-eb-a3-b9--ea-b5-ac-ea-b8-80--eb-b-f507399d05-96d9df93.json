@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--b246a2bb-4073-57a5-87e8-fbdb5456ae4c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3c24bc83-5ef4-5c91-8e97-2fe3fd78cbe8",
+      "created": "2021-07-01T00:00:00.000Z",
+      "modified": "2021-07-01T00:00:00.000Z",
+      "name": "North Korea's Thallium Group conducts hacking attack using Google blog",
+      "published": "2021-07-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--eef5aa69-1fc2-5a7c-81eb-3586e72bc385",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eef5aa69-1fc2-5a7c-81eb-3586e72bc385",
+      "created": "2021-07-01T00:00:00.000Z",
+      "modified": "2021-07-01T00:00:00.000Z",
+      "name": "kaisjovtnal.blogspot.com",
+      "pattern": "[domain-name:value = 'kaisjovtnal.blogspot.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-07-01T00:00:00.000Z",
+      "modified": "2021-07-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-07-01T00:00:00.000Z",
+      "modified": "2021-07-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

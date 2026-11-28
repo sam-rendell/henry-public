@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--baba4092-0451-5420-b6b5-c8560ae42107",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1e3c1731-a20f-5965-a97c-413433127a9d",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "Malware that attacks by disguising North Korean market price analysis documents created by Konni - Market price survey in major cities 2023.xlsx (2023.12.29)",
+      "published": "2024-01-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--609f6bec-c370-59df-a593-6b95bc0f5595",
+        "indicator--331055ad-f948-5236-a2ad-467038429bd1",
+        "indicator--41b2965b-2861-5955-bddd-e402bda40097",
+        "indicator--6387578a-d865-53dc-af90-5d838b2563ad",
+        "indicator--41d1e520-b2cb-5c56-83a5-0dffb73e94fb",
+        "indicator--3124c9da-0785-50e2-846d-ab996231afc5",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--609f6bec-c370-59df-a593-6b95bc0f5595",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "28d25a4021536394fd890c4b6d9b5551",
+      "pattern": "[file:hashes.MD5 = '28d25a4021536394fd890c4b6d9b5551']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--331055ad-f948-5236-a2ad-467038429bd1",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "39c97ca820f31e7903ccb190fee02035ffdb37b9",
+      "pattern": "[file:hashes.'SHA-1' = '39c97ca820f31e7903ccb190fee02035ffdb37b9']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41b2965b-2861-5955-bddd-e402bda40097",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "44365e0bcd77f1721d061dc03dd3c1728ad36671ad294ec7b2cf088b1bbefd23",
+      "pattern": "[file:hashes.'SHA-256' = '44365e0bcd77f1721d061dc03dd3c1728ad36671ad294ec7b2cf088b1bbefd23']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6387578a-d865-53dc-af90-5d838b2563ad",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "app.documentoffice.club",
+      "pattern": "[domain-name:value = 'app.documentoffice.club']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41d1e520-b2cb-5c56-83a5-0dffb73e94fb",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "http://app.documentoffice.club/salt_view_doc_words?user=h11i75pff0(z)g53ndg00h64oe",
+      "pattern": "[url:value = 'http://app.documentoffice.club/salt_view_doc_words?user=h11i75pff0(z)g53ndg00h64oe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3124c9da-0785-50e2-846d-ab996231afc5",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "xkdgruop.com",
+      "pattern": "[domain-name:value = 'xkdgruop.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

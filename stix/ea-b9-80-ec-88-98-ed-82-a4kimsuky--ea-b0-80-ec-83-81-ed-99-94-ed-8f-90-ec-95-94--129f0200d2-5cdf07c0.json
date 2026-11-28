@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--868186c2-98d5-5442-866e-e3e7f76ad2c5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e59e8e32-be36-58e8-8d8d-0980bf79ba1c",
+      "created": "2024-03-28T00:00:00.000Z",
+      "modified": "2024-03-28T00:00:00.000Z",
+      "name": "Kimsuky Malware Disguised as a Cryptocurrency Trading Spartacus Lecture Material - 100-Dollar Man (Part 2).pdf (2024.1.22)",
+      "published": "2024-03-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fb2bfe01-dfee-5005-b1a8-41815afcd252",
+        "indicator--03cfa7b6-ee54-5416-9ce0-ade8239abf0c",
+        "indicator--0e684dec-ea7d-5df3-a239-c7fb6ce4cf83",
+        "indicator--7562296d-5e71-5321-bdbe-efe830dcc525",
+        "indicator--37464836-51dd-5fae-81a1-92a6ecd7f0cd",
+        "indicator--da6d7ec8-1e3f-51ee-96e7-7720bfb969cf",
+        "indicator--ca3c5533-3228-58e7-92e1-1349f7363853",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb2bfe01-dfee-5005-b1a8-41815afcd252",
+      "created": "2024-03-28T00:00:00.000Z",
+      "modified": "2024-03-28T00:00:00.000Z",
+      "name": "befa4094eb7ceb31be76ec98b11353b296b57476fe1b69db916e02bc8efce7d7",
+      "pattern": "[file:hashes.'SHA-256' = 'befa4094eb7ceb31be76ec98b11353b296b57476fe1b69db916e02bc8efce7d7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03cfa7b6-ee54-5416-9ce0-ade8239abf0c",
+      "created": "2024-03-28T00:00:00.000Z",
+      "modified": "2024-03-28T00:00:00.000Z",
+      "name": "d2fca321091b4914b2ab813b4b1b83b3fa90d985",
+      "pattern": "[file:hashes.'SHA-1' = 'd2fca321091b4914b2ab813b4b1b83b3fa90d985']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e684dec-ea7d-5df3-a239-c7fb6ce4cf83",
+      "created": "2024-03-28T00:00:00.000Z",
+      "modified": "2024-03-28T00:00:00.000Z",
+      "name": "fcdcc6c56ae43f7a78413cc5204e9314",
+      "pattern": "[file:hashes.MD5 = 'fcdcc6c56ae43f7a78413cc5204e9314']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7562296d-5e71-5321-bdbe-efe830dcc525",
+      "created": "2024-03-28T00:00:00.000Z",
+      "modified": "2024-03-28T00:00:00.000Z",
+      "name": "gbionet.com",
+      "pattern": "[domain-name:value = 'gbionet.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37464836-51dd-5fae-81a1-92a6ecd7f0cd",
+      "created": "2024-03-28T00:00:00.000Z",
+      "modified": "2024-03-28T00:00:00.000Z",
+      "name": "http://gbionet.com//",
+      "pattern": "[url:value = 'http://gbionet.com//']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da6d7ec8-1e3f-51ee-96e7-7720bfb969cf",
+      "created": "2024-03-28T00:00:00.000Z",
+      "modified": "2024-03-28T00:00:00.000Z",
+      "name": "https://hyojadong.kr/js/slick/doc/1.pdf",
+      "pattern": "[url:value = 'https://hyojadong.kr/js/slick/doc/1.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca3c5533-3228-58e7-92e1-1349f7363853",
+      "created": "2024-03-28T00:00:00.000Z",
+      "modified": "2024-03-28T00:00:00.000Z",
+      "name": "hyojadong.kr",
+      "pattern": "[domain-name:value = 'hyojadong.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-03-28T00:00:00.000Z",
+      "modified": "2024-03-28T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-03-28T00:00:00.000Z",
+      "modified": "2024-03-28T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

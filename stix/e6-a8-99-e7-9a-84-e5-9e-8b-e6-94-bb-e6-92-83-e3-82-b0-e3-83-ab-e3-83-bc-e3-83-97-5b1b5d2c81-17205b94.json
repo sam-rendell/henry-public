@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--93734d87-0bb0-5fbb-a2c1-af166efd2a5b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b179d51c-ae39-5f59-9f3d-728c72195000",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "AsyncRAT Variant Used by the Targeted Attack Group DarkPlum",
+      "published": "2024-11-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--adcb7265-3060-5b68-a8d4-ad509afa348e",
+        "indicator--1cfd9e55-eaa9-55b2-b890-b0d7adf7d23c",
+        "indicator--28ba5373-e850-55d4-80e5-f5026987a4ac",
+        "indicator--6fe7c423-8ad8-5f96-b48e-90a1bdcbf13f",
+        "indicator--dfb7845c-bb9f-5b37-91b6-bf1cd9a6e728",
+        "indicator--f6b7fc7c-91b5-5fc3-980f-f8812f18bb5f",
+        "indicator--2e78c747-c5ce-5900-8427-9d3a23239a38",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--adcb7265-3060-5b68-a8d4-ad509afa348e",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "01ccbc9ac090be73f12cad8ff83b599b1c689e7ccf9de8102d50512bb767bdec",
+      "pattern": "[file:hashes.'SHA-256' = '01ccbc9ac090be73f12cad8ff83b599b1c689e7ccf9de8102d50512bb767bdec']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1cfd9e55-eaa9-55b2-b890-b0d7adf7d23c",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "1076743a8e2f650b80c8802f0b196b735ab030ed29471d003f9942ccee494596",
+      "pattern": "[file:hashes.'SHA-256' = '1076743a8e2f650b80c8802f0b196b735ab030ed29471d003f9942ccee494596']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28ba5373-e850-55d4-80e5-f5026987a4ac",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "144.76.109.61",
+      "pattern": "[ipv4-addr:value = '144.76.109.61']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fe7c423-8ad8-5f96-b48e-90a1bdcbf13f",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "4cf87cc8ec18cc288bdebb464ca21e4a03d5a35e5f0d294f33a6791e99640a88",
+      "pattern": "[file:hashes.'SHA-256' = '4cf87cc8ec18cc288bdebb464ca21e4a03d5a35e5f0d294f33a6791e99640a88']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dfb7845c-bb9f-5b37-91b6-bf1cd9a6e728",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "7d0d673fad1f16f153f586035b24c9eb8f6eb0990a6f05cb84525bc9977c99c0",
+      "pattern": "[file:hashes.'SHA-256' = '7d0d673fad1f16f153f586035b24c9eb8f6eb0990a6f05cb84525bc9977c99c0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6b7fc7c-91b5-5fc3-980f-f8812f18bb5f",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "b3f4db35c07f8f8ce903c7a1133f1959b80bb198b994942c67776474170999a0",
+      "pattern": "[file:hashes.'SHA-256' = 'b3f4db35c07f8f8ce903c7a1133f1959b80bb198b994942c67776474170999a0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e78c747-c5ce-5900-8427-9d3a23239a38",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "cd87f640cb5e020c51d2bf233f85a9768880230f7e848aeb39f11829cbfb832c",
+      "pattern": "[file:hashes.'SHA-256' = 'cd87f640cb5e020c51d2bf233f85a9768880230f7e848aeb39f11829cbfb832c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-11-19T00:00:00.000Z",
+      "modified": "2024-11-19T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

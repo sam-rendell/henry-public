@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--58b233e4-0e3c-5812-8c9b-5e814bab12c0",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a4e2e839-ef05-525b-85b8-37aba84c028d",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "Kimsuky attack case using the GitLab platform",
+      "published": "2026-04-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8086fc97-a611-58e3-b879-55178a55322f",
+        "indicator--4a122145-81d3-5b9c-94bc-d944bb5e0c7b",
+        "indicator--2dfe9358-816f-5f41-9012-980119d6374c",
+        "indicator--b97f89e6-19cf-5eca-ac92-0e106adf877e",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8086fc97-a611-58e3-b879-55178a55322f",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "2df24d850d6a50410e6503bc449a61778e5e88722ea4e20e198ea61e45a6903e",
+      "pattern": "[file:hashes.'SHA-256' = '2df24d850d6a50410e6503bc449a61778e5e88722ea4e20e198ea61e45a6903e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a122145-81d3-5b9c-94bc-d944bb5e0c7b",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "863f1405a190e2d87f06c5a9383b91b660bf4a0cd1b7c1c4987a071ee1c7dbb1",
+      "pattern": "[file:hashes.'SHA-256' = '863f1405a190e2d87f06c5a9383b91b660bf4a0cd1b7c1c4987a071ee1c7dbb1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2dfe9358-816f-5f41-9012-980119d6374c",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "https://gitlab.com/arkiler-group/at",
+      "pattern": "[url:value = 'https://gitlab.com/arkiler-group/at']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b97f89e6-19cf-5eca-ac92-0e106adf877e",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "https://gitlab.com/kevin-group5101713/ri/hifer",
+      "pattern": "[url:value = 'https://gitlab.com/kevin-group5101713/ri/hifer']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--01c7f64a-bc31-5166-9a7e-52f1662302cf",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a7114b55-00fc-5b71-8ba8-cfc819d22e61",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "Beware of malware in HWP Hangul documents using PostScript",
+      "published": "2020-04-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--311f3699-9900-5285-a7cf-f6b48e57eece",
+        "indicator--c5ea3d03-51d1-5b14-9989-c5b76d2da4f6",
+        "indicator--111ddec9-6f49-5e6a-ada9-0703ffc97f59",
+        "indicator--2e771b6d-3018-54e2-b03a-7174eb2ebfd0",
+        "indicator--bb76df4b-1923-5217-ae30-b89b4ffbef48",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--311f3699-9900-5285-a7cf-f6b48e57eece",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "4662dfa19bd590b1088befa28426a161",
+      "pattern": "[file:hashes.MD5 = '4662dfa19bd590b1088befa28426a161']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5ea3d03-51d1-5b14-9989-c5b76d2da4f6",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "eae3dc403d36b115aa4f7db64cb1a64fa50dbff2b6ce3d118eeb1f745d1ecd14",
+      "pattern": "[file:hashes.'SHA-256' = 'eae3dc403d36b115aa4f7db64cb1a64fa50dbff2b6ce3d118eeb1f745d1ecd14']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--111ddec9-6f49-5e6a-ada9-0703ffc97f59",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "http://teslacontrols.ir/wp-includes/images/detail31.jpg",
+      "pattern": "[url:value = 'http://teslacontrols.ir/wp-includes/images/detail31.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e771b6d-3018-54e2-b03a-7174eb2ebfd0",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "http://teslacontrols.ir/wp-includes/images/detail32.jpg",
+      "pattern": "[url:value = 'http://teslacontrols.ir/wp-includes/images/detail32.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb76df4b-1923-5217-ae30-b89b4ffbef48",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "teslacontrols.ir",
+      "pattern": "[domain-name:value = 'teslacontrols.ir']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

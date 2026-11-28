@@ -1,0 +1,192 @@
+{
+  "type": "bundle",
+  "id": "bundle--c2de0b2b-3291-56d4-9d46-b3644a74079b",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ea76a28b-739e-5302-a273-6138a230ce1f",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "Unraveling Sparkling Pisces’s Tool Set: KLogEXE and FPSpy",
+      "published": "2024-09-26T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0f4953c5-8d83-522f-8ea1-42d3ba467b30",
+        "indicator--30a0ea32-3b76-5b8f-949b-58f98d811531",
+        "indicator--a907b234-6e95-516f-8d48-f3e27540e1d2",
+        "indicator--f9453001-47fa-5c74-a4da-3603f89696e3",
+        "indicator--8c60e8b7-6fe2-5d23-a841-ceee3572b1d2",
+        "indicator--26bcec6b-ee42-5d99-9b36-938f0f0f75a7",
+        "indicator--f1d2e35b-4f6e-54bd-b93a-092356bd30be",
+        "indicator--b1c34a20-1580-55cc-a090-badfed33f117",
+        "indicator--5d7d7c9d-1b86-5f49-b0d5-8de032218205",
+        "indicator--2fc3e100-f707-5e1e-8b94-ecacbe4615be",
+        "indicator--1bdc71fa-a08c-5aac-b41c-2e6851b7ae6f",
+        "indicator--063bf06c-638a-53b3-8001-109dde4eeb04",
+        "indicator--0d1fa12b-0d39-5a97-b2b2-3ae51e7bcbf1",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f4953c5-8d83-522f-8ea1-42d3ba467b30",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "152.32.138.167",
+      "pattern": "[ipv4-addr:value = '152.32.138.167']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30a0ea32-3b76-5b8f-949b-58f98d811531",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "2e768cee1c89ad5fc89be9df5061110d2a4953b336309014e0593eb65c75e715",
+      "pattern": "[file:hashes.'SHA-256' = '2e768cee1c89ad5fc89be9df5061110d2a4953b336309014e0593eb65c75e715']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a907b234-6e95-516f-8d48-f3e27540e1d2",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "990b7eec4e0d9a22ec0b5c82df535cf1666d9021f2e417b49dc5110a67228e27",
+      "pattern": "[file:hashes.'SHA-256' = '990b7eec4e0d9a22ec0b5c82df535cf1666d9021f2e417b49dc5110a67228e27']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9453001-47fa-5c74-a4da-3603f89696e3",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "a173a425d17b6f2362eca3c8ea4de9860b52faba414bbb22162895641dda0dc2",
+      "pattern": "[file:hashes.'SHA-256' = 'a173a425d17b6f2362eca3c8ea4de9860b52faba414bbb22162895641dda0dc2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c60e8b7-6fe2-5d23-a841-ceee3572b1d2",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "bitjoker2024.000webhostapp.com",
+      "pattern": "[domain-name:value = 'bitjoker2024.000webhostapp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26bcec6b-ee42-5d99-9b36-938f0f0f75a7",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "c69cd6a9a09405ae5a60acba2f9770c722afde952bd5a227a72393501b4f5343",
+      "pattern": "[file:hashes.'SHA-256' = 'c69cd6a9a09405ae5a60acba2f9770c722afde952bd5a227a72393501b4f5343']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f1d2e35b-4f6e-54bd-b93a-092356bd30be",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "faf666019333f4515f241c1d3fcfc25c67532463245e358b90f9e498fe4f6801",
+      "pattern": "[file:hashes.'SHA-256' = 'faf666019333f4515f241c1d3fcfc25c67532463245e358b90f9e498fe4f6801']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1c34a20-1580-55cc-a090-badfed33f117",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "http://mail.apollo-page.r-e.kr/plugin/include.php?_sys_=7",
+      "pattern": "[url:value = 'http://mail.apollo-page.r-e.kr/plugin/include.php?_sys_=7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d7d7c9d-1b86-5f49-b0d5-8de032218205",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "http://mail.apollo-page.r-e.kr/wp-content/include.php?_sys_=7",
+      "pattern": "[url:value = 'http://mail.apollo-page.r-e.kr/wp-content/include.php?_sys_=7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2fc3e100-f707-5e1e-8b94-ecacbe4615be",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "https://nidlogin.apollo.r-e.kr/cmd/index.php?_idx_=7",
+      "pattern": "[url:value = 'https://nidlogin.apollo.r-e.kr/cmd/index.php?_idx_=7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bdc71fa-a08c-5aac-b41c-2e6851b7ae6f",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "mail.apollo-page.r-e.kr",
+      "pattern": "[domain-name:value = 'mail.apollo-page.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--063bf06c-638a-53b3-8001-109dde4eeb04",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "nidlogin.apollo.r-e.kr",
+      "pattern": "[domain-name:value = 'nidlogin.apollo.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d1fa12b-0d39-5a97-b2b2-3ae51e7bcbf1",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "www.vic.apollo-star7.kro.kr",
+      "pattern": "[domain-name:value = 'www.vic.apollo-star7.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

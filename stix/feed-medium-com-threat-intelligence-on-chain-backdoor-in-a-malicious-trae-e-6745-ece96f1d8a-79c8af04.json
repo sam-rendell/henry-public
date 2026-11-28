@@ -1,0 +1,114 @@
+{
+  "type": "bundle",
+  "id": "bundle--cdd32b74-4725-5a7a-9c44-a614a5866cfd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2c3c13b0-a041-5047-ad0f-0f93e35514aa",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "Threat Intelligence | On-Chain Backdoor in a Malicious TRAE Extension",
+      "published": "2026-07-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e0099074-1161-59f6-ac28-78d01c5705f6",
+        "indicator--b4a5841d-d4d6-52f4-abda-cc1380810871",
+        "indicator--9155e2da-156f-59d4-a168-2346d72fb7c1",
+        "indicator--72e48684-2e9a-5aca-ac3d-b895a457698b",
+        "indicator--bb7d545b-cbbc-577f-84d3-4b957d6cf3ff",
+        "indicator--259e686b-71b2-51eb-a67d-ad54781928dc",
+        "indicator--0c754fc1-4f73-5e8f-bc73-afd859b5fa1b",
+        "indicator--91db2eff-11ea-58e5-94d7-3c85e7bd18e2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0099074-1161-59f6-ac28-78d01c5705f6",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "107.189.16.215",
+      "pattern": "[ipv4-addr:value = '107.189.16.215']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4a5841d-d4d6-52f4-abda-cc1380810871",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "107.189.27.46",
+      "pattern": "[ipv4-addr:value = '107.189.27.46']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9155e2da-156f-59d4-a168-2346d72fb7c1",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "80d2672e2599732d3c0ae2a4cd0d1e3fe4d555a60273ce33feb99db3f34d250f",
+      "pattern": "[file:hashes.'SHA-256' = '80d2672e2599732d3c0ae2a4cd0d1e3fe4d555a60273ce33feb99db3f34d250f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72e48684-2e9a-5aca-ac3d-b895a457698b",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "91.108.240.156",
+      "pattern": "[ipv4-addr:value = '91.108.240.156']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb7d545b-cbbc-577f-84d3-4b957d6cf3ff",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "9b73e7cd4e1425e770392549d8df46c706139ef476f4f7b9ac405165dc8d9696",
+      "pattern": "[file:hashes.'SHA-256' = '9b73e7cd4e1425e770392549d8df46c706139ef476f4f7b9ac405165dc8d9696']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--259e686b-71b2-51eb-a67d-ad54781928dc",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "b601776817363b96295119f7221338a122d5247a35a77a64b04f286e1bbcc565",
+      "pattern": "[file:hashes.'SHA-256' = 'b601776817363b96295119f7221338a122d5247a35a77a64b04f286e1bbcc565']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c754fc1-4f73-5e8f-bc73-afd859b5fa1b",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "fae61f31f00988fdc5cc9e7272b51e08af2e245d81003237875415930fd27358",
+      "pattern": "[file:hashes.'SHA-256' = 'fae61f31f00988fdc5cc9e7272b51e08af2e245d81003237875415930fd27358']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91db2eff-11ea-58e5-94d7-3c85e7bd18e2",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "http://107.189.27.46:3000/app.js",
+      "pattern": "[url:value = 'http://107.189.27.46:3000/app.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
+    }
+  ]
+}

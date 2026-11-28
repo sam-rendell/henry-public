@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--9a8a8c23-ce5b-56c8-865c-182fe91ec8a7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f553ba8e-e0cb-5dcf-8f77-8c58be8d3693",
+      "created": "2026-11-17T00:00:00.000Z",
+      "modified": "2026-11-17T00:00:00.000Z",
+      "name": "The Man With Many Names: Inside One North Korean Worker’s Operation",
+      "published": "2026-11-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--12c2a3c0-8758-52a0-a83e-a87bb8a0095a",
+        "indicator--3ca629b2-3223-5f70-af4f-6a2156ecb74b",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12c2a3c0-8758-52a0-a83e-a87bb8a0095a",
+      "created": "2026-11-17T00:00:00.000Z",
+      "modified": "2026-11-17T00:00:00.000Z",
+      "name": "iproyal.com",
+      "pattern": "[domain-name:value = 'iproyal.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ca629b2-3223-5f70-af4f-6a2156ecb74b",
+      "created": "2026-11-17T00:00:00.000Z",
+      "modified": "2026-11-17T00:00:00.000Z",
+      "name": "proxy-seller.com",
+      "pattern": "[domain-name:value = 'proxy-seller.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-11-17T00:00:00.000Z",
+      "modified": "2026-11-17T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-11-17T00:00:00.000Z",
+      "modified": "2026-11-17T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

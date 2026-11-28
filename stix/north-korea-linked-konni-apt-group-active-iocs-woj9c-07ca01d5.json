@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "id": "bundle--26aab3c2-d24e-54fc-a159-34065493edff",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2f66498f-0e48-5a55-a681-34c0f1fa8320",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "North Korea-Linked Konni APT Group – Active IOCs",
+      "published": "2024-10-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--39b043ef-8f19-540e-b881-2175829ce63e",
+        "indicator--e419858a-aba0-5a53-a585-c5f75b8145c6",
+        "indicator--3aa2958c-ab7a-5647-8c39-154915d51638",
+        "indicator--850c0dc1-b013-543e-be5a-d3f468e621af",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39b043ef-8f19-540e-b881-2175829ce63e",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "cammirando.com",
+      "pattern": "[domain-name:value = 'cammirando.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e419858a-aba0-5a53-a585-c5f75b8145c6",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "cavasa.com.co",
+      "pattern": "[domain-name:value = 'cavasa.com.co']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3aa2958c-ab7a-5647-8c39-154915d51638",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "jethropc.com",
+      "pattern": "[domain-name:value = 'jethropc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--850c0dc1-b013-543e-be5a-d3f468e621af",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "phasechangesolutions.com",
+      "pattern": "[domain-name:value = 'phasechangesolutions.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

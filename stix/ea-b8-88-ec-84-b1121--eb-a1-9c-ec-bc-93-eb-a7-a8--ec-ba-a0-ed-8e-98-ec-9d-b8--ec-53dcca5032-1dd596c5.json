@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--12bce129-bd89-5817-b37f-b0cf3b6e8306",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d3105d82-6ccc-51cc-81e8-045bb05613de",
+      "created": "2019-04-29T00:00:00.000Z",
+      "modified": "2019-04-29T00:00:00.000Z",
+      "name": "Venus 121, <Rocketman Campaign> Operation ‘Black Banner' APT attack appears",
+      "published": "2019-04-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4b772bd1-58f4-5b47-875b-61209cac0f44",
+        "indicator--f4493e44-d84b-5d42-a907-e9c404347720",
+        "indicator--4b3b92a0-8fa9-5d20-a1a1-6f80570be972",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b772bd1-58f4-5b47-875b-61209cac0f44",
+      "created": "2019-04-29T00:00:00.000Z",
+      "modified": "2019-04-29T00:00:00.000Z",
+      "name": "e66aa13623eb58d26f4818ab95bb9836",
+      "pattern": "[file:hashes.MD5 = 'e66aa13623eb58d26f4818ab95bb9836']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4493e44-d84b-5d42-a907-e9c404347720",
+      "created": "2019-04-29T00:00:00.000Z",
+      "modified": "2019-04-29T00:00:00.000Z",
+      "name": "http://youngs.dgweb.kr/skin15/include/bin/home.php",
+      "pattern": "[url:value = 'http://youngs.dgweb.kr/skin15/include/bin/home.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b3b92a0-8fa9-5d20-a1a1-6f80570be972",
+      "created": "2019-04-29T00:00:00.000Z",
+      "modified": "2019-04-29T00:00:00.000Z",
+      "name": "youngs.dgweb.kr",
+      "pattern": "[domain-name:value = 'youngs.dgweb.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-04-29T00:00:00.000Z",
+      "modified": "2019-04-29T00:00:00.000Z",
+      "name": "Kimsuky"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2019-04-29T00:00:00.000Z",
+      "modified": "2019-04-29T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

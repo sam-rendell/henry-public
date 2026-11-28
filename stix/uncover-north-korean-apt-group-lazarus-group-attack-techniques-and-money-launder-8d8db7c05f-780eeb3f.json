@@ -1,0 +1,69 @@
+{
+  "type": "bundle",
+  "id": "bundle--71d75912-a304-5f6b-9883-c532661e7539",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--27ece779-19b9-51d1-b417-0101cab00c37",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "Uncover North Korean APT Group Lazarus Group — Attack Techniques and Money Laundering…",
+      "published": "2023-10-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--44e86623-9975-5330-8021-5308be2c96bd",
+        "indicator--ed02fc3a-7b74-5d71-9e2e-72e035c7c77b",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44e86623-9975-5330-8021-5308be2c96bd",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "b94a13586828f8f3474f7b89755f5e7615ff946efd510a4cca350e6e1b4af440",
+      "pattern": "[file:hashes.'SHA-256' = 'b94a13586828f8f3474f7b89755f5e7615ff946efd510a4cca350e6e1b4af440']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed02fc3a-7b74-5d71-9e2e-72e035c7c77b",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "https://discord.gg/jgh9xxcjdz",
+      "pattern": "[url:value = 'https://discord.gg/jgh9xxcjdz']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "Bluenoroff"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

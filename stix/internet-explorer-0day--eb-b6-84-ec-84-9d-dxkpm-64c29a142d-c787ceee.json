@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--396015a8-c905-55fa-9151-91ee38577cbd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7e1257d7-b530-5469-aa0e-311b1aeb1b37",
+      "created": "2024-04-17T00:00:00.000Z",
+      "modified": "2024-04-17T00:00:00.000Z",
+      "name": "Cyber threat report on DreamJob",
+      "published": "2024-04-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--dc10ec52-8cef-5ada-a492-aafe8509c363",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc10ec52-8cef-5ada-a492-aafe8509c363",
+      "created": "2024-04-17T00:00:00.000Z",
+      "modified": "2024-04-17T00:00:00.000Z",
+      "name": "codevexillium.org",
+      "pattern": "[domain-name:value = 'codevexillium.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2024-04-17T00:00:00.000Z",
+      "modified": "2024-04-17T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

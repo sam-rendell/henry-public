@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--f4cc9d29-d68b-50f8-84ea-d41f80d5403a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ca0b3f08-d93d-571d-b021-bfd3492f5862",
+      "created": "2020-05-08T00:00:00.000Z",
+      "modified": "2020-05-08T00:00:00.000Z",
+      "name": "Increased attacks targeting defense companies by the Lazarus group",
+      "published": "2020-05-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--85c60079-68aa-5520-87a7-9785f297f65a",
+        "indicator--ccec8c73-96b0-5b2b-9e3d-8a24891eea55",
+        "indicator--e29a6413-7e79-57ed-9b9b-e6d2097e77d2",
+        "indicator--e44dd0dd-7f78-5a05-857c-a346d84529e6",
+        "indicator--74fef707-b61a-586f-8367-9cd337379142",
+        "indicator--3881e187-6785-5eea-8775-501ac524d4fb",
+        "indicator--0770426c-bdab-5558-8aca-befb42d7fe61",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85c60079-68aa-5520-87a7-9785f297f65a",
+      "created": "2020-05-08T00:00:00.000Z",
+      "modified": "2020-05-08T00:00:00.000Z",
+      "name": "1f254dd0b85edd7e11339681979e3ad6",
+      "pattern": "[file:hashes.MD5 = '1f254dd0b85edd7e11339681979e3ad6']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ccec8c73-96b0-5b2b-9e3d-8a24891eea55",
+      "created": "2020-05-08T00:00:00.000Z",
+      "modified": "2020-05-08T00:00:00.000Z",
+      "name": "4c239a926676087e31d82e79e838ced1",
+      "pattern": "[file:hashes.MD5 = '4c239a926676087e31d82e79e838ced1']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e29a6413-7e79-57ed-9b9b-e6d2097e77d2",
+      "created": "2020-05-08T00:00:00.000Z",
+      "modified": "2020-05-08T00:00:00.000Z",
+      "name": "http://schemas.openxmlformats.org/officedocument/2006/relationships/attachedtemplate",
+      "pattern": "[url:value = 'http://schemas.openxmlformats.org/officedocument/2006/relationships/attachedtemplate']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e44dd0dd-7f78-5a05-857c-a346d84529e6",
+      "created": "2020-05-08T00:00:00.000Z",
+      "modified": "2020-05-08T00:00:00.000Z",
+      "name": "https://od.lk/d/mzbfmja1njc0oddf/pubmaterial.dotm",
+      "pattern": "[url:value = 'https://od.lk/d/mzbfmja1njc0oddf/pubmaterial.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74fef707-b61a-586f-8367-9cd337379142",
+      "created": "2020-05-08T00:00:00.000Z",
+      "modified": "2020-05-08T00:00:00.000Z",
+      "name": "https://www.astedams.it/uploads/frame/61.dotm",
+      "pattern": "[url:value = 'https://www.astedams.it/uploads/frame/61.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3881e187-6785-5eea-8775-501ac524d4fb",
+      "created": "2020-05-08T00:00:00.000Z",
+      "modified": "2020-05-08T00:00:00.000Z",
+      "name": "https://www.astedams.it/uploads/template/17.dotm",
+      "pattern": "[url:value = 'https://www.astedams.it/uploads/template/17.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0770426c-bdab-5558-8aca-befb42d7fe61",
+      "created": "2020-05-08T00:00:00.000Z",
+      "modified": "2020-05-08T00:00:00.000Z",
+      "name": "od.lk",
+      "pattern": "[domain-name:value = 'od.lk']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2020-05-08T00:00:00.000Z",
+      "modified": "2020-05-08T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-05-08T00:00:00.000Z",
+      "modified": "2020-05-08T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

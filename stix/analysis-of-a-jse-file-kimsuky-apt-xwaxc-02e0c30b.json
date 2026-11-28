@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--22b77ed6-46dc-5a58-ad4e-d6a9cd1b0d91",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--475ce756-e39a-538b-818e-130ea52626cd",
+      "created": "2026-02-03T00:00:00.000Z",
+      "modified": "2026-02-03T00:00:00.000Z",
+      "name": "Analysis of a JSE File (Kimsuky APT)",
+      "published": "2026-02-03T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2e4b20c5-a1ce-5ab4-8583-ca59de08b177",
+        "indicator--960e5ab0-680c-52a9-af16-96ea5a94def2",
+        "indicator--306954cc-282c-5805-8639-a88311da6ccc",
+        "indicator--1ffcc883-bfa3-5ef5-81f9-8639ef60eb8c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e4b20c5-a1ce-5ab4-8583-ca59de08b177",
+      "created": "2026-02-03T00:00:00.000Z",
+      "modified": "2026-02-03T00:00:00.000Z",
+      "name": "485a886acdf832cce3fb902483e30f623bbdef1629f9e8409fb865043e6f5da0",
+      "pattern": "[file:hashes.'SHA-256' = '485a886acdf832cce3fb902483e30f623bbdef1629f9e8409fb865043e6f5da0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--960e5ab0-680c-52a9-af16-96ea5a94def2",
+      "created": "2026-02-03T00:00:00.000Z",
+      "modified": "2026-02-03T00:00:00.000Z",
+      "name": "7d994b591c2d4fafeb3e71278229566e",
+      "pattern": "[file:hashes.MD5 = '7d994b591c2d4fafeb3e71278229566e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--306954cc-282c-5805-8639-a88311da6ccc",
+      "created": "2026-02-03T00:00:00.000Z",
+      "modified": "2026-02-03T00:00:00.000Z",
+      "name": "81e384471fcfa6752cb81ca1b7b9ee455cc78f1580d260ed7a1fd682a378930e",
+      "pattern": "[file:hashes.'SHA-256' = '81e384471fcfa6752cb81ca1b7b9ee455cc78f1580d260ed7a1fd682a378930e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ffcc883-bfa3-5ef5-81f9-8639ef60eb8c",
+      "created": "2026-02-03T00:00:00.000Z",
+      "modified": "2026-02-03T00:00:00.000Z",
+      "name": "c89af74145a6dd5d6ee0f8283ae94205aae5360a",
+      "pattern": "[file:hashes.'SHA-1' = 'c89af74145a6dd5d6ee0f8283ae94205aae5360a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-02-03T00:00:00.000Z",
+      "modified": "2026-02-03T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-02-03T00:00:00.000Z",
+      "modified": "2026-02-03T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

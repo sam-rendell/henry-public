@@ -1,0 +1,228 @@
+{
+  "type": "bundle",
+  "id": "bundle--051c3e04-4310-57d8-ae04-5c8acaa92565",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2ef2af8c-a155-5a6f-8e11-07792b5ebf28",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "PolinRider Moves to Python with an Ethereum Calldata Loader",
+      "published": "2026-11-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e54aaac8-dbd6-5661-8567-c47c5058e502",
+        "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+        "indicator--1680b1d9-ee78-5a45-917e-5e0555f071b7",
+        "indicator--53126dee-8a51-5755-a63c-72c51ec149e9",
+        "indicator--45b0b3fb-a9df-5680-af7c-fb426d1f35ad",
+        "indicator--13ba9a9a-38c0-5c09-8d59-d4b3291797e7",
+        "indicator--ff323f3f-e25d-5966-9cf0-e937b61bc433",
+        "indicator--f11305ef-5610-5586-ab12-c32380ac9c1a",
+        "indicator--90cf0ba1-874c-5287-a9d3-c81dfc77e311",
+        "indicator--bbca0cee-a244-5d4f-b57f-d52b612ef46f",
+        "indicator--ad7627ff-b587-5e76-ab2f-d492588308c2",
+        "indicator--abb76367-bd90-52f6-ab31-615fab05821f",
+        "indicator--e3f17234-454e-5b66-bba5-659e2b93d1c3",
+        "indicator--6226d6f3-4d50-5d79-ab42-235d0a306eb6",
+        "indicator--7430f46f-68ac-5489-b5c7-3e1042ad79e4",
+        "indicator--36178298-4681-5e6e-b00d-ccd8adbe2e40",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e54aaac8-dbd6-5661-8567-c47c5058e502",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "0302eeba73c5e1b9717b60e6c07de110349cb4e9",
+      "pattern": "[file:hashes.'SHA-1' = '0302eeba73c5e1b9717b60e6c07de110349cb4e9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1680b1d9-ee78-5a45-917e-5e0555f071b7",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "0x3b1574417524c11a7403c4b232cacbb320ccebc6",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3b1574417524c11a7403c4b232cacbb320ccebc6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53126dee-8a51-5755-a63c-72c51ec149e9",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "0x6e82b409a357be8d8e88e7d4fcb588ded3de104f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x6e82b409a357be8d8e88e7d4fcb588ded3de104f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45b0b3fb-a9df-5680-af7c-fb426d1f35ad",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "103.179.143.219",
+      "pattern": "[ipv4-addr:value = '103.179.143.219']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13ba9a9a-38c0-5c09-8d59-d4b3291797e7",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "166.88.134.75",
+      "pattern": "[ipv4-addr:value = '166.88.134.75']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff323f3f-e25d-5966-9cf0-e937b61bc433",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "23.27.13.72",
+      "pattern": "[ipv4-addr:value = '23.27.13.72']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f11305ef-5610-5586-ab12-c32380ac9c1a",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "45f1e5c405d1253b0014a17619581d31e1b94fdca8733519d84b9795a460f53a",
+      "pattern": "[file:hashes.'SHA-256' = '45f1e5c405d1253b0014a17619581d31e1b94fdca8733519d84b9795a460f53a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90cf0ba1-874c-5287-a9d3-c81dfc77e311",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "623daf99f3bba7ac590025b46d7d7e3fc8d8917629548d3c6e28cfb5aa1b6328",
+      "pattern": "[file:hashes.'SHA-256' = '623daf99f3bba7ac590025b46d7d7e3fc8d8917629548d3c6e28cfb5aa1b6328']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbca0cee-a244-5d4f-b57f-d52b612ef46f",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "65408e27530326d501d481955300fa8e3ef2fffc0b7b07ffa29747b7337e0f17",
+      "pattern": "[file:hashes.'SHA-256' = '65408e27530326d501d481955300fa8e3ef2fffc0b7b07ffa29747b7337e0f17']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad7627ff-b587-5e76-ab2f-d492588308c2",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "95.135.181.151",
+      "pattern": "[ipv4-addr:value = '95.135.181.151']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abb76367-bd90-52f6-ab31-615fab05821f",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "95.135.181.84",
+      "pattern": "[ipv4-addr:value = '95.135.181.84']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3f17234-454e-5b66-bba5-659e2b93d1c3",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "adf94e02b0dea9efbf0c02c522fd39d7b833adc41067e747c3eb0843e36a1f91",
+      "pattern": "[file:hashes.'SHA-256' = 'adf94e02b0dea9efbf0c02c522fd39d7b833adc41067e747c3eb0843e36a1f91']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6226d6f3-4d50-5d79-ab42-235d0a306eb6",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "e9e0e43379fbb8297d0b2d57b57b4ab94217d7e4",
+      "pattern": "[file:hashes.'SHA-1' = 'e9e0e43379fbb8297d0b2d57b57b4ab94217d7e4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7430f46f-68ac-5489-b5c7-3e1042ad79e4",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "http://95.135.181.84:443/0x/cls",
+      "pattern": "[url:value = 'http://95.135.181.84:443/0x/cls']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36178298-4681-5e6e-b00d-ccd8adbe2e40",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "http://95.135.181.84:443/0x/ls",
+      "pattern": "[url:value = 'http://95.135.181.84:443/0x/ls']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "Famous Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2026-11-24T00:00:00.000Z",
+      "modified": "2026-11-24T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "type": "bundle",
+  "id": "bundle--27730625-11b4-5d71-9f94-acc2c075af23",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--56d9739c-4226-5993-a93d-f5deb4f897fe",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "APT Threat Landscape in Japan 2020",
+      "published": "2021-05-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--1c50577e-77c8-5d29-a15a-6205f89cc639",
+        "indicator--5e65d4bb-e00c-57a8-8975-3463a1efe0c4",
+        "indicator--ff7bd795-9dbd-5d7b-83b5-677b118db2bb",
+        "indicator--77658384-1176-5789-aaef-71ba40064d94",
+        "indicator--985ed850-05c9-5af3-ace9-ae5fe5c8ccde",
+        "indicator--56ec35d9-9e01-5a58-bad0-84449d518de5",
+        "indicator--4a346b41-1691-5a4d-b43a-fc8163349660",
+        "indicator--ea362ddc-1f9b-5e67-8a95-c75d9cd2e826",
+        "indicator--6c5ab128-01e8-5625-a619-ba81aed256e7",
+        "indicator--f109feac-15b1-58e0-bd8c-00e9e4f64066",
+        "indicator--33304b8e-00d1-5de1-b232-220774cd3fbf",
+        "indicator--84061942-0a34-5be3-a85c-dd34e14aec5b",
+        "indicator--14465a9c-632c-58ad-b028-4bf7486eab30",
+        "indicator--de1fca04-dc5a-5757-9d3a-f74cd52efb80",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c50577e-77c8-5d29-a15a-6205f89cc639",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "bluecow.com",
+      "pattern": "[domain-name:value = 'bluecow.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e65d4bb-e00c-57a8-8975-3463a1efe0c4",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "eb846bb491bea698b99eab80d58fd1f2530b0c1ee5588f7ea02ce0ce209ddb60",
+      "pattern": "[file:hashes.'SHA-256' = 'eb846bb491bea698b99eab80d58fd1f2530b0c1ee5588f7ea02ce0ce209ddb60']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff7bd795-9dbd-5d7b-83b5-677b118db2bb",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "http://bluecow.com/input",
+      "pattern": "[url:value = 'http://bluecow.com/input']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77658384-1176-5789-aaef-71ba40064d94",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "http://pinkgoat.com/input",
+      "pattern": "[url:value = 'http://pinkgoat.com/input']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--985ed850-05c9-5af3-ace9-ae5fe5c8ccde",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "http://purewatertokyo.com/list",
+      "pattern": "[url:value = 'http://purewatertokyo.com/list']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56ec35d9-9e01-5a58-bad0-84449d518de5",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "http://salmonrabbit.com/find",
+      "pattern": "[url:value = 'http://salmonrabbit.com/find']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a346b41-1691-5a4d-b43a-fc8163349660",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "http://toysbagonline.com/reviews",
+      "pattern": "[url:value = 'http://toysbagonline.com/reviews']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ea362ddc-1f9b-5e67-8a95-c75d9cd2e826",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "http://yellowlion.com/remove",
+      "pattern": "[url:value = 'http://yellowlion.com/remove']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c5ab128-01e8-5625-a619-ba81aed256e7",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "pinkgoat.com",
+      "pattern": "[domain-name:value = 'pinkgoat.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f109feac-15b1-58e0-bd8c-00e9e4f64066",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "purewatertokyo.com",
+      "pattern": "[domain-name:value = 'purewatertokyo.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33304b8e-00d1-5de1-b232-220774cd3fbf",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "rolls-royce-love.890m.com",
+      "pattern": "[domain-name:value = 'rolls-royce-love.890m.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84061942-0a34-5be3-a85c-dd34e14aec5b",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "salmonrabbit.com",
+      "pattern": "[domain-name:value = 'salmonrabbit.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14465a9c-632c-58ad-b028-4bf7486eab30",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "toysbagonline.com",
+      "pattern": "[domain-name:value = 'toysbagonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de1fca04-dc5a-5757-9d3a-f74cd52efb80",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "yellowlion.com",
+      "pattern": "[domain-name:value = 'yellowlion.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-05-21T00:00:00.000Z",
+      "modified": "2021-05-21T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

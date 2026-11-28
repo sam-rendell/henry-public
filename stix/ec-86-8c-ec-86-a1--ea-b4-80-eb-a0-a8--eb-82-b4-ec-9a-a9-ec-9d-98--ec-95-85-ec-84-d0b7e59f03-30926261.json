@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--f96ea84f-5e43-5a9a-81ab-799ed44cd9a6",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fe0cf15f-089d-5e75-ad44-8bd12217c6be",
+      "created": "2019-12-12T00:00:00.000Z",
+      "modified": "2019-12-12T00:00:00.000Z",
+      "name": "Distribution of malicious Korean HWP files with lawsuit-related content - KONNI organization",
+      "published": "2019-12-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cd9b0639-4fc8-525b-a95b-dd0cd7acb449",
+        "indicator--7cd9ff3a-6131-5080-ac7a-2850eab566d3",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd9b0639-4fc8-525b-a95b-dd0cd7acb449",
+      "created": "2019-12-12T00:00:00.000Z",
+      "modified": "2019-12-12T00:00:00.000Z",
+      "name": "bbde7c694faf6b450adbfc8efe88a41a",
+      "pattern": "[file:hashes.MD5 = 'bbde7c694faf6b450adbfc8efe88a41a']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7cd9ff3a-6131-5080-ac7a-2850eab566d3",
+      "created": "2019-12-12T00:00:00.000Z",
+      "modified": "2019-12-12T00:00:00.000Z",
+      "name": "f5339239a6bcda0afe61e6ef8bfafe51e4aba510b68e219e95cf4918033dc463",
+      "pattern": "[file:hashes.'SHA-256' = 'f5339239a6bcda0afe61e6ef8bfafe51e4aba510b68e219e95cf4918033dc463']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-12-12T00:00:00.000Z",
+      "modified": "2019-12-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

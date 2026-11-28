@@ -1,0 +1,90 @@
+{
+  "type": "bundle",
+  "id": "bundle--ae571040-ce47-5822-a46b-e06d654108cd",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--476d14b9-7e8a-53e1-a780-2167d598b34b",
+      "created": "2024-02-29T00:00:00.000Z",
+      "modified": "2024-02-29T00:00:00.000Z",
+      "name": "Novel ELF64 Remote Access Tool Embedded in Malicious PyPI Uploads",
+      "published": "2024-02-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d7083e9e-1f9b-5f9a-89c7-ab370d040c8f",
+        "indicator--fbc4bf02-64fe-5a8d-9665-26fa7c398292",
+        "indicator--e7ddc2f3-a597-5adb-8cd1-6be9cfd280f0",
+        "indicator--d51c6aa5-7838-52da-a050-56096d216577",
+        "indicator--644b6154-8fc9-58b8-8f5a-d11044f2e588",
+        "indicator--3c6d61c7-5f93-5eb6-bc12-a49f10073569"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7083e9e-1f9b-5f9a-89c7-ab370d040c8f",
+      "created": "2024-02-29T00:00:00.000Z",
+      "modified": "2024-02-29T00:00:00.000Z",
+      "name": "33c9a47debdb07824c6c51e13740bdfe",
+      "pattern": "[file:hashes.MD5 = '33c9a47debdb07824c6c51e13740bdfe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbc4bf02-64fe-5a8d-9665-26fa7c398292",
+      "created": "2024-02-29T00:00:00.000Z",
+      "modified": "2024-02-29T00:00:00.000Z",
+      "name": "973f7939ea03fd2c9663dafc21bb968f56ed1b9a56b0284acf73c3ee141c053c",
+      "pattern": "[file:hashes.'SHA-256' = '973f7939ea03fd2c9663dafc21bb968f56ed1b9a56b0284acf73c3ee141c053c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7ddc2f3-a597-5adb-8cd1-6be9cfd280f0",
+      "created": "2024-02-29T00:00:00.000Z",
+      "modified": "2024-02-29T00:00:00.000Z",
+      "name": "arcashop.org",
+      "pattern": "[domain-name:value = 'arcashop.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d51c6aa5-7838-52da-a050-56096d216577",
+      "created": "2024-02-29T00:00:00.000Z",
+      "modified": "2024-02-29T00:00:00.000Z",
+      "name": "https://jdkgradle.com/jdk/update/check",
+      "pattern": "[url:value = 'https://jdkgradle.com/jdk/update/check']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--644b6154-8fc9-58b8-8f5a-d11044f2e588",
+      "created": "2024-02-29T00:00:00.000Z",
+      "modified": "2024-02-29T00:00:00.000Z",
+      "name": "jdkgradle.com",
+      "pattern": "[domain-name:value = 'jdkgradle.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c6d61c7-5f93-5eb6-bc12-a49f10073569",
+      "created": "2024-02-29T00:00:00.000Z",
+      "modified": "2024-02-29T00:00:00.000Z",
+      "name": "pypi.online",
+      "pattern": "[domain-name:value = 'pypi.online']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-29T00:00:00.000Z"
+    }
+  ]
+}

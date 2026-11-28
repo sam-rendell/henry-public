@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--8a447ec9-cd89-5b87-864f-581cbbda3ef9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--979ff5b6-8af9-54c2-ba81-545bc38ea92a",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "Malicious LNK Being Distributed to Domestic Financial Companies",
+      "published": "2024-07-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6b210ddb-747e-5fcd-bc8c-cd5e7dddbb5d",
+        "indicator--1352e7e4-1f3a-558f-98ec-5593bd05048d",
+        "indicator--0fb220e8-50c3-5444-a2ca-be7a8f05dca8",
+        "indicator--0afacf4a-230e-5567-a3ef-859210030409",
+        "indicator--3c8142c7-4c4d-5e8a-a6f6-67a4c5d1b39b",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b210ddb-747e-5fcd-bc8c-cd5e7dddbb5d",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "3a2d628db6cd2a526ee908d3a4763b167f517ba18c9af86846e016b8d9221397",
+      "pattern": "[file:hashes.'SHA-256' = '3a2d628db6cd2a526ee908d3a4763b167f517ba18c9af86846e016b8d9221397']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1352e7e4-1f3a-558f-98ec-5593bd05048d",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "e3eeeebb117b7c3128d87b6e027bd85d",
+      "pattern": "[file:hashes.MD5 = 'e3eeeebb117b7c3128d87b6e027bd85d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0fb220e8-50c3-5444-a2ca-be7a8f05dca8",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "http://shutss.com/upload.php",
+      "pattern": "[url:value = 'http://shutss.com/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0afacf4a-230e-5567-a3ef-859210030409",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "shutss.com",
+      "pattern": "[domain-name:value = 'shutss.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c8142c7-4c4d-5e8a-a6f6-67a4c5d1b39b",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "thevintagegarage.com",
+      "pattern": "[domain-name:value = 'thevintagegarage.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

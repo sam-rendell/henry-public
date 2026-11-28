@@ -1,0 +1,159 @@
+{
+  "type": "bundle",
+  "id": "bundle--10c8d985-a9c2-51c8-960e-548dfd82522d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f839e41e-fcfd-5eb5-868e-0a7dc63c7a01",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "Shark's Carnival — APT-C-55 Kimsuky organization's recent disclosure of BabyShark components",
+      "published": "2022-06-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--fbca02f6-2dad-5412-babf-cf8465bfc6b6",
+        "indicator--f63d9e4b-0c8d-5a5e-99b0-ba588ce37333",
+        "indicator--dfa8efa8-0350-5930-8298-32f7d049a147",
+        "indicator--bb050914-04c5-5d20-abab-9fdb3556d47d",
+        "indicator--cd0537c1-4557-55bc-9b3f-3dd4ca46a36f",
+        "indicator--348826a0-5b0b-5a6f-a5e0-04818e2552af",
+        "indicator--6d0e7632-e976-51ec-a539-d502d014c8ea",
+        "indicator--6aeed18c-3365-599c-8405-10dd2da55a21",
+        "indicator--1eed4f65-95a3-5f99-b19b-b3719ff85a97",
+        "indicator--746c08c8-8c7f-5d4b-bda8-8533f67f9384",
+        "indicator--d39fab0e-a64d-5268-8ee1-e46acf9b0d3a",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbca02f6-2dad-5412-babf-cf8465bfc6b6",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "3b11456f184a0d263b7f56cb92667b0e",
+      "pattern": "[file:hashes.MD5 = '3b11456f184a0d263b7f56cb92667b0e']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f63d9e4b-0c8d-5a5e-99b0-ba588ce37333",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "4bb1827e37223b674ab7270f7b7bbb4d",
+      "pattern": "[file:hashes.MD5 = '4bb1827e37223b674ab7270f7b7bbb4d']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dfa8efa8-0350-5930-8298-32f7d049a147",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "7de6969f867aada10c175e9d4328942e",
+      "pattern": "[file:hashes.MD5 = '7de6969f867aada10c175e9d4328942e']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb050914-04c5-5d20-abab-9fdb3556d47d",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "dm.files.1drv.com",
+      "pattern": "[domain-name:value = 'dm.files.1drv.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd0537c1-4557-55bc-9b3f-3dd4ca46a36f",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "https://api.onedrive.com/v1.0/drives/+path1+/items/+path2+select=id%2c%40content.downloadurl+authkey",
+      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/drives/+path1+/items/+path2+select=id%2c%40content.downloadurl+authkey']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--348826a0-5b0b-5a6f-a5e0-04818e2552af",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "https://api.onedrive.com/v1.0/drives/+path1+/items/+path2+select=id,@content.downloadurl+authkey",
+      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/drives/+path1+/items/+path2+select=id,@content.downloadurl+authkey']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d0e7632-e976-51ec-a539-d502d014c8ea",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "https://ielsems.com/cic/macro.php?na=+",
+      "pattern": "[url:value = 'https://ielsems.com/cic/macro.php?na=+']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6aeed18c-3365-599c-8405-10dd2da55a21",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "https://qizzhq.dm.files.1drv.com/y4mz739xhv5a59pon-9e5_f3u7qk1a-jzwn-c_k-ja3a72_w-5vxa9zax_ymjfirdu4",
+      "pattern": "[url:value = 'https://qizzhq.dm.files.1drv.com/y4mz739xhv5a59pon-9e5_f3u7qk1a-jzwn-c_k-ja3a72_w-5vxa9zax_ymjfirdu4']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1eed4f65-95a3-5f99-b19b-b3719ff85a97",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "ielsems.com",
+      "pattern": "[domain-name:value = 'ielsems.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--746c08c8-8c7f-5d4b-bda8-8533f67f9384",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "qizzhq.dm.files.1drv.com",
+      "pattern": "[domain-name:value = 'qizzhq.dm.files.1drv.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d39fab0e-a64d-5268-8ee1-e46acf9b0d3a",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "worldinfocontact.club",
+      "pattern": "[domain-name:value = 'worldinfocontact.club']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

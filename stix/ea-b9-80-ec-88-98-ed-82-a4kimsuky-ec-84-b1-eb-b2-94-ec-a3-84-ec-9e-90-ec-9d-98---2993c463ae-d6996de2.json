@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--1cfc6950-e502-5bce-9dd5-c085ccd5042c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3999901f-5631-534e-85ee-8b63c94a1f48",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "Kimsuky malware disguised as a sex offender information notice PDF LNK, March 25 2025",
+      "published": "2025-03-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c457984d-de9d-5455-afe4-71b3b3222123",
+        "indicator--641f3e35-3168-5e63-baa9-c8a13933d643",
+        "indicator--0adbe976-32e4-591d-8ec5-e1832edceb54",
+        "indicator--c3ac2a27-6bda-5abb-9ea4-b87b40c41182",
+        "indicator--4ce50ad2-44e4-5639-ad64-ed95e5622a05",
+        "indicator--9bdeb0ec-d441-5094-8075-89be27e50afc",
+        "indicator--bbe1b2e9-27a9-5aa4-b4ad-e93d9f16edd7",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c457984d-de9d-5455-afe4-71b3b3222123",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "1d64508b384e928046887dd9cb32c2ac",
+      "pattern": "[file:hashes.MD5 = '1d64508b384e928046887dd9cb32c2ac']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--641f3e35-3168-5e63-baa9-c8a13933d643",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "23cf29e451394d1824046335b2c85eaa2b6e4d0b",
+      "pattern": "[file:hashes.'SHA-1' = '23cf29e451394d1824046335b2c85eaa2b6e4d0b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0adbe976-32e4-591d-8ec5-e1832edceb54",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "a66c25b1f0dea6e06a4c9f8c5f6ebba0f6c21bd3b9cc326a56702db30418f189",
+      "pattern": "[file:hashes.'SHA-256' = 'a66c25b1f0dea6e06a4c9f8c5f6ebba0f6c21bd3b9cc326a56702db30418f189']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3ac2a27-6bda-5abb-9ea4-b87b40c41182",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "blessdayservices.org",
+      "pattern": "[domain-name:value = 'blessdayservices.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ce50ad2-44e4-5639-ad64-ed95e5622a05",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "caller.3utilities.com",
+      "pattern": "[domain-name:value = 'caller.3utilities.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bdeb0ec-d441-5094-8075-89be27e50afc",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "cdn.glitch.global",
+      "pattern": "[domain-name:value = 'cdn.glitch.global']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbe1b2e9-27a9-5aa4-b4ad-e93d9f16edd7",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "https://cdn.glitch.global/2eefa6a0-44ff-4979-9a9c-689be652996d/sfmw.hta?v=2",
+      "pattern": "[url:value = 'https://cdn.glitch.global/2eefa6a0-44ff-4979-9a9c-689be652996d/sfmw.hta?v=2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

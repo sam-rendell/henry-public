@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--102a0c3c-16a6-5657-9d38-082207db6bec",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--776260d2-78a3-5348-af11-c43040cb5aa5",
+      "created": "2019-03-21T00:00:00.000Z",
+      "modified": "2019-03-21T00:00:00.000Z",
+      "name": "Kim Suki's organization begins watering hole 'Operation Low Kick'",
+      "published": "2019-03-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c2ad10a2-73ff-5300-b09f-30f11f3cdc5e",
+        "indicator--0a0715c9-36f8-5e50-a377-456dc33c8502",
+        "indicator--fa52854b-5879-5425-99b2-745afb8b7d3c",
+        "indicator--c58a6b31-5425-5461-ba4e-bbd4281c43a7",
+        "indicator--b677a2a1-b3ed-5ec3-bb5b-17a304ed2f37",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2ad10a2-73ff-5300-b09f-30f11f3cdc5e",
+      "created": "2019-03-21T00:00:00.000Z",
+      "modified": "2019-03-21T00:00:00.000Z",
+      "name": "hanmail.membercp.net",
+      "pattern": "[domain-name:value = 'hanmail.membercp.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a0715c9-36f8-5e50-a377-456dc33c8502",
+      "created": "2019-03-21T00:00:00.000Z",
+      "modified": "2019-03-21T00:00:00.000Z",
+      "name": "http://hanmail.membercp.net/itsme.daum",
+      "pattern": "[url:value = 'http://hanmail.membercp.net/itsme.daum']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa52854b-5879-5425-99b2-745afb8b7d3c",
+      "created": "2019-03-21T00:00:00.000Z",
+      "modified": "2019-03-21T00:00:00.000Z",
+      "name": "http://mail.membercp.net/check",
+      "pattern": "[url:value = 'http://mail.membercp.net/check']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c58a6b31-5425-5461-ba4e-bbd4281c43a7",
+      "created": "2019-03-21T00:00:00.000Z",
+      "modified": "2019-03-21T00:00:00.000Z",
+      "name": "korea.getenjoyment.net",
+      "pattern": "[domain-name:value = 'korea.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b677a2a1-b3ed-5ec3-bb5b-17a304ed2f37",
+      "created": "2019-03-21T00:00:00.000Z",
+      "modified": "2019-03-21T00:00:00.000Z",
+      "name": "mail.membercp.net",
+      "pattern": "[domain-name:value = 'mail.membercp.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-03-21T00:00:00.000Z",
+      "modified": "2019-03-21T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

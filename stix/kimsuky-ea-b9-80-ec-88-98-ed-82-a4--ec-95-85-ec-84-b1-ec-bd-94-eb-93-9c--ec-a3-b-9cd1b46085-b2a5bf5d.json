@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--71d1fb57-367a-5cd0-8186-f1cf29c2ea56",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d1e96da9-4afd-539c-830e-72cccf8ca21b",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "Beware of Kimsuky Malware! Malware Impersonating the USSC Research Center Discovered - Attack Disguised as Korea-Australia-Japan Cooperation Dialogue (2025.4.16)",
+      "published": "2025-05-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--31485f03-b0ca-5ab3-aee2-d75a0e5359a3",
+        "indicator--e06a70ab-daf1-5c5c-a5bb-aa5efccd2fb9",
+        "indicator--6765cc96-6a06-5084-82d1-0734daff123c",
+        "indicator--91bbc369-11d7-5507-b93e-a2267c882e75",
+        "indicator--f050d603-83bc-5758-9412-e7c12b279211",
+        "indicator--da2a44b4-20c9-5ce6-8d89-c5f98df0a6af",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31485f03-b0ca-5ab3-aee2-d75a0e5359a3",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "103.149.98.247",
+      "pattern": "[ipv4-addr:value = '103.149.98.247']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e06a70ab-daf1-5c5c-a5bb-aa5efccd2fb9",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "20443f517f22b292d63e7e06d9713b771d0902da",
+      "pattern": "[file:hashes.'SHA-1' = '20443f517f22b292d63e7e06d9713b771d0902da']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6765cc96-6a06-5084-82d1-0734daff123c",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "3.149.98.247",
+      "pattern": "[ipv4-addr:value = '3.149.98.247']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91bbc369-11d7-5507-b93e-a2267c882e75",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "42f306b905ece8875bdf16d276b8e4c1f70265918625da475e0f0ff0aa90f31c",
+      "pattern": "[file:hashes.'SHA-256' = '42f306b905ece8875bdf16d276b8e4c1f70265918625da475e0f0ff0aa90f31c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f050d603-83bc-5758-9412-e7c12b279211",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "89a725b08ab0e8885fc03b543638be96",
+      "pattern": "[file:hashes.MD5 = '89a725b08ab0e8885fc03b543638be96']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da2a44b4-20c9-5ce6-8d89-c5f98df0a6af",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "http://103.149.98.247/vs/tt/d.php?newpa=comline&wpn=soofer",
+      "pattern": "[url:value = 'http://103.149.98.247/vs/tt/d.php?newpa=comline&wpn=soofer']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

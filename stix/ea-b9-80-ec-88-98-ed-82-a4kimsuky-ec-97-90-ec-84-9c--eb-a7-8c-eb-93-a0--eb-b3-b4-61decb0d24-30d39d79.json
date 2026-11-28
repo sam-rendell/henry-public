@@ -1,0 +1,132 @@
+{
+  "type": "bundle",
+  "id": "bundle--c9baf0e1-dc5c-5048-bf5c-c10ccbced14a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8491d812-cea5-5c21-a992-6ac1fdc8ac16",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "Insurance-Impersonating Malware Created by Kimsuky - 241002-2024 GA Sales Headquarters Branch Allocation (October) (2025.1.31)",
+      "published": "2025-02-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--21c41d28-bb70-534b-84aa-e08bdaa45154",
+        "indicator--2d2f0c24-36fa-5144-8cfd-00c0d88de852",
+        "indicator--1501be0e-a3d5-5d58-9d76-b2bc10d3980e",
+        "indicator--da65a0ae-e31d-5d89-8076-6e023bafffe0",
+        "indicator--8011c6be-9212-5baa-80fa-0e35a105fc01",
+        "indicator--2c72be2d-71c8-55aa-981a-b07e0af9392e",
+        "indicator--1206c0bb-1a44-56ee-b36d-b5d9ba3ad3cb",
+        "indicator--095f8bdd-cb99-5197-9bc4-74761e4f78ff",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21c41d28-bb70-534b-84aa-e08bdaa45154",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "086be54505ef95d83be71d6b1e959610d36dc619",
+      "pattern": "[file:hashes.'SHA-1' = '086be54505ef95d83be71d6b1e959610d36dc619']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d2f0c24-36fa-5144-8cfd-00c0d88de852",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "71d56c61b765eee74dca65910ab9e0e2b35b21bcf6c97241ca7188a75f082f6f",
+      "pattern": "[file:hashes.'SHA-256' = '71d56c61b765eee74dca65910ab9e0e2b35b21bcf6c97241ca7188a75f082f6f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1501be0e-a3d5-5d58-9d76-b2bc10d3980e",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "8a08fd5e8298c823e4ab356508d70490",
+      "pattern": "[file:hashes.MD5 = '8a08fd5e8298c823e4ab356508d70490']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da65a0ae-e31d-5d89-8076-6e023bafffe0",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/s",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/s']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8011c6be-9212-5baa-80fa-0e35a105fc01",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c72be2d-71c8-55aa-981a-b07e0af9392e",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/gs58u6q(v",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/gs58u6q(v']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1206c0bb-1a44-56ee-b36d-b5d9ba3ad3cb",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/gs58u6qvvxorzttv09yvt/kxsxhx-x.txt?rlkey=v86pd7i2njm7u0",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/gs58u6qvvxorzttv09yvt/kxsxhx-x.txt?rlkey=v86pd7i2njm7u0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--095f8bdd-cb99-5197-9bc4-74761e4f78ff",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.com/scl/fi/sumch8o12a4ko7wqqtrgo/k",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/sumch8o12a4ko7wqqtrgo/k']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

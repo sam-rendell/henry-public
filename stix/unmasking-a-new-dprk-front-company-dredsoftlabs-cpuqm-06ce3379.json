@@ -1,0 +1,144 @@
+{
+  "type": "bundle",
+  "id": "bundle--256a57ba-52d6-5c4f-adca-7a8abd786db8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3e38863b-104e-50a8-ba82-a746f2ae6674",
+      "created": "2025-11-29T00:00:00.000Z",
+      "modified": "2025-11-29T00:00:00.000Z",
+      "name": "Unmasking a new DPRK Front Company DredSoftLabs",
+      "published": "2025-11-29T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c7c31a70-4387-52d3-bc15-99e7fd9eb7fc",
+        "indicator--db731e03-c891-506c-8e0b-6fa6b1c3a8ad",
+        "indicator--20b618e7-1675-5402-8925-296439d7a2d1",
+        "indicator--f3b9cfa0-d5c6-5532-a34e-ea9139a6171b",
+        "indicator--a88d42bd-e04a-5f63-a6d0-90f393d85b04",
+        "indicator--af70fb51-1eb9-5b6c-b27f-8afb114b69b4",
+        "indicator--42ac1752-ca0f-5465-aaad-32b94fe5da60",
+        "indicator--f0b1472b-6113-5d6e-8c81-2154cc97c602",
+        "indicator--6e907e35-016a-50b4-8778-25a7a32dcc61",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7c31a70-4387-52d3-bc15-99e7fd9eb7fc",
+      "created": "2025-11-29T00:00:00.000Z",
+      "modified": "2025-11-29T00:00:00.000Z",
+      "name": "api-server-mocha.vercel.app",
+      "pattern": "[domain-name:value = 'api-server-mocha.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db731e03-c891-506c-8e0b-6fa6b1c3a8ad",
+      "created": "2025-11-29T00:00:00.000Z",
+      "modified": "2025-11-29T00:00:00.000Z",
+      "name": "ca184ac5f2e659ee65272911f6b0795586e15b20",
+      "pattern": "[file:hashes.'SHA-1' = 'ca184ac5f2e659ee65272911f6b0795586e15b20']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20b618e7-1675-5402-8925-296439d7a2d1",
+      "created": "2025-11-29T00:00:00.000Z",
+      "modified": "2025-11-29T00:00:00.000Z",
+      "name": "carlosss91.github.io",
+      "pattern": "[domain-name:value = 'carlosss91.github.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3b9cfa0-d5c6-5532-a34e-ea9139a6171b",
+      "created": "2025-11-29T00:00:00.000Z",
+      "modified": "2025-11-29T00:00:00.000Z",
+      "name": "dredsoftlabs.com",
+      "pattern": "[domain-name:value = 'dredsoftlabs.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a88d42bd-e04a-5f63-a6d0-90f393d85b04",
+      "created": "2025-11-29T00:00:00.000Z",
+      "modified": "2025-11-29T00:00:00.000Z",
+      "name": "https://api-server-mocha.vercel.app",
+      "pattern": "[url:value = 'https://api-server-mocha.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af70fb51-1eb9-5b6c-b27f-8afb114b69b4",
+      "created": "2025-11-29T00:00:00.000Z",
+      "modified": "2025-11-29T00:00:00.000Z",
+      "name": "https://api-server-mocha.vercel.app/",
+      "pattern": "[url:value = 'https://api-server-mocha.vercel.app/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42ac1752-ca0f-5465-aaad-32b94fe5da60",
+      "created": "2025-11-29T00:00:00.000Z",
+      "modified": "2025-11-29T00:00:00.000Z",
+      "name": "https://api-server-mocha.vercel.app/api/ipcheck-encrypted/314",
+      "pattern": "[url:value = 'https://api-server-mocha.vercel.app/api/ipcheck-encrypted/314']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0b1472b-6113-5d6e-8c81-2154cc97c602",
+      "created": "2025-11-29T00:00:00.000Z",
+      "modified": "2025-11-29T00:00:00.000Z",
+      "name": "https://t.me/dredsoft",
+      "pattern": "[url:value = 'https://t.me/dredsoft']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e907e35-016a-50b4-8778-25a7a32dcc61",
+      "created": "2025-11-29T00:00:00.000Z",
+      "modified": "2025-11-29T00:00:00.000Z",
+      "name": "support@dredsoftlabs.com",
+      "pattern": "[email-addr:value = 'support@dredsoftlabs.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-29T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-11-29T00:00:00.000Z",
+      "modified": "2025-11-29T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-11-29T00:00:00.000Z",
+      "modified": "2025-11-29T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

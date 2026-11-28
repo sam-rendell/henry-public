@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--224513c7-b589-50fb-b434-e299975c7b12",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f99beb95-2396-5c81-a5b5-c616e8fb3df8",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "King of Phishing: Analysis of recent Kimsuky spear-phishing attacks against South Korea using multiple themes",
+      "published": "2022-07-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e844abb0-a3f4-51fa-a7fe-df46ea227491",
+        "indicator--4e0295b4-a002-596b-918a-0e341b1cc07f",
+        "indicator--00fcf664-8997-5a95-98fb-4b1a4dae1674",
+        "indicator--f361f3fc-7539-584b-b80b-18dc84db5321",
+        "indicator--bd8bec0b-a4cd-555c-bf19-0bd15ca2f594",
+        "indicator--6e7e2156-396b-534b-b9e6-c06e4657d23f",
+        "indicator--f6c1dad0-3fcc-53f3-9e32-3ebbe4b4bcf7",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e844abb0-a3f4-51fa-a7fe-df46ea227491",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "29307065fc17ba422c93b790ac723a90",
+      "pattern": "[file:hashes.MD5 = '29307065fc17ba422c93b790ac723a90']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e0295b4-a002-596b-918a-0e341b1cc07f",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "8b9ea99a52c995d299e25df2ab24175d",
+      "pattern": "[file:hashes.MD5 = '8b9ea99a52c995d299e25df2ab24175d']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00fcf664-8997-5a95-98fb-4b1a4dae1674",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "905745e2a196d7f8d7c2f9547f5b9e67",
+      "pattern": "[file:hashes.MD5 = '905745e2a196d7f8d7c2f9547f5b9e67']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f361f3fc-7539-584b-b80b-18dc84db5321",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "a5e4d92c27fb4f8308f77a3833451801",
+      "pattern": "[file:hashes.MD5 = 'a5e4d92c27fb4f8308f77a3833451801']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd8bec0b-a4cd-555c-bf19-0bd15ca2f594",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "hanainternational.net",
+      "pattern": "[domain-name:value = 'hanainternational.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e7e2156-396b-534b-b9e6-c06e4657d23f",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "http://hanainternational.net/editor/data/font.php",
+      "pattern": "[url:value = 'http://hanainternational.net/editor/data/font.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6c1dad0-3fcc-53f3-9e32-3ebbe4b4bcf7",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "https://work3.b4a.app/download.html?id=z2&search=tuh3m0xez3npqzr4terfd2zhsnzasgt1zedgawjhvxflazkwyudwewzieglimli1tg5safltegw=",
+      "pattern": "[url:value = 'https://work3.b4a.app/download.html?id=z2&search=tuh3m0xez3npqzr4terfd2zhsnzasgt1zedgawjhvxflazkwyudwewzieglimli1tg5safltegw=']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-07-25T00:00:00.000Z",
+      "modified": "2022-07-25T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

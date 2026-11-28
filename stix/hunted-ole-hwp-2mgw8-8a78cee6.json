@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--985bc908-b667-5248-8757-d5fba9edfaff",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ece2aba6-c557-52e2-a432-c6c57431016b",
+      "created": "2018-10-01T00:00:00.000Z",
+      "modified": "2018-10-01T00:00:00.000Z",
+      "name": "Hunted! ole & hwp !",
+      "published": "2018-10-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4b3b92a0-8fa9-5d20-a1a1-6f80570be972",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b3b92a0-8fa9-5d20-a1a1-6f80570be972",
+      "created": "2018-10-01T00:00:00.000Z",
+      "modified": "2018-10-01T00:00:00.000Z",
+      "name": "youngs.dgweb.kr",
+      "pattern": "[domain-name:value = 'youngs.dgweb.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2018-10-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2018-10-01T00:00:00.000Z",
+      "modified": "2018-10-01T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

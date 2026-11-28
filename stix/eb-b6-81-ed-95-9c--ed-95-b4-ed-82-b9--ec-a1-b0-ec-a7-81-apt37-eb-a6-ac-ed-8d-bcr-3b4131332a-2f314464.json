@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--4279115e-717c-5b60-aae9-e60c99f2da2f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6d509cc7-5b52-587a-ad26-2a7c689b3c44",
+      "created": "2025-08-01T00:00:00.000Z",
+      "modified": "2025-08-01T00:00:00.000Z",
+      "name": "North Korean hacking organization APT37 (Reaper) speculation, malware analysis targeting Seoul ADEX 2025 (July 18, 2025)",
+      "published": "2025-08-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--04374c16-dd95-5df5-8b41-36f024747dd4",
+        "indicator--837b9122-44d4-5f11-86a0-ff640e9c9b83",
+        "indicator--ce42752d-45df-5188-b117-a7aba46912a3",
+        "indicator--1ed23c5b-18fc-5f76-b820-c8716ce44a79",
+        "indicator--f16ff14a-32ef-53be-a88a-562dbc2401fb",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04374c16-dd95-5df5-8b41-36f024747dd4",
+      "created": "2025-08-01T00:00:00.000Z",
+      "modified": "2025-08-01T00:00:00.000Z",
+      "name": "3516c5883806bb7bcfa0d22d849e4b2d",
+      "pattern": "[file:hashes.MD5 = '3516c5883806bb7bcfa0d22d849e4b2d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--837b9122-44d4-5f11-86a0-ff640e9c9b83",
+      "created": "2025-08-01T00:00:00.000Z",
+      "modified": "2025-08-01T00:00:00.000Z",
+      "name": "58fd1c515658865318a8075db4bbb2c02f52ffbf",
+      "pattern": "[file:hashes.'SHA-1' = '58fd1c515658865318a8075db4bbb2c02f52ffbf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce42752d-45df-5188-b117-a7aba46912a3",
+      "created": "2025-08-01T00:00:00.000Z",
+      "modified": "2025-08-01T00:00:00.000Z",
+      "name": "760bbec57ef20807abebecfbc6fa345b5ac83483de0cb26dcf0306806e98f317",
+      "pattern": "[file:hashes.'SHA-256' = '760bbec57ef20807abebecfbc6fa345b5ac83483de0cb26dcf0306806e98f317']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ed23c5b-18fc-5f76-b820-c8716ce44a79",
+      "created": "2025-08-01T00:00:00.000Z",
+      "modified": "2025-08-01T00:00:00.000Z",
+      "name": "mannedsystemstechnology.org",
+      "pattern": "[domain-name:value = 'mannedsystemstechnology.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f16ff14a-32ef-53be-a88a-562dbc2401fb",
+      "created": "2025-08-01T00:00:00.000Z",
+      "modified": "2025-08-01T00:00:00.000Z",
+      "name": "unmannedsystemstechnology.org",
+      "pattern": "[domain-name:value = 'unmannedsystemstechnology.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-08-01T00:00:00.000Z",
+      "modified": "2025-08-01T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

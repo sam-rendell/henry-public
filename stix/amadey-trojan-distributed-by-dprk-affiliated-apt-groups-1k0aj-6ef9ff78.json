@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--d5bd31d2-21be-5f43-97ba-0bf86bd2cbdc",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d54425bb-ecfe-57ab-a233-9b7e5538aa53",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "Amadey Trojan distributed by DPRK-affiliated APT groups",
+      "published": "2021-02-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e9f5f8c5-b48d-5dd4-8a3c-fb631ece9af6",
+        "indicator--00031e30-c9fa-5ec1-86d3-02a6328c6798",
+        "indicator--8d8e5c79-9c64-5885-82d2-967d9508f855",
+        "indicator--d00b09b5-c9eb-5f96-bcac-368ff84785cb",
+        "indicator--1b99bd88-80cc-5357-8613-1b00d9cac86d",
+        "indicator--08d01ac0-6e91-574a-8299-5dfb83d71027",
+        "indicator--179a2698-fdb2-5ef4-970c-4e803c77590f",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9f5f8c5-b48d-5dd4-8a3c-fb631ece9af6",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "108.62.118.185",
+      "pattern": "[ipv4-addr:value = '108.62.118.185']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00031e30-c9fa-5ec1-86d3-02a6328c6798",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "186.122.150.107",
+      "pattern": "[ipv4-addr:value = '186.122.150.107']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d8e5c79-9c64-5885-82d2-967d9508f855",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "d1baefd0bdc7f3b0369c5b7126c3b98469a518cf4db788fad1d243d8661a17b9",
+      "pattern": "[file:hashes.'SHA-256' = 'd1baefd0bdc7f3b0369c5b7126c3b98469a518cf4db788fad1d243d8661a17b9']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d00b09b5-c9eb-5f96-bcac-368ff84785cb",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "efc139dc0e280a374065dc59c55a45b5146f091a85a3abd6f0caf1a9a2f8b060",
+      "pattern": "[file:hashes.'SHA-256' = 'efc139dc0e280a374065dc59c55a45b5146f091a85a3abd6f0caf1a9a2f8b060']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b99bd88-80cc-5357-8613-1b00d9cac86d",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "fd-com.fr",
+      "pattern": "[domain-name:value = 'fd-com.fr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08d01ac0-6e91-574a-8299-5dfb83d71027",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "http://108.62.118.185/cc/index.php",
+      "pattern": "[url:value = 'http://108.62.118.185/cc/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--179a2698-fdb2-5ef4-970c-4e803c77590f",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "http://186.122.150.107/cc/index.php",
+      "pattern": "[url:value = 'http://186.122.150.107/cc/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

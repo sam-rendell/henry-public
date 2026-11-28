@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--c7141934-a906-5aee-a1f1-24472098ee40",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c36ab7db-29b5-5f73-8f45-e3c6dd2a54ce",
+      "created": "2023-11-30T00:00:00.000Z",
+      "modified": "2023-11-30T00:00:00.000Z",
+      "name": "Kimsuky Targets South Korean Research Institutes with Fake Import Declaration",
+      "published": "2023-11-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bf8e9e97-5589-5785-a8d8-6b0f82b486e3",
+        "indicator--254f6b54-b877-5305-849c-7ca1c68a2a30",
+        "indicator--ae98ccef-6ce3-5859-8681-fa3cdca7ca43",
+        "indicator--33e0d5c6-53e7-58d1-87ed-40e90e00a348",
+        "indicator--22edfc97-48e6-56b2-8602-cfe8c73adbd0",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf8e9e97-5589-5785-a8d8-6b0f82b486e3",
+      "created": "2023-11-30T00:00:00.000Z",
+      "modified": "2023-11-30T00:00:00.000Z",
+      "name": "97df5304f53fec6a5d2d2bd75b9310a3747b681520fe45d2961bc4df86e556d7",
+      "pattern": "[file:hashes.'SHA-256' = '97df5304f53fec6a5d2d2bd75b9310a3747b681520fe45d2961bc4df86e556d7']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--254f6b54-b877-5305-849c-7ca1c68a2a30",
+      "created": "2023-11-30T00:00:00.000Z",
+      "modified": "2023-11-30T00:00:00.000Z",
+      "name": "d6abeeb469e2417bbcd3c122c06ba099",
+      "pattern": "[file:hashes.MD5 = 'd6abeeb469e2417bbcd3c122c06ba099']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae98ccef-6ce3-5859-8681-fa3cdca7ca43",
+      "created": "2023-11-30T00:00:00.000Z",
+      "modified": "2023-11-30T00:00:00.000Z",
+      "name": "http://rscnode.dothome.co.kr/index.php",
+      "pattern": "[url:value = 'http://rscnode.dothome.co.kr/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33e0d5c6-53e7-58d1-87ed-40e90e00a348",
+      "created": "2023-11-30T00:00:00.000Z",
+      "modified": "2023-11-30T00:00:00.000Z",
+      "name": "http://rscnode.dothome.co.kr/upload.php",
+      "pattern": "[url:value = 'http://rscnode.dothome.co.kr/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22edfc97-48e6-56b2-8602-cfe8c73adbd0",
+      "created": "2023-11-30T00:00:00.000Z",
+      "modified": "2023-11-30T00:00:00.000Z",
+      "name": "rscnode.dothome.co.kr",
+      "pattern": "[domain-name:value = 'rscnode.dothome.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-11-30T00:00:00.000Z",
+      "modified": "2023-11-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

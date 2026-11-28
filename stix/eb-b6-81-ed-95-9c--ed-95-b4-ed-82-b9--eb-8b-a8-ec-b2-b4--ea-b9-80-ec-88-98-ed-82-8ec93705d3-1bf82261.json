@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--0f2decfd-0086-5fe9-920f-172cc3fc115f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0280437d-4807-5a92-a2ae-3fb1d10147c0",
+      "created": "2024-07-30T00:00:00.000Z",
+      "modified": "2024-07-30T00:00:00.000Z",
+      "name": "Google Drive-Impersonating Site Created by the North Korean Hacking Group Kimsuky (2024.7.23)",
+      "published": "2024-07-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--248d5e70-db40-5387-9402-f0b11b87e943",
+        "indicator--d7d5ab82-3dd4-5b61-981e-5961e48fe57b",
+        "indicator--3efa26d7-8875-533f-a591-322be3b46cab",
+        "indicator--032fd841-dee9-5eab-9568-a12cc3cf9b60",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--248d5e70-db40-5387-9402-f0b11b87e943",
+      "created": "2024-07-30T00:00:00.000Z",
+      "modified": "2024-07-30T00:00:00.000Z",
+      "name": "gkjoiup.store",
+      "pattern": "[domain-name:value = 'gkjoiup.store']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7d5ab82-3dd4-5b61-981e-5961e48fe57b",
+      "created": "2024-07-30T00:00:00.000Z",
+      "modified": "2024-07-30T00:00:00.000Z",
+      "name": "gplokio.site",
+      "pattern": "[domain-name:value = 'gplokio.site']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3efa26d7-8875-533f-a591-322be3b46cab",
+      "created": "2024-07-30T00:00:00.000Z",
+      "modified": "2024-07-30T00:00:00.000Z",
+      "name": "https://gkjoiup.store/",
+      "pattern": "[url:value = 'https://gkjoiup.store/']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--032fd841-dee9-5eab-9568-a12cc3cf9b60",
+      "created": "2024-07-30T00:00:00.000Z",
+      "modified": "2024-07-30T00:00:00.000Z",
+      "name": "https://gplokio.site/drive/?ati=mzm5a3nk",
+      "pattern": "[url:value = 'https://gplokio.site/drive/?ati=mzm5a3nk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-07-30T00:00:00.000Z",
+      "modified": "2024-07-30T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-07-30T00:00:00.000Z",
+      "modified": "2024-07-30T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

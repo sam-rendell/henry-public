@@ -1,0 +1,135 @@
+{
+  "type": "bundle",
+  "id": "bundle--188f1f2e-2363-5511-8452-70ab3bbaee46",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--67ba9c2b-82fc-53ac-b5b6-61b921daa61e",
+      "created": "2019-05-13T00:00:00.000Z",
+      "modified": "2019-05-13T00:00:00.000Z",
+      "name": "Encrypted APT attack, Kimsuky organization's 'Smoke Screen' PART 2",
+      "published": "2019-05-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cad756fc-cb22-526c-9cc3-d2947e83474c",
+        "indicator--df0248ec-07c8-575f-8f5d-901f7ee26c8b",
+        "indicator--416d96e9-1e42-5552-b48d-03d7b3ddc199",
+        "indicator--3c3e0ffc-e7fd-5b93-bf7b-a9be0ff60d55",
+        "indicator--d71e2e8f-b929-52ff-b438-05a7c75befd3",
+        "indicator--c6b3b05a-dc07-5cf5-9d7e-a081bd0aa498",
+        "indicator--adc0af60-47de-5036-ae78-75eb07cdf9e4",
+        "indicator--457ec1ce-42c9-5939-9678-376e41f3ca05",
+        "indicator--64664a23-d759-5fd9-8371-d16e31b62f70",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cad756fc-cb22-526c-9cc3-d2947e83474c",
+      "created": "2019-05-13T00:00:00.000Z",
+      "modified": "2019-05-13T00:00:00.000Z",
+      "name": "0e595fb4462e99f392d441d960f8bc93",
+      "pattern": "[file:hashes.MD5 = '0e595fb4462e99f392d441d960f8bc93']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df0248ec-07c8-575f-8f5d-901f7ee26c8b",
+      "created": "2019-05-13T00:00:00.000Z",
+      "modified": "2019-05-13T00:00:00.000Z",
+      "name": "173.248.170.149",
+      "pattern": "[ipv4-addr:value = '173.248.170.149']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--416d96e9-1e42-5552-b48d-03d7b3ddc199",
+      "created": "2019-05-13T00:00:00.000Z",
+      "modified": "2019-05-13T00:00:00.000Z",
+      "name": "a2khs.mireene.co.kr",
+      "pattern": "[domain-name:value = 'a2khs.mireene.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c3e0ffc-e7fd-5b93-bf7b-a9be0ff60d55",
+      "created": "2019-05-13T00:00:00.000Z",
+      "modified": "2019-05-13T00:00:00.000Z",
+      "name": "bit-albania.com",
+      "pattern": "[domain-name:value = 'bit-albania.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d71e2e8f-b929-52ff-b438-05a7c75befd3",
+      "created": "2019-05-13T00:00:00.000Z",
+      "modified": "2019-05-13T00:00:00.000Z",
+      "name": "d264875dab332d3475b99461310d7fff",
+      "pattern": "[file:hashes.MD5 = 'd264875dab332d3475b99461310d7fff']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6b3b05a-dc07-5cf5-9d7e-a081bd0aa498",
+      "created": "2019-05-13T00:00:00.000Z",
+      "modified": "2019-05-13T00:00:00.000Z",
+      "name": "http://a2khs.mireene.co.kr/plugin/sms5/skin/basic/nodejs/expres.php?op=1",
+      "pattern": "[url:value = 'http://a2khs.mireene.co.kr/plugin/sms5/skin/basic/nodejs/expres.php?op=1']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--adc0af60-47de-5036-ae78-75eb07cdf9e4",
+      "created": "2019-05-13T00:00:00.000Z",
+      "modified": "2019-05-13T00:00:00.000Z",
+      "name": "http://a2khs.mireene.co.kr/plugin/sms5/skin/basic/nodejs/first.hta",
+      "pattern": "[url:value = 'http://a2khs.mireene.co.kr/plugin/sms5/skin/basic/nodejs/first.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--457ec1ce-42c9-5939-9678-376e41f3ca05",
+      "created": "2019-05-13T00:00:00.000Z",
+      "modified": "2019-05-13T00:00:00.000Z",
+      "name": "https://bit-albania.com/sekretar_bit_shkurt2019/webs/rez/us/ahfzo.hta",
+      "pattern": "[url:value = 'https://bit-albania.com/sekretar_bit_shkurt2019/webs/rez/us/ahfzo.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--64664a23-d759-5fd9-8371-d16e31b62f70",
+      "created": "2019-05-13T00:00:00.000Z",
+      "modified": "2019-05-13T00:00:00.000Z",
+      "name": "https://bit-albania.com/sekretar_bit_shkurt2019/webs/rez/us/ahfzo0.hta",
+      "pattern": "[url:value = 'https://bit-albania.com/sekretar_bit_shkurt2019/webs/rez/us/ahfzo0.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2019-05-13T00:00:00.000Z",
+      "modified": "2019-05-13T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

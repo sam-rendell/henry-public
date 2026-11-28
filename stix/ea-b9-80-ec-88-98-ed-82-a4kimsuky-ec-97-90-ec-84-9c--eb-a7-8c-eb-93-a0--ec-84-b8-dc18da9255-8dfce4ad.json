@@ -1,0 +1,156 @@
+{
+  "type": "bundle",
+  "id": "bundle--edb7cc4e-7f6b-550c-80e3-cee09fa4d17f",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b26b8b29-ea74-545b-a3cf-4f5922e001a9",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "Analysis of a Tax Notice Phishing Email Created by Kimsuky: [National Tax Service] May Filing and Payment Deadline Change Notice Has Arrived (2025.5.20)",
+      "published": "2025-05-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8c8ea40e-a229-51b6-a79a-c08097e35825",
+        "indicator--4b093d27-d3dd-52f5-bdda-27c7a9fb24a6",
+        "indicator--7c38e973-e283-5253-a4ff-2424f58ae830",
+        "indicator--bdd50f17-42ed-5d9a-a7ed-aa6bfc22c825",
+        "indicator--358577dd-6f5a-5fe9-a00a-b36886f922c6",
+        "indicator--68ed0e63-13a9-52ae-833d-00bf7c4f062c",
+        "indicator--2476d7a5-d317-5d7d-8140-86c3bfb2ca65",
+        "indicator--32ba1dbb-fc4a-5c31-ba87-fc4b4c57d8b4",
+        "indicator--f5e8a767-e397-5492-8256-88c69ef26e67",
+        "indicator--4ae5b79d-c844-5dfa-a057-a0cddc5e920c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c8ea40e-a229-51b6-a79a-c08097e35825",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "95.163.59.116",
+      "pattern": "[ipv4-addr:value = '95.163.59.116']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b093d27-d3dd-52f5-bdda-27c7a9fb24a6",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "doc-info.versioninfo.r-e.kr",
+      "pattern": "[domain-name:value = 'doc-info.versioninfo.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c38e973-e283-5253-a4ff-2424f58ae830",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "http://doc-info.versioninfo.r-e.kr/nts/?wreply=??????@naver.com&m=http://www.navercorp.com/",
+      "pattern": "[url:value = 'http://doc-info.versioninfo.r-e.kr/nts/?wreply=??????@naver.com&m=http://www.navercorp.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bdd50f17-42ed-5d9a-a7ed-aa6bfc22c825",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "http://doc-info.versioninfo.r-e.kr/nts/?wreply=?????@naver.com&m=",
+      "pattern": "[url:value = 'http://doc-info.versioninfo.r-e.kr/nts/?wreply=?????@naver.com&m=']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--358577dd-6f5a-5fe9-a00a-b36886f922c6",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "http://doc-info.versioninfo.r-e.kr/nts/?wreply=?????@naver.com&m=http://policy.naver.com/policy/privacy.html",
+      "pattern": "[url:value = 'http://doc-info.versioninfo.r-e.kr/nts/?wreply=?????@naver.com&m=http://policy.naver.com/policy/privacy.html']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68ed0e63-13a9-52ae-833d-00bf7c4f062c",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "http://doc-info.versioninfo.r-e.kr/nts/?wreply=?????@naver.com&m=http://policy.naver.com/rules/disclaimer.html",
+      "pattern": "[url:value = 'http://doc-info.versioninfo.r-e.kr/nts/?wreply=?????@naver.com&m=http://policy.naver.com/rules/disclaimer.html']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2476d7a5-d317-5d7d-8140-86c3bfb2ca65",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "http://doc-info.versioninfo.r-e.kr/nts/?wreply=????@naver.com&m=https://help.naver.com/support/alias/membership/p.membership/p.membership_26.naver",
+      "pattern": "[url:value = 'http://doc-info.versioninfo.r-e.kr/nts/?wreply=????@naver.com&m=https://help.naver.com/support/alias/membership/p.membership/p.membership_26.naver']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32ba1dbb-fc4a-5c31-ba87-fc4b4c57d8b4",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "http://doc-info.versioninfo.r-e.kr/nts/?wreply=????@naver.com&m=https://nid.naver.com/nidlogin.login",
+      "pattern": "[url:value = 'http://doc-info.versioninfo.r-e.kr/nts/?wreply=????@naver.com&m=https://nid.naver.com/nidlogin.login']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5e8a767-e397-5492-8256-88c69ef26e67",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "inbox.ru",
+      "pattern": "[domain-name:value = 'inbox.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ae5b79d-c844-5dfa-a057-a0cddc5e920c",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "notice-mail@inbox.ru",
+      "pattern": "[email-addr:value = 'notice-mail@inbox.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

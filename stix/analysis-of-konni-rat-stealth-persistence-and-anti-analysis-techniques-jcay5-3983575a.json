@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--f69ddf9c-c154-5a8e-943a-dc23092a2d95",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d56e3207-d9ce-545a-8177-71d414523f5c",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "Analysis of Konni RAT: Stealth, Persistence, and Anti-Analysis Techniques",
+      "published": "2025-03-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--502efe8b-1acf-5819-aa8e-c8f60c458283",
+        "indicator--77cd465a-1470-5df7-8672-7a24f9c87f55",
+        "indicator--77b34aba-f88e-5779-8b01-1f0e7fc226f3",
+        "indicator--7ce40ff4-9db0-55cb-a739-ae34d4b7878d",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--502efe8b-1acf-5819-aa8e-c8f60c458283",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "a2785ec65622217be80174b887b1eb06",
+      "pattern": "[file:hashes.MD5 = 'a2785ec65622217be80174b887b1eb06']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77cd465a-1470-5df7-8672-7a24f9c87f55",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "b81513f0f8d3db382bb8f931bf2b7a0d4f26f74cfcf60b5d889de87ef2f1d543",
+      "pattern": "[file:hashes.'SHA-256' = 'b81513f0f8d3db382bb8f931bf2b7a0d4f26f74cfcf60b5d889de87ef2f1d543']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77b34aba-f88e-5779-8b01-1f0e7fc226f3",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "http://www.roofcolor.com/wp-includes/js/src/upload.php",
+      "pattern": "[url:value = 'http://www.roofcolor.com/wp-includes/js/src/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ce40ff4-9db0-55cb-a739-ae34d4b7878d",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "roofcolor.com",
+      "pattern": "[domain-name:value = 'roofcolor.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "Kimsuky"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

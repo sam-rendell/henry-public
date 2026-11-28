@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--5d7ad4e0-559f-5213-8640-5128c1170921",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c2deaa1e-5fb0-53ce-8593-1fc032ce5f94",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "2024-09-10 KIMSUKY (North Korean APT) Sample (Sakai @sakaijjan - Terms and Conditions.msc)",
+      "published": "2024-09-10T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c28d740f-d549-53a8-8521-8ddf34a760b3",
+        "indicator--554a5201-7215-5681-b524-4527ec8c957a",
+        "indicator--bc404e75-b800-5080-a83b-75e363ab6c94",
+        "indicator--79de8f18-9658-54c1-b853-3c865c4a483e",
+        "indicator--4d58e641-789f-554d-9bb7-72bdca6e822e",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c28d740f-d549-53a8-8521-8ddf34a760b3",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "0x0.st",
+      "pattern": "[domain-name:value = '0x0.st']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--554a5201-7215-5681-b524-4527ec8c957a",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "81d224649328a61c899be9403d1de92d",
+      "pattern": "[file:hashes.MD5 = '81d224649328a61c899be9403d1de92d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc404e75-b800-5080-a83b-75e363ab6c94",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "cea22277e0d7fe38a3755bdb8baa9fe203bd54ad4d79c7068116f15a50711b09",
+      "pattern": "[file:hashes.'SHA-256' = 'cea22277e0d7fe38a3755bdb8baa9fe203bd54ad4d79c7068116f15a50711b09']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79de8f18-9658-54c1-b853-3c865c4a483e",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "f4895809cb38fa1f225340e99c05e477a5017111",
+      "pattern": "[file:hashes.'SHA-1' = 'f4895809cb38fa1f225340e99c05e477a5017111']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d58e641-789f-554d-9bb7-72bdca6e822e",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "https://0x0.st/xyl7.txt",
+      "pattern": "[url:value = 'https://0x0.st/xyl7.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

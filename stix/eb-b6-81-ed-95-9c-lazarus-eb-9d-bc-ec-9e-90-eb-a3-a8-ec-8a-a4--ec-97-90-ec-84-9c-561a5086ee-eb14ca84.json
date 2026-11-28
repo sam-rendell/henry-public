@@ -1,0 +1,72 @@
+{
+  "type": "bundle",
+  "id": "bundle--8aceb9a1-32cc-5a27-9510-ea94c6152bd1",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1490d7a9-b98e-52db-9e02-debeb49d8e71",
+      "created": "2025-08-18T00:00:00.000Z",
+      "modified": "2025-08-18T00:00:00.000Z",
+      "name": "Analysis of the New RAT PyLangGhost RAT Created by North Korean Lazarus - auto.py (2025.8.7)",
+      "published": "2025-08-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e4c4002c-4cf0-5f86-a72f-f52cec28a603",
+        "indicator--43de0f72-44c6-5d8c-a470-e00c421c9b44",
+        "indicator--452ba86a-910b-5bd0-b3e4-ca9969df23e9",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e4c4002c-4cf0-5f86-a72f-f52cec28a603",
+      "created": "2025-08-18T00:00:00.000Z",
+      "modified": "2025-08-18T00:00:00.000Z",
+      "name": "0da2437fb9c4e371618351f8fabc673caefd9e81",
+      "pattern": "[file:hashes.'SHA-1' = '0da2437fb9c4e371618351f8fabc673caefd9e81']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43de0f72-44c6-5d8c-a470-e00c421c9b44",
+      "created": "2025-08-18T00:00:00.000Z",
+      "modified": "2025-08-18T00:00:00.000Z",
+      "name": "29cfa008d4364c526f7c82ba1bef7cb0",
+      "pattern": "[file:hashes.MD5 = '29cfa008d4364c526f7c82ba1bef7cb0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--452ba86a-910b-5bd0-b3e4-ca9969df23e9",
+      "created": "2025-08-18T00:00:00.000Z",
+      "modified": "2025-08-18T00:00:00.000Z",
+      "name": "bb794019f8a63966e4a16063dc785fafe8a5f7c7553bcd3da661c7054c6674c7",
+      "pattern": "[file:hashes.'SHA-256' = 'bb794019f8a63966e4a16063dc785fafe8a5f7c7553bcd3da661c7054c6674c7']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-08-18T00:00:00.000Z",
+      "modified": "2025-08-18T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
+      "created": "2025-08-18T00:00:00.000Z",
+      "modified": "2025-08-18T00:00:00.000Z",
+      "name": "Famous Chollima"
+    }
+  ]
+}

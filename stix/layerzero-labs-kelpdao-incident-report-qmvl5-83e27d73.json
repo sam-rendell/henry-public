@@ -1,0 +1,108 @@
+{
+  "type": "bundle",
+  "id": "bundle--07b3b5d9-8804-5283-9468-26112277cea7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--256d47ac-e5d2-5ace-b06b-05c02f6b3001",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "LayerZero Labs KelpDAO Incident Report",
+      "published": "2026-05-18T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--9a76e945-1a62-5bcb-8011-c13ff5ed038c",
+        "indicator--7e622297-5e19-5492-a4f8-1d1fb4b8213c",
+        "indicator--a0577494-1575-5f87-ae41-23539c3e360b",
+        "indicator--2b6ec505-c469-5d25-a437-b06bdce76988",
+        "indicator--adac9371-4938-5a16-8866-9933c29cfb32",
+        "indicator--b28f93d0-4272-5aec-8f59-6fa5d7dc98aa",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a76e945-1a62-5bcb-8011-c13ff5ed038c",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "5a90ae020ae40965848b7a344cd6e1439b63ab6c56489d4a16c2cfb97ecb034b",
+      "pattern": "[file:hashes.'SHA-256' = '5a90ae020ae40965848b7a344cd6e1439b63ab6c56489d4a16c2cfb97ecb034b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e622297-5e19-5492-a4f8-1d1fb4b8213c",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "commsouthindia.com",
+      "pattern": "[domain-name:value = 'commsouthindia.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0577494-1575-5f87-ae41-23539c3e360b",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "diagnose.hashicorp-aws.com",
+      "pattern": "[domain-name:value = 'diagnose.hashicorp-aws.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b6ec505-c469-5d25-a437-b06bdce76988",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "https://io.caiai.net/staticscandatav15/upload",
+      "pattern": "[url:value = 'https://io.caiai.net/staticscandatav15/upload']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--adac9371-4938-5a16-8866-9933c29cfb32",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "registry.hashicorp-aws.com",
+      "pattern": "[domain-name:value = 'registry.hashicorp-aws.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b28f93d0-4272-5aec-8f59-6fa5d7dc98aa",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "technicais.sytes.net",
+      "pattern": "[domain-name:value = 'technicais.sytes.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}

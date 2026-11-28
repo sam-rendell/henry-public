@@ -1,0 +1,195 @@
+{
+  "type": "bundle",
+  "id": "bundle--a9144e25-d9be-56ec-bce5-2afccf6f74de",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--24c45646-fb1f-51d8-ae02-456c83430249",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "RokRAT malware distributed through link files (*.lnk): RedEyes (ScarCruft)",
+      "published": "2023-04-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cf98daba-901d-53af-b1b9-f45c2eb208f1",
+        "indicator--70a85f8f-df53-5f01-ad16-76f31be4e53c",
+        "indicator--9fa586f7-2a54-5670-87b0-f7a6ef03977b",
+        "indicator--9ba67f04-e4e0-5a2a-b111-352b2dbd7068",
+        "indicator--97d300fe-5f68-569a-abd8-6e4c9994d230",
+        "indicator--fec55487-ae59-591e-8172-d58c6341c95e",
+        "indicator--f381c181-eab9-50f2-81ca-66bbb5fff5a7",
+        "indicator--1b9e2fb1-962e-5b42-83f1-4fe357d7d3e7",
+        "indicator--cdb5db8e-1017-5be5-81f0-60f271953fc0",
+        "indicator--4dcafbf0-00c8-5fa2-8229-eacb84a097cc",
+        "indicator--df62f7fb-1b06-587d-b459-e249479e2428",
+        "indicator--c5159ce4-207c-5c8e-aab2-43adb63a65e2",
+        "indicator--79ce9e3e-24ea-55ea-84c4-3ec4e6b9948c",
+        "indicator--e3f7307f-5248-59dd-b0a4-44acc431f23d",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf98daba-901d-53af-b1b9-f45c2eb208f1",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "06431a5d8f6262cc3db39d911a920f793fa6c648be94daf789c11cc5514d0c3d",
+      "pattern": "[file:hashes.'SHA-256' = '06431a5d8f6262cc3db39d911a920f793fa6c648be94daf789c11cc5514d0c3d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--70a85f8f-df53-5f01-ad16-76f31be4e53c",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "0f5eeb23d701a2b342fc15aa90d97ae0",
+      "pattern": "[file:hashes.MD5 = '0f5eeb23d701a2b342fc15aa90d97ae0']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9fa586f7-2a54-5670-87b0-f7a6ef03977b",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "461ce7d6c6062d1ae33895d1f44d98fb",
+      "pattern": "[file:hashes.MD5 = '461ce7d6c6062d1ae33895d1f44d98fb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ba67f04-e4e0-5a2a-b111-352b2dbd7068",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "479894be4c5dec0992ad3c5b21fb1423643996d80d59dcca76386bb325dc811e",
+      "pattern": "[file:hashes.'SHA-256' = '479894be4c5dec0992ad3c5b21fb1423643996d80d59dcca76386bb325dc811e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97d300fe-5f68-569a-abd8-6e4c9994d230",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "657fd7317ccde5a0e0c182a626951a9f",
+      "pattern": "[file:hashes.MD5 = '657fd7317ccde5a0e0c182a626951a9f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fec55487-ae59-591e-8172-d58c6341c95e",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "70f9216f0c5badb24120f74270dbbc5100b07c4fc6eb45f6652b00882290a73c",
+      "pattern": "[file:hashes.'SHA-256' = '70f9216f0c5badb24120f74270dbbc5100b07c4fc6eb45f6652b00882290a73c']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f381c181-eab9-50f2-81ca-66bbb5fff5a7",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "8fef5eb77e0a9ef2f97591d4d150a363",
+      "pattern": "[file:hashes.MD5 = '8fef5eb77e0a9ef2f97591d4d150a363']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b9e2fb1-962e-5b42-83f1-4fe357d7d3e7",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "aa8ba9a029fa98b868be66b7d46e927b",
+      "pattern": "[file:hashes.MD5 = 'aa8ba9a029fa98b868be66b7d46e927b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cdb5db8e-1017-5be5-81f0-60f271953fc0",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "be32725e676d49eaa11ff51c61f18907",
+      "pattern": "[file:hashes.MD5 = 'be32725e676d49eaa11ff51c61f18907']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4dcafbf0-00c8-5fa2-8229-eacb84a097cc",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "c5c05f9df89fc803884fed2bd20a3824eae95eeb34a1827bf5210e4ac17beadd",
+      "pattern": "[file:hashes.'SHA-256' = 'c5c05f9df89fc803884fed2bd20a3824eae95eeb34a1827bf5210e4ac17beadd']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df62f7fb-1b06-587d-b459-e249479e2428",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "https://1drv.ms/i/s!ahxexljsnmptbfzgumxnbinc6",
+      "pattern": "[url:value = 'https://1drv.ms/i/s!ahxexljsnmptbfzgumxnbinc6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5159ce4-207c-5c8e-aab2-43adb63a65e2",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "https://1drv.ms/u/s!au2my1xh6t8xgr2mzms8nhrwo-6b?e=jhhc6y",
+      "pattern": "[url:value = 'https://1drv.ms/u/s!au2my1xh6t8xgr2mzms8nhrwo-6b?e=jhhc6y']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79ce9e3e-24ea-55ea-84c4-3ec4e6b9948c",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "https://api.onedrive.com/v1.0/shares/u!ahr0chm6ly8xzhj2lm1zl2kvcyfbafhfwexku05nufriznpnvu14tmjjbkm2q0k_zt1wzellsje/root/content",
+      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/shares/u!ahr0chm6ly8xzhj2lm1zl2kvcyfbafhfwexku05nufriznpnvu14tmjjbkm2q0k_zt1wzellsje/root/content']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3f7307f-5248-59dd-b0a4-44acc431f23d",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "https://api.onedrive.com/v1.0/shares/u!ahr0chm6ly8xzhj2lm1zl3uvcyfbdtjtetf4adz0ofhnujjnem1zog5oundvltzcp2u9akhiqzz5/root/content",
+      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/shares/u!ahr0chm6ly8xzhj2lm1zl3uvcyfbdtjtetf4adz0ofhnujjnem1zog5oundvltzcp2u9akhiqzz5/root/content']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-04-21T00:00:00.000Z",
+      "modified": "2023-04-21T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

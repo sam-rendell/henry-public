@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--483038f2-c73e-5cdd-98db-406863d41892",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ab52d5cb-fe0f-544b-9909-7c17dc79a80f",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "The WannaCry Attack",
+      "published": "2025-02-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0c7df2e7-7f7f-5448-8e72-4ad0571a01fa",
+        "indicator--dc9247a4-db68-5ca0-9423-d780b5c7a84c",
+        "indicator--35405d5c-bd76-5228-8fac-d20c53c99dde",
+        "indicator--cf3e2444-cd3b-59b2-ae1d-01ecd5c5367b",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c7df2e7-7f7f-5448-8e72-4ad0571a01fa",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "766d7d591b9ec1204518723a1e5940fd6ac777f606ed64e731fd91b0b4c3d9fc",
+      "pattern": "[file:hashes.'SHA-256' = '766d7d591b9ec1204518723a1e5940fd6ac777f606ed64e731fd91b0b4c3d9fc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc9247a4-db68-5ca0-9423-d780b5c7a84c",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "9c7c7149387a1c79679a87dd1ba755bc",
+      "pattern": "[file:hashes.MD5 = '9c7c7149387a1c79679a87dd1ba755bc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35405d5c-bd76-5228-8fac-d20c53c99dde",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "ac21c8ad899727137c4b94458d7aa8d8",
+      "pattern": "[file:hashes.MD5 = 'ac21c8ad899727137c4b94458d7aa8d8']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf3e2444-cd3b-59b2-ae1d-01ecd5c5367b",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "https://www.thesslstore.com/blog/wannacry-ransom-total/",
+      "pattern": "[url:value = 'https://www.thesslstore.com/blog/wannacry-ransom-total/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

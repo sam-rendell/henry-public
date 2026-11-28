@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--893dea73-2d88-53e4-97a0-59116eabe4c4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--de25773d-6aea-5cb6-9bfe-5fc425df1490",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "Malware Created by Kimsuky Targeting the Aerospace Engineering Sector - Lecture Request Form (2024.8.29)",
+      "published": "2024-09-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d1905de9-9c2b-59ac-ad9e-1271ae93dd27",
+        "indicator--3062a0ba-a3e2-586d-a1d6-c53bf8c55c8e",
+        "indicator--2a827e8b-c8cc-5369-844e-3f6c5ef94ad1",
+        "indicator--11ff0905-dd27-5628-92ec-582e8892786a",
+        "indicator--cbdf8a18-dc8f-5cae-a127-f37b32cca9cb",
+        "indicator--21eec67e-1371-5bc1-a667-9b16a1bded96",
+        "indicator--b519d0bc-af9b-5960-ab74-b7df3a36f48c",
+        "indicator--e3a6a8ff-21ec-51a7-bd96-a2869ef9afcc",
+        "indicator--5d84c908-4cfc-53bb-ab20-a8384164e8d6",
+        "indicator--a5831bce-05bd-5065-8f42-169aa3ea9048",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1905de9-9c2b-59ac-ad9e-1271ae93dd27",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "10ec70cd8e388e2640364ee95e432c2a33822670",
+      "pattern": "[file:hashes.'SHA-1' = '10ec70cd8e388e2640364ee95e432c2a33822670']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3062a0ba-a3e2-586d-a1d6-c53bf8c55c8e",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "83457462d1885acce9f4e46ad4053d050d3b0c7f3935b61f378e52f0eed5a68b",
+      "pattern": "[file:hashes.'SHA-256' = '83457462d1885acce9f4e46ad4053d050d3b0c7f3935b61f378e52f0eed5a68b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a827e8b-c8cc-5369-844e-3f6c5ef94ad1",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "bec918dd7c6f9d09f6cb4caeeee6fe03",
+      "pattern": "[file:hashes.MD5 = 'bec918dd7c6f9d09f6cb4caeeee6fe03']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11ff0905-dd27-5628-92ec-582e8892786a",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "g.kro.kr",
+      "pattern": "[domain-name:value = 'g.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbdf8a18-dc8f-5cae-a127-f37b32cca9cb",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "http://rem.zoom-meeting.kro.kr/0829_pprb/d",
+      "pattern": "[url:value = 'http://rem.zoom-meeting.kro.kr/0829_pprb/d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21eec67e-1371-5bc1-a667-9b16a1bded96",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "http://rem.zoom-meeting.kro.kr/0829_pprb/d.php?na=myapp",
+      "pattern": "[url:value = 'http://rem.zoom-meeting.kro.kr/0829_pprb/d.php?na=myapp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b519d0bc-af9b-5960-ab74-b7df3a36f48c",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "http://rem.zoom-meeting.kro.kr/0829_pprb/d.php?na=myappfest",
+      "pattern": "[url:value = 'http://rem.zoom-meeting.kro.kr/0829_pprb/d.php?na=myappfest']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3a6a8ff-21ec-51a7-bd96-a2869ef9afcc",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "http://rem.zoom-meeting.kro.kr/0829_pprb/d.php?na=view",
+      "pattern": "[url:value = 'http://rem.zoom-meeting.kro.kr/0829_pprb/d.php?na=view']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d84c908-4cfc-53bb-ab20-a8384164e8d6",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "rem.zoom-meeting.kro.kr",
+      "pattern": "[domain-name:value = 'rem.zoom-meeting.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5831bce-05bd-5065-8f42-169aa3ea9048",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "zoom-meeting.kro.kr",
+      "pattern": "[domain-name:value = 'zoom-meeting.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

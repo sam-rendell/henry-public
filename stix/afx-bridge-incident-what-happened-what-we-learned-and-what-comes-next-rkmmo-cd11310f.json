@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--063a9315-d4e1-5444-881b-a8f6c70b2bff",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7aeec035-0648-5410-b736-0a04d6aa162f",
+      "created": "2026-07-25T00:00:00.000Z",
+      "modified": "2026-07-25T00:00:00.000Z",
+      "name": "AFX Bridge Incident: What Happened, What We Learned, and What Comes Next",
+      "published": "2026-07-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ddd3a017-0aa6-5e5c-8067-85a898020f7c",
+        "indicator--39992242-4903-53b0-9508-8a3cf8a30cc1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddd3a017-0aa6-5e5c-8067-85a898020f7c",
+      "created": "2026-07-25T00:00:00.000Z",
+      "modified": "2026-07-25T00:00:00.000Z",
+      "name": "23.27.48.177",
+      "pattern": "[ipv4-addr:value = '23.27.48.177']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39992242-4903-53b0-9508-8a3cf8a30cc1",
+      "created": "2026-07-25T00:00:00.000Z",
+      "modified": "2026-07-25T00:00:00.000Z",
+      "name": "https://23.27.48.177/claude-lastest",
+      "pattern": "[url:value = 'https://23.27.48.177/claude-lastest']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-25T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "type": "bundle",
+  "id": "bundle--742a797d-1a65-5742-8efd-ea5f3d79a652",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bcd67de3-eaa2-5647-b4d7-3d1c9ef78d9d",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "Analysis of North Korea-Origin PebbleDash Backdoor Malware",
+      "published": "2025-05-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d358ae9f-e27a-5994-8f50-b529b495dff3",
+        "indicator--a1d1552c-9045-53e8-a4f1-5140922af7d1",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d358ae9f-e27a-5994-8f50-b529b495dff3",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "31345cc286bfb2b3edcee6c960f11c3f",
+      "pattern": "[file:hashes.MD5 = '31345cc286bfb2b3edcee6c960f11c3f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1d1552c-9045-53e8-a4f1-5140922af7d1",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "815eabbaecd9b763d6c63f6a94c25ac0",
+      "pattern": "[file:hashes.MD5 = '815eabbaecd9b763d6c63f6a94c25ac0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

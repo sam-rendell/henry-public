@@ -1,0 +1,84 @@
+{
+  "type": "bundle",
+  "id": "bundle--09625faa-9fad-5ebf-af96-5828076d2df4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--73ad6725-4cca-55d8-bee6-1d40d8f08f20",
+      "created": "2024-10-01T00:00:00.000Z",
+      "modified": "2024-10-01T00:00:00.000Z",
+      "name": "PowerShell Malware Created by North Korea's Kimsuky - pow.ps1 (2024.9.23)",
+      "published": "2024-10-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--17d9eab2-3f32-56ed-825c-385cb2412e10",
+        "indicator--7ec99027-d7fd-533a-9fdf-e5595bf87737",
+        "indicator--54fcb953-27d2-578a-8708-0a1ece9399eb",
+        "indicator--d6f937e1-a139-594d-9d77-9723d61ac6bf",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17d9eab2-3f32-56ed-825c-385cb2412e10",
+      "created": "2024-10-01T00:00:00.000Z",
+      "modified": "2024-10-01T00:00:00.000Z",
+      "name": "751698edee5ec4c46fddaa995f120984dfd551e1f68fc2d0fea7bfe1a8868c83",
+      "pattern": "[file:hashes.'SHA-256' = '751698edee5ec4c46fddaa995f120984dfd551e1f68fc2d0fea7bfe1a8868c83']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ec99027-d7fd-533a-9fdf-e5595bf87737",
+      "created": "2024-10-01T00:00:00.000Z",
+      "modified": "2024-10-01T00:00:00.000Z",
+      "name": "8dd3ff59320a5908f60755232b766c740715d998",
+      "pattern": "[file:hashes.'SHA-1' = '8dd3ff59320a5908f60755232b766c740715d998']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54fcb953-27d2-578a-8708-0a1ece9399eb",
+      "created": "2024-10-01T00:00:00.000Z",
+      "modified": "2024-10-01T00:00:00.000Z",
+      "name": "c8d589ac5c872b12e502ec1fc2fee0c7",
+      "pattern": "[file:hashes.MD5 = 'c8d589ac5c872b12e502ec1fc2fee0c7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6f937e1-a139-594d-9d77-9723d61ac6bf",
+      "created": "2024-10-01T00:00:00.000Z",
+      "modified": "2024-10-01T00:00:00.000Z",
+      "name": "ck.org",
+      "pattern": "[domain-name:value = 'ck.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-10-01T00:00:00.000Z",
+      "modified": "2024-10-01T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-10-01T00:00:00.000Z",
+      "modified": "2024-10-01T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

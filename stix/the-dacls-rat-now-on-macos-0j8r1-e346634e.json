@@ -1,0 +1,123 @@
+{
+  "type": "bundle",
+  "id": "bundle--8b2e02a4-1004-5ab9-b136-f9fd5652f280",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9fe9b9e0-9155-5a95-9f33-665933e7c8d6",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "The Dacls RAT ...now on macOS!",
+      "published": "2020-05-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cf823c1f-b482-538a-a2b5-9f92167587bb",
+        "indicator--917334f4-073b-519e-9d36-4059a3d01b59",
+        "indicator--151de785-2b7f-519f-951c-68ac72560ecd",
+        "indicator--4d329a62-5321-532a-aebc-f14f0dc1da0b",
+        "indicator--300a2588-62ab-550c-b768-047c31ea2fd9",
+        "indicator--b69ed589-4b17-5e87-8985-fb42ff20194d",
+        "indicator--ef9982a1-09c5-5127-9583-6cad305f7ee6",
+        "indicator--b22abbc3-ee76-52d5-9f91-836338dc2181",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf823c1f-b482-538a-a2b5-9f92167587bb",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "08dd7e9fb1551c8d893fac2193d8c4969a9bc08d4b7b79c4870263abaae8917d",
+      "pattern": "[file:hashes.'SHA-256' = '08dd7e9fb1551c8d893fac2193d8c4969a9bc08d4b7b79c4870263abaae8917d']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--917334f4-073b-519e-9d36-4059a3d01b59",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "185.62.58.207",
+      "pattern": "[ipv4-addr:value = '185.62.58.207']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--151de785-2b7f-519f-951c-68ac72560ecd",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "4f3367208a1a6eebc890d020eeffb9ebf43138f2",
+      "pattern": "[file:hashes.'SHA-1' = '4f3367208a1a6eebc890d020eeffb9ebf43138f2']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d329a62-5321-532a-aebc-f14f0dc1da0b",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "4f3367208a1a6eebc890d020eeffb9ebf43138f298580293df2851eb0c6be1aa",
+      "pattern": "[file:hashes.'SHA-256' = '4f3367208a1a6eebc890d020eeffb9ebf43138f298580293df2851eb0c6be1aa']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--300a2588-62ab-550c-b768-047c31ea2fd9",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "67.43.239.146",
+      "pattern": "[ipv4-addr:value = '67.43.239.146']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b69ed589-4b17-5e87-8985-fb42ff20194d",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "899e66ede95686a06394f707dd09b7c29af68f95d22136f0a023bfd01390ad53",
+      "pattern": "[file:hashes.'SHA-256' = '899e66ede95686a06394f707dd09b7c29af68f95d22136f0a023bfd01390ad53']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef9982a1-09c5-5127-9583-6cad305f7ee6",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "8bd4b789e325649bafcc23f70bae0d1b915b67dc",
+      "pattern": "[file:hashes.'SHA-1' = '8bd4b789e325649bafcc23f70bae0d1b915b67dc']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b22abbc3-ee76-52d5-9f91-836338dc2181",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "d2e8bbc6db07e2c468674f829a3991d72aa196fd",
+      "pattern": "[file:hashes.'SHA-1' = 'd2e8bbc6db07e2c468674f829a3991d72aa196fd']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2020-05-05T00:00:00.000Z",
+      "modified": "2020-05-05T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

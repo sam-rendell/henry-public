@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--7fb7d89e-a56b-5343-b1c9-b38f3c70bfa2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--662143b3-913b-5f1b-b8ce-89e49b12e545",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "North Korea-Linked Konni APT Group – Active IOCs",
+      "published": "2025-01-07T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e6ee022d-9bd2-5f71-8eac-d2dc87a0f7e0",
+        "indicator--8b4b4502-a572-58a6-b561-ebe6b28a24bf",
+        "indicator--be919d55-2f3f-5b17-a5d4-48e7feb0f201",
+        "indicator--deec8935-e9cc-5e74-b6fc-925a3990f46a",
+        "indicator--994df937-d97e-5693-9365-6f1bfca172b6",
+        "indicator--dad7dc77-3419-5db8-8b47-79808f4cd2dc",
+        "indicator--27703682-9b4c-55ee-92bc-081444bd3dd4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e6ee022d-9bd2-5f71-8eac-d2dc87a0f7e0",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "3024b5438f5d63cdedb1c473cba07b1825b60a1f",
+      "pattern": "[file:hashes.'SHA-1' = '3024b5438f5d63cdedb1c473cba07b1825b60a1f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b4b4502-a572-58a6-b561-ebe6b28a24bf",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "4cd7e92ac6a3d068683d41beabd82d82267d97aa89603c708c0dd4af637d6d67",
+      "pattern": "[file:hashes.'SHA-256' = '4cd7e92ac6a3d068683d41beabd82d82267d97aa89603c708c0dd4af637d6d67']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be919d55-2f3f-5b17-a5d4-48e7feb0f201",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "c8556d5dd6383b600a459a531beb05ff",
+      "pattern": "[file:hashes.MD5 = 'c8556d5dd6383b600a459a531beb05ff']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--deec8935-e9cc-5e74-b6fc-925a3990f46a",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "http://subscheme.info/list.php?638717886940284577=mzdh609gkqsrlx3ijeq7xnnorntv",
+      "pattern": "[url:value = 'http://subscheme.info/list.php?638717886940284577=mzdh609gkqsrlx3ijeq7xnnorntv']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--994df937-d97e-5693-9365-6f1bfca172b6",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "http://subscheme.info/list.php?638717886947785015=hermbuwadgarkmxbj3od/yrkmn3r",
+      "pattern": "[url:value = 'http://subscheme.info/list.php?638717886947785015=hermbuwadgarkmxbj3od/yrkmn3r']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dad7dc77-3419-5db8-8b47-79808f4cd2dc",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "http://subscheme.info/upload.php",
+      "pattern": "[url:value = 'http://subscheme.info/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27703682-9b4c-55ee-92bc-081444bd3dd4",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "subscheme.info",
+      "pattern": "[domain-name:value = 'subscheme.info']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "type": "bundle",
+  "id": "bundle--be15d010-1681-5a43-af61-0f5c2d3be67d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2efa1c93-eb0e-5f97-b254-7d97dce1188d",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "PHP2Shell: what we observed and what to do",
+      "published": "2026-10-21T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--6789ba3d-5eb8-57ef-a0e4-959aa8fc5387",
+        "indicator--f04c763e-61c7-564d-ae6a-963da03db367",
+        "indicator--fa2660ba-692b-5b38-a719-e6db981fe97b",
+        "indicator--5f8df61e-b974-59f4-b236-0b1056ffd286"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6789ba3d-5eb8-57ef-a0e4-959aa8fc5387",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "0c5486f06620e26e316f4b33f318b0d646d5e1133789331aa2fed012360d1486",
+      "pattern": "[file:hashes.'SHA-256' = '0c5486f06620e26e316f4b33f318b0d646d5e1133789331aa2fed012360d1486']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f04c763e-61c7-564d-ae6a-963da03db367",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "45.198.224.169",
+      "pattern": "[ipv4-addr:value = '45.198.224.169']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa2660ba-692b-5b38-a719-e6db981fe97b",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "92.118.112.100",
+      "pattern": "[ipv4-addr:value = '92.118.112.100']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5f8df61e-b974-59f4-b236-0b1056ffd286",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "http://92.118.112.100/nfs",
+      "pattern": "[url:value = 'http://92.118.112.100/nfs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    }
+  ]
+}

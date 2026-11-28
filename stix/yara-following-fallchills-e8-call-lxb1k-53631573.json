@@ -1,0 +1,39 @@
+{
+  "type": "bundle",
+  "id": "bundle--b1f261e4-e771-533e-bc50-331ab97df84c",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dcfb2164-5099-536d-8b9a-b42be485dba4",
+      "created": "2022-07-31T00:00:00.000Z",
+      "modified": "2022-07-31T00:00:00.000Z",
+      "name": "YARA - FOLLOWING FALLCHILL'S E8 CALL",
+      "published": "2022-07-31T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--c6335368-6f89-553a-8be1-f29c5010d204",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6335368-6f89-553a-8be1-f29c5010d204",
+      "created": "2022-07-31T00:00:00.000Z",
+      "modified": "2022-07-31T00:00:00.000Z",
+      "name": "d8af45210bf931bc5b03215ed30fb731e067e91f25eda02a404bd55169e3e3c3",
+      "pattern": "[file:hashes.'SHA-256' = 'd8af45210bf931bc5b03215ed30fb731e067e91f25eda02a404bd55169e3e3c3']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2022-07-31T00:00:00.000Z",
+      "modified": "2022-07-31T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    }
+  ]
+}

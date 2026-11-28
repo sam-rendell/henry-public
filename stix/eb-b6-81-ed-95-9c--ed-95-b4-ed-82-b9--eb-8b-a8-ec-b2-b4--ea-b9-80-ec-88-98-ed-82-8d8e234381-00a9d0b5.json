@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--64332939-8277-58c3-9afa-6200a15bf936",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e4ec63f5-be0a-584e-92df-8e49e00fc11e",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "Malware Created by the North Korean Hacking Group Kimsuky - 240903 National Assembly First Plenary Meeting Agenda (Settlement, Agenda Submission, Current Issues Report) (2024.8.1)",
+      "published": "2024-08-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b7e7d254-d2d9-5b49-83b5-95213d38e69a",
+        "indicator--fbbaaebd-355d-56fd-933f-e32671a679dd",
+        "indicator--771868d5-1cdd-52af-aee5-a3c7994c17bc",
+        "indicator--bcc63dcf-7d71-56e6-896d-8c242acf3429",
+        "indicator--ed538064-58b2-5843-94ed-38b2bfe502f7",
+        "indicator--9ea93254-edf0-546a-83e8-5756faeab0b9",
+        "indicator--d26ce077-c6d8-51b9-a7d1-7ca41f0a7fdc",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7e7d254-d2d9-5b49-83b5-95213d38e69a",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "3e0f4eaf3db754160f8c012a94772bf05b20823806962836fd0d32e0f160b916",
+      "pattern": "[file:hashes.'SHA-256' = '3e0f4eaf3db754160f8c012a94772bf05b20823806962836fd0d32e0f160b916']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbbaaebd-355d-56fd-933f-e32671a679dd",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "86ef578ca5923119e65049f3d26bff7ea41cea12f8c425f06786b406c8dfaf9a",
+      "pattern": "[file:hashes.'SHA-256' = '86ef578ca5923119e65049f3d26bff7ea41cea12f8c425f06786b406c8dfaf9a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--771868d5-1cdd-52af-aee5-a3c7994c17bc",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "checker.jetos.com",
+      "pattern": "[domain-name:value = 'checker.jetos.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bcc63dcf-7d71-56e6-896d-8c242acf3429",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "e7197bb5c5363b56a1e33f333e6613f319458d77",
+      "pattern": "[file:hashes.'SHA-1' = 'e7197bb5c5363b56a1e33f333e6613f319458d77']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed538064-58b2-5843-94ed-38b2bfe502f7",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "f00852dab6c6540bb6700d4e6ec43d6b61cd149ac395900b8b9eb5670a0be373",
+      "pattern": "[file:hashes.'SHA-256' = 'f00852dab6c6540bb6700d4e6ec43d6b61cd149ac395900b8b9eb5670a0be373']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ea93254-edf0-546a-83e8-5756faeab0b9",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "f5f5a585a12df9cb406dde6b3e6da23d",
+      "pattern": "[file:hashes.MD5 = 'f5f5a585a12df9cb406dde6b3e6da23d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d26ce077-c6d8-51b9-a7d1-7ca41f0a7fdc",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "http://checker.jetos.com/l/sictld",
+      "pattern": "[url:value = 'http://checker.jetos.com/l/sictld']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

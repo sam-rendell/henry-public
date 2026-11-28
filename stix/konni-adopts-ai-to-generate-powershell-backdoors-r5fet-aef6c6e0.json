@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--08d879c7-9088-592b-aad6-423d011afbba",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fb5c646a-89ca-563b-8879-385220932cb3",
+      "created": "2026-01-22T00:00:00.000Z",
+      "modified": "2026-01-22T00:00:00.000Z",
+      "name": "KONNI Adopts AI to Generate PowerShell Backdoors",
+      "published": "2026-01-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--191538b3-c3c8-5d48-8593-9d9359808993",
+        "indicator--aaa20b3e-ff21-5c7a-a893-afd4fd4c1172",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--191538b3-c3c8-5d48-8593-9d9359808993",
+      "created": "2026-01-22T00:00:00.000Z",
+      "modified": "2026-01-22T00:00:00.000Z",
+      "name": "3b67217507e0c44bd7a4cfafed0e8958d21594c98eec43a999614815a7060410",
+      "pattern": "[file:hashes.'SHA-256' = '3b67217507e0c44bd7a4cfafed0e8958d21594c98eec43a999614815a7060410']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aaa20b3e-ff21-5c7a-a893-afd4fd4c1172",
+      "created": "2026-01-22T00:00:00.000Z",
+      "modified": "2026-01-22T00:00:00.000Z",
+      "name": "c94e58f134c26c3dc25f69e4da81d75cbf4b4235bcfb40b17754da5fe07aad0a",
+      "pattern": "[file:hashes.'SHA-256' = 'c94e58f134c26c3dc25f69e4da81d75cbf4b4235bcfb40b17754da5fe07aad0a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-01-22T00:00:00.000Z",
+      "modified": "2026-01-22T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--fa7939d5-ef05-5518-aebe-2dd9cd22b9b8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5dfd13fc-8c10-5ecb-be93-1adbc8088556",
+      "created": "2022-08-19T00:00:00.000Z",
+      "modified": "2022-08-19T00:00:00.000Z",
+      "name": "Malicious word document targeting specific people related to North Korea",
+      "published": "2022-08-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5a6b5463-377e-52f0-a629-1f0c77f0a125",
+        "indicator--858303b4-42fe-5d84-85e8-a87abd8661bb",
+        "indicator--8ee71fe5-6110-5223-aa9f-358f293941d4",
+        "indicator--ceca359d-7d55-536f-bf30-4650fcb4df90",
+        "indicator--9d9e9240-8c8f-5ca6-b43b-cf13221b3995",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a6b5463-377e-52f0-a629-1f0c77f0a125",
+      "created": "2022-08-19T00:00:00.000Z",
+      "modified": "2022-08-19T00:00:00.000Z",
+      "name": "6f9c20f8f7f28a732b0853929a06b79c",
+      "pattern": "[file:hashes.MD5 = '6f9c20f8f7f28a732b0853929a06b79c']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--858303b4-42fe-5d84-85e8-a87abd8661bb",
+      "created": "2022-08-19T00:00:00.000Z",
+      "modified": "2022-08-19T00:00:00.000Z",
+      "name": "http://vjdif.mypressonline.com/ho/ng.down",
+      "pattern": "[url:value = 'http://vjdif.mypressonline.com/ho/ng.down']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ee71fe5-6110-5223-aa9f-358f293941d4",
+      "created": "2022-08-19T00:00:00.000Z",
+      "modified": "2022-08-19T00:00:00.000Z",
+      "name": "http://vjdif.mypressonline.com/ho/ng.txt",
+      "pattern": "[url:value = 'http://vjdif.mypressonline.com/ho/ng.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ceca359d-7d55-536f-bf30-4650fcb4df90",
+      "created": "2022-08-19T00:00:00.000Z",
+      "modified": "2022-08-19T00:00:00.000Z",
+      "name": "http://vjdif.mypressonline.com/ho/post.php",
+      "pattern": "[url:value = 'http://vjdif.mypressonline.com/ho/post.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d9e9240-8c8f-5ca6-b43b-cf13221b3995",
+      "created": "2022-08-19T00:00:00.000Z",
+      "modified": "2022-08-19T00:00:00.000Z",
+      "name": "vjdif.mypressonline.com",
+      "pattern": "[domain-name:value = 'vjdif.mypressonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-08-19T00:00:00.000Z",
+      "modified": "2022-08-19T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

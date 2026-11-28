@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--0ee2a987-94ab-587a-9eec-9b90a0c255d2",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ce8f9f42-3d8e-50b4-9e5b-cb6216fdbea0",
+      "created": "2023-11-28T00:00:00.000Z",
+      "modified": "2023-11-28T00:00:00.000Z",
+      "name": "Malicious code disguised as Kimsuky's registration certificate and notification of registration completion - [HF].chm (2023.11.14)",
+      "published": "2023-11-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--07d1cac0-76b8-5f94-85f6-ae15999ec42f",
+        "indicator--15fa7e71-c943-5f76-8924-3c4cc3f10ccf",
+        "indicator--dcd7070c-fc96-551b-a128-5b19070cb957",
+        "indicator--97a27597-d862-500d-bb82-ffa637648746",
+        "indicator--5051cd6e-1bb3-5f19-8cf9-9fff0b4ee11c",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07d1cac0-76b8-5f94-85f6-ae15999ec42f",
+      "created": "2023-11-28T00:00:00.000Z",
+      "modified": "2023-11-28T00:00:00.000Z",
+      "name": "d4fa57f9c9e35222a8cacddc79055c1d76907fb9",
+      "pattern": "[file:hashes.'SHA-1' = 'd4fa57f9c9e35222a8cacddc79055c1d76907fb9']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15fa7e71-c943-5f76-8924-3c4cc3f10ccf",
+      "created": "2023-11-28T00:00:00.000Z",
+      "modified": "2023-11-28T00:00:00.000Z",
+      "name": "da79eea1198a1a10e2ffd50fd949521632d8f252fb1aadb57a45218482b9fd89",
+      "pattern": "[file:hashes.'SHA-256' = 'da79eea1198a1a10e2ffd50fd949521632d8f252fb1aadb57a45218482b9fd89']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcd7070c-fc96-551b-a128-5b19070cb957",
+      "created": "2023-11-28T00:00:00.000Z",
+      "modified": "2023-11-28T00:00:00.000Z",
+      "name": "f35b05779e9538cec363ca37ab38e287",
+      "pattern": "[file:hashes.MD5 = 'f35b05779e9538cec363ca37ab38e287']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97a27597-d862-500d-bb82-ffa637648746",
+      "created": "2023-11-28T00:00:00.000Z",
+      "modified": "2023-11-28T00:00:00.000Z",
+      "name": "https://niscarea.com",
+      "pattern": "[url:value = 'https://niscarea.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5051cd6e-1bb3-5f19-8cf9-9fff0b4ee11c",
+      "created": "2023-11-28T00:00:00.000Z",
+      "modified": "2023-11-28T00:00:00.000Z",
+      "name": "niscarea.com",
+      "pattern": "[domain-name:value = 'niscarea.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-11-28T00:00:00.000Z",
+      "modified": "2023-11-28T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-11-28T00:00:00.000Z",
+      "modified": "2023-11-28T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

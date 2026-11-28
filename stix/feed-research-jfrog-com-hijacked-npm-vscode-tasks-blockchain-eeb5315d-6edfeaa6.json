@@ -1,0 +1,111 @@
+{
+  "type": "bundle",
+  "id": "bundle--f23aee0c-f081-5196-8c10-1874f6aa7d72",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2818f44c-2f08-55f7-bd88-284bd6f5cbef",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Hijacked npm Packages Use Novel VSCode Autorun and Blockchain Dead Drops to Deploy a Credential/Crypto Stealer - JFrog Security Research",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4b6a4415-1988-5747-87c3-bc68d64e5fce",
+        "indicator--1001c5ef-dc0d-5d98-b831-ae75297b16ac",
+        "indicator--a092d305-5dd6-52d0-a0df-04f65da1b967",
+        "indicator--22eaad7c-378f-5c6d-9da2-3bb05d4fed9d",
+        "indicator--9f0e0077-0f59-55a5-8b90-bea8696916e2",
+        "indicator--3ee36bf3-1b8c-5d2b-82f9-5c6a44e1290e",
+        "indicator--79e7e969-0fbc-541e-8800-fda77d140519",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b6a4415-1988-5747-87c3-bc68d64e5fce",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "166.88.134.62",
+      "pattern": "[ipv4-addr:value = '166.88.134.62']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1001c5ef-dc0d-5d98-b831-ae75297b16ac",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "198.105.127.210",
+      "pattern": "[ipv4-addr:value = '198.105.127.210']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a092d305-5dd6-52d0-a0df-04f65da1b967",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "23.27.202.27",
+      "pattern": "[ipv4-addr:value = '23.27.202.27']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22eaad7c-378f-5c6d-9da2-3bb05d4fed9d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bsc-dataseed.binance.org",
+      "pattern": "[domain-name:value = 'bsc-dataseed.binance.org']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f0e0077-0f59-55a5-8b90-bea8696916e2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bsc-rpc.publicnode.com",
+      "pattern": "[domain-name:value = 'bsc-rpc.publicnode.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ee36bf3-1b8c-5d2b-82f9-5c6a44e1290e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://166.88.134.62",
+      "pattern": "[url:value = 'http://166.88.134.62']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79e7e969-0fbc-541e-8800-fda77d140519",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://198.105.127.210",
+      "pattern": "[url:value = 'http://198.105.127.210']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Golden Chollima"
+    }
+  ]
+}

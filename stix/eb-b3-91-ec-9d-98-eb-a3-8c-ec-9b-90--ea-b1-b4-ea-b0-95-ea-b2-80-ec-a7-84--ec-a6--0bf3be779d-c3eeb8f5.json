@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--0341eb79-69d1-5cb8-96f1-ce1c14c4d001",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9e3aaa04-a838-598c-b281-c2e544a80537",
+      "created": "2022-03-04T00:00:00.000Z",
+      "modified": "2022-03-04T00:00:00.000Z",
+      "name": "North Korea-Linked Attack Disguised as Hospital Health Check Certificate Issuance",
+      "published": "2022-03-04T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--363fc20c-ede9-5c7e-ae70-1ef8282b332f",
+        "indicator--0fd529a9-fcdf-5e71-877a-682644fe915a",
+        "indicator--952a1a6a-2fb5-5dcb-b486-1b9e94a3257c",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--363fc20c-ede9-5c7e-ae70-1ef8282b332f",
+      "created": "2022-03-04T00:00:00.000Z",
+      "modified": "2022-03-04T00:00:00.000Z",
+      "name": "ms-work.com-info.store",
+      "pattern": "[domain-name:value = 'ms-work.com-info.store']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0fd529a9-fcdf-5e71-877a-682644fe915a",
+      "created": "2022-03-04T00:00:00.000Z",
+      "modified": "2022-03-04T00:00:00.000Z",
+      "name": "ms-work.com-pass.online",
+      "pattern": "[domain-name:value = 'ms-work.com-pass.online']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--952a1a6a-2fb5-5dcb-b486-1b9e94a3257c",
+      "created": "2022-03-04T00:00:00.000Z",
+      "modified": "2022-03-04T00:00:00.000Z",
+      "name": "support-hosting.000webhostapp.com",
+      "pattern": "[domain-name:value = 'support-hosting.000webhostapp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-04T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-03-04T00:00:00.000Z",
+      "modified": "2022-03-04T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

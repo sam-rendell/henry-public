@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--d3cdbe08-53b2-584b-90f0-8ff6d5b60854",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3815bf54-348a-5da7-ba2b-55c9968815c4",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "Kimsuky malware disguised as a financial transaction confirmation document (confirmation.chm)",
+      "published": "2024-12-20T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5dc5ac66-2154-552b-ba11-bd5bbffb5eaa",
+        "indicator--f94223bb-22ad-54e3-aa29-001b1c135d2c",
+        "indicator--f9943c67-8bde-5196-ad95-1a9f1b97e415",
+        "indicator--d73e980d-d75a-5ed0-a85e-99cbe2a7992e",
+        "indicator--e3613e80-c137-520c-9574-a68d6aede6f4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5dc5ac66-2154-552b-ba11-bd5bbffb5eaa",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "08b4bcee92417560d61c5f29649cdfad",
+      "pattern": "[file:hashes.MD5 = '08b4bcee92417560d61c5f29649cdfad']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f94223bb-22ad-54e3-aa29-001b1c135d2c",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "38032503b59125fb464e1b7aaa449d33caaafc29",
+      "pattern": "[file:hashes.'SHA-1' = '38032503b59125fb464e1b7aaa449d33caaafc29']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9943c67-8bde-5196-ad95-1a9f1b97e415",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "e6bcdb402999f6f35351c0b9a1be84345aea88c3f662ba27341d7857aeb8cc39",
+      "pattern": "[file:hashes.'SHA-256' = 'e6bcdb402999f6f35351c0b9a1be84345aea88c3f662ba27341d7857aeb8cc39']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d73e980d-d75a-5ed0-a85e-99cbe2a7992e",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "https://nasweir.com",
+      "pattern": "[url:value = 'https://nasweir.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3613e80-c137-520c-9574-a68d6aede6f4",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "nasweir.com",
+      "pattern": "[domain-name:value = 'nasweir.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-12-20T00:00:00.000Z",
+      "modified": "2024-12-20T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

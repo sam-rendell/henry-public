@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--118da07e-fda7-5eb9-8ff6-c4f12aa3eaa9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0f087a18-6477-5a6c-a944-ac3c78dc9907",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "The Kimsuky organization carried out a smoke screen APT attack disguised as an election document for the 21st National Assembly member.",
+      "published": "2020-04-10T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--35f39225-ebbc-5866-8f35-04e037f3917e",
+        "indicator--82bbf28c-2c7f-5d62-9d98-110a68676f52",
+        "indicator--03c72e78-2598-534e-9fc5-3e2cbf33b11c",
+        "indicator--b31ad30b-701f-5fdc-93e5-134c4fd1b022",
+        "indicator--535743cf-d8f3-50d4-9641-b814f996f874",
+        "indicator--4c043313-e1dd-50f5-bbed-00b5cda6102a",
+        "indicator--833d866f-d8f9-5314-a672-38568e1b5077",
+        "indicator--44516b52-44ed-52f7-beb1-66f5b8909957",
+        "indicator--e29a6413-7e79-57ed-9b9b-e6d2097e77d2",
+        "indicator--414daf0e-eb2a-5207-8982-1eaada2ae763",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35f39225-ebbc-5866-8f35-04e037f3917e",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "http://saemaeul.mireene.com/skin/board/basic/bin",
+      "pattern": "[url:value = 'http://saemaeul.mireene.com/skin/board/basic/bin']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82bbf28c-2c7f-5d62-9d98-110a68676f52",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "http://saemaeul.mireene.com/skin/board/basic/bin/down.php?op=1",
+      "pattern": "[url:value = 'http://saemaeul.mireene.com/skin/board/basic/bin/down.php?op=1']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03c72e78-2598-534e-9fc5-3e2cbf33b11c",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "http://saemaeul.mireene.com/skin/board/basic/bin/down.php?op=2",
+      "pattern": "[url:value = 'http://saemaeul.mireene.com/skin/board/basic/bin/down.php?op=2']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b31ad30b-701f-5fdc-93e5-134c4fd1b022",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "http://saemaeul.mireene.com/skin/board/basic/bin/report.php",
+      "pattern": "[url:value = 'http://saemaeul.mireene.com/skin/board/basic/bin/report.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--535743cf-d8f3-50d4-9641-b814f996f874",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "http://saemaeul.mireene.com/skin/visit/basic/log",
+      "pattern": "[url:value = 'http://saemaeul.mireene.com/skin/visit/basic/log']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4c043313-e1dd-50f5-bbed-00b5cda6102a",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "http://saemaeul.mireene.com/skin/visit/basic/log/down.php?op=1",
+      "pattern": "[url:value = 'http://saemaeul.mireene.com/skin/visit/basic/log/down.php?op=1']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--833d866f-d8f9-5314-a672-38568e1b5077",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "http://saemaeul.mireene.com/skin/visit/basic/log/down.php?op=2",
+      "pattern": "[url:value = 'http://saemaeul.mireene.com/skin/visit/basic/log/down.php?op=2']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44516b52-44ed-52f7-beb1-66f5b8909957",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "http://saemaeul.mireene.com/skin/visit/basic/log/report.php",
+      "pattern": "[url:value = 'http://saemaeul.mireene.com/skin/visit/basic/log/report.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e29a6413-7e79-57ed-9b9b-e6d2097e77d2",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "http://schemas.openxmlformats.org/officedocument/2006/relationships/attachedtemplate",
+      "pattern": "[url:value = 'http://schemas.openxmlformats.org/officedocument/2006/relationships/attachedtemplate']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--414daf0e-eb2a-5207-8982-1eaada2ae763",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "saemaeul.mireene.com",
+      "pattern": "[domain-name:value = 'saemaeul.mireene.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

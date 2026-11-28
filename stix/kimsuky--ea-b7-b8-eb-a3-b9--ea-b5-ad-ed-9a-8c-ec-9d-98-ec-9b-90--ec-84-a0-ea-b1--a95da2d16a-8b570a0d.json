@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--a405daca-ed89-5c34-8fd4-c9449622a241",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dfb656e3-ed57-521a-b514-859efbdf4d0a",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "Kimsuky group detects attacks targeting the National Assembly election period",
+      "published": "2020-04-10T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--dcaa6f5b-5e14-5d96-9075-655c38a02006",
+        "indicator--414daf0e-eb2a-5207-8982-1eaada2ae763",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcaa6f5b-5e14-5d96-9075-655c38a02006",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "mireene.com",
+      "pattern": "[domain-name:value = 'mireene.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--414daf0e-eb2a-5207-8982-1eaada2ae763",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "saemaeul.mireene.com",
+      "pattern": "[domain-name:value = 'saemaeul.mireene.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}
