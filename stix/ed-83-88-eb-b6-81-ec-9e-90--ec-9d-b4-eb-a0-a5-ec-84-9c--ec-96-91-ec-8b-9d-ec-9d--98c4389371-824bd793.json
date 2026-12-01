@@ -12,8 +12,56 @@
       "published": "2022-03-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--f9d23fa8-13bc-5478-88d8-e8dd2ac99478",
+        "indicator--07aa321d-92ee-5065-9440-e6bf75b276a3",
+        "indicator--98fcb04e-b687-5db4-82ea-0f12654a8980",
+        "indicator--cfe28daf-e294-53a7-bed4-b62fa5e4ef48",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9d23fa8-13bc-5478-88d8-e8dd2ac99478",
+      "created": "2022-03-29T00:00:00.000Z",
+      "modified": "2022-03-29T00:00:00.000Z",
+      "name": "cmaildowninvoice.webcindario.com",
+      "pattern": "[domain-name:value = 'cmaildowninvoice.webcindario.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07aa321d-92ee-5065-9440-e6bf75b276a3",
+      "created": "2022-03-29T00:00:00.000Z",
+      "modified": "2022-03-29T00:00:00.000Z",
+      "name": "fserverone.webcindario.com",
+      "pattern": "[domain-name:value = 'fserverone.webcindario.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98fcb04e-b687-5db4-82ea-0f12654a8980",
+      "created": "2022-03-29T00:00:00.000Z",
+      "modified": "2022-03-29T00:00:00.000Z",
+      "name": "http://cmaildowninvoice.webcindario.com/contri/sqlite/msgbugglog.php",
+      "pattern": "[url:value = 'http://cmaildowninvoice.webcindario.com/contri/sqlite/msgbugglog.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfe28daf-e294-53a7-bed4-b62fa5e4ef48",
+      "created": "2022-03-29T00:00:00.000Z",
+      "modified": "2022-03-29T00:00:00.000Z",
+      "name": "http://fserverone.webcindario.com/contri/sqlite/msgbugplog.php",
+      "pattern": "[url:value = 'http://fserverone.webcindario.com/contri/sqlite/msgbugplog.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-29T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

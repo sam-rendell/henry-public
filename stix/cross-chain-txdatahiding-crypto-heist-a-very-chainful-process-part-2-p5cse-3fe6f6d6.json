@@ -37,6 +37,7 @@
         "indicator--d749a372-a786-55f4-bc76-cf5734ade399",
         "indicator--999b96ad-ec3f-5ba0-82b3-d99a18407e30",
         "indicator--a632ed93-3e5f-5a74-aa59-2fb549650a35",
+        "indicator--55e42dfe-28db-5117-b174-66584f7ae6dc",
         "indicator--0396a6eb-1862-5113-9350-44e50028b999",
         "indicator--b9328235-c21f-5db7-87ee-4e37c180c018",
         "indicator--f8e45eb5-aebd-5e3b-8674-6f077267cfca",
@@ -318,6 +319,17 @@
       "modified": "2025-10-27T00:00:00.000Z",
       "name": "http://23.27.20.143:27017/$/boot",
       "pattern": "[url:value = 'http://23.27.20.143:27017/$/boot']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55e42dfe-28db-5117-b174-66584f7ae6dc",
+      "created": "2025-10-27T00:00:00.000Z",
+      "modified": "2025-10-27T00:00:00.000Z",
+      "name": "https://api.trongrid.io/v1/accounts/tmfkqed7tjja5xnzjz2lep838vrzrs7map/transactions?only_confirmed=true&only_from=true&limit=1",
+      "pattern": "[url:value = 'https://api.trongrid.io/v1/accounts/tmfkqed7tjja5xnzjz2lep838vrzrs7map/transactions?only_confirmed=true&only_from=true&limit=1']",
       "pattern_type": "stix",
       "valid_from": "2025-10-27T00:00:00.000Z"
     },

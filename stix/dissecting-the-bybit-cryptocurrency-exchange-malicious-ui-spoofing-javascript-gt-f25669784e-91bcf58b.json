@@ -13,6 +13,7 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--4ad38b42-30a8-5cda-840a-a4557b6756c4",
+        "indicator--ba251236-5d42-50b0-b53b-5b1065eea483",
         "indicator--4e6397f4-7638-5b45-b8b9-d00d6d5164ca",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
@@ -25,6 +26,17 @@
       "modified": "2025-02-26T00:00:00.000Z",
       "name": "app.safe.global",
       "pattern": "[domain-name:value = 'app.safe.global']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba251236-5d42-50b0-b53b-5b1065eea483",
+      "created": "2025-02-26T00:00:00.000Z",
+      "modified": "2025-02-26T00:00:00.000Z",
+      "name": "http://gateway.ipfs.io/ipfs/",
+      "pattern": "[url:value = 'http://gateway.ipfs.io/ipfs/']",
       "pattern_type": "stix",
       "valid_from": "2025-02-26T00:00:00.000Z"
     },

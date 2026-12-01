@@ -13,9 +13,11 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--d0b09802-6349-5078-a564-07c3be82b283",
+        "indicator--bd029f7e-b2b2-562c-8a1b-3abe5ad6ca27",
         "indicator--226ca24e-0ba0-5a4f-9c3a-46df280cd1f5",
         "indicator--9054bccf-99b6-5f89-87e5-7ca4a05d312a",
-        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
     },
     {
@@ -26,6 +28,17 @@
       "modified": "2026-11-23T00:00:00.000Z",
       "name": "0x80358c5b8f9b2cc27147a1e0f2a6c9a30eb2c397",
       "pattern": "[x-cryptocurrency-wallet:address = '0x80358c5b8f9b2cc27147a1e0f2a6c9a30eb2c397']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd029f7e-b2b2-562c-8a1b-3abe5ad6ca27",
+      "created": "2026-11-23T00:00:00.000Z",
+      "modified": "2026-11-23T00:00:00.000Z",
+      "name": "0x8c1c499b1796d7f3c2521ac37186b52de024e58c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8c1c499b1796d7f3c2521ac37186b52de024e58c']",
       "pattern_type": "stix",
       "valid_from": "2026-11-23T00:00:00.000Z"
     },
@@ -58,6 +71,14 @@
       "created": "2026-11-23T00:00:00.000Z",
       "modified": "2026-11-23T00:00:00.000Z",
       "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-11-23T00:00:00.000Z",
+      "modified": "2026-11-23T00:00:00.000Z",
+      "name": "Pressure Chollima"
     }
   ]
 }

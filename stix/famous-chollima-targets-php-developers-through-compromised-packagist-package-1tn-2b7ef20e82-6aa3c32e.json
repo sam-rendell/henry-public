@@ -15,8 +15,13 @@
         "indicator--05d5e3de-8b38-52f5-98ca-c430d019ac62",
         "indicator--cba0f088-1a48-5c08-acbb-532206782192",
         "indicator--2f835ff2-ca80-5161-8253-dd7a77a29e60",
+        "indicator--1c7f16a3-7155-5518-8876-8763426ff2a1",
+        "indicator--55e42dfe-28db-5117-b174-66584f7ae6dc",
+        "indicator--2845e70d-aabc-5f25-84ac-bb025e3dc2b3",
+        "indicator--470d6ae0-d694-5f70-93e6-6c1c63aeb1a8",
         "indicator--8479f402-a26a-5e99-992d-b9070e968f37",
         "indicator--d8176de5-ac4a-572b-b522-803726301cd5",
+        "indicator--6170d7ba-887b-59cb-93ee-71913da3e788",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
@@ -57,6 +62,50 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--1c7f16a3-7155-5518-8876-8763426ff2a1",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "https://api.trongrid.io/v1/accounts/",
+      "pattern": "[url:value = 'https://api.trongrid.io/v1/accounts/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55e42dfe-28db-5117-b174-66584f7ae6dc",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "https://api.trongrid.io/v1/accounts/tmfkqed7tjja5xnzjz2lep838vrzrs7map/transactions?only_confirmed=true&only_from=true&limit=1",
+      "pattern": "[url:value = 'https://api.trongrid.io/v1/accounts/tmfkqed7tjja5xnzjz2lep838vrzrs7map/transactions?only_confirmed=true&only_from=true&limit=1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2845e70d-aabc-5f25-84ac-bb025e3dc2b3",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "https://api.trongrid.io/v1/accounts/txfxhuet9pjvu1bgvkbabres4yuc1ngzcg/transactions?only_confirmed=true&only_from=true&limit=1",
+      "pattern": "[url:value = 'https://api.trongrid.io/v1/accounts/txfxhuet9pjvu1bgvkbabres4yuc1ngzcg/transactions?only_confirmed=true&only_from=true&limit=1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--470d6ae0-d694-5f70-93e6-6c1c63aeb1a8",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "https://fullnode.mainnet.aptoslabs.com/v1/accounts/",
+      "pattern": "[url:value = 'https://fullnode.mainnet.aptoslabs.com/v1/accounts/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8479f402-a26a-5e99-992d-b9070e968f37",
       "created": "2026-05-31T00:00:00.000Z",
       "modified": "2026-05-31T00:00:00.000Z",
@@ -73,6 +122,17 @@
       "modified": "2026-05-31T00:00:00.000Z",
       "name": "https://github.com/roberts/leads/blob/drewroberts/feature/test-case/tailwind.js",
       "pattern": "[url:value = 'https://github.com/roberts/leads/blob/drewroberts/feature/test-case/tailwind.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6170d7ba-887b-59cb-93ee-71913da3e788",
+      "created": "2026-05-31T00:00:00.000Z",
+      "modified": "2026-05-31T00:00:00.000Z",
+      "name": "https://packagist.org/packages/roberts/leads",
+      "pattern": "[url:value = 'https://packagist.org/packages/roberts/leads']",
       "pattern_type": "stix",
       "valid_from": "2026-05-31T00:00:00.000Z"
     },

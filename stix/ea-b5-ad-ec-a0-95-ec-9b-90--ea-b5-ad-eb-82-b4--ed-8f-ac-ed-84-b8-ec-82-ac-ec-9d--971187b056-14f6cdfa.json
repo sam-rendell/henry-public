@@ -14,7 +14,9 @@
       "object_refs": [
         "indicator--66312484-4faf-5ce3-aa84-c583c4b0d88b",
         "indicator--e3d9a23b-97e4-5803-9c81-1942c31346c6",
+        "indicator--5da163be-43d7-5421-8496-2e7ce80df7c2",
         "indicator--e7c66f68-1538-56dd-b6bc-aa3512a50282",
+        "indicator--b066b98f-591b-5f6c-8c4c-b26d6ad96df5",
         "indicator--259e4032-396b-5ecc-b013-268de13d6d7c",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
@@ -45,11 +47,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--5da163be-43d7-5421-8496-2e7ce80df7c2",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "mail_notify@naver.com",
+      "pattern": "[email-addr:value = 'mail_notify@naver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--e7c66f68-1538-56dd-b6bc-aa3512a50282",
       "created": "2023-05-25T00:00:00.000Z",
       "modified": "2023-05-25T00:00:00.000Z",
       "name": "noreply-master@kakao.com",
       "pattern": "[email-addr:value = 'noreply-master@kakao.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b066b98f-591b-5f6c-8c4c-b26d6ad96df5",
+      "created": "2023-05-25T00:00:00.000Z",
+      "modified": "2023-05-25T00:00:00.000Z",
+      "name": "noreply@kakao.com",
+      "pattern": "[email-addr:value = 'noreply@kakao.com']",
       "pattern_type": "stix",
       "valid_from": "2023-05-25T00:00:00.000Z"
     },
