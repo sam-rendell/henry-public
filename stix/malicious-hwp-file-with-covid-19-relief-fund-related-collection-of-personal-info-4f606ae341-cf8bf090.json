@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--8b12769f-0f58-5924-8cff-cd15d17203e4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--34063956-d27f-5133-b4c4-b05dddfc2fe0",
+      "created": "2021-10-28T00:00:00.000Z",
+      "modified": "2021-10-28T00:00:00.000Z",
+      "name": "Malicious HWP File with COVID-19 Relief Fund Related ‘Collection of Personal Information Consent Form’",
+      "published": "2021-10-28T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--bf596c47-1f2b-56c5-bcec-69ec3b01c88c",
+        "indicator--274a94bd-8f44-52d8-abac-81a51e5ba4ec",
+        "indicator--682457ed-a58b-5b2e-a3d9-f16d21d527f6",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf596c47-1f2b-56c5-bcec-69ec3b01c88c",
+      "created": "2021-10-28T00:00:00.000Z",
+      "modified": "2021-10-28T00:00:00.000Z",
+      "name": "gozdeelektronik.net",
+      "pattern": "[domain-name:value = 'gozdeelektronik.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--274a94bd-8f44-52d8-abac-81a51e5ba4ec",
+      "created": "2021-10-28T00:00:00.000Z",
+      "modified": "2021-10-28T00:00:00.000Z",
+      "name": "https://gozdeelektronik.net/wp-content/themes/0111/movie.jpg",
+      "pattern": "[url:value = 'https://gozdeelektronik.net/wp-content/themes/0111/movie.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--682457ed-a58b-5b2e-a3d9-f16d21d527f6",
+      "created": "2021-10-28T00:00:00.000Z",
+      "modified": "2021-10-28T00:00:00.000Z",
+      "name": "https://gozdeelektronik.net/wp-content/themes/0111/movie.png",
+      "pattern": "[url:value = 'https://gozdeelektronik.net/wp-content/themes/0111/movie.png']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2021-10-28T00:00:00.000Z",
+      "modified": "2021-10-28T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

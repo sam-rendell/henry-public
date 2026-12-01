@@ -1,0 +1,147 @@
+{
+  "type": "bundle",
+  "id": "bundle--a87e0c1a-3a21-5d3f-893d-2b1d29f2dfc4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--281290d6-56b1-5060-bf46-9db6865346fd",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "Distribution of Backdoor via Malicious LNK: RedEyes (ScarCruft)",
+      "published": "2023-09-06T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--96bc78a6-bad1-5e58-9f3e-43614987eeab",
+        "indicator--0ec34ef6-84a7-5530-91ec-6a66ec891a37",
+        "indicator--1b9473ac-7546-5d07-989a-cc92653001b4",
+        "indicator--054b1dba-8424-53d2-ad8d-43d5eef2c0a0",
+        "indicator--c9bf37d2-20a4-5a6f-a12d-6d40d03a875e",
+        "indicator--21e7abc8-0fe8-5127-a89a-15edef0d0ed6",
+        "indicator--95ee94be-c1bd-54b4-bbb6-ce92613d33f8",
+        "indicator--417d5f9a-135a-5f65-8ee2-b28aa8edfcc9",
+        "indicator--9101b17f-183f-51f5-9077-849f8929494e",
+        "indicator--9aa1acb2-c7f3-53e4-84c3-d9cbf2aa884b",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96bc78a6-bad1-5e58-9f3e-43614987eeab",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "0eb8db3cbde470407f942fd63afe42b8",
+      "pattern": "[file:hashes.MD5 = '0eb8db3cbde470407f942fd63afe42b8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ec34ef6-84a7-5530-91ec-6a66ec891a37",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "27f74072d6268b5d96d73107c560d852",
+      "pattern": "[file:hashes.MD5 = '27f74072d6268b5d96d73107c560d852']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b9473ac-7546-5d07-989a-cc92653001b4",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "2d444b6f72c8327d1d155faa2cca7fd7",
+      "pattern": "[file:hashes.MD5 = '2d444b6f72c8327d1d155faa2cca7fd7']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--054b1dba-8424-53d2-ad8d-43d5eef2c0a0",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "75.119.136.207",
+      "pattern": "[ipv4-addr:value = '75.119.136.207']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9bf37d2-20a4-5a6f-a12d-6d40d03a875e",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "a39831ecbe0792adf87f63fb99557356ba688e5f6da8c2b058d2a3d0f0d7d1e4",
+      "pattern": "[file:hashes.'SHA-256' = 'a39831ecbe0792adf87f63fb99557356ba688e5f6da8c2b058d2a3d0f0d7d1e4']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21e7abc8-0fe8-5127-a89a-15edef0d0ed6",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "bian0151.cafe24.com",
+      "pattern": "[domain-name:value = 'bian0151.cafe24.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95ee94be-c1bd-54b4-bbb6-ce92613d33f8",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "ebd20c8c63690965267c97348f4db89cb73c9974c68a586862d73a339a05e677",
+      "pattern": "[file:hashes.'SHA-256' = 'ebd20c8c63690965267c97348f4db89cb73c9974c68a586862d73a339a05e677']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--417d5f9a-135a-5f65-8ee2-b28aa8edfcc9",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "http://75.119.136.207/config/bases/config.php",
+      "pattern": "[url:value = 'http://75.119.136.207/config/bases/config.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9101b17f-183f-51f5-9077-849f8929494e",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "http://75.119.136.207/config/bases/config.php?u=[computername]-[username]-sh",
+      "pattern": "[url:value = 'http://75.119.136.207/config/bases/config.php?u=[computername]-[username]-sh']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9aa1acb2-c7f3-53e4-84c3-d9cbf2aa884b",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "http://bian0151.cafe24.com/admin/board/1.html",
+      "pattern": "[url:value = 'http://bian0151.cafe24.com/admin/board/1.html']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

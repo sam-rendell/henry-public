@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--47ef2735-891a-5cb0-80b2-cfff531b5c91",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bdaddc9d-da23-5d90-a951-59902444a01a",
+      "created": "2022-11-25T00:00:00.000Z",
+      "modified": "2022-11-25T00:00:00.000Z",
+      "name": "Malicious Word Document Being Distributed in Disguise of a News Survey",
+      "published": "2022-11-25T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8d1f991b-fd88-5423-baa8-389948bb36a0",
+        "indicator--f3ee49ee-41a1-5e9e-9e57-0f8cb3bb61b8",
+        "indicator--ac17ec36-2d6c-518a-9fd2-fe621f204590",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d1f991b-fd88-5423-baa8-389948bb36a0",
+      "created": "2022-11-25T00:00:00.000Z",
+      "modified": "2022-11-25T00:00:00.000Z",
+      "name": "59be2b9a3e33057b3d80574764ab0952",
+      "pattern": "[file:hashes.MD5 = '59be2b9a3e33057b3d80574764ab0952']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3ee49ee-41a1-5e9e-9e57-0f8cb3bb61b8",
+      "created": "2022-11-25T00:00:00.000Z",
+      "modified": "2022-11-25T00:00:00.000Z",
+      "name": "jojoa.mypressonline.com",
+      "pattern": "[domain-name:value = 'jojoa.mypressonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac17ec36-2d6c-518a-9fd2-fe621f204590",
+      "created": "2022-11-25T00:00:00.000Z",
+      "modified": "2022-11-25T00:00:00.000Z",
+      "name": "okihs.mypressonline.com",
+      "pattern": "[domain-name:value = 'okihs.mypressonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2022-11-25T00:00:00.000Z",
+      "modified": "2022-11-25T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

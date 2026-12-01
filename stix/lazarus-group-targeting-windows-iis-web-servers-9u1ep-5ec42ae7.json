@@ -1,0 +1,96 @@
+{
+  "type": "bundle",
+  "id": "bundle--67f72e09-286e-52b3-9e76-15b17a31fdf5",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0edd0f6f-2107-5786-9420-5e3db46f0fd7",
+      "created": "2023-05-23T00:00:00.000Z",
+      "modified": "2023-05-23T00:00:00.000Z",
+      "name": "Lazarus Group Targeting Windows IIS Web Servers",
+      "published": "2023-05-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--764d0c55-dbf9-50af-8401-21e9b0b0053f",
+        "indicator--c381d3ab-4161-5800-bd0d-5a6aced51520",
+        "indicator--2eecb70b-1899-580a-94b8-07ffbd102573",
+        "indicator--038f85c5-318a-5e22-82d2-d7ab6c815a47",
+        "indicator--b4919c29-c678-59ac-8a38-22e589827be3",
+        "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--764d0c55-dbf9-50af-8401-21e9b0b0053f",
+      "created": "2023-05-23T00:00:00.000Z",
+      "modified": "2023-05-23T00:00:00.000Z",
+      "name": "228732b45ed1ca3cda2b2721f5f5667c",
+      "pattern": "[file:hashes.MD5 = '228732b45ed1ca3cda2b2721f5f5667c']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c381d3ab-4161-5800-bd0d-5a6aced51520",
+      "created": "2023-05-23T00:00:00.000Z",
+      "modified": "2023-05-23T00:00:00.000Z",
+      "name": "47d380dd587db977bf6458ec767fee3d",
+      "pattern": "[file:hashes.MD5 = '47d380dd587db977bf6458ec767fee3d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2eecb70b-1899-580a-94b8-07ffbd102573",
+      "created": "2023-05-23T00:00:00.000Z",
+      "modified": "2023-05-23T00:00:00.000Z",
+      "name": "4d91cd34a9aae8f2d88e0f77e812cef7",
+      "pattern": "[file:hashes.MD5 = '4d91cd34a9aae8f2d88e0f77e812cef7']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--038f85c5-318a-5e22-82d2-d7ab6c815a47",
+      "created": "2023-05-23T00:00:00.000Z",
+      "modified": "2023-05-23T00:00:00.000Z",
+      "name": "e501bb6762c14baafadbde8b0c04bbd6",
+      "pattern": "[file:hashes.MD5 = 'e501bb6762c14baafadbde8b0c04bbd6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4919c29-c678-59ac-8a38-22e589827be3",
+      "created": "2023-05-23T00:00:00.000Z",
+      "modified": "2023-05-23T00:00:00.000Z",
+      "name": "https://www.samdb.or.kr/info/pinfo.aspx",
+      "pattern": "[url:value = 'https://www.samdb.or.kr/info/pinfo.aspx']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
+      "created": "2023-05-23T00:00:00.000Z",
+      "modified": "2023-05-23T00:00:00.000Z",
+      "name": "Andariel"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-05-23T00:00:00.000Z",
+      "modified": "2023-05-23T00:00:00.000Z",
+      "name": "DPRK"
+    }
+  ]
+}

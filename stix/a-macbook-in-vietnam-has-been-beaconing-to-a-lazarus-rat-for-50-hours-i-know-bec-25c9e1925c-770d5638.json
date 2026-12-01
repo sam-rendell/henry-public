@@ -14,6 +14,8 @@
       "object_refs": [
         "indicator--b9ff96d6-5f9d-56d4-91a7-f8cd9eb52066",
         "indicator--95a17bc3-4484-5edd-8675-9dfb53c3c110",
+        "indicator--5af09daf-740a-5bd6-bb39-8d0e84f0a781",
+        "indicator--26d6e15c-0678-50d4-8709-ff4d18d70fe2",
         "indicator--9096f831-4b8b-50ed-a8fc-a42a38d93873",
         "indicator--b5fd8360-bb33-5920-8e71-28f2db319bd3",
         "indicator--8aa3d96f-73a8-58bd-8fff-4a954589c49b",
@@ -42,6 +44,28 @@
       "modified": "2026-11-26T00:00:00.000Z",
       "name": "ftxstock.com",
       "pattern": "[domain-name:value = 'ftxstock.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5af09daf-740a-5bd6-bb39-8d0e84f0a781",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "http://natefi.org/nate/regtech.php",
+      "pattern": "[url:value = 'http://natefi.org/nate/regtech.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26d6e15c-0678-50d4-8709-ff4d18d70fe2",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "http://paxosfuture.com/option/book.php",
+      "pattern": "[url:value = 'http://paxosfuture.com/option/book.php']",
       "pattern_type": "stix",
       "valid_from": "2026-11-26T00:00:00.000Z"
     },

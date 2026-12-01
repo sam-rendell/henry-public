@@ -1,0 +1,63 @@
+{
+  "type": "bundle",
+  "id": "bundle--d9baafcd-684f-593b-b99c-44b76b051689",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5e0fa20e-8b1f-5fbc-915b-23541fe07fae",
+      "created": "2025-06-12T00:00:00.000Z",
+      "modified": "2025-06-12T00:00:00.000Z",
+      "name": "May 2025 APT Group Trends (South Korea)",
+      "published": "2025-06-12T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--4e507b0b-3ba9-5ce4-844f-78438f4bdef7",
+        "indicator--ec3e2c20-c171-5b64-9ed1-5509255586f3",
+        "indicator--8dde833c-6e94-5555-921b-4e295e443920",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e507b0b-3ba9-5ce4-844f-78438f4bdef7",
+      "created": "2025-06-12T00:00:00.000Z",
+      "modified": "2025-06-12T00:00:00.000Z",
+      "name": "64.20.59.148",
+      "pattern": "[ipv4-addr:value = '64.20.59.148']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec3e2c20-c171-5b64-9ed1-5509255586f3",
+      "created": "2025-06-12T00:00:00.000Z",
+      "modified": "2025-06-12T00:00:00.000Z",
+      "name": "nauji.n-e.kr",
+      "pattern": "[domain-name:value = 'nauji.n-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8dde833c-6e94-5555-921b-4e295e443920",
+      "created": "2025-06-12T00:00:00.000Z",
+      "modified": "2025-06-12T00:00:00.000Z",
+      "name": "tongsoju.n-e.kr",
+      "pattern": "[domain-name:value = 'tongsoju.n-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2025-06-12T00:00:00.000Z",
+      "modified": "2025-06-12T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

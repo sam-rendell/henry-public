@@ -13,7 +13,13 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+        "indicator--a687bd4e-6c7f-5888-ab85-8cce04f6435c",
         "indicator--abb76367-bd90-52f6-ab31-615fab05821f",
+        "indicator--730091d8-f2f9-5eae-a42d-bbc0fa75edbf",
+        "indicator--a3e726a7-7751-5e61-adc0-957ad4ba14c4",
+        "indicator--6300bbd0-1b97-52d3-8a69-11bbe1bc47c1",
+        "indicator--d60c8628-5039-53e4-90ad-fb1025132515",
+        "indicator--ee026459-e6a9-5b1f-a677-a3e2e4813826",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
@@ -32,11 +38,77 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--a687bd4e-6c7f-5888-ab85-8cce04f6435c",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "63bfed0df3e2e4535bf0e0553310453f48473f764a8c85aac4569ae25e33cbd0",
+      "pattern": "[file:hashes.'SHA-256' = '63bfed0df3e2e4535bf0e0553310453f48473f764a8c85aac4569ae25e33cbd0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--abb76367-bd90-52f6-ab31-615fab05821f",
       "created": "2026-11-26T00:00:00.000Z",
       "modified": "2026-11-26T00:00:00.000Z",
       "name": "95.135.181.84",
       "pattern": "[ipv4-addr:value = '95.135.181.84']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--730091d8-f2f9-5eae-a42d-bbc0fa75edbf",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "a7d78540fe8a026e98fdaecb5fb2f6d5314a2034f1529279017f2f008af41927",
+      "pattern": "[file:hashes.'SHA-256' = 'a7d78540fe8a026e98fdaecb5fb2f6d5314a2034f1529279017f2f008af41927']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3e726a7-7751-5e61-adc0-957ad4ba14c4",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "ad40bc842c795dd5a8fc8cd760d82ecd3742dec034fa6431e8dd46a3fbfdf04c",
+      "pattern": "[file:hashes.'SHA-256' = 'ad40bc842c795dd5a8fc8cd760d82ecd3742dec034fa6431e8dd46a3fbfdf04c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6300bbd0-1b97-52d3-8a69-11bbe1bc47c1",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "b0ecee6f7a977129dc7da1e41499e4c44aee4dbaaba5a7f808d33dc4e49f8434",
+      "pattern": "[file:hashes.'SHA-256' = 'b0ecee6f7a977129dc7da1e41499e4c44aee4dbaaba5a7f808d33dc4e49f8434']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d60c8628-5039-53e4-90ad-fb1025132515",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "c014be97a413365592da76df54236109c55f77e23f2712d58379d3e954047f83",
+      "pattern": "[file:hashes.'SHA-256' = 'c014be97a413365592da76df54236109c55f77e23f2712d58379d3e954047f83']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee026459-e6a9-5b1f-a677-a3e2e4813826",
+      "created": "2026-11-26T00:00:00.000Z",
+      "modified": "2026-11-26T00:00:00.000Z",
+      "name": "f18e4c1b5f2f71edb1cef0f6f8a4fd42733fd651e1c6702d18d66116359bd8cb",
+      "pattern": "[file:hashes.'SHA-256' = 'f18e4c1b5f2f71edb1cef0f6f8a4fd42733fd651e1c6702d18d66116359bd8cb']",
       "pattern_type": "stix",
       "valid_from": "2026-11-26T00:00:00.000Z"
     },
