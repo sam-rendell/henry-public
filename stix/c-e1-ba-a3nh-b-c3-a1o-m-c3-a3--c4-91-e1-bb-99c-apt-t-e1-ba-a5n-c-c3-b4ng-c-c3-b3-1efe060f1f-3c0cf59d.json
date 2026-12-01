@@ -1,0 +1,66 @@
+{
+  "type": "bundle",
+  "id": "bundle--def72aeb-2c94-5e84-9ef4-3280008a3716",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1e43ebce-00f6-5280-b840-cf0e6a8dc48d",
+      "created": "2018-07-23T00:00:00.000Z",
+      "modified": "2018-07-23T00:00:00.000Z",
+      "name": "CẢNH BÁO MÃ ĐỘC APT TẤN CÔNG CÓ CHỦ ĐÍCH",
+      "published": "2018-07-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--000d537c-33ea-556e-8186-2c50fe105969",
+        "indicator--30ad18cb-b087-5a91-8efa-a4dd3d0ef98d",
+        "indicator--1f20cba3-d934-5962-98be-640cd2b8dd49",
+        "indicator--95713733-aa89-570b-ae61-a1a506ae9f13"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--000d537c-33ea-556e-8186-2c50fe105969",
+      "created": "2018-07-23T00:00:00.000Z",
+      "modified": "2018-07-23T00:00:00.000Z",
+      "name": "26466867557f84dd4784845280da1f27",
+      "pattern": "[file:hashes.MD5 = '26466867557f84dd4784845280da1f27']",
+      "pattern_type": "stix",
+      "valid_from": "2018-07-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30ad18cb-b087-5a91-8efa-a4dd3d0ef98d",
+      "created": "2018-07-23T00:00:00.000Z",
+      "modified": "2018-07-23T00:00:00.000Z",
+      "name": "791205487bae0ac814440573e992ba2ed259dca45c4e51874325a8a673fa5ef6",
+      "pattern": "[file:hashes.'SHA-256' = '791205487bae0ac814440573e992ba2ed259dca45c4e51874325a8a673fa5ef6']",
+      "pattern_type": "stix",
+      "valid_from": "2018-07-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f20cba3-d934-5962-98be-640cd2b8dd49",
+      "created": "2018-07-23T00:00:00.000Z",
+      "modified": "2018-07-23T00:00:00.000Z",
+      "name": "ed7fcb9023d63cd9367a3a455ec94337bb48628a",
+      "pattern": "[file:hashes.'SHA-1' = 'ed7fcb9023d63cd9367a3a455ec94337bb48628a']",
+      "pattern_type": "stix",
+      "valid_from": "2018-07-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95713733-aa89-570b-ae61-a1a506ae9f13",
+      "created": "2018-07-23T00:00:00.000Z",
+      "modified": "2018-07-23T00:00:00.000Z",
+      "name": "f3ca8f15ca582dd486bd78fd57c2f4d7b958163542561606bebd250c827022de",
+      "pattern": "[file:hashes.'SHA-256' = 'f3ca8f15ca582dd486bd78fd57c2f4d7b958163542561606bebd250c827022de']",
+      "pattern_type": "stix",
+      "valid_from": "2018-07-23T00:00:00.000Z"
+    }
+  ]
+}

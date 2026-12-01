@@ -1,0 +1,150 @@
+{
+  "type": "bundle",
+  "id": "bundle--39c8b48f-b9fb-5a16-aa1d-fca6255e138d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ebcad523-207a-5730-9c27-554505a36888",
+      "created": "2026-05-13T00:00:00.000Z",
+      "modified": "2026-05-13T00:00:00.000Z",
+      "name": "APT-C-55（Kimsuky）组织依托GitHub+Dropbox分发恶意载荷的攻击活动分析",
+      "published": "2026-05-13T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8e6093ee-95d0-5d10-b860-4118adc5569b",
+        "indicator--04c328ea-4df2-5fbd-9cd5-4b05ebe8e23f",
+        "indicator--f13a7b14-4597-5f9c-860e-e353ebb1d6b7",
+        "indicator--0d806b62-db3f-5d7d-848a-cd67cb82e8fa",
+        "indicator--5661f7e6-6f41-58a5-ab6c-4406657c973b",
+        "indicator--938b9217-701d-588e-8d9c-5da201c9a541",
+        "indicator--5ba3c39c-f0af-584e-a371-6e5bee506e0a",
+        "indicator--f396e1d0-b3c1-5b8f-bb08-7732ca9758cc",
+        "indicator--1cc3fe05-c74c-59ca-bd7d-5e8a039b0464",
+        "indicator--1511e228-71b3-52f6-afb3-c34df8518c7f",
+        "indicator--89489256-6470-5bbe-9b0b-f814ffc1dbae"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e6093ee-95d0-5d10-b860-4118adc5569b",
+      "created": "2026-05-13T00:00:00.000Z",
+      "modified": "2026-05-13T00:00:00.000Z",
+      "name": "112.216.9.171",
+      "pattern": "[ipv4-addr:value = '112.216.9.171']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04c328ea-4df2-5fbd-9cd5-4b05ebe8e23f",
+      "created": "2026-05-13T00:00:00.000Z",
+      "modified": "2026-05-13T00:00:00.000Z",
+      "name": "18fa10ff013cf82974f00875e23dae48d4d2dc0993a348f8069dd32845de39a1",
+      "pattern": "[file:hashes.'SHA-256' = '18fa10ff013cf82974f00875e23dae48d4d2dc0993a348f8069dd32845de39a1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f13a7b14-4597-5f9c-860e-e353ebb1d6b7",
+      "created": "2026-05-13T00:00:00.000Z",
+      "modified": "2026-05-13T00:00:00.000Z",
+      "name": "456ed6926b706c203ac65b5174ac2ce78a5dad2ef0f083ae1f0aedd75d811ca2",
+      "pattern": "[file:hashes.'SHA-256' = '456ed6926b706c203ac65b5174ac2ce78a5dad2ef0f083ae1f0aedd75d811ca2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d806b62-db3f-5d7d-848a-cd67cb82e8fa",
+      "created": "2026-05-13T00:00:00.000Z",
+      "modified": "2026-05-13T00:00:00.000Z",
+      "name": "531aacc5cfe1abb14aaf55a2128940db30c63cbc8d5f9846ff8608e566fecb88",
+      "pattern": "[file:hashes.'SHA-256' = '531aacc5cfe1abb14aaf55a2128940db30c63cbc8d5f9846ff8608e566fecb88']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5661f7e6-6f41-58a5-ab6c-4406657c973b",
+      "created": "2026-05-13T00:00:00.000Z",
+      "modified": "2026-05-13T00:00:00.000Z",
+      "name": "70a7f0aeda59f8563031b5ab4554b52f32118a96d197871181aca4ba91168cff",
+      "pattern": "[file:hashes.'SHA-256' = '70a7f0aeda59f8563031b5ab4554b52f32118a96d197871181aca4ba91168cff']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--938b9217-701d-588e-8d9c-5da201c9a541",
+      "created": "2026-05-13T00:00:00.000Z",
+      "modified": "2026-05-13T00:00:00.000Z",
+      "name": "981dadc1a7ab50d6ff600a69c904a350fcc2d2050ac94589321f51ac5527c78d",
+      "pattern": "[file:hashes.'SHA-256' = '981dadc1a7ab50d6ff600a69c904a350fcc2d2050ac94589321f51ac5527c78d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ba3c39c-f0af-584e-a371-6e5bee506e0a",
+      "created": "2026-05-13T00:00:00.000Z",
+      "modified": "2026-05-13T00:00:00.000Z",
+      "name": "e49399502d455dbd38f1140bffa761701608526aefb7174646c2f8ffe881ae73",
+      "pattern": "[file:hashes.'SHA-256' = 'e49399502d455dbd38f1140bffa761701608526aefb7174646c2f8ffe881ae73']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f396e1d0-b3c1-5b8f-bb08-7732ca9758cc",
+      "created": "2026-05-13T00:00:00.000Z",
+      "modified": "2026-05-13T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/shantez441/edgty/refs/heads/main/fox.png",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/shantez441/edgty/refs/heads/main/fox.png']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1cc3fe05-c74c-59ca-bd7d-5e8a039b0464",
+      "created": "2026-05-13T00:00:00.000Z",
+      "modified": "2026-05-13T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/shantez441/edgty/refs/heads/main/qdke.ini",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/shantez441/edgty/refs/heads/main/qdke.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1511e228-71b3-52f6-afb3-c34df8518c7f",
+      "created": "2026-05-13T00:00:00.000Z",
+      "modified": "2026-05-13T00:00:00.000Z",
+      "name": "https://www.dropbox.com/scl/fi/0m6mp6c53dnj6eird0kpd/setting.ini?rlkey=s5ef1qsa9krhxcqkn3cthrs7e&st=ip1rnvm2&dl=0",
+      "pattern": "[url:value = 'https://www.dropbox.com/scl/fi/0m6mp6c53dnj6eird0kpd/setting.ini?rlkey=s5ef1qsa9krhxcqkn3cthrs7e&st=ip1rnvm2&dl=0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89489256-6470-5bbe-9b0b-f814ffc1dbae",
+      "created": "2026-05-13T00:00:00.000Z",
+      "modified": "2026-05-13T00:00:00.000Z",
+      "name": "https://www.dropbox.com/scl/fi/q59g50jxsw5jjviup83tl/help.ini?rlkey=mu99taspiwvvuyuoy1fpf2232&st=kn296823&dl=1",
+      "pattern": "[url:value = 'https://www.dropbox.com/scl/fi/q59g50jxsw5jjviup83tl/help.ini?rlkey=mu99taspiwvvuyuoy1fpf2232&st=kn296823&dl=1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-13T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "type": "bundle",
+  "id": "bundle--0c97016a-acd6-58e2-9712-e5ca9ffa7de8",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f9908122-f96b-5e0f-9d96-5a54c46e03f7",
+      "created": "2023-03-23T00:00:00.000Z",
+      "modified": "2023-03-23T00:00:00.000Z",
+      "name": "가상자산 해킹 기술 동향 및 피해 사례에 대하여",
+      "published": "2023-03-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--ec2df2ec-8286-5f0d-afcb-1d51e54f0ad6",
+        "indicator--6f8f5438-4815-5103-b883-09826e039071"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec2df2ec-8286-5f0d-afcb-1d51e54f0ad6",
+      "created": "2023-03-23T00:00:00.000Z",
+      "modified": "2023-03-23T00:00:00.000Z",
+      "name": "changelly.com",
+      "pattern": "[domain-name:value = 'changelly.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f8f5438-4815-5103-b883-09826e039071",
+      "created": "2023-03-23T00:00:00.000Z",
+      "modified": "2023-03-23T00:00:00.000Z",
+      "name": "liquid.com",
+      "pattern": "[domain-name:value = 'liquid.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-23T00:00:00.000Z"
+    }
+  ]
+}

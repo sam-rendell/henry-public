@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--fb0605ed-8112-5135-932f-9a742886e0ca",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--85145fa2-d36e-55f9-94d3-349d38746436",
+      "created": "2020-04-24T00:00:00.000Z",
+      "modified": "2020-04-24T00:00:00.000Z",
+      "name": "Hermit（隐士）APT组织2020年最新攻击活动分析",
+      "published": "2020-04-24T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--88315c67-1727-5134-bc1e-fc0d7c26aa60",
+        "indicator--610ec9c4-74c0-5750-8207-3ceca06d965a",
+        "indicator--3fd05844-01eb-5efa-ab91-b0af8b2cff6e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88315c67-1727-5134-bc1e-fc0d7c26aa60",
+      "created": "2020-04-24T00:00:00.000Z",
+      "modified": "2020-04-24T00:00:00.000Z",
+      "name": "40e7a1f37950277b115d5944b53eaf3c",
+      "pattern": "[file:hashes.MD5 = '40e7a1f37950277b115d5944b53eaf3c']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--610ec9c4-74c0-5750-8207-3ceca06d965a",
+      "created": "2020-04-24T00:00:00.000Z",
+      "modified": "2020-04-24T00:00:00.000Z",
+      "name": "faf6492129eeca2633a68c9b8c2b8156",
+      "pattern": "[file:hashes.MD5 = 'faf6492129eeca2633a68c9b8c2b8156']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3fd05844-01eb-5efa-ab91-b0af8b2cff6e",
+      "created": "2020-04-24T00:00:00.000Z",
+      "modified": "2020-04-24T00:00:00.000Z",
+      "name": "firefox-plug.c1.biz",
+      "pattern": "[domain-name:value = 'firefox-plug.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-24T00:00:00.000Z"
+    }
+  ]
+}

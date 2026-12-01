@@ -1,0 +1,28 @@
+{
+  "type": "bundle",
+  "id": "bundle--99de9b37-889d-5442-8133-907357953d81",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--988fa3e5-ce1f-527d-bb4d-9cbb5db782d0",
+      "created": "2023-06-19T00:00:00.000Z",
+      "modified": "2023-06-19T00:00:00.000Z",
+      "name": "무기화된 오픈소스 소프트웨어",
+      "published": "2023-06-19T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [ "indicator--5aee6f64-0ddf-578c-8e4c-d4c2fd078fe6" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5aee6f64-0ddf-578c-8e4c-d4c2fd078fe6",
+      "created": "2023-06-19T00:00:00.000Z",
+      "modified": "2023-06-19T00:00:00.000Z",
+      "name": "42f76f37742103bd599a68ef508b515efeb9e9ffddbfdcc43eb552b70b2440e9",
+      "pattern": "[file:hashes.'SHA-256' = '42f76f37742103bd599a68ef508b515efeb9e9ffddbfdcc43eb552b70b2440e9']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-19T00:00:00.000Z"
+    }
+  ]
+}

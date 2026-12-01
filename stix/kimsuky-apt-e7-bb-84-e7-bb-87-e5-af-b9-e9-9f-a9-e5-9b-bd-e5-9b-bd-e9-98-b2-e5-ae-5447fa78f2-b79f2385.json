@@ -1,0 +1,78 @@
+{
+  "type": "bundle",
+  "id": "bundle--9c156414-347c-5bb8-939e-8ae39be51ca9",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0eb8c629-5270-5315-a846-140c686c9e71",
+      "created": "2021-06-23T00:00:00.000Z",
+      "modified": "2021-06-23T00:00:00.000Z",
+      "name": "Kimsuky APT组织对韩国国防安全相关部门的定向攻击活动分析",
+      "published": "2021-06-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--a0c81d36-3632-5f32-9edf-c09847bf568f",
+        "indicator--b3b59017-1db7-5f2d-8f10-46543f7ed665",
+        "indicator--accd29f3-a69f-5848-8bd1-22de0fd46a7a",
+        "indicator--b19b8c45-3fb5-5981-846f-9adc12a88b9a",
+        "indicator--a255260a-c45d-51c2-a256-eedb488337e8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0c81d36-3632-5f32-9edf-c09847bf568f",
+      "created": "2021-06-23T00:00:00.000Z",
+      "modified": "2021-06-23T00:00:00.000Z",
+      "name": "app.at-me.ml",
+      "pattern": "[domain-name:value = 'app.at-me.ml']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3b59017-1db7-5f2d-8f10-46543f7ed665",
+      "created": "2021-06-23T00:00:00.000Z",
+      "modified": "2021-06-23T00:00:00.000Z",
+      "name": "e7caf25de7ce463a6f22ecb8689389ad",
+      "pattern": "[file:hashes.MD5 = 'e7caf25de7ce463a6f22ecb8689389ad']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--accd29f3-a69f-5848-8bd1-22de0fd46a7a",
+      "created": "2021-06-23T00:00:00.000Z",
+      "modified": "2021-06-23T00:00:00.000Z",
+      "name": "fe1a734019f0dc714bd3360e2369853ea97c02f108afe963769318934470967b",
+      "pattern": "[file:hashes.'SHA-256' = 'fe1a734019f0dc714bd3360e2369853ea97c02f108afe963769318934470967b']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b19b8c45-3fb5-5981-846f-9adc12a88b9a",
+      "created": "2021-06-23T00:00:00.000Z",
+      "modified": "2021-06-23T00:00:00.000Z",
+      "name": "http://app.at-me.ml/index.php",
+      "pattern": "[url:value = 'http://app.at-me.ml/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a255260a-c45d-51c2-a256-eedb488337e8",
+      "created": "2021-06-23T00:00:00.000Z",
+      "modified": "2021-06-23T00:00:00.000Z",
+      "name": "mail.kumb.cf",
+      "pattern": "[domain-name:value = 'mail.kumb.cf']",
+      "pattern_type": "stix",
+      "valid_from": "2021-06-23T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "type": "bundle",
+  "id": "bundle--820b5b71-5b4d-5399-b730-4198342bbb75",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--77d5046d-b870-5e70-afe6-080bd18aa5ef",
+      "created": "2024-02-22T00:00:00.000Z",
+      "modified": "2024-02-22T00:00:00.000Z",
+      "name": "Kimsuky 그룹의 CHM 기반 정찰용 악성코드",
+      "published": "2024-02-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5322000b-89e5-56a6-b88a-3cab2139bce7",
+        "indicator--6be4b34b-58a5-5620-ba77-4960d1292249",
+        "indicator--f242d9f5-4261-5cae-8396-234d55ba7b05",
+        "indicator--6c13f081-4d37-5740-ab83-4ae673d2ee61"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5322000b-89e5-56a6-b88a-3cab2139bce7",
+      "created": "2024-02-22T00:00:00.000Z",
+      "modified": "2024-02-22T00:00:00.000Z",
+      "name": "173.214.164.75",
+      "pattern": "[ipv4-addr:value = '173.214.164.75']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6be4b34b-58a5-5620-ba77-4960d1292249",
+      "created": "2024-02-22T00:00:00.000Z",
+      "modified": "2024-02-22T00:00:00.000Z",
+      "name": "35ddb63c0729a7e3019c026865ea195607a51943d8867607a26c006f0df6e594",
+      "pattern": "[file:hashes.'SHA-256' = '35ddb63c0729a7e3019c026865ea195607a51943d8867607a26c006f0df6e594']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f242d9f5-4261-5cae-8396-234d55ba7b05",
+      "created": "2024-02-22T00:00:00.000Z",
+      "modified": "2024-02-22T00:00:00.000Z",
+      "name": "https://lfpa.website/pkg/qsuw.php?cgimo=34689",
+      "pattern": "[url:value = 'https://lfpa.website/pkg/qsuw.php?cgimo=34689']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c13f081-4d37-5740-ab83-4ae673d2ee61",
+      "created": "2024-02-22T00:00:00.000Z",
+      "modified": "2024-02-22T00:00:00.000Z",
+      "name": "lfpa.website",
+      "pattern": "[domain-name:value = 'lfpa.website']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-22T00:00:00.000Z"
+    }
+  ]
+}

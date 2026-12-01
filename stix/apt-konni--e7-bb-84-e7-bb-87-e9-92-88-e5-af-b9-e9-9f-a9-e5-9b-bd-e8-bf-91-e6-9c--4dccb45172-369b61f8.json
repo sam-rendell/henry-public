@@ -1,0 +1,90 @@
+{
+  "type": "bundle",
+  "id": "bundle--a881cb9e-8532-51bf-9a3e-e33ae61f53a7",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ba2ee9e5-d53d-584b-9501-203c20489ae0",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "APT-Konni 组织针对韩国近期的攻击活动分析",
+      "published": "2024-07-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--5e08531a-ba4e-5f37-aaa6-727d7598c0d8",
+        "indicator--cce27b36-028c-519b-9e03-155007132d41",
+        "indicator--d4c5550f-55b7-566a-83ca-e2a8bedd6a99",
+        "indicator--07ef20bb-c0cb-519a-ae38-90246ef069fa",
+        "indicator--7f25ce39-13a9-5c05-8140-c521ce5f6dc5",
+        "indicator--21f59d52-bcd7-503b-b3c4-c7bb5fdc6c38"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e08531a-ba4e-5f37-aaa6-727d7598c0d8",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "0aaec376904434197bae4f1a10ecfe8d4564d95fdfa8236ea960535710661c5f",
+      "pattern": "[file:hashes.'SHA-256' = '0aaec376904434197bae4f1a10ecfe8d4564d95fdfa8236ea960535710661c5f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cce27b36-028c-519b-9e03-155007132d41",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "32984.cnb39.com",
+      "pattern": "[domain-name:value = '32984.cnb39.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4c5550f-55b7-566a-83ca-e2a8bedd6a99",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "62.113.118.157",
+      "pattern": "[ipv4-addr:value = '62.113.118.157']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07ef20bb-c0cb-519a-ae38-90246ef069fa",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "https://cavasa.com.co/webpyp/wp-includes/images/crystal/hurryup/?rv=super&za=mongo0",
+      "pattern": "[url:value = 'https://cavasa.com.co/webpyp/wp-includes/images/crystal/hurryup/?rv=super&za=mongo0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f25ce39-13a9-5c05-8140-c521ce5f6dc5",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "https://cavasa.com.co/webpyp/wp-includes/images/crystal/hurryup/?rv=super&za=mongo1",
+      "pattern": "[url:value = 'https://cavasa.com.co/webpyp/wp-includes/images/crystal/hurryup/?rv=super&za=mongo1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21f59d52-bcd7-503b-b3c4-c7bb5fdc6c38",
+      "created": "2024-07-08T00:00:00.000Z",
+      "modified": "2024-07-08T00:00:00.000Z",
+      "name": "oryzanine.com",
+      "pattern": "[domain-name:value = 'oryzanine.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-08T00:00:00.000Z"
+    }
+  ]
+}
