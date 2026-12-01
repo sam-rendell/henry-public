@@ -28,8 +28,10 @@
         "indicator--7d4950fb-5538-5175-83e2-3fe180af96cd",
         "indicator--cecf5976-5bb3-566e-9c8b-d1781c605914",
         "indicator--96754bc3-6582-51d8-8b9a-7977dd971e74",
+        "indicator--7226646a-d90f-5ba9-90d3-36687f9a2b72",
         "indicator--5aef6ad2-43bf-5906-a154-6701494bf3a5",
         "indicator--1ea825eb-b40a-54d3-8341-92b106d99e00",
+        "indicator--96f1651e-cfab-5615-bdd8-30b629826ea8",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
@@ -213,6 +215,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7226646a-d90f-5ba9-90d3-36687f9a2b72",
+      "created": "2025-02-23T00:00:00.000Z",
+      "modified": "2025-02-23T00:00:00.000Z",
+      "name": "https://t.zsxq.com/q3znvvf",
+      "pattern": "[url:value = 'https://t.zsxq.com/q3znvvf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5aef6ad2-43bf-5906-a154-6701494bf3a5",
       "created": "2025-02-23T00:00:00.000Z",
       "modified": "2025-02-23T00:00:00.000Z",
@@ -229,6 +242,17 @@
       "modified": "2025-02-23T00:00:00.000Z",
       "name": "showmanroast.com",
       "pattern": "[domain-name:value = 'showmanroast.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96f1651e-cfab-5615-bdd8-30b629826ea8",
+      "created": "2025-02-23T00:00:00.000Z",
+      "modified": "2025-02-23T00:00:00.000Z",
+      "name": "t.zsxq.com",
+      "pattern": "[domain-name:value = 't.zsxq.com']",
       "pattern_type": "stix",
       "valid_from": "2025-02-23T00:00:00.000Z"
     },

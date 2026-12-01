@@ -18,6 +18,7 @@
         "indicator--bb050914-04c5-5d20-abab-9fdb3556d47d",
         "indicator--cd0537c1-4557-55bc-9b3f-3dd4ca46a36f",
         "indicator--348826a0-5b0b-5a6f-a5e0-04818e2552af",
+        "indicator--b9557ca1-54ab-576e-b66c-5226a2eb401d",
         "indicator--6d0e7632-e976-51ec-a539-d502d014c8ea",
         "indicator--6aeed18c-3365-599c-8405-10dd2da55a21",
         "indicator--1eed4f65-95a3-5f99-b19b-b3719ff85a97",
@@ -89,6 +90,17 @@
       "modified": "2022-06-07T00:00:00.000Z",
       "name": "https://api.onedrive.com/v1.0/drives/+path1+/items/+path2+select=id,@content.downloadurl+authkey",
       "pattern": "[url:value = 'https://api.onedrive.com/v1.0/drives/+path1+/items/+path2+select=id,@content.downloadurl+authkey']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9557ca1-54ab-576e-b66c-5226a2eb401d",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "https://ielsems.com/cic/macro.php?na=",
+      "pattern": "[url:value = 'https://ielsems.com/cic/macro.php?na=']",
       "pattern_type": "stix",
       "valid_from": "2022-06-07T00:00:00.000Z"
     },

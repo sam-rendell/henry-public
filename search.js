@@ -28,13 +28,14 @@
     });
   }
   // the reports, the bulk of the index, in a file of their own: other kinds show at once,
-  // reports when it arrives; compact rows [title, page, date, keys...]
+  // reports when it arrives; compact rows [title, page, date, original, lang, keys...]
   var reports = null, reportsLoading = null;
   function loadReports(file) {
     if (reports || reportsLoading || !file) return reportsLoading;
     reportsLoading = getJson(file).then(function (rows) {
       reports = (rows || []).map(function (a) {
-        return { t: "reports", n: a[0], u: "reports/" + a[1] + ".html", d: a[2], k: a.slice(3) };
+        return { t: "reports", n: a[0], u: "reports/" + a[1] + ".html", d: a[2],
+                 o: a[3] || "", ol: a[4] || "", k: a.slice(5) };
       });
       return reports;
     });
@@ -66,6 +67,12 @@
         var a = el("a", null, h.n);
         a.href = root + h.u;
         li.appendChild(a);
+        if (h.o) {
+          // the title in its own script, marked with its language for fonts and readers
+          var o = el("span", "original", "  " + h.o);
+          if (h.ol) o.lang = h.ol;
+          li.appendChild(o);
+        }
         if (h.d) li.appendChild(el("span", "mono-sm muted", "  " + h.d));
         ul.appendChild(li);
       });
@@ -85,7 +92,7 @@
         loadReports(r[0].reports).then(function () { if (norm(box.value) === q) run(q); });
       }
       (r[0].entries || []).concat(reports || []).forEach(function (e) {
-        var hay = norm(e.n) + "\u0000" + norm((e.k || []).join(" "));
+        var hay = norm(e.n) + "\u0000" + norm(e.o || "") + "\u0000" + norm((e.k || []).join(" "));
         if (hay.indexOf(q) < 0) return;
         var g = byType[e.t] || (byType[e.t] = []);
         g.push(e);
