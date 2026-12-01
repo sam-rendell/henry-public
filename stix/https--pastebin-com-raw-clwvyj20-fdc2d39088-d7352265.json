@@ -1,0 +1,90 @@
+{
+  "type": "bundle",
+  "id": "bundle--8cf9f05e-0c18-582a-9816-14f2e179183a",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4583e5d1-f3b3-5c83-be81-6045c40da9e1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https:-pastebin.com-raw-clwvyj20-fdc2d39088",
+      "published": "1970-01-01T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--558d69d3-6ff4-5184-86ae-5bef6d4121ec",
+        "indicator--f2c9bf2b-0c41-5d14-b704-6ee6f85ae6cd",
+        "indicator--dd40c85d-721c-530f-bb7c-ee6c81d8c945",
+        "indicator--86222806-a8e5-5e6d-8b0a-eb12dff7e09e",
+        "indicator--0eed76ef-9f7d-5558-a1af-8e90b69e7440",
+        "indicator--5a2025a6-e514-5f90-8082-3d899ffecaaf"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--558d69d3-6ff4-5184-86ae-5bef6d4121ec",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "103.205.179.4",
+      "pattern": "[ipv4-addr:value = '103.205.179.4']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2c9bf2b-0c41-5d14-b704-6ee6f85ae6cd",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "3812cdc4225182326b1425c9f3c2d50b",
+      "pattern": "[file:hashes.MD5 = '3812cdc4225182326b1425c9f3c2d50b']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd40c85d-721c-530f-bb7c-ee6c81d8c945",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "mail.gdrvup.xyz",
+      "pattern": "[domain-name:value = 'mail.gdrvup.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86222806-a8e5-5e6d-8b0a-eb12dff7e09e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "mail.gmaildrive.site",
+      "pattern": "[domain-name:value = 'mail.gmaildrive.site']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0eed76ef-9f7d-5558-a1af-8e90b69e7440",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "mail.googleupload.info",
+      "pattern": "[domain-name:value = 'mail.googleupload.info']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a2025a6-e514-5f90-8082-3d899ffecaaf",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "verify.googleauth.pro",
+      "pattern": "[domain-name:value = 'verify.googleauth.pro']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    }
+  ]
+}
