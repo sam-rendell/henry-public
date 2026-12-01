@@ -27,6 +27,19 @@
       index = j; return j;
     });
   }
+  // the reports, the bulk of the index, in a file of their own: other kinds show at once,
+  // reports when it arrives; compact rows [title, page, date, keys...]
+  var reports = null, reportsLoading = null;
+  function loadReports(file) {
+    if (reports || reportsLoading || !file) return reportsLoading;
+    reportsLoading = getJson(file).then(function (rows) {
+      reports = (rows || []).map(function (a) {
+        return { t: "reports", n: a[0], u: "reports/" + a[1] + ".html", d: a[2], k: a.slice(3) };
+      });
+      return reports;
+    });
+    return reportsLoading;
+  }
   function values(q) {
     var s = shardOf(q);
     if (!s) return Promise.resolve([]);
@@ -68,7 +81,10 @@
     Promise.all([names(), values(q)]).then(function (r) {
       var byType = {};
       var labels = r[0].types || {};
-      (r[0].entries || []).forEach(function (e) {
+      if (!reports && r[0].reports) {
+        loadReports(r[0].reports).then(function () { if (norm(box.value) === q) run(q); });
+      }
+      (r[0].entries || []).concat(reports || []).forEach(function (e) {
         var hay = norm(e.n) + "\u0000" + norm((e.k || []).join(" "));
         if (hay.indexOf(q) < 0) return;
         var g = byType[e.t] || (byType[e.t] = []);
