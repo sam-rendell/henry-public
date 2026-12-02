@@ -1,0 +1,87 @@
+{
+  "type": "bundle",
+  "id": "bundle--7b268c55-684d-5bb6-8715-607f8600eb67",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--38127874-6d87-5bd0-9fcd-92efcd697279",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "2026년 9월 APT 공격 동향 보고서(국내)",
+      "published": "2026-10-30T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--b6edf144-2589-507e-b3c4-3a1458e14559",
+        "indicator--53084942-7a18-5306-b4a6-9b0b98a37286",
+        "indicator--aab81bbd-8ce2-5e2c-ac54-1bc8087d2cda",
+        "indicator--5d3e1915-4f33-52e1-83d5-454165c89483",
+        "indicator--2383178e-e1c6-53ed-93b5-5804fdfca533",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6edf144-2589-507e-b3c4-3a1458e14559",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "103.81.116.10",
+      "pattern": "[ipv4-addr:value = '103.81.116.10']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53084942-7a18-5306-b4a6-9b0b98a37286",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "epaper.dothome.co.kr",
+      "pattern": "[domain-name:value = 'epaper.dothome.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aab81bbd-8ce2-5e2c-ac54-1bc8087d2cda",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "https://epaper.dothome.co.kr/leew/?format=7yikp&fpt=wnrom3hta1zzskgwtxpqza==&fsz=34816",
+      "pattern": "[url:value = 'https://epaper.dothome.co.kr/leew/?format=7yikp&fpt=wnrom3hta1zzskgwtxpqza==&fsz=34816']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d3e1915-4f33-52e1-83d5-454165c89483",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "link24.kr",
+      "pattern": "[domain-name:value = 'link24.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2383178e-e1c6-53ed-93b5-5804fdfca533",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "lutkdd.corpsecs.com",
+      "pattern": "[domain-name:value = 'lutkdd.corpsecs.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "Scarcruft"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--f9a10c14-995d-5203-93a2-61c4a794749d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d9553758-3dcc-5321-b3ef-1f5bed4ab4a4",
+      "created": "2023-02-02T00:00:00.000Z",
+      "modified": "2023-02-02T00:00:00.000Z",
+      "name": "네이버 로그인화면으로 위장한 웹페이지",
+      "published": "2023-02-02T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--d42b7dce-7a1f-50fa-8eda-566e1af086dd",
+        "indicator--b61c4fa1-dd09-5347-9401-d7a6be8732d6",
+        "indicator--37afe8de-00f8-56ca-9730-ed4dff91aa0a",
+        "indicator--cbb27a49-0edc-52c1-aca3-cb0be8dbda78",
+        "indicator--28445a9e-147c-53d1-ac4b-a9589cb6ec34",
+        "indicator--c5f90bab-c2de-5651-bea7-e4a1f3060220",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d42b7dce-7a1f-50fa-8eda-566e1af086dd",
+      "created": "2023-02-02T00:00:00.000Z",
+      "modified": "2023-02-02T00:00:00.000Z",
+      "name": "accountskakao.bim-mgn.com",
+      "pattern": "[domain-name:value = 'accountskakao.bim-mgn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b61c4fa1-dd09-5347-9401-d7a6be8732d6",
+      "created": "2023-02-02T00:00:00.000Z",
+      "modified": "2023-02-02T00:00:00.000Z",
+      "name": "http://accountskakao.bim-mgn.com",
+      "pattern": "[url:value = 'http://accountskakao.bim-mgn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37afe8de-00f8-56ca-9730-ed4dff91aa0a",
+      "created": "2023-02-02T00:00:00.000Z",
+      "modified": "2023-02-02T00:00:00.000Z",
+      "name": "http://nid.bim-mgn.com",
+      "pattern": "[url:value = 'http://nid.bim-mgn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbb27a49-0edc-52c1-aca3-cb0be8dbda78",
+      "created": "2023-02-02T00:00:00.000Z",
+      "modified": "2023-02-02T00:00:00.000Z",
+      "name": "http://wwwid.bim-mgn.com",
+      "pattern": "[url:value = 'http://wwwid.bim-mgn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28445a9e-147c-53d1-ac4b-a9589cb6ec34",
+      "created": "2023-02-02T00:00:00.000Z",
+      "modified": "2023-02-02T00:00:00.000Z",
+      "name": "nid.bim-mgn.com",
+      "pattern": "[domain-name:value = 'nid.bim-mgn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5f90bab-c2de-5651-bea7-e4a1f3060220",
+      "created": "2023-02-02T00:00:00.000Z",
+      "modified": "2023-02-02T00:00:00.000Z",
+      "name": "wwwid.bim-mgn.com",
+      "pattern": "[domain-name:value = 'wwwid.bim-mgn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2023-02-02T00:00:00.000Z",
+      "modified": "2023-02-02T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

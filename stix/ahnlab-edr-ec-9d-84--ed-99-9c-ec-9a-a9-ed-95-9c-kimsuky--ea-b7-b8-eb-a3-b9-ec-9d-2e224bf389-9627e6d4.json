@@ -1,0 +1,99 @@
+{
+  "type": "bundle",
+  "id": "bundle--0227818e-bf0c-5fa5-8906-eb8e3c6493b4",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cbb3c2e8-8c22-5914-95fd-cc08011ae0ec",
+      "created": "2024-02-08T00:00:00.000Z",
+      "modified": "2024-02-08T00:00:00.000Z",
+      "name": "AhnLab EDR을 활용한 Kimsuky 그룹의 스피어 피싱 공격 탐지 (AppleSeed, AlphaSeed)",
+      "published": "2024-02-08T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--8cf6db4c-4452-5e3b-ae0d-7b194789af58",
+        "indicator--f6c8cf6e-5507-51e4-b8b4-fe6e75738403",
+        "indicator--070d417b-d98a-51a1-bc97-1dc632432f6c",
+        "indicator--1f0efecf-0a70-5b2f-b059-0fe448488432",
+        "indicator--389e7284-781c-5f9d-8398-c3ab42f45b15",
+        "indicator--40154eb0-5d73-55de-9fd6-25757cda1a48",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8cf6db4c-4452-5e3b-ae0d-7b194789af58",
+      "created": "2024-02-08T00:00:00.000Z",
+      "modified": "2024-02-08T00:00:00.000Z",
+      "name": "486370be06493d78a9922b3a6e424909",
+      "pattern": "[file:hashes.MD5 = '486370be06493d78a9922b3a6e424909']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6c8cf6e-5507-51e4-b8b4-fe6e75738403",
+      "created": "2024-02-08T00:00:00.000Z",
+      "modified": "2024-02-08T00:00:00.000Z",
+      "name": "7756b4230adfa16e18142d1dbe6934af",
+      "pattern": "[file:hashes.MD5 = '7756b4230adfa16e18142d1dbe6934af']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--070d417b-d98a-51a1-bc97-1dc632432f6c",
+      "created": "2024-02-08T00:00:00.000Z",
+      "modified": "2024-02-08T00:00:00.000Z",
+      "name": "8b77608db042b225ae8f59276ee3a165",
+      "pattern": "[file:hashes.MD5 = '8b77608db042b225ae8f59276ee3a165']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f0efecf-0a70-5b2f-b059-0fe448488432",
+      "created": "2024-02-08T00:00:00.000Z",
+      "modified": "2024-02-08T00:00:00.000Z",
+      "name": "a0dd33b6b8c3ac9bee46a95586df345f",
+      "pattern": "[file:hashes.MD5 = 'a0dd33b6b8c3ac9bee46a95586df345f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--389e7284-781c-5f9d-8398-c3ab42f45b15",
+      "created": "2024-02-08T00:00:00.000Z",
+      "modified": "2024-02-08T00:00:00.000Z",
+      "name": "http://peras1.n-e.kr/",
+      "pattern": "[url:value = 'http://peras1.n-e.kr/']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40154eb0-5d73-55de-9fd6-25757cda1a48",
+      "created": "2024-02-08T00:00:00.000Z",
+      "modified": "2024-02-08T00:00:00.000Z",
+      "name": "peras1.n-e.kr",
+      "pattern": "[domain-name:value = 'peras1.n-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-08T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2024-02-08T00:00:00.000Z",
+      "modified": "2024-02-08T00:00:00.000Z",
+      "name": "Kimsuky"
+    }
+  ]
+}

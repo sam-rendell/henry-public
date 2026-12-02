@@ -30,7 +30,10 @@
         "indicator--c6fc81ab-bc5d-5032-a376-c512ff4851cb",
         "indicator--17672ab4-4227-5c77-8036-f08fa4b01c4b",
         "indicator--dad18b55-04b2-5933-a164-aae7193ad696",
-        "indicator--00e834e7-48f7-5bdf-a843-977b35c3e4c9"
+        "indicator--0ede73ba-b163-5520-8bb6-7541d404d207",
+        "indicator--00e834e7-48f7-5bdf-a843-977b35c3e4c9",
+        "indicator--05781897-1a72-5d20-850f-69797ce59e20",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
     {
@@ -234,6 +237,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--0ede73ba-b163-5520-8bb6-7541d404d207",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "http://www.belasting-telefoon.nl/images/banners/temp/index.php",
+      "pattern": "[url:value = 'http://www.belasting-telefoon.nl/images/banners/temp/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--00e834e7-48f7-5bdf-a843-977b35c3e4c9",
       "created": "2018-08-14T00:00:00.000Z",
       "modified": "2018-08-14T00:00:00.000Z",
@@ -241,6 +255,25 @@
       "pattern": "[domain-name:value = 'ush.co.kr']",
       "pattern_type": "stix",
       "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05781897-1a72-5d20-850f-69797ce59e20",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "www.belasting-telefoon.nl",
+      "pattern": "[domain-name:value = 'www.belasting-telefoon.nl']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "Scarcruft"
     }
   ]
 }
