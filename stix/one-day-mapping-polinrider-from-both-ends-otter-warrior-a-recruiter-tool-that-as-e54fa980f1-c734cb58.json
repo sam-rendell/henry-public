@@ -1,0 +1,66 @@
+{
+  "type": "bundle",
+  "id": "bundle--e5f8d91c-cc64-5375-8e21-0604cf4a2488",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--66105ce2-e27e-5cc1-9448-257d3cf2dd07",
+      "created": "2026-12-05T00:00:00.000Z",
+      "modified": "2026-12-05T00:00:00.000Z",
+      "name": "One day mapping PolinRider from both ends: Otter Warrior, a recruiter tool that asks for your GitHub token, and what the operators are doing this week",
+      "published": "2026-12-05T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+        "indicator--b9e945e1-3194-5793-a8d0-3be1c7d4f333",
+        "indicator--89d5f700-c5b0-56b1-bb8e-7b02bec1a9d0",
+        "indicator--abb76367-bd90-52f6-ab31-615fab05821f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+      "created": "2026-12-05T00:00:00.000Z",
+      "modified": "2026-12-05T00:00:00.000Z",
+      "name": "0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9e945e1-3194-5793-a8d0-3be1c7d4f333",
+      "created": "2026-12-05T00:00:00.000Z",
+      "modified": "2026-12-05T00:00:00.000Z",
+      "name": "192.99.204.156",
+      "pattern": "[ipv4-addr:value = '192.99.204.156']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89d5f700-c5b0-56b1-bb8e-7b02bec1a9d0",
+      "created": "2026-12-05T00:00:00.000Z",
+      "modified": "2026-12-05T00:00:00.000Z",
+      "name": "51.178.11.189",
+      "pattern": "[ipv4-addr:value = '51.178.11.189']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abb76367-bd90-52f6-ab31-615fab05821f",
+      "created": "2026-12-05T00:00:00.000Z",
+      "modified": "2026-12-05T00:00:00.000Z",
+      "name": "95.135.181.84",
+      "pattern": "[ipv4-addr:value = '95.135.181.84']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-05T00:00:00.000Z"
+    }
+  ]
+}
