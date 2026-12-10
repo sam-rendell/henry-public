@@ -11,7 +11,152 @@
       "name": "Tracing Contagious Interview's Git and ClickFix attacks to the same OtterCandy infrastructure",
       "published": "2026-12-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2fc23d20-a7aa-5a82-8238-457f827afc70" ]
+      "object_refs": [
+        "indicator--dad56f11-3f2e-5de6-ac18-db5e4f5755ca",
+        "indicator--3b8db81f-cf7f-5612-b1d5-39f22d9c0e62",
+        "indicator--22e64b42-4e7a-54c4-bcf9-ff740ecf108a",
+        "indicator--a340e141-c610-54de-8b4f-baf33f8e4156",
+        "indicator--3cf67bba-9c20-5abb-9a09-8e0802a35451",
+        "indicator--35e4f009-fa53-5218-8059-cd50cbfc3fbf",
+        "indicator--9d4a2441-faa8-58c8-a951-8bad6d15dbc7",
+        "indicator--a76380ed-1450-54ac-a31a-b028c09c7c3b",
+        "indicator--4d0bf551-eaf4-5c87-81d9-c16a31de0101",
+        "indicator--87aa8c05-8c2e-51e4-b67a-ed93b53e976a",
+        "indicator--071de4bd-b561-588a-8867-c96ea73982f3",
+        "indicator--8ee6796b-a5aa-5cbe-84b4-2fec7c7f566e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dad56f11-3f2e-5de6-ac18-db5e4f5755ca",
+      "created": "2026-12-10T00:00:00.000Z",
+      "modified": "2026-12-10T00:00:00.000Z",
+      "name": "0x4917f0f44be927e6e8b5e4c904a9dd98bfae8b76",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4917f0f44be927e6e8b5e4c904a9dd98bfae8b76']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b8db81f-cf7f-5612-b1d5-39f22d9c0e62",
+      "created": "2026-12-10T00:00:00.000Z",
+      "modified": "2026-12-10T00:00:00.000Z",
+      "name": "0x62306bbaac0508d3be1647adeadc74ca43cacb41",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x62306bbaac0508d3be1647adeadc74ca43cacb41']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22e64b42-4e7a-54c4-bcf9-ff740ecf108a",
+      "created": "2026-12-10T00:00:00.000Z",
+      "modified": "2026-12-10T00:00:00.000Z",
+      "name": "13.140.228.125",
+      "pattern": "[ipv4-addr:value = '13.140.228.125']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a340e141-c610-54de-8b4f-baf33f8e4156",
+      "created": "2026-12-10T00:00:00.000Z",
+      "modified": "2026-12-10T00:00:00.000Z",
+      "name": "13.140.43.225",
+      "pattern": "[ipv4-addr:value = '13.140.43.225']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3cf67bba-9c20-5abb-9a09-8e0802a35451",
+      "created": "2026-12-10T00:00:00.000Z",
+      "modified": "2026-12-10T00:00:00.000Z",
+      "name": "13.140.43.237",
+      "pattern": "[ipv4-addr:value = '13.140.43.237']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35e4f009-fa53-5218-8059-cd50cbfc3fbf",
+      "created": "2026-12-10T00:00:00.000Z",
+      "modified": "2026-12-10T00:00:00.000Z",
+      "name": "47a76888121a06bf9d56313b21be269a3b5acb32a7c25c0ef8c4739e219c27ce",
+      "pattern": "[file:hashes.'SHA-256' = '47a76888121a06bf9d56313b21be269a3b5acb32a7c25c0ef8c4739e219c27ce']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d4a2441-faa8-58c8-a951-8bad6d15dbc7",
+      "created": "2026-12-10T00:00:00.000Z",
+      "modified": "2026-12-10T00:00:00.000Z",
+      "name": "dist-cdn.net",
+      "pattern": "[domain-name:value = 'dist-cdn.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a76380ed-1450-54ac-a31a-b028c09c7c3b",
+      "created": "2026-12-10T00:00:00.000Z",
+      "modified": "2026-12-10T00:00:00.000Z",
+      "name": "kkhf7a.s.gy",
+      "pattern": "[domain-name:value = 'kkhf7a.s.gy']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d0bf551-eaf4-5c87-81d9-c16a31de0101",
+      "created": "2026-12-10T00:00:00.000Z",
+      "modified": "2026-12-10T00:00:00.000Z",
+      "name": "script-six-tawny.vercel.app",
+      "pattern": "[domain-name:value = 'script-six-tawny.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87aa8c05-8c2e-51e4-b67a-ed93b53e976a",
+      "created": "2026-12-10T00:00:00.000Z",
+      "modified": "2026-12-10T00:00:00.000Z",
+      "name": "softify.space",
+      "pattern": "[domain-name:value = 'softify.space']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--071de4bd-b561-588a-8867-c96ea73982f3",
+      "created": "2026-12-10T00:00:00.000Z",
+      "modified": "2026-12-10T00:00:00.000Z",
+      "name": "summer-bitter-slug.matic.quiknode.pro",
+      "pattern": "[domain-name:value = 'summer-bitter-slug.matic.quiknode.pro']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ee6796b-a5aa-5cbe-84b4-2fec7c7f566e",
+      "created": "2026-12-10T00:00:00.000Z",
+      "modified": "2026-12-10T00:00:00.000Z",
+      "name": "updpkg.net",
+      "pattern": "[domain-name:value = 'updpkg.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z"
     }
   ]
 }
