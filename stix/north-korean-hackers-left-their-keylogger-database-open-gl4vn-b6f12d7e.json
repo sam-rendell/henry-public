@@ -1,0 +1,28 @@
+{
+  "type": "bundle",
+  "id": "bundle--9e2c48d5-67e2-5e14-8e28-ef4aecc30b8e",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8d0fe4d0-ff28-5fa9-9009-6c57acaddbef",
+      "created": "2026-12-09T00:00:00.000Z",
+      "modified": "2026-12-09T00:00:00.000Z",
+      "name": "North Korean Hackers Left Their Keylogger Database Open",
+      "published": "2026-12-09T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [ "indicator--d7649c48-bc98-53ae-a6ea-a8ce8a91d22e" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7649c48-bc98-53ae-a6ea-a8ce8a91d22e",
+      "created": "2026-12-09T00:00:00.000Z",
+      "modified": "2026-12-09T00:00:00.000Z",
+      "name": "token-tactics.tech",
+      "pattern": "[domain-name:value = 'token-tactics.tech']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-09T00:00:00.000Z"
+    }
+  ]
+}
