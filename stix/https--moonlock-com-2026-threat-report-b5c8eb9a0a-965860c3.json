@@ -12,11 +12,47 @@
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--f0ae3059-8c45-5f42-956a-2722b53f734f",
+        "indicator--f43b9108-7475-54d5-a715-796ab53cfba8",
+        "indicator--2ae2c872-45e1-5248-af6f-10da81c93702",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0ae3059-8c45-5f42-956a-2722b53f734f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "45.154.98.86",
+      "pattern": "[ipv4-addr:value = '45.154.98.86']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f43b9108-7475-54d5-a715-796ab53cfba8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "lumax.capital",
+      "pattern": "[domain-name:value = 'lumax.capital']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ae2c872-45e1-5248-af6f-10da81c93702",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "zoom.us07-web.us",
+      "pattern": "[domain-name:value = 'zoom.us07-web.us']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",
