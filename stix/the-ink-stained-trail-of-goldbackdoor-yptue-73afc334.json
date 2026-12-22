@@ -11,7 +11,23 @@
       "name": "The ink-stained trail of GOLDBACKDOOR",
       "published": "2022-04-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--43d9338a-684c-52dd-ae86-8a969b196f53" ]
+      "object_refs": [
+        "indicator--0ecba6d2-ed52-577f-b03d-875e4781b4cf",
+        "indicator--43d9338a-684c-52dd-ae86-8a969b196f53",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ecba6d2-ed52-577f-b03d-875e4781b4cf",
+      "created": "2022-04-21T00:00:00.000Z",
+      "modified": "2022-04-21T00:00:00.000Z",
+      "name": "dailynk.com",
+      "pattern": "[domain-name:value = 'dailynk.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-21T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -23,6 +39,22 @@
       "pattern": "[url:value = 'https://1drv.ms/u/s!ar9zfrwxwweoas5xiw9me14ia']",
       "pattern_type": "stix",
       "valid_from": "2022-04-21T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2022-04-21T00:00:00.000Z",
+      "modified": "2022-04-21T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37",
+      "created": "2022-04-21T00:00:00.000Z",
+      "modified": "2022-04-21T00:00:00.000Z",
+      "name": "Scarcruft"
     }
   ]
 }

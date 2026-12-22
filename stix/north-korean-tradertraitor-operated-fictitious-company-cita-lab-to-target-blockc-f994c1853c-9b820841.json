@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--4948ad3d-69f2-55f0-b8cd-012b39cacd94",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--48d50fd1-6506-511e-96b5-6f0a84a401ea",
+      "created": "2026-12-17T00:00:00.000Z",
+      "modified": "2026-12-17T00:00:00.000Z",
+      "name": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees",
+      "published": "2026-12-17T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--2d52d98e-c402-565f-b591-114538865852",
+        "indicator--4580baa0-d8e2-5014-8c5b-42653b7411c5",
+        "indicator--8fe9a2cb-6a09-5cf7-98da-3a9875e3af66"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d52d98e-c402-565f-b591-114538865852",
+      "created": "2026-12-17T00:00:00.000Z",
+      "modified": "2026-12-17T00:00:00.000Z",
+      "name": "citalab.com",
+      "pattern": "[domain-name:value = 'citalab.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4580baa0-d8e2-5014-8c5b-42653b7411c5",
+      "created": "2026-12-17T00:00:00.000Z",
+      "modified": "2026-12-17T00:00:00.000Z",
+      "name": "citalab.net",
+      "pattern": "[domain-name:value = 'citalab.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fe9a2cb-6a09-5cf7-98da-3a9875e3af66",
+      "created": "2026-12-17T00:00:00.000Z",
+      "modified": "2026-12-17T00:00:00.000Z",
+      "name": "git.citalab.net",
+      "pattern": "[domain-name:value = 'git.citalab.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-17T00:00:00.000Z"
+    }
+  ]
+}

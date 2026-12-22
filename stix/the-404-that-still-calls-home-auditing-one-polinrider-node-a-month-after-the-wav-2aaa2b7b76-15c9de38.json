@@ -1,0 +1,54 @@
+{
+  "type": "bundle",
+  "id": "bundle--39566875-672f-5ee4-a0ca-fd19561efbfe",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f26fd2eb-8115-5486-a75a-0a3228681a6a",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-16T00:00:00.000Z",
+      "name": "The 404 that still calls home – auditing one PolinRider node a month after the wave (Dec 2026)",
+      "published": "2026-12-16T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+        "indicator--ad7627ff-b587-5e76-ab2f-d492588308c2",
+        "indicator--abb76367-bd90-52f6-ab31-615fab05821f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-16T00:00:00.000Z",
+      "name": "0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad7627ff-b587-5e76-ab2f-d492588308c2",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-16T00:00:00.000Z",
+      "name": "95.135.181.151",
+      "pattern": "[ipv4-addr:value = '95.135.181.151']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abb76367-bd90-52f6-ab31-615fab05821f",
+      "created": "2026-12-16T00:00:00.000Z",
+      "modified": "2026-12-16T00:00:00.000Z",
+      "name": "95.135.181.84",
+      "pattern": "[ipv4-addr:value = '95.135.181.84']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00.000Z"
+    }
+  ]
+}
