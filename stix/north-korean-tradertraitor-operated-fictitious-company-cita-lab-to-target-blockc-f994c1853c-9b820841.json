@@ -14,7 +14,9 @@
       "object_refs": [
         "indicator--2d52d98e-c402-565f-b591-114538865852",
         "indicator--4580baa0-d8e2-5014-8c5b-42653b7411c5",
-        "indicator--8fe9a2cb-6a09-5cf7-98da-3a9875e3af66"
+        "indicator--7fe7626d-4f7d-5f1c-befd-c5e5b8ff83d7",
+        "indicator--8fe9a2cb-6a09-5cf7-98da-3a9875e3af66",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
     },
     {
@@ -42,6 +44,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7fe7626d-4f7d-5f1c-befd-c5e5b8ff83d7",
+      "created": "2026-12-17T00:00:00.000Z",
+      "modified": "2026-12-17T00:00:00.000Z",
+      "name": "git.citalab.com",
+      "pattern": "[domain-name:value = 'git.citalab.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8fe9a2cb-6a09-5cf7-98da-3a9875e3af66",
       "created": "2026-12-17T00:00:00.000Z",
       "modified": "2026-12-17T00:00:00.000Z",
@@ -49,6 +62,14 @@
       "pattern": "[domain-name:value = 'git.citalab.net']",
       "pattern_type": "stix",
       "valid_from": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-12-17T00:00:00.000Z",
+      "modified": "2026-12-17T00:00:00.000Z",
+      "name": "Pressure Chollima"
     }
   ]
 }

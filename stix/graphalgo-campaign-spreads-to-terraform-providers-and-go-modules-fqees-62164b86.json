@@ -12,8 +12,44 @@
       "published": "2026-09-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--cbff565f-679f-5f97-b04d-9720fd5ed1a0",
+        "indicator--40bad034-55ec-5773-9c21-c5d8c9f83878",
+        "indicator--8bdae941-f535-5bc3-b898-9d39a3c49821",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbff565f-679f-5f97-b04d-9720fd5ed1a0",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "0xad02b5cde693529d3bda0266299501ad0193036c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xad02b5cde693529d3bda0266299501ad0193036c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40bad034-55ec-5773-9c21-c5d8c9f83878",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "gocommunity.io",
+      "pattern": "[domain-name:value = 'gocommunity.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bdae941-f535-5bc3-b898-9d39a3c49821",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "gogets.dev",
+      "pattern": "[domain-name:value = 'gogets.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

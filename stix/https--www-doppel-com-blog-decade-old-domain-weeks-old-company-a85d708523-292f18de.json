@@ -12,15 +12,44 @@
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--61d7e039-a328-5f91-8c2e-e145afaf5f61",
+        "indicator--6dca9762-74ba-5f21-9606-c2df10c8977d",
         "indicator--f48e66fa-8f96-5ead-997a-0d4a2c2b5369",
+        "indicator--6ba42529-4dce-5534-a80a-390da1de41f6",
+        "indicator--f202f316-4f89-5732-8ed9-858fae893801",
         "indicator--7ee0a013-b462-50a4-8959-58bf2670e838",
         "indicator--2d52d98e-c402-565f-b591-114538865852",
         "indicator--4580baa0-d8e2-5014-8c5b-42653b7411c5",
+        "indicator--30af7d39-370a-5dd8-8a33-76be491bdbb7",
+        "indicator--7fe7626d-4f7d-5f1c-befd-c5e5b8ff83d7",
         "indicator--8fe9a2cb-6a09-5cf7-98da-3a9875e3af66",
         "indicator--db9ed6b6-2cee-5ad7-9c25-811f7ec4877a",
+        "indicator--ee57b17d-b4e9-5ff8-9bd3-28ae48751225",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61d7e039-a328-5f91-8c2e-e145afaf5f61",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "13.215.43.44",
+      "pattern": "[ipv4-addr:value = '13.215.43.44']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6dca9762-74ba-5f21-9606-c2df10c8977d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "18.139.14.158",
+      "pattern": "[ipv4-addr:value = '18.139.14.158']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -30,6 +59,28 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "98.142.252.143",
       "pattern": "[ipv4-addr:value = '98.142.252.143']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ba42529-4dce-5534-a80a-390da1de41f6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "admin.citalab.com",
+      "pattern": "[domain-name:value = 'admin.citalab.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f202f316-4f89-5732-8ed9-858fae893801",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "admin.citalab.net",
+      "pattern": "[domain-name:value = 'admin.citalab.net']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },
@@ -69,6 +120,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--30af7d39-370a-5dd8-8a33-76be491bdbb7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "fortivpn.citalab.com",
+      "pattern": "[domain-name:value = 'fortivpn.citalab.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7fe7626d-4f7d-5f1c-befd-c5e5b8ff83d7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "git.citalab.com",
+      "pattern": "[domain-name:value = 'git.citalab.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8fe9a2cb-6a09-5cf7-98da-3a9875e3af66",
       "created": "1970-01-01T00:00:00.000Z",
       "modified": "1970-01-01T00:00:00.000Z",
@@ -85,6 +158,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "oddium.io",
       "pattern": "[domain-name:value = 'oddium.io']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee57b17d-b4e9-5ff8-9bd3-28ae48751225",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "openvpn.citalab.com",
+      "pattern": "[domain-name:value = 'openvpn.citalab.com']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },

@@ -11,7 +11,185 @@
       "name": "This Go Trojan Tells AI Code Review to Look Away",
       "published": "2026-12-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3101bc0d-a502-5450-b6b5-2679131484c2" ]
+      "object_refs": [
+        "indicator--7f8adc7f-6745-5632-91d0-a1b519f169d2",
+        "indicator--cbff565f-679f-5f97-b04d-9720fd5ed1a0",
+        "indicator--ea08a070-ce84-5906-8b6d-cff81c0fd7dd",
+        "indicator--60b6f7bd-a68c-5eb8-8e46-b1be7103076f",
+        "indicator--040404c4-5bdf-5a04-a53f-b19ec18e827b",
+        "indicator--c34aef72-06bb-5b29-8e21-a07507c31cb8",
+        "indicator--0c5291da-42d4-540a-8f82-a47c97ede46e",
+        "indicator--ce9ea505-6007-5b77-9685-19166873ebea",
+        "indicator--69adaac9-7988-56c0-9044-13e5fd0cc415",
+        "indicator--947e7d33-61b6-5afd-a134-ac7a8cd9082b",
+        "indicator--40bad034-55ec-5773-9c21-c5d8c9f83878",
+        "indicator--909865ca-4979-5f53-a8b9-10c11744b5df",
+        "indicator--8bdae941-f535-5bc3-b898-9d39a3c49821",
+        "indicator--d8d2479d-4f72-5eb8-a8d5-6b0e7f40dccf",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f8adc7f-6745-5632-91d0-a1b519f169d2",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "093a4c17cd598788cc08e1c7ba86554902602136ecc79faa53ea1093d96e9921",
+      "pattern": "[file:hashes.'SHA-256' = '093a4c17cd598788cc08e1c7ba86554902602136ecc79faa53ea1093d96e9921']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbff565f-679f-5f97-b04d-9720fd5ed1a0",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "0xad02b5cde693529d3bda0266299501ad0193036c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xad02b5cde693529d3bda0266299501ad0193036c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ea08a070-ce84-5906-8b6d-cff81c0fd7dd",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "342e6b22ec43f22e8a5ebff438eab58e2a3f088391f7075d16b05a1c153b404b",
+      "pattern": "[file:hashes.'SHA-256' = '342e6b22ec43f22e8a5ebff438eab58e2a3f088391f7075d16b05a1c153b404b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--60b6f7bd-a68c-5eb8-8e46-b1be7103076f",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "444a7695938de6f9bed73e346e4900d27366aedb065cf4d5699a16b42ae678e1",
+      "pattern": "[file:hashes.'SHA-256' = '444a7695938de6f9bed73e346e4900d27366aedb065cf4d5699a16b42ae678e1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--040404c4-5bdf-5a04-a53f-b19ec18e827b",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "538ed831e8722ede1d52d7fb2a9f1ef988b48e3d67848502c46d0ae536a3ad6f",
+      "pattern": "[file:hashes.'SHA-256' = '538ed831e8722ede1d52d7fb2a9f1ef988b48e3d67848502c46d0ae536a3ad6f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c34aef72-06bb-5b29-8e21-a07507c31cb8",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "923cc2c2924072d9d2cecd5c3f4572e332403e9d134673e6b21e8ea10072edf4",
+      "pattern": "[file:hashes.'SHA-256' = '923cc2c2924072d9d2cecd5c3f4572e332403e9d134673e6b21e8ea10072edf4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c5291da-42d4-540a-8f82-a47c97ede46e",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "c5e343d9b401f4579eac13e854fc5b99cd03bd3408acf31068171c63c070e6ea",
+      "pattern": "[file:hashes.'SHA-256' = 'c5e343d9b401f4579eac13e854fc5b99cd03bd3408acf31068171c63c070e6ea']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce9ea505-6007-5b77-9685-19166873ebea",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "e229f3a0dfb98c9dacb0536b61c182eb1182a7f09e5c6bc91b26fab1cfe16f35",
+      "pattern": "[file:hashes.'SHA-256' = 'e229f3a0dfb98c9dacb0536b61c182eb1182a7f09e5c6bc91b26fab1cfe16f35']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69adaac9-7988-56c0-9044-13e5fd0cc415",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "ef6edb5487bfeea21420dade2b79ebc5646dd31725568dc0950acd66c8a78071",
+      "pattern": "[file:hashes.'SHA-256' = 'ef6edb5487bfeea21420dade2b79ebc5646dd31725568dc0950acd66c8a78071']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--947e7d33-61b6-5afd-a134-ac7a8cd9082b",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "f4dfca2f18c08e02b7ebb3208a1ca2d31ef6f963ed6d7740c38cf913d649fd23",
+      "pattern": "[file:hashes.'SHA-256' = 'f4dfca2f18c08e02b7ebb3208a1ca2d31ef6f963ed6d7740c38cf913d649fd23']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40bad034-55ec-5773-9c21-c5d8c9f83878",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "gocommunity.io",
+      "pattern": "[domain-name:value = 'gocommunity.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--909865ca-4979-5f53-a8b9-10c11744b5df",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "gogalaxy.dev",
+      "pattern": "[domain-name:value = 'gogalaxy.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bdae941-f535-5bc3-b898-9d39a3c49821",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "gogets.dev",
+      "pattern": "[domain-name:value = 'gogets.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8d2479d-4f72-5eb8-a8d5-6b0e7f40dccf",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "mark.cary1@proton.me",
+      "pattern": "[email-addr:value = 'mark.cary1@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "Pressure Chollima"
     }
   ]
 }

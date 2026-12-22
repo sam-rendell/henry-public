@@ -12,10 +12,96 @@
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--14a8d124-c05a-565c-b64c-0472f4d87f54",
+        "indicator--5fafb6db-ae47-5952-a66b-92a0e3c20169",
+        "indicator--328fe577-aa8d-5999-ab77-2fa817715cf0",
+        "indicator--89546b2f-5bc5-573c-95d9-c4b9088df645",
+        "indicator--d860ee4b-a364-55eb-806d-7e64a5564233",
+        "indicator--118e8dad-7c07-57be-9f6b-31d79fc1b454",
+        "indicator--062ed0b7-645c-55ff-a641-a2b8f2232739",
         "indicator--abb76367-bd90-52f6-ab31-615fab05821f",
+        "indicator--d731aaf2-9235-5b14-93ce-9dd8af52ee9a",
+        "indicator--d06e4062-9ed6-52ed-b271-ff846407d720",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14a8d124-c05a-565c-b64c-0472f4d87f54",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "060094631b7ad7af2fb40bc42ff6523a50b2b7b2223c8fd0e3f1e4ffb6b841ee",
+      "pattern": "[file:hashes.'SHA-256' = '060094631b7ad7af2fb40bc42ff6523a50b2b7b2223c8fd0e3f1e4ffb6b841ee']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5fafb6db-ae47-5952-a66b-92a0e3c20169",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "194.11.226.162",
+      "pattern": "[ipv4-addr:value = '194.11.226.162']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--328fe577-aa8d-5999-ab77-2fa817715cf0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "34cce5d8cf466f134593dee9f0321c2904e85ef3e68e3da704c91c1146ee811b",
+      "pattern": "[file:hashes.'SHA-256' = '34cce5d8cf466f134593dee9f0321c2904e85ef3e68e3da704c91c1146ee811b']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89546b2f-5bc5-573c-95d9-c4b9088df645",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "49e47bf351c3ff16d484ab071ef31bc26aca27bc79986258d2b1f5b0d0fbbd18",
+      "pattern": "[file:hashes.'SHA-256' = '49e47bf351c3ff16d484ab071ef31bc26aca27bc79986258d2b1f5b0d0fbbd18']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d860ee4b-a364-55eb-806d-7e64a5564233",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "4ed0c1cb85bc134778eca1e859c8ac84db79da3d9b842ab72f31cefd127b0481",
+      "pattern": "[file:hashes.'SHA-256' = '4ed0c1cb85bc134778eca1e859c8ac84db79da3d9b842ab72f31cefd127b0481']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--118e8dad-7c07-57be-9f6b-31d79fc1b454",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "6aa8c6eb1555e2edb4bfa727580c2981d40ee8ae2719d2f88d267cab8384aa64",
+      "pattern": "[file:hashes.'SHA-256' = '6aa8c6eb1555e2edb4bfa727580c2981d40ee8ae2719d2f88d267cab8384aa64']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--062ed0b7-645c-55ff-a641-a2b8f2232739",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "948f8acaf5783c4ef93c7884d643db248300b05780562a8e0f9668e260bd37b9",
+      "pattern": "[file:hashes.'SHA-256' = '948f8acaf5783c4ef93c7884d643db248300b05780562a8e0f9668e260bd37b9']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -25,6 +111,28 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "95.135.181.84",
       "pattern": "[ipv4-addr:value = '95.135.181.84']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d731aaf2-9235-5b14-93ce-9dd8af52ee9a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "abbda5487905f98929ab8b80692f118edfde769e21e39d8a9717b24fa9c067c7",
+      "pattern": "[file:hashes.'SHA-256' = 'abbda5487905f98929ab8b80692f118edfde769e21e39d8a9717b24fa9c067c7']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d06e4062-9ed6-52ed-b271-ff846407d720",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ded74106924a8b4fa66d760be251faa532d2c48ce4928c692cb4e7a4ec71caf2",
+      "pattern": "[file:hashes.'SHA-256' = 'ded74106924a8b4fa66d760be251faa532d2c48ce4928c692cb4e7a4ec71caf2']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },

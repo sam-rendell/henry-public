@@ -13,13 +13,20 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--051809b4-b60b-59d9-b64c-86133e49cea5",
+        "indicator--a5d9f33c-046f-547d-a028-0d37650f064f",
         "indicator--f6d6b1fc-2399-5209-a688-2b79bfcbaaf2",
         "indicator--b022feab-2364-5d6d-bc50-8fcad11f02c2",
         "indicator--388a79de-7b39-5987-986b-1f19712c8711",
+        "indicator--7c93ff97-1854-5a02-b91c-0114d228c2dd",
+        "indicator--bc07cf49-eb41-5b86-a26a-cbd89678a0c9",
+        "indicator--f212070d-ea42-5df5-a822-7720b1b389dc",
+        "indicator--6661bb9b-e9d3-5748-884f-f5e39183f99f",
         "indicator--8c479b88-d14c-55ed-9ded-fc855f3700c5",
+        "indicator--93488c52-8084-5a1e-8c40-bcb577148590",
         "indicator--67ac6991-6387-53d7-8873-b4c87f7ed6ef",
         "indicator--6b30ec48-0312-5933-8ec9-09df80bec797",
         "indicator--4f46c85f-68aa-50ce-90c2-9725380b4e87",
+        "indicator--eb0b1a9a-772d-5dce-859e-b5aa4aa9e1a9",
         "indicator--ce6918d1-6e80-5696-9d01-6eef0380014c",
         "indicator--0c9e877d-f28b-5ad0-815f-ee611f5ab75f",
         "indicator--662e8c5b-7c33-5c77-81ba-df8f13faf734",
@@ -28,13 +35,19 @@
         "indicator--b69a60e8-bb86-5611-a079-6479c1f26dfa",
         "indicator--0f5f6e7f-f8a6-5e62-853d-eac59df3a7e3",
         "indicator--50bdac4e-6f40-5de3-9a90-ad4f04a41754",
+        "indicator--44e13d12-31ac-5764-bedb-2abfd68a43ab",
+        "indicator--cefa52d4-364a-541e-bab5-8f81f74e44b4",
+        "indicator--29a18a31-dc2b-5ba1-8c3f-36bce4f2b530",
+        "indicator--8700babe-3f29-579e-836d-de24c481a9c7",
         "indicator--c7228584-4049-54d3-901d-1b6843856ebe",
         "indicator--4dc71e04-d6d7-5d73-b56e-275cc6ce3c92",
         "indicator--2edf366d-1477-5d77-8495-3dd2f6a10fd1",
         "indicator--8344f9bc-a584-5db6-b71b-7e7b1b8b42ad",
         "indicator--eb0ac115-95f4-5da1-a0e2-10e25c98caaa",
+        "indicator--15162366-c30b-5b42-b473-a39e25a1a9fb",
         "indicator--dae01a85-56fa-5ceb-9aa9-6c52239ca0e7",
         "indicator--43a23bdc-099d-5fd2-a369-acb3eb6c3bdc",
+        "indicator--897646f9-f2ab-55c7-8c70-c32b0985b80b",
         "indicator--733706a3-aff7-5c4d-8e63-148116aeba35",
         "indicator--813718c6-4310-55c3-8355-9ac39d4f4fa3",
         "indicator--ea50f787-b93f-59d9-8cc0-5a354fa3035a",
@@ -61,12 +74,15 @@
         "indicator--f0c74c39-5816-5525-b2c5-2c51f547c8f5",
         "indicator--6324816d-3afb-5ef5-be2c-00ed9ce1b47a",
         "indicator--aa7cd4a3-5bd9-57f6-a4ff-b52a615d926c",
+        "indicator--75fe6b0b-974b-5ca9-b6fe-8f0145ed5b34",
         "indicator--756d812d-b8cb-5c58-87f5-81c3a11b6622",
         "indicator--6ef86213-e63b-5296-aecc-8a0d37bf6358",
         "indicator--1fd8c497-376a-575b-977e-202854f0cffe",
         "indicator--82431f92-7c5f-5d5d-893b-55a29bf77250",
         "indicator--598a3e28-485c-5087-b6f7-8cde555da47e",
-        "indicator--f63628b1-0eb2-56a0-bd58-a89c1ae16af5"
+        "indicator--f63628b1-0eb2-56a0-bd58-a89c1ae16af5",
+        "indicator--dac7a05f-a370-584b-8d93-13df4bc33ade",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
     {
@@ -77,6 +93,17 @@
       "modified": "2026-12-02T00:00:00.000Z",
       "name": "193.160.32.10",
       "pattern": "[ipv4-addr:value = '193.160.32.10']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5d9f33c-046f-547d-a028-0d37650f064f",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "207.241.172.222",
+      "pattern": "[ipv4-addr:value = '207.241.172.222']",
       "pattern_type": "stix",
       "valid_from": "2026-12-02T00:00:00.000Z"
     },
@@ -116,11 +143,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7c93ff97-1854-5a02-b91c-0114d228c2dd",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "2dffc532a189098098b7706ffa11512e25bd93c63a31c1b96c013959c38958ff",
+      "pattern": "[file:hashes.'SHA-256' = '2dffc532a189098098b7706ffa11512e25bd93c63a31c1b96c013959c38958ff']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc07cf49-eb41-5b86-a26a-cbd89678a0c9",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "3a30d0d7ca9f877fb1be33929a8a34f887fe5702",
+      "pattern": "[file:hashes.'SHA-1' = '3a30d0d7ca9f877fb1be33929a8a34f887fe5702']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f212070d-ea42-5df5-a822-7720b1b389dc",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "61412c992ff0aac0ce629ebff224a198dda59ed878ebea03f2d51b14f9eaf100",
+      "pattern": "[file:hashes.'SHA-256' = '61412c992ff0aac0ce629ebff224a198dda59ed878ebea03f2d51b14f9eaf100']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6661bb9b-e9d3-5748-884f-f5e39183f99f",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "673f31143b0b26b219405a2f718b4478811e0e70",
+      "pattern": "[file:hashes.'SHA-1' = '673f31143b0b26b219405a2f718b4478811e0e70']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8c479b88-d14c-55ed-9ded-fc855f3700c5",
       "created": "2026-12-02T00:00:00.000Z",
       "modified": "2026-12-02T00:00:00.000Z",
       "name": "7f287aa27edecd135400060c3581bcbcf6320b53bb23da4f1bc0421bfd2c239c",
       "pattern": "[file:hashes.'SHA-256' = '7f287aa27edecd135400060c3581bcbcf6320b53bb23da4f1bc0421bfd2c239c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93488c52-8084-5a1e-8c40-bcb577148590",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "a68d2c9b2ad9d857b09dcb30a578ac1de6487061",
+      "pattern": "[file:hashes.'SHA-1' = 'a68d2c9b2ad9d857b09dcb30a578ac1de6487061']",
       "pattern_type": "stix",
       "valid_from": "2026-12-02T00:00:00.000Z"
     },
@@ -154,6 +236,17 @@
       "modified": "2026-12-02T00:00:00.000Z",
       "name": "api.cerysoi.ink",
       "pattern": "[domain-name:value = 'api.cerysoi.ink']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb0b1a9a-772d-5dce-859e-b5aa4aa9e1a9",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "api.chestoi.ink",
+      "pattern": "[domain-name:value = 'api.chestoi.ink']",
       "pattern_type": "stix",
       "valid_from": "2026-12-02T00:00:00.000Z"
     },
@@ -248,6 +341,50 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--44e13d12-31ac-5764-bedb-2abfd68a43ab",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "c26b0568c89264413375c3c58f36ac2a9a779d9e",
+      "pattern": "[file:hashes.'SHA-1' = 'c26b0568c89264413375c3c58f36ac2a9a779d9e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cefa52d4-364a-541e-bab5-8f81f74e44b4",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "c7b8b06dc41b9f9172375de622627bcc37b7c972a3ec6a371f5e2e56e575f79e",
+      "pattern": "[file:hashes.'SHA-256' = 'c7b8b06dc41b9f9172375de622627bcc37b7c972a3ec6a371f5e2e56e575f79e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--29a18a31-dc2b-5ba1-8c3f-36bce4f2b530",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "cd6008512161a4634af3ee2c8e62ea7838165a9b46cdb0e0ea70f8d2aaa7436e",
+      "pattern": "[file:hashes.'SHA-256' = 'cd6008512161a4634af3ee2c8e62ea7838165a9b46cdb0e0ea70f8d2aaa7436e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8700babe-3f29-579e-836d-de24c481a9c7",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "ceb455875c320a764fa6ac102674f161509d3394",
+      "pattern": "[file:hashes.'SHA-1' = 'ceb455875c320a764fa6ac102674f161509d3394']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--c7228584-4049-54d3-901d-1b6843856ebe",
       "created": "2026-12-02T00:00:00.000Z",
       "modified": "2026-12-02T00:00:00.000Z",
@@ -303,6 +440,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--15162366-c30b-5b42-b473-a39e25a1a9fb",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "eabf4d93f660e5a837c80cc8a73d554db2ecf3ec",
+      "pattern": "[file:hashes.'SHA-1' = 'eabf4d93f660e5a837c80cc8a73d554db2ecf3ec']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--dae01a85-56fa-5ceb-9aa9-6c52239ca0e7",
       "created": "2026-12-02T00:00:00.000Z",
       "modified": "2026-12-02T00:00:00.000Z",
@@ -319,6 +467,17 @@
       "modified": "2026-12-02T00:00:00.000Z",
       "name": "espresssotalents.xyz",
       "pattern": "[domain-name:value = 'espresssotalents.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--897646f9-f2ab-55c7-8c70-c32b0985b80b",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "f8830218b5d70d068cca19a45df261a8cf19f30d",
+      "pattern": "[file:hashes.'SHA-1' = 'f8830218b5d70d068cca19a45df261a8cf19f30d']",
       "pattern_type": "stix",
       "valid_from": "2026-12-02T00:00:00.000Z"
     },
@@ -611,6 +770,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--75fe6b0b-974b-5ca9-b6fe-8f0145ed5b34",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "silvia.ittech1129@gmail.com",
+      "pattern": "[email-addr:value = 'silvia.ittech1129@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--756d812d-b8cb-5c58-87f5-81c3a11b6622",
       "created": "2026-12-02T00:00:00.000Z",
       "modified": "2026-12-02T00:00:00.000Z",
@@ -673,6 +843,25 @@
       "pattern": "[domain-name:value = 'workwithbera.xyz']",
       "pattern_type": "stix",
       "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dac7a05f-a370-584b-8d93-13df4bc33ade",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "yukikoga59@gmail.com",
+      "pattern": "[email-addr:value = 'yukikoga59@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "Kimsuky"
     }
   ]
 }

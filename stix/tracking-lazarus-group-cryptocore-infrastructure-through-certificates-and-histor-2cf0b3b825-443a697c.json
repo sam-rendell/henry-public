@@ -13,20 +13,44 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--a3c54fb5-85a2-57e4-90a4-7788ce32c401",
+        "indicator--97fe1a7f-81c1-56e6-a05b-2d7e83e5ad78",
+        "indicator--be59b920-b8f2-55f3-a351-e2e2b8845a8f",
+        "indicator--25a24e8c-498b-57c7-a0f9-3c8f11842a4c",
         "indicator--2fe1960c-de62-5e22-acaf-9b3688920216",
+        "indicator--af86d80d-bf63-5e99-b072-a6b53baa7c20",
+        "indicator--10875107-2de9-5714-8e1b-727644c3dd0d",
+        "indicator--178e93d9-96ce-5728-bcfe-e25e4543e877",
         "indicator--e237739f-3b5e-5e1c-be46-85e91208f4a8",
         "indicator--fd403d33-98fb-580a-ae37-b36ebf3cd5a0",
+        "indicator--411c6baf-df9b-5226-a0ee-2141ad2a0486",
+        "indicator--a63a519e-cc9b-5475-963e-7bd93e07a2c6",
         "indicator--9edc1f93-320c-5ab5-aa44-fe8d16f13bca",
+        "indicator--075f8509-330b-5bde-88b2-9845366772e4",
+        "indicator--be5b92b2-2dbd-575c-8080-103cfb45e26c",
+        "indicator--79a7d7fc-b27c-579b-9b57-37be4270e90d",
         "indicator--2693c924-4a7f-5b23-9763-ec86081ade3d",
+        "indicator--35890f87-704d-5469-b306-1e31b8ea9e35",
+        "indicator--2aeb40c0-99e2-5425-b413-d555db61d037",
+        "indicator--5b3e8795-9d1b-51fe-9214-acab7965301a",
         "indicator--329715ad-adaf-5344-ac4a-fbf312268974",
+        "indicator--3f5045e1-2117-52f9-829d-c4613374d1e0",
+        "indicator--9e1cc8bd-f0de-5afd-8a68-67501a9dfefb",
+        "indicator--e4f765c8-c838-5dbe-b1aa-7fda9c431489",
         "indicator--d4f8e49f-5595-5b59-a3a8-0788fe934eea",
+        "indicator--4b160136-99da-50c9-99c8-6110265acc25",
         "indicator--cd6ff99d-14dd-5b8c-834f-ae5bcfa1705f",
         "indicator--a7679ca5-3e43-5ae1-ae46-a40472299907",
+        "indicator--5beb3b89-37d5-5e9f-9c49-52acd739c15d",
+        "indicator--28591647-2f04-59fd-9899-362c462d13d7",
+        "indicator--38246700-19a5-52c2-ac71-484d85a5cf8b",
         "indicator--cbc0268e-a69b-5763-b70e-f69a7c6537d4",
+        "indicator--3cbf32b7-334e-5bcf-a3b9-7fb07feed709",
         "indicator--e3b8f74b-bdca-55fa-b139-111c9198ec3f",
+        "indicator--ab940257-df45-5c3a-998c-8dc00d4a49f2",
         "indicator--93e99665-fd27-5f22-a866-a8983a99699f",
         "indicator--76bf86df-2faf-5f07-b2e0-1ee31eaf8a1a",
-        "indicator--d8ca5a0c-6220-5243-af55-5364e764b29f"
+        "indicator--d8ca5a0c-6220-5243-af55-5364e764b29f",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
     },
     {
@@ -43,11 +67,77 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--97fe1a7f-81c1-56e6-a05b-2d7e83e5ad78",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "105575045e5d29c0d11d48004c28eaadd63a832621e402754afba462f8f50c18",
+      "pattern": "[file:hashes.'SHA-256' = '105575045e5d29c0d11d48004c28eaadd63a832621e402754afba462f8f50c18']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be59b920-b8f2-55f3-a351-e2e2b8845a8f",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "163.5.254.207",
+      "pattern": "[ipv4-addr:value = '163.5.254.207']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25a24e8c-498b-57c7-a0f9-3c8f11842a4c",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "163.5.254.246",
+      "pattern": "[ipv4-addr:value = '163.5.254.246']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--2fe1960c-de62-5e22-acaf-9b3688920216",
       "created": "2026-12-06T00:00:00.000Z",
       "modified": "2026-12-06T00:00:00.000Z",
       "name": "188.227.196.252",
       "pattern": "[ipv4-addr:value = '188.227.196.252']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af86d80d-bf63-5e99-b072-a6b53baa7c20",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "188.227.197.136",
+      "pattern": "[ipv4-addr:value = '188.227.197.136']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10875107-2de9-5714-8e1b-727644c3dd0d",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "3ae3c14dc356324a9bc4ae75f1427c27f582a80b274cf9b2f3bdc0992e0b85e4",
+      "pattern": "[file:hashes.'SHA-256' = '3ae3c14dc356324a9bc4ae75f1427c27f582a80b274cf9b2f3bdc0992e0b85e4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--178e93d9-96ce-5728-bcfe-e25e4543e877",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "83.136.208.164",
+      "pattern": "[ipv4-addr:value = '83.136.208.164']",
       "pattern_type": "stix",
       "valid_from": "2026-12-06T00:00:00.000Z"
     },
@@ -76,11 +166,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--411c6baf-df9b-5226-a0ee-2141ad2a0486",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "83.136.209.24",
+      "pattern": "[ipv4-addr:value = '83.136.209.24']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a63a519e-cc9b-5475-963e-7bd93e07a2c6",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "83.136.209.29",
+      "pattern": "[ipv4-addr:value = '83.136.209.29']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9edc1f93-320c-5ab5-aa44-fe8d16f13bca",
       "created": "2026-12-06T00:00:00.000Z",
       "modified": "2026-12-06T00:00:00.000Z",
       "name": "83.136.210.180",
       "pattern": "[ipv4-addr:value = '83.136.210.180']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--075f8509-330b-5bde-88b2-9845366772e4",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "83.136.211.133",
+      "pattern": "[ipv4-addr:value = '83.136.211.133']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be5b92b2-2dbd-575c-8080-103cfb45e26c",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "95e7ae656fcd73977f703841f4b81c8ea1e0904aa1e01ca53467dba22b28222a",
+      "pattern": "[file:hashes.'SHA-256' = '95e7ae656fcd73977f703841f4b81c8ea1e0904aa1e01ca53467dba22b28222a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79a7d7fc-b27c-579b-9b57-37be4270e90d",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "a8ab402c529b771d729249b83d98467db1178e515f1e30151e7fb3734754f795",
+      "pattern": "[file:hashes.'SHA-256' = 'a8ab402c529b771d729249b83d98467db1178e515f1e30151e7fb3734754f795']",
       "pattern_type": "stix",
       "valid_from": "2026-12-06T00:00:00.000Z"
     },
@@ -98,6 +243,39 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--35890f87-704d-5469-b306-1e31b8ea9e35",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "api.betterlook.space",
+      "pattern": "[domain-name:value = 'api.betterlook.space']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2aeb40c0-99e2-5425-b413-d555db61d037",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "api.junior6.xyz",
+      "pattern": "[domain-name:value = 'api.junior6.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b3e8795-9d1b-51fe-9214-acab7965301a",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "cbbb44326259fffda128ff66c1302890d02b8aeaf83189765507746608009df1",
+      "pattern": "[file:hashes.'SHA-256' = 'cbbb44326259fffda128ff66c1302890d02b8aeaf83189765507746608009df1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--329715ad-adaf-5344-ac4a-fbf312268974",
       "created": "2026-12-06T00:00:00.000Z",
       "modified": "2026-12-06T00:00:00.000Z",
@@ -109,11 +287,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3f5045e1-2117-52f9-829d-c4613374d1e0",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "curiomail@mail.com",
+      "pattern": "[email-addr:value = 'curiomail@mail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e1cc8bd-f0de-5afd-8a68-67501a9dfefb",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "dev.bullishwatch.xyz",
+      "pattern": "[domain-name:value = 'dev.bullishwatch.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e4f765c8-c838-5dbe-b1aa-7fda9c431489",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "faa077055cffa5bba67e7fe9c56c4f264851ff3dbea7b8bc1f7ecb808755630a",
+      "pattern": "[file:hashes.'SHA-256' = 'faa077055cffa5bba67e7fe9c56c4f264851ff3dbea7b8bc1f7ecb808755630a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--d4f8e49f-5595-5b59-a3a8-0788fe934eea",
       "created": "2026-12-06T00:00:00.000Z",
       "modified": "2026-12-06T00:00:00.000Z",
       "name": "filedrive.online",
       "pattern": "[domain-name:value = 'filedrive.online']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b160136-99da-50c9-99c8-6110265acc25",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "https://dev.bullishwatch.xyz/test",
+      "pattern": "[url:value = 'https://dev.bullishwatch.xyz/test']",
       "pattern_type": "stix",
       "valid_from": "2026-12-06T00:00:00.000Z"
     },
@@ -142,6 +364,39 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--5beb3b89-37d5-5e9f-9c49-52acd739c15d",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "https://web071zoom.us/fix/audio-tr/7217417464",
+      "pattern": "[url:value = 'https://web071zoom.us/fix/audio-tr/7217417464']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28591647-2f04-59fd-9899-362c462d13d7",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "junior6.xyz",
+      "pattern": "[domain-name:value = 'junior6.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38246700-19a5-52c2-ac71-484d85a5cf8b",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "neverzyro.xyz",
+      "pattern": "[domain-name:value = 'neverzyro.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--cbc0268e-a69b-5763-b70e-f69a7c6537d4",
       "created": "2026-12-06T00:00:00.000Z",
       "modified": "2026-12-06T00:00:00.000Z",
@@ -153,11 +408,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3cbf32b7-334e-5bcf-a3b9-7fb07feed709",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "securemeets.one",
+      "pattern": "[domain-name:value = 'securemeets.one']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--e3b8f74b-bdca-55fa-b139-111c9198ec3f",
       "created": "2026-12-06T00:00:00.000Z",
       "modified": "2026-12-06T00:00:00.000Z",
       "name": "signsafe.xyz",
       "pattern": "[domain-name:value = 'signsafe.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab940257-df45-5c3a-998c-8dc00d4a49f2",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "termsliva.com",
+      "pattern": "[domain-name:value = 'termsliva.com']",
       "pattern_type": "stix",
       "valid_from": "2026-12-06T00:00:00.000Z"
     },
@@ -193,6 +470,14 @@
       "pattern": "[domain-name:value = 'web01zoom.com']",
       "pattern_type": "stix",
       "valid_from": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2026-12-06T00:00:00.000Z",
+      "modified": "2026-12-06T00:00:00.000Z",
+      "name": "Bluenoroff"
     }
   ]
 }
