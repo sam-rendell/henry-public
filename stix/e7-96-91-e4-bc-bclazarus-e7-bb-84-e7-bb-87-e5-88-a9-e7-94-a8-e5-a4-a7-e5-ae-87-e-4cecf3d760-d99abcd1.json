@@ -12,6 +12,7 @@
       "published": "2021-05-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--23e4e466-d898-54d9-9dc5-00c49188aa9f",
         "indicator--b6a5120f-763c-5b04-9abd-b916a5b7116e",
         "indicator--173fdc53-0cac-5c82-8f80-32c883cdd4f8",
         "indicator--a5ded0bf-69e6-5730-985d-5aab6a66afae",
@@ -43,6 +44,17 @@
         "indicator--fd886a27-7703-522e-a3a5-c0183a7f1dfe",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23e4e466-d898-54d9-9dc5-00c49188aa9f",
+      "created": "2021-05-10T00:00:00.000Z",
+      "modified": "2021-05-10T00:00:00.000Z",
+      "name": ".KDATA",
+      "pattern": "[file:name = '.KDATA']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-10T00:00:00.000Z"
     },
     {
       "type": "indicator",
