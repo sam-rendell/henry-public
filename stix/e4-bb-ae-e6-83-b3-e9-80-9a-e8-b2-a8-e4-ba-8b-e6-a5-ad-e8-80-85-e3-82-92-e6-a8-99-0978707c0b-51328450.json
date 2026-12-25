@@ -114,10 +114,13 @@
         "indicator--8400f46f-ec6a-58a9-953f-c7b0b713a1aa",
         "indicator--95990801-c0f3-5b49-a6e0-3192ee2c66f9",
         "indicator--c430af8c-b178-5882-91d5-ab498bf9bdb3",
+        "indicator--562459f1-555e-5ce3-8008-9d3a47ab19f9",
         "indicator--ff80ffaa-6af7-5873-b29a-1507dff37040",
         "indicator--90d6da47-4fc9-5f76-a6e0-2d0edf63b646",
         "indicator--1f42759b-828a-51ca-bbde-0d3fbd13396b",
         "indicator--1e4dfa1f-9288-53cd-8e80-de39bdeddae7",
+        "indicator--beb88fe4-9096-5848-a1ac-db566b3e2288",
+        "indicator--2eaa3336-6f14-5e56-a5c1-ac0011867231",
         "indicator--02816fd4-07d8-52f9-a735-3c1a785845d3",
         "indicator--9c29d58f-4602-5a27-b9ed-1144fa3867fa",
         "indicator--c32838d7-4fa4-56fe-ae46-179adfe0626f",
@@ -132,6 +135,7 @@
         "indicator--3d4674e6-2db6-5edc-a540-d85b3ae1d3dc",
         "indicator--90f6c4e0-e2e4-59d9-ac26-0e3c00bcb5df",
         "indicator--c5ecd2bb-51c1-5137-9984-73820ee8682f",
+        "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
     },
@@ -1260,6 +1264,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--562459f1-555e-5ce3-8008-9d3a47ab19f9",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "https://bit.ly/2YqVbFt",
+      "pattern": "[url:value = 'https://bit.ly/2YqVbFt']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--ff80ffaa-6af7-5873-b29a-1507dff37040",
       "created": "2021-01-28T00:00:00.000Z",
       "modified": "2021-01-28T00:00:00.000Z",
@@ -1298,6 +1313,28 @@
       "modified": "2021-01-28T00:00:00.000Z",
       "name": "https://bit.ly/32CyMoa",
       "pattern": "[url:value = 'https://bit.ly/32CyMoa']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--beb88fe4-9096-5848-a1ac-db566b3e2288",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "https://bit.ly/36GH6rx",
+      "pattern": "[url:value = 'https://bit.ly/36GH6rx']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2eaa3336-6f14-5e56-a5c1-ac0011867231",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "https://bit.ly/37vTMC1",
+      "pattern": "[url:value = 'https://bit.ly/37vTMC1']",
       "pattern_type": "stix",
       "valid_from": "2021-01-28T00:00:00.000Z"
     },
@@ -1454,6 +1491,14 @@
       "pattern": "[domain-name:value = 'www.google-clouds.com']",
       "pattern_type": "stix",
       "valid_from": "2021-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
+      "created": "2021-01-28T00:00:00.000Z",
+      "modified": "2021-01-28T00:00:00.000Z",
+      "name": "Bluenoroff"
     },
     {
       "type": "intrusion-set",
