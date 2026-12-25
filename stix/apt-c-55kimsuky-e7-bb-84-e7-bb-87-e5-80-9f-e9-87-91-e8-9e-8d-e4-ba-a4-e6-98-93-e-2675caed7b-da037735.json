@@ -11,7 +11,81 @@
       "name": "Analysis of APT-C-55 (Kimsuky) Delivering a New Remote Access Trojan Through Financial Transaction Lures",
       "published": "2026-12-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--03bbd081-d596-594e-a768-3d1fc04a2450" ]
+      "object_refs": [
+        "indicator--754ccc27-2c2f-5bbe-9be9-d2d92e43fd23",
+        "indicator--1420dbb9-c64c-54b7-8ec5-91386d38a28f",
+        "indicator--da43268e-7d59-5b48-9b37-0630125bfd9c",
+        "indicator--33d13546-8228-5e3b-88b3-046f1396698b",
+        "indicator--a5893f7d-7a26-532b-b62e-ebffb0eab4df",
+        "indicator--d682c228-fdd1-5883-8c39-ee30385cf2d3",
+        "indicator--03bbd081-d596-594e-a768-3d1fc04a2450"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--754ccc27-2c2f-5bbe-9be9-d2d92e43fd23",
+      "created": "2026-12-24T00:00:00.000Z",
+      "modified": "2026-12-24T00:00:00.000Z",
+      "name": "86645a2927076375eeffc2aaeaf51dbb",
+      "pattern": "[file:hashes.MD5 = '86645a2927076375eeffc2aaeaf51dbb']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1420dbb9-c64c-54b7-8ec5-91386d38a28f",
+      "created": "2026-12-24T00:00:00.000Z",
+      "modified": "2026-12-24T00:00:00.000Z",
+      "name": "https://files.surveillance-online.com/d/1in5q4grfb8vwjmhlngzjq",
+      "pattern": "[url:value = 'https://files.surveillance-online.com/d/1in5q4grfb8vwjmhlngzjq']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da43268e-7d59-5b48-9b37-0630125bfd9c",
+      "created": "2026-12-24T00:00:00.000Z",
+      "modified": "2026-12-24T00:00:00.000Z",
+      "name": "https://files.surveillance-online.com/files/289e9e0b-2583-4fd1-8920-fdde5776a939",
+      "pattern": "[url:value = 'https://files.surveillance-online.com/files/289e9e0b-2583-4fd1-8920-fdde5776a939']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33d13546-8228-5e3b-88b3-046f1396698b",
+      "created": "2026-12-24T00:00:00.000Z",
+      "modified": "2026-12-24T00:00:00.000Z",
+      "name": "https://files.surveillance-online.com/files/9e26792b-84a3-44c1-886a-d92c9f46e1ff",
+      "pattern": "[url:value = 'https://files.surveillance-online.com/files/9e26792b-84a3-44c1-886a-d92c9f46e1ff']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5893f7d-7a26-532b-b62e-ebffb0eab4df",
+      "created": "2026-12-24T00:00:00.000Z",
+      "modified": "2026-12-24T00:00:00.000Z",
+      "name": "https://files.surveillance-online.com/files/fe545e08-ee06-4a01-936d-8369cc792d34",
+      "pattern": "[url:value = 'https://files.surveillance-online.com/files/fe545e08-ee06-4a01-936d-8369cc792d34']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d682c228-fdd1-5883-8c39-ee30385cf2d3",
+      "created": "2026-12-24T00:00:00.000Z",
+      "modified": "2026-12-24T00:00:00.000Z",
+      "name": "https://www.surveillance-online.com",
+      "pattern": "[url:value = 'https://www.surveillance-online.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-24T00:00:00.000Z"
     },
     {
       "type": "indicator",

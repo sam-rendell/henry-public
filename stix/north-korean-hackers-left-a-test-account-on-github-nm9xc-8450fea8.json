@@ -18,14 +18,18 @@
         "indicator--f36b5f5d-7b3e-52f2-bb64-5ec5f10ffde8",
         "indicator--df0e2856-87a3-5f30-a34b-6e5ed83e78e5",
         "indicator--eb36e7f7-cd83-5e71-8c77-9ce87f7c4bf7",
+        "indicator--7643f123-7030-5485-9f7a-6d5806088a8e",
+        "indicator--a9d1d71a-2b86-534e-ac92-cffb1b2b31a4",
         "indicator--87cb7aeb-035a-5759-906e-79705ddde620",
+        "indicator--c9b04948-db48-5be8-a3dd-69a0bed744b3",
         "indicator--92be7d38-3713-5b8c-8f37-ec2ed6456cee",
         "indicator--5941db51-c0fa-50d5-abd5-b8e06530c6bf",
         "indicator--41c31d73-45e9-5d5e-84bc-597e8d793212",
         "indicator--0263bcde-4b73-5e74-b158-827c66c920f4",
         "indicator--4d94afc5-9f0c-5663-ad53-6d8d2c89c381",
         "indicator--46c48f92-ba4b-5090-bb26-4119b203d897",
-        "indicator--11b7ae28-2bf4-5815-8587-8cee0d5ff4b0"
+        "indicator--11b7ae28-2bf4-5815-8587-8cee0d5ff4b0",
+        "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
     {
@@ -97,11 +101,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7643f123-7030-5485-9f7a-6d5806088a8e",
+      "created": "2026-12-24T00:00:00.000Z",
+      "modified": "2026-12-24T00:00:00.000Z",
+      "name": "lkjhgfdsa.dothome.co.kr",
+      "pattern": "[domain-name:value = 'lkjhgfdsa.dothome.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9d1d71a-2b86-534e-ac92-cffb1b2b31a4",
+      "created": "2026-12-24T00:00:00.000Z",
+      "modified": "2026-12-24T00:00:00.000Z",
+      "name": "medianews.dothome.co.kr",
+      "pattern": "[domain-name:value = 'medianews.dothome.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--87cb7aeb-035a-5759-906e-79705ddde620",
       "created": "2026-12-24T00:00:00.000Z",
       "modified": "2026-12-24T00:00:00.000Z",
       "name": "nhis.wuaze.com",
       "pattern": "[domain-name:value = 'nhis.wuaze.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9b04948-db48-5be8-a3dd-69a0bed744b3",
+      "created": "2026-12-24T00:00:00.000Z",
+      "modified": "2026-12-24T00:00:00.000Z",
+      "name": "onlinefliphtml5.dothome.co.kr",
+      "pattern": "[domain-name:value = 'onlinefliphtml5.dothome.co.kr']",
       "pattern_type": "stix",
       "valid_from": "2026-12-24T00:00:00.000Z"
     },
@@ -181,6 +218,14 @@
       "pattern": "[domain-name:value = 'zxcg5tu.onlinewebshop.net']",
       "pattern_type": "stix",
       "valid_from": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
+      "created": "2026-12-24T00:00:00.000Z",
+      "modified": "2026-12-24T00:00:00.000Z",
+      "name": "Kimsuky"
     }
   ]
 }
