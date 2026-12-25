@@ -2,18 +2,18 @@
   "source": "export/presentation.db",
   "tables": {
     "indicators": {
-      "rows": 131075,
+      "rows": 131003,
       "dropped": 0,
       "csv": "henry-indicators.csv",
       "jsonl": "henry-indicators.jsonl",
-      "bytes_csv": 17680701
+      "bytes_csv": 17671438
     },
     "reports": {
       "rows": 19525,
       "dropped": 0,
       "csv": "henry-reports.csv",
       "jsonl": "henry-reports.jsonl",
-      "bytes_csv": 12560372
+      "bytes_csv": 12560154
     },
     "incidents": {
       "rows": 1818,
@@ -30,11 +30,11 @@
       "bytes_csv": 2859792
     },
     "artefacts": {
-      "rows": 82376,
+      "rows": 78884,
       "dropped": 1,
       "csv": "henry-artefacts.csv",
       "jsonl": "henry-artefacts.jsonl",
-      "bytes_csv": 10728675
+      "bytes_csv": 10281735
     },
     "actors": {
       "rows": 10,
@@ -44,11 +44,11 @@
       "bytes_csv": 6143
     },
     "indicator_reports": {
-      "rows": 99448,
+      "rows": 99371,
       "dropped": 0,
       "csv": "henry-indicator_reports.csv",
       "jsonl": "henry-indicator_reports.jsonl",
-      "bytes_csv": 12745608
+      "bytes_csv": 12736142
     },
     "research": {
       "rows": 5,
@@ -61,9 +61,11 @@
       "rows": 16967,
       "jsonl": "henry-extractions.jsonl",
       "csv": null,
-      "bytes_csv": 19388110,
+      "bytes_csv": 19221419,
       "dropped_fields": [
         "author_slug",
+        "domains_impacted",
+        "impacted_domains",
         "lastmod",
         "lazarus_url",
         "thumbnail"
@@ -92,7 +94,7 @@
       ],
       "skipped_not_published": 0,
       "skipped_unreadable": 0,
-      "bytes_csv": 193622033
+      "bytes_csv": 193615907
     }
   },
   "redactions": [
@@ -203,6 +205,14 @@
     }
   ],
   "missing_tables": [],
+  "withheld": {
+    "reason": "victims' domains and mailboxes are no longer published: the impacted_domain artefact kind, the domains_impacted field, and every value on the publisher's withholding list.",
+    "rows": {
+      "indicators": 72,
+      "artefacts": 3492,
+      "indicator_reports": 77
+    }
+  },
   "corpus": {
     "schema_version": "5",
     "generated": "2026-12-25T04:04:20Z",
