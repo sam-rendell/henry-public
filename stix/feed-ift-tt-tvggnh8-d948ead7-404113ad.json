@@ -11,7 +11,32 @@
       "name": "Hacking Swagger-UI - from XSS to account takeovers",
       "published": "2022-05-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--65443fd6-41df-5d36-b27f-95a5d6f6fd7f" ]
+      "object_refs": [
+        "indicator--f5e3cffe-25fa-58fe-8f61-e684e4f5db93",
+        "indicator--5445401a-6eb6-51b3-9f37-7a158813d76b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5e3cffe-25fa-58fe-8f61-e684e4f5db93",
+      "created": "2022-05-16T00:00:00.000Z",
+      "modified": "2022-05-16T00:00:00.000Z",
+      "name": "https://jumpy-floor.surge.sh/test.json",
+      "pattern": "[url:value = 'https://jumpy-floor.surge.sh/test.json']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5445401a-6eb6-51b3-9f37-7a158813d76b",
+      "created": "2022-05-16T00:00:00.000Z",
+      "modified": "2022-05-16T00:00:00.000Z",
+      "name": "https://jumpy-floor.surge.sh/test.yaml",
+      "pattern": "[url:value = 'https://jumpy-floor.surge.sh/test.yaml']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-16T00:00:00.000Z"
     }
   ]
 }

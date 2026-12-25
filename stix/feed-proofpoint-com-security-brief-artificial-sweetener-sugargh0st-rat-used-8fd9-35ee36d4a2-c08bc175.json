@@ -12,9 +12,75 @@
       "published": "2024-05-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--7d708831-17b3-5318-b73f-ada52c2fce46",
+        "indicator--51df9ac2-de50-5c6e-b1be-9eda2f258ea8",
+        "indicator--b6239405-f5b0-56eb-91f2-734d686f397b",
+        "indicator--7294223f-f993-5a97-8c62-ff44a98a1114",
+        "indicator--d3526c57-826f-5881-ad2d-ab7340eb5376",
         "indicator--73f83f3c-55fb-5e93-8160-e77610e5aa43",
-        "indicator--0c435986-5295-589f-885e-e9f347a68fdf"
+        "indicator--0c435986-5295-589f-885e-e9f347a68fdf",
+        "indicator--77ebc691-2663-5efd-8df4-a8b1226b74fe",
+        "indicator--c5922684-c13e-548e-a753-c0ed6987e246",
+        "indicator--2b1c4bcb-6cd5-5561-a592-f40c25028584",
+        "indicator--4a68ef0f-be42-5d18-b5e8-8a7d7d8d523e",
+        "indicator--2d395d95-e5d9-50b2-8b73-979e80e39d98",
+        "indicator--ea145eeb-5996-585d-94c6-70f8948e95b4"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d708831-17b3-5318-b73f-ada52c2fce46",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "103.148.245.235",
+      "pattern": "[ipv4-addr:value = '103.148.245.235']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--51df9ac2-de50-5c6e-b1be-9eda2f258ea8",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "43.242.203.115",
+      "pattern": "[ipv4-addr:value = '43.242.203.115']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6239405-f5b0-56eb-91f2-734d686f397b",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "4ef3a6703abc6b2b8e2cac3031c1e5b86fe8b377fde92737349ee52bd2604379",
+      "pattern": "[file:hashes.'SHA-256' = '4ef3a6703abc6b2b8e2cac3031c1e5b86fe8b377fde92737349ee52bd2604379']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7294223f-f993-5a97-8c62-ff44a98a1114",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "71f5ce42714289658200739ce0bbe439f6ef6fe77a5f6757b1cf21200fc59af7",
+      "pattern": "[file:hashes.'SHA-256' = '71f5ce42714289658200739ce0bbe439f6ef6fe77a5f6757b1cf21200fc59af7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3526c57-826f-5881-ad2d-ab7340eb5376",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "CTFM0N.exe",
+      "pattern": "[file:name = 'CTFM0N.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -35,6 +101,72 @@
       "modified": "2024-05-16T00:00:00.000Z",
       "name": "account.gommask.online",
       "pattern": "[domain-name:value = 'account.gommask.online']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77ebc691-2663-5efd-8df4-a8b1226b74fe",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "da749785033087ca5d47ee65aef2818d4ed81ef217bfd4bc07be2d0bf105b1bf",
+      "pattern": "[file:hashes.'SHA-256' = 'da749785033087ca5d47ee65aef2818d4ed81ef217bfd4bc07be2d0bf105b1bf']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5922684-c13e-548e-a753-c0ed6987e246",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "fc779f02a40948568321d7f11b5432676e2be65f037acfed344b36cc3dac16fc",
+      "pattern": "[file:hashes.'SHA-256' = 'fc779f02a40948568321d7f11b5432676e2be65f037acfed344b36cc3dac16fc']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b1c4bcb-6cd5-5561-a592-f40c25028584",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "feae7b2b79c533a522343ac9e1aa7f8a2cdf38691fbd333537cb15dd2ee9397e",
+      "pattern": "[file:hashes.'SHA-256' = 'feae7b2b79c533a522343ac9e1aa7f8a2cdf38691fbd333537cb15dd2ee9397e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a68ef0f-be42-5d18-b5e8-8a7d7d8d523e",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "libeay32.dll",
+      "pattern": "[file:name = 'libeay32.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d395d95-e5d9-50b2-8b73-979e80e39d98",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "some_problems.docx",
+      "pattern": "[file:name = 'some_problems.docx']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ea145eeb-5996-585d-94c6-70f8948e95b4",
+      "created": "2024-05-16T00:00:00.000Z",
+      "modified": "2024-05-16T00:00:00.000Z",
+      "name": "~235232302.js",
+      "pattern": "[file:name = '~235232302.js']",
       "pattern_type": "stix",
       "valid_from": "2024-05-16T00:00:00.000Z"
     }

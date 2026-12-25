@@ -12,12 +12,27 @@
       "published": "2023-10-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b9289717-b5cb-585e-be27-c190d27a7a18",
         "indicator--3295c0a6-3c17-5bd1-a35e-67cf80776987",
+        "indicator--77edeb3f-06bc-5e30-80d6-f51f9d9a75d1",
+        "indicator--f53645c3-88c2-55aa-952a-0867138e0653",
         "indicator--9cca57f3-a390-5fe9-b31b-49858da445c2",
+        "indicator--ed708d21-ef37-5150-8ea5-c6bfa81b0003",
         "indicator--cfe2b817-0906-5ea2-908c-a3b35c64b65f",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9289717-b5cb-585e-be27-c190d27a7a18",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "1.zip",
+      "pattern": "[file:name = '1.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -33,11 +48,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--77edeb3f-06bc-5e30-80d6-f51f9d9a75d1",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "CS_DARWIN_USER_TEMP_DIR",
+      "pattern": "[file:name = 'CS_DARWIN_USER_TEMP_DIR']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f53645c3-88c2-55aa-952a-0867138e0653",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "FinderFontsUpdater.app",
+      "pattern": "[file:name = 'FinderFontsUpdater.app']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9cca57f3-a390-5fe9-b31b-49858da445c2",
       "created": "2023-10-13T00:00:00.000Z",
       "modified": "2023-10-13T00:00:00.000Z",
       "name": "deck.31ventures.info",
       "pattern": "[domain-name:value = 'deck.31ventures.info']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed708d21-ef37-5150-8ea5-c6bfa81b0003",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "rusty.osa",
+      "pattern": "[file:name = 'rusty.osa']",
       "pattern_type": "stix",
       "valid_from": "2023-10-13T00:00:00.000Z"
     },

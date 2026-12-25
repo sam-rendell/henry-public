@@ -20,6 +20,7 @@
         "indicator--fa94c630-cdd8-5fd8-91e0-e18375167d36",
         "indicator--b69d9a22-1688-5d4a-9a8e-446434f97960",
         "indicator--74ffc6d5-5744-5d01-8d33-5c47f6120826",
+        "indicator--91b3d659-9efd-57d8-9b5b-53cd34499331",
         "indicator--dfaeef0e-04dd-5466-b159-deaa0e974f13",
         "indicator--0905d6c6-ed46-5241-a6dd-234c24fb3a34",
         "indicator--3fb52f70-3216-5e97-beb9-d66328a65a9e",
@@ -27,8 +28,10 @@
         "indicator--855d3a5c-840f-54be-a110-e5993d71f45e",
         "indicator--0ba47b40-9ce5-5f86-8d8a-af68745ad135",
         "indicator--2d7be973-f461-542d-b43a-df62bcf47fe5",
+        "indicator--5a17908a-4292-5127-8991-f9e53be53dcb",
         "indicator--f3ee18d8-26d3-5a53-8b11-8c95fcc5b8fb",
         "indicator--55991b78-f847-5c57-9211-578fb3f2937b",
+        "indicator--2f647e57-5d5f-51e4-ac75-efd638dee098",
         "indicator--1c80faba-c1e6-5a5a-b9ec-1cbfe8bce917",
         "indicator--b1c98d1c-d146-51fe-b225-0c620550f21b",
         "indicator--5f90ba10-4e56-5e76-b88a-74102813d33e",
@@ -127,6 +130,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--91b3d659-9efd-57d8-9b5b-53cd34499331",
+      "created": "2024-06-26T00:00:00.000Z",
+      "modified": "2024-06-26T00:00:00.000Z",
+      "name": "down.db",
+      "pattern": "[file:name = 'down.db']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--dfaeef0e-04dd-5466-b159-deaa0e974f13",
       "created": "2024-06-26T00:00:00.000Z",
       "modified": "2024-06-26T00:00:00.000Z",
@@ -204,6 +218,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--5a17908a-4292-5127-8991-f9e53be53dcb",
+      "created": "2024-06-26T00:00:00.000Z",
+      "modified": "2024-06-26T00:00:00.000Z",
+      "name": "http://rok.my.to/update",
+      "pattern": "[url:value = 'http://rok.my.to/update']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--f3ee18d8-26d3-5a53-8b11-8c95fcc5b8fb",
       "created": "2024-06-26T00:00:00.000Z",
       "modified": "2024-06-26T00:00:00.000Z",
@@ -220,6 +245,17 @@
       "modified": "2024-06-26T00:00:00.000Z",
       "name": "http://users.nya.pub/index.php",
       "pattern": "[url:value = 'http://users.nya.pub/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f647e57-5d5f-51e4-ac75-efd638dee098",
+      "created": "2024-06-26T00:00:00.000Z",
+      "modified": "2024-06-26T00:00:00.000Z",
+      "name": "imx.cfg",
+      "pattern": "[file:name = 'imx.cfg']",
       "pattern_type": "stix",
       "valid_from": "2024-06-26T00:00:00.000Z"
     },

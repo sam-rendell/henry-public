@@ -12,9 +12,33 @@
       "published": "2024-11-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--959ef69f-b86a-59a4-a2da-7ef3ef3f3692",
+        "indicator--906378cb-58d8-55f4-be94-3bc45d954378",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--959ef69f-b86a-59a4-a2da-7ef3ef3f3692",
+      "created": "2024-11-22T00:00:00.000Z",
+      "modified": "2024-11-22T00:00:00.000Z",
+      "name": "putty.exe",
+      "pattern": "[file:name = 'putty.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--906378cb-58d8-55f4-be94-3bc45d954378",
+      "created": "2024-11-22T00:00:00.000Z",
+      "modified": "2024-11-22T00:00:00.000Z",
+      "name": "url.txt",
+      "pattern": "[file:name = 'url.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-22T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

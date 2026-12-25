@@ -11,7 +11,44 @@
       "name": "Jailbreaking my car's navigation system just so I can change the time | nns.ee",
       "published": "2026-11-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--aed70af4-9ac5-555c-858c-edbd800549a6" ]
+      "object_refs": [
+        "indicator--19672875-de19-51f4-8af4-d14a2599d041",
+        "indicator--eaae033e-2234-5c05-8713-c95c3ea2ef8c",
+        "indicator--279748e4-5c51-5e1f-94cd-ab0efe6a2968"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19672875-de19-51f4-8af4-d14a2599d041",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "log.txt",
+      "pattern": "[file:name = 'log.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eaae033e-2234-5c05-8713-c95c3ea2ef8c",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "master.script",
+      "pattern": "[file:name = 'master.script']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--279748e4-5c51-5e1f-94cd-ab0efe6a2968",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "ttsystem",
+      "pattern": "[file:name = 'ttsystem']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
     }
   ]
 }

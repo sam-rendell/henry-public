@@ -12,9 +12,69 @@
       "published": "2020-06-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--462b713c-5b57-52ba-9c6f-6efff671ab58",
+        "indicator--deb55481-35f2-588f-a4e8-3f339a405136",
+        "indicator--f47d6928-44ec-553f-b388-11968b2f6e9f",
+        "indicator--ad4bfa99-b222-53c6-be86-c7cd92f030fe",
+        "indicator--e495d4d4-1fb0-513c-97da-d119b619ab61",
         "indicator--183a4a26-a4c3-58a9-b154-73cedbdaad37",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--462b713c-5b57-52ba-9c6f-6efff671ab58",
+      "created": "2020-06-19T00:00:00.000Z",
+      "modified": "2020-06-19T00:00:00.000Z",
+      "name": "204.93.163.87",
+      "pattern": "[ipv4-addr:value = '204.93.163.87']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--deb55481-35f2-588f-a4e8-3f339a405136",
+      "created": "2020-06-19T00:00:00.000Z",
+      "modified": "2020-06-19T00:00:00.000Z",
+      "name": "AutoUpdate.dll",
+      "pattern": "[file:name = 'AutoUpdate.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f47d6928-44ec-553f-b388-11968b2f6e9f",
+      "created": "2020-06-19T00:00:00.000Z",
+      "modified": "2020-06-19T00:00:00.000Z",
+      "name": "bmail-security-check.exe",
+      "pattern": "[file:name = 'bmail-security-check.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad4bfa99-b222-53c6-be86-c7cd92f030fe",
+      "created": "2020-06-19T00:00:00.000Z",
+      "modified": "2020-06-19T00:00:00.000Z",
+      "name": "bmail-security-check.scr",
+      "pattern": "[file:name = 'bmail-security-check.scr']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e495d4d4-1fb0-513c-97da-d119b619ab61",
+      "created": "2020-06-19T00:00:00.000Z",
+      "modified": "2020-06-19T00:00:00.000Z",
+      "name": "bmail-security-check.wsf",
+      "pattern": "[file:name = 'bmail-security-check.wsf']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-19T00:00:00.000Z"
     },
     {
       "type": "indicator",

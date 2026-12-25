@@ -24,6 +24,7 @@
         "indicator--94191ae0-5e27-5161-9f72-eeb791ef07df",
         "indicator--ff0ea854-6b89-5dbc-8357-7e92c0db1e52",
         "indicator--ea8a9143-4796-505d-8f79-985ff792b5f2",
+        "indicator--b67e3fa2-a645-5f4e-b88b-a87f1acee8d9",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -156,6 +157,17 @@
       "modified": "2026-11-20T00:00:00.000Z",
       "name": "http://31.59.138.144/gos.php",
       "pattern": "[url:value = 'http://31.59.138.144/gos.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b67e3fa2-a645-5f4e-b88b-a87f1acee8d9",
+      "created": "2026-11-20T00:00:00.000Z",
+      "modified": "2026-11-20T00:00:00.000Z",
+      "name": "version.dll",
+      "pattern": "[file:name = 'version.dll']",
       "pattern_type": "stix",
       "valid_from": "2026-11-20T00:00:00.000Z"
     },

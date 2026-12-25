@@ -11,7 +11,92 @@
       "name": "Rekt - Credix - Rekt",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f6f28602-370b-5f4e-bde8-0393cb8d4322" ]
+      "object_refs": [
+        "indicator--701ce9d6-0960-58d8-a4b9-46da3cb8e847",
+        "indicator--65a7e835-9a16-5875-9d1c-591bd24ecddf",
+        "indicator--83fc9f70-c46c-50bc-9a5e-dfa39834496f",
+        "indicator--be62146d-7e25-55cf-8679-847ce66387ea",
+        "indicator--daa7a918-ff73-5ae6-81fc-19ed49da3942",
+        "indicator--5df33254-a56d-5a82-ba35-a5ffc8e1c256",
+        "indicator--cd4cfdfd-423d-5113-ad10-09471aaa3e02"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--701ce9d6-0960-58d8-a4b9-46da3cb8e847",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x0cc3520951a2b41281dcc9a0d37ef3f7f139b75675d83ae72e3b8e903334f35e",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x0cc3520951a2b41281dcc9a0d37ef3f7f139b75675d83ae72e3b8e903334f35e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65a7e835-9a16-5875-9d1c-591bd24ecddf",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x14c49c7c3992f3dd4bb001aae5eae52972ed7ac7",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x14c49c7c3992f3dd4bb001aae5eae52972ed7ac7']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--83fc9f70-c46c-50bc-9a5e-dfa39834496f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x713015811887d6c9886d08427a7415a7bcbbdca4b8c0e2dfa4970f0ab339d07f",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x713015811887d6c9886d08427a7415a7bcbbdca4b8c0e2dfa4970f0ab339d07f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be62146d-7e25-55cf-8679-847ce66387ea",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc4662b3313333d18a3f49aee24972185114150b6",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc4662b3313333d18a3f49aee24972185114150b6']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--daa7a918-ff73-5ae6-81fc-19ed49da3942",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xe2501b4bb580b2ff6e59e68c0de50fd716bf2d096e1647c70f826bbd1352624d",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xe2501b4bb580b2ff6e59e68c0de50fd716bf2d096e1647c70f826bbd1352624d']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5df33254-a56d-5a82-ba35-a5ffc8e1c256",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xea39a99090d7f8f7f8f9a88dd730c452dcd6dbba",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xea39a99090d7f8f7f8f9a88dd730c452dcd6dbba']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd4cfdfd-423d-5113-ad10-09471aaa3e02",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xf321683831be16eed74dfa58b02a37483cec662e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf321683831be16eed74dfa58b02a37483cec662e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

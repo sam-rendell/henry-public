@@ -15,6 +15,12 @@
         "indicator--9d32066a-ff6f-51a1-89fb-23fb63b42c63",
         "indicator--0ac4dc2e-fd49-514e-ae91-13d922a18579",
         "indicator--220f95ff-bb27-5b59-98e4-cf52675d9f55",
+        "indicator--f0ae469c-009e-5282-9170-4d96128787b8",
+        "indicator--e79ba4a2-f4e5-5306-9845-702ef7f542c5",
+        "indicator--a7d0dde1-d525-55c7-a0d6-4dfef2d7bf36",
+        "indicator--90101ac3-9347-5d6c-93a5-34867e72a0ee",
+        "indicator--527ad922-5263-5035-a2d6-e73cfc4e1a46",
+        "indicator--4712db7f-8324-5792-9de3-3b807926d1d2",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -49,6 +55,72 @@
       "modified": "2017-08-24T00:00:00.000Z",
       "name": "220.132.191.110",
       "pattern": "[ipv4-addr:value = '220.132.191.110']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0ae469c-009e-5282-9170-4d96128787b8",
+      "created": "2017-08-24T00:00:00.000Z",
+      "modified": "2017-08-24T00:00:00.000Z",
+      "name": "e777a78c907979591ae858a825b46d5e16754aa803cc7f284fd7709bccafadcc",
+      "pattern": "[file:hashes.'SHA-256' = 'e777a78c907979591ae858a825b46d5e16754aa803cc7f284fd7709bccafadcc']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e79ba4a2-f4e5-5306-9845-702ef7f542c5",
+      "created": "2017-08-24T00:00:00.000Z",
+      "modified": "2017-08-24T00:00:00.000Z",
+      "name": "http://wonik.com/d",
+      "pattern": "[url:value = 'http://wonik.com/d']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7d0dde1-d525-55c7-a0d6-4dfef2d7bf36",
+      "created": "2017-08-24T00:00:00.000Z",
+      "modified": "2017-08-24T00:00:00.000Z",
+      "name": "http://wonik.com/data/file/s10/thumbnail/bbs/log.php",
+      "pattern": "[url:value = 'http://wonik.com/data/file/s10/thumbnail/bbs/log.php']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90101ac3-9347-5d6c-93a5-34867e72a0ee",
+      "created": "2017-08-24T00:00:00.000Z",
+      "modified": "2017-08-24T00:00:00.000Z",
+      "name": "nehomegpa.dll",
+      "pattern": "[file:name = 'nehomegpa.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--527ad922-5263-5035-a2d6-e73cfc4e1a46",
+      "created": "2017-08-24T00:00:00.000Z",
+      "modified": "2017-08-24T00:00:00.000Z",
+      "name": "sec.exe",
+      "pattern": "[file:name = 'sec.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4712db7f-8324-5792-9de3-3b807926d1d2",
+      "created": "2017-08-24T00:00:00.000Z",
+      "modified": "2017-08-24T00:00:00.000Z",
+      "name": "wonik.com",
+      "pattern": "[domain-name:value = 'wonik.com']",
       "pattern_type": "stix",
       "valid_from": "2017-08-24T00:00:00.000Z"
     },

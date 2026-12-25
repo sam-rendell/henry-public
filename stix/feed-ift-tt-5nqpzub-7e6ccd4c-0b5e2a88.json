@@ -11,7 +11,68 @@
       "name": "“MasquerAds” — Google’s Ad-Words Massively Abused by Threat Actors, Targeting Organizations, GPUs and Crypto Wallets",
       "published": "2022-12-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c158b293-6a83-51a8-adec-54635e6c4034" ]
+      "object_refs": [
+        "indicator--0ff1a25d-6529-5478-92c3-4f924a8d041a",
+        "indicator--a4f11863-34e5-56af-940f-47eeb4c89cdd",
+        "indicator--19811368-8d66-545e-84c0-db9057071a60",
+        "indicator--1afba29f-04fc-5bea-a73d-e6dbfd41c73e",
+        "indicator--bd6a05f1-c470-5902-96cd-92754578428a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ff1a25d-6529-5478-92c3-4f924a8d041a",
+      "created": "2022-12-28T00:00:00.000Z",
+      "modified": "2022-12-28T00:00:00.000Z",
+      "name": "3baf692a1589355af206f4e3886a09fe8997f0b62c78c1403556285eaba40e94",
+      "pattern": "[file:hashes.'SHA-256' = '3baf692a1589355af206f4e3886a09fe8997f0b62c78c1403556285eaba40e94']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4f11863-34e5-56af-940f-47eeb4c89cdd",
+      "created": "2022-12-28T00:00:00.000Z",
+      "modified": "2022-12-28T00:00:00.000Z",
+      "name": "afterbern.live",
+      "pattern": "[domain-name:value = 'afterbern.live']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19811368-8d66-545e-84c0-db9057071a60",
+      "created": "2022-12-28T00:00:00.000Z",
+      "modified": "2022-12-28T00:00:00.000Z",
+      "name": "gramm-arly.com",
+      "pattern": "[domain-name:value = 'gramm-arly.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1afba29f-04fc-5bea-a73d-e6dbfd41c73e",
+      "created": "2022-12-28T00:00:00.000Z",
+      "modified": "2022-12-28T00:00:00.000Z",
+      "name": "grammalry.org",
+      "pattern": "[domain-name:value = 'grammalry.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd6a05f1-c470-5902-96cd-92754578428a",
+      "created": "2022-12-28T00:00:00.000Z",
+      "modified": "2022-12-28T00:00:00.000Z",
+      "name": "gramnarly.com",
+      "pattern": "[domain-name:value = 'gramnarly.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-28T00:00:00.000Z"
     }
   ]
 }

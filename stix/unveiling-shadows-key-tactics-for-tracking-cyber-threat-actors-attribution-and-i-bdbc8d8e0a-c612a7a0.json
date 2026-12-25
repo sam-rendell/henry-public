@@ -12,8 +12,92 @@
       "published": "2024-10-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--2ed35661-a9f7-5d1b-b247-46440a62434f",
+        "indicator--e7823cf2-5f05-5400-922a-b618cf89636d",
+        "indicator--0682274c-163c-51f4-b030-2241f3f77e2c",
+        "indicator--cc034f44-4c75-5c0d-ba9f-dcc47fc3d797",
+        "indicator--66a87c17-c02b-5e55-9eb2-9ed58a358d46",
+        "indicator--701344bc-041b-5b8d-b89b-609f2873dcf0",
+        "indicator--cca715da-6120-5b56-8092-9ef578608589",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ed35661-a9f7-5d1b-b247-46440a62434f",
+      "created": "2024-10-04T00:00:00.000Z",
+      "modified": "2024-10-04T00:00:00.000Z",
+      "name": "91.195.240.12",
+      "pattern": "[ipv4-addr:value = '91.195.240.12']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7823cf2-5f05-5400-922a-b618cf89636d",
+      "created": "2024-10-04T00:00:00.000Z",
+      "modified": "2024-10-04T00:00:00.000Z",
+      "name": "c_2910.cls",
+      "pattern": "[file:name = 'c_2910.cls']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0682274c-163c-51f4-b030-2241f3f77e2c",
+      "created": "2024-10-04T00:00:00.000Z",
+      "modified": "2024-10-04T00:00:00.000Z",
+      "name": "jpostpress.com",
+      "pattern": "[domain-name:value = 'jpostpress.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc034f44-4c75-5c0d-ba9f-dcc47fc3d797",
+      "created": "2024-10-04T00:00:00.000Z",
+      "modified": "2024-10-04T00:00:00.000Z",
+      "name": "k_3872.cls",
+      "pattern": "[file:name = 'k_3872.cls']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66a87c17-c02b-5e55-9eb2-9ed58a358d46",
+      "created": "2024-10-04T00:00:00.000Z",
+      "modified": "2024-10-04T00:00:00.000Z",
+      "name": "khaleejtimes.org",
+      "pattern": "[domain-name:value = 'khaleejtimes.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--701344bc-041b-5b8d-b89b-609f2873dcf0",
+      "created": "2024-10-04T00:00:00.000Z",
+      "modified": "2024-10-04T00:00:00.000Z",
+      "name": "maariv.net",
+      "pattern": "[domain-name:value = 'maariv.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cca715da-6120-5b56-8092-9ef578608589",
+      "created": "2024-10-04T00:00:00.000Z",
+      "modified": "2024-10-04T00:00:00.000Z",
+      "name": "themedealine.org",
+      "pattern": "[domain-name:value = 'themedealine.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-04T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

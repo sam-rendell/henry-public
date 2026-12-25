@@ -11,7 +11,22 @@
       "name": "axios.js",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--fa0dc4ad-25f2-5006-b951-4c821130b053" ]
+      "object_refs": [
+        "indicator--712f3b73-2095-5791-927b-ebe77554d022",
+        "indicator--fa0dc4ad-25f2-5006-b951-4c821130b053",
+        "indicator--b22a7803-a264-5319-893e-da488b4b2441"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--712f3b73-2095-5791-927b-ebe77554d022",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0001.dat",
+      "pattern": "[file:name = '0001.dat']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -21,6 +36,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "195.201.104.53",
       "pattern": "[ipv4-addr:value = '195.201.104.53']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b22a7803-a264-5319-893e-da488b4b2441",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://195.201.104.53/api/service/510c0f46d2f7117c1d668d9f9a1bae6a",
+      "pattern": "[url:value = 'http://195.201.104.53/api/service/510c0f46d2f7117c1d668d9f9a1bae6a']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     }

@@ -12,9 +12,38 @@
       "published": "2023-04-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--bc675e63-87e3-572f-a368-a5c458d97dc3",
+        "indicator--d5909381-2326-5a02-8f01-2e358fb25435",
         "indicator--cfa221eb-b505-5817-bb38-bff3337f1e44",
+        "indicator--58b4a14c-ec55-5be8-a0c2-557a9661b6e3",
+        "indicator--e5705bd6-aa6f-5139-9396-561d42289d63",
+        "indicator--3da38fe5-90dd-5960-99ae-74278c986d22",
+        "indicator--769bdcd4-ee42-5afd-a37a-70ead84825d2",
+        "indicator--85f06bff-453b-54ee-b14a-f29e7c84fb49",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc675e63-87e3-572f-a368-a5c458d97dc3",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "9099c4f970b04400b1b9db283ba60850e806217a3fbceba8bac5168621ad1994cf2c5a77e4ff7639c1660eba79504a5de684e0c7e3e746d3c8fe60111f436428",
+      "pattern": "[file:hashes.'SHA-512' = '9099c4f970b04400b1b9db283ba60850e806217a3fbceba8bac5168621ad1994cf2c5a77e4ff7639c1660eba79504a5de684e0c7e3e746d3c8fe60111f436428']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5909381-2326-5a02-8f01-2e358fb25435",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "c9f452576b2430814821da0223a535c8",
+      "pattern": "[file:hashes.MD5 = 'c9f452576b2430814821da0223a535c8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +53,61 @@
       "modified": "2023-04-20T00:00:00.000Z",
       "name": "cad1120d91b812acafef7175f949dd1b09c6c21a",
       "pattern": "[file:hashes.'SHA-1' = 'cad1120d91b812acafef7175f949dd1b09c6c21a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58b4a14c-ec55-5be8-a0c2-557a9661b6e3",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "e2ef455e92b3cb5a4c0f3093191d0bfb4fe3ff961e2a403feaa26060a298c70f",
+      "pattern": "[file:hashes.'SHA-256' = 'e2ef455e92b3cb5a4c0f3093191d0bfb4fe3ff961e2a403feaa26060a298c70f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5705bd6-aa6f-5139-9396-561d42289d63",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "infostealer.dll",
+      "pattern": "[file:name = 'infostealer.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3da38fe5-90dd-5960-99ae-74278c986d22",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "secure.gov",
+      "pattern": "[domain-name:value = 'secure.gov']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--769bdcd4-ee42-5afd-a37a-70ead84825d2",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "the.gov",
+      "pattern": "[domain-name:value = 'the.gov']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85f06bff-453b-54ee-b14a-f29e7c84fb49",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "use.gov",
+      "pattern": "[domain-name:value = 'use.gov']",
       "pattern_type": "stix",
       "valid_from": "2023-04-20T00:00:00.000Z"
     },

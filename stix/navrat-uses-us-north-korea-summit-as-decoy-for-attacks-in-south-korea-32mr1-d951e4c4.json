@@ -19,6 +19,7 @@
         "indicator--763b9b1a-cf05-549c-9530-e6e24fe99465",
         "indicator--aa7735ea-f7aa-52ee-a403-50dcc351925d",
         "indicator--e3f90c25-47c6-588c-a776-4b233546e612",
+        "indicator--cad6940f-ef87-5ca7-968d-374110bbcb3f",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -96,6 +97,17 @@
       "modified": "2018-05-31T00:00:00.000Z",
       "name": "mailacounts.com",
       "pattern": "[domain-name:value = 'mailacounts.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cad6940f-ef87-5ca7-968d-374110bbcb3f",
+      "created": "2018-05-31T00:00:00.000Z",
+      "modified": "2018-05-31T00:00:00.000Z",
+      "name": "~emp.exe",
+      "pattern": "[file:name = '~emp.exe']",
       "pattern_type": "stix",
       "valid_from": "2018-05-31T00:00:00.000Z"
     },

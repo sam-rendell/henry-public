@@ -11,7 +11,176 @@
       "name": "Would you like a drainer served at the very top of DuckDuckGo?",
       "published": "2026-06-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--5f32d2dd-93a9-5759-888c-1cb1d4278caa" ]
+      "object_refs": [
+        "indicator--bdeae5f3-8a1e-570b-9123-21dbbbed15af",
+        "indicator--410bd0b6-de5f-5c5e-9129-ca0a7c3d9258",
+        "indicator--c523c227-d9f8-54df-a53a-8358a1dcc124",
+        "indicator--77000567-ea3f-5f5e-84a9-1b40106b916b",
+        "indicator--3d86ac08-1afe-5df7-85d7-eef1b7627374",
+        "indicator--31250cc6-91a6-5b44-b854-38f86d20627b",
+        "indicator--11080ef9-72a6-50bb-aeb7-fff01660c594",
+        "indicator--5c1d0498-30ee-52aa-8beb-51f3a5188efe",
+        "indicator--fff41e92-03a7-5fd3-aea4-09d2b782767d",
+        "indicator--3683ea46-4b33-5fed-bb64-18434c4873bb",
+        "indicator--437298b8-b009-5c70-8bf3-3d94953088a8",
+        "indicator--29561afa-ec78-58c6-8a3a-fdc8596ad22e",
+        "indicator--7a9c02b6-aa1b-54f9-a4c1-b8794a3acdbe",
+        "indicator--316f2510-fd47-516c-af6a-fec3a35e8d38"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bdeae5f3-8a1e-570b-9123-21dbbbed15af",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "TNzfYto3vBeG9X5j597DCEi37813wBzrM3",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TNzfYto3vBeG9X5j597DCEi37813wBzrM3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--410bd0b6-de5f-5c5e-9129-ca0a7c3d9258",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "TQdt2sfRz4pgkS2gcYwYoDdmju3fEzgBdT",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TQdt2sfRz4pgkS2gcYwYoDdmju3fEzgBdT']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c523c227-d9f8-54df-a53a-8358a1dcc124",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "TUJHEnmHG4qJPUhk2mecZfv2edMwoweM3K",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TUJHEnmHG4qJPUhk2mecZfv2edMwoweM3K']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77000567-ea3f-5f5e-84a9-1b40106b916b",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "TY8hS9RKzSyMKKUqJABwRdKxpczjjLm6Ud",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TY8hS9RKzSyMKKUqJABwRdKxpczjjLm6Ud']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d86ac08-1afe-5df7-85d7-eef1b7627374",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "backendapi.tr0nscan.com",
+      "pattern": "[domain-name:value = 'backendapi.tr0nscan.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31250cc6-91a6-5b44-b854-38f86d20627b",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "etherscan.github.io",
+      "pattern": "[domain-name:value = 'etherscan.github.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11080ef9-72a6-50bb-aeb7-fff01660c594",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "https://tr0nscan.com/?verified=1",
+      "pattern": "[url:value = 'https://tr0nscan.com/?verified=1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c1d0498-30ee-52aa-8beb-51f3a5188efe",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "https://tronscan.gr.com/",
+      "pattern": "[url:value = 'https://tronscan.gr.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fff41e92-03a7-5fd3-aea4-09d2b782767d",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "https://tronscan.gr.com/checking.php",
+      "pattern": "[url:value = 'https://tronscan.gr.com/checking.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3683ea46-4b33-5fed-bb64-18434c4873bb",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "tr0nscan.com",
+      "pattern": "[domain-name:value = 'tr0nscan.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--437298b8-b009-5c70-8bf3-3d94953088a8",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "tr0nscan.org",
+      "pattern": "[domain-name:value = 'tr0nscan.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--29561afa-ec78-58c6-8a3a-fdc8596ad22e",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "tronscan-app.org",
+      "pattern": "[domain-name:value = 'tronscan-app.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a9c02b6-aa1b-54f9-a4c1-b8794a3acdbe",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "tronscan.gr.com",
+      "pattern": "[domain-name:value = 'tronscan.gr.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--316f2510-fd47-516c-af6a-fec3a35e8d38",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "web3-loader.js",
+      "pattern": "[file:name = 'web3-loader.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
     }
   ]
 }

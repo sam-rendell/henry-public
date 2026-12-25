@@ -11,7 +11,56 @@
       "name": "Zoth",
       "published": "2025-03-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d9b3c2c7-8689-5bfe-9859-69321cc3857b" ]
+      "object_refs": [
+        "indicator--2e8f0770-22b3-5387-a072-0f5be0189c29",
+        "indicator--e769b924-71d2-57e8-9cc8-ee5ce94addfd",
+        "indicator--0f131801-e530-5edb-9884-21da72a70566",
+        "indicator--db66344b-29b4-5a87-890f-2559193a9fa6"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e8f0770-22b3-5387-a072-0f5be0189c29",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "0x33bf669d125d11c432ac9b52b9d56161101c072fd8b0ac2aa390f5760fb50ca4",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x33bf669d125d11c432ac9b52b9d56161101c072fd8b0ac2aa390f5760fb50ca4']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e769b924-71d2-57e8-9cc8-ee5ce94addfd",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "0x3b33c5cd948be5863b72cb3d6e9c0b36e67d01e5",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3b33c5cd948be5863b72cb3d6e9c0b36e67d01e5']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f131801-e530-5edb-9884-21da72a70566",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "0x7b0cd0d83565adbb57585d0265b7d15d6d9f60cf",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x7b0cd0d83565adbb57585d0265b7d15d6d9f60cf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db66344b-29b4-5a87-890f-2559193a9fa6",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "0x82f3a0392f58c50fa90542519832471bae93e43e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x82f3a0392f58c50fa90542519832471bae93e43e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
     }
   ]
 }

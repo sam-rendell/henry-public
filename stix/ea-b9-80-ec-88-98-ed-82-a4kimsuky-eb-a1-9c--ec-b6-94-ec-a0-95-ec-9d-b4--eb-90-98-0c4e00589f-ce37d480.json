@@ -14,14 +14,21 @@
       "object_refs": [
         "indicator--18b3cf9a-b75e-58b4-b01b-017a55a6e3dd",
         "indicator--e624adaa-41e9-5bdc-8dd5-3d4ef1360dd8",
+        "indicator--ac4c6998-956f-5614-b392-fe44dd52bbb0",
+        "indicator--f5563e13-332d-5108-b8e4-5f73827ec5af",
+        "indicator--81e6aada-8744-5555-a7db-7026dc0fe0ae",
+        "indicator--01a7fb72-038d-5b6d-8c52-72de161631ec",
         "indicator--fa5cbecd-2cb5-5494-bd65-149abe183b43",
         "indicator--245501a1-1fb9-5fb3-b036-1535b8d66a47",
-        "indicator--098ecaec-c738-5fe2-97f9-fef130323038",
+        "indicator--fe8a3a31-e13d-5c2a-b9a1-a61485a280b2",
+        "indicator--93a668ac-3c3c-552d-a54f-5419073a050c",
         "indicator--66f36d7a-e90d-501a-86a0-757848e41ed7",
         "indicator--44d8ac27-31c1-56c7-abd3-bdc056f8701d",
         "indicator--55bc720c-514c-5634-bc57-6db9c932567b",
         "indicator--20874fdb-77b9-5535-997f-b807087c32db",
         "indicator--9b29cc70-7fda-5d99-9606-85ee4b88ace2",
+        "indicator--9827804a-21d1-5832-895a-ae7cb4e3f246",
+        "indicator--4d44173a-5b4b-5dde-936e-6bae86c5402f",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -50,6 +57,50 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ac4c6998-956f-5614-b392-fe44dd52bbb0",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": ":?@hanmail.net",
+      "pattern": "[email-addr:value = ':?@hanmail.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5563e13-332d-5108-b8e4-5f73827ec5af",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "?????@hanmail.net",
+      "pattern": "[email-addr:value = '?????@hanmail.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81e6aada-8744-5555-a7db-7026dc0fe0ae",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "To:?????@hanmail.net",
+      "pattern": "[email-addr:value = 'To:?????@hanmail.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01a7fb72-038d-5b6d-8c52-72de161631ec",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "X-Hanmail-Env-From:root@uws64-180.cafe24.com",
+      "pattern": "[email-addr:value = 'X-Hanmail-Env-From:root@uws64-180.cafe24.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--fa5cbecd-2cb5-5494-bd65-149abe183b43",
       "created": "2025-01-31T00:00:00.000Z",
       "modified": "2025-01-31T00:00:00.000Z",
@@ -72,11 +123,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--098ecaec-c738-5fe2-97f9-fef130323038",
+      "id": "indicator--fe8a3a31-e13d-5c2a-b9a1-a61485a280b2",
       "created": "2025-01-31T00:00:00.000Z",
       "modified": "2025-01-31T00:00:00.000Z",
-      "name": "http://jad.co.kr/module/lgxpay/login/746912247.php?lagnkvl=5&sessionltc=ko_kr&tokenbdt=lj9hfzhsq1fbwh4cu(l)esbzjau0exgbqrlhlsdhqmriv5hf(u)euxlsi0amrqjlm04hrtbxegn4e04oe0nni3izrwbixu5xbqwye3ro(d)bj9sgugyk0ybwdbjyn1dck2i2awadkxuhmvca5lb1lspx5ccaqxmncjck9azhf4egfndfuizrkehwdivxjr(x)utiaxijfgcraaalfjnrga0zfshethvxgui7quuyjddabylaeaziqxlahfrjrsducxalag1gj2nczhaozribc(z)w&mode1b2=5&token_help7xw=privacy",
-      "pattern": "[url:value = 'http://jad.co.kr/module/lgxpay/login/746912247.php?lagnkvl=5&sessionltc=ko_kr&tokenbdt=lj9hfzhsq1fbwh4cu(l)esbzjau0exgbqrlhlsdhqmriv5hf(u)euxlsi0amrqjlm04hrtbxegn4e04oe0nni3izrwbixu5xbqwye3ro(d)bj9sgugyk0ybwdbjyn1dck2i2awadkxuhmvca5lb1lspx5ccaqxmncjck9azhf4egfndfuizrkehwdivxjr(x)utiaxijfgcraaalfjnrga0zfshethvxgui7quuyjddabylaeaziqxlahfrjrsducxalag1gj2nczhaozribc(z)w&mode1b2=5&token_help7xw=privacy']",
+      "name": "http://jad.co.kr/module/lgxpay/login/746912247.php",
+      "pattern": "[url:value = 'http://jad.co.kr/module/lgxpay/login/746912247.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93a668ac-3c3c-552d-a54f-5419073a050c",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "http://jad.co.kr/module/lgxpay/login/746912247.php?lagnkvl=5&sessionltc=ko_KR&tokenbdt=Lj9HFzhSQ1FBWh4cU(l)EsBzJaU0ExGBQRLhlSDhQmRiV5HF(U)EUxlSI0AMRQJLM04HRTBXEGN4e04OE0NnI3IZRWBiXU5xbQwYE3Ro(d)BJ9SGUGYk0YbwdbJyN1DCk2I2AWaDkxUHMVcA5lB1lSPX5CcAQXMncJck9aZHF4eGFnDFUiZRkeHWdIVxJr(X)UtiAxIJFgcRAAALFjNRGA0ZFShEThVxGUI7QUUYJDdABylAEAZIQxlaHFRjRSducXALaG1gJ2NCZHAoZRIBc(z)w&mode1b2=5&token_help7xw=privacy",
+      "pattern": "[url:value = 'http://jad.co.kr/module/lgxpay/login/746912247.php?lagnkvl=5&sessionltc=ko_KR&tokenbdt=Lj9HFzhSQ1FBWh4cU(l)EsBzJaU0ExGBQRLhlSDhQmRiV5HF(U)EUxlSI0AMRQJLM04HRTBXEGN4e04OE0NnI3IZRWBiXU5xbQwYE3Ro(d)BJ9SGUGYk0YbwdbJyN1DCk2I2AWaDkxUHMVcA5lB1lSPX5CcAQXMncJck9aZHF4eGFnDFUiZRkeHWdIVxJr(X)UtiAxIJFgcRAAALFjNRGA0ZFShEThVxGUI7QUUYJDdABylAEAZIQxlaHFRjRSducXALaG1gJ2NCZHAoZRIBc(z)w&mode1b2=5&token_help7xw=privacy']",
       "pattern_type": "stix",
       "valid_from": "2025-01-31T00:00:00.000Z"
     },
@@ -132,6 +194,28 @@
       "modified": "2025-01-31T00:00:00.000Z",
       "name": "uws64-180.cafe24.com",
       "pattern": "[domain-name:value = 'uws64-180.cafe24.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9827804a-21d1-5832-895a-ae7cb4e3f246",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "수신자(????@hanmail.net",
+      "pattern": "[email-addr:value = '수신자(????@hanmail.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d44173a-5b4b-5dde-936e-6bae86c5402f",
+      "created": "2025-01-31T00:00:00.000Z",
+      "modified": "2025-01-31T00:00:00.000Z",
+      "name": "이메일:noreply_system001@kaka.net",
+      "pattern": "[email-addr:value = '이메일:noreply_system001@kaka.net']",
       "pattern_type": "stix",
       "valid_from": "2025-01-31T00:00:00.000Z"
     },

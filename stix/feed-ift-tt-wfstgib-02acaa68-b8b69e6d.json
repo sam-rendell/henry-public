@@ -11,7 +11,56 @@
       "name": "The Ultralytics Supply Chain Attack: Connecting the Dots with GitGuardian’s Public Monitoring Data",
       "published": "2024-12-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--1426c0b5-ab3e-559c-944f-9fcea170062f" ]
+      "object_refs": [
+        "indicator--236a61e4-1eee-5c64-bd8d-bed57cae4248",
+        "indicator--fc0f952e-faf5-5b17-a49c-0f4f610a99eb",
+        "indicator--b32a1327-5917-5aea-b893-08f6a3f4efef",
+        "indicator--dd06124d-ad82-5807-aaef-725a35ac3af2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--236a61e4-1eee-5c64-bd8d-bed57cae4248",
+      "created": "2024-12-11T00:00:00.000Z",
+      "modified": "2024-12-11T00:00:00.000Z",
+      "name": "file.sh",
+      "pattern": "[file:name = 'file.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc0f952e-faf5-5b17-a49c-0f4f610a99eb",
+      "created": "2024-12-11T00:00:00.000Z",
+      "modified": "2024-12-11T00:00:00.000Z",
+      "name": "http://raw.githubusercontent.com/ultralytics/ultralytics/12e4f54ca3f2e69bcdc900d1c6e16642ca8ae545/file.sh",
+      "pattern": "[url:value = 'http://raw.githubusercontent.com/ultralytics/ultralytics/12e4f54ca3f2e69bcdc900d1c6e16642ca8ae545/file.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b32a1327-5917-5aea-b893-08f6a3f4efef",
+      "created": "2024-12-11T00:00:00.000Z",
+      "modified": "2024-12-11T00:00:00.000Z",
+      "name": "http://raw.githubusercontent.com/ultralytics/ultralytics/d8daa0b26ae0c221aa4a8c20834c4dbfef2a9a14/file.sh",
+      "pattern": "[url:value = 'http://raw.githubusercontent.com/ultralytics/ultralytics/d8daa0b26ae0c221aa4a8c20834c4dbfef2a9a14/file.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd06124d-ad82-5807-aaef-725a35ac3af2",
+      "created": "2024-12-11T00:00:00.000Z",
+      "modified": "2024-12-11T00:00:00.000Z",
+      "name": "https://webhook.site/9212d4ee-df58-41db-886a-98d180a912e6",
+      "pattern": "[url:value = 'https://webhook.site/9212d4ee-df58-41db-886a-98d180a912e6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-11T00:00:00.000Z"
     }
   ]
 }

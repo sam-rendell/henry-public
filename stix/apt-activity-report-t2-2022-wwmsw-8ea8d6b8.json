@@ -12,9 +12,33 @@
       "published": "2022-11-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--8688b47a-f36d-501a-967d-a2da54d152e2",
+        "indicator--db6736de-cef6-57a2-a5d4-e08fc12d796f",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8688b47a-f36d-501a-967d-a2da54d152e2",
+      "created": "2022-11-14T00:00:00.000Z",
+      "modified": "2022-11-14T00:00:00.000Z",
+      "name": "cyberazov.com",
+      "pattern": "[domain-name:value = 'cyberazov.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db6736de-cef6-57a2-a5d4-e08fc12d796f",
+      "created": "2022-11-14T00:00:00.000Z",
+      "modified": "2022-11-14T00:00:00.000Z",
+      "name": "https://www.oodaloop.com/archive/2021/06/14/cybersecurity-like-espionage-is-an-infinite-game/",
+      "pattern": "[url:value = 'https://www.oodaloop.com/archive/2021/06/14/cybersecurity-like-espionage-is-an-infinite-game/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-14T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -75,7 +75,9 @@
         "indicator--dba97058-eacc-59c4-97de-bd57272897ee",
         "indicator--698e04fc-8a46-5a2e-bec4-cd552d5796a9",
         "indicator--07224306-4107-5e39-aa44-5da30c2e1a74",
+        "indicator--631d3537-3265-59fc-9011-8673327662da",
         "indicator--c6acd9b9-039a-53c5-a825-3614a33d4be3",
+        "indicator--a917114c-ca38-5498-9818-a02e5135a8d4",
         "indicator--a7ac4d45-2c3c-5525-a038-4162ab5d2338",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
@@ -777,11 +779,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--631d3537-3265-59fc-9011-8673327662da",
+      "created": "2017-04-07T00:00:00.000Z",
+      "modified": "2017-04-07T00:00:00.000Z",
+      "name": "thing.exe",
+      "pattern": "[file:name = 'thing.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--c6acd9b9-039a-53c5-a825-3614a33d4be3",
       "created": "2017-04-07T00:00:00.000Z",
       "modified": "2017-04-07T00:00:00.000Z",
       "name": "wstore.lt",
       "pattern": "[domain-name:value = 'wstore.lt']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a917114c-ca38-5498-9818-a02e5135a8d4",
+      "created": "2017-04-07T00:00:00.000Z",
+      "modified": "2017-04-07T00:00:00.000Z",
+      "name": "www.join.me",
+      "pattern": "[domain-name:value = 'www.join.me']",
       "pattern_type": "stix",
       "valid_from": "2017-04-07T00:00:00.000Z"
     },

@@ -11,7 +11,44 @@
       "name": "NPM Malware Targeting HubSpot’s Bucky Client",
       "published": "2022-09-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--00bce436-bc11-5e48-aaaf-cd1db157823a" ]
+      "object_refs": [
+        "indicator--aa0aa5dd-b705-5568-bbaa-7907bd3e3d35",
+        "indicator--8b66781b-f9d4-504c-8705-75179cc43dee",
+        "indicator--b9f0ba81-1da3-5cf7-a878-c42489d7027b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa0aa5dd-b705-5568-bbaa-7907bd3e3d35",
+      "created": "2022-09-15T00:00:00.000Z",
+      "modified": "2022-09-15T00:00:00.000Z",
+      "name": "afxsiyf.wixsite.com",
+      "pattern": "[domain-name:value = 'afxsiyf.wixsite.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b66781b-f9d4-504c-8705-75179cc43dee",
+      "created": "2022-09-15T00:00:00.000Z",
+      "modified": "2022-09-15T00:00:00.000Z",
+      "name": "bucky.js",
+      "pattern": "[file:name = 'bucky.js']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9f0ba81-1da3-5cf7-a878-c42489d7027b",
+      "created": "2022-09-15T00:00:00.000Z",
+      "modified": "2022-09-15T00:00:00.000Z",
+      "name": "xmlhttprequest.js",
+      "pattern": "[file:name = 'xmlhttprequest.js']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-15T00:00:00.000Z"
     }
   ]
 }

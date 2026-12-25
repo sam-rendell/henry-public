@@ -12,9 +12,57 @@
       "published": "2025-07-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--73f5ceb9-cacf-5c1f-998d-9a33069196f5",
+        "indicator--c829055e-f1c4-5d07-ae54-bf492027cedf",
+        "indicator--6bf0b535-db58-50cd-8385-2bb12520963e",
+        "indicator--9a535d58-b6a6-5420-9bd2-4d3dfb738be5",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73f5ceb9-cacf-5c1f-998d-9a33069196f5",
+      "created": "2025-07-22T00:00:00.000Z",
+      "modified": "2025-07-22T00:00:00.000Z",
+      "name": "0x90083b839d093536104efb592aa46847993dca26a9410faac99aad4ec236f41b",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x90083b839d093536104efb592aa46847993dca26a9410faac99aad4ec236f41b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c829055e-f1c4-5d07-ae54-bf492027cedf",
+      "created": "2025-07-22T00:00:00.000Z",
+      "modified": "2025-07-22T00:00:00.000Z",
+      "name": "0xef0c5b9e0e9643937d75c229648158584a8cd8d2",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xef0c5b9e0e9643937d75c229648158584a8cd8d2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6bf0b535-db58-50cd-8385-2bb12520963e",
+      "created": "2025-07-22T00:00:00.000Z",
+      "modified": "2025-07-22T00:00:00.000Z",
+      "name": "3btch8cSVp3Uh2SiY9DeiRNYUBmFiBNHZQzDyecJs7Gu",
+      "pattern": "[x-cryptocurrency-wallet:address = '3btch8cSVp3Uh2SiY9DeiRNYUBmFiBNHZQzDyecJs7Gu']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a535d58-b6a6-5420-9bd2-4d3dfb738be5",
+      "created": "2025-07-22T00:00:00.000Z",
+      "modified": "2025-07-22T00:00:00.000Z",
+      "name": "6peRRbTz28xofaJPJzEkxnpcpR5xhYsQcmJHQFdP22n",
+      "pattern": "[x-cryptocurrency-wallet:address = '6peRRbTz28xofaJPJzEkxnpcpR5xhYsQcmJHQFdP22n']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-22T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

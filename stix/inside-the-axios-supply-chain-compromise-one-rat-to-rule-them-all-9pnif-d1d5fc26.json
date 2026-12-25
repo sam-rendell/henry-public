@@ -14,13 +14,17 @@
       "object_refs": [
         "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
         "indicator--b0261f7d-62a8-5cad-b06a-ec1f224058fd",
+        "indicator--bbb37356-8207-59d3-8fab-ceebab92de7a",
         "indicator--98dc1791-2ef7-5a9c-9001-f147a6eb910e",
         "indicator--e9915cc6-4759-57af-80a0-9285b85c1088",
+        "indicator--7b7aecf2-4330-5f08-928a-f0790f817888",
         "indicator--89666d12-c2be-5a78-b8a2-dc7fe6b5ce23",
         "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
         "indicator--0db5a78d-87bf-5695-9184-f909810d4159",
         "indicator--d3e3b917-47af-5f57-a2b9-04342ee3ba10",
+        "indicator--40278f07-4a97-5100-b437-05a325f13b5f",
         "indicator--66666eb1-f97b-5aa4-994e-b8991866ad5d",
+        "indicator--712e9e62-5af0-5824-86bf-22c32cc141c7",
         "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
       ]
@@ -50,6 +54,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--bbb37356-8207-59d3-8fab-ceebab92de7a",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "6202033.ps1",
+      "pattern": "[file:name = '6202033.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--98dc1791-2ef7-5a9c-9001-f147a6eb910e",
       "created": "2026-04-01T00:00:00.000Z",
       "modified": "2026-04-01T00:00:00.000Z",
@@ -66,6 +81,17 @@
       "modified": "2026-04-01T00:00:00.000Z",
       "name": "byjasonsaayman@gmail.com",
       "pattern": "[email-addr:value = 'byjasonsaayman@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b7aecf2-4330-5f08-928a-f0790f817888",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "com.apple.act.mond",
+      "pattern": "[file:name = 'com.apple.act.mond']",
       "pattern_type": "stix",
       "valid_from": "2026-04-01T00:00:00.000Z"
     },
@@ -116,11 +142,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--40278f07-4a97-5100-b437-05a325f13b5f",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "ld.py",
+      "pattern": "[file:name = 'ld.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--66666eb1-f97b-5aa4-994e-b8991866ad5d",
       "created": "2026-04-01T00:00:00.000Z",
       "modified": "2026-04-01T00:00:00.000Z",
       "name": "nrwise@proton.me",
       "pattern": "[email-addr:value = 'nrwise@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--712e9e62-5af0-5824-86bf-22c32cc141c7",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "package.md",
+      "pattern": "[file:name = 'package.md']",
       "pattern_type": "stix",
       "valid_from": "2026-04-01T00:00:00.000Z"
     },

@@ -11,7 +11,44 @@
       "name": "Hana Tour decides to take administrative action due to personal information leakage incident",
       "published": "2018-02-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9e681bd3-259b-5396-84ac-ed153468c767" ]
+      "object_refs": [
+        "indicator--c4d2553e-1b81-55a4-94ef-7b8ec18d96f3",
+        "indicator--118e8a01-9c91-518d-bdea-bdf7f33cf944",
+        "indicator--da4f535b-2a73-51dc-9b16-f6e5f6ebbc4a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4d2553e-1b81-55a4-94ef-7b8ec18d96f3",
+      "created": "2018-02-06T00:00:00.000Z",
+      "modified": "2018-02-06T00:00:00.000Z",
+      "name": "6c429a4d5f5671a0f01e83bcfb473cfb2b85c5a2",
+      "pattern": "[file:hashes.'SHA-1' = '6c429a4d5f5671a0f01e83bcfb473cfb2b85c5a2']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--118e8a01-9c91-518d-bdea-bdf7f33cf944",
+      "created": "2018-02-06T00:00:00.000Z",
+      "modified": "2018-02-06T00:00:00.000Z",
+      "name": "930dafe9b1329520d0f60f4d0d63a394",
+      "pattern": "[file:hashes.MD5 = '930dafe9b1329520d0f60f4d0d63a394']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da4f535b-2a73-51dc-9b16-f6e5f6ebbc4a",
+      "created": "2018-02-06T00:00:00.000Z",
+      "modified": "2018-02-06T00:00:00.000Z",
+      "name": "a6e7312a145de524dca5bf164d9029bc9fa8e153af9e1f145e6a0089c680274d",
+      "pattern": "[file:hashes.'SHA-256' = 'a6e7312a145de524dca5bf164d9029bc9fa8e153af9e1f145e6a0089c680274d']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-06T00:00:00.000Z"
     }
   ]
 }

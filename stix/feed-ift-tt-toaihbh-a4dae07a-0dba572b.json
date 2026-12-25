@@ -11,7 +11,44 @@
       "name": "Microsoft Teams Help Desk Impersonation: When IT Support Messages You First",
       "published": "2026-09-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8e34bb46-4bc0-5117-a21b-e35b48080a30" ]
+      "object_refs": [
+        "indicator--2696efe5-e29f-5dcf-845b-6c86ca85671c",
+        "indicator--6ea7f1b8-37c8-5ebe-915f-b9c5143ec78b",
+        "indicator--ed423e2a-be36-53d0-ae0e-459faa57db41"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2696efe5-e29f-5dcf-845b-6c86ca85671c",
+      "created": "2026-09-17T00:00:00.000Z",
+      "modified": "2026-09-17T00:00:00.000Z",
+      "name": "an.onmicrosoft.com",
+      "pattern": "[domain-name:value = 'an.onmicrosoft.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ea7f1b8-37c8-5ebe-915f-b9c5143ec78b",
+      "created": "2026-09-17T00:00:00.000Z",
+      "modified": "2026-09-17T00:00:00.000Z",
+      "name": "in.onmicrosoft.com",
+      "pattern": "[domain-name:value = 'in.onmicrosoft.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed423e2a-be36-53d0-ae0e-459faa57db41",
+      "created": "2026-09-17T00:00:00.000Z",
+      "modified": "2026-09-17T00:00:00.000Z",
+      "name": "ithelpdesk8@kilan.onmicrosoft.com",
+      "pattern": "[email-addr:value = 'ithelpdesk8@kilan.onmicrosoft.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-17T00:00:00.000Z"
     }
   ]
 }

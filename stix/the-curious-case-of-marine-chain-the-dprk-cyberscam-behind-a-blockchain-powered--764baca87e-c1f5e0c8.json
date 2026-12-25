@@ -12,9 +12,57 @@
       "published": "2019-04-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d821085c-1876-5da9-888b-f1ba0128d9b8",
+        "indicator--d7fc63bb-12a9-5055-96b9-ac302825a695",
+        "indicator--62b4bad3-9357-5ccf-a96f-66f57a35004e",
+        "indicator--225e7a2d-1a9a-5c29-bc49-d4fe80c1e17a",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d821085c-1876-5da9-888b-f1ba0128d9b8",
+      "created": "2019-04-24T00:00:00.000Z",
+      "modified": "2019-04-24T00:00:00.000Z",
+      "name": "https://shipowner.io/",
+      "pattern": "[url:value = 'https://shipowner.io/']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7fc63bb-12a9-5055-96b9-ac302825a695",
+      "created": "2019-04-24T00:00:00.000Z",
+      "modified": "2019-04-24T00:00:00.000Z",
+      "name": "https://www.cryptoglobe.com/latest/2018/09/200-million-north-korea-may-be-mixing-shifting-cryptocurrencies-to-acquire-usd-cyber-intelligence-researchers-say/",
+      "pattern": "[url:value = 'https://www.cryptoglobe.com/latest/2018/09/200-million-north-korea-may-be-mixing-shifting-cryptocurrencies-to-acquire-usd-cyber-intelligence-researchers-say/']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--62b4bad3-9357-5ccf-a96f-66f57a35004e",
+      "created": "2019-04-24T00:00:00.000Z",
+      "modified": "2019-04-24T00:00:00.000Z",
+      "name": "marine-chain.io",
+      "pattern": "[domain-name:value = 'marine-chain.io']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--225e7a2d-1a9a-5c29-bc49-d4fe80c1e17a",
+      "created": "2019-04-24T00:00:00.000Z",
+      "modified": "2019-04-24T00:00:00.000Z",
+      "name": "shipowner.io",
+      "pattern": "[domain-name:value = 'shipowner.io']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-24T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

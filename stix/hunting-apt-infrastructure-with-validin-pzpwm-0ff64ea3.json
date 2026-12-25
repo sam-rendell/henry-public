@@ -13,7 +13,10 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--2b125087-0ea9-5eaf-aefd-2d01bd841d6c",
+        "indicator--f4c8295d-3b65-5377-99ed-a97e3b249032",
+        "indicator--ae0463d4-1b87-526e-8035-7dbd0678bc9f",
         "indicator--8a341071-9850-50a9-bf48-3d45c1b5d283",
+        "indicator--8ae21786-c41e-5dc7-a88b-597d48a74f2e",
         "indicator--0e785d87-3ead-559a-a9fb-fc2fd55f7125",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -32,11 +35,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--f4c8295d-3b65-5377-99ed-a97e3b249032",
+      "created": "2024-09-19T00:00:00.000Z",
+      "modified": "2024-09-19T00:00:00.000Z",
+      "name": "have.store",
+      "pattern": "[domain-name:value = 'have.store']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae0463d4-1b87-526e-8035-7dbd0678bc9f",
+      "created": "2024-09-19T00:00:00.000Z",
+      "modified": "2024-09-19T00:00:00.000Z",
+      "name": "or.online",
+      "pattern": "[domain-name:value = 'or.online']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8a341071-9850-50a9-bf48-3d45c1b5d283",
       "created": "2024-09-19T00:00:00.000Z",
       "modified": "2024-09-19T00:00:00.000Z",
       "name": "platform.mycrypto-invest.com",
       "pattern": "[domain-name:value = 'platform.mycrypto-invest.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ae21786-c41e-5dc7-a88b-597d48a74f2e",
+      "created": "2024-09-19T00:00:00.000Z",
+      "modified": "2024-09-19T00:00:00.000Z",
+      "name": "some.com",
+      "pattern": "[domain-name:value = 'some.com']",
       "pattern_type": "stix",
       "valid_from": "2024-09-19T00:00:00.000Z"
     },

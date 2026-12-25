@@ -12,10 +12,31 @@
       "published": "2022-06-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--449daec3-3df0-57e0-a72f-444b304c4445",
         "indicator--00f604e1-5298-57d9-aeb4-4ecae0b7e72e",
+        "indicator--db0c4a48-1b80-5f2b-b64d-82018b63b4eb",
         "indicator--d0b1a8df-131a-5321-8102-9833798ad817",
+        "indicator--4361ffdb-f52d-509d-b799-f47494878e39",
+        "indicator--dc34b7c6-21ea-5686-afd8-a8c294fcf9d1",
+        "indicator--ae20070f-0859-515f-89db-e562089c64bd",
+        "indicator--518e11ac-1aef-52a0-972f-8a6bb02ccbe8",
+        "indicator--dfebba33-7939-595b-b923-3fcefd1d32f3",
+        "indicator--079c1e12-c3e9-5ce0-8860-1025e3cf107a",
+        "indicator--f257a95a-28d6-5de8-b06a-97ba01f125fc",
+        "indicator--1f4f7927-0dbe-5707-8f49-65ae6e0fdb77",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--449daec3-3df0-57e0-a72f-444b304c4445",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "042ce8c91c6bc7eeb32e0df4ca95f49d2ae3c372e2dbfd380a78da042d8dd057",
+      "pattern": "[file:hashes.'SHA-256' = '042ce8c91c6bc7eeb32e0df4ca95f49d2ae3c372e2dbfd380a78da042d8dd057']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -31,11 +52,110 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--db0c4a48-1b80-5f2b-b64d-82018b63b4eb",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "607f324c3427916d67369e40af72aa441f3ca7be1e0ec6c53c3558fc7a1c4186",
+      "pattern": "[file:hashes.'SHA-256' = '607f324c3427916d67369e40af72aa441f3ca7be1e0ec6c53c3558fc7a1c4186']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--d0b1a8df-131a-5321-8102-9833798ad817",
       "created": "2022-06-07T00:00:00.000Z",
       "modified": "2022-06-07T00:00:00.000Z",
       "name": "619649ce3fc1682c702d9159e778f8fd",
       "pattern": "[file:hashes.MD5 = '619649ce3fc1682c702d9159e778f8fd']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4361ffdb-f52d-509d-b799-f47494878e39",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "74f78f4751886b1311e7387f1e3bcf5e40a9c8868e0871867ef1cc94a4569abe",
+      "pattern": "[file:hashes.'SHA-256' = '74f78f4751886b1311e7387f1e3bcf5e40a9c8868e0871867ef1cc94a4569abe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc34b7c6-21ea-5686-afd8-a8c294fcf9d1",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "94b4e20ead4fefe11519b00f6eac9f6ffd206076077d77feeafd5195e355eeab",
+      "pattern": "[file:hashes.'SHA-256' = '94b4e20ead4fefe11519b00f6eac9f6ffd206076077d77feeafd5195e355eeab']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae20070f-0859-515f-89db-e562089c64bd",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "95d914d34e9cb5bd2e5db411ed5345b9",
+      "pattern": "[file:hashes.MD5 = '95d914d34e9cb5bd2e5db411ed5345b9']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--518e11ac-1aef-52a0-972f-8a6bb02ccbe8",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "ImagingDevices.exe",
+      "pattern": "[file:name = 'ImagingDevices.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dfebba33-7939-595b-b923-3fcefd1d32f3",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "bb71af5c5a113a050ff5928535d3465e",
+      "pattern": "[file:hashes.MD5 = 'bb71af5c5a113a050ff5928535d3465e']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--079c1e12-c3e9-5ce0-8860-1025e3cf107a",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "chmext.exe",
+      "pattern": "[file:name = 'chmext.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f257a95a-28d6-5de8-b06a-97ba01f125fc",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "e1748e7e668d6fc7772e95c08d32f41ad340f4a9acf0e2f933f3cbeba7323afa",
+      "pattern": "[file:hashes.'SHA-256' = 'e1748e7e668d6fc7772e95c08d32f41ad340f4a9acf0e2f933f3cbeba7323afa']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f4f7927-0dbe-5707-8f49-65ae6e0fdb77",
+      "created": "2022-06-07T00:00:00.000Z",
+      "modified": "2022-06-07T00:00:00.000Z",
+      "name": "e33114a7894a1a284084861eee5f9975",
+      "pattern": "[file:hashes.MD5 = 'e33114a7894a1a284084861eee5f9975']",
       "pattern_type": "stix",
       "valid_from": "2022-06-07T00:00:00.000Z"
     },

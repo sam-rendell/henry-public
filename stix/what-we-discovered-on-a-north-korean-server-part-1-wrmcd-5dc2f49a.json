@@ -11,7 +11,140 @@
       "name": "What We Discovered On a North Korean Server Part 1",
       "published": "2025-06-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b302d43f-ecef-54a3-98b8-861ea13a1425" ]
+      "object_refs": [
+        "indicator--4d5f7002-2a9e-53dd-ab1c-17650c644f8d",
+        "indicator--fece2f90-59a9-5dbe-99c1-b3ea17a0ef94",
+        "indicator--ca14f892-33bd-51ad-afe2-c600dc72d5ca",
+        "indicator--642fb7f1-06ae-5bbf-8228-29355636b1eb",
+        "indicator--857dc437-4a01-5ff9-9946-2e5d3635f2b6",
+        "indicator--a7235c37-4b87-50b9-9f5c-914e78482759",
+        "indicator--849123d3-1254-56bc-a4fb-0abc130edf8a",
+        "indicator--bedcd00e-26ea-5739-97c8-575701626cda",
+        "indicator--0c6f8262-b221-5734-908f-66d2529bd9a2",
+        "indicator--3c98b77f-844b-537b-9aff-21267741c8be",
+        "indicator--258788ea-79f2-55a5-8767-03091d6a5807"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d5f7002-2a9e-53dd-ab1c-17650c644f8d",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "104.234.140.0/24",
+      "pattern": "[ipv4-addr:value = '104.234.140.0/24']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fece2f90-59a9-5dbe-99c1-b3ea17a0ef94",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "175.45.176.31",
+      "pattern": "[ipv4-addr:value = '175.45.176.31']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca14f892-33bd-51ad-afe2-c600dc72d5ca",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "85.203.21.0/24",
+      "pattern": "[ipv4-addr:value = '85.203.21.0/24']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--642fb7f1-06ae-5bbf-8228-29355636b1eb",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "cloud.star.net",
+      "pattern": "[domain-name:value = 'cloud.star.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--857dc437-4a01-5ff9-9946-2e5d3635f2b6",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "cloud.star.net.kp",
+      "pattern": "[domain-name:value = 'cloud.star.net.kp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7235c37-4b87-50b9-9f5c-914e78482759",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "kitc@star-co.net.kp",
+      "pattern": "[email-addr:value = 'kitc@star-co.net.kp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--849123d3-1254-56bc-a4fb-0abc130edf8a",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "pkitc@silibank.net.kp",
+      "pattern": "[email-addr:value = 'pkitc@silibank.net.kp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bedcd00e-26ea-5739-97c8-575701626cda",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "pkitc@star-co.net.kp",
+      "pattern": "[email-addr:value = 'pkitc@star-co.net.kp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c6f8262-b221-5734-908f-66d2529bd9a2",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "silibank.net",
+      "pattern": "[domain-name:value = 'silibank.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c98b77f-844b-537b-9aff-21267741c8be",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "star-co.net",
+      "pattern": "[domain-name:value = 'star-co.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--258788ea-79f2-55a5-8767-03091d6a5807",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "tkhyp@star-co.net.kp",
+      "pattern": "[email-addr:value = 'tkhyp@star-co.net.kp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
     }
   ]
 }

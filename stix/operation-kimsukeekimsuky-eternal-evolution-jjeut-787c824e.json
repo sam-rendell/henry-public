@@ -13,13 +13,17 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--50c55006-73e0-56c6-9a74-399ef211a5ee",
+        "indicator--4da97d56-4882-53dd-8283-71b5fdafeb64",
         "indicator--fa8aebc8-6f04-5739-856b-43babf51a23a",
         "indicator--fbdf9c5e-3d6b-5994-adda-69d6e946d3c4",
         "indicator--ece3cf57-1273-566f-abc3-1d9b2aaed0f9",
         "indicator--e3cdf0c9-4afc-5ad7-8000-ebb6d6bcd919",
         "indicator--6bf428cc-55c4-5374-9e50-cd9d90a32a83",
+        "indicator--9159e212-34f0-5101-b46b-60341cb8ef91",
+        "indicator--b9f60452-c9bd-55ae-8042-37378bba9727",
         "indicator--396015ba-1168-5293-a0ac-db6bef7f9007",
         "indicator--3fdba38b-a138-5e64-8486-54427d9184c0",
+        "indicator--2a96cc9e-d8f4-5e08-bccb-43b168e84f65",
         "indicator--12d9622b-9f6a-5053-ab4f-1ffa75df50ab",
         "indicator--4d3f0f31-6995-5f9f-a9b8-d1cab304f1eb",
         "indicator--3aaf443a-d19c-505a-b07d-63b804a29208",
@@ -28,6 +32,9 @@
         "indicator--7f9cab6b-a467-501d-8bdf-751b6e0ee7c6",
         "indicator--83c820f5-ec3f-5e87-ab68-3b6c162d6ea4",
         "indicator--a399684c-a47a-5516-92fa-71168166ea22",
+        "indicator--578698a8-4fb6-587c-99f1-92ce814960cc",
+        "indicator--e55514bc-6ae6-5083-a3bf-458325f9c402",
+        "indicator--f85b533c-2d25-5a6c-ad23-a79226d5d9a9",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -40,6 +47,17 @@
       "modified": "2019-05-10T00:00:00.000Z",
       "name": "110.4.107.244",
       "pattern": "[ipv4-addr:value = '110.4.107.244']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4da97d56-4882-53dd-8283-71b5fdafeb64",
+      "created": "2019-05-10T00:00:00.000Z",
+      "modified": "2019-05-10T00:00:00.000Z",
+      "name": "43e93618fcd2d0d98f03b73454592285a8ae9de00aa062380421708542764b6c",
+      "pattern": "[file:hashes.'SHA-256' = '43e93618fcd2d0d98f03b73454592285a8ae9de00aa062380421708542764b6c']",
       "pattern_type": "stix",
       "valid_from": "2019-05-10T00:00:00.000Z"
     },
@@ -101,6 +119,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--9159e212-34f0-5101-b46b-60341cb8ef91",
+      "created": "2019-05-10T00:00:00.000Z",
+      "modified": "2019-05-10T00:00:00.000Z",
+      "name": "a283a493138c23a58da445600ea4a73df1b526edfd55619ce6e60d5b62611fa0",
+      "pattern": "[file:hashes.'SHA-256' = 'a283a493138c23a58da445600ea4a73df1b526edfd55619ce6e60d5b62611fa0']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9f60452-c9bd-55ae-8042-37378bba9727",
+      "created": "2019-05-10T00:00:00.000Z",
+      "modified": "2019-05-10T00:00:00.000Z",
+      "name": "driving.ps1",
+      "pattern": "[file:name = 'driving.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--396015ba-1168-5293-a0ac-db6bef7f9007",
       "created": "2019-05-10T00:00:00.000Z",
       "modified": "2019-05-10T00:00:00.000Z",
@@ -117,6 +157,17 @@
       "modified": "2019-05-10T00:00:00.000Z",
       "name": "e9c1dec196441577816d85dc304d702d",
       "pattern": "[file:hashes.MD5 = 'e9c1dec196441577816d85dc304d702d']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a96cc9e-d8f4-5e08-bccb-43b168e84f65",
+      "created": "2019-05-10T00:00:00.000Z",
+      "modified": "2019-05-10T00:00:00.000Z",
+      "name": "favicon2.ico.exe",
+      "pattern": "[file:name = 'favicon2.ico.exe']",
       "pattern_type": "stix",
       "valid_from": "2019-05-10T00:00:00.000Z"
     },
@@ -205,6 +256,39 @@
       "modified": "2019-05-10T00:00:00.000Z",
       "name": "jmable.mireene.com",
       "pattern": "[domain-name:value = 'jmable.mireene.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--578698a8-4fb6-587c-99f1-92ce814960cc",
+      "created": "2019-05-10T00:00:00.000Z",
+      "modified": "2019-05-10T00:00:00.000Z",
+      "name": "tmp.bat",
+      "pattern": "[file:name = 'tmp.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e55514bc-6ae6-5083-a3bf-458325f9c402",
+      "created": "2019-05-10T00:00:00.000Z",
+      "modified": "2019-05-10T00:00:00.000Z",
+      "name": "ttmp.log",
+      "pattern": "[file:name = 'ttmp.log']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f85b533c-2d25-5a6c-ad23-a79226d5d9a9",
+      "created": "2019-05-10T00:00:00.000Z",
+      "modified": "2019-05-10T00:00:00.000Z",
+      "name": "ttmp0.log",
+      "pattern": "[file:name = 'ttmp0.log']",
       "pattern_type": "stix",
       "valid_from": "2019-05-10T00:00:00.000Z"
     },

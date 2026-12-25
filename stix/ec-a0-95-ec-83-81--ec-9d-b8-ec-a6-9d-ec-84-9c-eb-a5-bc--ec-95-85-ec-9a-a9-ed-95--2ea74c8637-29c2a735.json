@@ -13,7 +13,11 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--a39f1977-fb87-5c47-bf91-f487b465e005",
+        "indicator--57934faf-ced6-5037-a851-9f05bda988cf",
         "indicator--1ca51065-beb2-5824-9b7a-a4d9173f01f2",
+        "indicator--67e63f6e-555a-51e6-92fb-a7f8f52e01f0",
+        "indicator--f0921be6-c5f2-5bc7-8d43-2cc66f168168",
+        "indicator--45cb0d61-8d24-5ab5-9ed8-0b8528260202",
         "indicator--e3f056f1-9680-5f67-be27-948b093c1775",
         "indicator--123a1a82-bc31-5bdb-8383-b8cd83653d82",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
@@ -33,11 +37,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--57934faf-ced6-5037-a851-9f05bda988cf",
+      "created": "2025-05-15T00:00:00.000Z",
+      "modified": "2025-05-15T00:00:00.000Z",
+      "name": "580d7a5fdf78dd3e720b2ce772dc77e9",
+      "pattern": "[file:hashes.MD5 = '580d7a5fdf78dd3e720b2ce772dc77e9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--1ca51065-beb2-5824-9b7a-a4d9173f01f2",
       "created": "2025-05-15T00:00:00.000Z",
       "modified": "2025-05-15T00:00:00.000Z",
       "name": "7047efbd15b20086933a3e41f23252d3f8b049b913b2c05af520a3233368f700",
       "pattern": "[file:hashes.'SHA-256' = '7047efbd15b20086933a3e41f23252d3f8b049b913b2c05af520a3233368f700']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--67e63f6e-555a-51e6-92fb-a7f8f52e01f0",
+      "created": "2025-05-15T00:00:00.000Z",
+      "modified": "2025-05-15T00:00:00.000Z",
+      "name": "7ec88818697623a0130b1de42fa31335",
+      "pattern": "[file:hashes.MD5 = '7ec88818697623a0130b1de42fa31335']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0921be6-c5f2-5bc7-8d43-2cc66f168168",
+      "created": "2025-05-15T00:00:00.000Z",
+      "modified": "2025-05-15T00:00:00.000Z",
+      "name": "DATA_CONF",
+      "pattern": "[file:name = 'DATA_CONF']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45cb0d61-8d24-5ab5-9ed8-0b8528260202",
+      "created": "2025-05-15T00:00:00.000Z",
+      "modified": "2025-05-15T00:00:00.000Z",
+      "name": "config.dat",
+      "pattern": "[file:name = 'config.dat']",
       "pattern_type": "stix",
       "valid_from": "2025-05-15T00:00:00.000Z"
     },

@@ -12,9 +12,81 @@
       "published": "2025-08-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--e4de8f1c-967b-5e6f-921a-08111af47d72",
+        "indicator--de1b7577-3742-5732-966f-fe6a64b55a8d",
+        "indicator--2286d60d-a6aa-5f5f-b264-6455c2458fdc",
+        "indicator--18912f88-769c-5016-aa7a-6e0e52f71841",
+        "indicator--639789f9-dde9-556e-8f02-cd270e55e751",
+        "indicator--5c107c1b-7fc2-502b-b846-80617c7de425",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e4de8f1c-967b-5e6f-921a-08111af47d72",
+      "created": "2025-08-22T00:00:00.000Z",
+      "modified": "2025-08-22T00:00:00.000Z",
+      "name": "ChromeUpdate.exe",
+      "pattern": "[file:name = 'ChromeUpdate.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de1b7577-3742-5732-966f-fe6a64b55a8d",
+      "created": "2025-08-22T00:00:00.000Z",
+      "modified": "2025-08-22T00:00:00.000Z",
+      "name": "Code.txt",
+      "pattern": "[file:name = 'Code.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2286d60d-a6aa-5f5f-b264-6455c2458fdc",
+      "created": "2025-08-22T00:00:00.000Z",
+      "modified": "2025-08-22T00:00:00.000Z",
+      "name": "HncUpdateTray.exe",
+      "pattern": "[file:name = 'HncUpdateTray.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--18912f88-769c-5016-aa7a-6e0e52f71841",
+      "created": "2025-08-22T00:00:00.000Z",
+      "modified": "2025-08-22T00:00:00.000Z",
+      "name": "Uso1Config.conf",
+      "pattern": "[file:name = 'Uso1Config.conf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--639789f9-dde9-556e-8f02-cd270e55e751",
+      "created": "2025-08-22T00:00:00.000Z",
+      "modified": "2025-08-22T00:00:00.000Z",
+      "name": "aa2c1910a15aed642f0daf7ef8e38699",
+      "pattern": "[file:hashes.MD5 = 'aa2c1910a15aed642f0daf7ef8e38699']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c107c1b-7fc2-502b-b846-80617c7de425",
+      "created": "2025-08-22T00:00:00.000Z",
+      "modified": "2025-08-22T00:00:00.000Z",
+      "name": "ut_happy(x64).dll",
+      "pattern": "[file:name = 'ut_happy(x64).dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-22T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

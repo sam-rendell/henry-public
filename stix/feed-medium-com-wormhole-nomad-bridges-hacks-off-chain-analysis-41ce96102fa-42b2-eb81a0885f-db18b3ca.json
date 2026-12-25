@@ -11,7 +11,32 @@
       "name": "Wormhole & Nomad Bridges hacks off-chain analysis.",
       "published": "2023-12-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--125e22b8-0fef-5e8c-9d48-a620e1481f0e" ]
+      "object_refs": [
+        "indicator--c0374348-d297-5f44-8151-7f7ba91ddd38",
+        "indicator--faba4461-30a9-5c31-a9d9-b1c950907a82"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c0374348-d297-5f44-8151-7f7ba91ddd38",
+      "created": "2023-12-10T00:00:00.000Z",
+      "modified": "2023-12-10T00:00:00.000Z",
+      "name": "https://github.com/charles-grey",
+      "pattern": "[url:value = 'https://github.com/charles-grey']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--faba4461-30a9-5c31-a9d9-b1c950907a82",
+      "created": "2023-12-10T00:00:00.000Z",
+      "modified": "2023-12-10T00:00:00.000Z",
+      "name": "https://github.com/njk-64",
+      "pattern": "[url:value = 'https://github.com/njk-64']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-10T00:00:00.000Z"
     }
   ]
 }

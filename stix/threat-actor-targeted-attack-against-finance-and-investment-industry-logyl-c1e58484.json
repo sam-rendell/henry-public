@@ -12,8 +12,32 @@
       "published": "2021-11-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ecbed855-a219-5bec-9403-72ac9336f2f1",
+        "indicator--45799d8a-4b78-5467-83bb-734a4cd73da9",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ecbed855-a219-5bec-9403-72ac9336f2f1",
+      "created": "2021-11-04T00:00:00.000Z",
+      "modified": "2021-11-04T00:00:00.000Z",
+      "name": "be17fdbe8d7e674ec397cd457dda1b78824ed6597cdef665d1adbf31eaf58d66",
+      "pattern": "[file:hashes.'SHA-256' = 'be17fdbe8d7e674ec397cd457dda1b78824ed6597cdef665d1adbf31eaf58d66']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45799d8a-4b78-5467-83bb-734a4cd73da9",
+      "created": "2021-11-04T00:00:00.000Z",
+      "modified": "2021-11-04T00:00:00.000Z",
+      "name": "https://lundbergs.cc/6cjmh0mczuykox148kbxttlm5ocfa2y3cyjcdv3zrxlswb5hs1boyw==",
+      "pattern": "[url:value = 'https://lundbergs.cc/6cjmh0mczuykox148kbxttlm5ocfa2y3cyjcdv3zrxlswb5hs1boyw==']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-04T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

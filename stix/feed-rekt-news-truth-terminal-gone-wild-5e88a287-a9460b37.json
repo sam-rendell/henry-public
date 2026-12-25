@@ -11,7 +11,32 @@
       "name": "Rekt - Truth Terminal Gone Wild",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a0c46c42-1001-51ba-9bd2-a58615ff0ce1" ]
+      "object_refs": [
+        "indicator--38cdc93f-6dd9-53bd-9629-c3afb56406dc",
+        "indicator--a5a5cdca-dbb4-5ccc-89ee-96df388a985c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38cdc93f-6dd9-53bd-9629-c3afb56406dc",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "5R4RJojpoKNwBcJNgVYGtwXdmhyEHWXGDBQqUnSpLfcW",
+      "pattern": "[x-cryptocurrency-wallet:address = '5R4RJojpoKNwBcJNgVYGtwXdmhyEHWXGDBQqUnSpLfcW']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5a5cdca-dbb4-5ccc-89ee-96df388a985c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "rgPyefcNqJCsJj1wrWhdQqHVphVWFXLqU5wtiFStBEN",
+      "pattern": "[x-cryptocurrency-wallet:address = 'rgPyefcNqJCsJj1wrWhdQqHVphVWFXLqU5wtiFStBEN']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

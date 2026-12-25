@@ -11,7 +11,44 @@
       "name": "feed-raw-githubusercontent-com-goldpesa-exp-0a5c3e14",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3cc20b4a-858c-5f71-80ee-bae8ae4cc3c4" ]
+      "object_refs": [
+        "indicator--c6c9b2b3-a303-57d4-9ea8-e85f35c4038f",
+        "indicator--8db465fa-7fba-511e-a707-163daff3cd66",
+        "indicator--4c806566-c433-55cf-a064-2cf11f6e73a9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6c9b2b3-a303-57d4-9ea8-e85f35c4038f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x3d69591a3868fe77b531187486862c459cce4e86",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3d69591a3868fe77b531187486862c459cce4e86']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8db465fa-7fba-511e-a707-163daff3cd66",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x4a5fd2e9357cc87df4cd6a1808174dbc8646899f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4a5fd2e9357cc87df4cd6a1808174dbc8646899f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4c806566-c433-55cf-a064-2cf11f6e73a9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x5c1febd5047c2a15c37988b6abd5c8b984236dddf6fd24eed96b0f43951ad2c9",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x5c1febd5047c2a15c37988b6abd5c8b984236dddf6fd24eed96b0f43951ad2c9']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

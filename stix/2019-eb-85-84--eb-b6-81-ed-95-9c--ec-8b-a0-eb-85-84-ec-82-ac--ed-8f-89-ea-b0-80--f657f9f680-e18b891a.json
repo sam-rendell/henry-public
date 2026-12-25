@@ -12,8 +12,56 @@
       "published": "2019-01-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--72de997d-6bff-5936-9494-5b05155ed2a1",
+        "indicator--1a156099-4c41-5bb8-b92f-af1502e0a988",
+        "indicator--daeec72d-a468-5bb2-a30e-3e96d2dab889",
+        "indicator--a53054fa-3f50-5b8b-a0a9-856e9c8d8301",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72de997d-6bff-5936-9494-5b05155ed2a1",
+      "created": "2019-01-03T00:00:00.000Z",
+      "modified": "2019-01-03T00:00:00.000Z",
+      "name": "HncChecker.dll",
+      "pattern": "[file:name = 'HncChecker.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a156099-4c41-5bb8-b92f-af1502e0a988",
+      "created": "2019-01-03T00:00:00.000Z",
+      "modified": "2019-01-03T00:00:00.000Z",
+      "name": "serial.info",
+      "pattern": "[domain-name:value = 'serial.info']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--daeec72d-a468-5bb2-a30e-3e96d2dab889",
+      "created": "2019-01-03T00:00:00.000Z",
+      "modified": "2019-01-03T00:00:00.000Z",
+      "name": "status.dat",
+      "pattern": "[file:name = 'status.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a53054fa-3f50-5b8b-a0a9-856e9c8d8301",
+      "created": "2019-01-03T00:00:00.000Z",
+      "modified": "2019-01-03T00:00:00.000Z",
+      "name": "userdata.cab",
+      "pattern": "[file:name = 'userdata.cab']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-03T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

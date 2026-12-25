@@ -11,7 +11,44 @@
       "name": "Cracking the Code: Unveiling the Deceptive ‘Angel Drainer’ Phishing Gang",
       "published": "2023-10-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--373539fe-28e8-52ee-8216-1ad2ad05167b" ]
+      "object_refs": [
+        "indicator--1888b813-5017-54a4-8903-353fd329c8dd",
+        "indicator--6f54de41-c912-5450-9ea4-7602c7edad16",
+        "indicator--ff7badcc-c6f0-5d23-8886-cf9f67e54299"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1888b813-5017-54a4-8903-353fd329c8dd",
+      "created": "2023-10-17T00:00:00.000Z",
+      "modified": "2023-10-17T00:00:00.000Z",
+      "name": "0x00002644e79602f056b03235106a9963826d0000",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x00002644e79602f056b03235106a9963826d0000']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f54de41-c912-5450-9ea4-7602c7edad16",
+      "created": "2023-10-17T00:00:00.000Z",
+      "modified": "2023-10-17T00:00:00.000Z",
+      "name": "0xe995269255777303ea6800ba0351c055c0c264b8",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe995269255777303ea6800ba0351c055c0c264b8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff7badcc-c6f0-5d23-8886-cf9f67e54299",
+      "created": "2023-10-17T00:00:00.000Z",
+      "modified": "2023-10-17T00:00:00.000Z",
+      "name": "unsiwap.app.se.net",
+      "pattern": "[domain-name:value = 'unsiwap.app.se.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-17T00:00:00.000Z"
     }
   ]
 }

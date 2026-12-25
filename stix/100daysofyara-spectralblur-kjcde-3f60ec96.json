@@ -12,6 +12,7 @@
       "published": "2024-01-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--c3652cf9-1e88-57df-b562-e10271da96c8",
         "indicator--4a5ddace-4ac7-5b57-976c-1ffc8ef0043e",
         "indicator--9fc22068-3a9d-5367-8320-e2a1a873aa99",
         "indicator--88ebcd33-add9-5e05-b5e4-359790f51c4b",
@@ -24,6 +25,17 @@
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3652cf9-1e88-57df-b562-e10271da96c8",
+      "created": "2024-01-03T00:00:00.000Z",
+      "modified": "2024-01-03T00:00:00.000Z",
+      "name": ".macshare",
+      "pattern": "[file:name = '.macshare']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-03T00:00:00.000Z"
     },
     {
       "type": "indicator",

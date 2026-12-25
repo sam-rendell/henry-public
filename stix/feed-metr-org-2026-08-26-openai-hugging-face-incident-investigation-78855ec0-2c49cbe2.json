@@ -11,7 +11,32 @@
       "name": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
       "published": "2026-08-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3b2a41fa-2004-5152-bf4a-8643fde0d518" ]
+      "object_refs": [
+        "indicator--426feec6-62cc-530e-aa51-4c01b1ad8935",
+        "indicator--fc7ea838-1a92-549a-92cb-ea3cb8027b18"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--426feec6-62cc-530e-aa51-4c01b1ad8935",
+      "created": "2026-08-26T00:00:00.000Z",
+      "modified": "2026-08-26T00:00:00.000Z",
+      "name": ".huggingface.yaml",
+      "pattern": "[file:name = '.huggingface.yaml']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc7ea838-1a92-549a-92cb-ea3cb8027b18",
+      "created": "2026-08-26T00:00:00.000Z",
+      "modified": "2026-08-26T00:00:00.000Z",
+      "name": "zzANSWER",
+      "pattern": "[file:name = 'zzANSWER']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-26T00:00:00.000Z"
     }
   ]
 }

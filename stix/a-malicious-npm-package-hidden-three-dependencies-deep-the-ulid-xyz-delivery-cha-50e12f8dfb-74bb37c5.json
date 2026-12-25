@@ -12,10 +12,12 @@
       "published": "2026-09-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ca42928a-a6e9-5ee5-849f-05a4a0600a1a",
         "indicator--17e75522-2bb3-56cb-a5aa-f01027f80b8e",
         "indicator--ef9a8158-a6ef-5a5e-96ee-77bf266daa34",
         "indicator--5fa2ba45-d213-5784-b107-661698fec1f7",
         "indicator--1ee6e5fe-b646-53bd-b3c6-2396adfe75ea",
+        "indicator--e2764dd5-c5a5-53ca-8c08-701e2fdabb3b",
         "indicator--ab8b43af-9887-53bc-a072-163f7370b9a9",
         "indicator--6030d6ff-0ece-5f40-a0d7-7be5bd520313",
         "indicator--9308ac89-f819-5bcd-8ec3-1273ddec54e2",
@@ -25,6 +27,17 @@
         "indicator--7d2f8cc6-9ad0-537e-b196-18c07fc54a59",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca42928a-a6e9-5ee5-849f-05a4a0600a1a",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": ".pkg-agent.lock",
+      "pattern": "[file:name = '.pkg-agent.lock']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -67,6 +80,17 @@
       "modified": "2026-09-01T00:00:00.000Z",
       "name": "95.216.232.162",
       "pattern": "[ipv4-addr:value = '95.216.232.162']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2764dd5-c5a5-53ca-8c08-701e2fdabb3b",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "MicrosoftSystem64.vbs",
+      "pattern": "[file:name = 'MicrosoftSystem64.vbs']",
       "pattern_type": "stix",
       "valid_from": "2026-09-01T00:00:00.000Z"
     },

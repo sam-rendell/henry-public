@@ -11,7 +11,32 @@
       "name": "Dropping Files on a Domain Controller Using CVE-2021-43893",
       "published": "2025-06-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--beb1b5ab-6950-577a-a14e-d1b99ce3db49" ]
+      "object_refs": [
+        "indicator--e34dfa81-ea65-540b-9736-5e69af504ada",
+        "indicator--5e120927-9154-55bb-b4e2-c50b300e354b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e34dfa81-ea65-540b-9736-5e69af504ada",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "cdpsgshims.dll",
+      "pattern": "[file:name = 'cdpsgshims.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e120927-9154-55bb-b4e2-c50b300e354b",
+      "created": "2025-06-02T00:00:00.000Z",
+      "modified": "2025-06-02T00:00:00.000Z",
+      "name": "fveapi.dll",
+      "pattern": "[file:name = 'fveapi.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-02T00:00:00.000Z"
     }
   ]
 }

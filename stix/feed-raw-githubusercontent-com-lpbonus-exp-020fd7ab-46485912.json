@@ -11,7 +11,44 @@
       "name": "feed-raw-githubusercontent-com-lpbonus-exp-020fd7ab",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4bda6e2c-62e3-58e1-9936-5ea561014286" ]
+      "object_refs": [
+        "indicator--5664d8b4-80d1-5e4c-b25d-26746634a12d",
+        "indicator--a197df1b-2b23-598c-86f1-ad0af5293ec6",
+        "indicator--d7a71c0c-87f7-5ce7-93ff-5e9496bf0296"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5664d8b4-80d1-5e4c-b25d-26746634a12d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xa8607269686b6c15fc2eb84f4044f9ade2b143c7",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa8607269686b6c15fc2eb84f4044f9ade2b143c7']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a197df1b-2b23-598c-86f1-ad0af5293ec6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xb6fff29dd2b5423a159e50877fc4af7a54e76f7a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb6fff29dd2b5423a159e50877fc4af7a54e76f7a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7a71c0c-87f7-5ce7-93ff-5e9496bf0296",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xecac1563bbb76fb8fefb4a7da4592260a8c1ddde21d7da62b78a9e3769808e6b",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xecac1563bbb76fb8fefb4a7da4592260a8c1ddde21d7da62b78a9e3769808e6b']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

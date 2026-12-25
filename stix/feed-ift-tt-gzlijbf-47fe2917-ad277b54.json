@@ -11,7 +11,32 @@
       "name": "The Insecure IoT Cloud Strikes Again: RCE on Ruijie Cloud-Connected Devices",
       "published": "2024-12-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--48d7ebff-1bfc-5059-b1b1-359f94e4f7ad" ]
+      "object_refs": [
+        "indicator--bbd9880a-7963-519b-97b7-34c432f97f6b",
+        "indicator--74e0c88a-3ba3-5d53-b581-9fdb8ed2406b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbd9880a-7963-519b-97b7-34c432f97f6b",
+      "created": "2024-12-12T00:00:00.000Z",
+      "modified": "2024-12-12T00:00:00.000Z",
+      "name": "mqlink.elf",
+      "pattern": "[file:name = 'mqlink.elf']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74e0c88a-3ba3-5d53-b581-9fdb8ed2406b",
+      "created": "2024-12-12T00:00:00.000Z",
+      "modified": "2024-12-12T00:00:00.000Z",
+      "name": "rg-upgrade-crypto",
+      "pattern": "[file:name = 'rg-upgrade-crypto']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-12T00:00:00.000Z"
     }
   ]
 }

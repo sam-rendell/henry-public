@@ -12,9 +12,21 @@
       "published": "2017-05-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--617918cb-a84e-5d8d-a571-68990ae16084",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--617918cb-a84e-5d8d-a571-68990ae16084",
+      "created": "2017-05-31T00:00:00.000Z",
+      "modified": "2017-05-31T00:00:00.000Z",
+      "name": "win_fw.dll",
+      "pattern": "[file:name = 'win_fw.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-31T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

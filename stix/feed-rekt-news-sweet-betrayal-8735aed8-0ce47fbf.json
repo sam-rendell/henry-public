@@ -11,7 +11,68 @@
       "name": "Rekt - Sweet Betrayal",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--da19881f-808f-5826-a677-f3a543aaf0c1" ]
+      "object_refs": [
+        "indicator--bba3696f-a93b-5c5b-b4c5-8a187b3a55b4",
+        "indicator--7b13d199-3cc7-590e-95b9-add04ab4b3d5",
+        "indicator--7231c0ca-fed5-50bf-97db-6edca01b3ef4",
+        "indicator--a0630c79-aa23-52a7-8b95-120b4a5a2e41",
+        "indicator--7de23ca8-e563-5eee-8a22-4d62a900c83a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bba3696f-a93b-5c5b-b4c5-8a187b3a55b4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x16dd5dbbf1a3dbd2213736affc16c938f46e81654600c013f31c99cfd2cc5b19",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x16dd5dbbf1a3dbd2213736affc16c938f46e81654600c013f31c99cfd2cc5b19']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b13d199-3cc7-590e-95b9-add04ab4b3d5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x655e2488e1f116be4020dc37aebf9895e074c33e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x655e2488e1f116be4020dc37aebf9895e074c33e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7231c0ca-fed5-50bf-97db-6edca01b3ef4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x7122c91049511b58a14ce2ce10f1acf318cc51d0",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x7122c91049511b58a14ce2ce10f1acf318cc51d0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0630c79-aa23-52a7-8b95-120b4a5a2e41",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xd183f2bbf8b28d9fec8367cb06fe72b88778c86b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xd183f2bbf8b28d9fec8367cb06fe72b88778c86b']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7de23ca8-e563-5eee-8a22-4d62a900c83a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xedd0305fa4d8941be31aa3b69d36d05c514262b1092dc876da3763a879a7764f",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xedd0305fa4d8941be31aa3b69d36d05c514262b1092dc876da3763a879a7764f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

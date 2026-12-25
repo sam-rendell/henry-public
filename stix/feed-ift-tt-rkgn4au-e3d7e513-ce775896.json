@@ -30,6 +30,7 @@
         "indicator--e3656456-b29b-5f1f-a6ef-d408078cf770",
         "indicator--ec96da88-3651-584b-90e9-963958b40563",
         "indicator--5504d368-3e45-5fe3-9644-3940160930ec",
+        "indicator--8a945290-54da-5437-aba2-00b59a2f239d",
         "indicator--97c01cc0-7cb9-55b3-8503-7f6cd167e236",
         "indicator--01141c40-ae13-5e34-888e-574b94852792",
         "indicator--edc37b06-7821-5ae7-973b-d78afea662ce",
@@ -43,6 +44,8 @@
         "indicator--d6f8361b-5bde-5fe5-9a04-54534b035799",
         "indicator--daf3e091-4e2a-5ecd-8627-577c47e541cc",
         "indicator--12e02b3f-62e7-502d-bd06-6289ef0495dc",
+        "indicator--8d4ecb13-c3d9-5510-9c90-008dc939afe6",
+        "indicator--f725482a-d3d9-537a-9618-cce2c1f4519d",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
@@ -248,6 +251,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--8a945290-54da-5437-aba2-00b59a2f239d",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "Python3127",
+      "pattern": "[file:name = 'Python3127']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--97c01cc0-7cb9-55b3-8503-7f6cd167e236",
       "created": "2026-10-20T00:00:00.000Z",
       "modified": "2026-10-20T00:00:00.000Z",
@@ -385,6 +399,28 @@
       "modified": "2026-10-20T00:00:00.000Z",
       "name": "fb6c0c316dc0c3c3313b2cc77aef7320",
       "pattern": "[file:hashes.MD5 = 'fb6c0c316dc0c3c3313b2cc77aef7320']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d4ecb13-c3d9-5510-9c90-008dc939afe6",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "get-pip.py",
+      "pattern": "[file:name = 'get-pip.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f725482a-d3d9-537a-9618-cce2c1f4519d",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "tmp7A863DD1.tmp",
+      "pattern": "[file:name = 'tmp7A863DD1.tmp']",
       "pattern_type": "stix",
       "valid_from": "2026-10-20T00:00:00.000Z"
     },

@@ -12,9 +12,27 @@
       "published": "2026-05-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--3e7e042a-3a33-504b-9146-0dc91c5219df",
         "indicator--2ab9493e-eeea-5e8c-a4c8-f63f2b65d235",
+        "indicator--8e84d8a2-2baf-5dd0-b320-b6ea5f53e311",
+        "indicator--b1c52ec5-9e46-5286-ba72-2f11b1af7fa8",
+        "indicator--b859a654-2725-56f3-9141-18114ed8a30d",
+        "indicator--11371856-e9ca-5dae-97d0-2f166a3cdc04",
+        "indicator--f536d17e-bc8f-5aaf-b197-0e5c64f5c619",
+        "indicator--0bc6ade2-a050-5aa9-b8b3-7054f86c9486",
         "indicator--d95d26f6-55d4-54c1-8dff-f8e5a83c7101"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e7e042a-3a33-504b-9146-0dc91c5219df",
+      "created": "2026-05-03T00:00:00.000Z",
+      "modified": "2026-05-03T00:00:00.000Z",
+      "name": "10b40185106eb3760cb71c46117aa0bf",
+      "pattern": "[file:hashes.MD5 = '10b40185106eb3760cb71c46117aa0bf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-03T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +42,72 @@
       "modified": "2026-05-03T00:00:00.000Z",
       "name": "6e36060854006f9ed029ab7547f4478f0486ba5256ce9cc9027248882deebdc7",
       "pattern": "[file:hashes.'SHA-256' = '6e36060854006f9ed029ab7547f4478f0486ba5256ce9cc9027248882deebdc7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e84d8a2-2baf-5dd0-b320-b6ea5f53e311",
+      "created": "2026-05-03T00:00:00.000Z",
+      "modified": "2026-05-03T00:00:00.000Z",
+      "name": "NovaCX_Agency_Updated_2026047_091100_version_1_8.docx",
+      "pattern": "[file:name = 'NovaCX_Agency_Updated_2026047_091100_version_1_8.docx']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1c52ec5-9e46-5286-ba72-2f11b1af7fa8",
+      "created": "2026-05-03T00:00:00.000Z",
+      "modified": "2026-05-03T00:00:00.000Z",
+      "name": "NovaCX_Agency_Updated_2026047_091100_version_1_8.docx.lnk",
+      "pattern": "[file:name = 'NovaCX_Agency_Updated_2026047_091100_version_1_8.docx.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b859a654-2725-56f3-9141-18114ed8a30d",
+      "created": "2026-05-03T00:00:00.000Z",
+      "modified": "2026-05-03T00:00:00.000Z",
+      "name": "c2d2332b2bf0fecbea7da05792a61da979499b21",
+      "pattern": "[file:hashes.'SHA-1' = 'c2d2332b2bf0fecbea7da05792a61da979499b21']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11371856-e9ca-5dae-97d0-2f166a3cdc04",
+      "created": "2026-05-03T00:00:00.000Z",
+      "modified": "2026-05-03T00:00:00.000Z",
+      "name": "http://totalmassage.site/heartbeats/res/bb.php",
+      "pattern": "[url:value = 'http://totalmassage.site/heartbeats/res/bb.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f536d17e-bc8f-5aaf-b197-0e5c64f5c619",
+      "created": "2026-05-03T00:00:00.000Z",
+      "modified": "2026-05-03T00:00:00.000Z",
+      "name": "http://totalmassage.site/heartbeats/res/post_proc.php?fpath=a.ps1",
+      "pattern": "[url:value = 'http://totalmassage.site/heartbeats/res/post_proc.php?fpath=a.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0bc6ade2-a050-5aa9-b8b3-7054f86c9486",
+      "created": "2026-05-03T00:00:00.000Z",
+      "modified": "2026-05-03T00:00:00.000Z",
+      "name": "sys_cache_1777652462.bat",
+      "pattern": "[file:name = 'sys_cache_1777652462.bat']",
       "pattern_type": "stix",
       "valid_from": "2026-05-03T00:00:00.000Z"
     },

@@ -11,7 +11,176 @@
       "name": "Ryuk Ransomware: History, Timeline, and Adversary Simulation",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--05705a82-a337-5e86-a869-8137f73fd014" ]
+      "object_refs": [
+        "indicator--19911e7d-5abd-5df1-8d84-caa51acb71d2",
+        "indicator--bc1d01fa-22bd-5376-ae99-6f5579a51833",
+        "indicator--128bc1d7-5f9b-5d2c-b015-566e7a27ca07",
+        "indicator--216e788f-fc03-5948-a9b4-84b23bea6b14",
+        "indicator--12d4fc98-dd8d-5a2e-8c76-40cf2417b35c",
+        "indicator--e3cf54e7-a9fc-5987-bd17-08935857473b",
+        "indicator--cfde0082-bb5c-593b-b3e0-5298464fdcef",
+        "indicator--c2bb1c34-538d-545d-9ef3-a7876596f489",
+        "indicator--7edccaec-370e-5cc9-8edf-0aa96784dffd",
+        "indicator--7e9734b5-e2de-517a-8f6e-f4cb02b1d12c",
+        "indicator--c402a86c-2b44-560a-ac54-c560878a6492",
+        "indicator--c065bded-8814-546a-bdca-27eaf0688ca5",
+        "indicator--8f59448a-27d4-5848-8d7f-03836c004b52",
+        "indicator--ddd4bc4a-e9bd-55ee-b5ba-5c72a0afd0b5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19911e7d-5abd-5df1-8d84-caa51acb71d2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "1WayneEvenson@protonmail.com",
+      "pattern": "[email-addr:value = '1WayneEvenson@protonmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc1d01fa-22bd-5376-ae99-6f5579a51833",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "23f8aa94ffb3c08a62735fe7fee5799880a8f322ce1d55ec49a13a3f85312db2",
+      "pattern": "[file:hashes.'SHA-256' = '23f8aa94ffb3c08a62735fe7fee5799880a8f322ce1d55ec49a13a3f85312db2']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--128bc1d7-5f9b-5d2c-b015-566e7a27ca07",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "2WayneEvenson@tutanota.com",
+      "pattern": "[email-addr:value = '2WayneEvenson@tutanota.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--216e788f-fc03-5948-a9b4-84b23bea6b14",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "8f368b029a3a5517cb133529274834585d087a2d3a5875d03ea38e5774019c8a",
+      "pattern": "[file:hashes.'SHA-256' = '8f368b029a3a5517cb133529274834585d087a2d3a5875d03ea38e5774019c8a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12d4fc98-dd8d-5a2e-8c76-40cf2417b35c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "RyukReadMe.html",
+      "pattern": "[file:name = 'RyukReadMe.html']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3cf54e7-a9fc-5987-bd17-08935857473b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "RyukReadMe.txt",
+      "pattern": "[file:name = 'RyukReadMe.txt']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfde0082-bb5c-593b-b3e0-5298464fdcef",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "adfind.exe",
+      "pattern": "[file:name = 'adfind.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2bb1c34-538d-545d-9ef3-a7876596f489",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cfdc2cb47ef3d2396307c487fc3c9fe55b3802b2e570bee9aea4ab1e4ed2ec28",
+      "pattern": "[file:hashes.'SHA-256' = 'cfdc2cb47ef3d2396307c487fc3c9fe55b3802b2e570bee9aea4ab1e4ed2ec28']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7edccaec-370e-5cc9-8edf-0aa96784dffd",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cliffordgolden93@protonmail.com",
+      "pattern": "[email-addr:value = 'cliffordgolden93@protonmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e9734b5-e2de-517a-8f6e-f4cb02b1d12c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cliffordgolden93@tutanota.com",
+      "pattern": "[email-addr:value = 'cliffordgolden93@tutanota.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c402a86c-2b44-560a-ac54-c560878a6492",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/f94a5d298a1b4c5dfb1f30a246d9c73d13b22888/Recon/PowerView.ps1",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/f94a5d298a1b4c5dfb1f30a246d9c73d13b22888/Recon/PowerView.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c065bded-8814-546a-bdca-27eaf0688ca5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "kill.bat",
+      "pattern": "[file:name = 'kill.bat']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f59448a-27d4-5848-8d7f-03836c004b52",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "kurtschweickardt@protonmail.com",
+      "pattern": "[email-addr:value = 'kurtschweickardt@protonmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddd4bc4a-e9bd-55ee-b5ba-5c72a0afd0b5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "kurtschweickardt@tutanota.com",
+      "pattern": "[email-addr:value = 'kurtschweickardt@tutanota.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

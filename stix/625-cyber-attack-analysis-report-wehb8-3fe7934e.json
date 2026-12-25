@@ -11,7 +11,56 @@
       "name": "6.25 Cyber Attack Analysis Report",
       "published": "2013-06-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a7004ee7-58eb-5dbd-a9d8-1b9d4ae3ea3f" ]
+      "object_refs": [
+        "indicator--86d27d47-65aa-5640-8b64-ed14d0d37e03",
+        "indicator--80249708-8177-5dd0-afee-d544700cc0fd",
+        "indicator--38e0d45c-39ef-56f6-92f3-a4bc2e688bde",
+        "indicator--b5159761-89d3-5626-b022-fc3c3fa834c8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86d27d47-65aa-5640-8b64-ed14d0d37e03",
+      "created": "2013-06-26T00:00:00.000Z",
+      "modified": "2013-06-26T00:00:00.000Z",
+      "name": "http://webmail.genesyshost.com/mail/images/ct.jpg",
+      "pattern": "[url:value = 'http://webmail.genesyshost.com/mail/images/ct.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2013-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80249708-8177-5dd0-afee-d544700cc0fd",
+      "created": "2013-06-26T00:00:00.000Z",
+      "modified": "2013-06-26T00:00:00.000Z",
+      "name": "http://www.hostmypic.net/pictures/e02947e8573918c1d887e04e2e0b1570.jpg",
+      "pattern": "[url:value = 'http://www.hostmypic.net/pictures/e02947e8573918c1d887e04e2e0b1570.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2013-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38e0d45c-39ef-56f6-92f3-a4bc2e688bde",
+      "created": "2013-06-26T00:00:00.000Z",
+      "modified": "2013-06-26T00:00:00.000Z",
+      "name": "webmail.genesyshost.com",
+      "pattern": "[domain-name:value = 'webmail.genesyshost.com']",
+      "pattern_type": "stix",
+      "valid_from": "2013-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5159761-89d3-5626-b022-fc3c3fa834c8",
+      "created": "2013-06-26T00:00:00.000Z",
+      "modified": "2013-06-26T00:00:00.000Z",
+      "name": "www.hostmypic.net",
+      "pattern": "[domain-name:value = 'www.hostmypic.net']",
+      "pattern_type": "stix",
+      "valid_from": "2013-06-26T00:00:00.000Z"
     }
   ]
 }

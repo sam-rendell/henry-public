@@ -11,7 +11,44 @@
       "name": "XSS.IS Silenced! Inside the investigation that shut down one of cybercrime&#8217;s most feared bazaars.",
       "published": "2025-07-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e7831c2f-d3b9-5c85-a79b-a182c5a7cd58" ]
+      "object_refs": [
+        "indicator--c8b4a708-6dc1-541b-8019-344d679df210",
+        "indicator--d8955542-2bc6-5813-a73c-3108f6f0e742",
+        "indicator--fc3c5395-5500-5bab-ac67-ca004fd73183"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c8b4a708-6dc1-541b-8019-344d679df210",
+      "created": "2025-07-24T00:00:00.000Z",
+      "modified": "2025-07-24T00:00:00.000Z",
+      "name": "thesecure.biz",
+      "pattern": "[domain-name:value = 'thesecure.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8955542-2bc6-5813-a73c-3108f6f0e742",
+      "created": "2025-07-24T00:00:00.000Z",
+      "modified": "2025-07-24T00:00:00.000Z",
+      "name": "xss.is",
+      "pattern": "[domain-name:value = 'xss.is']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc3c5395-5500-5bab-ac67-ca004fd73183",
+      "created": "2025-07-24T00:00:00.000Z",
+      "modified": "2025-07-24T00:00:00.000Z",
+      "name": "xss.si",
+      "pattern": "[domain-name:value = 'xss.si']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-24T00:00:00.000Z"
     }
   ]
 }

@@ -12,11 +12,35 @@
       "published": "2020-02-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--8053d15d-0be8-5e1e-9ad9-8f560a26c471",
+        "indicator--ba1dd871-ee25-55e8-b4ff-349aad0ad888",
         "indicator--5d93f62d-3348-5b79-aa8a-7bd276884e76",
         "indicator--e652d38b-ea9d-584a-826b-64a12b9cc6ca",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8053d15d-0be8-5e1e-9ad9-8f560a26c471",
+      "created": "2020-02-25T00:00:00.000Z",
+      "modified": "2020-02-25T00:00:00.000Z",
+      "name": "7b2f8c43b4c92fb2add9fce264e92668dac2530493c51c5d6b45dcb764e208ed",
+      "pattern": "[file:hashes.'SHA-256' = '7b2f8c43b4c92fb2add9fce264e92668dac2530493c51c5d6b45dcb764e208ed']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba1dd871-ee25-55e8-b4ff-349aad0ad888",
+      "created": "2020-02-25T00:00:00.000Z",
+      "modified": "2020-02-25T00:00:00.000Z",
+      "name": "crss.exe",
+      "pattern": "[file:name = 'crss.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-25T00:00:00.000Z"
     },
     {
       "type": "indicator",

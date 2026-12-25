@@ -12,8 +12,44 @@
       "published": "2026-01-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--838e2324-5550-5ba9-bfc7-a8e1408cb068",
+        "indicator--758b271b-eb10-5ed9-99cf-05740597e58d",
+        "indicator--4dc41715-6ef6-55f0-8445-3bf677678124",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--838e2324-5550-5ba9-bfc7-a8e1408cb068",
+      "created": "2026-01-28T00:00:00.000Z",
+      "modified": "2026-01-28T00:00:00.000Z",
+      "name": "toy01.dat",
+      "pattern": "[file:name = 'toy01.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--758b271b-eb10-5ed9-99cf-05740597e58d",
+      "created": "2026-01-28T00:00:00.000Z",
+      "modified": "2026-01-28T00:00:00.000Z",
+      "name": "toy02.dat",
+      "pattern": "[file:name = 'toy02.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4dc41715-6ef6-55f0-8445-3bf677678124",
+      "created": "2026-01-28T00:00:00.000Z",
+      "modified": "2026-01-28T00:00:00.000Z",
+      "name": "toy03.bat",
+      "pattern": "[file:name = 'toy03.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-28T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

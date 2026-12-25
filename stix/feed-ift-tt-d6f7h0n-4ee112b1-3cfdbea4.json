@@ -11,7 +11,18 @@
       "name": "CVE-2025-9133: Configuration Exposure via Authorization Bypass",
       "published": "2025-10-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d9b31e99-1e02-52de-9fda-3d05a97c5922" ]
+      "object_refs": [ "indicator--1302a42e-bb7b-5c45-b34c-b4ecfb519d9e" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1302a42e-bb7b-5c45-b34c-b4ecfb519d9e",
+      "created": "2025-10-21T00:00:00.000Z",
+      "modified": "2025-10-21T00:00:00.000Z",
+      "name": "zysh-cgi",
+      "pattern": "[file:name = 'zysh-cgi']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-21T00:00:00.000Z"
     }
   ]
 }

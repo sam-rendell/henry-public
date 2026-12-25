@@ -11,7 +11,44 @@
       "name": "Rekt - Team Finance - REKT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--90dbdc22-b564-5890-a734-17a5f85e441c" ]
+      "object_refs": [
+        "indicator--3875c800-c94f-5aeb-ba26-76b3713f0773",
+        "indicator--6a5d0f46-4b45-5a28-843d-732bc7293e32",
+        "indicator--d9ab99e3-eb51-5310-9e4e-da8467507768"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3875c800-c94f-5aeb-ba26-76b3713f0773",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x161cebb807ac181d5303a4ccec2fc580cc5899fd",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x161cebb807ac181d5303a4ccec2fc580cc5899fd']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a5d0f46-4b45-5a28-843d-732bc7293e32",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xba399a2580785a2ded740f5e30ec89fb3e617e6e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xba399a2580785a2ded740f5e30ec89fb3e617e6e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d9ab99e3-eb51-5310-9e4e-da8467507768",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xcff07c4e6aa9e2fec04daaf5f41d1b10f3adadf4",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xcff07c4e6aa9e2fec04daaf5f41d1b10f3adadf4']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

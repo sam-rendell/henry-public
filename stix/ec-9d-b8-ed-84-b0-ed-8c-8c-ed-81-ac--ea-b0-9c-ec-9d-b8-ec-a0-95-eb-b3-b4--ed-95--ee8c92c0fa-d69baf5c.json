@@ -12,8 +12,44 @@
       "published": "2016-07-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--10393f56-f914-5c04-aaba-048ca5aab0ba",
+        "indicator--9c77eec6-2b75-5b6e-8a48-74d79584760e",
+        "indicator--abdde27a-5ffe-567f-9c6e-a3b7eae3ced3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10393f56-f914-5c04-aaba-048ca5aab0ba",
+      "created": "2016-07-28T00:00:00.000Z",
+      "modified": "2016-07-28T00:00:00.000Z",
+      "name": "7cda69f57b0a224ae544e9d087b8b30118ba1814",
+      "pattern": "[file:hashes.'SHA-1' = '7cda69f57b0a224ae544e9d087b8b30118ba1814']",
+      "pattern_type": "stix",
+      "valid_from": "2016-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c77eec6-2b75-5b6e-8a48-74d79584760e",
+      "created": "2016-07-28T00:00:00.000Z",
+      "modified": "2016-07-28T00:00:00.000Z",
+      "name": "812ce704c92fdf6f5bd07e99dd7897b34138e1a445aa330f62544754a0c794d3",
+      "pattern": "[file:hashes.'SHA-256' = '812ce704c92fdf6f5bd07e99dd7897b34138e1a445aa330f62544754a0c794d3']",
+      "pattern_type": "stix",
+      "valid_from": "2016-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abdde27a-5ffe-567f-9c6e-a3b7eae3ced3",
+      "created": "2016-07-28T00:00:00.000Z",
+      "modified": "2016-07-28T00:00:00.000Z",
+      "name": "eaf1e2b02d9085864a19b53efa4cbbd5",
+      "pattern": "[file:hashes.MD5 = 'eaf1e2b02d9085864a19b53efa4cbbd5']",
+      "pattern_type": "stix",
+      "valid_from": "2016-07-28T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

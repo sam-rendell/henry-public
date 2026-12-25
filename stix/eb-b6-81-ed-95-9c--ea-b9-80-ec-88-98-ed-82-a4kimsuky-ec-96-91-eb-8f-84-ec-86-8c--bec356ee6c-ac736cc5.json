@@ -12,17 +12,57 @@
       "published": "2024-11-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--e353c20b-5bf9-5164-8782-f0151d2ade54",
+        "indicator--87dac26a-2f23-575c-8b53-87620dfc5d77",
+        "indicator--19c11942-5b59-5a94-948c-8ee33cfaf493",
         "indicator--26f15b0d-1db7-51e4-91bf-3655bcf0929f",
         "indicator--09bd06ed-6cdb-5da9-8578-0de2790674a5",
+        "indicator--5835db7f-93c8-52f7-a73f-dfbd08a98103",
         "indicator--0edb9879-f486-5c2f-aefd-6b7f96060dcc",
         "indicator--49258e85-d0b0-55af-9404-85e57c2862a3",
         "indicator--d5781198-85a8-5e16-9761-1265e2f6f136",
         "indicator--9ddd58e2-8646-5d77-a020-73a707e4cdca",
         "indicator--3ef9ff4f-0ca2-5a1d-afd0-33e2f0175de6",
         "indicator--e2219357-ff29-5f09-95e9-8bf7a566fbbe",
+        "indicator--9a796ab4-cb09-52cd-8156-c21bb5378c07",
+        "indicator--28cce9eb-60d9-5278-8efd-71247b641100",
+        "indicator--6f5c4dfd-b7d2-55d8-9bd4-a1a65c63b9db",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e353c20b-5bf9-5164-8782-f0151d2ade54",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "0607online-f.txt",
+      "pattern": "[file:name = '0607online-f.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87dac26a-2f23-575c-8b53-87620dfc5d77",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "0607online-x.txt",
+      "pattern": "[file:name = '0607online-x.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19c11942-5b59-5a94-948c-8ee33cfaf493",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "0607online.pdf",
+      "pattern": "[file:name = '0607online.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -43,6 +83,17 @@
       "modified": "2024-11-27T00:00:00.000Z",
       "name": "adcd2bcd43a6f495facfe31e71d4e2b8",
       "pattern": "[file:hashes.MD5 = 'adcd2bcd43a6f495facfe31e71d4e2b8']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5835db7f-93c8-52f7-a73f-dfbd08a98103",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "chrome.ps1",
+      "pattern": "[file:name = 'chrome.ps1']",
       "pattern_type": "stix",
       "valid_from": "2024-11-27T00:00:00.000Z"
     },
@@ -109,6 +160,39 @@
       "modified": "2024-11-27T00:00:00.000Z",
       "name": "https://dl.dropboxusercontent.com/scl/fi/g5gd7cl9g07slntq91qys/0607online-x.txt?rlkey=5z93p4sa0tvm0ueqg884ip9gy&st=fxiijkll&dl=0",
       "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/g5gd7cl9g07slntq91qys/0607online-x.txt?rlkey=5z93p4sa0tvm0ueqg884ip9gy&st=fxiijkll&dl=0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a796ab4-cb09-52cd-8156-c21bb5378c07",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "out.lnk",
+      "pattern": "[file:name = 'out.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28cce9eb-60d9-5278-8efd-71247b641100",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "system_first.ps1",
+      "pattern": "[file:name = 'system_first.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f5c4dfd-b7d2-55d8-9bd4-a1a65c63b9db",
+      "created": "2024-11-27T00:00:00.000Z",
+      "modified": "2024-11-27T00:00:00.000Z",
+      "name": "temp.ps1",
+      "pattern": "[file:name = 'temp.ps1']",
       "pattern_type": "stix",
       "valid_from": "2024-11-27T00:00:00.000Z"
     },

@@ -11,7 +11,80 @@
       "name": "Add PoC: ArrakisGUNI Uniswap V3 spot-price manipulation of vault mint… · SunWeb3Sec/DeFiHackLabs@d516754",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--1e3c0c1d-175a-549e-939d-314411ce131f" ]
+      "object_refs": [
+        "indicator--5b5c88fb-89de-5b5d-88ca-e138ed221d0c",
+        "indicator--4adbca54-dfff-54c2-9832-3e80387c4498",
+        "indicator--6ae2cff6-7817-5e09-8cbf-feec18bca972",
+        "indicator--63b613e4-a11e-56ec-b8c9-5e98ac658b66",
+        "indicator--b64184d9-2c97-5571-ba0b-36f46483b601",
+        "indicator--3d8c050d-2f7d-5804-b8ad-06d9f8568782"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b5c88fb-89de-5b5d-88ca-e138ed221d0c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x028d9c17b1a097e7e115a6400203df86339baf4a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x028d9c17b1a097e7e115a6400203df86339baf4a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4adbca54-dfff-54c2-9832-3e80387c4498",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ae2cff6-7817-5e09-8cbf-feec18bca972",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x6ae3af4b2f25a56594de99cfb31369150dd9ac059c49efe04b9e3e0163dbc672",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x6ae3af4b2f25a56594de99cfb31369150dd9ac059c49efe04b9e3e0163dbc672']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63b613e4-a11e-56ec-b8c9-5e98ac658b66",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xa3b096e4df1247794599a37af8f5b8cb05d5eb44",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa3b096e4df1247794599a37af8f5b8cb05d5eb44']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b64184d9-2c97-5571-ba0b-36f46483b601",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xb9c4a5522a2f8ba9e2ff7063df8c02ed443337a3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb9c4a5522a2f8ba9e2ff7063df8c02ed443337a3']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d8c050d-2f7d-5804-b8ad-06d9f8568782",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ArrakisGUNI_exp.sol",
+      "pattern": "[file:name = 'ArrakisGUNI_exp.sol']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -21,7 +21,11 @@
         "indicator--af5e0c20-b48c-5dc0-984c-37ed85476a6e",
         "indicator--ca65a15a-449f-5fa8-89dd-a5582c5339cc",
         "indicator--37efac4e-8ac3-5e86-b08f-bed95a0f7861",
+        "indicator--c739c42c-7e3e-5770-bc8a-af3fb99223d5",
         "indicator--5172e942-efc6-5924-862e-78556256053e",
+        "indicator--6d55e14e-333b-5d5c-a534-badcdb008f77",
+        "indicator--fd1aa325-37c5-52dd-ab2e-5e417119193c",
+        "indicator--bcfae270-cce6-5d29-bfdb-19c414283a49",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
@@ -128,11 +132,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--c739c42c-7e3e-5770-bc8a-af3fb99223d5",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "security.vbs",
+      "pattern": "[file:name = 'security.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5172e942-efc6-5924-862e-78556256053e",
       "created": "2020-05-27T00:00:00.000Z",
       "modified": "2020-05-27T00:00:00.000Z",
       "name": "sixbitsmedia.com",
       "pattern": "[domain-name:value = 'sixbitsmedia.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d55e14e-333b-5d5c-a534-badcdb008f77",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "www.dimer-group.com",
+      "pattern": "[domain-name:value = 'www.dimer-group.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd1aa325-37c5-52dd-ab2e-5e417119193c",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "www.kartacnictvi.cz",
+      "pattern": "[domain-name:value = 'www.kartacnictvi.cz']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bcfae270-cce6-5d29-bfdb-19c414283a49",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "www.tiramisu.it",
+      "pattern": "[domain-name:value = 'www.tiramisu.it']",
       "pattern_type": "stix",
       "valid_from": "2020-05-27T00:00:00.000Z"
     },

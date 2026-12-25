@@ -11,7 +11,176 @@
       "name": "Fire In The Hole, We’re Breaching The Vault - Commvault Remote Code Execution (CVE-2025-34028)",
       "published": "2025-04-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--73dbc7bd-cae5-5a83-b372-440c14f2959b" ]
+      "object_refs": [
+        "indicator--199e7e45-6dc9-54fa-b719-30e02e56d85d",
+        "indicator--cc1e5dc3-0715-5337-8256-618325d5a0b2",
+        "indicator--dc681085-6632-53c6-a417-49df5c62b03d",
+        "indicator--487cfc55-f38c-5778-a909-3cf5898b7f09",
+        "indicator--30c5d1d6-db6f-5d75-83a7-5245330a3374",
+        "indicator--f82cc44d-8112-569c-8934-5f9bec582d4e",
+        "indicator--b3916f01-c818-54ab-b907-66153ed8370a",
+        "indicator--1fbf5b2b-4069-5fc2-a5d8-219bf029ea49",
+        "indicator--9dcee5a2-9ab1-5459-a231-28b4584e9d28",
+        "indicator--0b80e622-7ea8-5ec9-bb52-0bd63db9e084",
+        "indicator--01656628-b8e8-50e5-a6b8-888ebeba07d4",
+        "indicator--029522fd-416c-5899-be8b-207c7ce174bb",
+        "indicator--86569246-2d0a-56aa-ad53-7e701372b1cd",
+        "indicator--d6ba0b0d-8643-5041-a501-70dc70bde791"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--199e7e45-6dc9-54fa-b719-30e02e56d85d",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "49a48bb65cf9b96a0d691d545fb26911",
+      "pattern": "[file:hashes.MD5 = '49a48bb65cf9b96a0d691d545fb26911']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc1e5dc3-0715-5337-8256-618325d5a0b2",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "authSkipRules.xml",
+      "pattern": "[file:name = 'authSkipRules.xml']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc681085-6632-53c6-a417-49df5c62b03d",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "b966805d19ad0f23c7a164b4c811a922",
+      "pattern": "[file:hashes.MD5 = 'b966805d19ad0f23c7a164b4c811a922']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--487cfc55-f38c-5778-a909-3cf5898b7f09",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "contact.do",
+      "pattern": "[domain-name:value = 'contact.do']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30c5d1d6-db6f-5d75-83a7-5245330a3374",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "deployservicecommcell.do",
+      "pattern": "[domain-name:value = 'deployservicecommcell.do']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f82cc44d-8112-569c-8934-5f9bec582d4e",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "deploywebpackage.do",
+      "pattern": "[domain-name:value = 'deploywebpackage.do']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3916f01-c818-54ab-b907-66153ed8370a",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "dist-cc.zip",
+      "pattern": "[file:name = 'dist-cc.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1fbf5b2b-4069-5fc2-a5d8-219bf029ea49",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "fb3aaf23d74cd149ba827375f6e29e58",
+      "pattern": "[file:hashes.MD5 = 'fb3aaf23d74cd149ba827375f6e29e58']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9dcee5a2-9ab1-5459-a231-28b4584e9d28",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "feedback.do",
+      "pattern": "[domain-name:value = 'feedback.do']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b80e622-7ea8-5ec9-bb52-0bd63db9e084",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "legalnotice.do",
+      "pattern": "[domain-name:value = 'legalnotice.do']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01656628-b8e8-50e5-a6b8-888ebeba07d4",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "login.do",
+      "pattern": "[domain-name:value = 'login.do']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--029522fd-416c-5899-be8b-207c7ce174bb",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "metricsupload.do",
+      "pattern": "[domain-name:value = 'metricsupload.do']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86569246-2d0a-56aa-ad53-7e701372b1cd",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "ssologin.do",
+      "pattern": "[domain-name:value = 'ssologin.do']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6ba0b0d-8643-5041-a501-70dc70bde791",
+      "created": "2025-04-24T00:00:00.000Z",
+      "modified": "2025-04-24T00:00:00.000Z",
+      "name": "webpackage.do",
+      "pattern": "[domain-name:value = 'webpackage.do']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-24T00:00:00.000Z"
     }
   ]
 }

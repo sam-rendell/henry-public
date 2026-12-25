@@ -12,16 +12,20 @@
       "published": "2024-02-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--f51974d4-4a0b-5c5e-9d12-342dd45bae4d",
         "indicator--fc79a18c-5db4-574e-9fb0-8e1271ae59bb",
         "indicator--f614e7b7-cf57-5aa4-bf70-44095b1fef03",
+        "indicator--90fa18e4-326a-52ac-be6d-cd2ab5658369",
         "indicator--4d17b466-7741-51ea-9d7b-335d63c8afb5",
         "indicator--838abb39-e4d0-5ca4-a007-71121d243efe",
         "indicator--c5003111-4996-55c5-9554-85c2edff3522",
         "indicator--c8ab88f0-c8af-5c43-ad85-6b4ff224283b",
+        "indicator--206be07b-40e7-563c-a08a-41c60e70d248",
         "indicator--ad16134b-8c7a-5ea6-8e5e-af5e131edcdc",
         "indicator--9cab77e9-6406-5c58-bc00-f8e62922bf2c",
         "indicator--800bf1c9-6bd8-56a9-b9e1-ed23a9592d9e",
         "indicator--bf8e9e97-5589-5785-a8d8-6b0f82b486e3",
+        "indicator--3f8947ed-94ff-52a8-a217-15db21689444",
         "indicator--dc43b489-0d73-5afb-822a-3dd7efe86ac2",
         "indicator--8c1651a3-48d6-56a4-b5eb-990a0ee0a936",
         "indicator--7958503c-a2da-5dfb-965f-383e3e454679",
@@ -48,6 +52,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--f51974d4-4a0b-5c5e-9d12-342dd45bae4d",
+      "created": "2024-02-07T00:00:00.000Z",
+      "modified": "2024-02-07T00:00:00.000Z",
+      "name": "17ccb0832c3382b5f9e86236e035d899a351c98f3871080c138d4494218cbbc2b6f9dc43705ed97e8b0b09f25752302094e0d297151f67b22328af95610f72f1",
+      "pattern": "[file:hashes.'SHA-512' = '17ccb0832c3382b5f9e86236e035d899a351c98f3871080c138d4494218cbbc2b6f9dc43705ed97e8b0b09f25752302094e0d297151f67b22328af95610f72f1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--fc79a18c-5db4-574e-9fb0-8e1271ae59bb",
       "created": "2024-02-07T00:00:00.000Z",
       "modified": "2024-02-07T00:00:00.000Z",
@@ -64,6 +79,17 @@
       "modified": "2024-02-07T00:00:00.000Z",
       "name": "216.189.159.197",
       "pattern": "[ipv4-addr:value = '216.189.159.197']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90fa18e4-326a-52ac-be6d-cd2ab5658369",
+      "created": "2024-02-07T00:00:00.000Z",
+      "modified": "2024-02-07T00:00:00.000Z",
+      "name": "27ef6917fe32685fdf9b755eb8e97565",
+      "pattern": "[file:hashes.MD5 = '27ef6917fe32685fdf9b755eb8e97565']",
       "pattern_type": "stix",
       "valid_from": "2024-02-07T00:00:00.000Z"
     },
@@ -114,6 +140,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--206be07b-40e7-563c-a08a-41c60e70d248",
+      "created": "2024-02-07T00:00:00.000Z",
+      "modified": "2024-02-07T00:00:00.000Z",
+      "name": "7b6d02a459fdaa4caa1a5bf741c4bd42",
+      "pattern": "[file:hashes.MD5 = '7b6d02a459fdaa4caa1a5bf741c4bd42']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--ad16134b-8c7a-5ea6-8e5e-af5e131edcdc",
       "created": "2024-02-07T00:00:00.000Z",
       "modified": "2024-02-07T00:00:00.000Z",
@@ -152,6 +189,17 @@
       "modified": "2024-02-07T00:00:00.000Z",
       "name": "97df5304f53fec6a5d2d2bd75b9310a3747b681520fe45d2961bc4df86e556d7",
       "pattern": "[file:hashes.'SHA-256' = '97df5304f53fec6a5d2d2bd75b9310a3747b681520fe45d2961bc4df86e556d7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f8947ed-94ff-52a8-a217-15db21689444",
+      "created": "2024-02-07T00:00:00.000Z",
+      "modified": "2024-02-07T00:00:00.000Z",
+      "name": "NXTPKIENTS.exe",
+      "pattern": "[file:name = 'NXTPKIENTS.exe']",
       "pattern_type": "stix",
       "valid_from": "2024-02-07T00:00:00.000Z"
     },

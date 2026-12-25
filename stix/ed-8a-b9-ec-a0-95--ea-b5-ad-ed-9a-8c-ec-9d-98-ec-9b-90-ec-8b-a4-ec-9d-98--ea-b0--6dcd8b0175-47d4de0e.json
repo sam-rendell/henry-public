@@ -12,8 +12,44 @@
       "published": "2018-02-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--4f9b894b-76ae-5f20-b545-0da4b91de808",
+        "indicator--644e9700-8b18-56e7-9165-892276e6bdc9",
+        "indicator--e25e92a2-73f4-58a0-9190-e5069f923425",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f9b894b-76ae-5f20-b545-0da4b91de808",
+      "created": "2018-02-05T00:00:00.000Z",
+      "modified": "2018-02-05T00:00:00.000Z",
+      "name": "199.180.116.228",
+      "pattern": "[ipv4-addr:value = '199.180.116.228']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--644e9700-8b18-56e7-9165-892276e6bdc9",
+      "created": "2018-02-05T00:00:00.000Z",
+      "modified": "2018-02-05T00:00:00.000Z",
+      "name": "http://kjinnong.com/jdboard/boardbank/board/bbs/log.php",
+      "pattern": "[url:value = 'http://kjinnong.com/jdboard/boardbank/board/bbs/log.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e25e92a2-73f4-58a0-9190-e5069f923425",
+      "created": "2018-02-05T00:00:00.000Z",
+      "modified": "2018-02-05T00:00:00.000Z",
+      "name": "kjinnong.com",
+      "pattern": "[domain-name:value = 'kjinnong.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-05T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

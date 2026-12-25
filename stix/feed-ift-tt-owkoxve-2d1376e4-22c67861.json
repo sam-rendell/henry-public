@@ -11,7 +11,200 @@
       "name": "Red Heron exploits Gitea n-day flaw in multinational campaign, exposing new Linux rootkit",
       "published": "2026-09-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7b5eca4a-6e0c-55fb-ad98-a5135ed7fbe1" ]
+      "object_refs": [
+        "indicator--fb6bf1da-c6ef-59ff-bbaa-b8e8d405be1a",
+        "indicator--9cb41668-1f65-50a1-999b-c2c7fc2ff850",
+        "indicator--bdc3eb8a-14ef-55f2-b3ae-e5ddedf6a788",
+        "indicator--e5399c0e-3031-516a-9c11-f5a6d86ae461",
+        "indicator--9a7e8044-3557-5025-9690-0fbf760f7870",
+        "indicator--2d60903a-9498-571b-aafb-95df61c5ca37",
+        "indicator--b0adbf33-5a51-50f6-8ca1-2c14fd3e648a",
+        "indicator--2ac4b0de-70aa-5e8c-950c-29e920981b9e",
+        "indicator--67af8c87-2f47-5056-88a8-1d40b3630989",
+        "indicator--e19b6cb1-285f-578d-8c43-0e8b6dd9882a",
+        "indicator--de26b8eb-072d-55e9-a252-7a9fbccf69a5",
+        "indicator--a8ea9cac-d451-5044-abe6-4295dd5c78fb",
+        "indicator--a94718de-a95d-5146-b714-c388c7f02aa6",
+        "indicator--4da280c2-32ee-5d1e-ad57-2cc8a56fdae0",
+        "indicator--b9ea4752-ebe7-5e51-940d-783af13034ea",
+        "indicator--7807c6b5-4a5c-5f5f-8f50-e530dff8d71b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb6bf1da-c6ef-59ff-bbaa-b8e8d405be1a",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": ".bash_history",
+      "pattern": "[file:name = '.bash_history']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9cb41668-1f65-50a1-999b-c2c7fc2ff850",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": ".ld_aux_cahe",
+      "pattern": "[file:name = '.ld_aux_cahe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bdc3eb8a-14ef-55f2-b3ae-e5ddedf6a788",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "3a1e96289832518bff2feeb868bc61a4",
+      "pattern": "[file:hashes.MD5 = '3a1e96289832518bff2feeb868bc61a4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5399c0e-3031-516a-9c11-f5a6d86ae461",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "cve-2026-60004.py",
+      "pattern": "[file:name = 'cve-2026-60004.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a7e8044-3557-5025-9690-0fbf760f7870",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "exec.sh",
+      "pattern": "[file:name = 'exec.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d60903a-9498-571b-aafb-95df61c5ca37",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "exp.py",
+      "pattern": "[file:name = 'exp.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0adbf33-5a51-50f6-8ca1-2c14fd3e648a",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "exp_enhanced.py",
+      "pattern": "[file:name = 'exp_enhanced.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ac4b0de-70aa-5e8c-950c-29e920981b9e",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "gitea.db",
+      "pattern": "[file:name = 'gitea.db']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--67af8c87-2f47-5056-88a8-1d40b3630989",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "gitea_diffpatch_rce_poc.py",
+      "pattern": "[file:name = 'gitea_diffpatch_rce_poc.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e19b6cb1-285f-578d-8c43-0e8b6dd9882a",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "https://gitea.redacted.com.ar/api/v1/metrics?k=[auth",
+      "pattern": "[url:value = 'https://gitea.redacted.com.ar/api/v1/metrics?k=[auth']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de26b8eb-072d-55e9-a252-7a9fbccf69a5",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "libglthread.so.2",
+      "pattern": "[file:name = 'libglthread.so.2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8ea9cac-d451-5044-abe6-4295dd5c78fb",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "master_scanned.json",
+      "pattern": "[file:name = 'master_scanned.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a94718de-a95d-5146-b714-c388c7f02aa6",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "open_sites.json",
+      "pattern": "[file:name = 'open_sites.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4da280c2-32ee-5d1e-ad57-2cc8a56fdae0",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "s2.981666.xyz",
+      "pattern": "[domain-name:value = 's2.981666.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9ea4752-ebe7-5e51-940d-783af13034ea",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "the.data",
+      "pattern": "[domain-name:value = 'the.data']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7807c6b5-4a5c-5f5f-8f50-e530dff8d71b",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "tw_assets.json",
+      "pattern": "[file:name = 'tw_assets.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
     }
   ]
 }

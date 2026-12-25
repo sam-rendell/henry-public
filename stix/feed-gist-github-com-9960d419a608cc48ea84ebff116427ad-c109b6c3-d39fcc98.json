@@ -11,7 +11,56 @@
       "name": "Decompilation of the closed-source contract used by the exploiter of 0x386218744a2053d949a1cafae0b7b49a35e03f53",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--08e604b2-6235-5c53-bff0-db39b3d303c9" ]
+      "object_refs": [
+        "indicator--4403c132-3653-5b97-8756-17ad3b69cae2",
+        "indicator--5352cb4d-cb76-5178-92b8-61a8874ae848",
+        "indicator--d675fa25-6849-5ae7-a9d4-ede19b912c3b",
+        "indicator--9a4a568d-1817-5849-8e0a-b48b9fafbd8a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4403c132-3653-5b97-8756-17ad3b69cae2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x386218744a2053d949a1cafae0b7b49a35e03f53",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x386218744a2053d949a1cafae0b7b49a35e03f53']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5352cb4d-cb76-5178-92b8-61a8874ae848",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xa31722ca2a32695280d0e7e325b3dd6d699fc170",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa31722ca2a32695280d0e7e325b3dd6d699fc170']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d675fa25-6849-5ae7-a9d4-ede19b912c3b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xbdce6bdd52baceadd1fc91bf01f3bc6ab24df17a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xbdce6bdd52baceadd1fc91bf01f3bc6ab24df17a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a4a568d-1817-5849-8e0a-b48b9fafbd8a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xca1119fb1ffa786a841dba88d2fa4ac68c9cca11",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xca1119fb1ffa786a841dba88d2fa4ac68c9cca11']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

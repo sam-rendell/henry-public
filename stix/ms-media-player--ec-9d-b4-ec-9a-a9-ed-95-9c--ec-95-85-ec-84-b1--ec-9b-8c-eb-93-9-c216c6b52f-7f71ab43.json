@@ -12,12 +12,29 @@
       "published": "2022-03-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--50f974b7-15b3-5a71-917a-787bff03c018",
         "indicator--64566d84-401d-5760-822b-fb25e65436d3",
         "indicator--714e1574-b7f4-5842-b0e9-5db3bda6c698",
+        "indicator--23e9a739-5001-595a-9c88-238f76abe9dd",
+        "indicator--fa6684f1-d90e-5bdb-9db9-ad0dfecbe032",
+        "indicator--e17316de-a4b4-5bf4-8ec5-9963376a6529",
+        "indicator--5ff3e642-87c4-5f5c-bee1-cb6ae50a0c51",
+        "indicator--e9a6fd17-2235-55ea-922b-2fade8a650a6",
         "indicator--c7c456d2-a8ae-5d8c-808c-a7b296938fec",
         "indicator--3a4f8112-e99b-530d-8472-6e27a05e5519",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50f974b7-15b3-5a71-917a-787bff03c018",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "2fec0c6ff8af4484471633aeaa1c9996",
+      "pattern": "[file:hashes.MD5 = '2fec0c6ff8af4484471633aeaa1c9996']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-31T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -38,6 +55,61 @@
       "modified": "2022-03-31T00:00:00.000Z",
       "name": "783e7c3ba39daa28301b841785794d76",
       "pattern": "[file:hashes.MD5 = '783e7c3ba39daa28301b841785794d76']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23e9a739-5001-595a-9c88-238f76abe9dd",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "USOService.exe",
+      "pattern": "[file:name = 'USOService.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa6684f1-d90e-5bdb-9db9-ad0dfecbe032",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "UpdateChecker.exe",
+      "pattern": "[file:name = 'UpdateChecker.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e17316de-a4b4-5bf4-8ec5-9963376a6529",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "ce00749c908de017010055a83ac0654f",
+      "pattern": "[file:hashes.MD5 = 'ce00749c908de017010055a83ac0654f']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ff3e642-87c4-5f5c-bee1-cb6ae50a0c51",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "http://zvc1ijau.naveicoipc.tech/ACMS/0lvNAK1t/0lvNAK1t32.acm",
+      "pattern": "[url:value = 'http://zvc1ijau.naveicoipc.tech/ACMS/0lvNAK1t/0lvNAK1t32.acm']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9a6fd17-2235-55ea-922b-2fade8a650a6",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "http://zvc1ijau.naveicoipc.tech/ACMS/0lvNAK1t/0lvNAK1t64.acm",
+      "pattern": "[url:value = 'http://zvc1ijau.naveicoipc.tech/ACMS/0lvNAK1t/0lvNAK1t64.acm']",
       "pattern_type": "stix",
       "valid_from": "2022-03-31T00:00:00.000Z"
     },

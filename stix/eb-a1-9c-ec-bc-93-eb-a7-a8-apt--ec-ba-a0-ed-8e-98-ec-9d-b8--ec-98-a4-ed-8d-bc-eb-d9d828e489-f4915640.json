@@ -12,11 +12,37 @@
       "published": "2019-03-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a690500b-60f0-5666-8891-7e75c4788f0c",
+        "indicator--881d74ff-615d-5adf-b538-4a555bef66ef",
         "indicator--3ac5f1ba-8d4f-570a-a088-1f0eacdf312f",
+        "indicator--aaa17f63-ab83-5a76-a75d-76eaf17ab502",
+        "indicator--9f63d99d-73b4-5c53-b34a-dc294c07e3b5",
         "indicator--4b3b92a0-8fa9-5d20-a1a1-6f80570be972",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a690500b-60f0-5666-8891-7e75c4788f0c",
+      "created": "2019-03-20T00:00:00.000Z",
+      "modified": "2019-03-20T00:00:00.000Z",
+      "name": "desktop.scr",
+      "pattern": "[file:name = 'desktop.scr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--881d74ff-615d-5adf-b538-4a555bef66ef",
+      "created": "2019-03-20T00:00:00.000Z",
+      "modified": "2019-03-20T00:00:00.000Z",
+      "name": "icloud.exe",
+      "pattern": "[file:name = 'icloud.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-20T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -26,6 +52,28 @@
       "modified": "2019-03-20T00:00:00.000Z",
       "name": "inhyunits.co.kr",
       "pattern": "[domain-name:value = 'inhyunits.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aaa17f63-ab83-5a76-a75d-76eaf17ab502",
+      "created": "2019-03-20T00:00:00.000Z",
+      "modified": "2019-03-20T00:00:00.000Z",
+      "name": "sample.jpg",
+      "pattern": "[file:name = 'sample.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f63d99d-73b4-5c53-b34a-dc294c07e3b5",
+      "created": "2019-03-20T00:00:00.000Z",
+      "modified": "2019-03-20T00:00:00.000Z",
+      "name": "yiqi.tar",
+      "pattern": "[file:name = 'yiqi.tar']",
       "pattern_type": "stix",
       "valid_from": "2019-03-20T00:00:00.000Z"
     },

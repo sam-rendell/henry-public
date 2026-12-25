@@ -12,9 +12,22 @@
       "published": "2021-12-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--01b577f5-2eeb-58c7-82ed-e94d75ea46a3",
         "indicator--24cef108-efd6-59f2-8258-999f435614ed",
+        "indicator--15808b2d-dcbe-5c6c-ba30-72a6356974c4",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01b577f5-2eeb-58c7-82ed-e94d75ea46a3",
+      "created": "2021-12-30T00:00:00.000Z",
+      "modified": "2021-12-30T00:00:00.000Z",
+      "name": "1589989024.xml",
+      "pattern": "[file:name = '1589989024.xml']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-30T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +37,17 @@
       "modified": "2021-12-30T00:00:00.000Z",
       "name": "kimkisa11@daum.net",
       "pattern": "[email-addr:value = 'kimkisa11@daum.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15808b2d-dcbe-5c6c-ba30-72a6356974c4",
+      "created": "2021-12-30T00:00:00.000Z",
+      "modified": "2021-12-30T00:00:00.000Z",
+      "name": "spir**@naver.com",
+      "pattern": "[email-addr:value = 'spir**@naver.com']",
       "pattern_type": "stix",
       "valid_from": "2021-12-30T00:00:00.000Z"
     },

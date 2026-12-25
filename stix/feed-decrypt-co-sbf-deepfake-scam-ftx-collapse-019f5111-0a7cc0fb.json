@@ -11,7 +11,18 @@
       "name": "SBF Deepfake Scam Offers Users 'Compensation' for FTX Collapse",
       "published": "2022-11-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--272f1e1e-609d-53ca-b119-1d3522fc76f1" ]
+      "object_refs": [ "indicator--2493783c-4a47-5032-81f8-bac719ae0420" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2493783c-4a47-5032-81f8-bac719ae0420",
+      "created": "2022-11-21T00:00:00.000Z",
+      "modified": "2022-11-21T00:00:00.000Z",
+      "name": "ftxcompensation.com",
+      "pattern": "[domain-name:value = 'ftxcompensation.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-21T00:00:00.000Z"
     }
   ]
 }

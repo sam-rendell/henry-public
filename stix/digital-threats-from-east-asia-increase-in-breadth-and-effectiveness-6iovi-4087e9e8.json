@@ -12,6 +12,10 @@
       "published": "2023-09-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--9005819a-5ea8-541e-9c36-33fe3f2185f1",
+        "indicator--b369a9a5-d23e-5403-aa5e-8903e01a093d",
+        "indicator--a26e1ae4-a730-5d09-a853-7aa3a76ccc54",
+        "indicator--03e79827-5bd2-59f1-acae-207ce804c32f",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
@@ -21,6 +25,50 @@
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9005819a-5ea8-541e-9c36-33fe3f2185f1",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "122b73e134b780919cc1808f3f6f16e8",
+      "pattern": "[file:hashes.MD5 = '122b73e134b780919cc1808f3f6f16e8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b369a9a5-d23e-5403-aa5e-8903e01a093d",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "e6a068d91bc9828ecadfb67c929a4162",
+      "pattern": "[file:hashes.MD5 = 'e6a068d91bc9828ecadfb67c929a4162']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a26e1ae4-a730-5d09-a853-7aa3a76ccc54",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "public-assets.graphika.com",
+      "pattern": "[domain-name:value = 'public-assets.graphika.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03e79827-5bd2-59f1-acae-207ce804c32f",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "safeguarddefenders.com",
+      "pattern": "[domain-name:value = 'safeguarddefenders.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

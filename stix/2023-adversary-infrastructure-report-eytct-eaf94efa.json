@@ -12,8 +12,44 @@
       "published": "2024-01-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--8ef4c6c9-f55b-5c9c-85b7-67e7711f2194",
+        "indicator--ac6dd12f-faca-5ff8-a3e1-c229c85f459a",
+        "indicator--3326d7f1-5901-5dc1-b32e-96db52fd6cfe",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ef4c6c9-f55b-5c9c-85b7-67e7711f2194",
+      "created": "2024-01-10T00:00:00.000Z",
+      "modified": "2024-01-10T00:00:00.000Z",
+      "name": "mockbin.org",
+      "pattern": "[domain-name:value = 'mockbin.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac6dd12f-faca-5ff8-a3e1-c229c85f459a",
+      "created": "2024-01-10T00:00:00.000Z",
+      "modified": "2024-01-10T00:00:00.000Z",
+      "name": "mocky.io",
+      "pattern": "[domain-name:value = 'mocky.io']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3326d7f1-5901-5dc1-b32e-96db52fd6cfe",
+      "created": "2024-01-10T00:00:00.000Z",
+      "modified": "2024-01-10T00:00:00.000Z",
+      "name": "webhook.site",
+      "pattern": "[domain-name:value = 'webhook.site']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-10T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

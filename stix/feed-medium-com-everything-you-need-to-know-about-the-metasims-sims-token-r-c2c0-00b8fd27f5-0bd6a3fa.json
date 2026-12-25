@@ -11,7 +11,32 @@
       "name": "Everything You Need to Know About the MetaSims (Sims) Token Rug Pull",
       "published": "2022-03-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b1ff7c19-5356-5c4c-af26-21555359625e" ]
+      "object_refs": [
+        "indicator--246cbb25-aab6-5106-836d-0614a6418245",
+        "indicator--3f272815-9abf-5ea4-aba5-a9f1e18e3db5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--246cbb25-aab6-5106-836d-0614a6418245",
+      "created": "2022-03-23T00:00:00.000Z",
+      "modified": "2022-03-23T00:00:00.000Z",
+      "name": "https://t.me/+QocO4E7KLbM0MGRk",
+      "pattern": "[url:value = 'https://t.me/+QocO4E7KLbM0MGRk']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f272815-9abf-5ea4-aba5-a9f1e18e3db5",
+      "created": "2022-03-23T00:00:00.000Z",
+      "modified": "2022-03-23T00:00:00.000Z",
+      "name": "meta-sims.com",
+      "pattern": "[domain-name:value = 'meta-sims.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-23T00:00:00.000Z"
     }
   ]
 }

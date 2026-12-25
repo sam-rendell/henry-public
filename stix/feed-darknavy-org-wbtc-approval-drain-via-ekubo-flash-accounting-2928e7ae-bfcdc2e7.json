@@ -11,7 +11,68 @@
       "name": "WBTC Approval Drain Routed Through Ekubo Flash Accounting",
       "published": "2026-05-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9ccdebec-ad02-5a88-b946-aa6e235264a0" ]
+      "object_refs": [
+        "indicator--aae581ca-0560-5514-a0d2-f8eaf84806c6",
+        "indicator--501d3774-abe4-5c17-a1fe-06c2143a6a67",
+        "indicator--c715add1-bd12-5298-ac14-fcf7eed3e007",
+        "indicator--2d62ea7a-dc05-54c4-9528-ede6cb1d0600",
+        "indicator--039f97dc-41ce-5f45-bb78-3395d9e5712b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aae581ca-0560-5514-a0d2-f8eaf84806c6",
+      "created": "2026-05-05T00:00:00.000Z",
+      "modified": "2026-05-05T00:00:00.000Z",
+      "name": "0x61b0dad9628d3e644eb560a5c9b0f960430e3a75",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x61b0dad9628d3e644eb560a5c9b0f960430e3a75']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--501d3774-abe4-5c17-a1fe-06c2143a6a67",
+      "created": "2026-05-05T00:00:00.000Z",
+      "modified": "2026-05-05T00:00:00.000Z",
+      "name": "0x765decf4fa157756e850c1079f60801b9219edd1",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x765decf4fa157756e850c1079f60801b9219edd1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c715add1-bd12-5298-ac14-fcf7eed3e007",
+      "created": "2026-05-05T00:00:00.000Z",
+      "modified": "2026-05-05T00:00:00.000Z",
+      "name": "0x770bc9a1f7c32cb63a5002b9ceb5c7994cd3af0fc6b2309cb32d3c46f629daa0",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x770bc9a1f7c32cb63a5002b9ceb5c7994cd3af0fc6b2309cb32d3c46f629daa0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d62ea7a-dc05-54c4-9528-ede6cb1d0600",
+      "created": "2026-05-05T00:00:00.000Z",
+      "modified": "2026-05-05T00:00:00.000Z",
+      "name": "0x8ccb1ffd5c2aa6bd926473425dea4c8c15de60fd",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8ccb1ffd5c2aa6bd926473425dea4c8c15de60fd']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--039f97dc-41ce-5f45-bb78-3395d9e5712b",
+      "created": "2026-05-05T00:00:00.000Z",
+      "modified": "2026-05-05T00:00:00.000Z",
+      "name": "0xa911ff351b143634dbc5af3e204ea074583a83e3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa911ff351b143634dbc5af3e204ea074583a83e3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-05T00:00:00.000Z"
     }
   ]
 }

@@ -12,9 +12,57 @@
       "published": "2024-01-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--bde71b67-abe5-5bdb-94af-a73ec21f867e",
+        "indicator--57c36356-747b-57a5-8cbe-e1e1ddd15c42",
+        "indicator--7ea42205-f519-5c74-9933-b0d65407f26f",
+        "indicator--a891f36f-a001-5dec-943f-71aae10752c1",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bde71b67-abe5-5bdb-94af-a73ec21f867e",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "11.205.197.111",
+      "pattern": "[ipv4-addr:value = '11.205.197.111']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57c36356-747b-57a5-8cbe-e1e1ddd15c42",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "115.68.95.128",
+      "pattern": "[ipv4-addr:value = '115.68.95.128']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ea42205-f519-5c74-9933-b0d65407f26f",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "fs.exe",
+      "pattern": "[file:name = 'fs.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a891f36f-a001-5dec-943f-71aae10752c1",
+      "created": "2024-01-29T00:00:00.000Z",
+      "modified": "2024-01-29T00:00:00.000Z",
+      "name": "xpopup.com",
+      "pattern": "[domain-name:value = 'xpopup.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-29T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

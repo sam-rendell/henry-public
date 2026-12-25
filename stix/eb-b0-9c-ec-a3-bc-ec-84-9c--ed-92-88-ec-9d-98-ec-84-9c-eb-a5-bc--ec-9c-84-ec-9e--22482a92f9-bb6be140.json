@@ -13,13 +13,20 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--bf367105-434c-5806-8f6b-497ce335e31d",
+        "indicator--f3a50c32-891d-503a-8d47-767781a38cb9",
         "indicator--8ada76d3-cf31-582f-95e0-f0dc25bb6448",
+        "indicator--e9786157-dd28-5487-83ea-e17b5f98abcd",
         "indicator--0258abb6-71e1-590c-9cbc-2fabfea3781e",
+        "indicator--12c93f23-ae10-5a8b-993f-cd8948a8a15e",
+        "indicator--5f829898-688f-5894-9d6c-c781051286dd",
         "indicator--26f98bcb-1c17-555f-829e-817978811eb0",
         "indicator--03da9d5b-f92f-53c0-bc19-47e5077dc2e7",
         "indicator--32415701-0727-58a5-8dde-d019174edd0c",
         "indicator--d66c512d-b300-5b75-a643-483e675181c8",
+        "indicator--767abfd1-c0bd-59a9-ab12-1f01a5102db6",
+        "indicator--471662dd-6e8e-5c0b-8af5-666dc496930f",
         "indicator--151ad508-2c3b-5d27-95bb-7c56fc97d032",
+        "indicator--cbae92f2-34d0-5490-9461-daa8a8df8745",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -37,6 +44,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--f3a50c32-891d-503a-8d47-767781a38cb9",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "593124155a1bb27b0b8b7d67149e60cfdb9b2f991bc5f74566dd0ccb45c94c5d",
+      "pattern": "[file:hashes.'SHA-256' = '593124155a1bb27b0b8b7d67149e60cfdb9b2f991bc5f74566dd0ccb45c94c5d']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8ada76d3-cf31-582f-95e0-f0dc25bb6448",
       "created": "2022-06-30T00:00:00.000Z",
       "modified": "2022-06-30T00:00:00.000Z",
@@ -48,11 +66,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--e9786157-dd28-5487-83ea-e17b5f98abcd",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "6d8c5194c7e728b394c5f419d666ed8f178e696c707fd6071f7bf33a2e6e8b79",
+      "pattern": "[file:hashes.'SHA-256' = '6d8c5194c7e728b394c5f419d666ed8f178e696c707fd6071f7bf33a2e6e8b79']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--0258abb6-71e1-590c-9cbc-2fabfea3781e",
       "created": "2022-06-30T00:00:00.000Z",
       "modified": "2022-06-30T00:00:00.000Z",
       "name": "7d445b39a090b486aaa002b282b4d8cb",
       "pattern": "[file:hashes.MD5 = '7d445b39a090b486aaa002b282b4d8cb']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12c93f23-ae10-5a8b-993f-cd8948a8a15e",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "8ab2d48467440eb17fd971386f845a1fa6231c3452cb1c8a2a6a8e7abdfeb808",
+      "pattern": "[file:hashes.'SHA-256' = '8ab2d48467440eb17fd971386f845a1fa6231c3452cb1c8a2a6a8e7abdfeb808']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5f829898-688f-5894-9d6c-c781051286dd",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "ddd13d9ddcef9c3e96be9280a756907be0b7a014451e07e0857ce7738f67045f",
+      "pattern": "[file:hashes.'SHA-256' = 'ddd13d9ddcef9c3e96be9280a756907be0b7a014451e07e0857ce7738f67045f']",
       "pattern_type": "stix",
       "valid_from": "2022-06-30T00:00:00.000Z"
     },
@@ -103,11 +154,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--767abfd1-c0bd-59a9-ab12-1f01a5102db6",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "http://dirwear.000webhostapp.com/",
+      "pattern": "[url:value = 'http://dirwear.000webhostapp.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--471662dd-6e8e-5c0b-8af5-666dc496930f",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "http://dirwear.000webhostapp.com/http://gerter.getenjoyment.net/",
+      "pattern": "[url:value = 'http://dirwear.000webhostapp.com/http://gerter.getenjoyment.net/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--151ad508-2c3b-5d27-95bb-7c56fc97d032",
       "created": "2022-06-30T00:00:00.000Z",
       "modified": "2022-06-30T00:00:00.000Z",
       "name": "http://gerter.getenjoyment.net",
       "pattern": "[url:value = 'http://gerter.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbae92f2-34d0-5490-9461-daa8a8df8745",
+      "created": "2022-06-30T00:00:00.000Z",
+      "modified": "2022-06-30T00:00:00.000Z",
+      "name": "http://gerter.getenjoyment.net/",
+      "pattern": "[url:value = 'http://gerter.getenjoyment.net/']",
       "pattern_type": "stix",
       "valid_from": "2022-06-30T00:00:00.000Z"
     },

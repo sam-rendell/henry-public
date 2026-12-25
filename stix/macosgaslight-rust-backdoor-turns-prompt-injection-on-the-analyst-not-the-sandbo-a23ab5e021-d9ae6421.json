@@ -12,9 +12,37 @@
       "published": "2026-06-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d241938a-921f-53b1-842b-f3c044405a87",
+        "indicator--102e85ad-f09d-517d-86da-fb8e9a58f9a1",
         "indicator--e1659ec4-ab23-58e6-97a7-efcf1200d715",
+        "indicator--01e98cc6-ad9d-5b54-8c28-9014f17486e7",
+        "indicator--c833cff0-4024-53ff-9379-67c44f6f328a",
+        "indicator--667e5a49-99d8-557a-9288-1587d916c91b",
+        "indicator--43693985-dfb0-5db4-b02b-8f28fb7b8928",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d241938a-921f-53b1-842b-f3c044405a87",
+      "created": "2026-06-23T00:00:00.000Z",
+      "modified": "2026-06-23T00:00:00.000Z",
+      "name": "5555494492fc075f441637fb9d894913dde3a2ea",
+      "pattern": "[file:hashes.'SHA-1' = '5555494492fc075f441637fb9d894913dde3a2ea']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--102e85ad-f09d-517d-86da-fb8e9a58f9a1",
+      "created": "2026-06-23T00:00:00.000Z",
+      "modified": "2026-06-23T00:00:00.000Z",
+      "name": "6328567511d88fdc2ae0939c5ef17b7a63d2a833881900de018a4f12f4982525",
+      "pattern": "[file:hashes.'SHA-256' = '6328567511d88fdc2ae0939c5ef17b7a63d2a833881900de018a4f12f4982525']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-23T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +52,50 @@
       "modified": "2026-06-23T00:00:00.000Z",
       "name": "77b4fd46994992f0e57302cfe76ed23c0d90101381d2b89fc2ddf5c4536e77ca",
       "pattern": "[file:hashes.'SHA-256' = '77b4fd46994992f0e57302cfe76ed23c0d90101381d2b89fc2ddf5c4536e77ca']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01e98cc6-ad9d-5b54-8c28-9014f17486e7",
+      "created": "2026-06-23T00:00:00.000Z",
+      "modified": "2026-06-23T00:00:00.000Z",
+      "name": "b3c56d689414343589f38394d19ba2fe9a518133281200faa0556ba4e4136394",
+      "pattern": "[file:hashes.'SHA-256' = 'b3c56d689414343589f38394d19ba2fe9a518133281200faa0556ba4e4136394']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c833cff0-4024-53ff-9379-67c44f6f328a",
+      "created": "2026-06-23T00:00:00.000Z",
+      "modified": "2026-06-23T00:00:00.000Z",
+      "name": "baabf249c77bc54c54ab0e66e15af798bd28aa5b4683554456a8b73ab8741239",
+      "pattern": "[file:hashes.'SHA-256' = 'baabf249c77bc54c54ab0e66e15af798bd28aa5b4683554456a8b73ab8741239']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--667e5a49-99d8-557a-9288-1587d916c91b",
+      "created": "2026-06-23T00:00:00.000Z",
+      "modified": "2026-06-23T00:00:00.000Z",
+      "name": "e4503e31d5a297d93ade64f50a5b5fe91e73dad251ac2615b4c975684f68e080",
+      "pattern": "[file:hashes.'SHA-256' = 'e4503e31d5a297d93ade64f50a5b5fe91e73dad251ac2615b4c975684f68e080']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43693985-dfb0-5db4-b02b-8f28fb7b8928",
+      "created": "2026-06-23T00:00:00.000Z",
+      "modified": "2026-06-23T00:00:00.000Z",
+      "name": "login.keychain-db",
+      "pattern": "[file:name = 'login.keychain-db']",
       "pattern_type": "stix",
       "valid_from": "2026-06-23T00:00:00.000Z"
     },

@@ -12,13 +12,26 @@
       "published": "2019-03-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--249daee5-d2ad-5927-881f-2cf799ab726f",
         "indicator--c2ad10a2-73ff-5300-b09f-30f11f3cdc5e",
         "indicator--0a0715c9-36f8-5e50-a377-456dc33c8502",
         "indicator--fa52854b-5879-5425-99b2-745afb8b7d3c",
         "indicator--c58a6b31-5425-5461-ba4e-bbd4281c43a7",
         "indicator--b677a2a1-b3ed-5ec3-bb5b-17a304ed2f37",
+        "indicator--e770f0a0-62d6-580e-b0f5-b74f5eafa449",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--249daee5-d2ad-5927-881f-2cf799ab726f",
+      "created": "2019-03-21T00:00:00.000Z",
+      "modified": "2019-03-21T00:00:00.000Z",
+      "name": "SVCHOST.exe",
+      "pattern": "[file:name = 'SVCHOST.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-21T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -72,6 +85,17 @@
       "modified": "2019-03-21T00:00:00.000Z",
       "name": "mail.membercp.net",
       "pattern": "[domain-name:value = 'mail.membercp.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e770f0a0-62d6-580e-b0f5-b74f5eafa449",
+      "created": "2019-03-21T00:00:00.000Z",
+      "modified": "2019-03-21T00:00:00.000Z",
+      "name": "userinit.exe",
+      "pattern": "[file:name = 'userinit.exe']",
       "pattern_type": "stix",
       "valid_from": "2019-03-21T00:00:00.000Z"
     },

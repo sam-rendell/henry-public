@@ -12,11 +12,47 @@
       "published": "2020-03-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ee005aee-2a4b-5c3a-ad1c-fceb59dd5b30",
+        "indicator--d3538421-e77d-5849-9e1c-e336476ba513",
+        "indicator--76ad98bb-53eb-52b3-a884-108b392e7393",
         "indicator--f2b06fc7-1d52-5722-b8ab-a51c8553d995",
         "indicator--0a1eadb2-54c6-5660-a07c-2707ce9ca7d7",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee005aee-2a4b-5c3a-ad1c-fceb59dd5b30",
+      "created": "2020-03-30T00:00:00.000Z",
+      "modified": "2020-03-30T00:00:00.000Z",
+      "name": "392647675e8dfcd2602b4ffe38a19e2b",
+      "pattern": "[file:hashes.MD5 = '392647675e8dfcd2602b4ffe38a19e2b']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3538421-e77d-5849-9e1c-e336476ba513",
+      "created": "2020-03-30T00:00:00.000Z",
+      "modified": "2020-03-30T00:00:00.000Z",
+      "name": "godlemessy@gamil.com",
+      "pattern": "[email-addr:value = 'godlemessy@gamil.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76ad98bb-53eb-52b3-a884-108b392e7393",
+      "created": "2020-03-30T00:00:00.000Z",
+      "modified": "2020-03-30T00:00:00.000Z",
+      "name": "invoice.sca",
+      "pattern": "[file:name = 'invoice.sca']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-30T00:00:00.000Z"
     },
     {
       "type": "indicator",

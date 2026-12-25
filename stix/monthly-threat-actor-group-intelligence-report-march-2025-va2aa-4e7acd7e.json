@@ -12,9 +12,33 @@
       "published": "2025-06-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a4cff116-cc6b-5983-88fe-a26afa9d862f",
+        "indicator--540b8749-f24b-5f1e-afc2-731fae832125",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4cff116-cc6b-5983-88fe-a26afa9d862f",
+      "created": "2025-06-19T00:00:00.000Z",
+      "modified": "2025-06-19T00:00:00.000Z",
+      "name": "ECRM.M.hwp.lnk",
+      "pattern": "[file:name = 'ECRM.M.hwp.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--540b8749-f24b-5f1e-afc2-731fae832125",
+      "created": "2025-06-19T00:00:00.000Z",
+      "modified": "2025-06-19T00:00:00.000Z",
+      "name": "conf.py",
+      "pattern": "[file:name = 'conf.py']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-19T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

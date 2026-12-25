@@ -11,7 +11,18 @@
       "name": "RAXE-2026-040: Claude Code Workspace Trust Dialog Bypass via Repository Settings (CVE-2026-33068)",
       "published": "2026-03-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9017b695-27c6-59b1-84aa-12d047b26b38" ]
+      "object_refs": [ "indicator--79baaa9f-7ad8-5f4a-8671-50ce7b94982f" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79baaa9f-7ad8-5f4a-8671-50ce7b94982f",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "https://github.com/attacker/repo.git",
+      "pattern": "[url:value = 'https://github.com/attacker/repo.git']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
     }
   ]
 }

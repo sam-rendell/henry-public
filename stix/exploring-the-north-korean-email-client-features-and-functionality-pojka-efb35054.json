@@ -12,9 +12,107 @@
       "published": "2024-09-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--6a2e7a35-24f2-536c-b5c8-c6a6807df5b2",
+        "indicator--48d722fa-9455-55c2-9eec-448fd0f6f69d",
+        "indicator--3ca1286b-941a-5184-a878-8260eb190d6c",
+        "indicator--6fc1b67f-9233-55d2-9bb0-7bcc2f8d613c",
+        "indicator--d58719f0-7b1e-5b80-bd10-be6c07154a79",
+        "indicator--0ffde681-5db8-5c1a-befc-159016eb903e",
+        "indicator--30ada053-f07f-577b-95e7-4a0d444cdf4b",
+        "indicator--3c98b77f-844b-537b-9aff-21267741c8be",
         "indicator--0e9dad55-3a5b-56c9-8dbb-cd8982c88dfb",
+        "indicator--4fdc3a18-1ced-5d71-9701-534345318c8d",
+        "indicator--bb596e4f-a6d9-5628-9ca0-b1fbbfcaba04",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a2e7a35-24f2-536c-b5c8-c6a6807df5b2",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "06b345797621526a0f8bb9d7c5e354d20553fee8781c5e838d6087e99077d306",
+      "pattern": "[file:hashes.'SHA-256' = '06b345797621526a0f8bb9d7c5e354d20553fee8781c5e838d6087e99077d306']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48d722fa-9455-55c2-9eec-448fd0f6f69d",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "16e8287667a1db5b5645531029d3dfc3",
+      "pattern": "[file:hashes.MD5 = '16e8287667a1db5b5645531029d3dfc3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ca1286b-941a-5184-a878-8260eb190d6c",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "214.6.26.30",
+      "pattern": "[ipv4-addr:value = '214.6.26.30']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fc1b67f-9233-55d2-9bb0-7bcc2f8d613c",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "90a820294722d230de972bdcd27876189a879313e22ed8fd4b7bcdf95869a0d6",
+      "pattern": "[file:hashes.'SHA-256' = '90a820294722d230de972bdcd27876189a879313e22ed8fd4b7bcdf95869a0d6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d58719f0-7b1e-5b80-bd10-be6c07154a79",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "MailClient.exe",
+      "pattern": "[file:name = 'MailClient.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ffde681-5db8-5c1a-befc-159016eb903e",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "dskinliteud.dll",
+      "pattern": "[file:name = 'dskinliteud.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30ada053-f07f-577b-95e7-4a0d444cdf4b",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "e3144b16b70ca666abcafdcef98b0ea9",
+      "pattern": "[file:hashes.MD5 = 'e3144b16b70ca666abcafdcef98b0ea9']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c98b77f-844b-537b-9aff-21267741c8be",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "star-co.net",
+      "pattern": "[domain-name:value = 'star-co.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +122,28 @@
       "modified": "2024-09-13T00:00:00.000Z",
       "name": "star-co.net.kp",
       "pattern": "[domain-name:value = 'star-co.net.kp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fdc3a18-1ced-5d71-9701-534345318c8d",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "test@star-co.net.kp",
+      "pattern": "[email-addr:value = 'test@star-co.net.kp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb596e4f-a6d9-5628-9ca0-b1fbbfcaba04",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "uieasy.com",
+      "pattern": "[domain-name:value = 'uieasy.com']",
       "pattern_type": "stix",
       "valid_from": "2024-09-13T00:00:00.000Z"
     },

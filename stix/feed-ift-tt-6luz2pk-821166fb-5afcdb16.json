@@ -11,7 +11,32 @@
       "name": "TeamViewer RCE Vulnerability (CVE-2026-11585) | Remedio",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--5af58be0-86f4-5abd-84be-b1680835129f" ]
+      "object_refs": [
+        "indicator--b4486e01-ded1-5048-aab9-8535f2b7e91f",
+        "indicator--684225ab-5452-5720-865e-a01e3c3fe7b5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4486e01-ded1-5048-aab9-8535f2b7e91f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "15.80.6.0",
+      "pattern": "[ipv4-addr:value = '15.80.6.0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--684225ab-5452-5720-865e-a01e3c3fe7b5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "15.82.6.0",
+      "pattern": "[ipv4-addr:value = '15.82.6.0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

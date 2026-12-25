@@ -14,6 +14,8 @@
       "object_refs": [
         "indicator--8b70150b-4fb6-53ee-9510-803078e747ad",
         "indicator--cc16209c-39b9-5d3c-aa39-5aee0dd7fe11",
+        "indicator--0d198a19-1041-5af3-a3b5-030e7ed5081c",
+        "indicator--4e6d691b-f89c-57c7-824b-2dfd705a838b",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -37,6 +39,28 @@
       "modified": "2023-03-17T00:00:00.000Z",
       "name": "https://www.yettiesoft.com/html/support/0502_faq.html",
       "pattern": "[url:value = 'https://www.yettiesoft.com/html/support/0502_faq.html']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d198a19-1041-5af3-a3b5-030e7ed5081c",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "mi.dll",
+      "pattern": "[file:name = 'mi.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e6d691b-f89c-57c7-824b-2dfd705a838b",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "winsync.dll",
+      "pattern": "[file:name = 'winsync.dll']",
       "pattern_type": "stix",
       "valid_from": "2023-03-17T00:00:00.000Z"
     },

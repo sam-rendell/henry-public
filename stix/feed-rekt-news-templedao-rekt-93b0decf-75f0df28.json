@@ -11,7 +11,32 @@
       "name": "Rekt - TempleDAO - REKT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a7cce5d4-df62-53d7-aca3-42b5826c1e10" ]
+      "object_refs": [
+        "indicator--3f676a75-1c64-53d1-85c0-a80d0dc42dec",
+        "indicator--1e86cadd-da85-5832-8572-35a703f60c09"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f676a75-1c64-53d1-85c0-a80d0dc42dec",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x2b63d4a3b2db8acbb2671ea7b16993077f1db5a0",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x2b63d4a3b2db8acbb2671ea7b16993077f1db5a0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e86cadd-da85-5832-8572-35a703f60c09",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x9c9fb3100a2a521985f0c47de3b4598dafd25b01",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9c9fb3100a2a521985f0c47de3b4598dafd25b01']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

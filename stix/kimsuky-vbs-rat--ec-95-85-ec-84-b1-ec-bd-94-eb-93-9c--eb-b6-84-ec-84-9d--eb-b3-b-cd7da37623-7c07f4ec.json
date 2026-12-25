@@ -20,8 +20,11 @@
         "indicator--c4693f7f-c16c-5ab0-81c3-48f8f61484a5",
         "indicator--49f57802-189b-5a46-8726-03669f7c27bc",
         "indicator--21c87ac8-9883-5b62-9903-500d23b9bd8d",
+        "indicator--253046a2-f376-540e-83de-f8463f68f4ac",
+        "indicator--04cfc50d-7335-5e76-ad35-c00e4be70454",
         "indicator--9057af16-a578-5685-9844-8f3c49cf1749",
         "indicator--5cfe0134-c88a-58d6-8279-274f69536dfa",
+        "indicator--07c30a2b-2241-5886-bdc6-3c4e3b36b2a0",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -116,6 +119,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--253046a2-f376-540e-83de-f8463f68f4ac",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "Paint.ps1",
+      "pattern": "[file:name = 'Paint.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04cfc50d-7335-5e76-ad35-c00e4be70454",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "Paint.vbs",
+      "pattern": "[file:name = 'Paint.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9057af16-a578-5685-9844-8f3c49cf1749",
       "created": "2024-08-22T00:00:00.000Z",
       "modified": "2024-08-22T00:00:00.000Z",
@@ -132,6 +157,17 @@
       "modified": "2024-08-22T00:00:00.000Z",
       "name": "fc840ba6890b63ff57d788e4ed42ca82a8b4eb7a",
       "pattern": "[file:hashes.'SHA-1' = 'fc840ba6890b63ff57d788e4ed42ca82a8b4eb7a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07c30a2b-2241-5886-bdc6-3c4e3b36b2a0",
+      "created": "2024-08-22T00:00:00.000Z",
+      "modified": "2024-08-22T00:00:00.000Z",
+      "name": "payload_1.ps1",
+      "pattern": "[file:name = 'payload_1.ps1']",
       "pattern_type": "stix",
       "valid_from": "2024-08-22T00:00:00.000Z"
     },

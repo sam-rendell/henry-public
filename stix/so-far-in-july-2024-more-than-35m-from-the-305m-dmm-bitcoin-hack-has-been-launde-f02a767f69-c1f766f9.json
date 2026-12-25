@@ -11,7 +11,32 @@
       "name": "So far in July 2024 more than $35M from the $305M DMM Bitcoin hack has been laundered to the online marketplace Huione Guarantee",
       "published": "2024-07-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c09a8880-a3a4-5a38-9a97-48dd7b4a9570" ]
+      "object_refs": [
+        "indicator--692178f9-61cb-5d0d-992d-49b6900f4618",
+        "indicator--24eec96a-5205-57ef-ab9e-b70d0a0161cc"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--692178f9-61cb-5d0d-992d-49b6900f4618",
+      "created": "2024-07-14T00:00:00.000Z",
+      "modified": "2024-07-14T00:00:00.000Z",
+      "name": "TNVaKWQzau7xL9bcnvLmF9KSEQkWEs4Ug8",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TNVaKWQzau7xL9bcnvLmF9KSEQkWEs4Ug8']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24eec96a-5205-57ef-ab9e-b70d0a0161cc",
+      "created": "2024-07-14T00:00:00.000Z",
+      "modified": "2024-07-14T00:00:00.000Z",
+      "name": "download.zip",
+      "pattern": "[domain-name:value = 'download.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-14T00:00:00.000Z"
     }
   ]
 }

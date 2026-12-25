@@ -12,9 +12,69 @@
       "published": "2024-05-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--475c6278-4f60-5504-8c7f-e99c6af136ac",
+        "indicator--ff295437-9494-526e-84ba-e9b77f500d32",
+        "indicator--8a613fcf-7028-5dcc-98cc-9e45c6a9cdb4",
+        "indicator--eb0733ab-d207-5f68-9ae2-ea72b757271d",
+        "indicator--3fc02b4b-3ea8-5e7b-a039-3e15256600f8",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--475c6278-4f60-5504-8c7f-e99c6af136ac",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "appid.sys",
+      "pattern": "[file:name = 'appid.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff295437-9494-526e-84ba-e9b77f500d32",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "http://a0942143.xsph.ru/tin/cabinet/capcha/",
+      "pattern": "[url:value = 'http://a0942143.xsph.ru/tin/cabinet/capcha/']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a613fcf-7028-5dcc-98cc-9e45c6a9cdb4",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "the-packaging-experts.co.uk",
+      "pattern": "[domain-name:value = 'the-packaging-experts.co.uk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb0733ab-d207-5f68-9ae2-ea72b757271d",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "warzone.ws",
+      "pattern": "[domain-name:value = 'warzone.ws']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3fc02b4b-3ea8-5e7b-a039-3e15256600f8",
+      "created": "2024-05-14T00:00:00.000Z",
+      "modified": "2024-05-14T00:00:00.000Z",
+      "name": "xsph.ru",
+      "pattern": "[domain-name:value = 'xsph.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-14T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

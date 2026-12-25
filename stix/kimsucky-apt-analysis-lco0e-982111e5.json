@@ -12,13 +12,28 @@
       "published": "2024-03-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--6be7c6cd-d2e8-56b7-b9c4-05bba03e031a",
         "indicator--d21312bc-8bb8-5a3c-92d4-1dac49793196",
         "indicator--b450674d-45ea-5f55-89c3-eee74efb7480",
+        "indicator--b50d6dde-426f-5b53-b164-18745b90708e",
+        "indicator--6329e635-52d5-59ae-a884-961d81da0ce5",
         "indicator--dbafe83c-a561-59ab-81ca-3b433865a650",
+        "indicator--bfa2fe61-e9b6-5141-8030-4d9227c70b1b",
         "indicator--45846314-89a2-55e7-8131-5c01fbef0e65",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6be7c6cd-d2e8-56b7-b9c4-05bba03e031a",
+      "created": "2024-03-02T00:00:00.000Z",
+      "modified": "2024-03-02T00:00:00.000Z",
+      "name": "07d0be79be38ecb8c7b1c80ab0bd8344",
+      "pattern": "[file:hashes.MD5 = '07d0be79be38ecb8c7b1c80ab0bd8344']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-02T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -45,11 +60,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--b50d6dde-426f-5b53-b164-18745b90708e",
+      "created": "2024-03-02T00:00:00.000Z",
+      "modified": "2024-03-02T00:00:00.000Z",
+      "name": "flower01.hwp",
+      "pattern": "[file:name = 'flower01.hwp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6329e635-52d5-59ae-a884-961d81da0ce5",
+      "created": "2024-03-02T00:00:00.000Z",
+      "modified": "2024-03-02T00:00:00.000Z",
+      "name": "flower01.ps1",
+      "pattern": "[file:name = 'flower01.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--dbafe83c-a561-59ab-81ca-3b433865a650",
       "created": "2024-03-02T00:00:00.000Z",
       "modified": "2024-03-02T00:00:00.000Z",
       "name": "http://mybobo.mygamesonline.org/flower01/flower01.ps1",
       "pattern": "[url:value = 'http://mybobo.mygamesonline.org/flower01/flower01.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bfa2fe61-e9b6-5141-8030-4d9227c70b1b",
+      "created": "2024-03-02T00:00:00.000Z",
+      "modified": "2024-03-02T00:00:00.000Z",
+      "name": "kimsuky.doc",
+      "pattern": "[file:name = 'kimsuky.doc']",
       "pattern_type": "stix",
       "valid_from": "2024-03-02T00:00:00.000Z"
     },

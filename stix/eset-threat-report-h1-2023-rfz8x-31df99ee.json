@@ -12,12 +12,49 @@
       "published": "2023-07-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--1ebb6fa6-9ba1-52a9-99d6-765363dd2402",
+        "indicator--c9ab2fb7-68f7-53e0-bde5-23e1911b32e4",
+        "indicator--d3638c8b-4fd8-5a65-b13b-44717037a1f0",
         "indicator--a8336885-e158-5ae8-82d6-e99df439f52c",
         "indicator--fd8aed0b-0464-5fae-a200-023a071acc30",
-        "indicator--332e5d4f-a6ab-5dc9-9be2-497c440004d6",
-        "indicator--f49c6726-ea99-503a-9007-34366c1b18fb",
+        "indicator--f22eb063-6709-51ea-8f88-2921e9f4344d",
+        "indicator--1a74623d-8e9d-5bad-9bc7-8a196a87666b",
+        "indicator--d6c516d5-ce87-5197-9b34-f21d5808912f",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ebb6fa6-9ba1-52a9-99d6-765363dd2402",
+      "created": "2023-07-11T00:00:00.000Z",
+      "modified": "2023-07-11T00:00:00.000Z",
+      "name": "123w0w.com",
+      "pattern": "[domain-name:value = '123w0w.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9ab2fb7-68f7-53e0-bde5-23e1911b32e4",
+      "created": "2023-07-11T00:00:00.000Z",
+      "modified": "2023-07-11T00:00:00.000Z",
+      "name": "asxcnx.com",
+      "pattern": "[domain-name:value = 'asxcnx.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3638c8b-4fd8-5a65-b13b-44717037a1f0",
+      "created": "2023-07-11T00:00:00.000Z",
+      "modified": "2023-07-11T00:00:00.000Z",
+      "name": "http://github.com/MTDSup/updateResolver",
+      "pattern": "[url:value = 'http://github.com/MTDSup/updateResolver']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-11T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -44,22 +81,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--332e5d4f-a6ab-5dc9-9be2-497c440004d6",
+      "id": "indicator--f22eb063-6709-51ea-8f88-2921e9f4344d",
       "created": "2023-07-11T00:00:00.000Z",
       "modified": "2023-07-11T00:00:00.000Z",
-      "name": "http://github.com/lermontovainessa/hub",
-      "pattern": "[url:value = 'http://github.com/lermontovainessa/hub']",
+      "name": "http://github.com/lermontovainessa/Hub",
+      "pattern": "[url:value = 'http://github.com/lermontovainessa/Hub']",
       "pattern_type": "stix",
       "valid_from": "2023-07-11T00:00:00.000Z"
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f49c6726-ea99-503a-9007-34366c1b18fb",
+      "id": "indicator--1a74623d-8e9d-5bad-9bc7-8a196a87666b",
       "created": "2023-07-11T00:00:00.000Z",
       "modified": "2023-07-11T00:00:00.000Z",
-      "name": "http://github.com/mtdsup/updateresolver",
-      "pattern": "[url:value = 'http://github.com/mtdsup/updateresolver']",
+      "name": "pogothere.xyz",
+      "pattern": "[domain-name:value = 'pogothere.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6c516d5-ce87-5197-9b34-f21d5808912f",
+      "created": "2023-07-11T00:00:00.000Z",
+      "modified": "2023-07-11T00:00:00.000Z",
+      "name": "viixikup.com",
+      "pattern": "[domain-name:value = 'viixikup.com']",
       "pattern_type": "stix",
       "valid_from": "2023-07-11T00:00:00.000Z"
     },

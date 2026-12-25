@@ -11,7 +11,44 @@
       "name": "Palmswap Incident Analysis",
       "published": "2023-07-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d8d5436f-b509-5a98-bb12-5d494ac8999e" ]
+      "object_refs": [
+        "indicator--b404e886-5e22-531e-923e-918a97b379ad",
+        "indicator--87196d19-b168-5ac5-98eb-32113bf5ad10",
+        "indicator--164d3a44-dba0-5909-aac8-b834683b0026"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b404e886-5e22-531e-923e-918a97b379ad",
+      "created": "2023-07-25T00:00:00.000Z",
+      "modified": "2023-07-25T00:00:00.000Z",
+      "name": "0x62dba55054fa628845fecded658ff5b1ec1c5823f1a5e0118601aa455a30eac9",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x62dba55054fa628845fecded658ff5b1ec1c5823f1a5e0118601aa455a30eac9']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87196d19-b168-5ac5-98eb-32113bf5ad10",
+      "created": "2023-07-25T00:00:00.000Z",
+      "modified": "2023-07-25T00:00:00.000Z",
+      "name": "0xa68f4b2c69c7f991c3237ba9b678d75368ccff8f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa68f4b2c69c7f991c3237ba9b678d75368ccff8f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--164d3a44-dba0-5909-aac8-b834683b0026",
+      "created": "2023-07-25T00:00:00.000Z",
+      "modified": "2023-07-25T00:00:00.000Z",
+      "name": "0xf84efa8a9f7e68855cf17eaac9c2f97a9d131366",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf84efa8a9f7e68855cf17eaac9c2f97a9d131366']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-25T00:00:00.000Z"
     }
   ]
 }

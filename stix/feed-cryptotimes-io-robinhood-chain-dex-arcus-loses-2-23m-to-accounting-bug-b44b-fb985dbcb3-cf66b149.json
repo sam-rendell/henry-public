@@ -11,7 +11,44 @@
       "name": "Robinhood Chain DEX Arcus Loses $2.23M to Accounting Bug",
       "published": "2026-11-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--245c53f2-779c-573f-ad88-21d584cfb613" ]
+      "object_refs": [
+        "indicator--eec203c2-6349-5873-9184-af043ca6e597",
+        "indicator--9fe0343a-fe70-5330-b7d0-310509d52dd8",
+        "indicator--54f83c35-9530-5667-9e6e-56e095c90de4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eec203c2-6349-5873-9184-af043ca6e597",
+      "created": "2026-11-11T00:00:00.000Z",
+      "modified": "2026-11-11T00:00:00.000Z",
+      "name": "0x1d4324c84e36d8104bdf327474755e5aa0cfebc9",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1d4324c84e36d8104bdf327474755e5aa0cfebc9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9fe0343a-fe70-5330-b7d0-310509d52dd8",
+      "created": "2026-11-11T00:00:00.000Z",
+      "modified": "2026-11-11T00:00:00.000Z",
+      "name": "0x604d2124e96fdaa88b692806f8b964483328b8bb",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x604d2124e96fdaa88b692806f8b964483328b8bb']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54f83c35-9530-5667-9e6e-56e095c90de4",
+      "created": "2026-11-11T00:00:00.000Z",
+      "modified": "2026-11-11T00:00:00.000Z",
+      "name": "0xefbf442599310e5cee1a4edd5c66334c5f30b3dd",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xefbf442599310e5cee1a4edd5c66334c5f30b3dd']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-11T00:00:00.000Z"
     }
   ]
 }

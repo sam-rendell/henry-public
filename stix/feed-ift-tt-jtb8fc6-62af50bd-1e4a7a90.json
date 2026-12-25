@@ -11,7 +11,18 @@
       "name": "AhsayCBS Auth Bypass & RCE: CVE Analysis",
       "published": "2026-10-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a36ff7ba-5c73-5531-b8a9-be4c1725c038" ]
+      "object_refs": [ "indicator--bd487c09-d4ed-5cec-af16-82f84fca2822" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd487c09-d4ed-5cec-af16-82f84fca2822",
+      "created": "2026-10-14T00:00:00.000Z",
+      "modified": "2026-10-14T00:00:00.000Z",
+      "name": "cbssvcX64.exe",
+      "pattern": "[file:name = 'cbssvcX64.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-14T00:00:00.000Z"
     }
   ]
 }

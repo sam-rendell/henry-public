@@ -12,8 +12,44 @@
       "published": "2025-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0c6d3d06-db65-5d93-84df-74f0e1d4462d",
+        "indicator--a7dadde9-b731-5e70-a1bf-4d1aa9945416",
+        "indicator--b92153fd-6848-5161-a1c2-6c33f67b4f00",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c6d3d06-db65-5d93-84df-74f0e1d4462d",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": ".PLAY",
+      "pattern": "[file:name = '.PLAY']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7dadde9-b731-5e70-a1bf-4d1aa9945416",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "README.txt",
+      "pattern": "[file:name = 'README.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b92153fd-6848-5161-a1c2-6c33f67b4f00",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "taskmgr.exe",
+      "pattern": "[file:name = 'taskmgr.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-01T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

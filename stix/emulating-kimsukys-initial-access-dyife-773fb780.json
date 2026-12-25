@@ -12,12 +12,27 @@
       "published": "2026-06-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--fbd055ef-4868-5330-a6fb-20e3d517716d",
         "indicator--a19cf493-83c3-5ad1-af2a-ecd7f62fc06d",
         "indicator--344c86ca-8d21-5416-be7d-fa9a38d44a4e",
         "indicator--75edddb8-a6da-596b-a220-b83846c87ad4",
+        "indicator--817539e7-b8d5-56e1-b940-e766dba515f9",
+        "indicator--340253be-1117-58e4-bc77-bac8d974f225",
+        "indicator--ca2657b7-82f8-5ab0-ae7f-3f9f39e8ba9f",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbd055ef-4868-5330-a6fb-20e3d517716d",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "browser.exe",
+      "pattern": "[file:name = 'browser.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-22T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -49,6 +64,39 @@
       "modified": "2026-06-22T00:00:00.000Z",
       "name": "https://dl.dropboxusercontent.com/scl/fi/uaeoiljnmcjww6j23g462/browser.pdf?rlkey=s8bx58e6w9gy0r4mxi1i6de3v&st=xd7iy12o&dl=0",
       "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/uaeoiljnmcjww6j23g462/browser.pdf?rlkey=s8bx58e6w9gy0r4mxi1i6de3v&st=xd7iy12o&dl=0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--817539e7-b8d5-56e1-b940-e766dba515f9",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "important.pdf",
+      "pattern": "[file:name = 'important.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--340253be-1117-58e4-bc77-bac8d974f225",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "run.ps1",
+      "pattern": "[file:name = 'run.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca2657b7-82f8-5ab0-ae7f-3f9f39e8ba9f",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "task.ps1",
+      "pattern": "[file:name = 'task.ps1']",
       "pattern_type": "stix",
       "valid_from": "2026-06-22T00:00:00.000Z"
     },

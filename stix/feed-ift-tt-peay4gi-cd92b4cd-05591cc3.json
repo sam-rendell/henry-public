@@ -11,7 +11,56 @@
       "name": "Palo Alto Cortex XDR bypass",
       "published": "2025-03-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--18d8d8b3-0767-5d24-975c-21a0281c8bc1" ]
+      "object_refs": [
+        "indicator--f570c2f6-b95f-535e-843b-19844c9cfcb7",
+        "indicator--a0690161-a2f4-5dea-ac58-c76359eea6f8",
+        "indicator--74229b6b-3422-5652-855b-fb7cc497153b",
+        "indicator--6fa2a1a8-3edb-515f-87e7-f45a1182a2d2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f570c2f6-b95f-535e-843b-19844c9cfcb7",
+      "created": "2025-03-19T00:00:00.000Z",
+      "modified": "2025-03-19T00:00:00.000Z",
+      "name": "ProcEXP152.sys",
+      "pattern": "[file:name = 'ProcEXP152.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0690161-a2f4-5dea-ac58-c76359eea6f8",
+      "created": "2025-03-19T00:00:00.000Z",
+      "modified": "2025-03-19T00:00:00.000Z",
+      "name": "RTCore32.sys",
+      "pattern": "[file:name = 'RTCore32.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74229b6b-3422-5652-855b-fb7cc497153b",
+      "created": "2025-03-19T00:00:00.000Z",
+      "modified": "2025-03-19T00:00:00.000Z",
+      "name": "RTCore64.sys",
+      "pattern": "[file:name = 'RTCore64.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fa2a1a8-3edb-515f-87e7-f45a1182a2d2",
+      "created": "2025-03-19T00:00:00.000Z",
+      "modified": "2025-03-19T00:00:00.000Z",
+      "name": "cyserver.exe",
+      "pattern": "[file:name = 'cyserver.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-19T00:00:00.000Z"
     }
   ]
 }

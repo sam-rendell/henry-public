@@ -12,12 +12,15 @@
       "published": "2024-03-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0d3632f3-95b2-50cd-93bd-0259777a3f46",
         "indicator--d738cc3a-351b-57ff-bdf6-a66603fc86cf",
+        "indicator--075e29e4-6f38-5121-90e5-37c92d6e7d3a",
         "indicator--b403b1b8-e4b9-5005-a4ea-2ab3dc8b3038",
         "indicator--a4256d1e-4cf9-543f-afc2-e44fb8e45eb5",
         "indicator--50b846ea-fb20-5638-983e-781a010cf7af",
         "indicator--067ab323-3ab7-5a01-95da-256a25e634c0",
         "indicator--b0ddf939-1a62-590d-bd42-9baf6573eee8",
+        "indicator--ad4ad18e-876d-5d62-9ff0-5f1e018d8834",
         "indicator--de6f4da6-c651-553c-a763-82754a1d783c",
         "indicator--5a3f57d8-f117-5408-8a62-d1b79b7ed526",
         "indicator--606c5616-6796-5ae0-aa21-4b320b97d476",
@@ -25,8 +28,21 @@
         "indicator--cb4473a4-7783-5063-9d9b-dac7d2b7d081",
         "indicator--50b4012f-2d06-57f5-bc5f-8a1166b2f9f1",
         "indicator--839126c7-bb24-5808-8f28-ebc69af37e14",
+        "indicator--5a4be88c-fbd2-569e-8e65-3b284ab439c3",
+        "indicator--43992a7b-9bb6-5132-81be-15838a16191f",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d3632f3-95b2-50cd-93bd-0259777a3f46",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "091701b1f5f4ba0c155020c041fda0d9d1dc351ce7b11f1d689380751f5db7f9",
+      "pattern": "[file:hashes.'SHA-256' = '091701b1f5f4ba0c155020c041fda0d9d1dc351ce7b11f1d689380751f5db7f9']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -36,6 +52,17 @@
       "modified": "2024-03-15T00:00:00.000Z",
       "name": "165.154.230.24",
       "pattern": "[ipv4-addr:value = '165.154.230.24']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--075e29e4-6f38-5121-90e5-37c92d6e7d3a",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "3e86ea176e9e95b19a6dd33456bee538f52c15210aa9a0b6ad8a2be7f7455e0e",
+      "pattern": "[file:hashes.'SHA-256' = '3e86ea176e9e95b19a6dd33456bee538f52c15210aa9a0b6ad8a2be7f7455e0e']",
       "pattern_type": "stix",
       "valid_from": "2024-03-15T00:00:00.000Z"
     },
@@ -91,6 +118,17 @@
       "modified": "2024-03-15T00:00:00.000Z",
       "name": "ec2289a3a53f7979c88d17eb20fed48ba79a9ff7ee448a0dc7c7d2e5a21a2338",
       "pattern": "[file:hashes.'SHA-256' = 'ec2289a3a53f7979c88d17eb20fed48ba79a9ff7ee448a0dc7c7d2e5a21a2338']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad4ad18e-876d-5d62-9ff0-5f1e018d8834",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "http://165.154.230.24/show5/show.php",
+      "pattern": "[url:value = 'http://165.154.230.24/show5/show.php']",
       "pattern_type": "stix",
       "valid_from": "2024-03-15T00:00:00.000Z"
     },
@@ -168,6 +206,28 @@
       "modified": "2024-03-15T00:00:00.000Z",
       "name": "http://ba-reum.co.kr/adm/status/down/list.php?query=7",
       "pattern": "[url:value = 'http://ba-reum.co.kr/adm/status/down/list.php?query=7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a4be88c-fbd2-569e-8e65-3b284ab439c3",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "info.txt",
+      "pattern": "[file:name = 'info.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43992a7b-9bb6-5132-81be-15838a16191f",
+      "created": "2024-03-15T00:00:00.000Z",
+      "modified": "2024-03-15T00:00:00.000Z",
+      "name": "version.xml",
+      "pattern": "[file:name = 'version.xml']",
       "pattern_type": "stix",
       "valid_from": "2024-03-15T00:00:00.000Z"
     },

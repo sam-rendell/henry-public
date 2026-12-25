@@ -12,8 +12,44 @@
       "published": "2022-04-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--655a18bb-7f08-569a-9ee2-370dd6a8c355",
+        "indicator--dacafd58-e9ce-5234-8354-4ea4dc44231b",
+        "indicator--4980b314-0f3b-55d7-8e66-c9c5ae8152ca",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--655a18bb-7f08-569a-9ee2-370dd6a8c355",
+      "created": "2022-04-29T00:00:00.000Z",
+      "modified": "2022-04-29T00:00:00.000Z",
+      "name": "6cc09bc6e605b59d7eb48eb266f798f8",
+      "pattern": "[file:hashes.MD5 = '6cc09bc6e605b59d7eb48eb266f798f8']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dacafd58-e9ce-5234-8354-4ea4dc44231b",
+      "created": "2022-04-29T00:00:00.000Z",
+      "modified": "2022-04-29T00:00:00.000Z",
+      "name": "attach.hwp",
+      "pattern": "[file:name = 'attach.hwp']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4980b314-0f3b-55d7-8e66-c9c5ae8152ca",
+      "created": "2022-04-29T00:00:00.000Z",
+      "modified": "2022-04-29T00:00:00.000Z",
+      "name": "data.zip",
+      "pattern": "[file:name = 'data.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-29T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

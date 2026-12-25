@@ -15,6 +15,7 @@
         "indicator--0f4953c5-8d83-522f-8ea1-42d3ba467b30",
         "indicator--30a0ea32-3b76-5b8f-949b-58f98d811531",
         "indicator--a907b234-6e95-516f-8d48-f3e27540e1d2",
+        "indicator--4c6f8e1b-29dd-52d3-8699-50e67ea8c57b",
         "indicator--f9453001-47fa-5c74-a4da-3603f89696e3",
         "indicator--8c60e8b7-6fe2-5d23-a841-ceee3572b1d2",
         "indicator--26bcec6b-ee42-5d99-9b36-938f0f0f75a7",
@@ -24,6 +25,8 @@
         "indicator--2fc3e100-f707-5e1e-8b94-ecacbe4615be",
         "indicator--1bdc71fa-a08c-5aac-b41c-2e6851b7ae6f",
         "indicator--063bf06c-638a-53b3-8001-109dde4eeb04",
+        "indicator--792f6287-1714-5e22-a68e-13e27abac92c",
+        "indicator--ba2d1118-cc0a-5d91-a4ec-38af7007b3bc",
         "indicator--0d1fa12b-0d39-5a97-b2b2-3ae51e7bcbf1",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
@@ -59,6 +62,17 @@
       "modified": "2024-09-26T00:00:00.000Z",
       "name": "990b7eec4e0d9a22ec0b5c82df535cf1666d9021f2e417b49dc5110a67228e27",
       "pattern": "[file:hashes.'SHA-256' = '990b7eec4e0d9a22ec0b5c82df535cf1666d9021f2e417b49dc5110a67228e27']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4c6f8e1b-29dd-52d3-8699-50e67ea8c57b",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "Param.ini",
+      "pattern": "[file:name = 'Param.ini']",
       "pattern_type": "stix",
       "valid_from": "2024-09-26T00:00:00.000Z"
     },
@@ -158,6 +172,28 @@
       "modified": "2024-09-26T00:00:00.000Z",
       "name": "nidlogin.apollo.r-e.kr",
       "pattern": "[domain-name:value = 'nidlogin.apollo.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--792f6287-1714-5e22-a68e-13e27abac92c",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "powershell.exe",
+      "pattern": "[file:name = 'powershell.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba2d1118-cc0a-5d91-a4ec-38af7007b3bc",
+      "created": "2024-09-26T00:00:00.000Z",
+      "modified": "2024-09-26T00:00:00.000Z",
+      "name": "sys.dll",
+      "pattern": "[file:name = 'sys.dll']",
       "pattern_type": "stix",
       "valid_from": "2024-09-26T00:00:00.000Z"
     },

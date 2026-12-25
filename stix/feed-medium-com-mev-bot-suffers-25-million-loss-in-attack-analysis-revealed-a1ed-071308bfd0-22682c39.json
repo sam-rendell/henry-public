@@ -11,7 +11,56 @@
       "name": "MEV Bot Suffers $25 Million Loss in Attack: Analysis Revealed",
       "published": "2023-04-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3c049321-cd96-53ac-9ae0-76542ce8f2b5" ]
+      "object_refs": [
+        "indicator--77cc6eae-9637-5a27-979c-b7ffde43a9c7",
+        "indicator--0dd7145b-1808-59f9-adc6-0e3a0983e544",
+        "indicator--1b3cbc48-bad2-51e0-a0ca-59a9281da009",
+        "indicator--cd547c44-5da9-5527-82dd-5e5114818910"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77cc6eae-9637-5a27-979c-b7ffde43a9c7",
+      "created": "2023-04-12T00:00:00.000Z",
+      "modified": "2023-04-12T00:00:00.000Z",
+      "name": "0x000000000035b5e5ad9019092c665357240f594e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x000000000035b5e5ad9019092c665357240f594e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0dd7145b-1808-59f9-adc6-0e3a0983e544",
+      "created": "2023-04-12T00:00:00.000Z",
+      "modified": "2023-04-12T00:00:00.000Z",
+      "name": "0x00000000003b3cc22af3ae1eac0440bcee416b40",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x00000000003b3cc22af3ae1eac0440bcee416b40']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b3cbc48-bad2-51e0-a0ca-59a9281da009",
+      "created": "2023-04-12T00:00:00.000Z",
+      "modified": "2023-04-12T00:00:00.000Z",
+      "name": "0x00000000008c4fb1c916e0c88fd4cc402d935e7d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x00000000008c4fb1c916e0c88fd4cc402d935e7d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd547c44-5da9-5527-82dd-5e5114818910",
+      "created": "2023-04-12T00:00:00.000Z",
+      "modified": "2023-04-12T00:00:00.000Z",
+      "name": "0xe8c060f8052e07423f71d445277c61ac5138a2e5",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe8c060f8052e07423f71d445277c61ac5138a2e5']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-12T00:00:00.000Z"
     }
   ]
 }

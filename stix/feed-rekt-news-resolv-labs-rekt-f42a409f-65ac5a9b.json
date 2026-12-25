@@ -11,7 +11,92 @@
       "name": "Rekt - Resolv Labs - Rekt",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0ac0fe6b-7492-5d98-98b7-e0546acc5ba2" ]
+      "object_refs": [
+        "indicator--c3818407-56a0-5151-8762-5196ee3e9732",
+        "indicator--0ebcc2bb-771d-5a1b-833a-68132773c53b",
+        "indicator--ee561367-e858-55ea-9990-8ac386f01b66",
+        "indicator--5085deb5-6779-5dfe-8602-89419bd2a844",
+        "indicator--ae456af3-ab29-5661-9396-56246e387729",
+        "indicator--74f06cbc-47b0-505c-ade5-b84cfcc84fa9",
+        "indicator--26081906-a908-58c7-b661-f5afbaf0f351"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3818407-56a0-5151-8762-5196ee3e9732",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x04a288a7789dd6ade935361a4fb1ec5db513caed",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x04a288a7789dd6ade935361a4fb1ec5db513caed']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ebcc2bb-771d-5a1b-833a-68132773c53b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x15cad41e6bdcadc7121ce65080489c92cf6de398",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x15cad41e6bdcadc7121ce65080489c92cf6de398']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee561367-e858-55ea-9990-8ac386f01b66",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x41b6b9376d174165cbd54ba576c8f6675ff966f17609a7b80d27d8652db1f18f",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x41b6b9376d174165cbd54ba576c8f6675ff966f17609a7b80d27d8652db1f18f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5085deb5-6779-5dfe-8602-89419bd2a844",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x8ed8cf0c1c531c1b20848e78f1cb32fa5b99b81c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8ed8cf0c1c531c1b20848e78f1cb32fa5b99b81c']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae456af3-ab29-5661-9396-56246e387729",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x9feeeaec113e6d2dcd5ac997d5358eee41836e5f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9feeeaec113e6d2dcd5ac997d5358eee41836e5f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74f06cbc-47b0-505c-ade5-b84cfcc84fa9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xb945ec1be1f42777f3aa7d683562800b4cdd3890",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb945ec1be1f42777f3aa7d683562800b4cdd3890']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26081906-a908-58c7-b661-f5afbaf0f351",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xfe37f25efd67d0a4da4afe48509b258df48757b97810b28ce4c649658dc33743",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xfe37f25efd67d0a4da4afe48509b258df48757b97810b28ce4c649658dc33743']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

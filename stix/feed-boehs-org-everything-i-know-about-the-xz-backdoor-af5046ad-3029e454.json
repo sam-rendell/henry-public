@@ -11,7 +11,32 @@
       "name": "Everything I Know About the XZ Backdoor",
       "published": "2024-03-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ab024084-9032-5e7c-aad1-238b1eeb9cb8" ]
+      "object_refs": [
+        "indicator--20e21196-10c4-5c6b-aecd-6400263e129a",
+        "indicator--2abb43a2-3694-5f28-b766-2aff9472b178"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20e21196-10c4-5c6b-aecd-6400263e129a",
+      "created": "2024-03-29T00:00:00.000Z",
+      "modified": "2024-03-29T00:00:00.000Z",
+      "name": "185.128.24.163",
+      "pattern": "[ipv4-addr:value = '185.128.24.163']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2abb43a2-3694-5f28-b766-2aff9472b178",
+      "created": "2024-03-29T00:00:00.000Z",
+      "modified": "2024-03-29T00:00:00.000Z",
+      "name": "jiat0218@gmail.com",
+      "pattern": "[email-addr:value = 'jiat0218@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-29T00:00:00.000Z"
     }
   ]
 }

@@ -12,9 +12,57 @@
       "published": "2018-11-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--7bc2fb84-d532-5393-9b16-a4cfcc14554f",
+        "indicator--98a1921f-d42f-5be6-aaf3-38e7e0294bd6",
+        "indicator--77265d60-062b-5ed6-b2f2-b9ee74b14e69",
+        "indicator--627339b4-fc2b-5959-bd12-99f0272fb4d6",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7bc2fb84-d532-5393-9b16-a4cfcc14554f",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "LogWiper.sh",
+      "pattern": "[file:name = 'LogWiper.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98a1921f-d42f-5be6-aaf3-38e7e0294bd6",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "LogWiper_fixed.txt",
+      "pattern": "[file:name = 'LogWiper_fixed.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77265d60-062b-5ed6-b2f2-b9ee74b14e69",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "browse32.ocx",
+      "pattern": "[file:name = 'browse32.ocx']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--627339b4-fc2b-5959-bd12-99f0272fb4d6",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "logging.sh",
+      "pattern": "[file:name = 'logging.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -11,7 +11,18 @@
       "name": "Europol and partners shut down ‘Cryptomixer’",
       "published": "2025-12-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ba3abce7-3a0c-5ab6-940b-9769f2fb1295" ]
+      "object_refs": [ "indicator--6590db72-d882-5825-8963-62701df1ef16" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6590db72-d882-5825-8963-62701df1ef16",
+      "created": "2025-12-01T00:00:00.000Z",
+      "modified": "2025-12-01T00:00:00.000Z",
+      "name": "cryptomixer.io",
+      "pattern": "[domain-name:value = 'cryptomixer.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-01T00:00:00.000Z"
     }
   ]
 }

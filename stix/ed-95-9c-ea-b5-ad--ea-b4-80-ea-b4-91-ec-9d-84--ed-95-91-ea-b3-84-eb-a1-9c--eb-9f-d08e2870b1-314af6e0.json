@@ -12,13 +12,28 @@
       "published": "2024-10-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a012562b-47b1-56e5-b1fe-fbb8e5acd0cb",
         "indicator--ab101426-711b-5bdf-b649-89f3500d2726",
         "indicator--422f04cc-b956-5862-854a-20375f82b672",
         "indicator--eb76ffe7-aa33-5c38-91d1-e5ec225759fe",
         "indicator--f2517179-0714-5ef5-beaf-8b44c175f980",
-        "indicator--d59b6a37-ba2a-5875-98c5-d313885b9a22",
+        "indicator--762e8e56-b899-50f2-8b4a-ca786ab14959",
+        "indicator--4c1219c2-097b-5ccc-b892-efa4e9cf55cd",
+        "indicator--14411344-76bf-5d30-924b-437e9b6628b3",
+        "indicator--ad7f8007-34f9-57e6-b9cc-1ebddb6c8617",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a012562b-47b1-56e5-b1fe-fbb8e5acd0cb",
+      "created": "2024-10-17T00:00:00.000Z",
+      "modified": "2024-10-17T00:00:00.000Z",
+      "name": "241007.lnk",
+      "pattern": "[file:name = '241007.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-17T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -67,11 +82,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d59b6a37-ba2a-5875-98c5-d313885b9a22",
+      "id": "indicator--762e8e56-b899-50f2-8b4a-ca786ab14959",
       "created": "2024-10-17T00:00:00.000Z",
       "modified": "2024-10-17T00:00:00.000Z",
-      "name": "https://contactcenter.mobilo.mx/vicidial/ploticus/mobile.php?choko=gyhasols",
-      "pattern": "[url:value = 'https://contactcenter.mobilo.mx/vicidial/ploticus/mobile.php?choko=gyhasols']",
+      "name": "https://contactcenter.mobilo.mx/vicidial/ploticus/mobile.php?choko=GYHASOLS",
+      "pattern": "[url:value = 'https://contactcenter.mobilo.mx/vicidial/ploticus/mobile.php?choko=GYHASOLS']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4c1219c2-097b-5ccc-b892-efa4e9cf55cd",
+      "created": "2024-10-17T00:00:00.000Z",
+      "modified": "2024-10-17T00:00:00.000Z",
+      "name": "reboot234.bat",
+      "pattern": "[file:name = 'reboot234.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14411344-76bf-5d30-924b-437e9b6628b3",
+      "created": "2024-10-17T00:00:00.000Z",
+      "modified": "2024-10-17T00:00:00.000Z",
+      "name": "rshell.exe",
+      "pattern": "[file:name = 'rshell.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad7f8007-34f9-57e6-b9cc-1ebddb6c8617",
+      "created": "2024-10-17T00:00:00.000Z",
+      "modified": "2024-10-17T00:00:00.000Z",
+      "name": "winboot.bat",
+      "pattern": "[file:name = 'winboot.bat']",
       "pattern_type": "stix",
       "valid_from": "2024-10-17T00:00:00.000Z"
     },

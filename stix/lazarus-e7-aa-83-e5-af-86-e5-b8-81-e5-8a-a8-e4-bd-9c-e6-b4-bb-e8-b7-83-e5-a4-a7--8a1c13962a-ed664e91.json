@@ -16,6 +16,8 @@
         "indicator--15390844-255f-5156-a26a-51a4d2df62d3",
         "indicator--973d5e0d-c77c-5898-80f5-a4da31902ad3",
         "indicator--b99a4de2-83dd-590a-9bac-5d9d79312117",
+        "indicator--02a275d7-955c-5b24-9199-f5b440cf0dd8",
+        "indicator--b2356c96-689f-52b5-809a-54c2b3979c43",
         "indicator--4bf24cc4-5ce6-5f97-bfc7-350065eb05b7",
         "indicator--4fe6deb8-c62f-54dd-bedd-51ce744f4bd3",
         "indicator--b960b251-b370-5e1a-82a2-2b4ef0a78480",
@@ -23,6 +25,7 @@
         "indicator--16ecef40-1ca5-532c-b141-e751a30e9189",
         "indicator--58bb925b-e421-50d3-af77-210c587c1e19",
         "indicator--ad274239-cbb3-5626-81a0-444825023ab5",
+        "indicator--ab98debc-2f25-513d-a1ec-6951a2a027d2",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
@@ -69,6 +72,28 @@
       "modified": "2024-10-15T00:00:00.000Z",
       "name": "8ebca0b7ef7dbfc14da3ee39f478e880",
       "pattern": "[file:hashes.MD5 = '8ebca0b7ef7dbfc14da3ee39f478e880']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02a275d7-955c-5b24-9199-f5b440cf0dd8",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "FCCCall.exe",
+      "pattern": "[file:name = 'FCCCall.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2356c96-689f-52b5-809a-54c2b3979c43",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "fcccall.msi",
+      "pattern": "[file:name = 'fcccall.msi']",
       "pattern_type": "stix",
       "valid_from": "2024-10-15T00:00:00.000Z"
     },
@@ -146,6 +171,17 @@
       "modified": "2024-10-15T00:00:00.000Z",
       "name": "http://185.235.241.208:1224/uploads",
       "pattern": "[url:value = 'http://185.235.241.208:1224/uploads']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab98debc-2f25-513d-a1ec-6951a2a027d2",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "main99.py",
+      "pattern": "[file:name = 'main99.py']",
       "pattern_type": "stix",
       "valid_from": "2024-10-15T00:00:00.000Z"
     },

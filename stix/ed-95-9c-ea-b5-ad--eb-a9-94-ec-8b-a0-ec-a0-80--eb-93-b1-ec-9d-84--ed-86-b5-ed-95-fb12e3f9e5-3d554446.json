@@ -12,9 +12,45 @@
       "published": "2018-02-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d62a22b0-acfc-52bc-acf7-6c6cbc9e9db2",
+        "indicator--b8026a8d-2ea3-593d-82f5-926f44fb0cc3",
+        "indicator--a452043b-ef5c-5a8f-b55f-fd3dccbcce08",
         "indicator--fe3f29eb-397b-5489-b2dd-22c15fe94a94",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d62a22b0-acfc-52bc-acf7-6c6cbc9e9db2",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "activeX1.bin",
+      "pattern": "[file:name = 'activeX1.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8026a8d-2ea3-593d-82f5-926f44fb0cc3",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "activeX1.xml.rels",
+      "pattern": "[file:name = 'activeX1.xml.rels']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a452043b-ef5c-5a8f-b55f-fd3dccbcce08",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "http://www.dylboiler.co.kr/admincenter/files/boad/4/manager.php",
+      "pattern": "[url:value = 'http://www.dylboiler.co.kr/admincenter/files/boad/4/manager.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
     },
     {
       "type": "indicator",

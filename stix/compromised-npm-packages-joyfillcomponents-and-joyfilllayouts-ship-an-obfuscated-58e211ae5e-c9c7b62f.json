@@ -16,6 +16,11 @@
         "indicator--1001c5ef-dc0d-5d98-b831-ae75297b16ac",
         "indicator--ccee5694-8b57-5565-99ea-7680a39d4d0e",
         "indicator--a092d305-5dd6-52d0-a0df-04f65da1b967",
+        "indicator--acf4ebc2-c15f-571c-ab88-c4de1c4c1400",
+        "indicator--61ee8f86-7cdb-55c0-9e0a-0b90ffc79290",
+        "indicator--62438942-512e-5a7f-8cb2-468d1ed7e7ed",
+        "indicator--cd27f5b4-4e67-5adb-b0ca-b57b9cefbcb7",
+        "indicator--4ea13dba-07cb-5d01-9e8a-6e5a0d552783",
         "indicator--22eaad7c-378f-5c6d-9da2-3bb05d4fed9d",
         "indicator--9f0e0077-0f59-55a5-8b90-bea8696916e2",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
@@ -62,6 +67,61 @@
       "modified": "2026-07-28T00:00:00.000Z",
       "name": "23.27.202.27",
       "pattern": "[ipv4-addr:value = '23.27.202.27']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acf4ebc2-c15f-571c-ab88-c4de1c4c1400",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "26351aed0397158d3a3b8cc8fd3047d4c015d264c9895f10f20f1521b974ed18",
+      "pattern": "[file:hashes.'SHA-256' = '26351aed0397158d3a3b8cc8fd3047d4c015d264c9895f10f20f1521b974ed18']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61ee8f86-7cdb-55c0-9e0a-0b90ffc79290",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "36ff00b45e67baa7e3674b0c80f48e88737264c61e5c6b3b091200972de8157c",
+      "pattern": "[file:hashes.'SHA-256' = '36ff00b45e67baa7e3674b0c80f48e88737264c61e5c6b3b091200972de8157c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--62438942-512e-5a7f-8cb2-468d1ed7e7ed",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "TA48dct6rFW8BXsiLAtjFaVFoSuryMjD3v",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TA48dct6rFW8BXsiLAtjFaVFoSuryMjD3v']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd27f5b4-4e67-5adb-b0ca-b57b9cefbcb7",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "TMfKQEd7TJJa5xNZJZ2Lep838vrzrs7mAP",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TMfKQEd7TJJa5xNZJZ2Lep838vrzrs7mAP']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ea13dba-07cb-5d01-9e8a-6e5a0d552783",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "TXfxHUet9pJVU1BgVkBAbrES4YUc1nGzcG",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TXfxHUet9pJVU1BgVkBAbrES4YUc1nGzcG']",
       "pattern_type": "stix",
       "valid_from": "2026-07-28T00:00:00.000Z"
     },

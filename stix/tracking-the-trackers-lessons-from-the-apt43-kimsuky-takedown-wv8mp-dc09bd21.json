@@ -12,13 +12,37 @@
       "published": "2025-11-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--c6410ce5-527b-53eb-8299-34baefe42a43",
+        "indicator--926a78ad-5947-5b92-9159-ab0aa3fc871f",
         "indicator--fd854f7c-37e4-5c42-83a3-c49bc3e9f6c5",
-        "indicator--06fae2c7-3b37-5bfa-8582-60079ded596f",
-        "indicator--13e3e2a6-c770-5007-a328-d0c7dcfd1513",
+        "indicator--1235a5ee-b449-5e2c-9a8e-a2fca27e66b5",
+        "indicator--25d82a80-c762-51e4-8eed-78db9dcf4646",
         "indicator--55a13948-46c3-52f9-9a40-bab501906687",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6410ce5-527b-53eb-8299-34baefe42a43",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "dot.png",
+      "pattern": "[file:name = 'dot.png']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--926a78ad-5947-5b92-9159-ab0aa3fc871f",
+      "created": "2025-11-07T00:00:00.000Z",
+      "modified": "2025-11-07T00:00:00.000Z",
+      "name": "https://tracking-domain.com/pixel.gif?i=ZW1haWxAZXhhbXBsZS5jb20=",
+      "pattern": "[url:value = 'https://tracking-domain.com/pixel.gif?i=ZW1haWxAZXhhbXBsZS5jb20=']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-07T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -34,22 +58,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--06fae2c7-3b37-5bfa-8582-60079ded596f",
+      "id": "indicator--1235a5ee-b449-5e2c-9a8e-a2fca27e66b5",
       "created": "2025-11-07T00:00:00.000Z",
       "modified": "2025-11-07T00:00:00.000Z",
-      "name": "https://tracking-domain.com/pixel.gif?i=zw1hawxazxhhbxbszs5jb20=",
-      "pattern": "[url:value = 'https://tracking-domain.com/pixel.gif?i=zw1hawxazxhhbxbszs5jb20=']",
+      "name": "https://tracking-domain.com/request.php?i=ZW1haWxAZXhhbXBsZS5jb20=&c=campaign123&dot.png",
+      "pattern": "[url:value = 'https://tracking-domain.com/request.php?i=ZW1haWxAZXhhbXBsZS5jb20=&c=campaign123&dot.png']",
       "pattern_type": "stix",
       "valid_from": "2025-11-07T00:00:00.000Z"
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--13e3e2a6-c770-5007-a328-d0c7dcfd1513",
+      "id": "indicator--25d82a80-c762-51e4-8eed-78db9dcf4646",
       "created": "2025-11-07T00:00:00.000Z",
       "modified": "2025-11-07T00:00:00.000Z",
-      "name": "https://tracking-domain.com/request.php?i=zw1hawxazxhhbxbszs5jb20=&c=campaign123&dot.png",
-      "pattern": "[url:value = 'https://tracking-domain.com/request.php?i=zw1hawxazxhhbxbszs5jb20=&c=campaign123&dot.png']",
+      "name": "request.php",
+      "pattern": "[file:name = 'request.php']",
       "pattern_type": "stix",
       "valid_from": "2025-11-07T00:00:00.000Z"
     },

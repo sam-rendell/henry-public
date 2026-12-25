@@ -12,10 +12,72 @@
       "published": "2015-11-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--10d6b402-e27d-5017-9128-2f962fde2124",
+        "indicator--a5de0e4f-9a41-5684-8f85-1aaf979fd115",
+        "indicator--3ba9710b-7431-51a2-818e-1822e693cc89",
+        "indicator--25e91915-5d5e-5551-8a41-03820a7db418",
+        "indicator--795139ab-4c1e-585f-a0de-f30798707ab5",
         "indicator--263a09db-801b-5387-8fe4-8448d659e674",
+        "indicator--e5c89c1c-d020-54ac-90f3-04118fbcfec5",
+        "indicator--927e15be-7c09-56b3-90aa-1481c689b63d",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10d6b402-e27d-5017-9128-2f962fde2124",
+      "created": "2015-11-20T00:00:00.000Z",
+      "modified": "2015-11-20T00:00:00.000Z",
+      "name": "AhnlabUpdate.exe",
+      "pattern": "[file:name = 'AhnlabUpdate.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2015-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5de0e4f-9a41-5684-8f85-1aaf979fd115",
+      "created": "2015-11-20T00:00:00.000Z",
+      "modified": "2015-11-20T00:00:00.000Z",
+      "name": "HTTPSecurityProvider.dll",
+      "pattern": "[file:name = 'HTTPSecurityProvider.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2015-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ba9710b-7431-51a2-818e-1822e693cc89",
+      "created": "2015-11-20T00:00:00.000Z",
+      "modified": "2015-11-20T00:00:00.000Z",
+      "name": "RunCmd.exe",
+      "pattern": "[file:name = 'RunCmd.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2015-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25e91915-5d5e-5551-8a41-03820a7db418",
+      "created": "2015-11-20T00:00:00.000Z",
+      "modified": "2015-11-20T00:00:00.000Z",
+      "name": "RunCmd.ini",
+      "pattern": "[file:name = 'RunCmd.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2015-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--795139ab-4c1e-585f-a0de-f30798707ab5",
+      "created": "2015-11-20T00:00:00.000Z",
+      "modified": "2015-11-20T00:00:00.000Z",
+      "name": "bs.dll",
+      "pattern": "[file:name = 'bs.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2015-11-20T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -25,6 +87,28 @@
       "modified": "2015-11-20T00:00:00.000Z",
       "name": "joseph.r.ulatoski@gmail.com",
       "pattern": "[email-addr:value = 'joseph.r.ulatoski@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2015-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5c89c1c-d020-54ac-90f3-04118fbcfec5",
+      "created": "2015-11-20T00:00:00.000Z",
+      "modified": "2015-11-20T00:00:00.000Z",
+      "name": "payload32.dll",
+      "pattern": "[file:name = 'payload32.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2015-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--927e15be-7c09-56b3-90aa-1481c689b63d",
+      "created": "2015-11-20T00:00:00.000Z",
+      "modified": "2015-11-20T00:00:00.000Z",
+      "name": "payload64.dll",
+      "pattern": "[file:name = 'payload64.dll']",
       "pattern_type": "stix",
       "valid_from": "2015-11-20T00:00:00.000Z"
     },

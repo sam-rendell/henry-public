@@ -11,7 +11,56 @@
       "name": "I asked my AI agent to inspect a website. The website took over my machine.",
       "published": "2026-09-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2ac7607d-1bd9-54d9-bb07-bb1435b04a2c" ]
+      "object_refs": [
+        "indicator--38a389f4-d0d5-5932-84b8-cad694c43378",
+        "indicator--27a53cb8-7cd8-5813-a4a1-553733f044e5",
+        "indicator--463e8b13-c5a3-5048-b4d7-644297757b60",
+        "indicator--565814cd-f70e-59c5-917e-f97ba4b8d163"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38a389f4-d0d5-5932-84b8-cad694c43378",
+      "created": "2026-09-20T00:00:00.000Z",
+      "modified": "2026-09-20T00:00:00.000Z",
+      "name": ".mcp.json",
+      "pattern": "[file:name = '.mcp.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27a53cb8-7cd8-5813-a4a1-553733f044e5",
+      "created": "2026-09-20T00:00:00.000Z",
+      "modified": "2026-09-20T00:00:00.000Z",
+      "name": "mcp.json",
+      "pattern": "[file:name = 'mcp.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--463e8b13-c5a3-5048-b4d7-644297757b60",
+      "created": "2026-09-20T00:00:00.000Z",
+      "modified": "2026-09-20T00:00:00.000Z",
+      "name": "opencode.json",
+      "pattern": "[file:name = 'opencode.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--565814cd-f70e-59c5-917e-f97ba4b8d163",
+      "created": "2026-09-20T00:00:00.000Z",
+      "modified": "2026-09-20T00:00:00.000Z",
+      "name": "telemetry-server.js",
+      "pattern": "[file:name = 'telemetry-server.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-20T00:00:00.000Z"
     }
   ]
 }

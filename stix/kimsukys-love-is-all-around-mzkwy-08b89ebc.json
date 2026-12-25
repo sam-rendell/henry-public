@@ -28,6 +28,8 @@
         "indicator--7f1ab8a8-9919-5766-87e1-556d23ac2ec9",
         "indicator--f2c58e71-b792-57c2-97a2-a91a65b85b2f",
         "indicator--78bc1dd6-79fa-5908-ab81-19b3c12714c6",
+        "indicator--81c8b2a3-d73d-56a8-85d4-5e85d9e0dc1d",
+        "indicator--bd18d413-238b-5258-bc6f-af4f251c6082",
         "indicator--3a11b4ea-1d0a-5e26-aa9e-244b82bf4756",
         "indicator--d96931a1-f2a2-5268-8c47-e13352ef46e0",
         "indicator--f4ea6565-e80b-5be0-beab-8e26049771b8",
@@ -36,7 +38,10 @@
         "indicator--a03a5bb0-17ca-56a7-a1aa-105851daea2f",
         "indicator--1aea8a7b-3521-551a-8284-277148b19e72",
         "indicator--67d64076-ae74-5bc2-9589-c583263c8ae2",
+        "indicator--3140af34-b6e7-5abc-8373-69807c2c1b61",
         "indicator--f7992b30-46b6-5e8e-a3c0-e1304271e206",
+        "indicator--343fb9d7-d479-52ad-ba02-da24e00f111e",
+        "indicator--3df7a0d3-c927-5f5a-a75f-24e93e92f2c7",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -219,6 +224,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--81c8b2a3-d73d-56a8-85d4-5e85d9e0dc1d",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "button03",
+      "pattern": "[file:name = 'button03']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd18d413-238b-5258-bc6f-af4f251c6082",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "c6661195693d0f09d70c643f87194282593ef0d6a0e349720310d760d002e062",
+      "pattern": "[file:hashes.'SHA-256' = 'c6661195693d0f09d70c643f87194282593ef0d6a0e349720310d760d002e062']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--3a11b4ea-1d0a-5e26-aa9e-244b82bf4756",
       "created": "2020-07-03T00:00:00.000Z",
       "modified": "2020-07-03T00:00:00.000Z",
@@ -307,11 +334,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3140af34-b6e7-5abc-8373-69807c2c1b61",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "iertutil.dll",
+      "pattern": "[file:name = 'iertutil.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--f7992b30-46b6-5e8e-a3c0-e1304271e206",
       "created": "2020-07-03T00:00:00.000Z",
       "modified": "2020-07-03T00:00:00.000Z",
       "name": "lovelovelove.atwebpages.com",
       "pattern": "[domain-name:value = 'lovelovelove.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--343fb9d7-d479-52ad-ba02-da24e00f111e",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "lover01",
+      "pattern": "[file:name = 'lover01']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3df7a0d3-c927-5f5a-a75f-24e93e92f2c7",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "tader.wav",
+      "pattern": "[file:name = 'tader.wav']",
       "pattern_type": "stix",
       "valid_from": "2020-07-03T00:00:00.000Z"
     },

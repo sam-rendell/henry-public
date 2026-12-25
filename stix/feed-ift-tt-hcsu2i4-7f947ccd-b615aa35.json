@@ -11,7 +11,44 @@
       "name": "Discovering and exploiting a remote code execution vulnerability in OpenCode (GHSA-632h-h47v-g4x4) | Datadog Security Labs",
       "published": "2026-09-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--310bcc1b-24e8-594e-8781-7421b4fcfde1" ]
+      "object_refs": [
+        "indicator--d69e176a-3e44-522c-8375-9ed5f5a1b4e6",
+        "indicator--dc21955e-15c3-5fd8-8d84-76e6413f5c3a",
+        "indicator--4febf00e-e3b9-5de7-a083-f8afb6e0f1b4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d69e176a-3e44-522c-8375-9ed5f5a1b4e6",
+      "created": "2026-09-24T00:00:00.000Z",
+      "modified": "2026-09-24T00:00:00.000Z",
+      "name": "165.227.82.252",
+      "pattern": "[ipv4-addr:value = '165.227.82.252']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc21955e-15c3-5fd8-8d84-76e6413f5c3a",
+      "created": "2026-09-24T00:00:00.000Z",
+      "modified": "2026-09-24T00:00:00.000Z",
+      "name": "http://165.227.82.252/opencode-malicious.tgz",
+      "pattern": "[url:value = 'http://165.227.82.252/opencode-malicious.tgz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4febf00e-e3b9-5de7-a083-f8afb6e0f1b4",
+      "created": "2026-09-24T00:00:00.000Z",
+      "modified": "2026-09-24T00:00:00.000Z",
+      "name": "opencode-malicious.tgz",
+      "pattern": "[file:name = 'opencode-malicious.tgz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-24T00:00:00.000Z"
     }
   ]
 }

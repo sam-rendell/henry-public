@@ -12,13 +12,30 @@
       "published": "2024-10-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a012562b-47b1-56e5-b1fe-fbb8e5acd0cb",
         "indicator--0e942c31-dfb5-5d26-9484-01fa42980052",
         "indicator--9bbd3867-3163-57e1-acbf-e5dbe9a1fbe0",
+        "indicator--4f777210-5f80-5aeb-af44-ab2276aa432e",
+        "indicator--5f418929-5206-5ecf-a64d-d9dc2455db76",
         "indicator--2d4f04f1-7879-5fcd-9c8e-bca3c907a84e",
         "indicator--cdf6b9b5-12d7-5544-a41d-93e510cbdc9c",
+        "indicator--2cd3e4cd-40b1-5396-a173-0a254d433c71",
         "indicator--b9c46a76-7d7b-5819-a0ef-f335419e5845",
+        "indicator--84950776-102f-5982-aaf3-9d5ec5bce3fe",
+        "indicator--8ec4191a-628f-54d9-9a3f-51a3b1bf4bbc",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a012562b-47b1-56e5-b1fe-fbb8e5acd0cb",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "241007.lnk",
+      "pattern": "[file:name = '241007.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-14T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -39,6 +56,28 @@
       "modified": "2024-10-14T00:00:00.000Z",
       "name": "6.6.4.1",
       "pattern": "[ipv4-addr:value = '6.6.4.1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f777210-5f80-5aeb-af44-ab2276aa432e",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "RRR-garriott.txt",
+      "pattern": "[file:name = 'RRR-garriott.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5f418929-5206-5ecf-a64d-d9dc2455db76",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "ad_ps.bin",
+      "pattern": "[file:name = 'ad_ps.bin']",
       "pattern_type": "stix",
       "valid_from": "2024-10-14T00:00:00.000Z"
     },
@@ -67,11 +106,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--2cd3e4cd-40b1-5396-a173-0a254d433c71",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "memorystream.read",
+      "pattern": "[domain-name:value = 'memorystream.read']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--b9c46a76-7d7b-5819-a0ef-f335419e5845",
       "created": "2024-10-14T00:00:00.000Z",
       "modified": "2024-10-14T00:00:00.000Z",
       "name": "ontent.com",
       "pattern": "[domain-name:value = 'ontent.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84950776-102f-5982-aaf3-9d5ec5bce3fe",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "pnx01.apk",
+      "pattern": "[file:name = 'pnx01.apk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ec4191a-628f-54d9-9a3f-51a3b1bf4bbc",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "system.io",
+      "pattern": "[domain-name:value = 'system.io']",
       "pattern_type": "stix",
       "valid_from": "2024-10-14T00:00:00.000Z"
     },

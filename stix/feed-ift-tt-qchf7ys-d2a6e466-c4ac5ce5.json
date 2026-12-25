@@ -11,7 +11,32 @@
       "name": "Shelltorch Explained: Multiple Vulnerabilities in Pytorch Model Server (Torchserve) (CVSS 9.9, CVSS 9.8) Walkthrough",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6d32262f-7409-5fe6-a602-4af6b324ad35" ]
+      "object_refs": [
+        "indicator--8ca04f85-279f-5e92-8f6c-7aa1e61fdcdf",
+        "indicator--35511736-551e-53fb-9363-f55e904ea428"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ca04f85-279f-5e92-8f6c-7aa1e61fdcdf",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "handler.py",
+      "pattern": "[file:name = 'handler.py']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35511736-551e-53fb-9363-f55e904ea428",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "yaml-payload.jar",
+      "pattern": "[file:name = 'yaml-payload.jar']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

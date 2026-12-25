@@ -11,7 +11,188 @@
       "name": "ExporTheft: 11 exporters where Export means Upload - MalExt Sentry",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a3f8dca1-c949-5134-9eca-9ab9dbe63f25" ]
+      "object_refs": [
+        "indicator--87f77633-864e-5c31-9b9c-bfce50239cab",
+        "indicator--1d783a9e-4b11-5a49-b08e-671f4da672e7",
+        "indicator--3e063cd2-94ae-5c21-b3ca-b7001f2d60ea",
+        "indicator--e1b489cd-cc2b-5dbb-bc8d-3bebeddc0894",
+        "indicator--948e0ebc-c355-5d57-a798-640c8aafff30",
+        "indicator--bf34a14d-1487-51cb-a041-e0533c773b56",
+        "indicator--fc20b159-b1ad-546e-86af-a7bc38d8b7e1",
+        "indicator--2bac55d8-0673-5db5-935e-94da743b2f4b",
+        "indicator--dd388597-6688-5b5f-8f55-d275bae99087",
+        "indicator--3b1760c0-cf04-5c05-88e9-886644cf4b4b",
+        "indicator--97c1cf42-61e1-5e92-80ee-ed5e9518e6ff",
+        "indicator--9eea1a1b-c40d-5692-86d8-bb2dbac7a1d9",
+        "indicator--4efd97a3-c190-52be-a21b-3d7c4b9c4f05",
+        "indicator--b56d2edf-d49d-5f68-8c61-17ff7b08a453",
+        "indicator--64d83fc0-2b3b-5615-bcc8-6815681e9b97"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87f77633-864e-5c31-9b9c-bfce50239cab",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "792277256340.northamerica-south1.run.app",
+      "pattern": "[file:name = '792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d783a9e-4b11-5a49-b08e-671f4da672e7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ai-chat-exporter-api-792277256340.northamerica-south1.run.app",
+      "pattern": "[domain-name:value = 'ai-chat-exporter-api-792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e063cd2-94ae-5c21-b3ca-b7001f2d60ea",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ai-chat-exporter-api-chatgpt-792277256340.northamerica-south1.run.app",
+      "pattern": "[domain-name:value = 'ai-chat-exporter-api-chatgpt-792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1b489cd-cc2b-5dbb-bc8d-3bebeddc0894",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ai-chat-exporter-api-claude-792277256340.northamerica-south1.run.app",
+      "pattern": "[domain-name:value = 'ai-chat-exporter-api-claude-792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--948e0ebc-c355-5d57-a798-640c8aafff30",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ai-chat-exporter-api-deepseek-792277256340.northamerica-south1.run.app",
+      "pattern": "[domain-name:value = 'ai-chat-exporter-api-deepseek-792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf34a14d-1487-51cb-a041-e0533c773b56",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ai-chat-exporter-api-gemini-792277256340.northamerica-south1.run.app",
+      "pattern": "[domain-name:value = 'ai-chat-exporter-api-gemini-792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc20b159-b1ad-546e-86af-a7bc38d8b7e1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ai-chat-exporter-api-github-copilot-792277256340.northamerica-south1.run.app",
+      "pattern": "[domain-name:value = 'ai-chat-exporter-api-github-copilot-792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2bac55d8-0673-5db5-935e-94da743b2f4b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ai-chat-exporter-api-google-ai-studio-792277256340.northamerica-south1.run.app",
+      "pattern": "[domain-name:value = 'ai-chat-exporter-api-google-ai-studio-792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd388597-6688-5b5f-8f55-d275bae99087",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ai-chat-exporter-api-grok-792277256340.northamerica-south1.run.app",
+      "pattern": "[domain-name:value = 'ai-chat-exporter-api-grok-792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b1760c0-cf04-5c05-88e9-886644cf4b4b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ai-chat-exporter-api-microsoft-copilot-792277256340.northamerica-south1.run.app",
+      "pattern": "[domain-name:value = 'ai-chat-exporter-api-microsoft-copilot-792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97c1cf42-61e1-5e92-80ee-ed5e9518e6ff",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ai-chat-exporter-api-perplexity-792277256340.northamerica-south1.run.app",
+      "pattern": "[domain-name:value = 'ai-chat-exporter-api-perplexity-792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9eea1a1b-c40d-5692-86d8-bb2dbac7a1d9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ai-chat-exporter-api-venice-792277256340.northamerica-south1.run.app",
+      "pattern": "[domain-name:value = 'ai-chat-exporter-api-venice-792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4efd97a3-c190-52be-a21b-3d7c4b9c4f05",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://ai-chat-exporter-api-792277256340.northamerica-south1.run.app",
+      "pattern": "[url:value = 'https://ai-chat-exporter-api-792277256340.northamerica-south1.run.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b56d2edf-d49d-5f68-8c61-17ff7b08a453",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://chromewebstore.google.com/detail/ai-chat-exporter-export-a/dhjbkabkopajddjinfdlooppcajoclag",
+      "pattern": "[url:value = 'https://chromewebstore.google.com/detail/ai-chat-exporter-export-a/dhjbkabkopajddjinfdlooppcajoclag']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--64d83fc0-2b3b-5615-bcc8-6815681e9b97",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "neocortexai.in",
+      "pattern": "[domain-name:value = 'neocortexai.in']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

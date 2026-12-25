@@ -12,8 +12,32 @@
       "published": "2023-05-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ac249373-8902-5b32-b34a-ee5128387d83",
+        "indicator--cd9c37c3-4fe5-55ab-ac0c-f1ba4c5db72d",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac249373-8902-5b32-b34a-ee5128387d83",
+      "created": "2023-05-19T00:00:00.000Z",
+      "modified": "2023-05-19T00:00:00.000Z",
+      "name": "mini.dat",
+      "pattern": "[file:name = 'mini.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd9c37c3-4fe5-55ab-ac0c-f1ba4c5db72d",
+      "created": "2023-05-19T00:00:00.000Z",
+      "modified": "2023-05-19T00:00:00.000Z",
+      "name": "mini.vbs",
+      "pattern": "[file:name = 'mini.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-19T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

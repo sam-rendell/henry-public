@@ -12,9 +12,117 @@
       "published": "2025-07-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b9c0f0a5-8bb9-5338-9b74-635f2a6e9e39",
+        "indicator--eb16a82d-c124-5a89-84e8-ef81cf4aaa3d",
+        "indicator--56502f82-fb89-5e8c-bacf-8ad0169fa99b",
+        "indicator--16240cef-602f-526e-a225-1885ccae7783",
+        "indicator--0558db7f-d38f-5083-815d-6a7a304835bf",
+        "indicator--5285effa-a1d7-54e0-be46-9ff54c793e3c",
+        "indicator--ecdf1c1c-0df2-5550-962b-af23aa3bb9ff",
+        "indicator--2f77b454-01e5-52d0-95ff-6356fbfae2cd",
+        "indicator--ffcad934-e5c7-5a7b-afba-3a73b110434c",
         "indicator--99a582c2-443c-559a-8fa2-dcb579597e10",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9c0f0a5-8bb9-5338-9b74-635f2a6e9e39",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "07a2105937ab7f4c610bc1eefb784a29",
+      "pattern": "[file:hashes.MD5 = '07a2105937ab7f4c610bc1eefb784a29']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb16a82d-c124-5a89-84e8-ef81cf4aaa3d",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "106.249.253.146",
+      "pattern": "[ipv4-addr:value = '106.249.253.146']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56502f82-fb89-5e8c-bacf-8ad0169fa99b",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "645c0ef504d47a55ca1aa25a501d66ea80b5a59a",
+      "pattern": "[file:hashes.'SHA-1' = '645c0ef504d47a55ca1aa25a501d66ea80b5a59a']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16240cef-602f-526e-a225-1885ccae7783",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "advapi32.dll",
+      "pattern": "[file:name = 'advapi32.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0558db7f-d38f-5083-815d-6a7a304835bf",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "c74441bb3efbd6243efde0045134c7c55c794985bf7a321a6dd475f9c795f6ac",
+      "pattern": "[file:hashes.'SHA-256' = 'c74441bb3efbd6243efde0045134c7c55c794985bf7a321a6dd475f9c795f6ac']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5285effa-a1d7-54e0-be46-9ff54c793e3c",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "cmd.exe",
+      "pattern": "[file:name = 'cmd.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ecdf1c1c-0df2-5550-962b-af23aa3bb9ff",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "fileDownloader.exe",
+      "pattern": "[file:name = 'fileDownloader.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f77b454-01e5-52d0-95ff-6356fbfae2cd",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "http://106.249.253.146:12582/common/malDownFilePath.do?trnKey=20200122(n)leSLHhG^&type=fi(l)eDownload^&tr(n)Type=EML^&sta(t)Type=XLS_RAN_EXEC",
+      "pattern": "[url:value = 'http://106.249.253.146:12582/common/malDownFilePath.do?trnKey=20200122(n)leSLHhG^&type=fi(l)eDownload^&tr(n)Type=EML^&sta(t)Type=XLS_RAN_EXEC']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ffcad934-e5c7-5a7b-afba-3a73b110434c",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "http://106.249.253.146:12582/common/malDownFilePath.do?trnKey=20200122nleSLHhG",
+      "pattern": "[url:value = 'http://106.249.253.146:12582/common/malDownFilePath.do?trnKey=20200122nleSLHhG']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
     },
     {
       "type": "indicator",

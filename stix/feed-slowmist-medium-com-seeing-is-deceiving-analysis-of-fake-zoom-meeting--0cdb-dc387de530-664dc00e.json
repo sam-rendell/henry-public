@@ -11,7 +11,128 @@
       "name": "Seeing is Deceiving | Analysis of Fake Zoom Meeting Phishing Attack",
       "published": "2024-12-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6a7e8b0b-0373-5ca6-9b75-a3ee7d823b75" ]
+      "object_refs": [
+        "indicator--f41b6bf5-5080-5973-8a79-1370db36164b",
+        "indicator--2ffa7c3a-636a-59a3-86eb-59c1d960a6da",
+        "indicator--4082fda6-0bf4-5799-873c-5341829712bc",
+        "indicator--b71af3c3-5196-5b5d-a671-72d720ad9ab2",
+        "indicator--5d5d7d1c-0e4a-572c-aac1-e24696003e82",
+        "indicator--c7e50d21-98b9-5823-816a-66b6fcd42e7a",
+        "indicator--ca50051f-7c2a-59ef-961c-a72ccc64cc83",
+        "indicator--9849a6e5-11f8-5fd1-8111-3ac24a424d72",
+        "indicator--2a18ef35-7ac4-5919-8555-2328df9e2f65",
+        "indicator--cab4468b-0b7c-5127-b93b-546c8c8754cd"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f41b6bf5-5080-5973-8a79-1370db36164b",
+      "created": "2024-12-27T00:00:00.000Z",
+      "modified": "2024-12-27T00:00:00.000Z",
+      "name": ".ZoomApp",
+      "pattern": "[file:name = '.ZoomApp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ffa7c3a-636a-59a3-86eb-59c1d960a6da",
+      "created": "2024-12-27T00:00:00.000Z",
+      "modified": "2024-12-27T00:00:00.000Z",
+      "name": "0x3624169dfeeead9f3234c0ccd38c3b97cecafd01",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3624169dfeeead9f3234c0ccd38c3b97cecafd01']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4082fda6-0bf4-5799-873c-5341829712bc",
+      "created": "2024-12-27T00:00:00.000Z",
+      "modified": "2024-12-27T00:00:00.000Z",
+      "name": "0x9fd15727f43ebffd0af6fecf6e01a810348ee6ac",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9fd15727f43ebffd0af6fecf6e01a810348ee6ac']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b71af3c3-5196-5b5d-a671-72d720ad9ab2",
+      "created": "2024-12-27T00:00:00.000Z",
+      "modified": "2024-12-27T00:00:00.000Z",
+      "name": "0xb01caea8c6c47bbf4f4b4c5080ca642043359c2e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb01caea8c6c47bbf4f4b4c5080ca642043359c2e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d5d7d1c-0e4a-572c-aac1-e24696003e82",
+      "created": "2024-12-27T00:00:00.000Z",
+      "modified": "2024-12-27T00:00:00.000Z",
+      "name": "0xdfe7c22a382600dcffdde2c51aaa73d788ebae95",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdfe7c22a382600dcffdde2c51aaa73d788ebae95']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7e50d21-98b9-5823-816a-66b6fcd42e7a",
+      "created": "2024-12-27T00:00:00.000Z",
+      "modified": "2024-12-27T00:00:00.000Z",
+      "name": "141.98.9.20",
+      "pattern": "[ipv4-addr:value = '141.98.9.20']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca50051f-7c2a-59ef-961c-a72ccc64cc83",
+      "created": "2024-12-27T00:00:00.000Z",
+      "modified": "2024-12-27T00:00:00.000Z",
+      "name": "ZoomApp.file",
+      "pattern": "[file:name = 'ZoomApp.file']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9849a6e5-11f8-5fd1-8111-3ac24a424d72",
+      "created": "2024-12-27T00:00:00.000Z",
+      "modified": "2024-12-27T00:00:00.000Z",
+      "name": "ZoomApp_v.3.14.dmg",
+      "pattern": "[file:name = 'ZoomApp_v.3.14.dmg']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a18ef35-7ac4-5919-8555-2328df9e2f65",
+      "created": "2024-12-27T00:00:00.000Z",
+      "modified": "2024-12-27T00:00:00.000Z",
+      "name": "app.us4zoom.us",
+      "pattern": "[domain-name:value = 'app.us4zoom.us']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cab4468b-0b7c-5127-b93b-546c8c8754cd",
+      "created": "2024-12-27T00:00:00.000Z",
+      "modified": "2024-12-27T00:00:00.000Z",
+      "name": "https://app.us4zoom.us/error_log",
+      "pattern": "[url:value = 'https://app.us4zoom.us/error_log']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-27T00:00:00.000Z"
     }
   ]
 }

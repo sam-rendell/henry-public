@@ -13,11 +13,17 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--f86c0424-3bc7-54b8-8a33-358377555291",
+        "indicator--d057e0b4-591c-5c76-a901-14b91107201e",
+        "indicator--538d33a7-8ef8-545e-b6d6-6ef4c3a12361",
         "indicator--3dc09195-8a9d-586c-9e06-346ce0fe98bb",
         "indicator--0dd5ca20-28ca-59c2-882e-23bec5978908",
+        "indicator--285b825b-fd3e-56c1-98e4-debf63df4ff5",
+        "indicator--c3ccb04a-3aeb-59c8-90dc-f9aa5ebe4a39",
+        "indicator--f5c86d38-9a65-5901-af1c-010fb1fbdf49",
+        "indicator--f5982e44-9749-50d1-bbf2-0d12da4d333d",
         "indicator--2cd8b8e0-130e-5325-b0a9-0c62ca8971f9",
-        "indicator--f2ff2eb2-b1b2-53f3-992b-bef3ee097f8d",
-        "indicator--3f65e28e-5eb0-5083-af09-b5aeec377bf7",
+        "indicator--f998ad20-598e-5df2-b569-c5ca42c0d062",
+        "indicator--6c60bfc3-ef8b-54d7-8e97-98dd5f1377da",
         "indicator--aafa7f8b-059d-552a-b1d8-10226c1213d9",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
@@ -30,6 +36,28 @@
       "modified": "2019-08-14T00:00:00.000Z",
       "name": "14397769f1ae34622757b6b4247562027c4402454af4c925b0d9da22c2e325ee",
       "pattern": "[file:hashes.'SHA-256' = '14397769f1ae34622757b6b4247562027c4402454af4c925b0d9da22c2e325ee']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d057e0b4-591c-5c76-a901-14b91107201e",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "20190612_160359_s.jpge",
+      "pattern": "[file:name = '20190612_160359_s.jpge']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--538d33a7-8ef8-545e-b6d6-6ef4c3a12361",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "20190612_160419_s.jpge",
+      "pattern": "[file:name = '20190612_160419_s.jpge']",
       "pattern_type": "stix",
       "valid_from": "2019-08-14T00:00:00.000Z"
     },
@@ -58,6 +86,50 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--285b825b-fd3e-56c1-98e4-debf63df4ff5",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "Android_JPGE_Viewer.apk",
+      "pattern": "[file:name = 'Android_JPGE_Viewer.apk']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3ccb04a-3aeb-59c8-90dc-f9aa5ebe4a39",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "JPGE_Viewer.exe",
+      "pattern": "[file:name = 'JPGE_Viewer.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5c86d38-9a65-5901-af1c-010fb1fbdf49",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "JPGE_Viewer.zip",
+      "pattern": "[file:name = 'JPGE_Viewer.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5982e44-9749-50d1-bbf2-0d12da4d333d",
+      "created": "2019-08-14T00:00:00.000Z",
+      "modified": "2019-08-14T00:00:00.000Z",
+      "name": "classes2.dex",
+      "pattern": "[file:name = 'classes2.dex']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--2cd8b8e0-130e-5325-b0a9-0c62ca8971f9",
       "created": "2019-08-14T00:00:00.000Z",
       "modified": "2019-08-14T00:00:00.000Z",
@@ -69,22 +141,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f2ff2eb2-b1b2-53f3-992b-bef3ee097f8d",
+      "id": "indicator--f998ad20-598e-5df2-b569-c5ca42c0d062",
       "created": "2019-08-14T00:00:00.000Z",
       "modified": "2019-08-14T00:00:00.000Z",
-      "name": "https://www.dropbox.com/s/5prgwypzkfilz6p/android_jpge_viewer.apk?dl=1",
-      "pattern": "[url:value = 'https://www.dropbox.com/s/5prgwypzkfilz6p/android_jpge_viewer.apk?dl=1']",
+      "name": "https://www.dropbox.com/s/5prgwypzkfilz6p/Android_JPGE_Viewer.apk?dl=1",
+      "pattern": "[url:value = 'https://www.dropbox.com/s/5prgwypzkfilz6p/Android_JPGE_Viewer.apk?dl=1']",
       "pattern_type": "stix",
       "valid_from": "2019-08-14T00:00:00.000Z"
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3f65e28e-5eb0-5083-af09-b5aeec377bf7",
+      "id": "indicator--6c60bfc3-ef8b-54d7-8e97-98dd5f1377da",
       "created": "2019-08-14T00:00:00.000Z",
       "modified": "2019-08-14T00:00:00.000Z",
-      "name": "https://www.dropbox.com/s/hve5jjvlsxzl60i/jpge_viewer.zip?dl=1",
-      "pattern": "[url:value = 'https://www.dropbox.com/s/hve5jjvlsxzl60i/jpge_viewer.zip?dl=1']",
+      "name": "https://www.dropbox.com/s/hve5jjvlsxzl60i/JPGE_Viewer.zip?dl=1",
+      "pattern": "[url:value = 'https://www.dropbox.com/s/hve5jjvlsxzl60i/JPGE_Viewer.zip?dl=1']",
       "pattern_type": "stix",
       "valid_from": "2019-08-14T00:00:00.000Z"
     },

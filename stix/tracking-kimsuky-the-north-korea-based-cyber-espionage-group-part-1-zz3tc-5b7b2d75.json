@@ -12,12 +12,30 @@
       "published": "2020-02-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--81178bce-6a70-5a15-8c7e-d7077377daf9",
         "indicator--a995d5de-73a8-5540-a3e0-670293a9f50a",
+        "indicator--0dada5bc-5417-5559-bb46-3c3a909c5772",
+        "indicator--2afac5cf-e39c-59cc-be9d-12e0afc7008b",
+        "indicator--257cecea-a2be-57e7-8123-f3022d7cb88d",
+        "indicator--88240b93-f05f-5a66-83cc-25ae3d293095",
         "indicator--0f8d41d9-0743-58ff-a51e-624c6edb3029",
         "indicator--048d1054-6025-5940-9a19-1883e6597de6",
+        "indicator--1600ec1c-13da-5066-a12a-8338a3b5af8e",
         "indicator--52f548af-0066-5482-900a-c934cae46edd",
+        "indicator--312f60b7-0fed-51ca-a96f-0754b4536060",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81178bce-6a70-5a15-8c7e-d7077377daf9",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "185.224.136.0/23",
+      "pattern": "[ipv4-addr:value = '185.224.136.0/23']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-18T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -27,6 +45,50 @@
       "modified": "2020-02-18T00:00:00.000Z",
       "name": "185.224.137.164",
       "pattern": "[ipv4-addr:value = '185.224.137.164']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0dada5bc-5417-5559-bb46-3c3a909c5772",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "185.224.138.0/23",
+      "pattern": "[ipv4-addr:value = '185.224.138.0/23']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2afac5cf-e39c-59cc-be9d-12e0afc7008b",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "890m.com",
+      "pattern": "[domain-name:value = '890m.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--257cecea-a2be-57e7-8123-f3022d7cb88d",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "hol.es",
+      "pattern": "[domain-name:value = 'hol.es']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88240b93-f05f-5a66-83cc-25ae3d293095",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "http://nortice-centre.esy.es/down/",
+      "pattern": "[url:value = 'http://nortice-centre.esy.es/down/']",
       "pattern_type": "stix",
       "valid_from": "2020-02-18T00:00:00.000Z"
     },
@@ -55,11 +117,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--1600ec1c-13da-5066-a12a-8338a3b5af8e",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "pe.hu",
+      "pattern": "[domain-name:value = 'pe.hu']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--52f548af-0066-5482-900a-c934cae46edd",
       "created": "2020-02-18T00:00:00.000Z",
       "modified": "2020-02-18T00:00:00.000Z",
       "name": "rrnaver.com",
       "pattern": "[domain-name:value = 'rrnaver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--312f60b7-0fed-51ca-a96f-0754b4536060",
+      "created": "2020-02-18T00:00:00.000Z",
+      "modified": "2020-02-18T00:00:00.000Z",
+      "name": "user-daum-centre.pe.hu",
+      "pattern": "[domain-name:value = 'user-daum-centre.pe.hu']",
       "pattern_type": "stix",
       "valid_from": "2020-02-18T00:00:00.000Z"
     },

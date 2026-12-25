@@ -11,7 +11,68 @@
       "name": "7 RCE and DoS vulnerabilities Found in ClickHouse DBMS",
       "published": "2022-03-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--816510ac-9355-56ef-b187-10b83d4adf85" ]
+      "object_refs": [
+        "indicator--4a4a0632-91cd-55ce-b2f4-fe65e71c3156",
+        "indicator--04b1b20b-2b77-599c-9bd1-62e57dc28943",
+        "indicator--5cf17083-5e5e-54b2-973a-5bb4b7ebb066",
+        "indicator--c9a9912e-2782-5ff5-8e2a-6b8876acac7c",
+        "indicator--919acc0e-6432-54ba-bbdb-196c7c55fa31"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a4a0632-91cd-55ce-b2f4-fe65e71c3156",
+      "created": "2022-03-15T00:00:00.000Z",
+      "modified": "2022-03-15T00:00:00.000Z",
+      "name": "0000000026fc61dbc083bb0adb585af034e130f6",
+      "pattern": "[file:hashes.'SHA-1' = '0000000026fc61dbc083bb0adb585af034e130f6']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04b1b20b-2b77-599c-9bd1-62e57dc28943",
+      "created": "2022-03-15T00:00:00.000Z",
+      "modified": "2022-03-15T00:00:00.000Z",
+      "name": "00000010820ac8000001000000f0ffffffffffff",
+      "pattern": "[file:hashes.'SHA-1' = '00000010820ac8000001000000f0ffffffffffff']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5cf17083-5e5e-54b2-973a-5bb4b7ebb066",
+      "created": "2022-03-15T00:00:00.000Z",
+      "modified": "2022-03-15T00:00:00.000Z",
+      "name": "00000020ffffffffffffffffffffffffffffffff",
+      "pattern": "[file:hashes.'SHA-1' = '00000020ffffffffffffffffffffffffffffffff']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9a9912e-2782-5ff5-8e2a-6b8876acac7c",
+      "created": "2022-03-15T00:00:00.000Z",
+      "modified": "2022-03-15T00:00:00.000Z",
+      "name": "000000e0ffff4141414141414141414141414141",
+      "pattern": "[file:hashes.'SHA-1' = '000000e0ffff4141414141414141414141414141']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--919acc0e-6432-54ba-bbdb-196c7c55fa31",
+      "created": "2022-03-15T00:00:00.000Z",
+      "modified": "2022-03-15T00:00:00.000Z",
+      "name": "000000f041414141414141414141414141414141",
+      "pattern": "[file:hashes.'SHA-1' = '000000f041414141414141414141414141414141']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-15T00:00:00.000Z"
     }
   ]
 }

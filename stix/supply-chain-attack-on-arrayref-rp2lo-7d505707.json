@@ -11,7 +11,44 @@
       "name": "Supply chain attack on arrayref",
       "published": "2026-08-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e0b9fbdd-bc3a-5565-83f2-24f27da11f07" ]
+      "object_refs": [
+        "indicator--e97e44cc-31b8-5e8d-b801-eefe93e7f629",
+        "indicator--9f61f891-f9d9-53f7-8a7d-29e61b45eb42",
+        "indicator--312b4bd2-3f19-5a28-a4da-1a23880d2aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e97e44cc-31b8-5e8d-b801-eefe93e7f629",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "append-only-vec-0.1.9.crate",
+      "pattern": "[file:name = 'append-only-vec-0.1.9.crate']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f61f891-f9d9-53f7-8a7d-29e61b45eb42",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "arrayref-0.3.10.crate",
+      "pattern": "[file:name = 'arrayref-0.3.10.crate']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--312b4bd2-3f19-5a28-a4da-1a23880d2aac",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "internment-0.8.7.crate",
+      "pattern": "[file:name = 'internment-0.8.7.crate']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
     }
   ]
 }

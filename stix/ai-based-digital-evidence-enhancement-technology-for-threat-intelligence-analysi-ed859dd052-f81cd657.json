@@ -12,10 +12,24 @@
       "published": "2023-11-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--cd06322a-3302-5ae7-b208-631d40b3f20c",
         "indicator--e1f3573b-e82e-500d-acb7-7be61e4d147f",
+        "indicator--1363b1b5-3e40-51f5-b8e8-696fbe90ebc9",
         "indicator--e87bd9bf-4218-5f19-bbaa-05242294a771",
+        "indicator--f66e6a99-e016-52ad-9cdb-b0a16b84b6d8",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd06322a-3302-5ae7-b208-631d40b3f20c",
+      "created": "2023-11-02T00:00:00.000Z",
+      "modified": "2023-11-02T00:00:00.000Z",
+      "name": "0df665f53136ffabf905ee9cda0f33296c8fa12ef85d56624bb37af152c61775",
+      "pattern": "[file:hashes.'SHA-256' = '0df665f53136ffabf905ee9cda0f33296c8fa12ef85d56624bb37af152c61775']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-02T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -31,11 +45,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--1363b1b5-3e40-51f5-b8e8-696fbe90ebc9",
+      "created": "2023-11-02T00:00:00.000Z",
+      "modified": "2023-11-02T00:00:00.000Z",
+      "name": "468b395bd9f97eaebdb8f07ce114c1b19a9d583d4bfd5458bd9bcd4325cb850f",
+      "pattern": "[file:hashes.'SHA-256' = '468b395bd9f97eaebdb8f07ce114c1b19a9d583d4bfd5458bd9bcd4325cb850f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--e87bd9bf-4218-5f19-bbaa-05242294a771",
       "created": "2023-11-02T00:00:00.000Z",
       "modified": "2023-11-02T00:00:00.000Z",
       "name": "4d4b17ddbcf4ce397f76cf0a2e230c9d513b23065f746a5ee2de74f447be39b9",
       "pattern": "[file:hashes.'SHA-256' = '4d4b17ddbcf4ce397f76cf0a2e230c9d513b23065f746a5ee2de74f447be39b9']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f66e6a99-e016-52ad-9cdb-b0a16b84b6d8",
+      "created": "2023-11-02T00:00:00.000Z",
+      "modified": "2023-11-02T00:00:00.000Z",
+      "name": "50b5d3c56af17568ef22e5c97ec52b257b41fd040f4ee8d24a334835ac09e45c",
+      "pattern": "[file:hashes.'SHA-256' = '50b5d3c56af17568ef22e5c97ec52b257b41fd040f4ee8d24a334835ac09e45c']",
       "pattern_type": "stix",
       "valid_from": "2023-11-02T00:00:00.000Z"
     },

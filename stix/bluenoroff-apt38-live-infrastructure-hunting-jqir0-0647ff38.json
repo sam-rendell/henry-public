@@ -27,6 +27,7 @@
         "indicator--1b772c0b-7821-573a-9589-6df4e62074dd",
         "indicator--f7337960-9b44-537f-ba20-6a0b9e5020b3",
         "indicator--aac5c2ac-bb52-5818-8c4a-4a279dadf2d0",
+        "indicator--d03e5405-ed31-54f6-bd97-63b792e8eb83",
         "indicator--3fa499cf-a88b-55d3-9b5b-0627877d038e",
         "indicator--347656ba-035e-5e25-9383-622bfb2dafc5",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
@@ -195,6 +196,17 @@
       "modified": "2025-06-23T00:00:00.000Z",
       "name": "instant-update.online",
       "pattern": "[domain-name:value = 'instant-update.online']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d03e5405-ed31-54f6-bd97-63b792e8eb83",
+      "created": "2025-06-23T00:00:00.000Z",
+      "modified": "2025-06-23T00:00:00.000Z",
+      "name": "localfile~.x64",
+      "pattern": "[file:name = 'localfile~.x64']",
       "pattern_type": "stix",
       "valid_from": "2025-06-23T00:00:00.000Z"
     },

@@ -12,8 +12,32 @@
       "published": "2022-02-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0a1daec5-fdeb-54b2-beb7-4ab32dcc1577",
+        "indicator--7d87f2b6-13b7-5b68-bc70-6041dc0e899b",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a1daec5-fdeb-54b2-beb7-4ab32dcc1577",
+      "created": "2022-02-08T00:00:00.000Z",
+      "modified": "2022-02-08T00:00:00.000Z",
+      "name": "0x3f315f2bfa8452febbc08a9e3a7fdf8872f9527c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3f315f2bfa8452febbc08a9e3a7fdf8872f9527c']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d87f2b6-13b7-5b68-bc70-6041dc0e899b",
+      "created": "2022-02-08T00:00:00.000Z",
+      "modified": "2022-02-08T00:00:00.000Z",
+      "name": "0xdfcb0861d3cb75bb09975dce98c4e152823c1a0b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdfcb0861d3cb75bb09975dce98c4e152823c1a0b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-08T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

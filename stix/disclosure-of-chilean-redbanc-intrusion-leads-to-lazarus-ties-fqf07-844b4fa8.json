@@ -12,10 +12,36 @@
       "published": "2019-01-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--bb3953c8-3810-57b9-9ed9-4e65451f295c",
+        "indicator--85ff9d72-cf2c-5a3b-9a76-ef3aa27ab0c8",
         "indicator--48bf6423-66e6-56b0-bbc3-fe60f1b79fc7",
         "indicator--4dcff9ed-2454-570e-af67-3d5ae10fcfeb",
-        "indicator--64b9f75b-9d33-55c4-9816-b4b1d44114cb"
+        "indicator--64b9f75b-9d33-55c4-9816-b4b1d44114cb",
+        "indicator--ccaed2e8-f809-51dc-94ca-56f2233d59c2",
+        "indicator--82d03440-bfc8-50ec-855f-70ea87fb4551"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb3953c8-3810-57b9-9ed9-4e65451f295c",
+      "created": "2019-01-15T00:00:00.000Z",
+      "modified": "2019-01-15T00:00:00.000Z",
+      "name": "REG_WINDEF.ps1",
+      "pattern": "[file:name = 'REG_WINDEF.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85ff9d72-cf2c-5a3b-9a76-ef3aa27ab0c8",
+      "created": "2019-01-15T00:00:00.000Z",
+      "modified": "2019-01-15T00:00:00.000Z",
+      "name": "WIN_REG.exe",
+      "pattern": "[file:name = 'WIN_REG.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-15T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -47,6 +73,28 @@
       "modified": "2019-01-15T00:00:00.000Z",
       "name": "https://bodyshoppechiropractic.com",
       "pattern": "[url:value = 'https://bodyshoppechiropractic.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ccaed2e8-f809-51dc-94ca-56f2233d59c2",
+      "created": "2019-01-15T00:00:00.000Z",
+      "modified": "2019-01-15T00:00:00.000Z",
+      "name": "https://ecombox.store/tbl_add.php",
+      "pattern": "[url:value = 'https://ecombox.store/tbl_add.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82d03440-bfc8-50ec-855f-70ea87fb4551",
+      "created": "2019-01-15T00:00:00.000Z",
+      "modified": "2019-01-15T00:00:00.000Z",
+      "name": "tmp0914.tmp",
+      "pattern": "[file:name = 'tmp0914.tmp']",
       "pattern_type": "stix",
       "valid_from": "2019-01-15T00:00:00.000Z"
     }

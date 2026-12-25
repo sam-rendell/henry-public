@@ -11,7 +11,92 @@
       "name": "A Detailed Analysis of the RedLine Stealer - SecurityScorecard",
       "published": "2024-01-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--10e5196a-ec16-5b40-a584-7543f63764e8" ]
+      "object_refs": [
+        "indicator--3a512e13-140c-50e4-bcfa-ae35c1bb6a87",
+        "indicator--841c129f-3593-580f-aa2f-6aaa6d56ed92",
+        "indicator--cdc18db0-e247-5678-8bbc-b20c36130bd5",
+        "indicator--6dcf3f3e-d93f-59b4-bdb6-ec4e8e7c6c27",
+        "indicator--7cd42e4e-3d2f-5b99-8921-82c8f8ecea60",
+        "indicator--66ef32a4-da9b-560b-bf7f-a5cae2c22414",
+        "indicator--7b02a350-ef4c-530d-8fda-fff17cb570b8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a512e13-140c-50e4-bcfa-ae35c1bb6a87",
+      "created": "2024-01-22T00:00:00.000Z",
+      "modified": "2024-01-22T00:00:00.000Z",
+      "name": "cookies.sqlite",
+      "pattern": "[file:name = 'cookies.sqlite']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--841c129f-3593-580f-aa2f-6aaa6d56ed92",
+      "created": "2024-01-22T00:00:00.000Z",
+      "modified": "2024-01-22T00:00:00.000Z",
+      "name": "e3544f1a9707ec1ce083afe0ae64f2ede38a7d53fc6f98aab917ca049bc63e69",
+      "pattern": "[file:hashes.'SHA-256' = 'e3544f1a9707ec1ce083afe0ae64f2ede38a7d53fc6f98aab917ca049bc63e69']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cdc18db0-e247-5678-8bbc-b20c36130bd5",
+      "created": "2024-01-22T00:00:00.000Z",
+      "modified": "2024-01-22T00:00:00.000Z",
+      "name": "https://api.ip.sb/geoip",
+      "pattern": "[url:value = 'https://api.ip.sb/geoip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6dcf3f3e-d93f-59b4-bdb6-ec4e8e7c6c27",
+      "created": "2024-01-22T00:00:00.000Z",
+      "modified": "2024-01-22T00:00:00.000Z",
+      "name": "siyatermi.duckdns.org",
+      "pattern": "[domain-name:value = 'siyatermi.duckdns.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7cd42e4e-3d2f-5b99-8921-82c8f8ecea60",
+      "created": "2024-01-22T00:00:00.000Z",
+      "modified": "2024-01-22T00:00:00.000Z",
+      "name": "user.config",
+      "pattern": "[file:name = 'user.config']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66ef32a4-da9b-560b-bf7f-a5cae2c22414",
+      "created": "2024-01-22T00:00:00.000Z",
+      "modified": "2024-01-22T00:00:00.000Z",
+      "name": "wallet.dat",
+      "pattern": "[file:name = 'wallet.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b02a350-ef4c-530d-8fda-fff17cb570b8",
+      "created": "2024-01-22T00:00:00.000Z",
+      "modified": "2024-01-22T00:00:00.000Z",
+      "name": "winlogon.exe",
+      "pattern": "[file:name = 'winlogon.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-22T00:00:00.000Z"
     }
   ]
 }

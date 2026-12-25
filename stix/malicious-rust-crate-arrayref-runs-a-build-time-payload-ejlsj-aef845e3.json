@@ -13,9 +13,15 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--eb71cfee-9803-5f68-b4ca-ef1bc803aa09",
+        "indicator--3b4db083-a2f0-5ff8-af43-878c812274fd",
         "indicator--eb290241-0e1a-5268-a9a9-7a7cb444d70e",
+        "indicator--b5801ada-180a-5a78-8ae4-79377421469e",
         "indicator--9469ccd1-a46d-5880-80fe-ac214dce207e",
-        "indicator--ee6ba787-5fb5-5efa-992b-078abbc784fb"
+        "indicator--ee6ba787-5fb5-5efa-992b-078abbc784fb",
+        "indicator--3b704d2a-37cd-5dcd-a7a4-67fbab230a77",
+        "indicator--9ff33605-f519-534a-a889-8e1b2a500bf4",
+        "indicator--15f5fe43-9db9-5fc6-81ba-f6fda25cf690",
+        "indicator--930c0c4b-9bb2-5944-a69f-acf44b315240"
       ]
     },
     {
@@ -32,11 +38,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3b4db083-a2f0-5ff8-af43-878c812274fd",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "25ad700976873c76af785cb99b33c48db7df8b81f21d1e9e06b3676b9a9373ae",
+      "pattern": "[file:hashes.'SHA-256' = '25ad700976873c76af785cb99b33c48db7df8b81f21d1e9e06b3676b9a9373ae']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--eb290241-0e1a-5268-a9a9-7a7cb444d70e",
       "created": "2026-08-20T00:00:00.000Z",
       "modified": "2026-08-20T00:00:00.000Z",
       "name": "61198155da51b838772eecf5bfaac6cbc4dcc388dccc56658fc28a8e831b34d4",
       "pattern": "[file:hashes.'SHA-256' = '61198155da51b838772eecf5bfaac6cbc4dcc388dccc56658fc28a8e831b34d4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5801ada-180a-5a78-8ae4-79377421469e",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "b5c1b5b0763a8809a644a8f92224653f0aca623a98eecc714d27f74b80fbe436",
+      "pattern": "[file:hashes.'SHA-256' = 'b5c1b5b0763a8809a644a8f92224653f0aca623a98eecc714d27f74b80fbe436']",
       "pattern_type": "stix",
       "valid_from": "2026-08-20T00:00:00.000Z"
     },
@@ -59,6 +87,50 @@
       "modified": "2026-08-20T00:00:00.000Z",
       "name": "rchaitm@gmail.com",
       "pattern": "[email-addr:value = 'rchaitm@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b704d2a-37cd-5dcd-a7a4-67fbab230a77",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "rust-crate_0.1.0",
+      "pattern": "[file:name = 'rust-crate_0.1.0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ff33605-f519-534a-a889-8e1b2a500bf4",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "rust-crate_0.2.0",
+      "pattern": "[file:name = 'rust-crate_0.2.0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15f5fe43-9db9-5fc6-81ba-f6fda25cf690",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "rust-crate_0.3.0",
+      "pattern": "[file:name = 'rust-crate_0.3.0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--930c0c4b-9bb2-5944-a69f-acf44b315240",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "rust-crate_0.4.0",
+      "pattern": "[file:name = 'rust-crate_0.4.0']",
       "pattern_type": "stix",
       "valid_from": "2026-08-20T00:00:00.000Z"
     }

@@ -11,7 +11,68 @@
       "name": "Aqua Nautilus Discovers Redigo — New Redis Backdoor Malware",
       "published": "2022-12-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c137da32-99b6-5813-b373-7d04ad6b12ff" ]
+      "object_refs": [
+        "indicator--89b075bb-1f6d-5bc0-81ce-3316d7dd91c0",
+        "indicator--c2423221-02e9-592d-9ddf-a434f8d011c3",
+        "indicator--91723f47-f34f-598f-b91d-12e860b2d09a",
+        "indicator--89db7cdd-ee9d-5faf-88a2-5bf32d44b5e6",
+        "indicator--6d65b5b9-1b74-55d0-8b1f-0e698fe0763c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89b075bb-1f6d-5bc0-81ce-3316d7dd91c0",
+      "created": "2022-12-01T00:00:00.000Z",
+      "modified": "2022-12-01T00:00:00.000Z",
+      "name": "45.41.240.51",
+      "pattern": "[ipv4-addr:value = '45.41.240.51']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2423221-02e9-592d-9ddf-a434f8d011c3",
+      "created": "2022-12-01T00:00:00.000Z",
+      "modified": "2022-12-01T00:00:00.000Z",
+      "name": "a755eeede56cbce460138464bf79cacd",
+      "pattern": "[file:hashes.MD5 = 'a755eeede56cbce460138464bf79cacd']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91723f47-f34f-598f-b91d-12e860b2d09a",
+      "created": "2022-12-01T00:00:00.000Z",
+      "modified": "2022-12-01T00:00:00.000Z",
+      "name": "c3b9216936e2ed95dcf7bb7976455859",
+      "pattern": "[file:hashes.MD5 = 'c3b9216936e2ed95dcf7bb7976455859']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89db7cdd-ee9d-5faf-88a2-5bf32d44b5e6",
+      "created": "2022-12-01T00:00:00.000Z",
+      "modified": "2022-12-01T00:00:00.000Z",
+      "name": "exp_lin.so",
+      "pattern": "[file:name = 'exp_lin.so']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d65b5b9-1b74-55d0-8b1f-0e698fe0763c",
+      "created": "2022-12-01T00:00:00.000Z",
+      "modified": "2022-12-01T00:00:00.000Z",
+      "name": "redis-1.2-SNAPSHOT",
+      "pattern": "[file:name = 'redis-1.2-SNAPSHOT']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-01T00:00:00.000Z"
     }
   ]
 }

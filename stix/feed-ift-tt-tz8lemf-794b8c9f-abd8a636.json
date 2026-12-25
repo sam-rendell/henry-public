@@ -11,7 +11,56 @@
       "name": "Attacking Cortex XDR from an unprivileged user perspective – SCRT Team Blog",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4d15d264-9f4f-5fdc-92f6-a736d315a675" ]
+      "object_refs": [
+        "indicator--58525135-b0dc-50c8-9c58-e2d170c1ed81",
+        "indicator--41b749bb-ddf3-5cac-a47e-a02a677684da",
+        "indicator--6fa2a1a8-3edb-515f-87e7-f45a1182a2d2",
+        "indicator--b5f7ef69-ff6f-5611-aa93-882d6d1af619"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58525135-b0dc-50c8-9c58-e2d170c1ed81",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "adaptive_policy_settings.py",
+      "pattern": "[file:name = 'adaptive_policy_settings.py']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41b749bb-ddf3-5cac-a47e-a02a677684da",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "auto_disable_parser.py",
+      "pattern": "[file:name = 'auto_disable_parser.py']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fa2a1a8-3edb-515f-87e7-f45a1182a2d2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cyserver.exe",
+      "pattern": "[file:name = 'cyserver.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5f7ef69-ff6f-5611-aa93-882d6d1af619",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cytool.exe",
+      "pattern": "[file:name = 'cytool.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -12,8 +12,44 @@
       "published": "2016-08-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--40fb7cf9-276d-57c2-8479-51b1218dd359",
+        "indicator--7b53d62b-a093-542f-b1c4-1a6fdc36ff12",
+        "indicator--1804e827-1d98-5e37-9d61-30f71969ca99",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40fb7cf9-276d-57c2-8479-51b1218dd359",
+      "created": "2016-08-04T00:00:00.000Z",
+      "modified": "2016-08-04T00:00:00.000Z",
+      "name": "iehmmapi.dll",
+      "pattern": "[file:name = 'iehmmapi.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2016-08-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b53d62b-a093-542f-b1c4-1a6fdc36ff12",
+      "created": "2016-08-04T00:00:00.000Z",
+      "modified": "2016-08-04T00:00:00.000Z",
+      "name": "ielowutil.exe",
+      "pattern": "[file:name = 'ielowutil.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2016-08-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1804e827-1d98-5e37-9d61-30f71969ca99",
+      "created": "2016-08-04T00:00:00.000Z",
+      "modified": "2016-08-04T00:00:00.000Z",
+      "name": "msoia.exe",
+      "pattern": "[file:name = 'msoia.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2016-08-04T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

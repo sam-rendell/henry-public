@@ -28,17 +28,22 @@
         "indicator--6995aa97-3169-5cac-86ff-d4884d083a9d",
         "indicator--a2a77f4f-913a-554b-a4a8-ff1341d5b378",
         "indicator--f2aa5882-53ab-54cc-ab9d-d6a9459d26a9",
+        "indicator--e5fc5b2f-4701-5a02-9d8b-b6b51797093a",
         "indicator--0fe216cf-d7e9-531a-94d7-25a004fe1dc7",
         "indicator--4939eb61-9292-5f4f-b8f2-d9391915e6a7",
         "indicator--ff6b89cb-fd15-5c36-8c63-4f8083fa1cdd",
         "indicator--cee603a3-25f7-59db-b9f6-79c7afccdb83",
         "indicator--1e3b22b2-bcfe-5ebe-9109-ad92c72ef1de",
         "indicator--38e0bec3-360f-559f-b465-c47a64a8aa1f",
+        "indicator--3dc277d2-d861-5679-8b14-4ba4a456bd68",
+        "indicator--fa1df77c-0e39-590b-ab82-042d43aa1f7e",
+        "indicator--279bf01c-d857-58f7-b23f-aa3a3f8fe7a2",
         "indicator--7d5e4287-bab9-54a4-a192-0aa3b4b8a7ca",
         "indicator--1f96970a-d8ba-5ed8-bf15-0cbffcefc9a5",
         "indicator--40df54e1-55cc-5bae-8a00-6ca9d67c57c5",
         "indicator--fbc457c7-566c-5dda-a974-f7b0788a7dd7",
         "indicator--bb9ec2c0-0393-51f4-8657-41ebaeadd754",
+        "indicator--3a4258ac-5e08-5468-b2cf-ba5fb47c35ce",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -221,6 +226,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--e5fc5b2f-4701-5a02-9d8b-b6b51797093a",
+      "created": "2023-11-20T00:00:00.000Z",
+      "modified": "2023-11-20T00:00:00.000Z",
+      "name": "check.bat",
+      "pattern": "[file:name = 'check.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--0fe216cf-d7e9-531a-94d7-25a004fe1dc7",
       "created": "2023-11-20T00:00:00.000Z",
       "modified": "2023-11-20T00:00:00.000Z",
@@ -287,6 +303,39 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3dc277d2-d861-5679-8b14-4ba4a456bd68",
+      "created": "2023-11-20T00:00:00.000Z",
+      "modified": "2023-11-20T00:00:00.000Z",
+      "name": "netpp.bat",
+      "pattern": "[file:name = 'netpp.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa1df77c-0e39-590b-ab82-042d43aa1f7e",
+      "created": "2023-11-20T00:00:00.000Z",
+      "modified": "2023-11-20T00:00:00.000Z",
+      "name": "netpp.dll",
+      "pattern": "[file:name = 'netpp.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--279bf01c-d857-58f7-b23f-aa3a3f8fe7a2",
+      "created": "2023-11-20T00:00:00.000Z",
+      "modified": "2023-11-20T00:00:00.000Z",
+      "name": "netpp.ini",
+      "pattern": "[file:name = 'netpp.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--7d5e4287-bab9-54a4-a192-0aa3b4b8a7ca",
       "created": "2023-11-20T00:00:00.000Z",
       "modified": "2023-11-20T00:00:00.000Z",
@@ -336,6 +385,17 @@
       "modified": "2023-11-20T00:00:00.000Z",
       "name": "vqt9i1.c1.biz",
       "pattern": "[domain-name:value = 'vqt9i1.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a4258ac-5e08-5468-b2cf-ba5fb47c35ce",
+      "created": "2023-11-20T00:00:00.000Z",
+      "modified": "2023-11-20T00:00:00.000Z",
+      "name": "wpns.dll",
+      "pattern": "[file:name = 'wpns.dll']",
       "pattern_type": "stix",
       "valid_from": "2023-11-20T00:00:00.000Z"
     },

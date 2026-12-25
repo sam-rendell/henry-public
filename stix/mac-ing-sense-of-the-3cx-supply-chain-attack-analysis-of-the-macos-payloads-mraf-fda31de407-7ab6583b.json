@@ -13,6 +13,7 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--774830bd-eb4f-5185-9c78-7adac0409da9",
+        "indicator--b05d7d76-6565-5bae-8600-0ab0ee080b47",
         "indicator--4e9f45f9-3c10-5051-874a-6fca6a4901ab",
         "indicator--c1ccc5c4-a1c6-5cff-b445-082967e3664f",
         "indicator--da3b7e93-5d0d-531f-b4c2-8f570d818845",
@@ -28,9 +29,10 @@
         "indicator--1cc4eb69-eadb-5513-9d01-31360736124f",
         "indicator--3dea8247-b5ab-501b-a485-9f2d50e831ed",
         "indicator--4b739493-365e-536b-bc6a-6da34c7b9f79",
-        "indicator--d62cf17d-670c-5539-86fc-ec68ac653e76",
+        "indicator--85d6f1ed-5f32-5050-bbe3-11f08bf19e64",
         "indicator--2a67067a-509f-5eeb-b1c0-3c9472f2d388",
         "indicator--1b649219-ed41-5188-81a1-f0dae30659fe",
+        "indicator--f4f84213-2207-52aa-8d97-608acd1c3a60",
         "indicator--3469a6e5-8a98-58cf-959b-8056f44f0d9d",
         "indicator--963cd052-19c4-5899-9836-fc5855ef2dcf",
         "indicator--62c3b83c-7b16-54cd-a78a-544bc5c238de",
@@ -50,6 +52,17 @@
       "modified": "2023-10-05T00:00:00.000Z",
       "name": "451c23709ecd5a8461ad060f6346930c",
       "pattern": "[file:hashes.MD5 = '451c23709ecd5a8461ad060f6346930c']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b05d7d76-6565-5bae-8600-0ab0ee080b47",
+      "created": "2023-10-05T00:00:00.000Z",
+      "modified": "2023-10-05T00:00:00.000Z",
+      "name": "5555494424668e99d3173e03a74c86801f09f4a9",
+      "pattern": "[file:hashes.'SHA-1' = '5555494424668e99d3173e03a74c86801f09f4a9']",
       "pattern_type": "stix",
       "valid_from": "2023-10-05T00:00:00.000Z"
     },
@@ -221,11 +234,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d62cf17d-670c-5539-86fc-ec68ac653e76",
+      "id": "indicator--85d6f1ed-5f32-5050-bbe3-11f08bf19e64",
       "created": "2023-10-05T00:00:00.000Z",
       "modified": "2023-10-05T00:00:00.000Z",
-      "name": "https://www.woodmate.it/administrator/help/en-gb/bins/tags/taghelper.php",
-      "pattern": "[url:value = 'https://www.woodmate.it/administrator/help/en-gb/bins/tags/taghelper.php']",
+      "name": "https://www.woodmate.it/administrator/help/en-GB/bins/tags/taghelper.php",
+      "pattern": "[url:value = 'https://www.woodmate.it/administrator/help/en-GB/bins/tags/taghelper.php']",
       "pattern_type": "stix",
       "valid_from": "2023-10-05T00:00:00.000Z"
     },
@@ -248,6 +261,17 @@
       "modified": "2023-10-05T00:00:00.000Z",
       "name": "msstorageboxes.com",
       "pattern": "[domain-name:value = 'msstorageboxes.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4f84213-2207-52aa-8d97-608acd1c3a60",
+      "created": "2023-10-05T00:00:00.000Z",
+      "modified": "2023-10-05T00:00:00.000Z",
+      "name": "o.cn",
+      "pattern": "[domain-name:value = 'o.cn']",
       "pattern_type": "stix",
       "valid_from": "2023-10-05T00:00:00.000Z"
     },

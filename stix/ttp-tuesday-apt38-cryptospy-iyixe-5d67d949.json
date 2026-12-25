@@ -12,8 +12,20 @@
       "published": "2022-06-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--83118607-b4b7-59ae-9cf9-dc3a819eada7",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--83118607-b4b7-59ae-9cf9-dc3a819eada7",
+      "created": "2022-06-15T00:00:00.000Z",
+      "modified": "2022-06-15T00:00:00.000Z",
+      "name": "config.json",
+      "pattern": "[file:name = 'config.json']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-15T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

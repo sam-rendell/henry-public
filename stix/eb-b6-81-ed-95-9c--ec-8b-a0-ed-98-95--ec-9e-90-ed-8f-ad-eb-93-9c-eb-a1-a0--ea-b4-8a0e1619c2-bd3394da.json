@@ -12,12 +12,48 @@
       "published": "2024-09-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--034677e7-7686-51d9-9a35-161ece19d460",
+        "indicator--8a12a3a5-023f-5998-8476-e3f1a6c4ccd3",
+        "indicator--80da9406-fd32-5e71-bdf5-41d05c7639a2",
         "indicator--2ef50fb1-e5c1-5ec5-9eaa-33a879fdd0f3",
         "indicator--cf367227-cc26-5492-a6f0-d4a5e58451c0",
         "indicator--cea0d549-09ca-5024-b6cf-6e0a361ea2b7",
         "indicator--79b392f3-360f-56ac-83d1-e6e4210be30b",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--034677e7-7686-51d9-9a35-161ece19d460",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "4491901eff338ab52c85a77a3fbd3ce80fda738046ee3b7da7be468da5b331a3",
+      "pattern": "[file:hashes.'SHA-256' = '4491901eff338ab52c85a77a3fbd3ce80fda738046ee3b7da7be468da5b331a3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a12a3a5-023f-5998-8476-e3f1a6c4ccd3",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "755c0350038daefb29b888b6f8739e81",
+      "pattern": "[file:hashes.MD5 = '755c0350038daefb29b888b6f8739e81']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80da9406-fd32-5e71-bdf5-41d05c7639a2",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.hp?na=xam2",
+      "pattern": "[url:value = 'https://petssecondchance.larcity.dev/modules/mod_custom/tmpl/andy/css.hp?na=xam2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
     },
     {
       "type": "indicator",

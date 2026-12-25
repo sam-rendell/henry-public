@@ -12,8 +12,68 @@
       "published": "2022-09-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--4fd02747-6063-5be3-8b0e-a117c219f9cf",
+        "indicator--54e43191-20eb-56c7-84da-c670d8afb45b",
+        "indicator--a336cb2d-8555-5d9a-90fc-0d10282cddd7",
+        "indicator--fd71469b-bb48-58ee-8751-6b983e7dc6b7",
+        "indicator--95bbce38-23a4-5f8e-9091-3ec79fef72ff",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fd02747-6063-5be3-8b0e-a117c219f9cf",
+      "created": "2022-09-23T00:00:00.000Z",
+      "modified": "2022-09-23T00:00:00.000Z",
+      "name": "api.circle-cdn.com",
+      "pattern": "[domain-name:value = 'api.circle-cdn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54e43191-20eb-56c7-84da-c670d8afb45b",
+      "created": "2022-09-23T00:00:00.000Z",
+      "modified": "2022-09-23T00:00:00.000Z",
+      "name": "ci.js",
+      "pattern": "[file:name = 'ci.js']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a336cb2d-8555-5d9a-90fc-0d10282cddd7",
+      "created": "2022-09-23T00:00:00.000Z",
+      "modified": "2022-09-23T00:00:00.000Z",
+      "name": "circle-cdn.com",
+      "pattern": "[domain-name:value = 'circle-cdn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd71469b-bb48-58ee-8751-6b983e7dc6b7",
+      "created": "2022-09-23T00:00:00.000Z",
+      "modified": "2022-09-23T00:00:00.000Z",
+      "name": "http://api.circle-cdn.com/api.php",
+      "pattern": "[url:value = 'http://api.circle-cdn.com/api.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95bbce38-23a4-5f8e-9091-3ec79fef72ff",
+      "created": "2022-09-23T00:00:00.000Z",
+      "modified": "2022-09-23T00:00:00.000Z",
+      "name": "setup.py",
+      "pattern": "[file:name = 'setup.py']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-23T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

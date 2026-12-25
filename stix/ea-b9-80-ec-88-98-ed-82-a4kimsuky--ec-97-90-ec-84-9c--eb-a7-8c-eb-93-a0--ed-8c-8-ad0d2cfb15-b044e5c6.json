@@ -12,14 +12,30 @@
       "published": "2025-03-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--04568c21-3d93-540d-bd87-67b4d3712488",
         "indicator--08a11ed1-2d6a-5ce4-aca9-caf635616b1b",
         "indicator--89fee013-3ade-5ffd-84f0-bb6908f5952b",
         "indicator--05cb78d4-b876-588b-9a4f-9dcfe0e33308",
+        "indicator--c6cc24a3-e960-5159-9990-c26f9605c776",
         "indicator--c8c51668-0137-5ce5-a0ab-81056fc77aeb",
-        "indicator--9334cf87-5bda-5e9e-80e3-7efbf021c2e0",
+        "indicator--5694fc66-b672-5963-aa24-70a3c3e1ae97",
+        "indicator--35082c3d-dc26-5c63-a096-701faf84891e",
+        "indicator--883469d8-e978-5f96-9bb7-18f65fafa655",
+        "indicator--6b7484d1-7c70-5f4b-b7a7-920711a10f20",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04568c21-3d93-540d-bd87-67b4d3712488",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "1.ps1",
+      "pattern": "[file:name = '1.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -57,6 +73,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--c6cc24a3-e960-5159-9990-c26f9605c776",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "abc_pl.zip",
+      "pattern": "[file:name = 'abc_pl.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--c8c51668-0137-5ce5-a0ab-81056fc77aeb",
       "created": "2025-03-17T00:00:00.000Z",
       "modified": "2025-03-17T00:00:00.000Z",
@@ -68,11 +95,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--9334cf87-5bda-5e9e-80e3-7efbf021c2e0",
+      "id": "indicator--5694fc66-b672-5963-aa24-70a3c3e1ae97",
       "created": "2025-03-17T00:00:00.000Z",
       "modified": "2025-03-17T00:00:00.000Z",
-      "name": "http://101.36.114.190/accounts.kakao.comwebloginfind_account/showheader/nate.php",
-      "pattern": "[url:value = 'http://101.36.114.190/accounts.kakao.comwebloginfind_account/showheader/nate.php']",
+      "name": "dose.vbs",
+      "pattern": "[file:name = 'dose.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35082c3d-dc26-5c63-a096-701faf84891e",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "http://101.36.114.190/accounts.kakao.comwebloginfind_account/showHeader/nate.php",
+      "pattern": "[url:value = 'http://101.36.114.190/accounts.kakao.comwebloginfind_account/showHeader/nate.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--883469d8-e978-5f96-9bb7-18f65fafa655",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "processlist.txt",
+      "pattern": "[file:name = 'processlist.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b7484d1-7c70-5f4b-b7a7-920711a10f20",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "processlist.zip",
+      "pattern": "[file:name = 'processlist.zip']",
       "pattern_type": "stix",
       "valid_from": "2025-03-17T00:00:00.000Z"
     },

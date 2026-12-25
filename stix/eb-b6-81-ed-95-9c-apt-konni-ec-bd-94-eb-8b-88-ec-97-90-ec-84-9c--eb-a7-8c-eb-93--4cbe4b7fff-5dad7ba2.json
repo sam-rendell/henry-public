@@ -14,9 +14,13 @@
       "object_refs": [
         "indicator--5e08531a-ba4e-5f37-aaa6-727d7598c0d8",
         "indicator--a470bae1-6317-5bd9-8509-0df76d2f4378",
+        "indicator--f5fb7439-e54c-51f1-9e56-d4bbac60bd4e",
+        "indicator--72706447-f167-57ca-bb16-badc65df0f25",
         "indicator--499bccaa-8dbe-57fc-a141-4d2b8aefc82e",
         "indicator--e419858a-aba0-5a53-a585-c5f75b8145c6",
+        "indicator--bf4d4efa-359c-551c-8db8-a0a06a37a99e",
         "indicator--c30414a4-bb26-56e3-b576-d80e5e002c48",
+        "indicator--78055988-e45b-57d0-b939-b7b1d177f435",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -46,6 +50,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--f5fb7439-e54c-51f1-9e56-d4bbac60bd4e",
+      "created": "2024-11-10T00:00:00.000Z",
+      "modified": "2024-11-10T00:00:00.000Z",
+      "name": "Autoit3.exe",
+      "pattern": "[file:name = 'Autoit3.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72706447-f167-57ca-bb16-badc65df0f25",
+      "created": "2024-11-10T00:00:00.000Z",
+      "modified": "2024-11-10T00:00:00.000Z",
+      "name": "VezoQcO.exe",
+      "pattern": "[file:name = 'VezoQcO.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--499bccaa-8dbe-57fc-a141-4d2b8aefc82e",
       "created": "2024-11-10T00:00:00.000Z",
       "modified": "2024-11-10T00:00:00.000Z",
@@ -68,11 +94,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--bf4d4efa-359c-551c-8db8-a0a06a37a99e",
+      "created": "2024-11-10T00:00:00.000Z",
+      "modified": "2024-11-10T00:00:00.000Z",
+      "name": "https://cavasa.com.co/we",
+      "pattern": "[url:value = 'https://cavasa.com.co/we']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--c30414a4-bb26-56e3-b576-d80e5e002c48",
       "created": "2024-11-10T00:00:00.000Z",
       "modified": "2024-11-10T00:00:00.000Z",
       "name": "https://cavasa.com.co/webpyp/wp-includes/im(a)ges/cryst",
       "pattern": "[url:value = 'https://cavasa.com.co/webpyp/wp-includes/im(a)ges/cryst']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--78055988-e45b-57d0-b939-b7b1d177f435",
+      "created": "2024-11-10T00:00:00.000Z",
+      "modified": "2024-11-10T00:00:00.000Z",
+      "name": "xNQbMGm.au3",
+      "pattern": "[file:name = 'xNQbMGm.au3']",
       "pattern_type": "stix",
       "valid_from": "2024-11-10T00:00:00.000Z"
     },

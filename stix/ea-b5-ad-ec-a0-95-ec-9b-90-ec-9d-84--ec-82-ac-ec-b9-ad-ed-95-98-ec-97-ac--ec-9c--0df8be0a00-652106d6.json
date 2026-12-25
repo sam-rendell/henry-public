@@ -12,8 +12,32 @@
       "published": "2024-05-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--3a71d102-f691-570d-baa0-bc0171ec8a22",
+        "indicator--780dfb41-2e0e-5773-a0a5-4e93667b1252",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a71d102-f691-570d-baa0-bc0171ec8a22",
+      "created": "2024-05-27T00:00:00.000Z",
+      "modified": "2024-05-27T00:00:00.000Z",
+      "name": "091fe9672d6e63af8aad2002bdb7ed28",
+      "pattern": "[file:hashes.MD5 = '091fe9672d6e63af8aad2002bdb7ed28']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--780dfb41-2e0e-5773-a0a5-4e93667b1252",
+      "created": "2024-05-27T00:00:00.000Z",
+      "modified": "2024-05-27T00:00:00.000Z",
+      "name": "c2c6aae57da60e775c8f82b6c25fcbddf1e3e070ae2f1f5c505da021a0ebdd70",
+      "pattern": "[file:hashes.'SHA-256' = 'c2c6aae57da60e775c8f82b6c25fcbddf1e3e070ae2f1f5c505da021a0ebdd70']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-27T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

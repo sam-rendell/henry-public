@@ -12,10 +12,27 @@
       "published": "2020-05-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--bad13e47-cb2f-5d04-83f6-270ede7fc137",
         "indicator--cc58e0d3-ad0c-5af6-bc05-939980dc6fc6",
         "indicator--158b5a71-abd9-5c12-81d1-3c66257b86ce",
+        "indicator--cd1b0c16-e9ff-509d-960a-28ea0475b34c",
+        "indicator--10e47c55-d08b-58ba-9fe7-fe63c3404c32",
+        "indicator--f406667c-5d1b-5313-866b-4497127ca296",
+        "indicator--fd265738-d3f2-5f7b-8bc9-f4dd6f8250c1",
+        "indicator--e1e3c9df-aacd-5435-ae1b-031bbc73c4e3",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bad13e47-cb2f-5d04-83f6-270ede7fc137",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "3.dat",
+      "pattern": "[file:name = '3.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-27T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -36,6 +53,61 @@
       "modified": "2020-05-27T00:00:00.000Z",
       "name": "http://adobeevent.medianewsonline.com",
       "pattern": "[url:value = 'http://adobeevent.medianewsonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd1b0c16-e9ff-509d-960a-28ea0475b34c",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "install.bat",
+      "pattern": "[file:name = 'install.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10e47c55-d08b-58ba-9fe7-fe63c3404c32",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "xclientelv.dll",
+      "pattern": "[file:name = 'xclientelv.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f406667c-5d1b-5313-866b-4497127ca296",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "xclientsvc.dll",
+      "pattern": "[file:name = 'xclientsvc.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd265738-d3f2-5f7b-8bc9-f4dd6f8250c1",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "zx.bat",
+      "pattern": "[file:name = 'zx.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1e3c9df-aacd-5435-ae1b-031bbc73c4e3",
+      "created": "2020-05-27T00:00:00.000Z",
+      "modified": "2020-05-27T00:00:00.000Z",
+      "name": "zx.exe",
+      "pattern": "[file:name = 'zx.exe']",
       "pattern_type": "stix",
       "valid_from": "2020-05-27T00:00:00.000Z"
     },

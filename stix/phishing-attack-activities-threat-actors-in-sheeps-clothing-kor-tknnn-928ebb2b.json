@@ -12,22 +12,40 @@
       "published": "2023-04-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--6c4e0d69-792a-5f0e-aff4-fba9ac463173",
         "indicator--115bf09a-9f17-5687-a036-349a219dd5b4",
         "indicator--fee50815-ea6a-5492-ab61-f71fda2618df",
         "indicator--e0fc7266-dbb2-51f6-bd81-1d0f49f43046",
         "indicator--b5d274da-84c5-56a4-9a79-0e902b34e290",
         "indicator--133c2fc8-f0ec-59ce-89d9-cbeb97ec9c56",
+        "indicator--8fadf4e9-8bdb-5f99-8e08-961cfa436933",
+        "indicator--7cd016ab-0dbf-5831-a88a-ea22e849ae77",
+        "indicator--8162f187-bada-5f25-b27b-6256de3add03",
         "indicator--df247af0-eaf5-5f72-be03-829227e4e5cf",
+        "indicator--746a2631-76ef-5816-9b85-74cad4abf225",
         "indicator--f08ffbfe-4a30-586b-b0f9-402ce4882913",
         "indicator--76e3dcfe-c87e-5335-aba2-65e516382248",
+        "indicator--faab5c6c-52c8-5ea2-a6ff-4118f1920a7f",
         "indicator--8b678be1-5e27-5d73-9ff6-230678c77451",
         "indicator--9b0d33b9-0be0-57ff-88c8-c301c98eb5ac",
         "indicator--f42f9003-1370-5a40-b156-1f12afe6609c",
         "indicator--17314969-1f3b-5be1-8521-0587573aa133",
+        "indicator--e331efac-9b3c-5494-88e0-9a7453759625",
         "indicator--eb8f2337-f7b8-58ff-aca2-9ccfcdc10607",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c4e0d69-792a-5f0e-aff4-fba9ac463173",
+      "created": "2023-04-05T00:00:00.000Z",
+      "modified": "2023-04-05T00:00:00.000Z",
+      "name": "162.216.224.39",
+      "pattern": "[ipv4-addr:value = '162.216.224.39']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-05T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -87,11 +105,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--8fadf4e9-8bdb-5f99-8e08-961cfa436933",
+      "created": "2023-04-05T00:00:00.000Z",
+      "modified": "2023-04-05T00:00:00.000Z",
+      "name": "eu3.biz",
+      "pattern": "[domain-name:value = 'eu3.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7cd016ab-0dbf-5831-a88a-ea22e849ae77",
+      "created": "2023-04-05T00:00:00.000Z",
+      "modified": "2023-04-05T00:00:00.000Z",
+      "name": "eu3.org",
+      "pattern": "[domain-name:value = 'eu3.org']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8162f187-bada-5f25-b27b-6256de3add03",
+      "created": "2023-04-05T00:00:00.000Z",
+      "modified": "2023-04-05T00:00:00.000Z",
+      "name": "eu5.net",
+      "pattern": "[domain-name:value = 'eu5.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--df247af0-eaf5-5f72-be03-829227e4e5cf",
       "created": "2023-04-05T00:00:00.000Z",
       "modified": "2023-04-05T00:00:00.000Z",
       "name": "googlmeil.com",
       "pattern": "[domain-name:value = 'googlmeil.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--746a2631-76ef-5816-9b85-74cad4abf225",
+      "created": "2023-04-05T00:00:00.000Z",
+      "modified": "2023-04-05T00:00:00.000Z",
+      "name": "hanacard.navceo.website",
+      "pattern": "[domain-name:value = 'hanacard.navceo.website']",
       "pattern_type": "stix",
       "valid_from": "2023-04-05T00:00:00.000Z"
     },
@@ -114,6 +176,17 @@
       "modified": "2023-04-05T00:00:00.000Z",
       "name": "kakaocop.com",
       "pattern": "[domain-name:value = 'kakaocop.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--faab5c6c-52c8-5ea2-a6ff-4118f1920a7f",
+      "created": "2023-04-05T00:00:00.000Z",
+      "modified": "2023-04-05T00:00:00.000Z",
+      "name": "kisa.42web.io",
+      "pattern": "[domain-name:value = 'kisa.42web.io']",
       "pattern_type": "stix",
       "valid_from": "2023-04-05T00:00:00.000Z"
     },
@@ -158,6 +231,17 @@
       "modified": "2023-04-05T00:00:00.000Z",
       "name": "navocorp.link",
       "pattern": "[domain-name:value = 'navocorp.link']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e331efac-9b3c-5494-88e0-9a7453759625",
+      "created": "2023-04-05T00:00:00.000Z",
+      "modified": "2023-04-05T00:00:00.000Z",
+      "name": "nid.daurn.in.net",
+      "pattern": "[domain-name:value = 'nid.daurn.in.net']",
       "pattern_type": "stix",
       "valid_from": "2023-04-05T00:00:00.000Z"
     },

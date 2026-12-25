@@ -11,7 +11,32 @@
       "name": "Critical Spinnaker Vulns Allow RCE And Production Compromise",
       "published": "2026-04-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--dd529d43-75bd-527a-acde-f44359e3ffc4" ]
+      "object_refs": [
+        "indicator--4ce414aa-0458-52ca-a4ce-97811bf24698",
+        "indicator--b6126470-ceb2-5f47-b0a7-79af1a851e0a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ce414aa-0458-52ca-a4ce-97811bf24698",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "http://pfxfrfhcrjoieltpvbao2drlar2lgqqe1.oast.fun/collect",
+      "pattern": "[url:value = 'http://pfxfrfhcrjoieltpvbao2drlar2lgqqe1.oast.fun/collect']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6126470-ceb2-5f47-b0a7-79af1a851e0a",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "pfxfrfhcrjoieltpvbao2drlar2lgqqe1.oast.fun",
+      "pattern": "[domain-name:value = 'pfxfrfhcrjoieltpvbao2drlar2lgqqe1.oast.fun']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
     }
   ]
 }

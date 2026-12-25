@@ -15,7 +15,10 @@
         "indicator--207329cf-2b1c-5070-89d2-9dc5c033c744",
         "indicator--b3c7e972-1c2d-5f6d-9cc7-a860ee27df07",
         "indicator--fc767140-2fa8-5316-8788-61c0ad6a8384",
+        "indicator--847ce858-3ccc-546d-b4c6-bb3762ba59a8",
+        "indicator--ce9e4928-7176-5a07-a202-ccfe0a0745ab",
         "indicator--49431780-56af-5b7f-b6f8-51ff33424041",
+        "indicator--9d8e5f3e-ab23-5eee-96ed-066a356bc8ed",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
@@ -56,11 +59,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--847ce858-3ccc-546d-b4c6-bb3762ba59a8",
+      "created": "2024-12-09T00:00:00.000Z",
+      "modified": "2024-12-09T00:00:00.000Z",
+      "name": "huawei.bat",
+      "pattern": "[file:name = 'huawei.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce9e4928-7176-5a07-a202-ccfe0a0745ab",
+      "created": "2024-12-09T00:00:00.000Z",
+      "modified": "2024-12-09T00:00:00.000Z",
+      "name": "oppo.dat",
+      "pattern": "[file:name = 'oppo.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--49431780-56af-5b7f-b6f8-51ff33424041",
       "created": "2024-12-09T00:00:00.000Z",
       "modified": "2024-12-09T00:00:00.000Z",
       "name": "stem.io",
       "pattern": "[domain-name:value = 'stem.io']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d8e5f3e-ab23-5eee-96ed-066a356bc8ed",
+      "created": "2024-12-09T00:00:00.000Z",
+      "modified": "2024-12-09T00:00:00.000Z",
+      "name": "vivo.dat",
+      "pattern": "[file:name = 'vivo.dat']",
       "pattern_type": "stix",
       "valid_from": "2024-12-09T00:00:00.000Z"
     },

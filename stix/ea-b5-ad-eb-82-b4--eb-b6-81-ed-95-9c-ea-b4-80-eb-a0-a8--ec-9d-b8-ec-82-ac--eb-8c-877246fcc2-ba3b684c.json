@@ -12,8 +12,44 @@
       "published": "2017-08-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--54e2b7a1-e885-5db5-b0e6-b9e6ce368c31",
+        "indicator--2f27c832-1c4f-54fc-9347-3539ba5d7f81",
+        "indicator--88764e64-388d-5f31-abca-be842804972b",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54e2b7a1-e885-5db5-b0e6-b9e6ce368c31",
+      "created": "2017-08-31T00:00:00.000Z",
+      "modified": "2017-08-31T00:00:00.000Z",
+      "name": "BIN0001.eps",
+      "pattern": "[file:name = 'BIN0001.eps']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f27c832-1c4f-54fc-9347-3539ba5d7f81",
+      "created": "2017-08-31T00:00:00.000Z",
+      "modified": "2017-08-31T00:00:00.000Z",
+      "name": "head.jpg",
+      "pattern": "[file:name = 'head.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88764e64-388d-5f31-abca-be842804972b",
+      "created": "2017-08-31T00:00:00.000Z",
+      "modified": "2017-08-31T00:00:00.000Z",
+      "name": "tail3.jpg",
+      "pattern": "[file:name = 'tail3.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-31T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -11,7 +11,32 @@
       "name": "XCarnival has got 1,467 ETH back, the security agencies have tentatively determined the hacker’s…",
       "published": "2022-06-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0db529ff-bd14-5d6a-a2e4-bdde283b4b64" ]
+      "object_refs": [
+        "indicator--228886f5-668c-545f-a86d-be4bc10d4340",
+        "indicator--52b01af1-8967-56bd-bcd4-e0e0e13945ac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--228886f5-668c-545f-a86d-be4bc10d4340",
+      "created": "2022-06-27T00:00:00.000Z",
+      "modified": "2022-06-27T00:00:00.000Z",
+      "name": "0x51cbfd46f21afb44da4fa971f220bd28a14530e1d5da5009cfbdfee012e57e35",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x51cbfd46f21afb44da4fa971f220bd28a14530e1d5da5009cfbdfee012e57e35']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52b01af1-8967-56bd-bcd4-e0e0e13945ac",
+      "created": "2022-06-27T00:00:00.000Z",
+      "modified": "2022-06-27T00:00:00.000Z",
+      "name": "0xb7cbb4d43f1e08327a90b32a8417688c9d0b800a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb7cbb4d43f1e08327a90b32a8417688c9d0b800a']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-27T00:00:00.000Z"
     }
   ]
 }

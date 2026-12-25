@@ -12,12 +12,32 @@
       "published": "2024-12-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--5d2c9bc9-21c3-5e2b-b960-e278b00e84c5",
         "indicator--4c71a8fe-2dc5-5290-8e86-510c1025acce",
+        "indicator--665f4f86-72b9-5514-835e-eaa5d7843b83",
+        "indicator--793964fb-b207-58d4-84af-dd8d084a0c63",
+        "indicator--0016693a-7582-5e56-ba9a-769e9544880f",
+        "indicator--be68fa27-6765-5371-9af8-e442910dd8b2",
+        "indicator--c4f350a2-1c2e-520f-9ca2-8730b4975c38",
+        "indicator--71fa8296-9052-5e7b-afcc-dc1e8e79bf34",
         "indicator--d569baf3-19b4-516a-84c8-859400aa9cba",
+        "indicator--ac55c4e6-6b1c-5dc6-af9c-7aa885a8ad74",
         "indicator--7e266171-a273-563e-be5f-cd5c19b6b2c4",
+        "indicator--36d3bb72-4fb0-5a53-a9ad-23f14c536c32",
         "indicator--029eecc9-8802-509c-b090-96fabc059276",
         "indicator--1b71c2e3-dc2d-5abc-8958-1195cd1bb637"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d2c9bc9-21c3-5e2b-b960-e278b00e84c5",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "0b699d706497fe0c3d11104638e5fa16cddd120f",
+      "pattern": "[file:hashes.'SHA-1' = '0b699d706497fe0c3d11104638e5fa16cddd120f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -27,6 +47,72 @@
       "modified": "2024-12-26T00:00:00.000Z",
       "name": "33be1a646e5ed46aa707455637e2116715592d1ef63feafb0fd2f66c872a634d",
       "pattern": "[file:hashes.'SHA-256' = '33be1a646e5ed46aa707455637e2116715592d1ef63feafb0fd2f66c872a634d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--665f4f86-72b9-5514-835e-eaa5d7843b83",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "48fbaca895dc2034bcc4cb57aa90fa9e",
+      "pattern": "[file:hashes.MD5 = '48fbaca895dc2034bcc4cb57aa90fa9e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--793964fb-b207-58d4-84af-dd8d084a0c63",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "8d500a33c2e4c1ee7f53f2a4c691727c69498454f6312db960d01ae74b547355",
+      "pattern": "[file:hashes.'SHA-256' = '8d500a33c2e4c1ee7f53f2a4c691727c69498454f6312db960d01ae74b547355']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0016693a-7582-5e56-ba9a-769e9544880f",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "90f2ff0e2294eaf3173ac74ebeb97f354bd7750c",
+      "pattern": "[file:hashes.'SHA-1' = '90f2ff0e2294eaf3173ac74ebeb97f354bd7750c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be68fa27-6765-5371-9af8-e442910dd8b2",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "ATT_Loader_DLL.dll",
+      "pattern": "[file:name = 'ATT_Loader_DLL.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4f350a2-1c2e-520f-9ca2-8730b4975c38",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "DLL64.dll",
+      "pattern": "[file:name = 'DLL64.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71fa8296-9052-5e7b-afcc-dc1e8e79bf34",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "Loader1.dll",
+      "pattern": "[file:name = 'Loader1.dll']",
       "pattern_type": "stix",
       "valid_from": "2024-12-26T00:00:00.000Z"
     },
@@ -44,11 +130,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ac55c4e6-6b1c-5dc6-af9c-7aa885a8ad74",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "cbe90ec3ca113b41fa2d72ccb4062b41",
+      "pattern": "[file:hashes.MD5 = 'cbe90ec3ca113b41fa2d72ccb4062b41']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--7e266171-a273-563e-be5f-cd5c19b6b2c4",
       "created": "2024-12-26T00:00:00.000Z",
       "modified": "2024-12-26T00:00:00.000Z",
       "name": "cryptocopedia.com",
       "pattern": "[domain-name:value = 'cryptocopedia.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36d3bb72-4fb0-5a53-a9ad-23f14c536c32",
+      "created": "2024-12-26T00:00:00.000Z",
+      "modified": "2024-12-26T00:00:00.000Z",
+      "name": "f70a91e56db95b1d83617aba686cd804dc308f8bdd8a72608c18276d287c954c",
+      "pattern": "[file:hashes.'SHA-256' = 'f70a91e56db95b1d83617aba686cd804dc308f8bdd8a72608c18276d287c954c']",
       "pattern_type": "stix",
       "valid_from": "2024-12-26T00:00:00.000Z"
     },

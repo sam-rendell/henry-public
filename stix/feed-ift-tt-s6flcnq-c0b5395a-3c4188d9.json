@@ -11,7 +11,32 @@
       "name": "Hunting for Bitwarden master passwords stored in memory | Hexiosec Blogs",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ce233550-4740-5baa-8cbd-34a7657c378a" ]
+      "object_refs": [
+        "indicator--a8e2d69c-6d95-5801-8b19-1c0b3e4b4906",
+        "indicator--2c90335f-18a7-520c-b3f1-b29fe1212ee0"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8e2d69c-6d95-5801-8b19-1c0b3e4b4906",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Bitwarden.exe",
+      "pattern": "[file:name = 'Bitwarden.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c90335f-18a7-520c-b3f1-b29fe1212ee0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "msedge.exe",
+      "pattern": "[file:name = 'msedge.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

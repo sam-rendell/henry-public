@@ -12,6 +12,8 @@
       "published": "2019-06-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--bc8be7c6-7d3d-59bf-9278-75cca373e1f2",
+        "indicator--ad511e8f-d6e9-52b7-aa96-7679c2f05cce",
         "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
         "indicator--d0eaf9b0-0e0e-5864-90ea-00fbe5382203",
         "indicator--bf596c47-1f2b-56c5-bcec-69ec3b01c88c",
@@ -20,11 +22,39 @@
         "indicator--682457ed-a58b-5b2e-a3d9-f16d21d527f6",
         "indicator--5f498e38-5a41-5005-915a-90d0cc6ae093",
         "indicator--fb257680-6fca-5183-a9a7-0f07e93966fb",
+        "indicator--a0ff8bdb-c640-5ae4-96ea-fd5c13029c74",
+        "indicator--f695c901-4577-50b0-b92b-bfb8ef987336",
+        "indicator--1d13ed09-4659-52fd-8833-e107a0e722af",
+        "indicator--d863e33d-0386-59ca-9ae9-0f87e376707b",
         "indicator--a54c270c-2d6d-5eeb-b4e5-7f63731f2aeb",
         "indicator--d5c689fe-8699-5d0a-bb75-c8c6aa0d40ba",
+        "indicator--da20334f-95eb-5f66-b157-2df25a3dde95",
+        "indicator--a9d9f491-c85f-59d3-9e2d-6eb2f4b6efc7",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc8be7c6-7d3d-59bf-9278-75cca373e1f2",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "battle32.avi",
+      "pattern": "[file:name = 'battle32.avi']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad511e8f-d6e9-52b7-aa96-7679c2f05cce",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "battle64.avi",
+      "pattern": "[file:name = 'battle64.avi']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -117,6 +147,50 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--a0ff8bdb-c640-5ae4-96ea-fd5c13029c74",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "movie.jpg",
+      "pattern": "[file:name = 'movie.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f695c901-4577-50b0-b92b-bfb8ef987336",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "movie.png",
+      "pattern": "[file:name = 'movie.png']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d13ed09-4659-52fd-8833-e107a0e722af",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "movie32.dll",
+      "pattern": "[file:name = 'movie32.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d863e33d-0386-59ca-9ae9-0f87e376707b",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "movie64.dll",
+      "pattern": "[file:name = 'movie64.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a54c270c-2d6d-5eeb-b4e5-7f63731f2aeb",
       "created": "2019-06-20T00:00:00.000Z",
       "modified": "2019-06-20T00:00:00.000Z",
@@ -133,6 +207,28 @@
       "modified": "2019-06-20T00:00:00.000Z",
       "name": "sensationalsecrets.com",
       "pattern": "[domain-name:value = 'sensationalsecrets.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da20334f-95eb-5f66-b157-2df25a3dde95",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "star3.avi",
+      "pattern": "[file:name = 'star3.avi']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9d9f491-c85f-59d3-9e2d-6eb2f4b6efc7",
+      "created": "2019-06-20T00:00:00.000Z",
+      "modified": "2019-06-20T00:00:00.000Z",
+      "name": "star6.avi",
+      "pattern": "[file:name = 'star6.avi']",
       "pattern_type": "stix",
       "valid_from": "2019-06-20T00:00:00.000Z"
     },

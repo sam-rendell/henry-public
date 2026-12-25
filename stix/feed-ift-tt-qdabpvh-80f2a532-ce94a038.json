@@ -11,7 +11,68 @@
       "name": "CVE-2026-34621: Adobe Acrobat's Privilege Gate Inherits What It Checks",
       "published": "2026-04-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e6b4e6b6-a258-59cb-8089-9b5490b0c46f" ]
+      "object_refs": [
+        "indicator--cb537665-d2b2-5046-8ac5-1b2c0c0fadd1",
+        "indicator--616db860-a0df-51b0-b422-82b73db484e2",
+        "indicator--b8333150-26f6-5402-8645-891ba9a814cf",
+        "indicator--390ecf5d-ebf1-516c-940f-a0b1f2a770ab",
+        "indicator--9531a15a-1541-5fe5-a1bc-2baf89cf7307"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb537665-d2b2-5046-8ac5-1b2c0c0fadd1",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "attacker.com",
+      "pattern": "[domain-name:value = 'attacker.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--616db860-a0df-51b0-b422-82b73db484e2",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "http://attacker.com/payload.sh",
+      "pattern": "[url:value = 'http://attacker.com/payload.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8333150-26f6-5402-8645-891ba9a814cf",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "http://attacker.com/shell.ps1",
+      "pattern": "[url:value = 'http://attacker.com/shell.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--390ecf5d-ebf1-516c-940f-a0b1f2a770ab",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "invoice.pdf",
+      "pattern": "[file:name = 'invoice.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9531a15a-1541-5fe5-a1bc-2baf89cf7307",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "targeted.pdf",
+      "pattern": "[file:name = 'targeted.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
     }
   ]
 }

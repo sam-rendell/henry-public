@@ -12,16 +12,44 @@
       "published": "2023-06-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--e18b54e0-834c-57ba-ba77-30f26af860a2",
+        "indicator--f3aaf2be-f981-5b97-a2db-1bd7241c0eaa",
         "indicator--d6ed9d83-9020-5b30-b2f2-13c90eccc630",
+        "indicator--0f810421-acd3-5fbc-af7b-47d06bc49985",
+        "indicator--292e5e84-6167-5016-b157-53ea7a55dc7f",
         "indicator--0383ebf9-711a-5d9f-8237-b3755d81ada1",
         "indicator--020e936d-ac93-54c8-bc1e-60b8d1b91929",
         "indicator--bec9bfec-4049-59b8-9f85-61f419bff268",
         "indicator--3a17256a-57cd-5684-8dd7-bc278cc28ca7",
+        "indicator--75a1b314-e02d-509d-ab3c-640ebfa4195a",
         "indicator--e1163989-f43a-5d23-ae2c-0e4793797c4f",
+        "indicator--b67e3fa2-a645-5f4e-b88b-a87f1acee8d9",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e18b54e0-834c-57ba-ba77-30f26af860a2",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "6299bac300f45a37280a3503e6fdf0e0",
+      "pattern": "[file:hashes.MD5 = '6299bac300f45a37280a3503e6fdf0e0']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3aaf2be-f981-5b97-a2db-1bd7241c0eaa",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "64bb5cff965553c0802e6d01c724b79c",
+      "pattern": "[file:hashes.MD5 = '64bb5cff965553c0802e6d01c724b79c']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -31,6 +59,28 @@
       "modified": "2023-06-26T00:00:00.000Z",
       "name": "9fff2b059a182e2cb2be604580a911b0",
       "pattern": "[file:hashes.MD5 = '9fff2b059a182e2cb2be604580a911b0']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f810421-acd3-5fbc-af7b-47d06bc49985",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "ComcastVNC.DAT",
+      "pattern": "[file:name = 'ComcastVNC.DAT']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--292e5e84-6167-5016-b157-53ea7a55dc7f",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "ComcastVNC.exe",
+      "pattern": "[file:name = 'ComcastVNC.exe']",
       "pattern_type": "stix",
       "valid_from": "2023-06-26T00:00:00.000Z"
     },
@@ -81,11 +131,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--75a1b314-e02d-509d-ab3c-640ebfa4195a",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "portable.dat",
+      "pattern": "[file:name = 'portable.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--e1163989-f43a-5d23-ae2c-0e4793797c4f",
       "created": "2023-06-26T00:00:00.000Z",
       "modified": "2023-06-26T00:00:00.000Z",
       "name": "rowdensurname.org",
       "pattern": "[domain-name:value = 'rowdensurname.org']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b67e3fa2-a645-5f4e-b88b-a87f1acee8d9",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "version.dll",
+      "pattern": "[file:name = 'version.dll']",
       "pattern_type": "stix",
       "valid_from": "2023-06-26T00:00:00.000Z"
     },

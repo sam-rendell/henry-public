@@ -16,6 +16,11 @@
         "indicator--0ac4dc2e-fd49-514e-ae91-13d922a18579",
         "indicator--220f95ff-bb27-5b59-98e4-cf52675d9f55",
         "indicator--93a4b1d3-ab47-5cc1-a4e4-db7a2cb10a32",
+        "indicator--f80a8040-85ed-5c04-a20a-cb0ee058d9f6",
+        "indicator--6fb3ad04-43c6-5146-8ce0-6f2eddc2813a",
+        "indicator--40fb7cf9-276d-57c2-8479-51b1218dd359",
+        "indicator--58eb4a55-fd2f-5d49-b609-5f9b4f776b59",
+        "indicator--9d035d78-f644-5a8a-8c9a-d4b8e4a9d676",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -61,6 +66,61 @@
       "modified": "2017-05-30T00:00:00.000Z",
       "name": "92.42.54.184",
       "pattern": "[ipv4-addr:value = '92.42.54.184']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f80a8040-85ed-5c04-a20a-cb0ee058d9f6",
+      "created": "2017-05-30T00:00:00.000Z",
+      "modified": "2017-05-30T00:00:00.000Z",
+      "name": "fasoo.exe",
+      "pattern": "[file:name = 'fasoo.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fb3ad04-43c6-5146-8ce0-6f2eddc2813a",
+      "created": "2017-05-30T00:00:00.000Z",
+      "modified": "2017-05-30T00:00:00.000Z",
+      "name": "hncupdate.exe",
+      "pattern": "[file:name = 'hncupdate.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40fb7cf9-276d-57c2-8479-51b1218dd359",
+      "created": "2017-05-30T00:00:00.000Z",
+      "modified": "2017-05-30T00:00:00.000Z",
+      "name": "iehmmapi.dll",
+      "pattern": "[file:name = 'iehmmapi.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58eb4a55-fd2f-5d49-b609-5f9b4f776b59",
+      "created": "2017-05-30T00:00:00.000Z",
+      "modified": "2017-05-30T00:00:00.000Z",
+      "name": "markany.exe",
+      "pattern": "[file:name = 'markany.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d035d78-f644-5a8a-8c9a-d4b8e4a9d676",
+      "created": "2017-05-30T00:00:00.000Z",
+      "modified": "2017-05-30T00:00:00.000Z",
+      "name": "v3log.exe",
+      "pattern": "[file:name = 'v3log.exe']",
       "pattern_type": "stix",
       "valid_from": "2017-05-30T00:00:00.000Z"
     },

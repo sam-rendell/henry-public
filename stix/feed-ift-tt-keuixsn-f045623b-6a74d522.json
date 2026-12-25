@@ -11,7 +11,80 @@
       "name": "UnDefend: What Chaotic Eclipse Held Back This Time",
       "published": "2026-04-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9bd34999-2393-5488-959f-f335c4302307" ]
+      "object_refs": [
+        "indicator--98ff56c9-240f-5f3b-a95e-143a66dd7c4a",
+        "indicator--5deed090-3205-5538-b710-032262e8fb0a",
+        "indicator--a09ef462-a461-5b23-b973-2691c1f4eea8",
+        "indicator--8813e4ad-d116-5b8f-abe6-34f2c98cfe7c",
+        "indicator--f29d093b-4d88-5e8b-a504-874a28eb2082",
+        "indicator--1bc5e433-24d9-5fff-810e-b9c3140fbcc6"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98ff56c9-240f-5f3b-a95e-143a66dd7c4a",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "TieringEngineService.exe",
+      "pattern": "[file:name = 'TieringEngineService.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5deed090-3205-5538-b710-032262e8fb0a",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "UnDefend.cpp",
+      "pattern": "[file:name = 'UnDefend.cpp']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a09ef462-a461-5b23-b973-2691c1f4eea8",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "UnDefend.exe",
+      "pattern": "[file:name = 'UnDefend.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8813e4ad-d116-5b8f-abe6-34f2c98cfe7c",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "mpavbase.lkg",
+      "pattern": "[file:name = 'mpavbase.lkg']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f29d093b-4d88-5e8b-a504-874a28eb2082",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "mpavbase.vdm",
+      "pattern": "[file:name = 'mpavbase.vdm']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bc5e433-24d9-5fff-810e-b9c3140fbcc6",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "undefend.md.asc",
+      "pattern": "[file:name = 'undefend.md.asc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
     }
   ]
 }

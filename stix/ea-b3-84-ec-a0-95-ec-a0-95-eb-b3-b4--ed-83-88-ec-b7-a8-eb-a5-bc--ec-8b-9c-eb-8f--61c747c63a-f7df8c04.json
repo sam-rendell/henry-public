@@ -12,12 +12,24 @@
       "published": "2025-01-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--f68d63cc-96bb-5a27-9d18-eb79cef94872",
         "indicator--a74a7d26-68c8-55d4-bfc7-3bb0ea30cdba",
         "indicator--11937df0-2337-55e2-8321-e8de659eb9e0",
         "indicator--e2b284b2-f87f-5636-9657-426bd01ba718",
         "indicator--0256ecbc-7b22-5567-ae50-97d5a816c216",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f68d63cc-96bb-5a27-9d18-eb79cef94872",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "kro.kr",
+      "pattern": "[domain-name:value = 'kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
     },
     {
       "type": "indicator",

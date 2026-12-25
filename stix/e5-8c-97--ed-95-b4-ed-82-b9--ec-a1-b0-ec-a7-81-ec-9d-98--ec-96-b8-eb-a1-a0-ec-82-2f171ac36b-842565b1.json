@@ -13,8 +13,14 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--d6bc4334-a113-5a61-b078-e69b3de1738a",
+        "indicator--dc6daf33-3913-5cb9-abe0-5967a013b996",
         "indicator--d40ab1fe-68ff-5f3c-8c4c-ddb4af588f5c",
+        "indicator--5835db7f-93c8-52f7-a73f-dfbd08a98103",
         "indicator--8f55cd82-f635-5742-9844-fda15259bacf",
+        "indicator--2a4bea2b-b844-5253-8e34-295aa09f2495",
+        "indicator--f6990970-5c61-5aeb-919b-93fd217e0a9c",
+        "indicator--28cce9eb-60d9-5278-8efd-71247b641100",
+        "indicator--6f5c4dfd-b7d2-55d8-9bd4-a1a65c63b9db",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -32,6 +38,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--dc6daf33-3913-5cb9-abe0-5967a013b996",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "7hweuyd.ps1",
+      "pattern": "[file:name = '7hweuyd.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--d40ab1fe-68ff-5f3c-8c4c-ddb4af588f5c",
       "created": "2025-08-07T00:00:00.000Z",
       "modified": "2025-08-07T00:00:00.000Z",
@@ -43,11 +60,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--5835db7f-93c8-52f7-a73f-dfbd08a98103",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "chrome.ps1",
+      "pattern": "[file:name = 'chrome.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8f55cd82-f635-5742-9844-fda15259bacf",
       "created": "2025-08-07T00:00:00.000Z",
       "modified": "2025-08-07T00:00:00.000Z",
       "name": "f9221d81b6c672ebebd2e1a1f59ad1cc",
       "pattern": "[file:hashes.MD5 = 'f9221d81b6c672ebebd2e1a1f59ad1cc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a4bea2b-b844-5253-8e34-295aa09f2495",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "ofx.txt",
+      "pattern": "[file:name = 'ofx.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6990970-5c61-5aeb-919b-93fd217e0a9c",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "onf.txt",
+      "pattern": "[file:name = 'onf.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28cce9eb-60d9-5278-8efd-71247b641100",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "system_first.ps1",
+      "pattern": "[file:name = 'system_first.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f5c4dfd-b7d2-55d8-9bd4-a1a65c63b9db",
+      "created": "2025-08-07T00:00:00.000Z",
+      "modified": "2025-08-07T00:00:00.000Z",
+      "name": "temp.ps1",
+      "pattern": "[file:name = 'temp.ps1']",
       "pattern_type": "stix",
       "valid_from": "2025-08-07T00:00:00.000Z"
     },

@@ -12,9 +12,61 @@
       "published": "2018-05-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--3566b939-4614-534b-8ac6-294392b6ea6d",
+        "indicator--f2aa0185-6222-5216-9867-27c85e61f209",
+        "indicator--f7536d2a-f2dc-5d00-a06d-157051772037",
+        "indicator--e93cc6e0-8a1c-5f80-b04c-b544523b800b",
         "indicator--0c54f1fb-bdca-5137-8c01-b2ea9fb43ffd",
+        "indicator--4bd7a3e2-0e64-590c-a342-572601e4a3eb",
+        "indicator--c57dc6f8-90e4-5f80-8904-73cdb3801351",
+        "indicator--e50baace-d9d9-5d54-bc1a-998e44cf0151",
+        "indicator--250c6c87-db3c-5bb0-965c-da581a79c621",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3566b939-4614-534b-8ac6-294392b6ea6d",
+      "created": "2018-05-28T00:00:00.000Z",
+      "modified": "2018-05-28T00:00:00.000Z",
+      "name": "7za.exe",
+      "pattern": "[file:name = '7za.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2aa0185-6222-5216-9867-27c85e61f209",
+      "created": "2018-05-28T00:00:00.000Z",
+      "modified": "2018-05-28T00:00:00.000Z",
+      "name": "boot",
+      "pattern": "[file:name = 'boot']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7536d2a-f2dc-5d00-a06d-157051772037",
+      "created": "2018-05-28T00:00:00.000Z",
+      "modified": "2018-05-28T00:00:00.000Z",
+      "name": "brid.ige",
+      "pattern": "[file:name = 'brid.ige']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e93cc6e0-8a1c-5f80-b04c-b544523b800b",
+      "created": "2018-05-28T00:00:00.000Z",
+      "modified": "2018-05-28T00:00:00.000Z",
+      "name": "brid.mki",
+      "pattern": "[file:name = 'brid.mki']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-28T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +76,50 @@
       "modified": "2018-05-28T00:00:00.000Z",
       "name": "burari001@gmail.com",
       "pattern": "[email-addr:value = 'burari001@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4bd7a3e2-0e64-590c-a342-572601e4a3eb",
+      "created": "2018-05-28T00:00:00.000Z",
+      "modified": "2018-05-28T00:00:00.000Z",
+      "name": "core.dll",
+      "pattern": "[file:name = 'core.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c57dc6f8-90e4-5f80-8904-73cdb3801351",
+      "created": "2018-05-28T00:00:00.000Z",
+      "modified": "2018-05-28T00:00:00.000Z",
+      "name": "fontcheck.php",
+      "pattern": "[file:name = 'fontcheck.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e50baace-d9d9-5d54-bc1a-998e44cf0151",
+      "created": "2018-05-28T00:00:00.000Z",
+      "modified": "2018-05-28T00:00:00.000Z",
+      "name": "fontchk.jse",
+      "pattern": "[file:name = 'fontchk.jse']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--250c6c87-db3c-5bb0-965c-da581a79c621",
+      "created": "2018-05-28T00:00:00.000Z",
+      "modified": "2018-05-28T00:00:00.000Z",
+      "name": "query",
+      "pattern": "[file:name = 'query']",
       "pattern_type": "stix",
       "valid_from": "2018-05-28T00:00:00.000Z"
     },

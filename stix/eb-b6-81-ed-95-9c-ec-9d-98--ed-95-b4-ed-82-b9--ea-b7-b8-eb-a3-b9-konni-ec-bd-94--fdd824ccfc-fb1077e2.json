@@ -15,7 +15,13 @@
         "indicator--e3c6e20b-3a5a-5310-808c-625863d65ab7",
         "indicator--c05cbade-5e8c-5ed7-b325-3e88978e48db",
         "indicator--cf806d15-f36a-55b0-9f89-2da0d591157a",
+        "indicator--98051494-910a-537d-91f5-ac57255495da",
+        "indicator--93e4e1a6-bc8f-5afb-a420-7d99eae899da",
+        "indicator--be1df03a-a26c-54ca-876a-c6846d804f52",
+        "indicator--072676ec-1ce7-5f03-bab7-67ef07b3b30d",
+        "indicator--b1fa2403-0b1c-504b-8b31-bac1e954cd0c",
         "indicator--dc0fe303-6653-5ee3-9cf8-29895329805a",
+        "indicator--fca4dc87-9214-5048-a991-b89352d94e56",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -55,11 +61,77 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--98051494-910a-537d-91f5-ac57255495da",
+      "created": "2024-06-03T00:00:00.000Z",
+      "modified": "2024-06-03T00:00:00.000Z",
+      "name": "TMP56936.ps1",
+      "pattern": "[file:name = 'TMP56936.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93e4e1a6-bc8f-5afb-a420-7d99eae899da",
+      "created": "2024-06-03T00:00:00.000Z",
+      "modified": "2024-06-03T00:00:00.000Z",
+      "name": "i2467.vbs",
+      "pattern": "[file:name = 'i2467.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be1df03a-a26c-54ca-876a-c6846d804f52",
+      "created": "2024-06-03T00:00:00.000Z",
+      "modified": "2024-06-03T00:00:00.000Z",
+      "name": "i8261.jse",
+      "pattern": "[file:name = 'i8261.jse']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--072676ec-1ce7-5f03-bab7-67ef07b3b30d",
+      "created": "2024-06-03T00:00:00.000Z",
+      "modified": "2024-06-03T00:00:00.000Z",
+      "name": "tmp67264.xlsx",
+      "pattern": "[file:name = 'tmp67264.xlsx']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1fa2403-0b1c-504b-8b31-bac1e954cd0c",
+      "created": "2024-06-03T00:00:00.000Z",
+      "modified": "2024-06-03T00:00:00.000Z",
+      "name": "tmpz.ps1",
+      "pattern": "[file:name = 'tmpz.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--dc0fe303-6653-5ee3-9cf8-29895329805a",
       "created": "2024-06-03T00:00:00.000Z",
       "modified": "2024-06-03T00:00:00.000Z",
       "name": "tring.fr",
       "pattern": "[domain-name:value = 'tring.fr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fca4dc87-9214-5048-a991-b89352d94e56",
+      "created": "2024-06-03T00:00:00.000Z",
+      "modified": "2024-06-03T00:00:00.000Z",
+      "name": "wscripting.shell",
+      "pattern": "[domain-name:value = 'wscripting.shell']",
       "pattern_type": "stix",
       "valid_from": "2024-06-03T00:00:00.000Z"
     },

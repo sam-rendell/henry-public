@@ -12,13 +12,28 @@
       "published": "2024-09-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0ea4dcd3-1964-5368-9ad1-22d60e3501b2",
         "indicator--41caa3a1-309f-5b1c-90ab-3b5b00b49645",
         "indicator--dcf8bf2c-fa83-5fa2-b10c-6f93e69822b2",
+        "indicator--2d943744-6b61-56ac-a9db-fab91d54d2bf",
         "indicator--485405af-7a10-5020-93fb-108bb1caefed",
         "indicator--ab6a372b-45dd-5381-acc4-c387cbfe563a",
         "indicator--d33a87eb-ee0a-5708-986d-eb646120a5b0",
+        "indicator--a10b6568-63bc-50b1-8d7f-32e447cc4bee",
+        "indicator--91e39647-4356-51b6-8618-b601ccb176fd",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ea4dcd3-1964-5368-9ad1-22d60e3501b2",
+      "created": "2024-09-05T00:00:00.000Z",
+      "modified": "2024-09-05T00:00:00.000Z",
+      "name": "1.lnk",
+      "pattern": "[file:name = '1.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-05T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -39,6 +54,17 @@
       "modified": "2024-09-05T00:00:00.000Z",
       "name": "9110aeca8e78ede7b913ac54b4332b00",
       "pattern": "[file:hashes.MD5 = '9110aeca8e78ede7b913ac54b4332b00']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d943744-6b61-56ac-a9db-fab91d54d2bf",
+      "created": "2024-09-05T00:00:00.000Z",
+      "modified": "2024-09-05T00:00:00.000Z",
+      "name": "Password.txt",
+      "pattern": "[file:name = 'Password.txt']",
       "pattern_type": "stix",
       "valid_from": "2024-09-05T00:00:00.000Z"
     },
@@ -72,6 +98,28 @@
       "modified": "2024-09-05T00:00:00.000Z",
       "name": "http://hondes.getenjoyment.net/denak/info/list.php?query=1",
       "pattern": "[url:value = 'http://hondes.getenjoyment.net/denak/info/list.php?query=1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a10b6568-63bc-50b1-8d7f-32e447cc4bee",
+      "created": "2024-09-05T00:00:00.000Z",
+      "modified": "2024-09-05T00:00:00.000Z",
+      "name": "tmp1723305904.vbs",
+      "pattern": "[file:name = 'tmp1723305904.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91e39647-4356-51b6-8618-b601ccb176fd",
+      "created": "2024-09-05T00:00:00.000Z",
+      "modified": "2024-09-05T00:00:00.000Z",
+      "name": "tmp760856830.vbs",
+      "pattern": "[file:name = 'tmp760856830.vbs']",
       "pattern_type": "stix",
       "valid_from": "2024-09-05T00:00:00.000Z"
     },

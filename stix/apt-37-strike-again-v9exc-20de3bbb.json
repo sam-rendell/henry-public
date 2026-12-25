@@ -11,7 +11,92 @@
       "name": "APT 37 strike again ?",
       "published": "2020-04-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--35608de0-7931-5b70-ae1a-e5592ea3631e" ]
+      "object_refs": [
+        "indicator--b00044a3-eee3-56a6-aa13-600b0cc09344",
+        "indicator--63bd2d19-1e03-579c-bdbc-c557a9f76e68",
+        "indicator--a2f13946-9e40-5db0-9026-32e3d012ea40",
+        "indicator--4fc6956d-594f-5cd7-a415-7e8e63d6f3e5",
+        "indicator--bacdd2bd-e0f2-5e6d-a137-5f0245748b30",
+        "indicator--08f1eb80-af87-5263-872d-bea18df411b7",
+        "indicator--dc03a378-f714-519a-80df-9ae87b49a44a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b00044a3-eee3-56a6-aa13-600b0cc09344",
+      "created": "2020-04-23T00:00:00.000Z",
+      "modified": "2020-04-23T00:00:00.000Z",
+      "name": "4.dat",
+      "pattern": "[file:name = '4.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63bd2d19-1e03-579c-bdbc-c557a9f76e68",
+      "created": "2020-04-23T00:00:00.000Z",
+      "modified": "2020-04-23T00:00:00.000Z",
+      "name": "http://mydownload-202001.c1.biz",
+      "pattern": "[url:value = 'http://mydownload-202001.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2f13946-9e40-5db0-9026-32e3d012ea40",
+      "created": "2020-04-23T00:00:00.000Z",
+      "modified": "2020-04-23T00:00:00.000Z",
+      "name": "mydownload-202001.c1.biz",
+      "pattern": "[domain-name:value = 'mydownload-202001.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fc6956d-594f-5cd7-a415-7e8e63d6f3e5",
+      "created": "2020-04-23T00:00:00.000Z",
+      "modified": "2020-04-23T00:00:00.000Z",
+      "name": "up.exe",
+      "pattern": "[file:name = 'up.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bacdd2bd-e0f2-5e6d-a137-5f0245748b30",
+      "created": "2020-04-23T00:00:00.000Z",
+      "modified": "2020-04-23T00:00:00.000Z",
+      "name": "up.txt",
+      "pattern": "[file:name = 'up.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08f1eb80-af87-5263-872d-bea18df411b7",
+      "created": "2020-04-23T00:00:00.000Z",
+      "modified": "2020-04-23T00:00:00.000Z",
+      "name": "wprint.dll",
+      "pattern": "[file:name = 'wprint.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc03a378-f714-519a-80df-9ae87b49a44a",
+      "created": "2020-04-23T00:00:00.000Z",
+      "modified": "2020-04-23T00:00:00.000Z",
+      "name": "wprint.ini",
+      "pattern": "[file:name = 'wprint.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-23T00:00:00.000Z"
     }
   ]
 }

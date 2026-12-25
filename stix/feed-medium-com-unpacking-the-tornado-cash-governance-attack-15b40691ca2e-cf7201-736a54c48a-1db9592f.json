@@ -11,7 +11,104 @@
       "name": "Unpacking the Tornado Cash Governance Attack - ZAN - Medium",
       "published": "2023-05-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--eaacbebc-c4e9-5460-b2fc-592db84a0809" ]
+      "object_refs": [
+        "indicator--ef3489f8-84b8-5c67-b748-369ca2cad1be",
+        "indicator--884dc2b8-cd6c-58db-9359-b02c47b7dc8e",
+        "indicator--28eec721-4a5e-5b6e-9c51-aece805bab75",
+        "indicator--4a14b9e0-bfa8-583d-8e78-357635254638",
+        "indicator--98bc326c-0c3b-5df9-aa4b-6e3ce403e290",
+        "indicator--32f5dc4f-5d6b-56de-96b6-e50c0305dae8",
+        "indicator--2701bb37-84af-5326-a24c-b51a0c07d2b0",
+        "indicator--19f78ebe-b845-5fe7-8f22-8098e5a1f904"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef3489f8-84b8-5c67-b748-369ca2cad1be",
+      "created": "2023-05-24T00:00:00.000Z",
+      "modified": "2023-05-24T00:00:00.000Z",
+      "name": "0x13e2b7359dd1c13411342fd173750a19252f5b0d92af41be30f9f62167fc5b94",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x13e2b7359dd1c13411342fd173750a19252f5b0d92af41be30f9f62167fc5b94']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--884dc2b8-cd6c-58db-9359-b02c47b7dc8e",
+      "created": "2023-05-24T00:00:00.000Z",
+      "modified": "2023-05-24T00:00:00.000Z",
+      "name": "0x1417e2408a890fd8bc41014d2448490abc8e9981c88cae3c20d455781ae9c0f6",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x1417e2408a890fd8bc41014d2448490abc8e9981c88cae3c20d455781ae9c0f6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28eec721-4a5e-5b6e-9c51-aece805bab75",
+      "created": "2023-05-24T00:00:00.000Z",
+      "modified": "2023-05-24T00:00:00.000Z",
+      "name": "0x2f50508a8a3d323b91336fa3ea6ae50e55f32185",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x2f50508a8a3d323b91336fa3ea6ae50e55f32185']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a14b9e0-bfa8-583d-8e78-357635254638",
+      "created": "2023-05-24T00:00:00.000Z",
+      "modified": "2023-05-24T00:00:00.000Z",
+      "name": "0x3274b6090685b842aca80b304a4dcee0f61ef8b6afee10b7c7533c32fb75486d",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x3274b6090685b842aca80b304a4dcee0f61ef8b6afee10b7c7533c32fb75486d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98bc326c-0c3b-5df9-aa4b-6e3ce403e290",
+      "created": "2023-05-24T00:00:00.000Z",
+      "modified": "2023-05-24T00:00:00.000Z",
+      "name": "0x34605f1d6463a48b818157f7b26d040f8dd329273702a0618e9e74fe350e6e0d",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x34605f1d6463a48b818157f7b26d040f8dd329273702a0618e9e74fe350e6e0d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32f5dc4f-5d6b-56de-96b6-e50c0305dae8",
+      "created": "2023-05-24T00:00:00.000Z",
+      "modified": "2023-05-24T00:00:00.000Z",
+      "name": "0x7dc86183274b28e9f1a100a0152dac975361353d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x7dc86183274b28e9f1a100a0152dac975361353d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2701bb37-84af-5326-a24c-b51a0c07d2b0",
+      "created": "2023-05-24T00:00:00.000Z",
+      "modified": "2023-05-24T00:00:00.000Z",
+      "name": "0xc503893b3e3c0c6b909222b45f2a3a259a52752d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc503893b3e3c0c6b909222b45f2a3a259a52752d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19f78ebe-b845-5fe7-8f22-8098e5a1f904",
+      "created": "2023-05-24T00:00:00.000Z",
+      "modified": "2023-05-24T00:00:00.000Z",
+      "name": "0xd3a570af795405e141988c48527a595434665089117473bc0389e83091391adb",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xd3a570af795405e141988c48527a595434665089117473bc0389e83091391adb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-24T00:00:00.000Z"
     }
   ]
 }

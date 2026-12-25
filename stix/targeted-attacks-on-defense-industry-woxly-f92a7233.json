@@ -11,7 +11,80 @@
       "name": "Targeted Attacks on Defense Industry",
       "published": "2017-07-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2aace05e-3551-55d1-ad0c-7abcf372af24" ]
+      "object_refs": [
+        "indicator--d737d89f-8953-5f4d-8687-b619ae3c2903",
+        "indicator--3507c25a-abb1-543b-a857-01a06f623db1",
+        "indicator--87c435d2-a274-5b04-8bbe-2a19f2365de8",
+        "indicator--f3141442-0213-5fe9-9459-0cf5766d13ae",
+        "indicator--1999d253-9ebd-53dc-ad86-755a723e794b",
+        "indicator--6dfbe8f1-26e8-53be-884e-3f0d0eebb777"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d737d89f-8953-5f4d-8687-b619ae3c2903",
+      "created": "2017-07-12T00:00:00.000Z",
+      "modified": "2017-07-12T00:00:00.000Z",
+      "name": "F_lps.exe",
+      "pattern": "[file:name = 'F_lps.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3507c25a-abb1-543b-a857-01a06f623db1",
+      "created": "2017-07-12T00:00:00.000Z",
+      "modified": "2017-07-12T00:00:00.000Z",
+      "name": "Phantom.exe",
+      "pattern": "[file:name = 'Phantom.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87c435d2-a274-5b04-8bbe-2a19f2365de8",
+      "created": "2017-07-12T00:00:00.000Z",
+      "modified": "2017-07-12T00:00:00.000Z",
+      "name": "ahnV3.exe",
+      "pattern": "[file:name = 'ahnV3.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3141442-0213-5fe9-9459-0cf5766d13ae",
+      "created": "2017-07-12T00:00:00.000Z",
+      "modified": "2017-07-12T00:00:00.000Z",
+      "name": "otuser.exe",
+      "pattern": "[file:name = 'otuser.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1999d253-9ebd-53dc-ad86-755a723e794b",
+      "created": "2017-07-12T00:00:00.000Z",
+      "modified": "2017-07-12T00:00:00.000Z",
+      "name": "phatom.exe",
+      "pattern": "[file:name = 'phatom.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6dfbe8f1-26e8-53be-884e-3f0d0eebb777",
+      "created": "2017-07-12T00:00:00.000Z",
+      "modified": "2017-07-12T00:00:00.000Z",
+      "name": "v3scan.exe",
+      "pattern": "[file:name = 'v3scan.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-07-12T00:00:00.000Z"
     }
   ]
 }

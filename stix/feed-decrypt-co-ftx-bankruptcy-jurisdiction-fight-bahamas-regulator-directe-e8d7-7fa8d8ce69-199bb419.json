@@ -11,7 +11,32 @@
       "name": "FTX Bankruptcy Jurisdiction Fight: Bahamas Regulators Now Confirm They Directed SBF to Move Assets",
       "published": "2022-11-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4b7a5193-904d-511a-919f-141f5209eb67" ]
+      "object_refs": [
+        "indicator--66ccf727-efdf-5be7-a22b-b5ce9ca9a870",
+        "indicator--3a090b2c-105d-5a73-bad5-c2948a2f1478"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66ccf727-efdf-5be7-a22b-b5ce9ca9a870",
+      "created": "2022-11-18T00:00:00.000Z",
+      "modified": "2022-11-18T00:00:00.000Z",
+      "name": "0x59abf3837fa962d6853b4cc0a19513aa031fd32b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x59abf3837fa962d6853b4cc0a19513aa031fd32b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a090b2c-105d-5a73-bad5-c2948a2f1478",
+      "created": "2022-11-18T00:00:00.000Z",
+      "modified": "2022-11-18T00:00:00.000Z",
+      "name": "0xd8019a114e86ad41d71a3eeb6620b19dd166a969",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xd8019a114e86ad41d71a3eeb6620b19dd166a969']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-18T00:00:00.000Z"
     }
   ]
 }

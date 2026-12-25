@@ -13,7 +13,11 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--000d537c-33ea-556e-8186-2c50fe105969",
+        "indicator--5b8b47f2-44c2-5cc1-97b5-90f441eabb93",
         "indicator--30ad18cb-b087-5a91-8efa-a4dd3d0ef98d",
+        "indicator--1fc1ff28-6451-5461-b7d3-6339a112bee3",
+        "indicator--b8709ea6-b270-5fbb-a216-ff58c7230557",
+        "indicator--c0ccb9c6-1948-5406-a247-19edc21c165b",
         "indicator--1f20cba3-d934-5962-98be-640cd2b8dd49",
         "indicator--95713733-aa89-570b-ae61-a1a506ae9f13"
       ]
@@ -32,11 +36,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--5b8b47f2-44c2-5cc1-97b5-90f441eabb93",
+      "created": "2018-07-23T00:00:00.000Z",
+      "modified": "2018-07-23T00:00:00.000Z",
+      "name": "38.132.124.250",
+      "pattern": "[ipv4-addr:value = '38.132.124.250']",
+      "pattern_type": "stix",
+      "valid_from": "2018-07-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--30ad18cb-b087-5a91-8efa-a4dd3d0ef98d",
       "created": "2018-07-23T00:00:00.000Z",
       "modified": "2018-07-23T00:00:00.000Z",
       "name": "791205487bae0ac814440573e992ba2ed259dca45c4e51874325a8a673fa5ef6",
       "pattern": "[file:hashes.'SHA-256' = '791205487bae0ac814440573e992ba2ed259dca45c4e51874325a8a673fa5ef6']",
+      "pattern_type": "stix",
+      "valid_from": "2018-07-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1fc1ff28-6451-5461-b7d3-6339a112bee3",
+      "created": "2018-07-23T00:00:00.000Z",
+      "modified": "2018-07-23T00:00:00.000Z",
+      "name": "89.249.65.220",
+      "pattern": "[ipv4-addr:value = '89.249.65.220']",
+      "pattern_type": "stix",
+      "valid_from": "2018-07-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8709ea6-b270-5fbb-a216-ff58c7230557",
+      "created": "2018-07-23T00:00:00.000Z",
+      "modified": "2018-07-23T00:00:00.000Z",
+      "name": "9ff715209d99d2e74e64f9db894c114a8d13229a",
+      "pattern": "[file:hashes.'SHA-1' = '9ff715209d99d2e74e64f9db894c114a8d13229a']",
+      "pattern_type": "stix",
+      "valid_from": "2018-07-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c0ccb9c6-1948-5406-a247-19edc21c165b",
+      "created": "2018-07-23T00:00:00.000Z",
+      "modified": "2018-07-23T00:00:00.000Z",
+      "name": "bda82f0d9e2cb7996d2eefdd1e5b41c4",
+      "pattern": "[file:hashes.MD5 = 'bda82f0d9e2cb7996d2eefdd1e5b41c4']",
       "pattern_type": "stix",
       "valid_from": "2018-07-23T00:00:00.000Z"
     },

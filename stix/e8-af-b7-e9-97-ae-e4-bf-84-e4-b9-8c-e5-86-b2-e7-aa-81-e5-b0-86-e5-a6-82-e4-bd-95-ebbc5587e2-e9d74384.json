@@ -12,11 +12,14 @@
       "published": "2022-05-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--99dbe5ac-72ce-53a3-80d5-4f2f97cbbbc5",
         "indicator--b78cd0b3-97d0-53a7-bd90-35aa4b07e05e",
+        "indicator--3b1242f3-acc4-56f1-b1c6-208b16902476",
         "indicator--fc862084-5c27-54cf-8661-86c33f87533e",
-        "indicator--7cb0919a-0a54-53db-b7d6-813a31a7a3ec",
-        "indicator--f572bb5c-0038-5b47-b3ea-024fe0df4fc1",
+        "indicator--2ff4a853-c8f5-5225-909f-f34c22421a20",
+        "indicator--c97970f5-870f-56d3-8032-9b13fba5976f",
         "indicator--fa5cb476-aab6-50fc-8ed5-5260449b5523",
+        "indicator--8e182e91-5e24-54b4-8e2f-a13640d38c65",
         "indicator--20a46ef0-c607-5539-ae5d-035e968d0e13",
         "indicator--11230f33-89b5-5672-84b6-22983c5a0ec5",
         "indicator--a5c44b16-d790-5a62-b13c-2d64c3b5b2e9",
@@ -27,11 +30,23 @@
         "indicator--b7fde92e-c960-5ac0-acc2-05af234920d0",
         "indicator--18db52ed-bc1f-5e25-907e-5a896a5d1894",
         "indicator--f3476b78-1086-5abb-899b-1d43711053c6",
-        "indicator--1c1bc2d1-365f-5019-bdca-e89ecf272f9f",
         "indicator--a19223ce-9a6e-5be4-9c19-ca457fafc9bc",
         "indicator--1eed4f65-95a3-5f99-b19b-b3719ff85a97",
+        "indicator--ce32f34c-eb1c-5440-a502-10d543c20c1d",
+        "indicator--01a7a83e-c301-5c9f-8e0d-0936b647ddb0",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99dbe5ac-72ce-53a3-80d5-4f2f97cbbbc5",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "OneNote.bat",
+      "pattern": "[file:name = 'OneNote.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -41,6 +56,17 @@
       "modified": "2022-05-05T00:00:00.000Z",
       "name": "dusieme.com",
       "pattern": "[domain-name:value = 'dusieme.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b1242f3-acc4-56f1-b1c6-208b16902476",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "eset.dotm",
+      "pattern": "[file:name = 'eset.dotm']",
       "pattern_type": "stix",
       "valid_from": "2022-05-05T00:00:00.000Z"
     },
@@ -58,22 +84,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--7cb0919a-0a54-53db-b7d6-813a31a7a3ec",
+      "id": "indicator--2ff4a853-c8f5-5225-909f-f34c22421a20",
       "created": "2022-05-05T00:00:00.000Z",
       "modified": "2022-05-05T00:00:00.000Z",
-      "name": "https://api.onedrive.com/v1.0/drives/1c11c1e4d824c4b5/items/1c11c1e4d824c4b5!106?select=id,@content.downloadurl&authkey=!agk9y7isivalcuu",
-      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/drives/1c11c1e4d824c4b5/items/1c11c1e4d824c4b5!106?select=id,@content.downloadurl&authkey=!agk9y7isivalcuu']",
+      "name": "https://api.onedrive.com/v1.0/drives/1C11C1E4D824C4B5/items/1C11C1E4D824C4B5!106?select=id,@content.downloadUrl&authkey=!AGK9y7IsivaLcUU",
+      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/drives/1C11C1E4D824C4B5/items/1C11C1E4D824C4B5!106?select=id,@content.downloadUrl&authkey=!AGK9y7IsivaLcUU']",
       "pattern_type": "stix",
       "valid_from": "2022-05-05T00:00:00.000Z"
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f572bb5c-0038-5b47-b3ea-024fe0df4fc1",
+      "id": "indicator--c97970f5-870f-56d3-8032-9b13fba5976f",
       "created": "2022-05-05T00:00:00.000Z",
       "modified": "2022-05-05T00:00:00.000Z",
-      "name": "https://api.onedrive.com/v1.0/drives/1c11c1e4d824c4b5/items/1c11c1e4d824c4b5%21106?select=id%2c%40content.downloadurl&authkey=%21agk9y7isivalcuu",
-      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/drives/1c11c1e4d824c4b5/items/1c11c1e4d824c4b5%21106?select=id%2c%40content.downloadurl&authkey=%21agk9y7isivalcuu']",
+      "name": "https://api.onedrive.com/v1.0/drives/1C11C1E4D824C4B5/items/1C11C1E4D824C4B5%21106?select=id%2C%40content.downloadUrl&authkey=%21AGK9y7IsivaLcUU",
+      "pattern": "[url:value = 'https://api.onedrive.com/v1.0/drives/1C11C1E4D824C4B5/items/1C11C1E4D824C4B5%21106?select=id%2C%40content.downloadUrl&authkey=%21AGK9y7IsivaLcUU']",
       "pattern_type": "stix",
       "valid_from": "2022-05-05T00:00:00.000Z"
     },
@@ -85,6 +111,17 @@
       "modified": "2022-05-05T00:00:00.000Z",
       "name": "https://dusieme.com/eset/d.php?na=battmp",
       "pattern": "[url:value = 'https://dusieme.com/eset/d.php?na=battmp']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e182e91-5e24-54b4-8e2f-a13640d38c65",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "https://dusieme.com/panda/TBS",
+      "pattern": "[url:value = 'https://dusieme.com/panda/TBS']",
       "pattern_type": "stix",
       "valid_from": "2022-05-05T00:00:00.000Z"
     },
@@ -201,17 +238,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--1c1bc2d1-365f-5019-bdca-e89ecf272f9f",
-      "created": "2022-05-05T00:00:00.000Z",
-      "modified": "2022-05-05T00:00:00.000Z",
-      "name": "https://dusieme.com/panda/tbs",
-      "pattern": "[url:value = 'https://dusieme.com/panda/tbs']",
-      "pattern_type": "stix",
-      "valid_from": "2022-05-05T00:00:00.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--a19223ce-9a6e-5be4-9c19-ca457fafc9bc",
       "created": "2022-05-05T00:00:00.000Z",
       "modified": "2022-05-05T00:00:00.000Z",
@@ -228,6 +254,28 @@
       "modified": "2022-05-05T00:00:00.000Z",
       "name": "ielsems.com",
       "pattern": "[domain-name:value = 'ielsems.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce32f34c-eb1c-5440-a502-10d543c20c1d",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "kasp.dotm",
+      "pattern": "[file:name = 'kasp.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01a7a83e-c301-5c9f-8e0d-0936b647ddb0",
+      "created": "2022-05-05T00:00:00.000Z",
+      "modified": "2022-05-05T00:00:00.000Z",
+      "name": "secur32.DLL",
+      "pattern": "[file:name = 'secur32.DLL']",
       "pattern_type": "stix",
       "valid_from": "2022-05-05T00:00:00.000Z"
     },

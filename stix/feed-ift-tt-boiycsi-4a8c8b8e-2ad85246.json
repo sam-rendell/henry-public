@@ -11,7 +11,92 @@
       "name": "Crowdstrike Outage: Critical Services Impacted",
       "published": "2024-07-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3a024066-5f66-5e66-8b25-3f7e696fe91c" ]
+      "object_refs": [
+        "indicator--3c6de567-2995-59ce-b184-6e7f45a51275",
+        "indicator--c1ac58a3-9ae7-5a82-b5ea-3fde2e0aa0e4",
+        "indicator--2116e091-903a-55a4-addd-4f60ac38670a",
+        "indicator--f9dd0e63-fed7-5356-a023-634eddbfe92e",
+        "indicator--94044e2d-bc1d-5549-b4c6-7f044d926f49",
+        "indicator--08c3bb57-54f6-5ca6-93ec-45cd95e074f3",
+        "indicator--99f7bd16-0782-5504-aa6a-01a5fb7b8746"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c6de567-2995-59ce-b184-6e7f45a51275",
+      "created": "2024-07-19T00:00:00.000Z",
+      "modified": "2024-07-19T00:00:00.000Z",
+      "name": "crowdstrike-bsod.com",
+      "pattern": "[domain-name:value = 'crowdstrike-bsod.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1ac58a3-9ae7-5a82-b5ea-3fde2e0aa0e4",
+      "created": "2024-07-19T00:00:00.000Z",
+      "modified": "2024-07-19T00:00:00.000Z",
+      "name": "crowdstrike0day.com",
+      "pattern": "[domain-name:value = 'crowdstrike0day.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2116e091-903a-55a4-addd-4f60ac38670a",
+      "created": "2024-07-19T00:00:00.000Z",
+      "modified": "2024-07-19T00:00:00.000Z",
+      "name": "crowdstrikebluescreen.com",
+      "pattern": "[domain-name:value = 'crowdstrikebluescreen.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9dd0e63-fed7-5356-a023-634eddbfe92e",
+      "created": "2024-07-19T00:00:00.000Z",
+      "modified": "2024-07-19T00:00:00.000Z",
+      "name": "crowdstrikedoomsday.com",
+      "pattern": "[domain-name:value = 'crowdstrikedoomsday.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94044e2d-bc1d-5549-b4c6-7f044d926f49",
+      "created": "2024-07-19T00:00:00.000Z",
+      "modified": "2024-07-19T00:00:00.000Z",
+      "name": "crowdstrikedown.site",
+      "pattern": "[domain-name:value = 'crowdstrikedown.site']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08c3bb57-54f6-5ca6-93ec-45cd95e074f3",
+      "created": "2024-07-19T00:00:00.000Z",
+      "modified": "2024-07-19T00:00:00.000Z",
+      "name": "crowdstrikefix.com",
+      "pattern": "[domain-name:value = 'crowdstrikefix.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99f7bd16-0782-5504-aa6a-01a5fb7b8746",
+      "created": "2024-07-19T00:00:00.000Z",
+      "modified": "2024-07-19T00:00:00.000Z",
+      "name": "crowdstriketoken.com",
+      "pattern": "[domain-name:value = 'crowdstriketoken.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-19T00:00:00.000Z"
     }
   ]
 }

@@ -12,8 +12,20 @@
       "published": "2022-08-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--834b7ea0-8113-5c6e-9e1d-b9c969a4365c",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--834b7ea0-8113-5c6e-9e1d-b9c969a4365c",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "WerFalut.exe",
+      "pattern": "[file:name = 'WerFalut.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

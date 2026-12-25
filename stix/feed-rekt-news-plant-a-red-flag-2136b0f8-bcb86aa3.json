@@ -11,7 +11,44 @@
       "name": "Rekt - Plant a Red Flag",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0b19f39f-7e00-55b9-94d0-17aca358d2d9" ]
+      "object_refs": [
+        "indicator--ffba278d-df68-5182-871f-acc16aab72da",
+        "indicator--3b2c124b-06c5-57b4-9020-013dca6927bb",
+        "indicator--7ab23488-80ae-52ae-b076-16b62765cee2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ffba278d-df68-5182-871f-acc16aab72da",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x20ffe0d07d7f7c2c21a24537538b4cde06c9048a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x20ffe0d07d7f7c2c21a24537538b4cde06c9048a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b2c124b-06c5-57b4-9020-013dca6927bb",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xa0387adba7636722abe119cbf9220ce0b9938b0b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa0387adba7636722abe119cbf9220ce0b9938b0b']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ab23488-80ae-52ae-b076-16b62765cee2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "TQwyYfukuzSNiyEsGmS3cZB8yqeMJzitTr",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TQwyYfukuzSNiyEsGmS3cZB8yqeMJzitTr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

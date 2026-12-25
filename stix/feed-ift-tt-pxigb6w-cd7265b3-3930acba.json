@@ -11,7 +11,32 @@
       "name": "WinBoat: Drive by Client RCE + Sandbox escape.",
       "published": "2025-12-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3192ab87-a569-5a2c-9ae6-805521aaaf8c" ]
+      "object_refs": [
+        "indicator--8afd6749-b89f-5257-b8b6-1c48a7db110f",
+        "indicator--a78a3222-c6d8-5f36-bf5c-695751f3a62e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8afd6749-b89f-5257-b8b6-1c48a7db110f",
+      "created": "2025-12-15T00:00:00.000Z",
+      "modified": "2025-12-15T00:00:00.000Z",
+      "name": "apps.ps2",
+      "pattern": "[file:name = 'apps.ps2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a78a3222-c6d8-5f36-bf5c-695751f3a62e",
+      "created": "2025-12-15T00:00:00.000Z",
+      "modified": "2025-12-15T00:00:00.000Z",
+      "name": "http://winboat.hack.do/",
+      "pattern": "[url:value = 'http://winboat.hack.do/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-15T00:00:00.000Z"
     }
   ]
 }

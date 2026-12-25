@@ -13,6 +13,7 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--2f2ef860-2ab2-5635-948b-d7e44fd7e72c",
+        "indicator--faf3843b-f999-5793-828d-d2e8d04b1583",
         "indicator--63f8fb5c-6a45-5a83-b57b-8d1dd70715e0",
         "indicator--2b4001c1-6bb0-5cab-885e-d6e36bb2d0cc",
         "indicator--4bd2bd3e-616a-57bc-bca6-e13ffbc49dbf",
@@ -20,6 +21,9 @@
         "indicator--bed1383b-220d-572f-a11b-2efbfdca5339",
         "indicator--1d6f2355-e3d9-55a7-9b72-2400c8a01871",
         "indicator--ac3914d2-0bfb-5ba0-86ed-206a4b1c8c81",
+        "indicator--351a1532-74c1-5b23-8f3e-f33db441b243",
+        "indicator--32387813-86e9-578a-bed2-cf5a4a768a18",
+        "indicator--79307216-9e39-577c-90a8-1e9a5809f7f8",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
@@ -32,6 +36,17 @@
       "modified": "2017-12-19T00:00:00.000Z",
       "name": "111.207.78.204",
       "pattern": "[ipv4-addr:value = '111.207.78.204']",
+      "pattern_type": "stix",
+      "valid_from": "2017-12-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--faf3843b-f999-5793-828d-d2e8d04b1583",
+      "created": "2017-12-19T00:00:00.000Z",
+      "modified": "2017-12-19T00:00:00.000Z",
+      "name": "176.35.250.93",
+      "pattern": "[ipv4-addr:value = '176.35.250.93']",
       "pattern_type": "stix",
       "valid_from": "2017-12-19T00:00:00.000Z"
     },
@@ -109,6 +124,39 @@
       "modified": "2017-12-19T00:00:00.000Z",
       "name": "80.91.118.45",
       "pattern": "[ipv4-addr:value = '80.91.118.45']",
+      "pattern_type": "stix",
+      "valid_from": "2017-12-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--351a1532-74c1-5b23-8f3e-f33db441b243",
+      "created": "2017-12-19T00:00:00.000Z",
+      "modified": "2017-12-19T00:00:00.000Z",
+      "name": "JD53323.doc",
+      "pattern": "[file:name = 'JD53323.doc']",
+      "pattern_type": "stix",
+      "valid_from": "2017-12-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32387813-86e9-578a-bed2-cf5a4a768a18",
+      "created": "2017-12-19T00:00:00.000Z",
+      "modified": "2017-12-19T00:00:00.000Z",
+      "name": "leo.exe",
+      "pattern": "[file:name = 'leo.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-12-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79307216-9e39-577c-90a8-1e9a5809f7f8",
+      "created": "2017-12-19T00:00:00.000Z",
+      "modified": "2017-12-19T00:00:00.000Z",
+      "name": "lsm.exe",
+      "pattern": "[file:name = 'lsm.exe']",
       "pattern_type": "stix",
       "valid_from": "2017-12-19T00:00:00.000Z"
     },

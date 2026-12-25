@@ -12,9 +12,45 @@
       "published": "2026-02-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--29a8fea4-2a19-5dc8-9ab6-dbef9758e27c",
+        "indicator--40f4d82a-ada3-55cc-bee8-bb5e870fe35c",
+        "indicator--fcedfe84-ec13-5325-8ac3-dda6a220fa64",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--29a8fea4-2a19-5dc8-9ab6-dbef9758e27c",
+      "created": "2026-02-27T00:00:00.000Z",
+      "modified": "2026-02-27T00:00:00.000Z",
+      "name": "maui.evd",
+      "pattern": "[file:name = 'maui.evd']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40f4d82a-ada3-55cc-bee8-bb5e870fe35c",
+      "created": "2026-02-27T00:00:00.000Z",
+      "modified": "2026-02-27T00:00:00.000Z",
+      "name": "maui.key",
+      "pattern": "[file:name = 'maui.key']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fcedfe84-ec13-5325-8ac3-dda6a220fa64",
+      "created": "2026-02-27T00:00:00.000Z",
+      "modified": "2026-02-27T00:00:00.000Z",
+      "name": "maui.log",
+      "pattern": "[file:name = 'maui.log']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-27T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

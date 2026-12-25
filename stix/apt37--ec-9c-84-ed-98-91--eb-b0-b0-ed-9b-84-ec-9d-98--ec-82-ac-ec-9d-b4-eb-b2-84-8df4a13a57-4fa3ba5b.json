@@ -37,14 +37,22 @@
         "indicator--333ceda8-6ac5-5288-bc07-c0feba527365",
         "indicator--ed73640d-1f40-5772-a360-78c73d05c69d",
         "indicator--1715df96-2e7e-5049-b3ac-53d563aac074",
+        "indicator--6f50dde5-ac3a-5e21-b590-547ca3d4507e",
         "indicator--b891b725-94c5-5ea3-a80e-776943a84726",
         "indicator--77f5f829-84b5-5907-acae-ab6c77b1f8e1",
+        "indicator--eddc3692-2edb-5225-9666-ff1ba7228a4b",
         "indicator--94bb6ede-148f-507c-b12e-283a2051f99f",
         "indicator--e5abda63-18fc-5eb6-ac54-ae8f7594248b",
+        "indicator--d8873aac-192c-5a2f-b959-6bee87478b09",
+        "indicator--1a34bb49-3e04-5249-acd4-22edb0e0fec6",
+        "indicator--92110600-2415-578a-be7c-7b7fccbed4e3",
+        "indicator--dc327889-22ef-5e85-a307-7e68745721ec",
         "indicator--4e230730-74c1-5e76-ae5e-72c55c95bc83",
+        "indicator--32ead10c-2737-5e93-aaaa-fefd922abe79",
         "indicator--b235926a-963b-5d5b-ba04-de4f38b7c829",
         "indicator--75c8c3cf-00f9-5b02-8b3f-25724e2e9308",
         "indicator--1ab8503b-f562-566c-9e25-48cfb8c45418",
+        "indicator--92b6e4e5-f953-5d8c-a2f6-6f351426adbc",
         "indicator--72277c90-997a-51b0-9410-e31a3ec83c45",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
@@ -327,6 +335,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--6f50dde5-ac3a-5e21-b590-547ca3d4507e",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "docu1.dat",
+      "pattern": "[file:name = 'docu1.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--b891b725-94c5-5ea3-a80e-776943a84726",
       "created": "2024-11-04T00:00:00.000Z",
       "modified": "2024-11-04T00:00:00.000Z",
@@ -343,6 +362,17 @@
       "modified": "2024-11-04T00:00:00.000Z",
       "name": "filedownloadserve.com",
       "pattern": "[domain-name:value = 'filedownloadserve.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eddc3692-2edb-5225-9666-ff1ba7228a4b",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "find.bat",
+      "pattern": "[file:name = 'find.bat']",
       "pattern_type": "stix",
       "valid_from": "2024-11-04T00:00:00.000Z"
     },
@@ -371,11 +401,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d8873aac-192c-5a2f-b959-6bee87478b09",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "panic.dat",
+      "pattern": "[file:name = 'panic.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a34bb49-3e04-5249-acd4-22edb0e0fec6",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "para.dat",
+      "pattern": "[file:name = 'para.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92110600-2415-578a-be7c-7b7fccbed4e3",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "price.bat",
+      "pattern": "[file:name = 'price.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc327889-22ef-5e85-a307-7e68745721ec",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "public.dat",
+      "pattern": "[file:name = 'public.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--4e230730-74c1-5e76-ae5e-72c55c95bc83",
       "created": "2024-11-04T00:00:00.000Z",
       "modified": "2024-11-04T00:00:00.000Z",
       "name": "sandozmessi@gmail.com",
       "pattern": "[email-addr:value = 'sandozmessi@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32ead10c-2737-5e93-aaaa-fefd922abe79",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "search.dat",
+      "pattern": "[file:name = 'search.dat']",
       "pattern_type": "stix",
       "valid_from": "2024-11-04T00:00:00.000Z"
     },
@@ -409,6 +494,17 @@
       "modified": "2024-11-04T00:00:00.000Z",
       "name": "tianling0315@gmail.com",
       "pattern": "[email-addr:value = 'tianling0315@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92b6e4e5-f953-5d8c-a2f6-6f351426adbc",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "viewer.dat",
+      "pattern": "[file:name = 'viewer.dat']",
       "pattern_type": "stix",
       "valid_from": "2024-11-04T00:00:00.000Z"
     },

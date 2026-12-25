@@ -11,7 +11,92 @@
       "name": "mainnet/postmortem-1.md at main · evmos/mainnet",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--50648d10-b2ed-534e-824b-0618adc1557f" ]
+      "object_refs": [
+        "indicator--9325dbd4-853d-502b-aeeb-886b390a9801",
+        "indicator--77a77d8f-fb34-5a89-839e-907a47c97e53",
+        "indicator--c6b10052-6294-5def-be02-bb2e1b7954f1",
+        "indicator--3e93e9d5-4283-5644-9d6f-dcdc6976d2c8",
+        "indicator--ffbe826a-aa94-57ad-b840-4bbcafcc9192",
+        "indicator--b72639ad-57aa-52e3-b479-eab3a67ef437",
+        "indicator--4b057076-b932-5f4c-8ef8-06bf6ca1b2ec"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9325dbd4-853d-502b-aeeb-886b390a9801",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "4f8edd442959d0bb78f8ce0012bad23afee6e08c",
+      "pattern": "[file:hashes.'SHA-1' = '4f8edd442959d0bb78f8ce0012bad23afee6e08c']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77a77d8f-fb34-5a89-839e-907a47c97e53",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "76692115f93ae444fa857c7ba963f125d8c2e6c6",
+      "pattern": "[file:hashes.'SHA-1' = '76692115f93ae444fa857c7ba963f125d8c2e6c6']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6b10052-6294-5def-be02-bb2e1b7954f1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "9ba4035e5b58dab71b6573791fdaa3d9e1c78a00",
+      "pattern": "[file:hashes.'SHA-1' = '9ba4035e5b58dab71b6573791fdaa3d9e1c78a00']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e93e9d5-4283-5644-9d6f-dcdc6976d2c8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "addrbook.json",
+      "pattern": "[file:name = 'addrbook.json']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ffbe826a-aa94-57ad-b840-4bbcafcc9192",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bf5fc06e32a4168817a16d69692f36c8f7a5da37",
+      "pattern": "[file:hashes.'SHA-1' = 'bf5fc06e32a4168817a16d69692f36c8f7a5da37']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b72639ad-57aa-52e3-b479-eab3a67ef437",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ff9f24a7db626386eba92d1e8d058474cec40c26",
+      "pattern": "[file:hashes.'SHA-1' = 'ff9f24a7db626386eba92d1e8d058474cec40c26']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b057076-b932-5f4c-8ef8-06bf6ca1b2ec",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "priv_validator_state.json",
+      "pattern": "[file:name = 'priv_validator_state.json']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

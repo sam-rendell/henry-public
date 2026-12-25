@@ -12,9 +12,33 @@
       "published": "2024-11-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--7ccf66d0-aaf8-54bd-ad96-128b9fdf7d13",
+        "indicator--37ff427f-41d4-5f4b-be56-c7162e0eaffa",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ccf66d0-aaf8-54bd-ad96-128b9fdf7d13",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "DT_0004.tmp",
+      "pattern": "[file:name = 'DT_0004.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37ff427f-41d4-5f4b-be56-c7162e0eaffa",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "a04.log",
+      "pattern": "[file:name = 'a04.log']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

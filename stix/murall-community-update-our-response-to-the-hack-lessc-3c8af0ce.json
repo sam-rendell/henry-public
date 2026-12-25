@@ -11,7 +11,56 @@
       "name": "MurAll Community Update: Our Response to the Hack",
       "published": "2024-06-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--69674635-ab0b-5b7b-9e28-d5d7b1425354" ]
+      "object_refs": [
+        "indicator--ad6e7b61-7d4c-53d9-b2bc-19ec3695250d",
+        "indicator--65936292-bd60-5b19-aaa1-58d3274ee95b",
+        "indicator--0a9c6bc1-c624-52d7-a842-f770da71e2cd",
+        "indicator--08d28263-87ed-537d-b0a5-92591d19970f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad6e7b61-7d4c-53d9-b2bc-19ec3695250d",
+      "created": "2024-06-23T00:00:00.000Z",
+      "modified": "2024-06-23T00:00:00.000Z",
+      "name": "https://discord.murall.art",
+      "pattern": "[url:value = 'https://discord.murall.art']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65936292-bd60-5b19-aaa1-58d3274ee95b",
+      "created": "2024-06-23T00:00:00.000Z",
+      "modified": "2024-06-23T00:00:00.000Z",
+      "name": "https://gateway.pinata.cloud/ipfs/QmWr8YDKXGzytBLQiNS4XQnzAziVspemnUHw2ZdqcKdQys",
+      "pattern": "[url:value = 'https://gateway.pinata.cloud/ipfs/QmWr8YDKXGzytBLQiNS4XQnzAziVspemnUHw2ZdqcKdQys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a9c6bc1-c624-52d7-a842-f770da71e2cd",
+      "created": "2024-06-23T00:00:00.000Z",
+      "modified": "2024-06-23T00:00:00.000Z",
+      "name": "https://paintmigration.murall.art/",
+      "pattern": "[url:value = 'https://paintmigration.murall.art/']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08d28263-87ed-537d-b0a5-92591d19970f",
+      "created": "2024-06-23T00:00:00.000Z",
+      "modified": "2024-06-23T00:00:00.000Z",
+      "name": "paintmigration.murall.art",
+      "pattern": "[domain-name:value = 'paintmigration.murall.art']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-23T00:00:00.000Z"
     }
   ]
 }

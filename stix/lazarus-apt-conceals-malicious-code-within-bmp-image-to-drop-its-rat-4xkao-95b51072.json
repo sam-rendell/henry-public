@@ -12,15 +12,28 @@
       "published": "2021-04-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--c5bb4e3e-c8fb-5a71-ae49-09682e29527f",
         "indicator--16d89b92-754b-5264-9b59-9a3c2edfa9aa",
         "indicator--0b0cde5e-40a3-57a5-9ae8-ef2b8e875ff7",
         "indicator--99a420fd-1cd6-55e1-88cc-90a7f55392c1",
-        "indicator--22cf577e-fe6f-5e70-8c0e-5d07bfbd8d2f",
+        "indicator--fdfdfb7a-24df-51b5-a7f0-47d292eea198",
         "indicator--9b0bdac5-9c77-5128-ab67-66003916e31c",
         "indicator--8420f64a-a39b-513a-86d5-947a2560d7b4",
+        "indicator--014e48fa-d426-54d5-8adc-08b57ee4c783",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5bb4e3e-c8fb-5a71-ae49-09682e29527f",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "AppStore.exe",
+      "pattern": "[file:name = 'AppStore.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-19T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -58,11 +71,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--22cf577e-fe6f-5e70-8c0e-5d07bfbd8d2f",
+      "id": "indicator--fdfdfb7a-24df-51b5-a7f0-47d292eea198",
       "created": "2021-04-19T00:00:00.000Z",
       "modified": "2021-04-19T00:00:00.000Z",
-      "name": "http://www.jinjinpig.co.kr/anyboard/skin/board.php",
-      "pattern": "[url:value = 'http://www.jinjinpig.co.kr/anyboard/skin/board.php']",
+      "name": "http://www.jinjinpig.co.kr/Anyboard/skin/board.php",
+      "pattern": "[url:value = 'http://www.jinjinpig.co.kr/Anyboard/skin/board.php']",
       "pattern_type": "stix",
       "valid_from": "2021-04-19T00:00:00.000Z"
     },
@@ -85,6 +98,17 @@
       "modified": "2021-04-19T00:00:00.000Z",
       "name": "mail.namusoft.kr",
       "pattern": "[domain-name:value = 'mail.namusoft.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--014e48fa-d426-54d5-8adc-08b57ee4c783",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "test.gif",
+      "pattern": "[file:name = 'test.gif']",
       "pattern_type": "stix",
       "valid_from": "2021-04-19T00:00:00.000Z"
     },

@@ -13,13 +13,16 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--40a1290e-80fd-584f-9873-f4c9d75c1186",
+        "indicator--b93e1b57-7309-5420-9b15-76939640522e",
         "indicator--d6412d17-a9a0-58ed-b3c4-c99a30e81993",
         "indicator--f9162e04-98a2-5a90-9f9b-6a067b54e182",
         "indicator--ac02c067-fd6a-559e-ae9c-1eb7fc991693",
+        "indicator--cc951440-791e-5d1c-b260-a543d7c90a35",
         "indicator--bf918554-fc41-57ab-a66b-9039ef435b2e",
-        "indicator--008d0c19-ca58-5da7-ab16-e2930c4299f8",
-        "indicator--176be434-9a32-55b1-bc40-811671d4bec6",
+        "indicator--3575a38c-6844-5412-8937-d4b58e961491",
+        "indicator--86a172c0-f550-5637-877b-8d081c666c44",
         "indicator--8c8e8f31-825c-569c-848d-e3f00676e4dd",
+        "indicator--f222f5de-a041-548d-9a12-11f6c38e463f",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
     },
@@ -31,6 +34,17 @@
       "modified": "2025-03-15T00:00:00.000Z",
       "name": "216.173.115.200",
       "pattern": "[ipv4-addr:value = '216.173.115.200']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b93e1b57-7309-5420-9b15-76939640522e",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "45.59.1.2",
+      "pattern": "[ipv4-addr:value = '45.59.1.2']",
       "pattern_type": "stix",
       "valid_from": "2025-03-15T00:00:00.000Z"
     },
@@ -70,6 +84,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--cc951440-791e-5d1c-b260-a543d7c90a35",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "http://216.173.115.200:1244/s/bc7302f71ff3",
+      "pattern": "[url:value = 'http://216.173.115.200:1244/s/bc7302f71ff3']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--bf918554-fc41-57ab-a66b-9039ef435b2e",
       "created": "2025-03-15T00:00:00.000Z",
       "modified": "2025-03-15T00:00:00.000Z",
@@ -81,22 +106,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--008d0c19-ca58-5da7-ab16-e2930c4299f8",
+      "id": "indicator--3575a38c-6844-5412-8937-d4b58e961491",
       "created": "2025-03-15T00:00:00.000Z",
       "modified": "2025-03-15T00:00:00.000Z",
-      "name": "https://github.com/daviddev0219",
-      "pattern": "[url:value = 'https://github.com/daviddev0219']",
+      "name": "https://github.com/DavidDev0219",
+      "pattern": "[url:value = 'https://github.com/DavidDev0219']",
       "pattern_type": "stix",
       "valid_from": "2025-03-15T00:00:00.000Z"
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--176be434-9a32-55b1-bc40-811671d4bec6",
+      "id": "indicator--86a172c0-f550-5637-877b-8d081c666c44",
       "created": "2025-03-15T00:00:00.000Z",
       "modified": "2025-03-15T00:00:00.000Z",
-      "name": "https://github.com/fortunetechworld",
-      "pattern": "[url:value = 'https://github.com/fortunetechworld']",
+      "name": "https://github.com/FortuneTechWorld",
+      "pattern": "[url:value = 'https://github.com/FortuneTechWorld']",
       "pattern_type": "stix",
       "valid_from": "2025-03-15T00:00:00.000Z"
     },
@@ -108,6 +133,17 @@
       "modified": "2025-03-15T00:00:00.000Z",
       "name": "https://github.com/vention-dev",
       "pattern": "[url:value = 'https://github.com/vention-dev']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f222f5de-a041-548d-9a12-11f6c38e463f",
+      "created": "2025-03-15T00:00:00.000Z",
+      "modified": "2025-03-15T00:00:00.000Z",
+      "name": "test.js",
+      "pattern": "[file:name = 'test.js']",
       "pattern_type": "stix",
       "valid_from": "2025-03-15T00:00:00.000Z"
     },

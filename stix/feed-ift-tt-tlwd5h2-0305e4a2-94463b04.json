@@ -11,7 +11,32 @@
       "name": "Salesforce Marketing Cloud: Arbitrary Email Read via Weak Crypto",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8e92d50f-a0d5-5d5b-b724-2d7dee7c653e" ]
+      "object_refs": [
+        "indicator--8e52ae10-a920-5b86-9a19-0df54a054136",
+        "indicator--392a8d4d-61cb-51fb-8908-338685887bed"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e52ae10-a920-5b86-9a19-0df54a054136",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "fe8a1272756c027b7cfe3916747764067f741c71",
+      "pattern": "[file:hashes.'SHA-1' = 'fe8a1272756c027b7cfe3916747764067f741c71']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--392a8d4d-61cb-51fb-8908-338685887bed",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ff3809737167fe5b12717361007f7c17",
+      "pattern": "[file:hashes.MD5 = 'ff3809737167fe5b12717361007f7c17']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

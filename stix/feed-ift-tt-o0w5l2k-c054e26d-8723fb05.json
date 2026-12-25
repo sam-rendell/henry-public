@@ -11,7 +11,18 @@
       "name": "Veeam Backup & Response - RCE With Auth, But Mostly Without Auth (CVE-2024-40711)",
       "published": "2024-09-09T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--cc20160d-107f-50fa-9da6-66074ee83083" ]
+      "object_refs": [ "indicator--76ecc580-83c1-5a9c-9db5-a705921acd57" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76ecc580-83c1-5a9c-9db5-a705921acd57",
+      "created": "2024-09-09T00:00:00.000Z",
+      "modified": "2024-09-09T00:00:00.000Z",
+      "name": "12.1.2.172",
+      "pattern": "[ipv4-addr:value = '12.1.2.172']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-09T00:00:00.000Z"
     }
   ]
 }

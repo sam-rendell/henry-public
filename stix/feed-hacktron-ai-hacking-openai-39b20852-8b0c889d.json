@@ -11,7 +11,32 @@
       "name": "Hacking OpenAI",
       "published": "2026-09-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--40d520ca-dd33-5ffc-8861-2cc5a7077c8b" ]
+      "object_refs": [
+        "indicator--6331ef6d-d73a-5381-843e-270d7b7cfa99",
+        "indicator--1b48a3f8-d8b4-5e38-bc00-03d975cd40c9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6331ef6d-d73a-5381-843e-270d7b7cfa99",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "http://rce.ee/ctf-forum",
+      "pattern": "[url:value = 'http://rce.ee/ctf-forum']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b48a3f8-d8b4-5e38-bc00-03d975cd40c9",
+      "created": "2026-09-13T00:00:00.000Z",
+      "modified": "2026-09-13T00:00:00.000Z",
+      "name": "rce.ee",
+      "pattern": "[domain-name:value = 'rce.ee']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-13T00:00:00.000Z"
     }
   ]
 }

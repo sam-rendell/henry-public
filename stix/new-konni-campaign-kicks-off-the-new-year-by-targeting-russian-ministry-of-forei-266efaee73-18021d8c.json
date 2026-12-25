@@ -17,14 +17,18 @@
         "indicator--f5158271-4d9a-5934-9d77-55d44050dd29",
         "indicator--7114cadc-3131-5f0d-81fc-b3cc56d2b3f2",
         "indicator--fc47a335-0fef-561a-a075-df319e089b8d",
-        "indicator--ecb82f7b-1285-539a-ab0c-fe7af3c0a27c",
+        "indicator--4269f4a8-ac24-5b98-8c9e-c37adb478fb9",
         "indicator--1002d420-5674-5da7-ac34-9d5b028652bc",
         "indicator--860fc495-3596-5790-ae2e-2dd5227b198b",
         "indicator--e92d462d-81be-50b7-a41d-5f211b61327a",
+        "indicator--cd1b0c16-e9ff-509d-960a-28ea0475b34c",
         "indicator--e3ab764e-34c5-5c45-adc7-b4a08158500d",
         "indicator--8c2687fe-b2ee-500f-adb8-fba7d7992d9d",
         "indicator--dc63dd9b-742d-5aa4-8ef4-c5bda7fbaea7",
         "indicator--f5a1a6d7-0a08-5a5f-a377-7998e7b5135a",
+        "indicator--e55c6f6b-d100-5289-a63c-f187c63d04cb",
+        "indicator--417d18db-d5e9-5373-b39c-06ece1399a0d",
+        "indicator--9a00f9c3-f579-547a-8b5f-cced57211082",
         "indicator--6409bc8d-dc46-597f-9587-a67f6a4b0396",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -87,11 +91,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ecb82f7b-1285-539a-ab0c-fe7af3c0a27c",
+      "id": "indicator--4269f4a8-ac24-5b98-8c9e-c37adb478fb9",
       "created": "2022-01-05T00:00:00.000Z",
       "modified": "2022-01-05T00:00:00.000Z",
-      "name": "http://h378576.atwebpages.com/up.php?name=computer_name",
-      "pattern": "[url:value = 'http://h378576.atwebpages.com/up.php?name=computer_name']",
+      "name": "http://h378576.atwebpages.com/up.php?name=COMPUTER_NAME",
+      "pattern": "[url:value = 'http://h378576.atwebpages.com/up.php?name=COMPUTER_NAME']",
       "pattern_type": "stix",
       "valid_from": "2022-01-05T00:00:00.000Z"
     },
@@ -125,6 +129,17 @@
       "modified": "2022-01-05T00:00:00.000Z",
       "name": "i758769.atwebpages.com",
       "pattern": "[domain-name:value = 'i758769.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd1b0c16-e9ff-509d-960a-28ea0475b34c",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "install.bat",
+      "pattern": "[file:name = 'install.bat']",
       "pattern_type": "stix",
       "valid_from": "2022-01-05T00:00:00.000Z"
     },
@@ -169,6 +184,39 @@
       "modified": "2022-01-05T00:00:00.000Z",
       "name": "pronto-login.com",
       "pattern": "[domain-name:value = 'pronto-login.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e55c6f6b-d100-5289-a63c-f187c63d04cb",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "scrnsvc.dat",
+      "pattern": "[file:name = 'scrnsvc.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--417d18db-d5e9-5373-b39c-06ece1399a0d",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "scrnsvc.dll",
+      "pattern": "[file:name = 'scrnsvc.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a00f9c3-f579-547a-8b5f-cced57211082",
+      "created": "2022-01-05T00:00:00.000Z",
+      "modified": "2022-01-05T00:00:00.000Z",
+      "name": "scrnsvc.ini",
+      "pattern": "[file:name = 'scrnsvc.ini']",
       "pattern_type": "stix",
       "valid_from": "2022-01-05T00:00:00.000Z"
     },

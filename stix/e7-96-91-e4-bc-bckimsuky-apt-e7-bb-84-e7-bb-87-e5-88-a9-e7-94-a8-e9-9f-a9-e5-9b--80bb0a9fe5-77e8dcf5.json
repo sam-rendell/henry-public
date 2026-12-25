@@ -12,17 +12,49 @@
       "published": "2021-05-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--58ffd485-c8ea-5616-8897-52c31c715278",
+        "indicator--a496cb80-f249-51b2-acb7-162ca5fa3ad9",
         "indicator--7c41de60-04eb-5539-b0bd-cf110544dfcd",
         "indicator--4397ee31-6f99-5811-90ad-8b29ddb1a409",
+        "indicator--b02735b5-0502-561d-ade6-24193201b451",
+        "indicator--f6e814c7-e20b-534a-a819-60eeb4119cbb",
         "indicator--74b07418-4c10-5782-8eec-89644128ef63",
+        "indicator--f3c08e07-9e30-5be0-a7d7-5085bd063c18",
         "indicator--aa982a41-c572-5283-bb83-72c3d52fd96f",
+        "indicator--a5ff7e61-996a-54d1-95b3-530fe3f7a0a5",
+        "indicator--8e5bde85-928a-5868-824f-07416a6f107e",
+        "indicator--deb55481-35f2-588f-a4e8-3f339a405136",
         "indicator--a6f6f26e-e373-5585-bc29-e97efee26869",
         "indicator--47e965b0-96c9-5662-90b1-14b85891dd1e",
         "indicator--9a139d78-f276-5024-9d2a-ee3482f05260",
         "indicator--f83aa0d9-9b0c-5bd8-bd2b-2801de70b946",
         "indicator--cb7b2841-6c4e-5f56-8632-6ad3231e29d6",
+        "indicator--cb6ddc1e-2e58-5e49-88b2-bfc9bb10d991",
+        "indicator--9fcc51e8-7bd9-5293-af39-22415ae03cf6",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58ffd485-c8ea-5616-8897-52c31c715278",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "0421.hwp",
+      "pattern": "[file:name = '0421.hwp']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a496cb80-f249-51b2-acb7-162ca5fa3ad9",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "0421.hwp.b64",
+      "pattern": "[file:name = '0421.hwp.b64']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -49,6 +81,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--b02735b5-0502-561d-ade6-24193201b451",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "199674e87f437bdbd68884b155346d25",
+      "pattern": "[file:hashes.MD5 = '199674e87f437bdbd68884b155346d25']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6e814c7-e20b-534a-a819-60eeb4119cbb",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "2b0565b5117895e296e67e480953c90c68bd6fa2a08fc99f7a490b77509d8acf",
+      "pattern": "[file:hashes.'SHA-256' = '2b0565b5117895e296e67e480953c90c68bd6fa2a08fc99f7a490b77509d8acf']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--74b07418-4c10-5782-8eec-89644128ef63",
       "created": "2021-05-06T00:00:00.000Z",
       "modified": "2021-05-06T00:00:00.000Z",
@@ -60,11 +114,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--f3c08e07-9e30-5be0-a7d7-5085bd063c18",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "3df07235793c8b7c850c173c4b29e9711a1ef71111d1034daf11a24335fcbc79",
+      "pattern": "[file:hashes.'SHA-256' = '3df07235793c8b7c850c173c4b29e9711a1ef71111d1034daf11a24335fcbc79']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--aa982a41-c572-5283-bb83-72c3d52fd96f",
       "created": "2021-05-06T00:00:00.000Z",
       "modified": "2021-05-06T00:00:00.000Z",
       "name": "4252c0b130be39bf2258c84c436c17babfd650b6d665ac6c4e050f87fe34e46e",
       "pattern": "[file:hashes.'SHA-256' = '4252c0b130be39bf2258c84c436c17babfd650b6d665ac6c4e050f87fe34e46e']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5ff7e61-996a-54d1-95b3-530fe3f7a0a5",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "4a84eef46a1c579d94e35c35cb3befca9af6bb560f484f9f580c3ae6e0b0e3c6",
+      "pattern": "[file:hashes.'SHA-256' = '4a84eef46a1c579d94e35c35cb3befca9af6bb560f484f9f580c3ae6e0b0e3c6']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e5bde85-928a-5868-824f-07416a6f107e",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "80a2bb7884b8bad4a8e83c2cb03ee343",
+      "pattern": "[file:hashes.MD5 = '80a2bb7884b8bad4a8e83c2cb03ee343']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--deb55481-35f2-588f-a4e8-3f339a405136",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "AutoUpdate.dll",
+      "pattern": "[file:name = 'AutoUpdate.dll']",
       "pattern_type": "stix",
       "valid_from": "2021-05-06T00:00:00.000Z"
     },
@@ -120,6 +218,28 @@
       "modified": "2021-05-06T00:00:00.000Z",
       "name": "pootbal.med",
       "pattern": "[domain-name:value = 'pootbal.med']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb6ddc1e-2e58-5e49-88b2-bfc9bb10d991",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "temp.db",
+      "pattern": "[file:name = 'temp.db']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9fcc51e8-7bd9-5293-af39-22415ae03cf6",
+      "created": "2021-05-06T00:00:00.000Z",
+      "modified": "2021-05-06T00:00:00.000Z",
+      "name": "temp.db.b64",
+      "pattern": "[file:name = 'temp.db.b64']",
       "pattern_type": "stix",
       "valid_from": "2021-05-06T00:00:00.000Z"
     },

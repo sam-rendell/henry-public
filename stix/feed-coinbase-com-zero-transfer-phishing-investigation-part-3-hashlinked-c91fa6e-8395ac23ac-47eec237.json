@@ -11,7 +11,80 @@
       "name": "Zero Transfer Phishing Investigation - Part 3 - Hashlinked",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8b6b2538-8891-536d-89bc-3277005940b4" ]
+      "object_refs": [
+        "indicator--883bc8c3-3118-5ba5-8be1-33f0af4a9a22",
+        "indicator--38561edc-f0f9-5b7c-b74a-29ffc41da49b",
+        "indicator--dcf8d20e-1970-5bc7-aff4-200db783b5f0",
+        "indicator--ef90a6b2-d41c-5cd2-9d0d-1495ae6c26b8",
+        "indicator--f9043768-3a98-5fa6-a963-e8baa5bae838",
+        "indicator--dbc0390f-a8b1-5464-905a-b07dcb26c6d7"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--883bc8c3-3118-5ba5-8be1-33f0af4a9a22",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xb221d78b3bc4b80a28b586826c15badeadd1bddd",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb221d78b3bc4b80a28b586826c15badeadd1bddd']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38561edc-f0f9-5b7c-b74a-29ffc41da49b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xdadb65dfca2207852f341d97d0e625e0a16fc5ae",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdadb65dfca2207852f341d97d0e625e0a16fc5ae']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcf8d20e-1970-5bc7-aff4-200db783b5f0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Hashlinkofficial@gmail.com",
+      "pattern": "[email-addr:value = 'Hashlinkofficial@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef90a6b2-d41c-5cd2-9d0d-1495ae6c26b8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "hashlink.space",
+      "pattern": "[domain-name:value = 'hashlink.space']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9043768-3a98-5fa6-a963-e8baa5bae838",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://docs.hashlink.space",
+      "pattern": "[url:value = 'http://docs.hashlink.space']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbc0390f-a8b1-5464-905a-b07dcb26c6d7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://hashlink.space",
+      "pattern": "[url:value = 'https://hashlink.space']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,32 @@
       "name": "How we pwned X (Twitter), Vercel, Cursor, Discord, and hundreds of companies through a supply-chain attack",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--eacbb52d-8c3a-57a0-9588-2e1c1b0773f5" ]
+      "object_refs": [
+        "indicator--e1384930-2506-5c66-a5b1-92c2f0d6a8b8",
+        "indicator--648b7309-2301-5537-9e2c-cd8443f89cd4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1384930-2506-5c66-a5b1-92c2f0d6a8b8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://discord.com/_mintlify/_static/hackerone-a00f3c6c/lmao.svg",
+      "pattern": "[url:value = 'https://discord.com/_mintlify/_static/hackerone-a00f3c6c/lmao.svg']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--648b7309-2301-5537-9e2c-cd8443f89cd4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "lmao.svg",
+      "pattern": "[file:name = 'lmao.svg']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

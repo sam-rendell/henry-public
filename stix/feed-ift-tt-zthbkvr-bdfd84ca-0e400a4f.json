@@ -11,7 +11,18 @@
       "name": "Bypassing VS Code Workspace Trust with a Single Link",
       "published": "2026-09-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--03d15195-46d7-5581-a03e-265b36e10bcb" ]
+      "object_refs": [ "indicator--4af46a0b-a50a-5c56-acc3-3e1e7030e055" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4af46a0b-a50a-5c56-acc3-3e1e7030e055",
+      "created": "2026-09-16T00:00:00.000Z",
+      "modified": "2026-09-16T00:00:00.000Z",
+      "name": "evil.vsix",
+      "pattern": "[file:name = 'evil.vsix']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-16T00:00:00.000Z"
     }
   ]
 }

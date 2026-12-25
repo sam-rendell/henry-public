@@ -11,7 +11,18 @@
       "name": "Nagios Plugins: Hacking Monitored Servers with check_by_ssh and Argument Injection: CVE-2023-37154",
       "published": "2023-09-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6f8de25b-4cb9-54c0-a481-a441c43800ef" ]
+      "object_refs": [ "indicator--588202c9-f280-5533-9d2b-842c5aa65eac" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--588202c9-f280-5533-9d2b-842c5aa65eac",
+      "created": "2023-09-05T00:00:00.000Z",
+      "modified": "2023-09-05T00:00:00.000Z",
+      "name": "nagios.key",
+      "pattern": "[file:name = 'nagios.key']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-05T00:00:00.000Z"
     }
   ]
 }

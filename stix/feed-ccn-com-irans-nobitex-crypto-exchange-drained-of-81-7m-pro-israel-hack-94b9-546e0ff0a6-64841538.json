@@ -11,7 +11,32 @@
       "name": "Iran’s Nobitex Crypto Exchange Drained of $81.7M, Pro-Israel Hacker Group ‘Predatory Sparrow’ Claims Hack",
       "published": "2025-06-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7a75233c-61ad-514f-b5cd-1f8bbe5b95d0" ]
+      "object_refs": [
+        "indicator--d1c41f8b-c856-5b68-a5c7-f4b23b942119",
+        "indicator--b80815d0-6d02-5889-9aae-5ce78fddde6f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1c41f8b-c856-5b68-a5c7-f4b23b942119",
+      "created": "2025-06-18T00:00:00.000Z",
+      "modified": "2025-06-18T00:00:00.000Z",
+      "name": "0xffffffffffffffffffffffffffffffffffffdead",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xffffffffffffffffffffffffffffffffffffdead']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b80815d0-6d02-5889-9aae-5ce78fddde6f",
+      "created": "2025-06-18T00:00:00.000Z",
+      "modified": "2025-06-18T00:00:00.000Z",
+      "name": "TKFuckiRGCTerroristsNoBiTEXy2r7mNX",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TKFuckiRGCTerroristsNoBiTEXy2r7mNX']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-18T00:00:00.000Z"
     }
   ]
 }

@@ -26,8 +26,16 @@
         "indicator--6605702d-e57a-517f-9878-972cae5e402d",
         "indicator--298c8875-d2f8-5f56-af71-e55e39f66f2a",
         "indicator--bb966322-55de-58ab-a140-bbdf6a380234",
+        "indicator--ad89588a-c300-58a7-9564-939292220267",
         "indicator--9b012508-d862-53f5-9c2a-791e59554719",
         "indicator--365d7d77-9e6a-5899-b8e7-d312debc53ee",
+        "indicator--29a8fea4-2a19-5dc8-9ab6-dbef9758e27c",
+        "indicator--b382c6d1-e2a8-5368-b206-49a19435c1ee",
+        "indicator--40f4d82a-ada3-55cc-bee8-bb5e870fe35c",
+        "indicator--fcedfe84-ec13-5325-8ac3-dda6a220fa64",
+        "indicator--3da38fe5-90dd-5960-99ae-74278c986d22",
+        "indicator--769bdcd4-ee42-5afd-a37a-70ead84825d2",
+        "indicator--85f06bff-453b-54ee-b14a-f29e7c84fb49",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -189,6 +197,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ad89588a-c300-58a7-9564-939292220267",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "aui.exe",
+      "pattern": "[file:name = 'aui.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9b012508-d862-53f5-9c2a-791e59554719",
       "created": "2022-07-06T00:00:00.000Z",
       "modified": "2022-07-06T00:00:00.000Z",
@@ -205,6 +224,83 @@
       "modified": "2022-07-06T00:00:00.000Z",
       "name": "fda3a19afa85912f6dc8452675245d6b",
       "pattern": "[file:hashes.MD5 = 'fda3a19afa85912f6dc8452675245d6b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--29a8fea4-2a19-5dc8-9ab6-dbef9758e27c",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "maui.evd",
+      "pattern": "[file:name = 'maui.evd']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b382c6d1-e2a8-5368-b206-49a19435c1ee",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "maui.exe",
+      "pattern": "[file:name = 'maui.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40f4d82a-ada3-55cc-bee8-bb5e870fe35c",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "maui.key",
+      "pattern": "[file:name = 'maui.key']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fcedfe84-ec13-5325-8ac3-dda6a220fa64",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "maui.log",
+      "pattern": "[file:name = 'maui.log']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3da38fe5-90dd-5960-99ae-74278c986d22",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "secure.gov",
+      "pattern": "[domain-name:value = 'secure.gov']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--769bdcd4-ee42-5afd-a37a-70ead84825d2",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "the.gov",
+      "pattern": "[domain-name:value = 'the.gov']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85f06bff-453b-54ee-b14a-f29e7c84fb49",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "use.gov",
+      "pattern": "[domain-name:value = 'use.gov']",
       "pattern_type": "stix",
       "valid_from": "2022-07-06T00:00:00.000Z"
     },

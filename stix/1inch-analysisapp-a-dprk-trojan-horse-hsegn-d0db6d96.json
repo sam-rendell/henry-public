@@ -12,23 +12,50 @@
       "published": "2025-03-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--2eb080a4-b64c-5bd0-8622-2f61e439767b",
+        "indicator--60a8f497-dee3-5ad8-8c54-3d79ef3d81d6",
         "indicator--b112cf7e-6b71-5528-8c55-3161ab91a027",
         "indicator--d018a41f-c1c3-58ae-a971-2e8a7d4bcef8",
+        "indicator--a63ece6f-8a06-52d8-9000-07baad99561a",
         "indicator--2fbec2c8-6165-5367-9e2c-bf834899f83f",
         "indicator--9f007072-27d8-5a07-bbee-7a2768734562",
         "indicator--1ce24f1a-7d5c-5533-b7f4-3a0707b0a754",
         "indicator--7dec7414-e231-51f2-861f-e4065ea7591f",
+        "indicator--8eef6ff5-6a2d-500e-9015-462f9ba1521b",
         "indicator--a0b56589-a25f-579a-8bcd-66ea85632f7b",
         "indicator--3fd7c29a-e413-54ff-86b8-eb7cd5ed7349",
         "indicator--07d576a7-385e-5d1d-8dc2-e403afcad27d",
         "indicator--95e0413f-2e49-5a5e-aa47-23fea1a85844",
         "indicator--84f61dba-6581-5eec-b2ce-591d9b9c8838",
         "indicator--43482eae-c733-5f77-b3d9-ac512c83a969",
+        "indicator--0ad19e80-e5bd-5a36-ab25-aba6b4ee7f47",
         "indicator--1962d341-9b5e-59e2-a36d-0309da141509",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2eb080a4-b64c-5bd0-8622-2f61e439767b",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "1inch-analysis.app",
+      "pattern": "[file:name = '1inch-analysis.app']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--60a8f497-dee3-5ad8-8c54-3d79ef3d81d6",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "1inch-analysis.pdf",
+      "pattern": "[file:name = '1inch-analysis.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -49,6 +76,17 @@
       "modified": "2025-03-27T00:00:00.000Z",
       "name": "9d116e406f081c0fc6b1cf2c5f1a993ce2981032",
       "pattern": "[file:hashes.'SHA-1' = '9d116e406f081c0fc6b1cf2c5f1a993ce2981032']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a63ece6f-8a06-52d8-9000-07baad99561a",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "ShelfAI",
+      "pattern": "[file:name = 'ShelfAI']",
       "pattern_type": "stix",
       "valid_from": "2025-03-27T00:00:00.000Z"
     },
@@ -93,6 +131,17 @@
       "modified": "2025-03-27T00:00:00.000Z",
       "name": "f67ae16fa55346f5f0114ec7471c63a9",
       "pattern": "[file:hashes.MD5 = 'f67ae16fa55346f5f0114ec7471c63a9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8eef6ff5-6a2d-500e-9015-462f9ba1521b",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "fdsafdsafdsafdsfds",
+      "pattern": "[file:name = 'fdsafdsafdsafdsfds']",
       "pattern_type": "stix",
       "valid_from": "2025-03-27T00:00:00.000Z"
     },
@@ -159,6 +208,17 @@
       "modified": "2025-03-27T00:00:00.000Z",
       "name": "https://shelfai.io/api/img/fdsafdsafdsafdsfds`",
       "pattern": "[url:value = 'https://shelfai.io/api/img/fdsafdsafdsafdsfds`']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ad19e80-e5bd-5a36-ab25-aba6b4ee7f47",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "main.jsbundle",
+      "pattern": "[file:name = 'main.jsbundle']",
       "pattern_type": "stix",
       "valid_from": "2025-03-27T00:00:00.000Z"
     },

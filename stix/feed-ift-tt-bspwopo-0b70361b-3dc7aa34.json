@@ -11,7 +11,56 @@
       "name": "Cloud Provider Credentials Targeted in New PyPI Malware Campaign",
       "published": "2023-10-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--55e25df5-0dfd-5100-9489-88bf01a40069" ]
+      "object_refs": [
+        "indicator--2bd5d8cc-207e-5973-9934-d7f37b811bdf",
+        "indicator--6f168358-e68f-5a07-86dc-2c506078cd9c",
+        "indicator--02be029f-db4c-5fab-9029-b8f1400d7777",
+        "indicator--f63e50b5-5e54-50a3-8ffc-7c40382adc4c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2bd5d8cc-207e-5973-9934-d7f37b811bdf",
+      "created": "2023-10-10T00:00:00.000Z",
+      "modified": "2023-10-10T00:00:00.000Z",
+      "name": "api.aliyun-sdk-requests.xyz",
+      "pattern": "[domain-name:value = 'api.aliyun-sdk-requests.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f168358-e68f-5a07-86dc-2c506078cd9c",
+      "created": "2023-10-10T00:00:00.000Z",
+      "modified": "2023-10-10T00:00:00.000Z",
+      "name": "https://api.aliyun-sdk-requests.xyz/aliyun",
+      "pattern": "[url:value = 'https://api.aliyun-sdk-requests.xyz/aliyun']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02be029f-db4c-5fab-9029-b8f1400d7777",
+      "created": "2023-10-10T00:00:00.000Z",
+      "modified": "2023-10-10T00:00:00.000Z",
+      "name": "https://api.aliyun-sdk-requests.xyz/aws",
+      "pattern": "[url:value = 'https://api.aliyun-sdk-requests.xyz/aws']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f63e50b5-5e54-50a3-8ffc-7c40382adc4c",
+      "created": "2023-10-10T00:00:00.000Z",
+      "modified": "2023-10-10T00:00:00.000Z",
+      "name": "https://api.aliyun-sdk-requests.xyz/tencent",
+      "pattern": "[url:value = 'https://api.aliyun-sdk-requests.xyz/tencent']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-10T00:00:00.000Z"
     }
   ]
 }

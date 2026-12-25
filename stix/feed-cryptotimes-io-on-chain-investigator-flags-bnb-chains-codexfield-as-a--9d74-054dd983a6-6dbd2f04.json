@@ -11,7 +11,32 @@
       "name": "On-Chain Investigator Flags BNB Chain&#039;s CodexField as a Potential $85M Rug Pull",
       "published": "2026-07-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8ce02361-abdf-5681-ae4f-b6d4d17ea7c7" ]
+      "object_refs": [
+        "indicator--d9d4d9e8-26d7-596f-ba72-d4687350a06a",
+        "indicator--7e5e884e-c61a-50fc-b643-3f253d824324"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d9d4d9e8-26d7-596f-ba72-d4687350a06a",
+      "created": "2026-07-10T00:00:00.000Z",
+      "modified": "2026-07-10T00:00:00.000Z",
+      "name": "and.com",
+      "pattern": "[domain-name:value = 'and.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e5e884e-c61a-50fc-b643-3f253d824324",
+      "created": "2026-07-10T00:00:00.000Z",
+      "modified": "2026-07-10T00:00:00.000Z",
+      "name": "both.co",
+      "pattern": "[domain-name:value = 'both.co']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-10T00:00:00.000Z"
     }
   ]
 }

@@ -12,10 +12,34 @@
       "published": "2020-12-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a1added2-c467-5bb3-b4c1-bddf37618245",
+        "indicator--4b0ad074-c9d8-5632-b89d-9d33ac4986b9",
         "indicator--085acbfe-bc65-5571-a90d-8bb3995d2d72",
         "indicator--b4e2ac5a-738d-5785-8b6e-719190a71f35",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1added2-c467-5bb3-b4c1-bddf37618245",
+      "created": "2020-12-08T00:00:00.000Z",
+      "modified": "2020-12-08T00:00:00.000Z",
+      "name": "HncApp.exe",
+      "pattern": "[file:name = 'HncApp.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b0ad074-c9d8-5632-b89d-9d33ac4986b9",
+      "created": "2020-12-08T00:00:00.000Z",
+      "modified": "2020-12-08T00:00:00.000Z",
+      "name": "IDMhelpAssist.exe",
+      "pattern": "[file:name = 'IDMhelpAssist.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-08T00:00:00.000Z"
     },
     {
       "type": "indicator",

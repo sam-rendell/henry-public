@@ -11,7 +11,44 @@
       "name": "Tenderly Dashboard",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0ca2519e-24b0-5ddb-8019-f3cb489c390e" ]
+      "object_refs": [
+        "indicator--bbb54a5a-6be4-5684-ac19-29e846b7dcc3",
+        "indicator--8deb831c-2426-528c-8a3b-582ae6039d40",
+        "indicator--3d496abe-8845-5a08-bc62-3b4a1fc8ade6"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbb54a5a-6be4-5684-ac19-29e846b7dcc3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x534b84f657883ddc1b66a314e8b392feb35024afdec61dfe8e7c510cfac1a098",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x534b84f657883ddc1b66a314e8b392feb35024afdec61dfe8e7c510cfac1a098']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8deb831c-2426-528c-8a3b-582ae6039d40",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xd041ad9aae5cf96b21c3ffcb303a0cb80779e358",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xd041ad9aae5cf96b21c3ffcb303a0cb80779e358']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d496abe-8845-5a08-bc62-3b4a1fc8ade6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xdbf225e3d626ec31f502d435b0f72d82b08e1bdd",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdbf225e3d626ec31f502d435b0f72d82b08e1bdd']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -12,13 +12,77 @@
       "published": "2021-11-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--081002ef-ce49-5b47-980b-00ebcfb1da75",
+        "indicator--ceac6fa6-7386-596c-a307-1a69c785deac",
+        "indicator--91356faa-74ce-5cc9-9478-3ae82d10702c",
+        "indicator--8d541575-b27a-5764-a19f-d418a1838d5a",
+        "indicator--e7055393-5a4d-5c09-844c-10b612078339",
         "indicator--b0cc0419-40b2-5a71-8c7f-2e9cb3a5f585",
+        "indicator--5d129ba3-666c-5ea8-b4e5-00a7dcf9793a",
         "indicator--8707da61-fc5b-5253-9fa0-60209113ecb6",
         "indicator--0f65b2c4-482f-5367-8d25-77853ef182e7",
+        "indicator--4ac75f75-5c21-56ff-9647-1002ad32757d",
         "indicator--9b0bdac5-9c77-5128-ab67-66003916e31c",
+        "indicator--af8d09da-3bc4-57bd-8649-5eb25aae9f1f",
+        "indicator--617918cb-a84e-5d8d-a571-68990ae16084",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--081002ef-ce49-5b47-980b-00ebcfb1da75",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "123.160.223.69",
+      "pattern": "[ipv4-addr:value = '123.160.223.69']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ceac6fa6-7386-596c-a307-1a69c785deac",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "83.171.237.173",
+      "pattern": "[ipv4-addr:value = '83.171.237.173']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91356faa-74ce-5cc9-9478-3ae82d10702c",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "a8ef73cc67c794d5aa860538d66898868ee0bec0",
+      "pattern": "[file:hashes.'SHA-1' = 'a8ef73cc67c794d5aa860538d66898868ee0bec0']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d541575-b27a-5764-a19f-d418a1838d5a",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "cb1ae1de9487edd65c2201f1f4a36e3c",
+      "pattern": "[file:hashes.MD5 = 'cb1ae1de9487edd65c2201f1f4a36e3c']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7055393-5a4d-5c09-844c-10b612078339",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "de0e23db04a7a780a640c656293336f80040f387",
+      "pattern": "[file:hashes.'SHA-1' = 'de0e23db04a7a780a640c656293336f80040f387']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -28,6 +92,17 @@
       "modified": "2021-11-11T00:00:00.000Z",
       "name": "devguardmap.org",
       "pattern": "[domain-name:value = 'devguardmap.org']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d129ba3-666c-5ea8-b4e5-00a7dcf9793a",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "f38d0fb4f1ac3571f07006fb85130a0d",
+      "pattern": "[file:hashes.MD5 = 'f38d0fb4f1ac3571f07006fb85130a0d']",
       "pattern_type": "stix",
       "valid_from": "2021-11-11T00:00:00.000Z"
     },
@@ -56,11 +131,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--4ac75f75-5c21-56ff-9647-1002ad32757d",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "idahelper.dll",
+      "pattern": "[file:name = 'idahelper.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9b0bdac5-9c77-5128-ab67-66003916e31c",
       "created": "2021-11-11T00:00:00.000Z",
       "modified": "2021-11-11T00:00:00.000Z",
       "name": "jinjinpig.co.kr",
       "pattern": "[domain-name:value = 'jinjinpig.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af8d09da-3bc4-57bd-8649-5eb25aae9f1f",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "martin27.xyz",
+      "pattern": "[domain-name:value = 'martin27.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--617918cb-a84e-5d8d-a571-68990ae16084",
+      "created": "2021-11-11T00:00:00.000Z",
+      "modified": "2021-11-11T00:00:00.000Z",
+      "name": "win_fw.dll",
+      "pattern": "[file:name = 'win_fw.dll']",
       "pattern_type": "stix",
       "valid_from": "2021-11-11T00:00:00.000Z"
     },

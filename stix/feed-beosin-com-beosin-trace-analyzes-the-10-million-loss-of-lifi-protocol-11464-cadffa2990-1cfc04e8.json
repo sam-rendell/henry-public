@@ -11,7 +11,44 @@
       "name": "Beosin Trace analyzes the $10 million loss of LI.FI Protocol-Beosin",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--976527aa-5d7e-5a0e-b528-8ddf21890e64" ]
+      "object_refs": [
+        "indicator--7c27fa5a-a01e-5e73-95dd-1828244685eb",
+        "indicator--5c0a5c9c-5b1b-5440-a55d-645df7e0018c",
+        "indicator--6c8f28ac-888a-5b73-a4f5-f7f5fd8e42cc"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c27fa5a-a01e-5e73-95dd-1828244685eb",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c0a5c9c-5b1b-5440-a55d-645df7e0018c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x588e7e8e522ed4dd8dad263bd72208b099250114",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x588e7e8e522ed4dd8dad263bd72208b099250114']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c8f28ac-888a-5b73-a4f5-f7f5fd8e42cc",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x8b3cb6bf982798fba233bca56749e22eec42dcf3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8b3cb6bf982798fba233bca56749e22eec42dcf3']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

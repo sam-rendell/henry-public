@@ -11,7 +11,176 @@
       "name": "KongTuke FileFix Leads to New Interlock RAT Variant",
       "published": "2025-07-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--47e89cc0-1669-527f-972e-391495678102" ]
+      "object_refs": [
+        "indicator--b5817d41-bbf3-5b5f-ad13-aac37f32d5fe",
+        "indicator--ecaa17f6-bddc-5aac-b56a-a9b6663d4d0c",
+        "indicator--5afa33b8-84fd-591a-9dd7-e1c7ba622867",
+        "indicator--3e1b65ce-085c-5ee5-9453-f6be7e0ec01c",
+        "indicator--74363217-fcd7-5b94-9b44-4d3e311f7043",
+        "indicator--c3fde422-4a66-5a01-8ebc-4b5aae60811c",
+        "indicator--40e8c77d-04e4-513f-9c2e-9191842e2749",
+        "indicator--17310964-93c9-527b-9d23-bb644a9a0633",
+        "indicator--af96fc3f-239f-532c-9571-15461fbe5576",
+        "indicator--2ac63392-b1ea-55dd-96f6-1bad1afa8fc8",
+        "indicator--c403dde3-dbe7-55eb-84ed-137e2f96c1ff",
+        "indicator--2f18c6c1-b20b-5664-9737-c66b9afe609e",
+        "indicator--babe2273-92ad-573a-8fec-e7874c48d52f",
+        "indicator--579739ce-0941-557e-9c69-b958d7f940d6"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5817d41-bbf3-5b5f-ad13-aac37f32d5fe",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "184.95.51.165",
+      "pattern": "[ipv4-addr:value = '184.95.51.165']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ecaa17f6-bddc-5aac-b56a-a9b6663d4d0c",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "28a9982cf2b4fc53a1545b6ed0d0c1788ca9369a847750f5652ffa0ca7f7b7d3",
+      "pattern": "[file:hashes.'SHA-256' = '28a9982cf2b4fc53a1545b6ed0d0c1788ca9369a847750f5652ffa0ca7f7b7d3']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5afa33b8-84fd-591a-9dd7-e1c7ba622867",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "64.95.12.71",
+      "pattern": "[ipv4-addr:value = '64.95.12.71']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e1b65ce-085c-5ee5-9453-f6be7e0ec01c",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "8afd6c0636c5d70ac0622396268786190a428635e9cf28ab23add939377727b0",
+      "pattern": "[file:hashes.'SHA-256' = '8afd6c0636c5d70ac0622396268786190a428635e9cf28ab23add939377727b0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74363217-fcd7-5b94-9b44-4d3e311f7043",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "config.cfg",
+      "pattern": "[file:name = 'config.cfg']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3fde422-4a66-5a01-8ebc-4b5aae60811c",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "deadly-programming-attorneys-our.trycloudflare.com",
+      "pattern": "[domain-name:value = 'deadly-programming-attorneys-our.trycloudflare.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40e8c77d-04e4-513f-9c2e-9191842e2749",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "evidence-deleted-procedure-bringing.trycloudflare.com",
+      "pattern": "[domain-name:value = 'evidence-deleted-procedure-bringing.trycloudflare.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17310964-93c9-527b-9d23-bb644a9a0633",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "existed-bunch-balance-councils.trycloudflare.com",
+      "pattern": "[domain-name:value = 'existed-bunch-balance-councils.trycloudflare.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af96fc3f-239f-532c-9571-15461fbe5576",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "ferrari-rolling-facilities-lounge.trycloudflare.com",
+      "pattern": "[domain-name:value = 'ferrari-rolling-facilities-lounge.trycloudflare.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ac63392-b1ea-55dd-96f6-1bad1afa8fc8",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "galleries-physicians-psp-wv.trycloudflare.com",
+      "pattern": "[domain-name:value = 'galleries-physicians-psp-wv.trycloudflare.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c403dde3-dbe7-55eb-84ed-137e2f96c1ff",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "http://deadly-programming-attorneys-our.trycloudflare.com",
+      "pattern": "[url:value = 'http://deadly-programming-attorneys-our.trycloudflare.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f18c6c1-b20b-5664-9737-c66b9afe609e",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "nowhere-locked-manor-hs.trycloudflare.com",
+      "pattern": "[domain-name:value = 'nowhere-locked-manor-hs.trycloudflare.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--babe2273-92ad-573a-8fec-e7874c48d52f",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "ranked-accordingly-ab-hired.trycloudflare.com",
+      "pattern": "[domain-name:value = 'ranked-accordingly-ab-hired.trycloudflare.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--579739ce-0941-557e-9c69-b958d7f940d6",
+      "created": "2025-07-14T00:00:00.000Z",
+      "modified": "2025-07-14T00:00:00.000Z",
+      "name": "wefs.cfg",
+      "pattern": "[file:name = 'wefs.cfg']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-14T00:00:00.000Z"
     }
   ]
 }

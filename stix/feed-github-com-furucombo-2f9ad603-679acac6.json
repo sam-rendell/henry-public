@@ -11,7 +11,56 @@
       "name": "learn-evm-attacks/test/Business_Logic/Furucombo at master · coinspect/learn-evm-attacks",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--06a566d0-1c7c-54f2-8ac0-55e6b3d2967a" ]
+      "object_refs": [
+        "indicator--cd6ad08b-ea2f-5221-abf8-ec6090408ae7",
+        "indicator--1869f261-515f-53af-a91d-ab58fb52fe3a",
+        "indicator--cde61424-b627-5734-a6b5-1b34a49531e5",
+        "indicator--69d69d7a-d6d1-5729-ae38-706d79b78c8d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd6ad08b-ea2f-5221-abf8-ec6090408ae7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x17e8ca1b4798b97602895f63206afcd1fc90ca5f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x17e8ca1b4798b97602895f63206afcd1fc90ca5f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1869f261-515f-53af-a91d-ab58fb52fe3a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x86765dde9304bea32f65330d266155c4fa0c4f04",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x86765dde9304bea32f65330d266155c4fa0c4f04']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cde61424-b627-5734-a6b5-1b34a49531e5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x8bf64bd802d039d03c63bf3614afc042f345e158ea0814c74be4b5b14436afb9",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x8bf64bd802d039d03c63bf3614afc042f345e158ea0814c74be4b5b14436afb9']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69d69d7a-d6d1-5729-ae38-706d79b78c8d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xb624e2b10b84a41687caec94bdd484e48d76b212",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb624e2b10b84a41687caec94bdd484e48d76b212']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

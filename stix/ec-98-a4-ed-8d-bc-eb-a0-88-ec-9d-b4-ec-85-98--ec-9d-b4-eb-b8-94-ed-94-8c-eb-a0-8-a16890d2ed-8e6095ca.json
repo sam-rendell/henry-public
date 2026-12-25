@@ -14,8 +14,13 @@
       "object_refs": [
         "indicator--a1fe4066-bde6-56a9-aa9c-5e24108f2274",
         "indicator--96b24b2a-e012-5cf9-ac8a-4b27cfd822c8",
+        "indicator--e5fc5b2f-4701-5a02-9d8b-b6b51797093a",
         "indicator--d71da202-51cf-5a15-9215-6dbbcb10217b",
         "indicator--85eb5ed6-9b48-5535-82f1-c12cc061dd4a",
+        "indicator--2e176e23-d4f5-5dff-928f-09be97d2f7f2",
+        "indicator--b54ae26d-a834-508f-bdf3-1fab58ea3f77",
+        "indicator--044997f8-7a2b-55dc-b6e9-96bdce51c8ac",
+        "indicator--8468be06-9874-502c-819b-35b805730a40",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -45,6 +50,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--e5fc5b2f-4701-5a02-9d8b-b6b51797093a",
+      "created": "2022-12-07T00:00:00.000Z",
+      "modified": "2022-12-07T00:00:00.000Z",
+      "name": "check.bat",
+      "pattern": "[file:name = 'check.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--d71da202-51cf-5a15-9215-6dbbcb10217b",
       "created": "2022-12-07T00:00:00.000Z",
       "modified": "2022-12-07T00:00:00.000Z",
@@ -61,6 +77,50 @@
       "modified": "2022-12-07T00:00:00.000Z",
       "name": "k22012.c1.biz",
       "pattern": "[domain-name:value = 'k22012.c1.biz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e176e23-d4f5-5dff-928f-09be97d2f7f2",
+      "created": "2022-12-07T00:00:00.000Z",
+      "modified": "2022-12-07T00:00:00.000Z",
+      "name": "paypal.dotm",
+      "pattern": "[file:name = 'paypal.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b54ae26d-a834-508f-bdf3-1fab58ea3f77",
+      "created": "2022-12-07T00:00:00.000Z",
+      "modified": "2022-12-07T00:00:00.000Z",
+      "name": "rdssvc.dat",
+      "pattern": "[file:name = 'rdssvc.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--044997f8-7a2b-55dc-b6e9-96bdce51c8ac",
+      "created": "2022-12-07T00:00:00.000Z",
+      "modified": "2022-12-07T00:00:00.000Z",
+      "name": "rdssvc.dll",
+      "pattern": "[file:name = 'rdssvc.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8468be06-9874-502c-819b-35b805730a40",
+      "created": "2022-12-07T00:00:00.000Z",
+      "modified": "2022-12-07T00:00:00.000Z",
+      "name": "trap.bat",
+      "pattern": "[file:name = 'trap.bat']",
       "pattern_type": "stix",
       "valid_from": "2022-12-07T00:00:00.000Z"
     },

@@ -12,9 +12,21 @@
       "published": "2022-03-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--c1bb59de-596f-58d7-be8e-bed9653ccb23",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1bb59de-596f-58d7-be8e-bed9653ccb23",
+      "created": "2022-03-28T00:00:00.000Z",
+      "modified": "2022-03-28T00:00:00.000Z",
+      "name": "mavinject.exe",
+      "pattern": "[file:name = 'mavinject.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-28T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

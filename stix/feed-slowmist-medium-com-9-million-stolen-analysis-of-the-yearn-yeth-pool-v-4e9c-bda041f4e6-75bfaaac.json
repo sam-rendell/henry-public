@@ -11,7 +11,32 @@
       "name": "$9 Million Stolen: Analysis of the Yearn yETH Pool Vulnerability",
       "published": "2025-12-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--69bf73fa-eac7-55a8-afa3-88b52ebda88c" ]
+      "object_refs": [
+        "indicator--3b5ef679-37fc-5eb7-a1e6-29122cad1f4e",
+        "indicator--c4858c18-1f3e-5c24-a713-3f06a2d764b0"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b5ef679-37fc-5eb7-a1e6-29122cad1f4e",
+      "created": "2025-12-05T00:00:00.000Z",
+      "modified": "2025-12-05T00:00:00.000Z",
+      "name": "0x53fe7ef190c34d810c50fb66f0fc65a1ceedc10309cf4b4013d64042a0331156",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x53fe7ef190c34d810c50fb66f0fc65a1ceedc10309cf4b4013d64042a0331156']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4858c18-1f3e-5c24-a713-3f06a2d764b0",
+      "created": "2025-12-05T00:00:00.000Z",
+      "modified": "2025-12-05T00:00:00.000Z",
+      "name": "0xa80d3f2022f6bfd0b260bf16d72cad025440c822",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa80d3f2022f6bfd0b260bf16d72cad025440c822']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-05T00:00:00.000Z"
     }
   ]
 }

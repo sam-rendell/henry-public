@@ -11,7 +11,32 @@
       "name": "PoS Chain Downtime and Heimdall Issue",
       "published": "2022-03-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c80f9cfb-65a1-50b1-9f5e-cde8cdbf984f" ]
+      "object_refs": [
+        "indicator--13e77a24-c67f-5af3-b316-c341dd9fb945",
+        "indicator--9c7965a7-1852-5cd9-aca6-6e6288ec5cf1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13e77a24-c67f-5af3-b316-c341dd9fb945",
+      "created": "2022-03-10T00:00:00.000Z",
+      "modified": "2022-03-10T00:00:00.000Z",
+      "name": "forummaticnetwork.org",
+      "pattern": "[domain-name:value = 'forummaticnetwork.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c7965a7-1852-5cd9-aca6-6e6288ec5cf1",
+      "created": "2022-03-10T00:00:00.000Z",
+      "modified": "2022-03-10T00:00:00.000Z",
+      "name": "http://forummaticnetwork.org/#",
+      "pattern": "[url:value = 'http://forummaticnetwork.org/#']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-10T00:00:00.000Z"
     }
   ]
 }

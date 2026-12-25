@@ -11,7 +11,92 @@
       "name": "HijackLoader | ThreatLabz",
       "published": "2023-09-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c4d05609-dbc3-5d14-9613-faa288afc2f3" ]
+      "object_refs": [
+        "indicator--77f51ec0-faa3-5c9e-b126-968bc05c5e85",
+        "indicator--cd4d9a12-9421-5922-b713-933629349dc3",
+        "indicator--610b5743-cdd9-5c78-a20e-b6424e3b80ec",
+        "indicator--186907d8-73bc-5b1a-9132-40b4109074da",
+        "indicator--3d70890d-5559-5366-8062-b140a1633724",
+        "indicator--41e98217-cae0-589f-b874-d7475c95c471",
+        "indicator--9912d425-d483-588d-a0aa-ef4ef1d96e66"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77f51ec0-faa3-5c9e-b126-968bc05c5e85",
+      "created": "2023-09-08T00:00:00.000Z",
+      "modified": "2023-09-08T00:00:00.000Z",
+      "name": "04c0a4f3b5f787a0c9fa8f6d8ef19e01097185dd1f2ba40ae4bbbeca9c3a1c72",
+      "pattern": "[file:hashes.'SHA-256' = '04c0a4f3b5f787a0c9fa8f6d8ef19e01097185dd1f2ba40ae4bbbeca9c3a1c72']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd4d9a12-9421-5922-b713-933629349dc3",
+      "created": "2023-09-08T00:00:00.000Z",
+      "modified": "2023-09-08T00:00:00.000Z",
+      "name": "693cace37b4b6fed2ca67906c7a4b1c11273110561a207a222aa4e62fb4a184a",
+      "pattern": "[file:hashes.'SHA-256' = '693cace37b4b6fed2ca67906c7a4b1c11273110561a207a222aa4e62fb4a184a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--610b5743-cdd9-5c78-a20e-b6424e3b80ec",
+      "created": "2023-09-08T00:00:00.000Z",
+      "modified": "2023-09-08T00:00:00.000Z",
+      "name": "6b1621bded06b082f83c731319c9deb2fdf751a4cec1d1b2b00ab9e75f4c29ca",
+      "pattern": "[file:hashes.'SHA-256' = '6b1621bded06b082f83c731319c9deb2fdf751a4cec1d1b2b00ab9e75f4c29ca']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--186907d8-73bc-5b1a-9132-40b4109074da",
+      "created": "2023-09-08T00:00:00.000Z",
+      "modified": "2023-09-08T00:00:00.000Z",
+      "name": "7bd39678ac3452bf55359b44c5192b79412ce61a82cd72eef88f91aba5792ee6",
+      "pattern": "[file:hashes.'SHA-256' = '7bd39678ac3452bf55359b44c5192b79412ce61a82cd72eef88f91aba5792ee6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d70890d-5559-5366-8062-b140a1633724",
+      "created": "2023-09-08T00:00:00.000Z",
+      "modified": "2023-09-08T00:00:00.000Z",
+      "name": "e67790b394f5238908fcc326a9db940b200d9b50cbb45f0bfa94038db50beeae",
+      "pattern": "[file:hashes.'SHA-256' = 'e67790b394f5238908fcc326a9db940b200d9b50cbb45f0bfa94038db50beeae']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41e98217-cae0-589f-b874-d7475c95c471",
+      "created": "2023-09-08T00:00:00.000Z",
+      "modified": "2023-09-08T00:00:00.000Z",
+      "name": "https://geupdate-service.bond/img/3344379399.png",
+      "pattern": "[url:value = 'https://geupdate-service.bond/img/3344379399.png']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9912d425-d483-588d-a0aa-ef4ef1d96e66",
+      "created": "2023-09-08T00:00:00.000Z",
+      "modified": "2023-09-08T00:00:00.000Z",
+      "name": "https://www.4sync.com/web/directDownload/KFtZys",
+      "pattern": "[url:value = 'https://www.4sync.com/web/directDownload/KFtZys']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-08T00:00:00.000Z"
     }
   ]
 }

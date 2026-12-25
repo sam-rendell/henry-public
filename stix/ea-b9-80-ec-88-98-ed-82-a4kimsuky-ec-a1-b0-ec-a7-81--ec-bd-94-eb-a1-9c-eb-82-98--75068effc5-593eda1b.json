@@ -12,8 +12,32 @@
       "published": "2020-03-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--65ed1284-52aa-5856-bab3-11f0dd715cb7",
+        "indicator--1bdedbda-5371-5af4-9c69-67eed830f8fe",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65ed1284-52aa-5856-bab3-11f0dd715cb7",
+      "created": "2020-03-21T00:00:00.000Z",
+      "modified": "2020-03-21T00:00:00.000Z",
+      "name": "Normal.dotm",
+      "pattern": "[file:name = 'Normal.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bdedbda-5371-5af4-9c69-67eed830f8fe",
+      "created": "2020-03-21T00:00:00.000Z",
+      "modified": "2020-03-21T00:00:00.000Z",
+      "name": "backup.zip",
+      "pattern": "[file:name = 'backup.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-21T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

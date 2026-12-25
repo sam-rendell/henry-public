@@ -11,7 +11,32 @@
       "name": "Dissecting JA4H for improved Sliver C2 detections",
       "published": "2024-11-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e325af4f-5655-56d4-b097-adc7add348b2" ]
+      "object_refs": [
+        "indicator--c74fa072-02fc-5492-831c-d4b36df2ce8c",
+        "indicator--60bbc12d-6a15-5bb1-8947-eba29341d611"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c74fa072-02fc-5492-831c-d4b36df2ce8c",
+      "created": "2024-11-28T00:00:00.000Z",
+      "modified": "2024-11-28T00:00:00.000Z",
+      "name": "172.232.195.234",
+      "pattern": "[ipv4-addr:value = '172.232.195.234']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--60bbc12d-6a15-5bb1-8947-eba29341d611",
+      "created": "2024-11-28T00:00:00.000Z",
+      "modified": "2024-11-28T00:00:00.000Z",
+      "name": "194.182.164.149",
+      "pattern": "[ipv4-addr:value = '194.182.164.149']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-28T00:00:00.000Z"
     }
   ]
 }

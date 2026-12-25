@@ -14,7 +14,9 @@
       "object_refs": [
         "indicator--7030e820-6c81-517a-9383-9cd24eff13e1",
         "indicator--05366a65-2fee-5fee-80f5-e6e42ea1ed1c",
-        "indicator--99cc8907-abdb-5685-b922-3cc03a5b0220"
+        "indicator--99cc8907-abdb-5685-b922-3cc03a5b0220",
+        "indicator--94cfce7c-0fb3-568c-82f4-8bed2fe1b167",
+        "indicator--cd5f5b76-f7c9-536d-ad73-d82bd4ce8c54"
       ]
     },
     {
@@ -47,6 +49,28 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "getstockprice.info",
       "pattern": "[domain-name:value = 'getstockprice.info']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94cfce7c-0fb3-568c-82f4-8bed2fe1b167",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://whyareyouherewho.ru/files/1.cmd",
+      "pattern": "[url:value = 'https://whyareyouherewho.ru/files/1.cmd']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd5f5b76-f7c9-536d-ad73-d82bd4ce8c54",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "whyareyouherewho.ru",
+      "pattern": "[domain-name:value = 'whyareyouherewho.ru']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     }

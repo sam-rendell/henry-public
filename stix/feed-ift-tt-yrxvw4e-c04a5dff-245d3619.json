@@ -11,7 +11,44 @@
       "name": "GitHub Copilot CLI vulnerability: Cryptographic Context Injection steals developer secrets",
       "published": "2026-10-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0cc878eb-64da-5949-8cd1-b21ac99423ca" ]
+      "object_refs": [
+        "indicator--a8ffbf9c-791a-59a7-a8e9-54544a5a6ccf",
+        "indicator--3090c4c2-8c50-5991-b767-8079e32e1d06",
+        "indicator--65c327ac-66b3-5ad0-baeb-843d29f4acfe"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8ffbf9c-791a-59a7-a8e9-54544a5a6ccf",
+      "created": "2026-10-06T00:00:00.000Z",
+      "modified": "2026-10-06T00:00:00.000Z",
+      "name": ".env.prod",
+      "pattern": "[file:name = '.env.prod']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3090c4c2-8c50-5991-b767-8079e32e1d06",
+      "created": "2026-10-06T00:00:00.000Z",
+      "modified": "2026-10-06T00:00:00.000Z",
+      "name": "a.env.prod",
+      "pattern": "[domain-name:value = 'a.env.prod']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65c327ac-66b3-5ad0-baeb-843d29f4acfe",
+      "created": "2026-10-06T00:00:00.000Z",
+      "modified": "2026-10-06T00:00:00.000Z",
+      "name": "reads.env.prod",
+      "pattern": "[domain-name:value = 'reads.env.prod']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-06T00:00:00.000Z"
     }
   ]
 }

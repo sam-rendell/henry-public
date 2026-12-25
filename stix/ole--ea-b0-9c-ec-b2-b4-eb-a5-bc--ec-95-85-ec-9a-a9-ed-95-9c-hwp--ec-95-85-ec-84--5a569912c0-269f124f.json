@@ -12,11 +12,61 @@
       "published": "2022-06-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a3af25f6-2b91-5b3f-8193-1a472e581dc7",
+        "indicator--a9fb5b8a-e2f1-5e6d-9a94-861f1d30342d",
+        "indicator--aeec35b4-c218-5b86-aca4-b6fa2e0b3fd6",
+        "indicator--74cc872b-38c9-504a-aea2-65caec44933a",
         "indicator--bd8bec0b-a4cd-555c-bf19-0bd15ca2f594",
+        "indicator--75e90941-0616-5c16-98d1-c39b7430ea84",
         "indicator--6e7e2156-396b-534b-b9e6-c06e4657d23f",
-        "indicator--f6c1dad0-3fcc-53f3-9e32-3ebbe4b4bcf7",
+        "indicator--ef8663c7-a652-5495-9f51-8a5d4600e772",
+        "indicator--412a8b55-5641-532a-b0ed-203d75f07751",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3af25f6-2b91-5b3f-8193-1a472e581dc7",
+      "created": "2022-06-20T00:00:00.000Z",
+      "modified": "2022-06-20T00:00:00.000Z",
+      "name": "7847394c36eb24184f74c8610b1c4200a96407ef105f17671cb8befdfd735bb1",
+      "pattern": "[file:hashes.'SHA-256' = '7847394c36eb24184f74c8610b1c4200a96407ef105f17671cb8befdfd735bb1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9fb5b8a-e2f1-5e6d-9a94-861f1d30342d",
+      "created": "2022-06-20T00:00:00.000Z",
+      "modified": "2022-06-20T00:00:00.000Z",
+      "name": "7975bbbfcb75dabb3271a8f1a79d67a371c96ad29de31a3a5f01f1f0507e24af",
+      "pattern": "[file:hashes.'SHA-256' = '7975bbbfcb75dabb3271a8f1a79d67a371c96ad29de31a3a5f01f1f0507e24af']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aeec35b4-c218-5b86-aca4-b6fa2e0b3fd6",
+      "created": "2022-06-20T00:00:00.000Z",
+      "modified": "2022-06-20T00:00:00.000Z",
+      "name": "a73c3f27b0c6ccb8eddde4c0b9d00893f853bb7a5abf50a20a7a687fee8e8ade",
+      "pattern": "[file:hashes.'SHA-256' = 'a73c3f27b0c6ccb8eddde4c0b9d00893f853bb7a5abf50a20a7a687fee8e8ade']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74cc872b-38c9-504a-aea2-65caec44933a",
+      "created": "2022-06-20T00:00:00.000Z",
+      "modified": "2022-06-20T00:00:00.000Z",
+      "name": "ac8388cea848f4ff584a1ffc2b6af7ee16334fcf7ee240d32ad9ba56998af069",
+      "pattern": "[file:hashes.'SHA-256' = 'ac8388cea848f4ff584a1ffc2b6af7ee16334fcf7ee240d32ad9ba56998af069']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-20T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -26,6 +76,17 @@
       "modified": "2022-06-20T00:00:00.000Z",
       "name": "hanainternational.net",
       "pattern": "[domain-name:value = 'hanainternational.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--75e90941-0616-5c16-98d1-c39b7430ea84",
+      "created": "2022-06-20T00:00:00.000Z",
+      "modified": "2022-06-20T00:00:00.000Z",
+      "name": "http://hanainternational.net/editor/data/do.php",
+      "pattern": "[url:value = 'http://hanainternational.net/editor/data/do.php']",
       "pattern_type": "stix",
       "valid_from": "2022-06-20T00:00:00.000Z"
     },
@@ -43,11 +104,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f6c1dad0-3fcc-53f3-9e32-3ebbe4b4bcf7",
+      "id": "indicator--ef8663c7-a652-5495-9f51-8a5d4600e772",
       "created": "2022-06-20T00:00:00.000Z",
       "modified": "2022-06-20T00:00:00.000Z",
-      "name": "https://work3.b4a.app/download.html?id=z2&search=tuh3m0xez3npqzr4terfd2zhsnzasgt1zedgawjhvxflazkwyudwewzieglimli1tg5safltegw=",
-      "pattern": "[url:value = 'https://work3.b4a.app/download.html?id=z2&search=tuh3m0xez3npqzr4terfd2zhsnzasgt1zedgawjhvxflazkwyudwewzieglimli1tg5safltegw=']",
+      "name": "https://work3.b4a.app/download.html?id=z2&search=TUh3M0xEZ3NPQzR4TERFd2ZHSnZaSGt1ZEdGaWJHVXFLazkwYUdWeWZIeGliMlI1TG5SaFlteGw=",
+      "pattern": "[url:value = 'https://work3.b4a.app/download.html?id=z2&search=TUh3M0xEZ3NPQzR4TERFd2ZHSnZaSGt1ZEdGaWJHVXFLazkwYUdWeWZIeGliMlI1TG5SaFlteGw=']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--412a8b55-5641-532a-b0ed-203d75f07751",
+      "created": "2022-06-20T00:00:00.000Z",
+      "modified": "2022-06-20T00:00:00.000Z",
+      "name": "yORpQ.dat",
+      "pattern": "[file:name = 'yORpQ.dat']",
       "pattern_type": "stix",
       "valid_from": "2022-06-20T00:00:00.000Z"
     },

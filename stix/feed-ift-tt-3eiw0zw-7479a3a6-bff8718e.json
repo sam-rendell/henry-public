@@ -11,7 +11,32 @@
       "name": "Fixing the Unfixable: Story of a Google Cloud SSRF",
       "published": "2021-12-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--77d9279f-1d37-528b-97fe-386946165dbb" ]
+      "object_refs": [
+        "indicator--f0326f47-e0fb-5d51-800e-04d9873c8034",
+        "indicator--aa966c62-36ec-51fa-8833-c78654f5d1e3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0326f47-e0fb-5d51-800e-04d9873c8034",
+      "created": "2021-12-31T00:00:00.000Z",
+      "modified": "2021-12-31T00:00:00.000Z",
+      "name": "fa8cf39a9e7d74e14772efe215f180c1",
+      "pattern": "[file:hashes.MD5 = 'fa8cf39a9e7d74e14772efe215f180c1']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa966c62-36ec-51fa-8833-c78654f5d1e3",
+      "created": "2021-12-31T00:00:00.000Z",
+      "modified": "2021-12-31T00:00:00.000Z",
+      "name": "the.appspot.com",
+      "pattern": "[domain-name:value = 'the.appspot.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-31T00:00:00.000Z"
     }
   ]
 }

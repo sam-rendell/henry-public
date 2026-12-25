@@ -13,7 +13,10 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--09198412-9d6f-5c34-97aa-3596fd87c53a",
-        "indicator--391d87a2-8ed9-55ee-9f4c-ca201b65d6e3",
+        "indicator--6f504415-379a-5b8c-860a-ea73a855b317",
+        "indicator--7ea45885-4485-5de3-bd23-9ca5ec1d52bb",
+        "indicator--76efbe0c-aca4-5fbe-97dc-6111630d2379",
+        "indicator--f20d384f-637f-56d4-ba17-97d8d422a4ed",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -32,11 +35,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--391d87a2-8ed9-55ee-9f4c-ca201b65d6e3",
+      "id": "indicator--6f504415-379a-5b8c-860a-ea73a855b317",
       "created": "2020-09-25T00:00:00.000Z",
       "modified": "2020-09-25T00:00:00.000Z",
-      "name": "https://bit.ly/2vvle0n",
-      "pattern": "[url:value = 'https://bit.ly/2vvle0n']",
+      "name": "LSCC.dll",
+      "pattern": "[file:name = 'LSCC.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ea45885-4485-5de3-bd23-9ca5ec1d52bb",
+      "created": "2020-09-25T00:00:00.000Z",
+      "modified": "2020-09-25T00:00:00.000Z",
+      "name": "esk.lnk",
+      "pattern": "[file:name = 'esk.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76efbe0c-aca4-5fbe-97dc-6111630d2379",
+      "created": "2020-09-25T00:00:00.000Z",
+      "modified": "2020-09-25T00:00:00.000Z",
+      "name": "https://bit.ly/2vvLE0n",
+      "pattern": "[url:value = 'https://bit.ly/2vvLE0n']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f20d384f-637f-56d4-ba17-97d8d422a4ed",
+      "created": "2020-09-25T00:00:00.000Z",
+      "modified": "2020-09-25T00:00:00.000Z",
+      "name": "usoclient.ps1",
+      "pattern": "[file:name = 'usoclient.ps1']",
       "pattern_type": "stix",
       "valid_from": "2020-09-25T00:00:00.000Z"
     },

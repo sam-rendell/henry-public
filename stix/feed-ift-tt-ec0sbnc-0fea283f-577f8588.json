@@ -11,7 +11,32 @@
       "name": "Bypassing Authentication Like It’s The ‘90s - Pre-Auth RCE Chain(s) in Kentico Xperience CMS",
       "published": "2025-03-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--de8b8a79-4fa3-558e-aef5-87be20ea8868" ]
+      "object_refs": [
+        "indicator--514e7856-d722-5507-96d9-57ccfab23bb4",
+        "indicator--35a5c8d3-2e9d-52fd-b25f-3676b85f1808"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--514e7856-d722-5507-96d9-57ccfab23bb4",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "watchTowrPoc",
+      "pattern": "[file:name = 'watchTowrPoc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35a5c8d3-2e9d-52fd-b25f-3676b85f1808",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "watchTowrz.aspx",
+      "pattern": "[file:name = 'watchTowrz.aspx']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
     }
   ]
 }

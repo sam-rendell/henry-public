@@ -11,7 +11,32 @@
       "name": "Yield Yak follows Gitcoin in latest wallet-drainer attack",
       "published": "2026-06-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--81a76caf-bc19-5871-9ddc-e00ec0da712d" ]
+      "object_refs": [
+        "indicator--4d334008-6a75-5414-b7af-d57690182844",
+        "indicator--aa4969b8-316f-5c26-bf6e-14de0175f48a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d334008-6a75-5414-b7af-d57690182844",
+      "created": "2026-06-24T00:00:00.000Z",
+      "modified": "2026-06-24T00:00:00.000Z",
+      "name": "vote.yieldyak.com",
+      "pattern": "[domain-name:value = 'vote.yieldyak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa4969b8-316f-5c26-bf6e-14de0175f48a",
+      "created": "2026-06-24T00:00:00.000Z",
+      "modified": "2026-06-24T00:00:00.000Z",
+      "name": "yieldyak.com",
+      "pattern": "[domain-name:value = 'yieldyak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-24T00:00:00.000Z"
     }
   ]
 }

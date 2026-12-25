@@ -11,7 +11,32 @@
       "name": "PECO & DFI Post-Mortem — December 26th, 2022",
       "published": "2022-12-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4efdc396-a130-5dd9-94bc-8c0b87ebeda6" ]
+      "object_refs": [
+        "indicator--5fb1c4ee-f2ab-57e1-8f6d-3ed13447f496",
+        "indicator--5dd0f276-cf34-528f-93b7-d1deff3ee933"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5fb1c4ee-f2ab-57e1-8f6d-3ed13447f496",
+      "created": "2022-12-26T00:00:00.000Z",
+      "modified": "2022-12-26T00:00:00.000Z",
+      "name": "0xd7948f06256831d1f0287d81bf1e6b19185aa69a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xd7948f06256831d1f0287d81bf1e6b19185aa69a']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5dd0f276-cf34-528f-93b7-d1deff3ee933",
+      "created": "2022-12-26T00:00:00.000Z",
+      "modified": "2022-12-26T00:00:00.000Z",
+      "name": "0xf8b17df4da32fafdda970ae1f76d2dbff7091913",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf8b17df4da32fafdda970ae1f76d2dbff7091913']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-26T00:00:00.000Z"
     }
   ]
 }

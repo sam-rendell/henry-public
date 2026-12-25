@@ -11,7 +11,56 @@
       "name": "PaperTrade BBO Pricing Incident",
       "published": "2026-10-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--fc24df22-f2f7-5190-8b89-d68130b64182" ]
+      "object_refs": [
+        "indicator--704c1a81-f297-586d-841a-e229bf3b7462",
+        "indicator--f40643b1-2272-5be9-827f-03695c0af069",
+        "indicator--417da37a-dddc-5a11-afad-890cd18bc321",
+        "indicator--c4d51209-2a95-5988-aefa-e835498103be"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--704c1a81-f297-586d-841a-e229bf3b7462",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "0x2025137a136bea7446deba681cbfc7cf1970840e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x2025137a136bea7446deba681cbfc7cf1970840e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f40643b1-2272-5be9-827f-03695c0af069",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "0x3997ffc8cbd281d4fc8d0548e505ae2fbbbd985a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3997ffc8cbd281d4fc8d0548e505ae2fbbbd985a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--417da37a-dddc-5a11-afad-890cd18bc321",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "0x6cd5661646289fb6e65ea5c032310fded797d0a2",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x6cd5661646289fb6e65ea5c032310fded797d0a2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4d51209-2a95-5988-aefa-e835498103be",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "0xa9b4c7b7ca5835652d81e25739c870d49f39cc2e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa9b4c7b7ca5835652d81e25739c870d49f39cc2e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
     }
   ]
 }

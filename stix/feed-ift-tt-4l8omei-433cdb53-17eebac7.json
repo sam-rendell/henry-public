@@ -11,7 +11,18 @@
       "name": "how i ruined my vacation by reverse engineering wsc",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4ab5b105-d640-56c4-95b0-784ed73e7f06" ]
+      "object_refs": [ "indicator--e22e2ecc-37da-51ce-a878-fdbf32f043ae" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e22e2ecc-37da-51ce-a878-fdbf32f043ae",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ctx.bin",
+      "pattern": "[file:name = 'ctx.bin']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

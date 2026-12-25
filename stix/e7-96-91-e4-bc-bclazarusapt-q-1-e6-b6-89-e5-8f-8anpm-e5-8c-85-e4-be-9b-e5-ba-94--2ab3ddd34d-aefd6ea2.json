@@ -14,13 +14,21 @@
       "object_refs": [
         "indicator--adc0072d-c95e-502b-ad47-0451016fe201",
         "indicator--186ebb66-42ad-52c1-983b-43352e886390",
+        "indicator--8b333ed0-3e72-5ddf-ae4a-bbd5d3f7082b",
         "indicator--3de3fc48-7fbc-54b5-8e95-d06c9a825610",
         "indicator--984bdc29-e0bb-570a-9b72-966b98e9853d",
         "indicator--6d208bbb-d6f2-5d36-bc3e-a6cf83c70d8b",
+        "indicator--41863253-d1ab-5a3a-9ece-5dc334768899",
         "indicator--f369f5fd-1d38-5c3f-aef5-0ab7f602e45a",
         "indicator--f1056999-30be-553a-9c1b-808412274892",
+        "indicator--fda3faa6-73e3-54e7-9cdb-d9d00af015ad",
         "indicator--f886e5e5-2c11-567f-bfd6-4a90417d212e",
+        "indicator--d8de582f-bff5-5193-a4d2-90fb869584ac",
+        "indicator--ab7fe1f7-cc9e-511b-bc3a-7debb125ed24",
+        "indicator--98dbc727-70ed-5103-bcf7-d5f404bd1135",
         "indicator--00c219c4-f97b-54f1-accc-4bdd3470d1f6",
+        "indicator--1412d0e8-1743-53b4-8adb-ffb2b9e19197",
+        "indicator--31bbad35-9c7b-5664-879b-f1d92a5523ca",
         "indicator--5d60f4ac-464a-58fe-8ae4-bc1b05ba2108",
         "indicator--345951ff-cc82-540b-af59-6204eed02ea1",
         "indicator--54cdb2a0-2c0d-5f0d-a1cf-cbc980a6bbdd",
@@ -31,6 +39,9 @@
         "indicator--0655cf6f-726a-57f0-93c3-592d7f1dd97d",
         "indicator--d1f81478-e27e-5e3c-9575-0156f5c5708c",
         "indicator--acd7e30f-1fd2-5ddf-8ef2-b87f5d208550",
+        "indicator--295b23e7-0f2f-52c1-911f-7ad9e3fa0007",
+        "indicator--0a77e0de-de6f-5be8-bedb-d1131d416445",
+        "indicator--3915e44f-7e27-5d70-8eb9-4a8e7efa2627",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
@@ -54,6 +65,17 @@
       "modified": "2023-12-08T00:00:00.000Z",
       "name": "01c5836655c6a4212676c78ec96c0ac6b778a411e61a2da1f545eba8f784e980",
       "pattern": "[file:hashes.'SHA-256' = '01c5836655c6a4212676c78ec96c0ac6b778a411e61a2da1f545eba8f784e980']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b333ed0-3e72-5ddf-ae4a-bbd5d3f7082b",
+      "created": "2023-12-08T00:00:00.000Z",
+      "modified": "2023-12-08T00:00:00.000Z",
+      "name": "0dfa5d43fed3bcf68220d51a01d9d5600a220770f696718f420012a5ba7170e1",
+      "pattern": "[file:hashes.'SHA-256' = '0dfa5d43fed3bcf68220d51a01d9d5600a220770f696718f420012a5ba7170e1']",
       "pattern_type": "stix",
       "valid_from": "2023-12-08T00:00:00.000Z"
     },
@@ -93,6 +115,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--41863253-d1ab-5a3a-9ece-5dc334768899",
+      "created": "2023-12-08T00:00:00.000Z",
+      "modified": "2023-12-08T00:00:00.000Z",
+      "name": "420a13202d271babc32bf8259cdaddf3",
+      "pattern": "[file:hashes.MD5 = '420a13202d271babc32bf8259cdaddf3']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--f369f5fd-1d38-5c3f-aef5-0ab7f602e45a",
       "created": "2023-12-08T00:00:00.000Z",
       "modified": "2023-12-08T00:00:00.000Z",
@@ -115,6 +148,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--fda3faa6-73e3-54e7-9cdb-d9d00af015ad",
+      "created": "2023-12-08T00:00:00.000Z",
+      "modified": "2023-12-08T00:00:00.000Z",
+      "name": "8dac44ff0890828201b24d5812c21a028c1c3a6900dbde65245026ad8237a7df",
+      "pattern": "[file:hashes.'SHA-256' = '8dac44ff0890828201b24d5812c21a028c1c3a6900dbde65245026ad8237a7df']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--f886e5e5-2c11-567f-bfd6-4a90417d212e",
       "created": "2023-12-08T00:00:00.000Z",
       "modified": "2023-12-08T00:00:00.000Z",
@@ -126,11 +170,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d8de582f-bff5-5193-a4d2-90fb869584ac",
+      "created": "2023-12-08T00:00:00.000Z",
+      "modified": "2023-12-08T00:00:00.000Z",
+      "name": "Iconcache.db",
+      "pattern": "[file:name = 'Iconcache.db']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab7fe1f7-cc9e-511b-bc3a-7debb125ed24",
+      "created": "2023-12-08T00:00:00.000Z",
+      "modified": "2023-12-08T00:00:00.000Z",
+      "name": "NTUser.dat",
+      "pattern": "[file:name = 'NTUser.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98dbc727-70ed-5103-bcf7-d5f404bd1135",
+      "created": "2023-12-08T00:00:00.000Z",
+      "modified": "2023-12-08T00:00:00.000Z",
+      "name": "T_DLL.dll",
+      "pattern": "[file:name = 'T_DLL.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--00c219c4-f97b-54f1-accc-4bdd3470d1f6",
       "created": "2023-12-08T00:00:00.000Z",
       "modified": "2023-12-08T00:00:00.000Z",
       "name": "a6e7c231a699d4efe85080ce5fb36dfb",
       "pattern": "[file:hashes.MD5 = 'a6e7c231a699d4efe85080ce5fb36dfb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1412d0e8-1743-53b4-8adb-ffb2b9e19197",
+      "created": "2023-12-08T00:00:00.000Z",
+      "modified": "2023-12-08T00:00:00.000Z",
+      "name": "aec915753612bb003330ce7ffc67cfa9d7e3c12310f0ecfd0b7e50abf427989a",
+      "pattern": "[file:hashes.'SHA-256' = 'aec915753612bb003330ce7ffc67cfa9d7e3c12310f0ecfd0b7e50abf427989a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31bbad35-9c7b-5664-879b-f1d92a5523ca",
+      "created": "2023-12-08T00:00:00.000Z",
+      "modified": "2023-12-08T00:00:00.000Z",
+      "name": "b4c8c149005a43ae043038d4d62631dc1a0f57514c7cbf4f7726add7ec67981a",
+      "pattern": "[file:hashes.'SHA-256' = 'b4c8c149005a43ae043038d4d62631dc1a0f57514c7cbf4f7726add7ec67981a']",
       "pattern_type": "stix",
       "valid_from": "2023-12-08T00:00:00.000Z"
     },
@@ -241,6 +340,39 @@
       "modified": "2023-12-08T00:00:00.000Z",
       "name": "https://chaingrown.com/manage/manage.asp",
       "pattern": "[url:value = 'https://chaingrown.com/manage/manage.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--295b23e7-0f2f-52c1-911f-7ad9e3fa0007",
+      "created": "2023-12-08T00:00:00.000Z",
+      "modified": "2023-12-08T00:00:00.000Z",
+      "name": "npmLoaderDll.pdb",
+      "pattern": "[file:name = 'npmLoaderDll.pdb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a77e0de-de6f-5be8-bedb-d1131d416445",
+      "created": "2023-12-08T00:00:00.000Z",
+      "modified": "2023-12-08T00:00:00.000Z",
+      "name": "preinstall.db",
+      "pattern": "[file:name = 'preinstall.db']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3915e44f-7e27-5d70-8eb9-4a8e7efa2627",
+      "created": "2023-12-08T00:00:00.000Z",
+      "modified": "2023-12-08T00:00:00.000Z",
+      "name": "sql.tmp",
+      "pattern": "[file:name = 'sql.tmp']",
       "pattern_type": "stix",
       "valid_from": "2023-12-08T00:00:00.000Z"
     },

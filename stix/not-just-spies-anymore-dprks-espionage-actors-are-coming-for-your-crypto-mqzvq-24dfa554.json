@@ -12,11 +12,27 @@
       "published": "2026-08-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b4cb9078-9d60-5d52-bf4e-b601777da9d5",
         "indicator--91ca7a9b-e709-59b0-ac1b-b39d5685c0fb",
+        "indicator--0c8eea78-54c3-5c15-930b-f5407e046651",
+        "indicator--f7928349-63ca-59d3-bd86-869cb990b935",
+        "indicator--a948895e-40a1-5bf0-bbc0-f9f3bfaf8613",
         "indicator--2ece4850-732e-54be-8e78-db8955f48685",
+        "indicator--9ac1b6fb-a138-5455-9970-ba206e03225f",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4cb9078-9d60-5d52-bf4e-b601777da9d5",
+      "created": "2026-08-21T00:00:00.000Z",
+      "modified": "2026-08-21T00:00:00.000Z",
+      "name": ".ex.scpt",
+      "pattern": "[file:name = '.ex.scpt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-21T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -32,11 +48,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--0c8eea78-54c3-5c15-930b-f5407e046651",
+      "created": "2026-08-21T00:00:00.000Z",
+      "modified": "2026-08-21T00:00:00.000Z",
+      "name": "addon.js",
+      "pattern": "[file:name = 'addon.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7928349-63ca-59d3-bd86-869cb990b935",
+      "created": "2026-08-21T00:00:00.000Z",
+      "modified": "2026-08-21T00:00:00.000Z",
+      "name": "error.log",
+      "pattern": "[file:name = 'error.log']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a948895e-40a1-5bf0-bbc0-f9f3bfaf8613",
+      "created": "2026-08-21T00:00:00.000Z",
+      "modified": "2026-08-21T00:00:00.000Z",
+      "name": "http://161.97.113.34:3001",
+      "pattern": "[url:value = 'http://161.97.113.34:3001']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--2ece4850-732e-54be-8e78-db8955f48685",
       "created": "2026-08-21T00:00:00.000Z",
       "modified": "2026-08-21T00:00:00.000Z",
       "name": "http://161.97.113.34:3001/api/textcontent",
       "pattern": "[url:value = 'http://161.97.113.34:3001/api/textcontent']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ac1b6fb-a138-5455-9970-ba206e03225f",
+      "created": "2026-08-21T00:00:00.000Z",
+      "modified": "2026-08-21T00:00:00.000Z",
+      "name": "output.log",
+      "pattern": "[file:name = 'output.log']",
       "pattern_type": "stix",
       "valid_from": "2026-08-21T00:00:00.000Z"
     },

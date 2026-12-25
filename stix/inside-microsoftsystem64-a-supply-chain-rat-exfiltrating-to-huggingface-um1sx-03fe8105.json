@@ -12,17 +12,38 @@
       "published": "2026-05-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--e70e21f6-ea54-5e03-aa5d-42c4ac4bbda2",
         "indicator--17e75522-2bb3-56cb-a5aa-f01027f80b8e",
+        "indicator--54938333-c957-5954-8396-692539626f48",
+        "indicator--9a39a9ab-4761-5f36-8d25-6fb8aa0d0fa5",
+        "indicator--5d36a2c8-5f99-5d8e-9257-c4cade367825",
+        "indicator--626c0aaf-1082-5b0e-b1c6-3c29d40a904f",
         "indicator--d7d4c5c4-3e85-566d-a60e-9fed926d63db",
         "indicator--3fe57f82-6d6b-5f22-95c0-3da2dffaeaa6",
         "indicator--9308ac89-f819-5bcd-8ec3-1273ddec54e2",
         "indicator--6c9b99b5-e231-5ccf-8d84-cbf793a9dab0",
         "indicator--c93b6957-de5d-5128-8db0-91d11dee7c0e",
+        "indicator--6c171d63-e758-5ea0-b08a-870a1128e85b",
         "indicator--fb5a04db-712f-526c-bc1e-721396b20349",
+        "indicator--7dcb7579-2b2d-5a7e-9f89-15aeed349c15",
         "indicator--c65b44a7-3809-5a2c-90e2-218f8a3ac500",
+        "indicator--00b81f84-87e1-5997-9865-572dcc2e0853",
+        "indicator--55cee251-f0e8-5db2-89d1-b2298ab925e9",
+        "indicator--795d8a08-0ae4-5d47-b292-a2724a6efad5",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e70e21f6-ea54-5e03-aa5d-42c4ac4bbda2",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": ".registered",
+      "pattern": "[file:name = '.registered']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -32,6 +53,50 @@
       "modified": "2026-05-28T00:00:00.000Z",
       "name": "195.201.194.107",
       "pattern": "[ipv4-addr:value = '195.201.194.107']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54938333-c957-5954-8396-692539626f48",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "MicrosoftSystem64",
+      "pattern": "[file:name = 'MicrosoftSystem64']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a39a9ab-4761-5f36-8d25-6fb8aa0d0fa5",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "MicrosoftSystem64-darwin-x64",
+      "pattern": "[file:name = 'MicrosoftSystem64-darwin-x64']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d36a2c8-5f99-5d8e-9257-c4cade367825",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "MicrosoftSystem64-linux",
+      "pattern": "[file:name = 'MicrosoftSystem64-linux']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--626c0aaf-1082-5b0e-b1c6-3c29d40a904f",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "MicrosoftSystem64.exe",
+      "pattern": "[file:name = 'MicrosoftSystem64.exe']",
       "pattern_type": "stix",
       "valid_from": "2026-05-28T00:00:00.000Z"
     },
@@ -93,6 +158,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--6c171d63-e758-5ea0-b08a-870a1128e85b",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "https://huggingface.co/api/repos/create",
+      "pattern": "[url:value = 'https://huggingface.co/api/repos/create']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--fb5a04db-712f-526c-bc1e-721396b20349",
       "created": "2026-05-28T00:00:00.000Z",
       "modified": "2026-05-28T00:00:00.000Z",
@@ -104,11 +180,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7dcb7579-2b2d-5a7e-9f89-15aeed349c15",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "jpeek868@gmail.com",
+      "pattern": "[email-addr:value = 'jpeek868@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--c65b44a7-3809-5a2c-90e2-218f8a3ac500",
       "created": "2026-05-28T00:00:00.000Z",
       "modified": "2026-05-28T00:00:00.000Z",
       "name": "sha256-validate-rpc.vercel.app",
       "pattern": "[domain-name:value = 'sha256-validate-rpc.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00b81f84-87e1-5997-9865-572dcc2e0853",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "tosky.pi1016@gmail.com",
+      "pattern": "[email-addr:value = 'tosky.pi1016@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55cee251-f0e8-5db2-89d1-b2298ab925e9",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "version.txt",
+      "pattern": "[file:name = 'version.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--795d8a08-0ae4-5d47-b292-a2724a6efad5",
+      "created": "2026-05-28T00:00:00.000Z",
+      "modified": "2026-05-28T00:00:00.000Z",
+      "name": "ws://195.201.194.107:8010",
+      "pattern": "[url:value = 'ws://195.201.194.107:8010']",
       "pattern_type": "stix",
       "valid_from": "2026-05-28T00:00:00.000Z"
     },

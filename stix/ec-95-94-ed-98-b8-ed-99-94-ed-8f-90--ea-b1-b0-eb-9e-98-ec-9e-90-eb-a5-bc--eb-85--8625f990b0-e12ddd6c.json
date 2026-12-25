@@ -12,10 +12,13 @@
       "published": "2019-07-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--fc537eb7-f565-537f-96d1-02fb337a5a6d",
+        "indicator--ab91c821-b9f8-5f93-ba2a-40dffe528589",
         "indicator--5c112a01-5e2b-57e4-a29f-312162bf7384",
         "indicator--fff7092a-0782-5247-810c-ac0d0fb47bad",
         "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
         "indicator--6a536f69-4e24-5550-bb06-24f06c63c7ef",
+        "indicator--1945cee1-90dc-569b-85f2-7dd8ffb136c8",
         "indicator--b5e842e5-d1ff-5d05-a123-5c9bec1368fe",
         "indicator--f0768e8a-9a27-5b71-baf9-bbbfd9d605f3",
         "indicator--92769f20-fbbb-57e0-ae65-303fd8d37f39",
@@ -24,6 +27,28 @@
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc537eb7-f565-537f-96d1-02fb337a5a6d",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "106f24660aa878c6aaa5f30422d1916b",
+      "pattern": "[file:hashes.MD5 = '106f24660aa878c6aaa5f30422d1916b']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab91c821-b9f8-5f93-ba2a-40dffe528589",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "1fd70d399d616bfac82a2d3ae69ec3f60a5bc45a3421691681e46895d2517b1f",
+      "pattern": "[file:hashes.'SHA-256' = '1fd70d399d616bfac82a2d3ae69ec3f60a5bc45a3421691681e46895d2517b1f']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-02T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -66,6 +91,17 @@
       "modified": "2019-07-02T00:00:00.000Z",
       "name": "darvishkhan.net",
       "pattern": "[domain-name:value = 'darvishkhan.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1945cee1-90dc-569b-85f2-7dd8ffb136c8",
+      "created": "2019-07-02T00:00:00.000Z",
+      "modified": "2019-07-02T00:00:00.000Z",
+      "name": "f88a9123c1e5c6ad54969337155ceb1fa789f4dbb6b64577b7d66df15519d685",
+      "pattern": "[file:hashes.'SHA-256' = 'f88a9123c1e5c6ad54969337155ceb1fa789f4dbb6b64577b7d66df15519d685']",
       "pattern_type": "stix",
       "valid_from": "2019-07-02T00:00:00.000Z"
     },

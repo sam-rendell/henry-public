@@ -15,9 +15,14 @@
         "indicator--830c8824-42d1-5ff6-8b16-a3361442de74",
         "indicator--5a073044-b116-5770-81ff-2cd26e404270",
         "indicator--4840a642-4e51-576a-a122-7fdfb54c10a0",
+        "indicator--ae9868d5-d2bb-5c33-9397-bd29c668595a",
         "indicator--a6b5bd01-6bff-55bd-9cd7-73ad3902ff97",
+        "indicator--5dd15bcb-6a26-55e2-9165-1d7910a9e173",
         "indicator--3839d602-5d46-5e29-90f9-2207aa612311",
-        "indicator--b66688fb-1cbd-597f-a793-125b15f08782",
+        "indicator--bb8a8137-af37-558e-9c0a-cbc492a34280",
+        "indicator--065d7327-59cf-5de3-b886-757bd662a91f",
+        "indicator--403dc1e4-850f-5f25-868e-5f2f6cb35d78",
+        "indicator--0e7e2002-9817-572f-a3b1-b141d3905a2a",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -58,11 +63,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ae9868d5-d2bb-5c33-9397-bd29c668595a",
+      "created": "2025-05-12T00:00:00.000Z",
+      "modified": "2025-05-12T00:00:00.000Z",
+      "name": "NDA.pdf.msc",
+      "pattern": "[file:name = 'NDA.pdf.msc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a6b5bd01-6bff-55bd-9cd7-73ad3902ff97",
       "created": "2025-05-12T00:00:00.000Z",
       "modified": "2025-05-12T00:00:00.000Z",
       "name": "bf13fb57e2a0d8e59f9f10dbfc9edf651c70b31f4bea45abf1f085391b162e61",
       "pattern": "[file:hashes.'SHA-256' = 'bf13fb57e2a0d8e59f9f10dbfc9edf651c70b31f4bea45abf1f085391b162e61']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5dd15bcb-6a26-55e2-9165-1d7910a9e173",
+      "created": "2025-05-12T00:00:00.000Z",
+      "modified": "2025-05-12T00:00:00.000Z",
+      "name": "http://109.107.157.107/UnRAR.exe",
+      "pattern": "[url:value = 'http://109.107.157.107/UnRAR.exe']",
       "pattern_type": "stix",
       "valid_from": "2025-05-12T00:00:00.000Z"
     },
@@ -80,11 +107,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b66688fb-1cbd-597f-a793-125b15f08782",
+      "id": "indicator--bb8a8137-af37-558e-9c0a-cbc492a34280",
       "created": "2025-05-12T00:00:00.000Z",
       "modified": "2025-05-12T00:00:00.000Z",
-      "name": "http://109.107.157.107/unrar.exe",
-      "pattern": "[url:value = 'http://109.107.157.107/unrar.exe']",
+      "name": "kaptsole_x.txt",
+      "pattern": "[file:name = 'kaptsole_x.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--065d7327-59cf-5de3-b886-757bd662a91f",
+      "created": "2025-05-12T00:00:00.000Z",
+      "modified": "2025-05-12T00:00:00.000Z",
+      "name": "kaptsoli.exe",
+      "pattern": "[file:name = 'kaptsoli.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--403dc1e4-850f-5f25-868e-5f2f6cb35d78",
+      "created": "2025-05-12T00:00:00.000Z",
+      "modified": "2025-05-12T00:00:00.000Z",
+      "name": "kaptsoli.rar",
+      "pattern": "[file:name = 'kaptsoli.rar']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e7e2002-9817-572f-a3b1-b141d3905a2a",
+      "created": "2025-05-12T00:00:00.000Z",
+      "modified": "2025-05-12T00:00:00.000Z",
+      "name": "unrar.exe",
+      "pattern": "[file:name = 'unrar.exe']",
       "pattern_type": "stix",
       "valid_from": "2025-05-12T00:00:00.000Z"
     },

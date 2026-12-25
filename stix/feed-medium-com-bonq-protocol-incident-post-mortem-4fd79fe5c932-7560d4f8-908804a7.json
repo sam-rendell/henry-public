@@ -11,7 +11,32 @@
       "name": "Bonq Protocol Incident Post-Mortem",
       "published": "2023-02-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6ebdf300-56e4-551a-af3e-bab91bed327f" ]
+      "object_refs": [
+        "indicator--5a0a5ebc-ed25-5d19-b456-911ec75da258",
+        "indicator--b6df49b8-6536-5a8b-8d4a-cbf384d70f1d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a0a5ebc-ed25-5d19-b456-911ec75da258",
+      "created": "2023-02-02T00:00:00.000Z",
+      "modified": "2023-02-02T00:00:00.000Z",
+      "name": "0x4248fd3e2c055a02117eb13de4276170003ca295",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4248fd3e2c055a02117eb13de4276170003ca295']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6df49b8-6536-5a8b-8d4a-cbf384d70f1d",
+      "created": "2023-02-02T00:00:00.000Z",
+      "modified": "2023-02-02T00:00:00.000Z",
+      "name": "0x5343c5d0af82b89df164a9e829a7102c4edb5402",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x5343c5d0af82b89df164a9e829a7102c4edb5402']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-02T00:00:00.000Z"
     }
   ]
 }

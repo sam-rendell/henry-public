@@ -30,10 +30,16 @@
         "indicator--c610a6f5-d10a-5583-bf80-73a6b2fab0b5",
         "indicator--ec62c6be-5896-5287-8119-ed0775da4688",
         "indicator--0b22d0cf-af00-5f8a-8594-500839382d46",
+        "indicator--6a7f59fb-191d-5188-8e72-907acc49e783",
         "indicator--9dc2d635-32bf-5872-a32c-0b5e1e991a6a",
         "indicator--9ad43a36-7bc2-5e79-9b3d-443d957a7a56",
+        "indicator--7dd9edd4-ffd0-5bf3-9bc6-8172401de13f",
         "indicator--66294d2e-28af-5ed9-a998-60fb9ba61b85",
+        "indicator--33099b1b-a969-5020-8dd4-d1048bc032cf",
         "indicator--7926126f-2e87-5ea0-9c70-c3d96358fa3c",
+        "indicator--8db110cd-3e4b-528f-8a74-a920452d1c78",
+        "indicator--899fa2a9-52fc-5b7a-9fd0-7129423c7070",
+        "indicator--6df4fc8c-d543-5896-a189-3590a4fc9eb1",
         "indicator--f0591e19-e9a3-5abf-85bb-9705706e8ae1",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
@@ -240,6 +246,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--6a7f59fb-191d-5188-8e72-907acc49e783",
+      "created": "2023-07-12T00:00:00.000Z",
+      "modified": "2023-07-12T00:00:00.000Z",
+      "name": "builder.py",
+      "pattern": "[file:name = 'builder.py']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9dc2d635-32bf-5872-a32c-0b5e1e991a6a",
       "created": "2023-07-12T00:00:00.000Z",
       "modified": "2023-07-12T00:00:00.000Z",
@@ -262,6 +279,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7dd9edd4-ffd0-5bf3-9bc6-8172401de13f",
+      "created": "2023-07-12T00:00:00.000Z",
+      "modified": "2023-07-12T00:00:00.000Z",
+      "name": "devobj.dll",
+      "pattern": "[file:name = 'devobj.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--66294d2e-28af-5ed9-a998-60fb9ba61b85",
       "created": "2023-07-12T00:00:00.000Z",
       "modified": "2023-07-12T00:00:00.000Z",
@@ -273,11 +301,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--33099b1b-a969-5020-8dd4-d1048bc032cf",
+      "created": "2023-07-12T00:00:00.000Z",
+      "modified": "2023-07-12T00:00:00.000Z",
+      "name": "log.tmp",
+      "pattern": "[file:name = 'log.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--7926126f-2e87-5ea0-9c70-c3d96358fa3c",
       "created": "2023-07-12T00:00:00.000Z",
       "modified": "2023-07-12T00:00:00.000Z",
       "name": "pkginstall.net",
       "pattern": "[domain-name:value = 'pkginstall.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8db110cd-3e4b-528f-8a74-a920452d1c78",
+      "created": "2023-07-12T00:00:00.000Z",
+      "modified": "2023-07-12T00:00:00.000Z",
+      "name": "request.js",
+      "pattern": "[file:name = 'request.js']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--899fa2a9-52fc-5b7a-9fd0-7129423c7070",
+      "created": "2023-07-12T00:00:00.000Z",
+      "modified": "2023-07-12T00:00:00.000Z",
+      "name": "route.js",
+      "pattern": "[file:name = 'route.js']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6df4fc8c-d543-5896-a189-3590a4fc9eb1",
+      "created": "2023-07-12T00:00:00.000Z",
+      "modified": "2023-07-12T00:00:00.000Z",
+      "name": "tmp.py",
+      "pattern": "[file:name = 'tmp.py']",
       "pattern_type": "stix",
       "valid_from": "2023-07-12T00:00:00.000Z"
     },

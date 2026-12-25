@@ -12,6 +12,7 @@
       "published": "2023-08-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--87aa0896-53eb-5aa9-9ab0-a897acffacd9",
         "indicator--453c2545-23dd-54d2-96e9-fba335711149",
         "indicator--1229e763-2d73-521e-adcd-1a991331be64",
         "indicator--480adc02-8962-54be-8cc4-20cbc990ab4f",
@@ -22,17 +23,31 @@
         "indicator--7e0d4c87-612a-5ae6-828d-e787ef7dcac7",
         "indicator--dd0a4995-3217-532f-b489-730dd76841d9",
         "indicator--7a5a211f-483f-57ac-8acf-f1088efc2570",
+        "indicator--822df5a5-0685-558e-a6c1-4f76e70be1f3",
         "indicator--fd8899f3-bc66-58c3-9a5f-f6a29f093ec5",
         "indicator--5eba5b37-4cc9-5f1c-90bd-eb9c980932af",
         "indicator--b92523bc-448d-5bbc-83a3-3b00239ae5eb",
-        "indicator--95bd2f00-6c7b-53eb-9f5a-512e86f5c369",
+        "indicator--bafa53a1-51f0-53e2-9901-7d6db9818e92",
         "indicator--57f5c11b-0996-58cb-b564-d8ab75ee6278",
         "indicator--ba043f2a-435a-51df-96a6-0de654330621",
+        "indicator--81deaf21-b795-556d-a1ef-a3f632d624b2",
         "indicator--a1dda9a4-27e9-51c7-a1d8-2ddeb49ff139",
         "indicator--9db0ec29-2909-5a7d-9fe0-7344e9ec9ca0",
+        "indicator--0c9c5809-a54e-53f1-a956-54b855fbb426",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87aa0896-53eb-5aa9-9ab0-a897acffacd9",
+      "created": "2023-08-08T00:00:00.000Z",
+      "modified": "2023-08-08T00:00:00.000Z",
+      "name": "061e17f3b2fd4a4dce1bf4f8a31198273f1abc47c32456d06fd5997ea4363578.pptx",
+      "pattern": "[file:name = '061e17f3b2fd4a4dce1bf4f8a31198273f1abc47c32456d06fd5997ea4363578.pptx']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-08T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -147,6 +162,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--822df5a5-0685-558e-a6c1-4f76e70be1f3",
+      "created": "2023-08-08T00:00:00.000Z",
+      "modified": "2023-08-08T00:00:00.000Z",
+      "name": "b97e12807dcde2a8fd53d7f8e74336442d0cf8dbed19c0a44fcef359160bdd77.pptx",
+      "pattern": "[file:name = 'b97e12807dcde2a8fd53d7f8e74336442d0cf8dbed19c0a44fcef359160bdd77.pptx']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--fd8899f3-bc66-58c3-9a5f-f6a29f093ec5",
       "created": "2023-08-08T00:00:00.000Z",
       "modified": "2023-08-08T00:00:00.000Z",
@@ -180,11 +206,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--95bd2f00-6c7b-53eb-9f5a-512e86f5c369",
+      "id": "indicator--bafa53a1-51f0-53e2-9901-7d6db9818e92",
       "created": "2023-08-08T00:00:00.000Z",
       "modified": "2023-08-08T00:00:00.000Z",
-      "name": "http://centhosting.net/list.php?q=%computername%.txt",
-      "pattern": "[url:value = 'http://centhosting.net/list.php?q=%computername%.txt']",
+      "name": "http://centhosting.net/list.php?q=%COMPUTERNAME%.txt",
+      "pattern": "[url:value = 'http://centhosting.net/list.php?q=%COMPUTERNAME%.txt']",
       "pattern_type": "stix",
       "valid_from": "2023-08-08T00:00:00.000Z"
     },
@@ -213,6 +239,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--81deaf21-b795-556d-a1ef-a3f632d624b2",
+      "created": "2023-08-08T00:00:00.000Z",
+      "modified": "2023-08-08T00:00:00.000Z",
+      "name": "http://gg1593.c1.biz/dn.php?name=[MachineName]&prefix=tt&tp=[OSVersion",
+      "pattern": "[url:value = 'http://gg1593.c1.biz/dn.php?name=[MachineName]&prefix=tt&tp=[OSVersion']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a1dda9a4-27e9-51c7-a1d8-2ddeb49ff139",
       "created": "2023-08-08T00:00:00.000Z",
       "modified": "2023-08-08T00:00:00.000Z",
@@ -229,6 +266,17 @@
       "modified": "2023-08-08T00:00:00.000Z",
       "name": "naver.drive001.com",
       "pattern": "[domain-name:value = 'naver.drive001.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c9c5809-a54e-53f1-a956-54b855fbb426",
+      "created": "2023-08-08T00:00:00.000Z",
+      "modified": "2023-08-08T00:00:00.000Z",
+      "name": "oup.dat",
+      "pattern": "[file:name = 'oup.dat']",
       "pattern_type": "stix",
       "valid_from": "2023-08-08T00:00:00.000Z"
     },

@@ -14,6 +14,8 @@
       "object_refs": [
         "indicator--e63d8f44-c2e9-595d-a7a3-b8be774e72df",
         "indicator--ad7627ff-b587-5e76-ab2f-d492588308c2",
+        "indicator--52a6e8b1-2570-5c60-8fdf-818623876c3a",
+        "indicator--33170125-83e2-5e88-ad9c-3f756a6cfd4a",
         "indicator--7c584397-b48c-51b7-a1b5-afa00811346b",
         "indicator--f8838571-f0a4-5543-803b-f2b435f65977",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
@@ -38,6 +40,28 @@
       "modified": "2026-11-04T00:00:00.000Z",
       "name": "95.135.181.151",
       "pattern": "[ipv4-addr:value = '95.135.181.151']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52a6e8b1-2570-5c60-8fdf-818623876c3a",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "client.js",
+      "pattern": "[file:name = 'client.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33170125-83e2-5e88-ad9c-3f756a6cfd4a",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "client.mjs",
+      "pattern": "[file:name = 'client.mjs']",
       "pattern_type": "stix",
       "valid_from": "2026-11-04T00:00:00.000Z"
     },

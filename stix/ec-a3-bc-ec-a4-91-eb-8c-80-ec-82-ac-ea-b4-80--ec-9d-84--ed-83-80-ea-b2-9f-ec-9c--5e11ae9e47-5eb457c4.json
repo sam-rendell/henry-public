@@ -13,8 +13,10 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--74b2a2a7-902f-5c8c-84c0-ee855cd72bea",
+        "indicator--50803a85-c120-5553-9241-5972886bdfd0",
         "indicator--dbf7c8aa-5561-5b09-9aa0-a18f62d0a83a",
         "indicator--c91c40e1-40f0-5fc8-bd6f-1ef56f7869ec",
+        "indicator--07ea32d4-b4f7-50de-a69e-3ac8cf229e15",
         "indicator--5fb63382-12c6-5a2c-8146-1ff93a42f05f",
         "indicator--49d255c5-8b2a-5a6c-b593-9ea5bb5ba437",
         "indicator--715e0f89-61ec-55e4-a312-32cb8594728d",
@@ -22,8 +24,10 @@
         "indicator--e462c4dd-9e81-5992-9a79-198cee9c1ee3",
         "indicator--55db6c03-8156-5a7b-9781-02b6c0793e3a",
         "indicator--9f49536c-bc09-5bc1-a014-10fd9819371a",
-        "indicator--d1c16291-74dc-50f5-9949-2ea4df07c28a",
+        "indicator--a6a83e49-be79-5935-8e63-8b6211688788",
+        "indicator--8ec4191a-628f-54d9-9a3f-51a3b1bf4bbc",
         "indicator--eb449b4e-9096-5b7a-8d21-798c4e6003bb",
+        "indicator--80ea9912-f32e-5859-a023-b0d8ade395e3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -36,6 +40,17 @@
       "modified": "2024-04-03T00:00:00.000Z",
       "name": "075d7249d09f14cbf0a4ffcb077c77512d3ab9a0",
       "pattern": "[file:hashes.'SHA-1' = '075d7249d09f14cbf0a4ffcb077c77512d3ab9a0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50803a85-c120-5553-9241-5972886bdfd0",
+      "created": "2024-04-03T00:00:00.000Z",
+      "modified": "2024-04-03T00:00:00.000Z",
+      "name": "11111.lnk",
+      "pattern": "[file:name = '11111.lnk']",
       "pattern_type": "stix",
       "valid_from": "2024-04-03T00:00:00.000Z"
     },
@@ -58,6 +73,17 @@
       "modified": "2024-04-03T00:00:00.000Z",
       "name": "724bf81c0a9adb3ffe6b03a21f7cab09",
       "pattern": "[file:hashes.MD5 = '724bf81c0a9adb3ffe6b03a21f7cab09']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07ea32d4-b4f7-50de-a69e-3ac8cf229e15",
+      "created": "2024-04-03T00:00:00.000Z",
+      "modified": "2024-04-03T00:00:00.000Z",
+      "name": "8.hwp",
+      "pattern": "[file:name = '8.hwp']",
       "pattern_type": "stix",
       "valid_from": "2024-04-03T00:00:00.000Z"
     },
@@ -141,11 +167,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d1c16291-74dc-50f5-9949-2ea4df07c28a",
+      "id": "indicator--a6a83e49-be79-5935-8e63-8b6211688788",
       "created": "2024-04-03T00:00:00.000Z",
       "modified": "2024-04-03T00:00:00.000Z",
-      "name": "https://drive.google.com/file/d/1il2xroxby8mpxv4wvwhefetm7ykng5f5/view?usp=sharing",
-      "pattern": "[url:value = 'https://drive.google.com/file/d/1il2xroxby8mpxv4wvwhefetm7ykng5f5/view?usp=sharing']",
+      "name": "https://drive.google.com/file/d/1il2xROXby8MpXv4wvWhefEtm7yknG5F5/view?usp=sharing",
+      "pattern": "[url:value = 'https://drive.google.com/file/d/1il2xROXby8MpXv4wvWhefEtm7yknG5F5/view?usp=sharing']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ec4191a-628f-54d9-9a3f-51a3b1bf4bbc",
+      "created": "2024-04-03T00:00:00.000Z",
+      "modified": "2024-04-03T00:00:00.000Z",
+      "name": "system.io",
+      "pattern": "[domain-name:value = 'system.io']",
       "pattern_type": "stix",
       "valid_from": "2024-04-03T00:00:00.000Z"
     },
@@ -157,6 +194,17 @@
       "modified": "2024-04-03T00:00:00.000Z",
       "name": "system.io.me",
       "pattern": "[domain-name:value = 'system.io.me']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80ea9912-f32e-5859-a023-b0d8ade395e3",
+      "created": "2024-04-03T00:00:00.000Z",
+      "modified": "2024-04-03T00:00:00.000Z",
+      "name": "wrew.hwp",
+      "pattern": "[file:name = 'wrew.hwp']",
       "pattern_type": "stix",
       "valid_from": "2024-04-03T00:00:00.000Z"
     },

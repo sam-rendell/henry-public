@@ -11,7 +11,32 @@
       "name": "feed-ift-tt-q14l0i2-dfb027d1",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6157e507-41ed-5d0e-b938-d3e8a950e565" ]
+      "object_refs": [
+        "indicator--468776fe-449a-5062-8fce-9773645a55d6",
+        "indicator--48806927-270d-52ac-928e-99db28165d61"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--468776fe-449a-5062-8fce-9773645a55d6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x0f2c6c835979b64e397736a8f5ee63240366a078",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0f2c6c835979b64e397736a8f5ee63240366a078']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48806927-270d-52ac-928e-99db28165d61",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

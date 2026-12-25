@@ -12,11 +12,32 @@
       "published": "2020-06-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--10464fa6-00fb-5060-8eab-19fa5716da7a",
         "indicator--ec8a65f6-5685-579e-8c33-1e0fc3df3423",
+        "indicator--2e00d236-0450-548c-b1ce-46d1400a8ddc",
+        "indicator--5be36c0f-7c97-5cda-8c53-f74012a09e58",
+        "indicator--235de269-4bf1-5b42-9b23-072c0695eff5",
+        "indicator--b4cf35c7-9f95-544e-a40b-52ea571e9de8",
         "indicator--f44df0d4-94e9-5305-abb1-11c93f11b5c7",
+        "indicator--5ccf5dd3-a564-5bf6-9800-c99f1b11b20f",
+        "indicator--ab6e8bf6-bd44-5841-a04d-dac37797d9df",
         "indicator--1e76c148-2099-5296-9092-9d41f81fb258",
+        "indicator--12160f90-7670-5108-ae1e-9ba6e6e88031",
+        "indicator--a3da8801-dbde-512a-9143-9708a5a7f4f4",
+        "indicator--0cd4970c-825c-53a1-ad5e-1ba06fd1817d",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10464fa6-00fb-5060-8eab-19fa5716da7a",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "as.email",
+      "pattern": "[domain-name:value = 'as.email']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -26,6 +47,50 @@
       "modified": "2020-06-26T00:00:00.000Z",
       "name": "blockchaintransparency.institute",
       "pattern": "[domain-name:value = 'blockchaintransparency.institute']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e00d236-0450-548c-b1ce-46d1400a8ddc",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "btcprime.tk",
+      "pattern": "[domain-name:value = 'btcprime.tk']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5be36c0f-7c97-5cda-8c53-f74012a09e58",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "dynu.com",
+      "pattern": "[domain-name:value = 'dynu.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--235de269-4bf1-5b42-9b23-072c0695eff5",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "itemdb.com",
+      "pattern": "[domain-name:value = 'itemdb.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4cf35c7-9f95-544e-a40b-52ea571e9de8",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "itsaol.com",
+      "pattern": "[domain-name:value = 'itsaol.com']",
       "pattern_type": "stix",
       "valid_from": "2020-06-26T00:00:00.000Z"
     },
@@ -43,11 +108,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--5ccf5dd3-a564-5bf6-9800-c99f1b11b20f",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "linkpc.net",
+      "pattern": "[domain-name:value = 'linkpc.net']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab6e8bf6-bd44-5841-a04d-dac37797d9df",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "onmypc.org",
+      "pattern": "[domain-name:value = 'onmypc.org']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--1e76c148-2099-5296-9092-9d41f81fb258",
       "created": "2020-06-26T00:00:00.000Z",
       "modified": "2020-06-26T00:00:00.000Z",
       "name": "publicvm.com",
       "pattern": "[domain-name:value = 'publicvm.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12160f90-7670-5108-ae1e-9ba6e6e88031",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "the.info",
+      "pattern": "[domain-name:value = 'the.info']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3da8801-dbde-512a-9143-9708a5a7f4f4",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "the.xyz",
+      "pattern": "[domain-name:value = 'the.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0cd4970c-825c-53a1-ad5e-1ba06fd1817d",
+      "created": "2020-06-26T00:00:00.000Z",
+      "modified": "2020-06-26T00:00:00.000Z",
+      "name": "tld.com",
+      "pattern": "[domain-name:value = 'tld.com']",
       "pattern_type": "stix",
       "valid_from": "2020-06-26T00:00:00.000Z"
     },

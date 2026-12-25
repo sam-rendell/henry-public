@@ -12,9 +12,69 @@
       "published": "2021-07-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--55db8a2b-33e1-50fd-a796-4b8dee4a8164",
+        "indicator--44fc8214-9c02-5d52-a1ea-6c53641b7722",
+        "indicator--f4761a84-154a-503b-b8b3-07e41045f7ad",
+        "indicator--d5863a15-1ec2-556c-acea-f9de7d7cdb2e",
+        "indicator--bc19313a-006b-596b-8fde-a5fb0e1f7bad",
         "indicator--197c10cb-f296-50e2-af78-097053a47bb6",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55db8a2b-33e1-50fd-a796-4b8dee4a8164",
+      "created": "2021-07-02T00:00:00.000Z",
+      "modified": "2021-07-02T00:00:00.000Z",
+      "name": "InterKoreanSummit.dotm",
+      "pattern": "[file:name = 'InterKoreanSummit.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44fc8214-9c02-5d52-a1ea-6c53641b7722",
+      "created": "2021-07-02T00:00:00.000Z",
+      "modified": "2021-07-02T00:00:00.000Z",
+      "name": "Seminarfinal.dotm",
+      "pattern": "[file:name = 'Seminarfinal.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4761a84-154a-503b-b8b3-07e41045f7ad",
+      "created": "2021-07-02T00:00:00.000Z",
+      "modified": "2021-07-02T00:00:00.000Z",
+      "name": "http://likel.atwebpages.com/bu/ma.txt",
+      "pattern": "[url:value = 'http://likel.atwebpages.com/bu/ma.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5863a15-1ec2-556c-acea-f9de7d7cdb2e",
+      "created": "2021-07-02T00:00:00.000Z",
+      "modified": "2021-07-02T00:00:00.000Z",
+      "name": "http://ripzi.getenjoyment.net/le/eh.txt",
+      "pattern": "[url:value = 'http://ripzi.getenjoyment.net/le/eh.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc19313a-006b-596b-8fde-a5fb0e1f7bad",
+      "created": "2021-07-02T00:00:00.000Z",
+      "modified": "2021-07-02T00:00:00.000Z",
+      "name": "likel.atwebpages.com",
+      "pattern": "[domain-name:value = 'likel.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-02T00:00:00.000Z"
     },
     {
       "type": "indicator",

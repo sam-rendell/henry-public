@@ -12,14 +12,28 @@
       "published": "2024-11-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--2d943744-6b61-56ac-a9db-fab91d54d2bf",
         "indicator--02e26fa5-a0d1-5b44-8571-fe633b39696e",
         "indicator--28fe46cc-4477-5b5a-b17b-204e13d2384e",
         "indicator--68882bf3-9e6d-5ea9-addf-6331a42cfb32",
         "indicator--b2710215-51ed-5332-951a-bf5d6b46a8f0",
         "indicator--5a3f1034-8d3f-5b29-a2bf-7e3cf265c551",
+        "indicator--8c6d97d2-a935-57f0-844d-401b1a56c342",
         "indicator--0c3864aa-d2c7-57a7-be8f-80b9ad049b8a",
+        "indicator--64279792-ba63-56f0-bc29-09b5197fe1e2",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d943744-6b61-56ac-a9db-fab91d54d2bf",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "Password.txt",
+      "pattern": "[file:name = 'Password.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-13T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -79,11 +93,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--8c6d97d2-a935-57f0-844d-401b1a56c342",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "mx.open",
+      "pattern": "[domain-name:value = 'mx.open']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--0c3864aa-d2c7-57a7-be8f-80b9ad049b8a",
       "created": "2024-11-13T00:00:00.000Z",
       "modified": "2024-11-13T00:00:00.000Z",
       "name": "partybbq.co.kr",
       "pattern": "[domain-name:value = 'partybbq.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--64279792-ba63-56f0-bc29-09b5197fe1e2",
+      "created": "2024-11-13T00:00:00.000Z",
+      "modified": "2024-11-13T00:00:00.000Z",
+      "name": "tmp1539579398.vbs",
+      "pattern": "[file:name = 'tmp1539579398.vbs']",
       "pattern_type": "stix",
       "valid_from": "2024-11-13T00:00:00.000Z"
     },

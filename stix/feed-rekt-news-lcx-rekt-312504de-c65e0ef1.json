@@ -11,7 +11,32 @@
       "name": "Rekt - LCX - REKT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8168d24c-5917-5407-b47e-d2426aa823e3" ]
+      "object_refs": [
+        "indicator--b4118ee6-07f1-5c4a-bd0a-cd9c37fbe6cd",
+        "indicator--0c44e9c9-d835-521a-b474-13bc4d64fdb3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4118ee6-07f1-5c4a-bd0a-cd9c37fbe6cd",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x165402279f2c081c54b00f0e08812f3fd4560a05",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x165402279f2c081c54b00f0e08812f3fd4560a05']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c44e9c9-d835-521a-b474-13bc4d64fdb3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x4631018f63d5e31680fb53c11c9e1b11f1503e6f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4631018f63d5e31680fb53c11c9e1b11f1503e6f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

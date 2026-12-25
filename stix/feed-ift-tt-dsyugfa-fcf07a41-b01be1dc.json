@@ -11,7 +11,18 @@
       "name": "Yet More Unauth Remote Command Execution Vulns in Firewalls - Sangfor Edition",
       "published": "2023-10-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ff6393b9-194d-5040-83cf-840e946d9486" ]
+      "object_refs": [ "indicator--e6a0b8c4-f32f-5829-b425-3abbb9cc2c84" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e6a0b8c4-f32f-5829-b425-3abbb9cc2c84",
+      "created": "2023-10-05T00:00:00.000Z",
+      "modified": "2023-10-05T00:00:00.000Z",
+      "name": "cmd.txt",
+      "pattern": "[file:name = 'cmd.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-05T00:00:00.000Z"
     }
   ]
 }

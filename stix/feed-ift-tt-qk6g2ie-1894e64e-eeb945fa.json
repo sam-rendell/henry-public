@@ -11,7 +11,32 @@
       "name": "Escaping containers using the Dirty Pipe vulnerability | Datadog Security Labs",
       "published": "2022-03-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--dd032bef-1032-5ec9-9f49-bcfa6f44e1b3" ]
+      "object_refs": [
+        "indicator--b74a04ec-3830-5f99-89ad-bcb5ad7ecd65",
+        "indicator--8f56d853-317a-57f5-b177-c39cd0e7962a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b74a04ec-3830-5f99-89ad-bcb5ad7ecd65",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "4139ffa81a373778877c5987ac476a19",
+      "pattern": "[file:hashes.MD5 = '4139ffa81a373778877c5987ac476a19']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f56d853-317a-57f5-b177-c39cd0e7962a",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "721e312c0f3208913eaa6f3762b2d0cb",
+      "pattern": "[file:hashes.MD5 = '721e312c0f3208913eaa6f3762b2d0cb']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
     }
   ]
 }

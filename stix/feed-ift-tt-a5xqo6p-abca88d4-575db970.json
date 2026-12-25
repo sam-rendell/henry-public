@@ -11,7 +11,32 @@
       "name": "0-Day Research - Ashes Cybersecurity",
       "published": "2025-08-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c137a466-8082-53b3-8129-660deeadea9d" ]
+      "object_refs": [
+        "indicator--2c3bf3ed-cfc4-5f8c-89a1-a9d0042e60d0",
+        "indicator--657b2c59-d189-5ca0-80cb-3a2c4cffcaba"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c3bf3ed-cfc4-5f8c-89a1-a9d0042e60d0",
+      "created": "2025-08-16T00:00:00.000Z",
+      "modified": "2025-08-16T00:00:00.000Z",
+      "name": "a6b000e84cb68c5096c0fd73af9cef2372abd591ec973a969f58a81cf1141337",
+      "pattern": "[file:hashes.'SHA-256' = 'a6b000e84cb68c5096c0fd73af9cef2372abd591ec973a969f58a81cf1141337']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--657b2c59-d189-5ca0-80cb-3a2c4cffcaba",
+      "created": "2025-08-16T00:00:00.000Z",
+      "modified": "2025-08-16T00:00:00.000Z",
+      "name": "elastic-endpoint-driver.sys",
+      "pattern": "[file:name = 'elastic-endpoint-driver.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-16T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,116 @@
       "name": "Frog4Shell — FritzFrog Botnet Adds One-Days to Its Arsenal",
       "published": "2024-02-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--07d76dde-dcb2-5806-969e-2f24a1f9b420" ]
+      "object_refs": [
+        "indicator--1c8902e1-facc-51b9-9726-7341cc929a51",
+        "indicator--9ba00602-a102-539d-bc6b-9083ca118ea5",
+        "indicator--ff9984fd-7669-52e1-ab7e-6a7f5a7b2cf6",
+        "indicator--cecbd907-af10-5690-9f49-1555ebe0595f",
+        "indicator--ed05c7c4-4fd5-5944-9617-8059a8d1987f",
+        "indicator--3ab2f545-f0ac-5a5c-b1ba-f14e50bc028e",
+        "indicator--b4dce4e2-b8a6-5e52-8c0e-7badd49a2a14",
+        "indicator--3fc9b1c2-6eeb-5e0f-ac83-5ff4383e8280",
+        "indicator--ca982ef8-ed8c-5728-83d9-6ae3bd27379d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c8902e1-facc-51b9-9726-7341cc929a51",
+      "created": "2024-02-01T00:00:00.000Z",
+      "modified": "2024-02-01T00:00:00.000Z",
+      "name": "0b95071c657f23d4d8bfa39042ed8ad0a1c1bceb6b265c1237c12c4c0818c248",
+      "pattern": "[file:hashes.'SHA-256' = '0b95071c657f23d4d8bfa39042ed8ad0a1c1bceb6b265c1237c12c4c0818c248']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ba00602-a102-539d-bc6b-9083ca118ea5",
+      "created": "2024-02-01T00:00:00.000Z",
+      "modified": "2024-02-01T00:00:00.000Z",
+      "name": "52b11d3fa9206f51c601bd85cb480102fd938894b7274fac3d20915eb3af44f8",
+      "pattern": "[file:hashes.'SHA-256' = '52b11d3fa9206f51c601bd85cb480102fd938894b7274fac3d20915eb3af44f8']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff9984fd-7669-52e1-ab7e-6a7f5a7b2cf6",
+      "created": "2024-02-01T00:00:00.000Z",
+      "modified": "2024-02-01T00:00:00.000Z",
+      "name": "85cb8ceda7d2a29bc7c6c96dd279c43559797a624fc15d44da53ca02379afe01",
+      "pattern": "[file:hashes.'SHA-256' = '85cb8ceda7d2a29bc7c6c96dd279c43559797a624fc15d44da53ca02379afe01']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cecbd907-af10-5690-9f49-1555ebe0595f",
+      "created": "2024-02-01T00:00:00.000Z",
+      "modified": "2024-02-01T00:00:00.000Z",
+      "name": "Robots.txt",
+      "pattern": "[file:name = 'Robots.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed05c7c4-4fd5-5944-9617-8059a8d1987f",
+      "created": "2024-02-01T00:00:00.000Z",
+      "modified": "2024-02-01T00:00:00.000Z",
+      "name": "f77ab04ee56f3cd4845d4a80c5817a7de4f0561d976d87563deab752363a765d",
+      "pattern": "[file:hashes.'SHA-256' = 'f77ab04ee56f3cd4845d4a80c5817a7de4f0561d976d87563deab752363a765d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ab2f545-f0ac-5a5c-b1ba-f14e50bc028e",
+      "created": "2024-02-01T00:00:00.000Z",
+      "modified": "2024-02-01T00:00:00.000Z",
+      "name": "fb3371dd45585763f1436afb7d64c202864d89ee6cbb743efac9dbf1cefcc291",
+      "pattern": "[file:hashes.'SHA-256' = 'fb3371dd45585763f1436afb7d64c202864d89ee6cbb743efac9dbf1cefcc291']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4dce4e2-b8a6-5e52-8c0e-7badd49a2a14",
+      "created": "2024-02-01T00:00:00.000Z",
+      "modified": "2024-02-01T00:00:00.000Z",
+      "name": "ifconfig",
+      "pattern": "[file:name = 'ifconfig']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3fc9b1c2-6eeb-5e0f-ac83-5ff4383e8280",
+      "created": "2024-02-01T00:00:00.000Z",
+      "modified": "2024-02-01T00:00:00.000Z",
+      "name": "payload.so",
+      "pattern": "[domain-name:value = 'payload.so']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca982ef8-ed8c-5728-83d9-6ae3bd27379d",
+      "created": "2024-02-01T00:00:00.000Z",
+      "modified": "2024-02-01T00:00:00.000Z",
+      "name": "root_update",
+      "pattern": "[file:name = 'root_update']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-01T00:00:00.000Z"
     }
   ]
 }

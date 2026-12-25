@@ -11,7 +11,32 @@
       "name": "Post Mortem",
       "published": "2023-07-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--cb6de343-3b98-575c-bbe1-b16254bbbb63" ]
+      "object_refs": [
+        "indicator--fe7f00a2-a454-523a-9238-aff2e3fdfa39",
+        "indicator--6d7a281b-8b6a-51ed-aae4-94875333e102"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe7f00a2-a454-523a-9238-aff2e3fdfa39",
+      "created": "2023-07-10T00:00:00.000Z",
+      "modified": "2023-07-10T00:00:00.000Z",
+      "name": "0x5c75e94dd0ab9c10bfd1b8073dafef031d3c050d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x5c75e94dd0ab9c10bfd1b8073dafef031d3c050d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d7a281b-8b6a-51ed-aae4-94875333e102",
+      "created": "2023-07-10T00:00:00.000Z",
+      "modified": "2023-07-10T00:00:00.000Z",
+      "name": "0xd3641c912a6a4c30338787e3c464420b561a9467",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xd3641c912a6a4c30338787e3c464420b561a9467']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-10T00:00:00.000Z"
     }
   ]
 }

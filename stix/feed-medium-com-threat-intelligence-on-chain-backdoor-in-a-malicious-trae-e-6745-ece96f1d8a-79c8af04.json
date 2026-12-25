@@ -12,6 +12,8 @@
       "published": "2026-07-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--bf7b6914-a250-5c19-892f-07494d41771f",
+        "indicator--674b3b4d-e2c0-519e-b237-97e7c9ed2533",
         "indicator--e0099074-1161-59f6-ac28-78d01c5705f6",
         "indicator--b4a5841d-d4d6-52f4-abda-cc1380810871",
         "indicator--9155e2da-156f-59d4-a168-2346d72fb7c1",
@@ -19,8 +21,33 @@
         "indicator--bb7d545b-cbbc-577f-84d3-4b957d6cf3ff",
         "indicator--259e686b-71b2-51eb-a67d-ad54781928dc",
         "indicator--0c754fc1-4f73-5e8f-bc73-afd859b5fa1b",
-        "indicator--91db2eff-11ea-58e5-94d7-3c85e7bd18e2"
+        "indicator--32c15711-323d-5564-8cd1-52f3167e7f02",
+        "indicator--91db2eff-11ea-58e5-94d7-3c85e7bd18e2",
+        "indicator--55f25e54-c7c6-5079-a4a9-c3f5b53b1dcb",
+        "indicator--31f41b81-c0a3-5dd3-bb05-56ae6c201f09"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf7b6914-a250-5c19-892f-07494d41771f",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "0xf8a900db50b3331be6b768ba460bb59f3e40c344",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf8a900db50b3331be6b768ba460bb59f3e40c344']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--674b3b4d-e2c0-519e-b237-97e7c9ed2533",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "0xfd3fc58bcbd8ccc77b6000201438edfc636e7ca7",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xfd3fc58bcbd8ccc77b6000201438edfc636e7ca7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -102,11 +129,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--32c15711-323d-5564-8cd1-52f3167e7f02",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "ff943371750ecd2ce6caa50c12d673e82743bdbc9569552eebfa98ccb2f4ac69",
+      "pattern": "[file:hashes.'SHA-256' = 'ff943371750ecd2ce6caa50c12d673e82743bdbc9569552eebfa98ccb2f4ac69']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--91db2eff-11ea-58e5-94d7-3c85e7bd18e2",
       "created": "2026-07-20T00:00:00.000Z",
       "modified": "2026-07-20T00:00:00.000Z",
       "name": "http://107.189.27.46:3000/app.js",
       "pattern": "[url:value = 'http://107.189.27.46:3000/app.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55f25e54-c7c6-5079-a4a9-c3f5b53b1dcb",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "http://91.108.240.156:3000/app.js",
+      "pattern": "[url:value = 'http://91.108.240.156:3000/app.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31f41b81-c0a3-5dd3-bb05-56ae6c201f09",
+      "created": "2026-07-20T00:00:00.000Z",
+      "modified": "2026-07-20T00:00:00.000Z",
+      "name": "solidity-compiler.js",
+      "pattern": "[file:name = 'solidity-compiler.js']",
       "pattern_type": "stix",
       "valid_from": "2026-07-20T00:00:00.000Z"
     }

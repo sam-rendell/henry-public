@@ -12,8 +12,20 @@
       "published": "2024-02-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--7498a951-70a9-5541-9877-a766b1e76cb3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7498a951-70a9-5541-9877-a766b1e76cb3",
+      "created": "2024-02-28T00:00:00.000Z",
+      "modified": "2024-02-28T00:00:00.000Z",
+      "name": "exploit.in",
+      "pattern": "[domain-name:value = 'exploit.in']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-28T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

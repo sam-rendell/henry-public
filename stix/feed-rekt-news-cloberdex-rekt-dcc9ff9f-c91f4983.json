@@ -11,7 +11,56 @@
       "name": "Rekt - Clober Dex - Rekt",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--55a50092-ca86-5086-b3b0-e304b6bf1825" ]
+      "object_refs": [
+        "indicator--475be173-889c-5565-a790-8ce7cc5de992",
+        "indicator--2a88be80-cb43-5276-87f8-57b7e2474005",
+        "indicator--d0887562-8352-50a8-b19b-9a487afb814e",
+        "indicator--076889e1-53c7-51b4-acf3-da59d64407c4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--475be173-889c-5565-a790-8ce7cc5de992",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x012fc6377f1c5ccf6e29967bce52e3629aaa6025",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x012fc6377f1c5ccf6e29967bce52e3629aaa6025']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a88be80-cb43-5276-87f8-57b7e2474005",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x711c87a0767101fa6f3893facb670b5689621e23",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x711c87a0767101fa6f3893facb670b5689621e23']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0887562-8352-50a8-b19b-9a487afb814e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x7760d838192f6e526721a0f6b160627bae989a3e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x7760d838192f6e526721a0f6b160627bae989a3e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--076889e1-53c7-51b4-acf3-da59d64407c4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x8fcdfcded45100437ff94801090355f2f689941dca75de9a702e01670f361c04",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x8fcdfcded45100437ff94801090355f2f689941dca75de9a702e01670f361c04']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

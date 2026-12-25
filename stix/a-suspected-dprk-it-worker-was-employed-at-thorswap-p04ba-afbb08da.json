@@ -11,7 +11,68 @@
       "name": "A suspected DPRK IT worker was employed at THORSwap",
       "published": "2026-05-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--5d06e5ac-849c-5033-83ca-f71875a67bed" ]
+      "object_refs": [
+        "indicator--d29e2d94-97b1-533d-9732-bc62b1dd8846",
+        "indicator--2d34eeba-d896-563b-a40d-f2495e495c1b",
+        "indicator--a078f85e-dde8-5f44-a14a-16a80a21f91e",
+        "indicator--5d242588-6808-55de-9367-659a34921cac",
+        "indicator--8fcd5fb4-7818-5339-9a68-f0815f0c1d52"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d29e2d94-97b1-533d-9732-bc62b1dd8846",
+      "created": "2026-05-11T00:00:00.000Z",
+      "modified": "2026-05-11T00:00:00.000Z",
+      "name": "0x0f8018bd90c61ee0b4d3c75b0fbde738a70b788e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0f8018bd90c61ee0b4d3c75b0fbde738a70b788e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d34eeba-d896-563b-a40d-f2495e495c1b",
+      "created": "2026-05-11T00:00:00.000Z",
+      "modified": "2026-05-11T00:00:00.000Z",
+      "name": "anthon.dev914@gmail.com",
+      "pattern": "[email-addr:value = 'anthon.dev914@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a078f85e-dde8-5f44-a14a-16a80a21f91e",
+      "created": "2026-05-11T00:00:00.000Z",
+      "modified": "2026-05-11T00:00:00.000Z",
+      "name": "anthon@thorswap.finance",
+      "pattern": "[email-addr:value = 'anthon@thorswap.finance']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d242588-6808-55de-9367-659a34921cac",
+      "created": "2026-05-11T00:00:00.000Z",
+      "modified": "2026-05-11T00:00:00.000Z",
+      "name": "billjack0202@gmail.com",
+      "pattern": "[email-addr:value = 'billjack0202@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fcd5fb4-7818-5339-9a68-f0815f0c1d52",
+      "created": "2026-05-11T00:00:00.000Z",
+      "modified": "2026-05-11T00:00:00.000Z",
+      "name": "june.wang914@gmail.com",
+      "pattern": "[email-addr:value = 'june.wang914@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-11T00:00:00.000Z"
     }
   ]
 }

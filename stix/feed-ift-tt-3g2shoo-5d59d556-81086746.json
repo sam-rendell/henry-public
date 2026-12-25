@@ -11,7 +11,32 @@
       "name": "NPM might be executing malicious code in your CI without your knowledge",
       "published": "2022-01-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0a015a0b-2a89-5adc-a99a-7f9b677a5e91" ]
+      "object_refs": [
+        "indicator--09702319-8a2c-56c3-a23b-2626d582053b",
+        "indicator--fb1c5e92-1752-5375-a451-ddbf4280d81b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09702319-8a2c-56c3-a23b-2626d582053b",
+      "created": "2022-01-03T00:00:00.000Z",
+      "modified": "2022-01-03T00:00:00.000Z",
+      "name": "evil-script",
+      "pattern": "[file:name = 'evil-script']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb1c5e92-1752-5375-a451-ddbf4280d81b",
+      "created": "2022-01-03T00:00:00.000Z",
+      "modified": "2022-01-03T00:00:00.000Z",
+      "name": "evil-script.sh",
+      "pattern": "[file:name = 'evil-script.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-03T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,12 @@
       "name": "Kimsuky APT group uses fake ESET security software updates to conduct malicious activities",
       "published": "2020-05-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--40c4e70e-cc0a-5b95-bde4-1ce1bcdc6116" ]
+      "object_refs": [
+        "indicator--40c4e70e-cc0a-5b95-bde4-1ce1bcdc6116",
+        "indicator--70a72beb-58e5-52bc-8ce0-60fb1e481816",
+        "indicator--b1a29516-6273-5299-8a8a-e5dbea4929ad",
+        "indicator--c5c1a1bd-e8dc-58e0-9f76-30375d6e4110"
+      ]
     },
     {
       "type": "indicator",
@@ -21,6 +26,39 @@
       "modified": "2020-05-28T00:00:00.000Z",
       "name": "3110f00c1c48bbba24931042657a21c55e9a07d2ef315c2eae0a422234623194",
       "pattern": "[file:hashes.'SHA-256' = '3110f00c1c48bbba24931042657a21c55e9a07d2ef315c2eae0a422234623194']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--70a72beb-58e5-52bc-8ce0-60fb1e481816",
+      "created": "2020-05-28T00:00:00.000Z",
+      "modified": "2020-05-28T00:00:00.000Z",
+      "name": "ae986dd436082fb9a7fec397c8b6e717",
+      "pattern": "[file:hashes.MD5 = 'ae986dd436082fb9a7fec397c8b6e717']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1a29516-6273-5299-8a8a-e5dbea4929ad",
+      "created": "2020-05-28T00:00:00.000Z",
+      "modified": "2020-05-28T00:00:00.000Z",
+      "name": "eset_update.exe",
+      "pattern": "[file:name = 'eset_update.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5c1a1bd-e8dc-58e0-9f76-30375d6e4110",
+      "created": "2020-05-28T00:00:00.000Z",
+      "modified": "2020-05-28T00:00:00.000Z",
+      "name": "tmp.LOG",
+      "pattern": "[file:name = 'tmp.LOG']",
       "pattern_type": "stix",
       "valid_from": "2020-05-28T00:00:00.000Z"
     }

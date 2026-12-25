@@ -11,7 +11,44 @@
       "name": "AEM Forms Pre-Auth Vulnerabilities: Struts Devmode RCE &amp; XXE",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f81dc699-c903-5e27-992a-2c196458c87e" ]
+      "object_refs": [
+        "indicator--2040895a-b8fb-51a2-a109-92dcf5937715",
+        "indicator--6add57e8-96c4-5641-8fc7-f67d7db1597d",
+        "indicator--58cccc85-e010-5876-a0c0-ef0e82a8d9ff"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2040895a-b8fb-51a2-a109-92dcf5937715",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "adminui.war",
+      "pattern": "[file:name = 'adminui.war']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6add57e8-96c4-5641-8fc7-f67d7db1597d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "adobe-forms-res.war",
+      "pattern": "[file:name = 'adobe-forms-res.war']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58cccc85-e010-5876-a0c0-ef0e82a8d9ff",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "edc-webservice.war",
+      "pattern": "[file:name = 'edc-webservice.war']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

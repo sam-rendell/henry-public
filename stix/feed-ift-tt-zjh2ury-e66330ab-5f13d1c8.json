@@ -11,7 +11,56 @@
       "name": "Unitree Go2 Robot RCE (CVE-2026-27509 & CVE-2026-27510)",
       "published": "2026-02-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--416ced0a-934b-5c28-8a74-3fa2a58f6553" ]
+      "object_refs": [
+        "indicator--86fd5196-8385-5fa7-bc02-0bb75f169ebc",
+        "indicator--0b56020f-0e90-54ab-a7f8-5c30ac552df6",
+        "indicator--d0f0ec82-cd53-5eaa-855c-cd9721920304",
+        "indicator--a63a2f33-3b16-5a43-9456-8a221dd0e811"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86fd5196-8385-5fa7-bc02-0bb75f169ebc",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "17618826598817f6dc19f-0dee-4749-b5bd-35f6c4b8816f.py",
+      "pattern": "[file:name = '17618826598817f6dc19f-0dee-4749-b5bd-35f6c4b8816f.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b56020f-0e90-54ab-a7f8-5c30ac552df6",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "actuator_manager.py",
+      "pattern": "[file:name = 'actuator_manager.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0f0ec82-cd53-5eaa-855c-cd9721920304",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "hotkey_manager.py",
+      "pattern": "[file:name = 'hotkey_manager.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a63a2f33-3b16-5a43-9456-8a221dd0e811",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "revshell.py",
+      "pattern": "[file:name = 'revshell.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
     }
   ]
 }

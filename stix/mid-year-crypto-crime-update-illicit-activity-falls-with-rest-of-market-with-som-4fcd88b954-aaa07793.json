@@ -12,9 +12,45 @@
       "published": "2022-08-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--6bd19170-babe-5fb7-82d8-0c3a8379ea64",
+        "indicator--f25fe165-1bb3-55a6-8832-2d858f7f5007",
+        "indicator--77a306ce-f663-5cb1-9f6d-4f22995f9e25",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6bd19170-babe-5fb7-82d8-0c3a8379ea64",
+      "created": "2022-08-16T00:00:00.000Z",
+      "modified": "2022-08-16T00:00:00.000Z",
+      "name": "cashfxgroup.com",
+      "pattern": "[domain-name:value = 'cashfxgroup.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f25fe165-1bb3-55a6-8832-2d858f7f5007",
+      "created": "2022-08-16T00:00:00.000Z",
+      "modified": "2022-08-16T00:00:00.000Z",
+      "name": "juicyfields.io",
+      "pattern": "[domain-name:value = 'juicyfields.io']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77a306ce-f663-5cb1-9f6d-4f22995f9e25",
+      "created": "2022-08-16T00:00:00.000Z",
+      "modified": "2022-08-16T00:00:00.000Z",
+      "name": "unique-exchange.co",
+      "pattern": "[domain-name:value = 'unique-exchange.co']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-16T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

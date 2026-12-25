@@ -20,6 +20,7 @@
         "indicator--592a6bf5-6d5e-52e7-8195-22f67543ca0d",
         "indicator--5488c632-4e43-59b9-874b-51d7eb2b0fbb",
         "indicator--dd9c37b6-aed4-5117-8da6-f0cd4e37916c",
+        "indicator--bd655ef7-f324-537e-b8a4-3072a19d7ea7",
         "indicator--2eec26c4-0d77-5e0c-9751-a3cf01c9b404",
         "indicator--5aa4f557-dcf8-51e5-bdac-22b477705124",
         "indicator--5481dfe8-2f7b-5bc1-989e-c681e7e83883",
@@ -35,6 +36,8 @@
         "indicator--6409bc8d-dc46-597f-9587-a67f6a4b0396",
         "indicator--6db801f9-26b7-50e2-a386-d4bf153cb61b",
         "indicator--4dccb4db-c334-5498-96d2-d143b1842607",
+        "indicator--ad9413fb-c307-5c63-93bc-8ba37169804e",
+        "indicator--ff06c4ce-30f7-5d3d-b444-1ec65393906d",
         "indicator--20200ca3-b3ca-5a6f-8f02-e9c0fa500f03",
         "indicator--9fab6b91-ad97-5a72-b465-728f9b65ca1f",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
@@ -125,6 +128,17 @@
       "modified": "2024-02-21T00:00:00.000Z",
       "name": "99695njd.myartsonline.com",
       "pattern": "[domain-name:value = '99695njd.myartsonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd655ef7-f324-537e-b8a4-3072a19d7ea7",
+      "created": "2024-02-21T00:00:00.000Z",
+      "modified": "2024-02-21T00:00:00.000Z",
+      "name": "StatRKZU.msi",
+      "pattern": "[file:name = 'StatRKZU.msi']",
       "pattern_type": "stix",
       "valid_from": "2024-02-21T00:00:00.000Z"
     },
@@ -290,6 +304,28 @@
       "modified": "2024-02-21T00:00:00.000Z",
       "name": "w9uzs9la.mywebcommunity.org",
       "pattern": "[domain-name:value = 'w9uzs9la.mywebcommunity.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad9413fb-c307-5c63-93bc-8ba37169804e",
+      "created": "2024-02-21T00:00:00.000Z",
+      "modified": "2024-02-21T00:00:00.000Z",
+      "name": "wiasvc32.dll",
+      "pattern": "[file:name = 'wiasvc32.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff06c4ce-30f7-5d3d-b444-1ec65393906d",
+      "created": "2024-02-21T00:00:00.000Z",
+      "modified": "2024-02-21T00:00:00.000Z",
+      "name": "wiasvc64.dll",
+      "pattern": "[file:name = 'wiasvc64.dll']",
       "pattern_type": "stix",
       "valid_from": "2024-02-21T00:00:00.000Z"
     },

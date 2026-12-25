@@ -12,9 +12,33 @@
       "published": "2024-07-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ef3c9840-9820-54ee-b39b-4e5f4e29dcb9",
+        "indicator--7bd35115-df53-5510-93ee-177aee6c7a48",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef3c9840-9820-54ee-b39b-4e5f4e29dcb9",
+      "created": "2024-07-26T00:00:00.000Z",
+      "modified": "2024-07-26T00:00:00.000Z",
+      "name": "ntds.dit",
+      "pattern": "[file:name = 'ntds.dit']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7bd35115-df53-5510-93ee-177aee6c7a48",
+      "created": "2024-07-26T00:00:00.000Z",
+      "modified": "2024-07-26T00:00:00.000Z",
+      "name": "pvhost.exe",
+      "pattern": "[file:name = 'pvhost.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-26T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -12,10 +12,84 @@
       "published": "2022-02-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ca0413bf-3e7a-5501-82ef-93ebb340fb20",
+        "indicator--90c88f2e-a816-5e5a-87f2-95ff920ec365",
+        "indicator--3ad01d57-523f-5e28-8243-9e23c8c5cd85",
+        "indicator--51c81252-7840-5206-84ee-ccb6100f514f",
+        "indicator--03a91652-bcb2-53cb-b5e0-54f449e53b47",
+        "indicator--b0be9e6f-4374-5550-8c14-918f2ce6cbe1",
         "indicator--dceaac25-a72a-55d8-b358-f08c4b6cf37b",
+        "indicator--6a1f24d6-6c1f-5209-bdd7-2c6693bb17b0",
         "indicator--363fc20c-ede9-5c7e-ae70-1ef8282b332f",
+        "indicator--6c5b9061-2797-50a6-8552-b084a4a1362a",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca0413bf-3e7a-5501-82ef-93ebb340fb20",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "0203.dotm",
+      "pattern": "[file:name = '0203.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90c88f2e-a816-5e5a-87f2-95ff920ec365",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "37c7fd52c0102a461aa29b1772ecbe12",
+      "pattern": "[file:hashes.MD5 = '37c7fd52c0102a461aa29b1772ecbe12']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ad01d57-523f-5e28-8243-9e23c8c5cd85",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "929a87be39ed3ad28e7285340f64414f",
+      "pattern": "[file:hashes.MD5 = '929a87be39ed3ad28e7285340f64414f']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--51c81252-7840-5206-84ee-ccb6100f514f",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "b46ba113b1d461041af9f31ca8d5f916",
+      "pattern": "[file:hashes.MD5 = 'b46ba113b1d461041af9f31ca8d5f916']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03a91652-bcb2-53cb-b5e0-54f449e53b47",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "da9816b60d9866b1b6d90a8e20e39623",
+      "pattern": "[file:hashes.MD5 = 'da9816b60d9866b1b6d90a8e20e39623']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0be9e6f-4374-5550-8c14-918f2ce6cbe1",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "http://ms-work.com-info.store/",
+      "pattern": "[url:value = 'http://ms-work.com-info.store/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-03T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -31,11 +105,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--6a1f24d6-6c1f-5209-bdd7-2c6693bb17b0",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "knla.dat",
+      "pattern": "[file:name = 'knla.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--363fc20c-ede9-5c7e-ae70-1ef8282b332f",
       "created": "2022-02-03T00:00:00.000Z",
       "modified": "2022-02-03T00:00:00.000Z",
       "name": "ms-work.com-info.store",
       "pattern": "[domain-name:value = 'ms-work.com-info.store']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c5b9061-2797-50a6-8552-b084a4a1362a",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "w.x",
+      "pattern": "[file:name = 'w.x']",
       "pattern_type": "stix",
       "valid_from": "2022-02-03T00:00:00.000Z"
     },

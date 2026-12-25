@@ -14,15 +14,19 @@
       "object_refs": [
         "indicator--dab8e8fa-7a7d-5d13-be9f-933b94af1fa0",
         "indicator--9dbfbbbc-a46e-5b1c-9cbb-25e3b228a110",
+        "indicator--7649f7bc-3436-58fe-9c9f-bf9d2311189f",
+        "indicator--fd763bac-89c0-5f13-b777-b6715341b0fd",
         "indicator--ae500fc2-685d-52f5-99da-7d334e6543d4",
         "indicator--3e95e3a2-2b79-52f6-9577-8549735d276e",
         "indicator--3c301f5a-ef1e-5d44-9d9f-9962403b9ba5",
         "indicator--f7dcfb55-0916-5f17-89d7-2e7ebbe28d31",
+        "indicator--ede3ef88-087d-51dc-8c34-f1c3b2d8d3c7",
         "indicator--3bdd8176-86e6-506c-96d6-3e66d29ab602",
         "indicator--68723c29-6026-53c3-91e6-f7d217f65b73",
         "indicator--8931460c-0976-5457-9868-1a295496072a",
         "indicator--2ba614f1-f823-5bb6-bbc0-7b81a4504a09",
         "indicator--13f8cc30-a6ba-521c-a70b-546dcdca0de3",
+        "indicator--7e6dfafb-b7bf-5968-956d-3a4732ebab61",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
@@ -46,6 +50,28 @@
       "modified": "2026-05-01T00:00:00.000Z",
       "name": "187.77.111.137",
       "pattern": "[ipv4-addr:value = '187.77.111.137']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7649f7bc-3436-58fe-9c9f-bf9d2311189f",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "35af43ed0478bcfe7f718bf47f754368",
+      "pattern": "[file:hashes.MD5 = '35af43ed0478bcfe7f718bf47f754368']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd763bac-89c0-5f13-b777-b6715341b0fd",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "6c025ef4e5ee6ddd02ea7534ddfe8c23",
+      "pattern": "[file:hashes.MD5 = '6c025ef4e5ee6ddd02ea7534ddfe8c23']",
       "pattern_type": "stix",
       "valid_from": "2026-05-01T00:00:00.000Z"
     },
@@ -90,6 +116,17 @@
       "modified": "2026-05-01T00:00:00.000Z",
       "name": "https://deoft.org/pver-3447.patch",
       "pattern": "[url:value = 'https://deoft.org/pver-3447.patch']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ede3ef88-087d-51dc-8c34-f1c3b2d8d3c7",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "https://dpw.jr12012025z.workers.dev",
+      "pattern": "[url:value = 'https://dpw.jr12012025z.workers.dev']",
       "pattern_type": "stix",
       "valid_from": "2026-05-01T00:00:00.000Z"
     },
@@ -145,6 +182,17 @@
       "modified": "2026-05-01T00:00:00.000Z",
       "name": "keo.pages.dev",
       "pattern": "[domain-name:value = 'keo.pages.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e6dfafb-b7bf-5968-956d-3a4732ebab61",
+      "created": "2026-05-01T00:00:00.000Z",
+      "modified": "2026-05-01T00:00:00.000Z",
+      "name": "nvidiaRelease.tar.gz",
+      "pattern": "[file:name = 'nvidiaRelease.tar.gz']",
       "pattern_type": "stix",
       "valid_from": "2026-05-01T00:00:00.000Z"
     },

@@ -13,11 +13,15 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--6e930ebf-00c7-5a69-8c04-9eb5fa81a11e",
+        "indicator--825db18f-a0d5-5325-8647-f437f64b2c3d",
+        "indicator--cde096d6-8eec-5c3c-bc20-a993858c678e",
         "indicator--d807ab7b-03a2-5f02-8a3e-0b3c89b68aac",
         "indicator--568a3697-a1e8-5193-84e0-0e4a6400aa7d",
         "indicator--c41b90c1-0018-5937-a1bf-a58519926b1d",
         "indicator--cd482307-b5fe-56d6-85d8-d8547ee28a49",
+        "indicator--4bfb3e89-598c-5199-8520-150911135f41",
         "indicator--5c45dac8-b4de-52ec-a623-9b1f422b1cd8",
+        "indicator--5d6ee2a6-6e79-5364-952b-e25e3f7f010e",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -30,6 +34,28 @@
       "modified": "2023-09-23T00:00:00.000Z",
       "name": "00701111.000webhostapp.com",
       "pattern": "[domain-name:value = '00701111.000webhostapp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--825db18f-a0d5-5325-8647-f437f64b2c3d",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "149a6639da7897a928b6f96c0f80612d",
+      "pattern": "[file:hashes.MD5 = '149a6639da7897a928b6f96c0f80612d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cde096d6-8eec-5c3c-bc20-a993858c678e",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "364d4fdf430477222fe854b3cd5b6d40",
+      "pattern": "[file:hashes.MD5 = '364d4fdf430477222fe854b3cd5b6d40']",
       "pattern_type": "stix",
       "valid_from": "2023-09-23T00:00:00.000Z"
     },
@@ -80,11 +106,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--4bfb3e89-598c-5199-8520-150911135f41",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "home.html",
+      "pattern": "[file:name = 'home.html']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5c45dac8-b4de-52ec-a623-9b1f422b1cd8",
       "created": "2023-09-23T00:00:00.000Z",
       "modified": "2023-09-23T00:00:00.000Z",
       "name": "http://00701111.000webhostapp.com/wp-extra/show.php?query=50",
       "pattern": "[url:value = 'http://00701111.000webhostapp.com/wp-extra/show.php?query=50']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d6ee2a6-6e79-5364-952b-e25e3f7f010e",
+      "created": "2023-09-23T00:00:00.000Z",
+      "modified": "2023-09-23T00:00:00.000Z",
+      "name": "mxfhejj3c3gzzwrja.dat",
+      "pattern": "[file:name = 'mxfhejj3c3gzzwrja.dat']",
       "pattern_type": "stix",
       "valid_from": "2023-09-23T00:00:00.000Z"
     },

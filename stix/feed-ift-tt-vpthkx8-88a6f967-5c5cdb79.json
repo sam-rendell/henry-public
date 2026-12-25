@@ -11,7 +11,104 @@
       "name": "How to analyze Linux malware – A case study of Symbiote – CYBER GEEKS",
       "published": "2022-07-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b0515bee-059b-5160-9737-323e82352aa5" ]
+      "object_refs": [
+        "indicator--c491fc4b-a752-51a5-9d36-7c81077d268c",
+        "indicator--2008ed6e-60a0-507f-8260-72faaad6baed",
+        "indicator--9a5f8876-c074-56c2-afb5-80273059c906",
+        "indicator--5b38dc4b-1a36-5edc-b87c-47e0377f7733",
+        "indicator--dd5c8d3d-907d-5b7c-b9e9-418f51e74ca7",
+        "indicator--96e6406b-bff3-51ff-83e0-6c3c94da1c0c",
+        "indicator--e201bd31-ac8a-5744-808d-e2f276c1f2e1",
+        "indicator--0d8bd873-e0d3-5524-9525-1c9de71e8538"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c491fc4b-a752-51a5-9d36-7c81077d268c",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "121157e0fcb728eb8a23b55457e89d45d76aa3b7d01d3d49105890a00662c924",
+      "pattern": "[file:hashes.'SHA-256' = '121157e0fcb728eb8a23b55457e89d45d76aa3b7d01d3d49105890a00662c924']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2008ed6e-60a0-507f-8260-72faaad6baed",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "certbotx64",
+      "pattern": "[file:name = 'certbotx64']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a5f8876-c074-56c2-afb5-80273059c906",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "certbotx86",
+      "pattern": "[file:name = 'certbotx86']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b38dc4b-1a36-5edc-b87c-47e0377f7733",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "javaclientex64",
+      "pattern": "[file:name = 'javaclientex64']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd5c8d3d-907d-5b7c-b9e9-418f51e74ca7",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "javanodex86",
+      "pattern": "[file:name = 'javanodex86']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96e6406b-bff3-51ff-83e0-6c3c94da1c0c",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "javaserverx64",
+      "pattern": "[file:name = 'javaserverx64']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e201bd31-ac8a-5744-808d-e2f276c1f2e1",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "javautils",
+      "pattern": "[file:name = 'javautils']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d8bd873-e0d3-5524-9525-1c9de71e8538",
+      "created": "2022-07-26T00:00:00.000Z",
+      "modified": "2022-07-26T00:00:00.000Z",
+      "name": "px32.nss.atendimento-estilo.com",
+      "pattern": "[domain-name:value = 'px32.nss.atendimento-estilo.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-26T00:00:00.000Z"
     }
   ]
 }

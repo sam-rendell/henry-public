@@ -12,11 +12,14 @@
       "published": "2019-11-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--3b038df6-d3f2-5c2b-9ee2-afbd906f46c8",
         "indicator--2584f8f1-df5c-58c7-b21d-10945618175f",
         "indicator--317e6c99-3010-5c75-b4aa-94cc16c25e89",
+        "indicator--7bcd1527-20f9-5562-981f-963074808493",
         "indicator--c2439cea-99cc-52b4-9ae6-be76ad2c2e08",
         "indicator--f50bf3de-702b-57a2-a537-587a326383e7",
         "indicator--f8b79eb7-85a4-52b8-81e5-cccd9c69df5c",
+        "indicator--2b792ee3-13db-5824-aca6-5f67e808084f",
         "indicator--731efba0-d8c6-5a70-8b02-7070ab205d82",
         "indicator--a1d8662f-2b11-549c-bc28-e06b5af9119e",
         "indicator--61f9c931-494a-5eea-a57b-556ecf5e49a4",
@@ -28,6 +31,17 @@
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b038df6-d3f2-5c2b-9ee2-afbd906f46c8",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": ".FlashUpdateCheck",
+      "pattern": "[file:name = '.FlashUpdateCheck']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-04T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -48,6 +62,17 @@
       "modified": "2019-11-04T00:00:00.000Z",
       "name": "6f7a5f1d52d3bfc6f175bf2bbb665e4bd99b0453e2d2e27712fe9b71c55962dc",
       "pattern": "[file:hashes.'SHA-256' = '6f7a5f1d52d3bfc6f175bf2bbb665e4bd99b0453e2d2e27712fe9b71c55962dc']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7bcd1527-20f9-5562-981f-963074808493",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": "Album.app.zip",
+      "pattern": "[file:name = 'Album.app.zip']",
       "pattern_type": "stix",
       "valid_from": "2019-11-04T00:00:00.000Z"
     },
@@ -81,6 +106,17 @@
       "modified": "2019-11-04T00:00:00.000Z",
       "name": "bac54e7199bd85afa5493e36d3f193d2",
       "pattern": "[file:hashes.MD5 = 'bac54e7199bd85afa5493e36d3f193d2']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b792ee3-13db-5824-aca6-5f67e808084f",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": "com.adobe.macromedia.flash.plist",
+      "pattern": "[file:name = 'com.adobe.macromedia.flash.plist']",
       "pattern_type": "stix",
       "valid_from": "2019-11-04T00:00:00.000Z"
     },

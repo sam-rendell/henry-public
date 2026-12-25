@@ -12,8 +12,56 @@
       "published": "2020-07-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--06f3106c-9b84-5128-a6c4-3a021960b426",
+        "indicator--2337769a-7968-5c8d-be91-5ea9d7df9ec4",
+        "indicator--04195916-5721-546f-804f-db260074277e",
+        "indicator--fcd712a0-59b5-5697-8946-772fb7462272",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06f3106c-9b84-5128-a6c4-3a021960b426",
+      "created": "2020-07-23T00:00:00.000Z",
+      "modified": "2020-07-23T00:00:00.000Z",
+      "name": "a.b",
+      "pattern": "[file:name = 'a.b']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2337769a-7968-5c8d-be91-5ea9d7df9ec4",
+      "created": "2020-07-23T00:00:00.000Z",
+      "modified": "2020-07-23T00:00:00.000Z",
+      "name": "acview.dll",
+      "pattern": "[file:name = 'acview.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04195916-5721-546f-804f-db260074277e",
+      "created": "2020-07-23T00:00:00.000Z",
+      "modified": "2020-07-23T00:00:00.000Z",
+      "name": "byliny.bionebe.cz",
+      "pattern": "[domain-name:value = 'byliny.bionebe.cz']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fcd712a0-59b5-5697-8946-772fb7462272",
+      "created": "2020-07-23T00:00:00.000Z",
+      "modified": "2020-07-23T00:00:00.000Z",
+      "name": "https://byliny.bionebe.cz/wp-content/uploads/et_temp/chimps/90f80-08-230-sf0800.php",
+      "pattern": "[url:value = 'https://byliny.bionebe.cz/wp-content/uploads/et_temp/chimps/90f80-08-230-sf0800.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-23T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

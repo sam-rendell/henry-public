@@ -11,7 +11,32 @@
       "name": "The .fi Files: A Field Report on DNS Hijacking in DeFi",
       "published": "2026-04-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e1072a6a-f2db-58db-b4e4-d5008227688b" ]
+      "object_refs": [
+        "indicator--b009b458-e0fd-507d-ad30-809b924db788",
+        "indicator--af4dfeec-d204-53d9-9b93-f5eaef0bc328"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b009b458-e0fd-507d-ad30-809b924db788",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "four.fi",
+      "pattern": "[domain-name:value = 'four.fi']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af4dfeec-d204-53d9-9b93-f5eaef0bc328",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "remain.fi",
+      "pattern": "[domain-name:value = 'remain.fi']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
     }
   ]
 }

@@ -12,8 +12,80 @@
       "published": "2023-02-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--001b68d7-f587-57c2-95bc-4ea8295a05b1",
+        "indicator--735873c0-071a-521a-9241-89fcc19b4a37",
+        "indicator--ac6fa9e2-67dd-5ebe-8206-9e93a16e33aa",
+        "indicator--8c1ad979-4241-5906-afe5-a5295914742c",
+        "indicator--f59bf30c-b082-5d93-aeaf-d6c86e300844",
+        "indicator--c4b36535-96b5-5869-81e6-6864745c360c",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--001b68d7-f587-57c2-95bc-4ea8295a05b1",
+      "created": "2023-02-01T00:00:00.000Z",
+      "modified": "2023-02-01T00:00:00.000Z",
+      "name": "116.202.102.79",
+      "pattern": "[ipv4-addr:value = '116.202.102.79']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--735873c0-071a-521a-9241-89fcc19b4a37",
+      "created": "2023-02-01T00:00:00.000Z",
+      "modified": "2023-02-01T00:00:00.000Z",
+      "name": "178.62.32.29",
+      "pattern": "[ipv4-addr:value = '178.62.32.29']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac6fa9e2-67dd-5ebe-8206-9e93a16e33aa",
+      "created": "2023-02-01T00:00:00.000Z",
+      "modified": "2023-02-01T00:00:00.000Z",
+      "name": "182.74.78.10",
+      "pattern": "[ipv4-addr:value = '182.74.78.10']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c1ad979-4241-5906-afe5-a5295914742c",
+      "created": "2023-02-01T00:00:00.000Z",
+      "modified": "2023-02-01T00:00:00.000Z",
+      "name": "44.224.209.130",
+      "pattern": "[ipv4-addr:value = '44.224.209.130']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f59bf30c-b082-5d93-aeaf-d6c86e300844",
+      "created": "2023-02-01T00:00:00.000Z",
+      "modified": "2023-02-01T00:00:00.000Z",
+      "name": "85o3miXCHdWduE6V2xTMVsEofzrDoTyquGAXwW35mAPuRtkW6Xf5jET35QNSnHQL68gZNh96RrZBnPuGgwR6FoyoUEhbZJP",
+      "pattern": "[x-cryptocurrency-wallet:address = '85o3miXCHdWduE6V2xTMVsEofzrDoTyquGAXwW35mAPuRtkW6Xf5jET35QNSnHQL68gZNh96RrZBnPuGgwR6FoyoUEhbZJP']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4b36535-96b5-5869-81e6-6864745c360c",
+      "created": "2023-02-01T00:00:00.000Z",
+      "modified": "2023-02-01T00:00:00.000Z",
+      "name": "c5b992c76b7c9fa3b9bd755dd3b5af76",
+      "pattern": "[file:hashes.MD5 = 'c5b992c76b7c9fa3b9bd755dd3b5af76']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-01T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

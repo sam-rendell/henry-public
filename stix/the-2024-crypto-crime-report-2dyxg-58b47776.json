@@ -12,6 +12,13 @@
       "published": "2025-06-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--bf69791d-df7d-57b2-ac7a-9a8ff08c8bb0",
+        "indicator--d8332780-157d-5088-a5de-46036d7bed46",
+        "indicator--32ab5abd-ba2a-5d4f-9c6d-045bffed82c5",
+        "indicator--02a275d7-955c-5b24-9199-f5b440cf0dd8",
+        "indicator--8a65dd01-bc22-5b37-9342-17f5259a521e",
+        "indicator--029b6f16-2a1d-5644-bfa4-7fba057b8570",
+        "indicator--94cfb6d9-589e-524b-951a-28fb54c46865",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
@@ -19,6 +26,83 @@
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf69791d-df7d-57b2-ac7a-9a8ff08c8bb0",
+      "created": "2025-06-13T00:00:00.000Z",
+      "modified": "2025-06-13T00:00:00.000Z",
+      "name": "0x26b30f457f1e97e3da22b9f43fc03f3fa4d3f2ca",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x26b30f457f1e97e3da22b9f43fc03f3fa4d3f2ca']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8332780-157d-5088-a5de-46036d7bed46",
+      "created": "2025-06-13T00:00:00.000Z",
+      "modified": "2025-06-13T00:00:00.000Z",
+      "name": "0x29d473678b19edb5a419a13554ca93851604477f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x29d473678b19edb5a419a13554ca93851604477f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32ab5abd-ba2a-5d4f-9c6d-045bffed82c5",
+      "created": "2025-06-13T00:00:00.000Z",
+      "modified": "2025-06-13T00:00:00.000Z",
+      "name": "0x93a8b27c8dc2089bb071c22491a715dcb381f554",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x93a8b27c8dc2089bb071c22491a715dcb381f554']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02a275d7-955c-5b24-9199-f5b440cf0dd8",
+      "created": "2025-06-13T00:00:00.000Z",
+      "modified": "2025-06-13T00:00:00.000Z",
+      "name": "FCCCall.exe",
+      "pattern": "[file:name = 'FCCCall.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a65dd01-bc22-5b37-9342-17f5259a521e",
+      "created": "2025-06-13T00:00:00.000Z",
+      "modified": "2025-06-13T00:00:00.000Z",
+      "name": "decue.la",
+      "pattern": "[domain-name:value = 'decue.la']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--029b6f16-2a1d-5644-bfa4-7fba057b8570",
+      "created": "2025-06-13T00:00:00.000Z",
+      "modified": "2025-06-13T00:00:00.000Z",
+      "name": "fallback.js",
+      "pattern": "[file:name = 'fallback.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94cfb6d9-589e-524b-951a-28fb54c46865",
+      "created": "2025-06-13T00:00:00.000Z",
+      "modified": "2025-06-13T00:00:00.000Z",
+      "name": "freeconferencecall.com",
+      "pattern": "[domain-name:value = 'freeconferencecall.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-13T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

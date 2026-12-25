@@ -11,7 +11,44 @@
       "name": "Rekt - Transit Swap - REKT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4ea853db-2f14-5991-8478-81d2246e96d6" ]
+      "object_refs": [
+        "indicator--baa54bb9-acd3-52a2-9034-afbcca5c3ac3",
+        "indicator--0e869a9c-30d2-58f0-aabe-20b0c6ae9a37",
+        "indicator--24c3ef97-1b60-5a1e-ab70-bbcd38246b47"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--baa54bb9-acd3-52a2-9034-afbcca5c3ac3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x75f2aba6a44580d7be2c4e42885d4a1917bffd46",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x75f2aba6a44580d7be2c4e42885d4a1917bffd46']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e869a9c-30d2-58f0-aabe-20b0c6ae9a37",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xd989f7b4320c6e69cea3d914444c19ab67d3a35e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xd989f7b4320c6e69cea3d914444c19ab67d3a35e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24c3ef97-1b60-5a1e-ab70-bbcd38246b47",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xed1afc8c4604958c2f38a3408fa63b32e737c428",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xed1afc8c4604958c2f38a3408fa63b32e737c428']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

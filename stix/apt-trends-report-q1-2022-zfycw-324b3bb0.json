@@ -12,9 +12,57 @@
       "published": "2022-04-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--1c0f49a8-6c7a-5c5e-880a-3d1a51b3d0a1",
+        "indicator--0ccd1ddc-12b1-5999-b8b4-11fb0b0ae7bb",
+        "indicator--3a1b3cd9-1847-5507-9078-36b2caa37942",
+        "indicator--9f12c794-a07b-5aca-96bc-8deca28be42b",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c0f49a8-6c7a-5c5e-880a-3d1a51b3d0a1",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "mempeng.exe",
+      "pattern": "[file:name = 'mempeng.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ccd1ddc-12b1-5999-b8b4-11fb0b0ae7bb",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "thumb.dat",
+      "pattern": "[file:name = 'thumb.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a1b3cd9-1847-5507-9078-36b2caa37942",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "vfhost.exe",
+      "pattern": "[file:name = 'vfhost.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f12c794-a07b-5aca-96bc-8deca28be42b",
+      "created": "2022-04-27T00:00:00.000Z",
+      "modified": "2022-04-27T00:00:00.000Z",
+      "name": "vftrace.dll",
+      "pattern": "[file:name = 'vftrace.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-27T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

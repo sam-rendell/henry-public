@@ -11,7 +11,32 @@
       "name": "Version 5.6.1 published to npm is compromised (RESOLVED)",
       "published": "2025-09-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--242417ef-673a-5829-9163-44d5f24acef9" ]
+      "object_refs": [
+        "indicator--7d4afbe4-3b57-5f97-b35d-cc77ef1b41e9",
+        "indicator--fb76f1de-5a86-5a18-baa6-7708d784a255"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d4afbe4-3b57-5f97-b35d-cc77ef1b41e9",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "0xfc4a4858bafef54d1b1d7697bfb5c52f4c166976",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xfc4a4858bafef54d1b1d7697bfb5c52f4c166976']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb76f1de-5a86-5a18-baa6-7708d784a255",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "19111111111111111111111111111111",
+      "pattern": "[file:hashes.MD5 = '19111111111111111111111111111111']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
     }
   ]
 }

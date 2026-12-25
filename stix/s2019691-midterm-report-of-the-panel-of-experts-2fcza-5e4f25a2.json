@@ -12,9 +12,21 @@
       "published": "2019-08-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--21e38306-dcc0-54ef-a0f5-8e26accb4a81",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21e38306-dcc0-54ef-a0f5-8e26accb4a81",
+      "created": "2019-08-31T00:00:00.000Z",
+      "modified": "2019-08-31T00:00:00.000Z",
+      "name": "http://www.coinwire.com/360-security-warns-about-lazarus-hacker-group",
+      "pattern": "[url:value = 'http://www.coinwire.com/360-security-warns-about-lazarus-hacker-group']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-31T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -12,8 +12,68 @@
       "published": "2021-04-09T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--9b3c26cd-3892-5100-a8cd-a003b41978c3",
+        "indicator--bb6191a3-24b3-51de-b43d-063046b79a52",
+        "indicator--3f67cde6-d083-5642-bebc-51edcfc00208",
+        "indicator--b81cc030-49a6-5861-a29e-fca4d7b6b87a",
+        "indicator--b4e906d6-974d-50e2-a952-061c529789e8",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b3c26cd-3892-5100-a8cd-a003b41978c3",
+      "created": "2021-04-09T00:00:00.000Z",
+      "modified": "2021-04-09T00:00:00.000Z",
+      "name": "Diagnostics.bat",
+      "pattern": "[file:name = 'Diagnostics.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb6191a3-24b3-51de-b43d-063046b79a52",
+      "created": "2021-04-09T00:00:00.000Z",
+      "modified": "2021-04-09T00:00:00.000Z",
+      "name": "HncConfig.ini",
+      "pattern": "[file:name = 'HncConfig.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f67cde6-d083-5642-bebc-51edcfc00208",
+      "created": "2021-04-09T00:00:00.000Z",
+      "modified": "2021-04-09T00:00:00.000Z",
+      "name": "TroubleShooter.bat",
+      "pattern": "[file:name = 'TroubleShooter.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b81cc030-49a6-5861-a29e-fca4d7b6b87a",
+      "created": "2021-04-09T00:00:00.000Z",
+      "modified": "2021-04-09T00:00:00.000Z",
+      "name": "http://yegip.kr/se2/photo_uploader/plugin/update/list.php?query=0",
+      "pattern": "[url:value = 'http://yegip.kr/se2/photo_uploader/plugin/update/list.php?query=0']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4e906d6-974d-50e2-a952-061c529789e8",
+      "created": "2021-04-09T00:00:00.000Z",
+      "modified": "2021-04-09T00:00:00.000Z",
+      "name": "yegip.kr",
+      "pattern": "[domain-name:value = 'yegip.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-09T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

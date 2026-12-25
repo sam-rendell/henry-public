@@ -12,13 +12,47 @@
       "published": "2021-05-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--42daaefa-bec1-598b-b9cd-16788636ff55",
+        "indicator--9691d044-eb18-5dba-827e-b23245f54342",
         "indicator--63b6c19b-8946-50e4-ba01-9e45e11f5c87",
+        "indicator--dc1d25d5-6cec-59ba-9857-c50897739a44",
         "indicator--0a06d006-4b19-5864-8460-eebd75809bf3",
+        "indicator--bfe417b5-96da-500b-aaed-7c7893f3c37a",
+        "indicator--cc589276-0655-5269-9de3-9a9c07837f29",
         "indicator--5a6e8637-1b43-5488-85c1-0d2339b2fe2a",
+        "indicator--978050a6-c5c6-541c-88bf-42125e4420f7",
+        "indicator--4e0d9563-23be-57b0-9309-0a6458f7d8b9",
+        "indicator--c9347c7c-5002-5247-b021-d095e3523bb6",
+        "indicator--736b8a5a-8844-59c7-ac8f-a4eb95120acf",
         "indicator--26dcca3c-e3c3-5539-a789-e36557428884",
         "indicator--0e7dc07d-5363-5bf9-bb8d-0df79b4c88b1",
+        "indicator--3f327c61-9b56-5817-917a-52ef111bf364",
+        "indicator--14b5760d-6351-598f-97a0-783509effec6",
+        "indicator--4676e278-cb5a-52f7-b226-b814127db31d",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42daaefa-bec1-598b-b9cd-16788636ff55",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "asist_vbs_backup.gif",
+      "pattern": "[file:name = 'asist_vbs_backup.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9691d044-eb18-5dba-827e-b23245f54342",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "change_phone_z3.py",
+      "pattern": "[file:name = 'change_phone_z3.py']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -28,6 +62,17 @@
       "modified": "2021-05-28T00:00:00.000Z",
       "name": "claum.cf",
       "pattern": "[domain-name:value = 'claum.cf']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc1d25d5-6cec-59ba-9857-c50897739a44",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "cow.php",
+      "pattern": "[file:name = 'cow.php']",
       "pattern_type": "stix",
       "valid_from": "2021-05-28T00:00:00.000Z"
     },
@@ -45,11 +90,77 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--bfe417b5-96da-500b-aaed-7c7893f3c37a",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "enc_url.php",
+      "pattern": "[file:name = 'enc_url.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc589276-0655-5269-9de3-9a9c07837f29",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "expres.php",
+      "pattern": "[file:name = 'expres.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5a6e8637-1b43-5488-85c1-0d2339b2fe2a",
       "created": "2021-05-28T00:00:00.000Z",
       "modified": "2021-05-28T00:00:00.000Z",
       "name": "grnail-signin.ga",
       "pattern": "[domain-name:value = 'grnail-signin.ga']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--978050a6-c5c6-541c-88bf-42125e4420f7",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "icloud.php",
+      "pattern": "[file:name = 'icloud.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e0d9563-23be-57b0-9309-0a6458f7d8b9",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "index.php",
+      "pattern": "[file:name = 'index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9347c7c-5002-5247-b021-d095e3523bb6",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "link.php",
+      "pattern": "[file:name = 'link.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--736b8a5a-8844-59c7-ac8f-a4eb95120acf",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "mailer.php",
+      "pattern": "[file:name = 'mailer.php']",
       "pattern_type": "stix",
       "valid_from": "2021-05-28T00:00:00.000Z"
     },
@@ -72,6 +183,39 @@
       "modified": "2021-05-28T00:00:00.000Z",
       "name": "phpurlproxy.kr",
       "pattern": "[domain-name:value = 'phpurlproxy.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f327c61-9b56-5817-917a-52ef111bf364",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "power_dir.gif",
+      "pattern": "[file:name = 'power_dir.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14b5760d-6351-598f-97a0-783509effec6",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "reading.php",
+      "pattern": "[file:name = 'reading.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4676e278-cb5a-52f7-b226-b814127db31d",
+      "created": "2021-05-28T00:00:00.000Z",
+      "modified": "2021-05-28T00:00:00.000Z",
+      "name": "upload.php",
+      "pattern": "[file:name = 'upload.php']",
       "pattern_type": "stix",
       "valid_from": "2021-05-28T00:00:00.000Z"
     },

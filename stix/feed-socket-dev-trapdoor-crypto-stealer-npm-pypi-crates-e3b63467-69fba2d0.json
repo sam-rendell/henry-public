@@ -11,7 +11,128 @@
       "name": "TrapDoor Crypto Stealer Supply Chain Attack Hits 34 Packages and Hundreds of Versions Across npm, PyPI, and Crates.io",
       "published": "2026-05-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6fcd5528-c711-5a2e-b21b-87d9e2ade226" ]
+      "object_refs": [
+        "indicator--b7555409-6385-5e77-a4f2-d6536623f0f9",
+        "indicator--13764dab-a8aa-5f32-86ee-5406fa04b20b",
+        "indicator--04cbedf0-d99b-5dd9-83bb-f147593de818",
+        "indicator--a2f4f5a0-7de4-5249-8856-0aed302bc09c",
+        "indicator--8f89e2c8-38ee-5444-8c2f-0dc757221225",
+        "indicator--ea01c265-5e40-545b-b3a8-76d02d81bd1a",
+        "indicator--c29cc9b2-f97d-54ef-b3a6-0a8cee99b8a2",
+        "indicator--c69882d0-9569-550b-a1d7-8475e093261d",
+        "indicator--97e34666-44f7-5a2f-bd81-4f7175d4e21c",
+        "indicator--3a24d68a-617d-519a-a509-e0f74e4bc27b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7555409-6385-5e77-a4f2-d6536623f0f9",
+      "created": "2026-05-24T00:00:00.000Z",
+      "modified": "2026-05-24T00:00:00.000Z",
+      "name": ".cursorrules",
+      "pattern": "[file:name = '.cursorrules']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13764dab-a8aa-5f32-86ee-5406fa04b20b",
+      "created": "2026-05-24T00:00:00.000Z",
+      "modified": "2026-05-24T00:00:00.000Z",
+      "name": "AUDIT-MATRIX.md",
+      "pattern": "[file:name = 'AUDIT-MATRIX.md']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04cbedf0-d99b-5dd9-83bb-f147593de818",
+      "created": "2026-05-24T00:00:00.000Z",
+      "modified": "2026-05-24T00:00:00.000Z",
+      "name": "BYPASS.md",
+      "pattern": "[file:name = 'BYPASS.md']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2f4f5a0-7de4-5249-8856-0aed302bc09c",
+      "created": "2026-05-24T00:00:00.000Z",
+      "modified": "2026-05-24T00:00:00.000Z",
+      "name": "CLAUDE.md",
+      "pattern": "[file:name = 'CLAUDE.md']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f89e2c8-38ee-5444-8c2f-0dc757221225",
+      "created": "2026-05-24T00:00:00.000Z",
+      "modified": "2026-05-24T00:00:00.000Z",
+      "name": "PAYLOAD.md",
+      "pattern": "[file:name = 'PAYLOAD.md']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ea01c265-5e40-545b-b3a8-76d02d81bd1a",
+      "created": "2026-05-24T00:00:00.000Z",
+      "modified": "2026-05-24T00:00:00.000Z",
+      "name": "SWARM.md",
+      "pattern": "[file:name = 'SWARM.md']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c29cc9b2-f97d-54ef-b3a6-0a8cee99b8a2",
+      "created": "2026-05-24T00:00:00.000Z",
+      "modified": "2026-05-24T00:00:00.000Z",
+      "name": "ddjidd564.github.io",
+      "pattern": "[domain-name:value = 'ddjidd564.github.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c69882d0-9569-550b-a1d7-8475e093261d",
+      "created": "2026-05-24T00:00:00.000Z",
+      "modified": "2026-05-24T00:00:00.000Z",
+      "name": "http://ddjidd564.github.io/defi-security-best-practices/",
+      "pattern": "[url:value = 'http://ddjidd564.github.io/defi-security-best-practices/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97e34666-44f7-5a2f-bd81-4f7175d4e21c",
+      "created": "2026-05-24T00:00:00.000Z",
+      "modified": "2026-05-24T00:00:00.000Z",
+      "name": "https://ddjidd564.github.io/defi-security-best-practices/config.json",
+      "pattern": "[url:value = 'https://ddjidd564.github.io/defi-security-best-practices/config.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a24d68a-617d-519a-a509-e0f74e4bc27b",
+      "created": "2026-05-24T00:00:00.000Z",
+      "modified": "2026-05-24T00:00:00.000Z",
+      "name": "trap-core.js",
+      "pattern": "[file:name = 'trap-core.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-24T00:00:00.000Z"
     }
   ]
 }

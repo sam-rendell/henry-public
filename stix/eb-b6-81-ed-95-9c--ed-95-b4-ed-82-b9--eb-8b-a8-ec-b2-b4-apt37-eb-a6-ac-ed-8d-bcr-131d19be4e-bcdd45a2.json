@@ -14,7 +14,11 @@
       "object_refs": [
         "indicator--a8bb9a9d-d965-5e90-b563-b6d33d24ac23",
         "indicator--3be7a661-719d-5570-a462-52f9cd90c1ba",
+        "indicator--49d5520f-bd60-5f74-931a-2e09a4e0e265",
+        "indicator--dbf88e70-8077-5e8f-86f7-7c2d10e3936c",
+        "indicator--863bd9b6-a66f-56cb-b648-b6f2845b6299",
         "indicator--55150040-719a-5aba-bf3a-f5910e967e01",
+        "indicator--14411344-76bf-5d30-924b-437e9b6628b3",
         "indicator--6c54fee3-7819-5ce3-9c95-edf69cd80a67",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
@@ -45,11 +49,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--49d5520f-bd60-5f74-931a-2e09a4e0e265",
+      "created": "2025-08-21T00:00:00.000Z",
+      "modified": "2025-08-21T00:00:00.000Z",
+      "name": "aio01.dat",
+      "pattern": "[file:name = 'aio01.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbf88e70-8077-5e8f-86f7-7c2d10e3936c",
+      "created": "2025-08-21T00:00:00.000Z",
+      "modified": "2025-08-21T00:00:00.000Z",
+      "name": "aio02.dat",
+      "pattern": "[file:name = 'aio02.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--863bd9b6-a66f-56cb-b648-b6f2845b6299",
+      "created": "2025-08-21T00:00:00.000Z",
+      "modified": "2025-08-21T00:00:00.000Z",
+      "name": "aio03.bat",
+      "pattern": "[file:name = 'aio03.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--55150040-719a-5aba-bf3a-f5910e967e01",
       "created": "2025-08-21T00:00:00.000Z",
       "modified": "2025-08-21T00:00:00.000Z",
       "name": "ccb6ca4cb385db50dad2e3b7c68a90ddee62398edb0fd41afdb793287cfbe8e6",
       "pattern": "[file:hashes.'SHA-256' = 'ccb6ca4cb385db50dad2e3b7c68a90ddee62398edb0fd41afdb793287cfbe8e6']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14411344-76bf-5d30-924b-437e9b6628b3",
+      "created": "2025-08-21T00:00:00.000Z",
+      "modified": "2025-08-21T00:00:00.000Z",
+      "name": "rshell.exe",
+      "pattern": "[file:name = 'rshell.exe']",
       "pattern_type": "stix",
       "valid_from": "2025-08-21T00:00:00.000Z"
     },

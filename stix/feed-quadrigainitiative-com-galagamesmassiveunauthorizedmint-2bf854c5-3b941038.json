@@ -11,7 +11,32 @@
       "name": "May 2024 - Gala Games Massive Unauthorized Mint - $21.8m (Global) - Quadriga Initiative",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--19aa9d2b-dc01-5171-a8bb-fd2d1e0077a0" ]
+      "object_refs": [
+        "indicator--9dbb19fd-c0af-5761-b6e7-5d9052bd39a7",
+        "indicator--849fb3c7-c627-51fd-90f3-d9e65c0abba0"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9dbb19fd-c0af-5761-b6e7-5d9052bd39a7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xe2ca471124b124831e231fb835778840ad100f97",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe2ca471124b124831e231fb835778840ad100f97']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--849fb3c7-c627-51fd-90f3-d9e65c0abba0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "info@quadrigainitiative.com",
+      "pattern": "[email-addr:value = 'info@quadrigainitiative.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

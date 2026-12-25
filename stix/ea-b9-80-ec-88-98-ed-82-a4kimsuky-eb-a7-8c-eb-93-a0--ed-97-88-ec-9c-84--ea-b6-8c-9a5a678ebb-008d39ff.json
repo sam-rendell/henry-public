@@ -14,7 +14,9 @@
       "object_refs": [
         "indicator--92289745-d8be-588e-be5c-50b4803786ef",
         "indicator--d6f62046-7679-50fe-8c38-df8bdf564b70",
+        "indicator--d8bd7a90-c5db-55f3-8927-f16ba468727e",
         "indicator--afb7cca7-2557-557c-b45a-3fa991b906f5",
+        "indicator--c6ee5964-cfcb-5929-91fc-51719cdd97e5",
         "indicator--39d29669-ad73-5ac1-9026-2ad59b2a032c",
         "indicator--92a31c04-e492-55d7-a440-29da09636ab9",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
@@ -46,11 +48,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d8bd7a90-c5db-55f3-8927-f16ba468727e",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "http://myblog.invoicegroup.64bit.kr/cookie/?wreply=????@naver.com&m=https://nid.naver.com/nidlogin.login?url=h??p%3A%2F%2Fmail.naver.com%2F",
+      "pattern": "[url:value = 'http://myblog.invoicegroup.64bit.kr/cookie/?wreply=????@naver.com&m=https://nid.naver.com/nidlogin.login?url=h??p%3A%2F%2Fmail.naver.com%2F']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--afb7cca7-2557-557c-b45a-3fa991b906f5",
       "created": "2025-06-16T00:00:00.000Z",
       "modified": "2025-06-16T00:00:00.000Z",
       "name": "http://myblog.invoicegroup.64bit.kr/cookie/?wreply=????@naver.com&m=https://nid.naver.com/nidlogin.login?url=h??p://mail.naver.com/",
       "pattern": "[url:value = 'http://myblog.invoicegroup.64bit.kr/cookie/?wreply=????@naver.com&m=https://nid.naver.com/nidlogin.login?url=h??p://mail.naver.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6ee5964-cfcb-5929-91fc-51719cdd97e5",
+      "created": "2025-06-16T00:00:00.000Z",
+      "modified": "2025-06-16T00:00:00.000Z",
+      "name": "http://myblog.invoicegroup.64bit.kr/cookie/?wreply=????@naver.com&m=hxxps://nid.naver.com/nidlogin.login?url=h??p%3A%2F%2Fmail.naver.com%2F",
+      "pattern": "[url:value = 'http://myblog.invoicegroup.64bit.kr/cookie/?wreply=????@naver.com&m=hxxps://nid.naver.com/nidlogin.login?url=h??p%3A%2F%2Fmail.naver.com%2F']",
       "pattern_type": "stix",
       "valid_from": "2025-06-16T00:00:00.000Z"
     },

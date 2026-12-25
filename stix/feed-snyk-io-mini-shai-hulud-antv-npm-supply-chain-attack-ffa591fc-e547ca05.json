@@ -11,7 +11,80 @@
       "name": "Mini Shai-Hulud Hits AntV: 300+ Malicious npm Packages Published via Compromised Maintainer Account",
       "published": "2026-05-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--66825025-95c2-5324-9152-c9a8438c572b" ]
+      "object_refs": [
+        "indicator--e1a920ad-3f00-592a-bcac-3df01d536f59",
+        "indicator--14988b20-697a-5c27-9e2b-1d15fa9ec3f8",
+        "indicator--73631eac-3413-5b59-8150-4ea70df1940d",
+        "indicator--386ecb5a-0d80-5c4e-b1a5-2fb3b0458586",
+        "indicator--6c844d73-ba18-5e76-8334-8617e8a2c83d",
+        "indicator--96e79415-5615-5181-b2a7-6233b2e06646"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1a920ad-3f00-592a-bcac-3df01d536f59",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "1916faa365f2788b6e193514872d51a242876569",
+      "pattern": "[file:hashes.'SHA-1' = '1916faa365f2788b6e193514872d51a242876569']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14988b20-697a-5c27-9e2b-1d15fa9ec3f8",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "a68dd1e6a6e35ec3771e1f94fe796f55dfe65a2b94560516ff4ac189390dfa1c",
+      "pattern": "[file:hashes.'SHA-256' = 'a68dd1e6a6e35ec3771e1f94fe796f55dfe65a2b94560516ff4ac189390dfa1c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73631eac-3413-5b59-8150-4ea70df1940d",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "format-results.txt",
+      "pattern": "[file:name = 'format-results.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--386ecb5a-0d80-5c4e-b1a5-2fb3b0458586",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "gh-token-monitor.sh",
+      "pattern": "[file:name = 'gh-token-monitor.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c844d73-ba18-5e76-8334-8617e8a2c83d",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "https://t.m-kosche.com/api/public/otel/v1/traces",
+      "pattern": "[url:value = 'https://t.m-kosche.com/api/public/otel/v1/traces']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96e79415-5615-5181-b2a7-6233b2e06646",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "t.m-kosche.com",
+      "pattern": "[domain-name:value = 't.m-kosche.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
     }
   ]
 }

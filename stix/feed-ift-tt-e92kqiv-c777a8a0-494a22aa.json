@@ -11,7 +11,44 @@
       "name": "tensorlake@0.5.144: A Worm With Valid Provenance, and the Firewall Rule That Stops It",
       "published": "2026-10-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a5b6bbc5-d074-577a-ac0a-43d31b1a88e5" ]
+      "object_refs": [
+        "indicator--22b1019f-b930-5610-9f66-ec55aa788515",
+        "indicator--9a09503f-efab-5db3-a83e-524ca92edce7",
+        "indicator--0ba95fd1-41b6-5538-9d2e-03fb4cd22acf"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22b1019f-b930-5610-9f66-ec55aa788515",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "25a0735d0db7dc40e5d45ce42d9c106067e6a66e184d967cfecfab17c3bcb5ef",
+      "pattern": "[file:hashes.'SHA-256' = '25a0735d0db7dc40e5d45ce42d9c106067e6a66e184d967cfecfab17c3bcb5ef']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a09503f-efab-5db3-a83e-524ca92edce7",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "b50a00900399ba99fb6ce1fc151519cb99d44320ef2a631f2237e1aea0ad6fec",
+      "pattern": "[file:hashes.'SHA-256' = 'b50a00900399ba99fb6ce1fc151519cb99d44320ef2a631f2237e1aea0ad6fec']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ba95fd1-41b6-5538-9d2e-03fb4cd22acf",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "iseekaigogo.com",
+      "pattern": "[domain-name:value = 'iseekaigogo.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
     }
   ]
 }

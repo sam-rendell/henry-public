@@ -13,9 +13,16 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--dda000d4-4918-5f15-9320-17dee78723ff",
+        "indicator--763b268d-e152-521c-be24-cc825efc0623",
         "indicator--6aedef7a-ae43-50b9-bdc7-8a1da40c1d25",
         "indicator--e0abf927-77ce-53ba-a7ca-85616cee360a",
+        "indicator--4045b91a-60ce-51ae-959e-554438fae20b",
+        "indicator--0d78056d-2cac-59d0-bf95-76c4e2cd3857",
+        "indicator--648c38d9-a02a-5747-8e79-cb7036b62d55",
         "indicator--2a19489b-ab31-53c7-86d6-5c042e8693ab",
+        "indicator--626b33c1-e341-5539-a9dd-da37f69f6a9b",
+        "indicator--0d198a19-1041-5af3-a3b5-030e7ed5081c",
+        "indicator--21e19f59-348d-5f73-a0d2-60c50ab72ffb",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -28,6 +35,17 @@
       "modified": "2022-10-06T00:00:00.000Z",
       "name": "0cc73994988e8dce2a2eeab7bd410fad",
       "pattern": "[file:hashes.MD5 = '0cc73994988e8dce2a2eeab7bd410fad']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--763b268d-e152-521c-be24-cc825efc0623",
+      "created": "2022-10-06T00:00:00.000Z",
+      "modified": "2022-10-06T00:00:00.000Z",
+      "name": "348ff9e7a8d17e76ab4e8e3f3f6e3573232b71cd0bb8a94ca78896ada9211317",
+      "pattern": "[file:hashes.'SHA-256' = '348ff9e7a8d17e76ab4e8e3f3f6e3573232b71cd0bb8a94ca78896ada9211317']",
       "pattern_type": "stix",
       "valid_from": "2022-10-06T00:00:00.000Z"
     },
@@ -56,11 +74,77 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--4045b91a-60ce-51ae-959e-554438fae20b",
+      "created": "2022-10-06T00:00:00.000Z",
+      "modified": "2022-10-06T00:00:00.000Z",
+      "name": "9dc82edb98bc1b1ae89216f0be734a7686cfd68db2ce667f6900d0ba7a212ba5",
+      "pattern": "[file:hashes.'SHA-256' = '9dc82edb98bc1b1ae89216f0be734a7686cfd68db2ce667f6900d0ba7a212ba5']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d78056d-2cac-59d0-bf95-76c4e2cd3857",
+      "created": "2022-10-06T00:00:00.000Z",
+      "modified": "2022-10-06T00:00:00.000Z",
+      "name": "SCSKAppLink.dll",
+      "pattern": "[file:name = 'SCSKAppLink.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--648c38d9-a02a-5747-8e79-cb7036b62d55",
+      "created": "2022-10-06T00:00:00.000Z",
+      "modified": "2022-10-06T00:00:00.000Z",
+      "name": "dfrgui.exe",
+      "pattern": "[file:name = 'dfrgui.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--2a19489b-ab31-53c7-86d6-5c042e8693ab",
       "created": "2022-10-06T00:00:00.000Z",
       "modified": "2022-10-06T00:00:00.000Z",
       "name": "ff46decb93c6d676a37e87de57bae196",
       "pattern": "[file:hashes.MD5 = 'ff46decb93c6d676a37e87de57bae196']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--626b33c1-e341-5539-a9dd-da37f69f6a9b",
+      "created": "2022-10-06T00:00:00.000Z",
+      "modified": "2022-10-06T00:00:00.000Z",
+      "name": "inisafecrosswebexsvc.exe",
+      "pattern": "[file:name = 'inisafecrosswebexsvc.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d198a19-1041-5af3-a3b5-030e7ed5081c",
+      "created": "2022-10-06T00:00:00.000Z",
+      "modified": "2022-10-06T00:00:00.000Z",
+      "name": "mi.dll",
+      "pattern": "[file:name = 'mi.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21e19f59-348d-5f73-a0d2-60c50ab72ffb",
+      "created": "2022-10-06T00:00:00.000Z",
+      "modified": "2022-10-06T00:00:00.000Z",
+      "name": "wsmprovhost.exe",
+      "pattern": "[file:name = 'wsmprovhost.exe']",
       "pattern_type": "stix",
       "valid_from": "2022-10-06T00:00:00.000Z"
     },

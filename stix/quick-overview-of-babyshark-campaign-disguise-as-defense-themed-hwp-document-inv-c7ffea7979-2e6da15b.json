@@ -12,10 +12,24 @@
       "published": "2025-01-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--80f44205-925e-5792-b437-086da26daed7",
         "indicator--4cb5e3a0-1041-521a-8b53-57aabe7f04df",
-        "indicator--6a2b3918-47fe-5c62-867b-1e0d7b50ac6b",
+        "indicator--8b4a3f0e-0ac8-5658-8346-69b1d6bfec49",
+        "indicator--7f79f76b-1f75-532e-83c0-75e8a75ee2ce",
+        "indicator--d45b139f-dfe5-53ab-8076-4ac77daef881",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80f44205-925e-5792-b437-086da26daed7",
+      "created": "2025-01-23T00:00:00.000Z",
+      "modified": "2025-01-23T00:00:00.000Z",
+      "name": "1212.bat",
+      "pattern": "[file:name = '1212.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-23T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -31,11 +45,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6a2b3918-47fe-5c62-867b-1e0d7b50ac6b",
+      "id": "indicator--8b4a3f0e-0ac8-5658-8346-69b1d6bfec49",
       "created": "2025-01-23T00:00:00.000Z",
       "modified": "2025-01-23T00:00:00.000Z",
-      "name": "https://www.elmer.com.tr/modules/mod_finder/src/helper/1212_pprb_all/dksleks?newpa=comline",
-      "pattern": "[url:value = 'https://www.elmer.com.tr/modules/mod_finder/src/helper/1212_pprb_all/dksleks?newpa=comline']",
+      "name": "ed3baa94ddc2f7daaf6a0f7c669f6bf443e9f8d1e85d627837382c909fd3de17",
+      "pattern": "[file:hashes.'SHA-256' = 'ed3baa94ddc2f7daaf6a0f7c669f6bf443e9f8d1e85d627837382c909fd3de17']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f79f76b-1f75-532e-83c0-75e8a75ee2ce",
+      "created": "2025-01-23T00:00:00.000Z",
+      "modified": "2025-01-23T00:00:00.000Z",
+      "name": "https://www.elmer.com.tr/modules/mod_finder/src/Helper/1212_pprb_all/dksleks?newpa=comline",
+      "pattern": "[url:value = 'https://www.elmer.com.tr/modules/mod_finder/src/Helper/1212_pprb_all/dksleks?newpa=comline']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d45b139f-dfe5-53ab-8076-4ac77daef881",
+      "created": "2025-01-23T00:00:00.000Z",
+      "modified": "2025-01-23T00:00:00.000Z",
+      "name": "www.elmer.com.tr",
+      "pattern": "[domain-name:value = 'www.elmer.com.tr']",
       "pattern_type": "stix",
       "valid_from": "2025-01-23T00:00:00.000Z"
     },

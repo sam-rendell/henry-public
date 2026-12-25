@@ -11,7 +11,32 @@
       "name": "US Disrupts AI-Fueled Russian Bot Farm on Twitter",
       "published": "2024-07-09T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0438b12c-a216-5392-843e-dc8a722ad8d1" ]
+      "object_refs": [
+        "indicator--f5d624b3-8717-58de-b9bb-6bb97a728dcb",
+        "indicator--8a7af739-16b0-54d1-9315-3a810e5dfcfc"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5d624b3-8717-58de-b9bb-6bb97a728dcb",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "mlrtr.com",
+      "pattern": "[domain-name:value = 'mlrtr.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a7af739-16b0-54d1-9315-3a810e5dfcfc",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "otanmail.com",
+      "pattern": "[domain-name:value = 'otanmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
     }
   ]
 }

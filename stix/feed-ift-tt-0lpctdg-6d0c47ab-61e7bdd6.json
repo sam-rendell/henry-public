@@ -11,7 +11,68 @@
       "name": "feed-ift-tt-0lpctdg-6d0c47ab",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4a88fb4c-4921-56c6-b581-7e947e3c59f5" ]
+      "object_refs": [
+        "indicator--a7dadde9-b731-5e70-a1bf-4d1aa9945416",
+        "indicator--8556b87e-1ee8-55c9-a25e-7ab2246565e2",
+        "indicator--d9d4d9e8-26d7-596f-ba72-d4687350a06a",
+        "indicator--965fa50f-1174-59cd-b907-8b01aff3a55a",
+        "indicator--bca07f28-e5d8-59f5-8bac-bd5f81c908b2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7dadde9-b731-5e70-a1bf-4d1aa9945416",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "README.txt",
+      "pattern": "[file:name = 'README.txt']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8556b87e-1ee8-55c9-a25e-7ab2246565e2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ae7c868713e1d02b4db60128c651eb1e3f6a33c02544cc4cb57c3aa6c6581b6e",
+      "pattern": "[file:hashes.'SHA-256' = 'ae7c868713e1d02b4db60128c651eb1e3f6a33c02544cc4cb57c3aa6c6581b6e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d9d4d9e8-26d7-596f-ba72-d4687350a06a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "and.com",
+      "pattern": "[domain-name:value = 'and.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--965fa50f-1174-59cd-b907-8b01aff3a55a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "dlaksjdoiwq.jpg",
+      "pattern": "[file:name = 'dlaksjdoiwq.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bca07f28-e5d8-59f5-8bac-bd5f81c908b2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "fkdjsadasd.ico",
+      "pattern": "[file:name = 'fkdjsadasd.ico']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

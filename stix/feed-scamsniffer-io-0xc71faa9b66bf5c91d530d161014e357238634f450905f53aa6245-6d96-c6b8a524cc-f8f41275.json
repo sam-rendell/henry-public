@@ -11,7 +11,32 @@
       "name": "Someone lost $30,004 in USDT to an address poisoning attack on Ethereum.",
       "published": "2026-10-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--175b7ec8-0f87-5e2d-853c-d38b04e6f559" ]
+      "object_refs": [
+        "indicator--88a6d8d7-3c98-57af-b3cf-d30e4a1487d7",
+        "indicator--01b3e2a2-8c90-5c4d-96b1-2e79e8a23b39"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88a6d8d7-3c98-57af-b3cf-d30e4a1487d7",
+      "created": "2026-10-06T00:00:00.000Z",
+      "modified": "2026-10-06T00:00:00.000Z",
+      "name": "0xca070497fefd6114a2df57062904b1be66b7b302",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xca070497fefd6114a2df57062904b1be66b7b302']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01b3e2a2-8c90-5c4d-96b1-2e79e8a23b39",
+      "created": "2026-10-06T00:00:00.000Z",
+      "modified": "2026-10-06T00:00:00.000Z",
+      "name": "0xca07d0bf2f0a8056dfdaa2bb1e8775714ab7b302",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xca07d0bf2f0a8056dfdaa2bb1e8775714ab7b302']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-06T00:00:00.000Z"
     }
   ]
 }

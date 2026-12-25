@@ -11,7 +11,32 @@
       "name": "Multiple XSS in Meta Conversion API Gateway Leading to Zero-Click Account Takeover",
       "published": "2026-01-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--1d7e4309-9093-51f3-b991-a3eafdee3026" ]
+      "object_refs": [
+        "indicator--31bedecb-847c-5eea-892a-6d3f6fcae3bf",
+        "indicator--7ebd9ea7-a40e-53f8-9f73-c0a606bd9184"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31bedecb-847c-5eea-892a-6d3f6fcae3bf",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "capig-events.js",
+      "pattern": "[file:name = 'capig-events.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ebd9ea7-a40e-53f8-9f73-c0a606bd9184",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "iwl.js",
+      "pattern": "[file:name = 'iwl.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
     }
   ]
 }

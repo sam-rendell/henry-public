@@ -11,7 +11,11 @@
       "name": "New macOS (crossplatform) sample",
       "published": "2026-06-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--17e75522-2bb3-56cb-a5aa-f01027f80b8e" ]
+      "object_refs": [
+        "indicator--17e75522-2bb3-56cb-a5aa-f01027f80b8e",
+        "indicator--ac1b5f0f-f988-5086-90a3-e1fd5ffe50fe",
+        "indicator--ba3ce3b5-444c-55bc-b77f-0f07b51c532c"
+      ]
     },
     {
       "type": "indicator",
@@ -21,6 +25,28 @@
       "modified": "2026-06-25T00:00:00.000Z",
       "name": "195.201.194.107",
       "pattern": "[ipv4-addr:value = '195.201.194.107']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac1b5f0f-f988-5086-90a3-e1fd5ffe50fe",
+      "created": "2026-06-25T00:00:00.000Z",
+      "modified": "2026-06-25T00:00:00.000Z",
+      "name": "f981d0470ff0c7afafe2d08e91a55c1e7a5bb35ca28803bbd349ec753789ce4f",
+      "pattern": "[file:hashes.'SHA-256' = 'f981d0470ff0c7afafe2d08e91a55c1e7a5bb35ca28803bbd349ec753789ce4f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba3ce3b5-444c-55bc-b77f-0f07b51c532c",
+      "created": "2026-06-25T00:00:00.000Z",
+      "modified": "2026-06-25T00:00:00.000Z",
+      "name": "https://huggingface.co/jpeek998/system-releases/resolve/main/MicrosoftSystem64-darwin-arm64",
+      "pattern": "[url:value = 'https://huggingface.co/jpeek998/system-releases/resolve/main/MicrosoftSystem64-darwin-arm64']",
       "pattern_type": "stix",
       "valid_from": "2026-06-25T00:00:00.000Z"
     }

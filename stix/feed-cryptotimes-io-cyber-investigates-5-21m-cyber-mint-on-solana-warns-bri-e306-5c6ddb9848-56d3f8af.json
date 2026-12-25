@@ -11,7 +11,44 @@
       "name": "Cyber Investigates 5.21M CYBER Mint on Solana, Warns Bridge Users",
       "published": "2026-11-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6d8c995d-478a-5cb4-bdba-df930cc7477f" ]
+      "object_refs": [
+        "indicator--6bc3cca6-4783-5200-865c-d287d4a1189b",
+        "indicator--f23dd37e-2a97-5098-94b0-e7b1a11a2a53",
+        "indicator--ce799381-ab65-5fd5-a38d-1500b32326cf"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6bc3cca6-4783-5200-865c-d287d4a1189b",
+      "created": "2026-11-21T00:00:00.000Z",
+      "modified": "2026-11-21T00:00:00.000Z",
+      "name": "0xaf32a9db0b0ac8eaa860a43a9d32a1c9277277cc",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xaf32a9db0b0ac8eaa860a43a9d32a1c9277277cc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f23dd37e-2a97-5098-94b0-e7b1a11a2a53",
+      "created": "2026-11-21T00:00:00.000Z",
+      "modified": "2026-11-21T00:00:00.000Z",
+      "name": "0xcb07992de144bdee56fdb66fff2454b43243b052",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xcb07992de144bdee56fdb66fff2454b43243b052']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce799381-ab65-5fd5-a38d-1500b32326cf",
+      "created": "2026-11-21T00:00:00.000Z",
+      "modified": "2026-11-21T00:00:00.000Z",
+      "name": "58ZgoAHMgfFPuzLkA6avW5nCh8vHibt1qDfCSvpPZvSo",
+      "pattern": "[x-cryptocurrency-wallet:address = '58ZgoAHMgfFPuzLkA6avW5nCh8vHibt1qDfCSvpPZvSo']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-21T00:00:00.000Z"
     }
   ]
 }

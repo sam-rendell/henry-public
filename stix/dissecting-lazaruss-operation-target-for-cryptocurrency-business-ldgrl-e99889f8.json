@@ -11,7 +11,56 @@
       "name": "Dissecting Lazarus's operation target for cryptocurrency business",
       "published": "2020-02-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--786e0841-8b03-5028-b2e4-e5966a2e89ea" ]
+      "object_refs": [
+        "indicator--0a397a4f-083e-5ffb-b753-71ce4ec7ede5",
+        "indicator--68a71289-7aea-59c1-a368-39b3c65cecee",
+        "indicator--2e4cfc31-4fc3-514e-9342-3b59b9fe8061",
+        "indicator--8590e3f9-df22-53a1-aa08-40c9e08af2ec"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a397a4f-083e-5ffb-b753-71ce4ec7ede5",
+      "created": "2020-02-05T00:00:00.000Z",
+      "modified": "2020-02-05T00:00:00.000Z",
+      "name": "iexplorer.exe",
+      "pattern": "[file:name = 'iexplorer.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68a71289-7aea-59c1-a368-39b3c65cecee",
+      "created": "2020-02-05T00:00:00.000Z",
+      "modified": "2020-02-05T00:00:00.000Z",
+      "name": "msctfp.dat",
+      "pattern": "[file:name = 'msctfp.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e4cfc31-4fc3-514e-9342-3b59b9fe8061",
+      "created": "2020-02-05T00:00:00.000Z",
+      "modified": "2020-02-05T00:00:00.000Z",
+      "name": "rasext.dll",
+      "pattern": "[file:name = 'rasext.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8590e3f9-df22-53a1-aa08-40c9e08af2ec",
+      "created": "2020-02-05T00:00:00.000Z",
+      "modified": "2020-02-05T00:00:00.000Z",
+      "name": "update.exe",
+      "pattern": "[file:name = 'update.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-02-05T00:00:00.000Z"
     }
   ]
 }

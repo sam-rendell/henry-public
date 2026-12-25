@@ -12,10 +12,34 @@
       "published": "2022-01-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--76bcf42d-3103-59bc-8503-19cf88267875",
+        "indicator--84d4fd72-b5a8-5b5c-9647-73bb4a3f7d21",
         "indicator--3a11b4ea-1d0a-5e26-aa9e-244b82bf4756",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76bcf42d-3103-59bc-8503-19cf88267875",
+      "created": "2022-01-26T00:00:00.000Z",
+      "modified": "2022-01-26T00:00:00.000Z",
+      "name": "03da25ae8b98ae05b2a18e61ebb88d08",
+      "pattern": "[file:hashes.MD5 = '03da25ae8b98ae05b2a18e61ebb88d08']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84d4fd72-b5a8-5b5c-9647-73bb4a3f7d21",
+      "created": "2022-01-26T00:00:00.000Z",
+      "modified": "2022-01-26T00:00:00.000Z",
+      "name": "accounts.nidnavercorp.cloudns.nz",
+      "pattern": "[domain-name:value = 'accounts.nidnavercorp.cloudns.nz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-26T00:00:00.000Z"
     },
     {
       "type": "indicator",

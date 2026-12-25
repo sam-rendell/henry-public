@@ -11,7 +11,56 @@
       "name": "Rekt - Factory Sealed",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ee974ca2-1a86-532a-84d1-2d768d0ed6d2" ]
+      "object_refs": [
+        "indicator--a5a7483a-771f-5e2b-87de-446c5722d836",
+        "indicator--724a64f6-e4c0-5366-af82-78e06ff3a3d3",
+        "indicator--6c58d7b2-030f-5f5b-a1b9-e8ca30ece7d0",
+        "indicator--54365995-eb0a-5034-bf5e-ddfdf0ea7bb8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5a7483a-771f-5e2b-87de-446c5722d836",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x381825deb972b3d0a031a9ce86902ac8b22df8f2",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x381825deb972b3d0a031a9ce86902ac8b22df8f2']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--724a64f6-e4c0-5366-af82-78e06ff3a3d3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "TEqZsE39aNXRnuTwrXJ9ooWMc87puuZxpK",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TEqZsE39aNXRnuTwrXJ9ooWMc87puuZxpK']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c58d7b2-030f-5f5b-a1b9-e8ca30ece7d0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "TWGHw7ZsDdXaP6Jw3vJgJ35FHKUvetBf3E",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TWGHw7ZsDdXaP6Jw3vJgJ35FHKUvetBf3E']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54365995-eb0a-5034-bf5e-ddfdf0ea7bb8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "b284a2542afed3f5e00a4f9370cae1a9675b94c29967d49d8c45819cb1d7686e",
+      "pattern": "[file:hashes.'SHA-256' = 'b284a2542afed3f5e00a4f9370cae1a9675b94c29967d49d8c45819cb1d7686e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

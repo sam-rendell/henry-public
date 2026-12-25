@@ -11,7 +11,56 @@
       "name": "Rekt - New Gold Protocol - Rekt",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--110be616-48b2-5a6c-ae5d-7c830055f863" ]
+      "object_refs": [
+        "indicator--74f4ddd8-d551-54b5-b345-58ab4fc734f7",
+        "indicator--d4fa2a78-3c0e-509c-bf71-653caa69f32b",
+        "indicator--e2a96398-4b2d-5d74-8269-61a3e748774b",
+        "indicator--2beb35a4-cde5-5c15-a29f-9d9f0a7475e0"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74f4ddd8-d551-54b5-b345-58ab4fc734f7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x0305ddd42887676ec593b39ace691b772eb3c876",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0305ddd42887676ec593b39ace691b772eb3c876']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4fa2a78-3c0e-509c-bf71-653caa69f32b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x31b80cf3b477948fb47a03aa5ecb8a9e30b99840e59af8959e5797c1ea4cd3a3",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x31b80cf3b477948fb47a03aa5ecb8a9e30b99840e59af8959e5797c1ea4cd3a3']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2a96398-4b2d-5d74-8269-61a3e748774b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x8618314270528e245fbbb6fba54e245bb61a8d47",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8618314270528e245fbbb6fba54e245bb61a8d47']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2beb35a4-cde5-5c15-a29f-9d9f0a7475e0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc2066e0dff1a8a042057387d7356ad7ced76ab90904baa1e0b5ecbc2434df8e1",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xc2066e0dff1a8a042057387d7356ad7ced76ab90904baa1e0b5ecbc2434df8e1']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

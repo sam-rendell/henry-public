@@ -11,7 +11,44 @@
       "name": "DeFi Lending Platform Lodestar Finance Loses $6.9M in Oracle Exploit",
       "published": "2022-12-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e68738c7-9451-5559-b7d2-9ea303919632" ]
+      "object_refs": [
+        "indicator--8d4dc878-6f42-5d13-8e91-ab9488caacd9",
+        "indicator--43c19c65-e812-50d4-8d63-c45a1bf9e589",
+        "indicator--2916f5cd-427b-5251-9f23-84e945ab6dd1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d4dc878-6f42-5d13-8e91-ab9488caacd9",
+      "created": "2022-12-12T00:00:00.000Z",
+      "modified": "2022-12-12T00:00:00.000Z",
+      "name": "0x0a62f4136db3d1a98e6874fce190cae96edec818",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0a62f4136db3d1a98e6874fce190cae96edec818']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43c19c65-e812-50d4-8d63-c45a1bf9e589",
+      "created": "2022-12-12T00:00:00.000Z",
+      "modified": "2022-12-12T00:00:00.000Z",
+      "name": "0x3da5e8a9c6eabd989f0bbe0aafc5da47784f6fa9",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3da5e8a9c6eabd989f0bbe0aafc5da47784f6fa9']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2916f5cd-427b-5251-9f23-84e945ab6dd1",
+      "created": "2022-12-12T00:00:00.000Z",
+      "modified": "2022-12-12T00:00:00.000Z",
+      "name": "0xdef9c01995860ea746cbe70076988ab124517a0a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdef9c01995860ea746cbe70076988ab124517a0a']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-12T00:00:00.000Z"
     }
   ]
 }

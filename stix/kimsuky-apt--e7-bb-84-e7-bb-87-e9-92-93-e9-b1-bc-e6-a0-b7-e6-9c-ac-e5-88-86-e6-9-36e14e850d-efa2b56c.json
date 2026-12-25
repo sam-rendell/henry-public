@@ -12,10 +12,82 @@
       "published": "2026-04-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ae04322a-0790-515b-84e4-72b769ce6a80",
+        "indicator--5513e569-b389-560d-9208-b12b8bac9bb4",
+        "indicator--f24dd5a9-b124-5c91-9c10-5a827d72d9e2",
+        "indicator--eedb3788-43ae-5242-9479-c9260fb58661",
+        "indicator--b3a40be4-cf56-5d7d-9113-d2618f0502d4",
+        "indicator--5ef3b1c1-949b-5bcb-8c03-99e551fd84b0",
         "indicator--3c0c4261-10be-57fa-ae67-35d21eea8d3d",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae04322a-0790-515b-84e4-72b769ce6a80",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "1.bat",
+      "pattern": "[file:name = '1.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5513e569-b389-560d-9208-b12b8bac9bb4",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "1.msi",
+      "pattern": "[file:name = '1.msi']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f24dd5a9-b124-5c91-9c10-5a827d72d9e2",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "103.67.196.25",
+      "pattern": "[ipv4-addr:value = '103.67.196.25']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eedb3788-43ae-5242-9479-c9260fb58661",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "41.ps1",
+      "pattern": "[file:name = '41.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3a40be4-cf56-5d7d-9113-d2618f0502d4",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "aaa.tmp",
+      "pattern": "[file:name = 'aaa.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ef3b1c1-949b-5bcb-8c03-99e551fd84b0",
+      "created": "2026-04-07T00:00:00.000Z",
+      "modified": "2026-04-07T00:00:00.000Z",
+      "name": "ant.vbe",
+      "pattern": "[file:name = 'ant.vbe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-07T00:00:00.000Z"
     },
     {
       "type": "indicator",

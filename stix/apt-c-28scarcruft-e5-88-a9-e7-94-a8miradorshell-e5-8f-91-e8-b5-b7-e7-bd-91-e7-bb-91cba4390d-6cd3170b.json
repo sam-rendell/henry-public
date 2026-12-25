@@ -11,7 +11,140 @@
       "name": "Security Warning: APT-C-28 (ScarCruft) Uses MiradorShell to Launch Cyberattacks",
       "published": "2026-02-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--fdffc48a-6c29-5be6-abb7-07d0570009ce" ]
+      "object_refs": [
+        "indicator--3410b445-4e40-5d5a-8615-c6787839fec3",
+        "indicator--eca75dd0-4804-58da-8577-1522026cf86e",
+        "indicator--8e4e7eda-e88a-55e4-b294-4a3482c1e81e",
+        "indicator--93731ed5-e9b5-50a9-82e3-42c4dc294f3d",
+        "indicator--c25b8b58-2e26-511f-bf78-e5c7ddd27585",
+        "indicator--4dbd119b-fb10-5cd2-9af4-affd9c9909da",
+        "indicator--e2f46940-bb80-53c0-bdb4-dc5b22d707ee",
+        "indicator--f36f5041-1514-5e53-a7e9-2abab4cc419f",
+        "indicator--e297a663-7458-5e8d-836f-57115fcc7a30",
+        "indicator--4a03bc04-f2a3-5024-8556-3370d07906ad",
+        "indicator--789aac82-1840-58e4-970c-9a006120efca"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3410b445-4e40-5d5a-8615-c6787839fec3",
+      "created": "2026-02-06T00:00:00.000Z",
+      "modified": "2026-02-06T00:00:00.000Z",
+      "name": "4692034cd157c417c3868b5033d0e0d7",
+      "pattern": "[file:hashes.MD5 = '4692034cd157c417c3868b5033d0e0d7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eca75dd0-4804-58da-8577-1522026cf86e",
+      "created": "2026-02-06T00:00:00.000Z",
+      "modified": "2026-02-06T00:00:00.000Z",
+      "name": "47cc83176cd36abf0b5624f33bcf044b8f880cf521689981f891e52fbb3dbfa3",
+      "pattern": "[file:hashes.'SHA-256' = '47cc83176cd36abf0b5624f33bcf044b8f880cf521689981f891e52fbb3dbfa3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e4e7eda-e88a-55e4-b294-4a3482c1e81e",
+      "created": "2026-02-06T00:00:00.000Z",
+      "modified": "2026-02-06T00:00:00.000Z",
+      "name": "65.21.182.178",
+      "pattern": "[ipv4-addr:value = '65.21.182.178']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93731ed5-e9b5-50a9-82e3-42c4dc294f3d",
+      "created": "2026-02-06T00:00:00.000Z",
+      "modified": "2026-02-06T00:00:00.000Z",
+      "name": "b13abdc5942a7eb8b6353e38aeb67e6d30ae87bd7ac9904b57b86c34876a29ae",
+      "pattern": "[file:hashes.'SHA-256' = 'b13abdc5942a7eb8b6353e38aeb67e6d30ae87bd7ac9904b57b86c34876a29ae']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c25b8b58-2e26-511f-bf78-e5c7ddd27585",
+      "created": "2026-02-06T00:00:00.000Z",
+      "modified": "2026-02-06T00:00:00.000Z",
+      "name": "ca1237bd33f61f77990d76a3df130ef5",
+      "pattern": "[file:hashes.MD5 = 'ca1237bd33f61f77990d76a3df130ef5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4dbd119b-fb10-5cd2-9af4-affd9c9909da",
+      "created": "2026-02-06T00:00:00.000Z",
+      "modified": "2026-02-06T00:00:00.000Z",
+      "name": "e4e7351cf3fc80e6f65c2226d1cafdb2",
+      "pattern": "[file:hashes.MD5 = 'e4e7351cf3fc80e6f65c2226d1cafdb2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2f46940-bb80-53c0-bdb4-dc5b22d707ee",
+      "created": "2026-02-06T00:00:00.000Z",
+      "modified": "2026-02-06T00:00:00.000Z",
+      "name": "f9945ddbfcb05ee49ba21d49e8087a18",
+      "pattern": "[file:hashes.MD5 = 'f9945ddbfcb05ee49ba21d49e8087a18']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f36f5041-1514-5e53-a7e9-2abab4cc419f",
+      "created": "2026-02-06T00:00:00.000Z",
+      "modified": "2026-02-06T00:00:00.000Z",
+      "name": "https://techcross-wne.com/include/plugin/snoopy/board/libs/ati.dat",
+      "pattern": "[url:value = 'https://techcross-wne.com/include/plugin/snoopy/board/libs/ati.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e297a663-7458-5e8d-836f-57115fcc7a30",
+      "created": "2026-02-06T00:00:00.000Z",
+      "modified": "2026-02-06T00:00:00.000Z",
+      "name": "https://techcross-wne.com/include/plugin/snoopy/board/libs/mrd.dat",
+      "pattern": "[url:value = 'https://techcross-wne.com/include/plugin/snoopy/board/libs/mrd.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a03bc04-f2a3-5024-8556-3370d07906ad",
+      "created": "2026-02-06T00:00:00.000Z",
+      "modified": "2026-02-06T00:00:00.000Z",
+      "name": "https://techcross-wne.com/include/plugin/snoopy/board/register.php",
+      "pattern": "[url:value = 'https://techcross-wne.com/include/plugin/snoopy/board/register.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--789aac82-1840-58e4-970c-9a006120efca",
+      "created": "2026-02-06T00:00:00.000Z",
+      "modified": "2026-02-06T00:00:00.000Z",
+      "name": "techcross-wne.com",
+      "pattern": "[domain-name:value = 'techcross-wne.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-06T00:00:00.000Z"
     }
   ]
 }

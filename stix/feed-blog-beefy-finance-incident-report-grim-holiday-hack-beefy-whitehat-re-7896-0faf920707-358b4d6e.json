@@ -11,7 +11,32 @@
       "name": "Incident Report: Grim Holiday Hack, Beefy Whitehat Response - Beefy",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3f7c6737-25d7-5ea5-99e1-5920fe8918d2" ]
+      "object_refs": [
+        "indicator--7c076303-dcec-5003-a5cd-e88a2b6f19b9",
+        "indicator--ca9068bc-75d9-5fd1-8bb0-f381aa2b9d8e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c076303-dcec-5003-a5cd-e88a2b6f19b9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x9c7c5af937f53340314ac244b39c96fe71fb646d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9c7c5af937f53340314ac244b39c96fe71fb646d']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca9068bc-75d9-5fd1-8bb0-f381aa2b9d8e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xdefc385d7038f391eb0063c2f7c238cfb55b206c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdefc385d7038f391eb0063c2f7c238cfb55b206c']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

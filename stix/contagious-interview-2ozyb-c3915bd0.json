@@ -12,10 +12,82 @@
       "published": "2025-10-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--25f3fb6e-8c00-58d8-bd75-97b676af0f30",
+        "indicator--f4cdb5e1-7579-5c6e-b332-6c832f679e8e",
+        "indicator--e9217cbc-b1f6-59b9-8542-d0bb8de78f0e",
+        "indicator--855fa812-57ad-57f7-9916-e5732c2e3489",
+        "indicator--3f008b11-3f45-50d4-abf2-d0901a3bc791",
+        "indicator--96d413a3-089c-5b5a-9076-6beba24bd9e9",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25f3fb6e-8c00-58d8-bd75-97b676af0f30",
+      "created": "2025-10-19T00:00:00.000Z",
+      "modified": "2025-10-19T00:00:00.000Z",
+      "name": "Update.vbs",
+      "pattern": "[file:name = 'Update.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4cdb5e1-7579-5c6e-b332-6c832f679e8e",
+      "created": "2025-10-19T00:00:00.000Z",
+      "modified": "2025-10-19T00:00:00.000Z",
+      "name": "cloud.sh",
+      "pattern": "[file:name = 'cloud.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9217cbc-b1f6-59b9-8542-d0bb8de78f0e",
+      "created": "2025-10-19T00:00:00.000Z",
+      "modified": "2025-10-19T00:00:00.000Z",
+      "name": "coremedia.sh",
+      "pattern": "[file:name = 'coremedia.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--855fa812-57ad-57f7-9916-e5732c2e3489",
+      "created": "2025-10-19T00:00:00.000Z",
+      "modified": "2025-10-19T00:00:00.000Z",
+      "name": "go_batch.bat",
+      "pattern": "[file:name = 'go_batch.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f008b11-3f45-50d4-abf2-d0901a3bc791",
+      "created": "2025-10-19T00:00:00.000Z",
+      "modified": "2025-10-19T00:00:00.000Z",
+      "name": "nvidia.js",
+      "pattern": "[file:name = 'nvidia.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96d413a3-089c-5b5a-9076-6beba24bd9e9",
+      "created": "2025-10-19T00:00:00.000Z",
+      "modified": "2025-10-19T00:00:00.000Z",
+      "name": "tier.net",
+      "pattern": "[domain-name:value = 'tier.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-19T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

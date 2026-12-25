@@ -13,8 +13,13 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--cbff565f-679f-5f97-b04d-9720fd5ed1a0",
+        "indicator--1bbd5e82-5964-5b85-b8a6-3deefccadc45",
+        "indicator--2267cd3f-0c7b-571b-94ab-5e9735c033b9",
+        "indicator--098acca9-8906-5315-bb8b-7907d939acd9",
+        "indicator--abc5657f-a8af-5e91-9816-f8c4c5413264",
         "indicator--40bad034-55ec-5773-9c21-c5d8c9f83878",
         "indicator--8bdae941-f535-5bc3-b898-9d39a3c49821",
+        "indicator--f694f3e6-0fce-5f14-805a-9eef16ccb56d",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
     },
@@ -26,6 +31,50 @@
       "modified": "2026-09-22T00:00:00.000Z",
       "name": "0xad02b5cde693529d3bda0266299501ad0193036c",
       "pattern": "[x-cryptocurrency-wallet:address = '0xad02b5cde693529d3bda0266299501ad0193036c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bbd5e82-5964-5b85-b8a6-3deefccadc45",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "5f892a5424e88a21a3eb3d7f82ebf04d8ac31cdb19ada25153be4165df977d0f",
+      "pattern": "[file:hashes.'SHA-256' = '5f892a5424e88a21a3eb3d7f82ebf04d8ac31cdb19ada25153be4165df977d0f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2267cd3f-0c7b-571b-94ab-5e9735c033b9",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "ab01686d87565250fc4989faddb877d793667b07ec217a61cbd798f5695d62f5",
+      "pattern": "[file:hashes.'SHA-256' = 'ab01686d87565250fc4989faddb877d793667b07ec217a61cbd798f5695d62f5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--098acca9-8906-5315-bb8b-7907d939acd9",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "b9966e3762e9a0d5d263b8cb3cca07294f81af9714d40ddf4628cb85d74e8ad5",
+      "pattern": "[file:hashes.'SHA-256' = 'b9966e3762e9a0d5d263b8cb3cca07294f81af9714d40ddf4628cb85d74e8ad5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abc5657f-a8af-5e91-9816-f8c4c5413264",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "btreex.sql",
+      "pattern": "[file:name = 'btreex.sql']",
       "pattern_type": "stix",
       "valid_from": "2026-09-22T00:00:00.000Z"
     },
@@ -48,6 +97,17 @@
       "modified": "2026-09-22T00:00:00.000Z",
       "name": "gogets.dev",
       "pattern": "[domain-name:value = 'gogets.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f694f3e6-0fce-5f14-805a-9eef16ccb56d",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "import-resource.sqlite3",
+      "pattern": "[file:name = 'import-resource.sqlite3']",
       "pattern_type": "stix",
       "valid_from": "2026-09-22T00:00:00.000Z"
     },

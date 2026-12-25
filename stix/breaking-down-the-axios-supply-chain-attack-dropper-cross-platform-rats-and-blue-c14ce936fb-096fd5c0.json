@@ -21,6 +21,7 @@
         "indicator--9485c556-7742-5ad1-886f-532cfe61dd40",
         "indicator--b6c2e1ba-d3aa-5ce3-93a3-7b94a586112e",
         "indicator--b0261f7d-62a8-5cad-b06a-ec1f224058fd",
+        "indicator--ad03755d-7719-58a0-8e9e-ea37e8e60f62",
         "indicator--5c261114-19b0-545c-bf37-3a5e19a54739",
         "indicator--fec2aac3-52ff-5aff-bfc6-5b7ed6ef383c",
         "indicator--2d3e4683-cf85-59c8-a646-61c06912c652",
@@ -31,7 +32,10 @@
         "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
         "indicator--0db5a78d-87bf-5695-9184-f909810d4159",
         "indicator--66666eb1-f97b-5aa4-994e-b8991866ad5d",
+        "indicator--712e9e62-5af0-5824-86bf-22c32cc141c7",
         "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+        "indicator--2d5cabdf-c328-53f9-8d5f-2fefb5828cb8",
+        "indicator--e5347a8a-9a6a-56ff-861f-118d81f0ba99",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -132,6 +136,17 @@
       "modified": "2026-04-01T00:00:00.000Z",
       "name": "617b67a8e1210e4fc87c92d1d1da45a2f311c08d26e89b12307cf583c900d101",
       "pattern": "[file:hashes.'SHA-256' = '617b67a8e1210e4fc87c92d1d1da45a2f311c08d26e89b12307cf583c900d101']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad03755d-7719-58a0-8e9e-ea37e8e60f62",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "7c29f4cf2ea91ef05018d5aa5399bf23ed3120eb",
+      "pattern": "[file:hashes.'SHA-1' = '7c29f4cf2ea91ef05018d5aa5399bf23ed3120eb']",
       "pattern_type": "stix",
       "valid_from": "2026-04-01T00:00:00.000Z"
     },
@@ -248,11 +263,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--712e9e62-5af0-5824-86bf-22c32cc141c7",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "package.md",
+      "pattern": "[file:name = 'package.md']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
       "created": "2026-04-01T00:00:00.000Z",
       "modified": "2026-04-01T00:00:00.000Z",
       "name": "sfrclak.com",
       "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d5cabdf-c328-53f9-8d5f-2fefb5828cb8",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "system.bat",
+      "pattern": "[file:name = 'system.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5347a8a-9a6a-56ff-861f-118d81f0ba99",
+      "created": "2026-04-01T00:00:00.000Z",
+      "modified": "2026-04-01T00:00:00.000Z",
+      "name": "wt.exe",
+      "pattern": "[file:name = 'wt.exe']",
       "pattern_type": "stix",
       "valid_from": "2026-04-01T00:00:00.000Z"
     },

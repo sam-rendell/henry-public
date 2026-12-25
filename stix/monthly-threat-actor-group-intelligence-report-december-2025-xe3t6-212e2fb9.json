@@ -12,8 +12,56 @@
       "published": "2026-01-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ab747ea0-7b86-5361-a112-9a9d019ea48d",
+        "indicator--4a57d060-c656-5cb5-a14a-eff904b8a598",
+        "indicator--9a1ab714-6380-5b94-9b9b-be1bceab5801",
+        "indicator--e0fa1660-2c9a-5029-8889-574251b90b92",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab747ea0-7b86-5361-a112-9a9d019ea48d",
+      "created": "2026-01-15T00:00:00.000Z",
+      "modified": "2026-01-15T00:00:00.000Z",
+      "name": "185.235.137.90",
+      "pattern": "[ipv4-addr:value = '185.235.137.90']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a57d060-c656-5cb5-a14a-eff904b8a598",
+      "created": "2026-01-15T00:00:00.000Z",
+      "modified": "2026-01-15T00:00:00.000Z",
+      "name": "EdgeService.dll",
+      "pattern": "[file:name = 'EdgeService.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a1ab714-6380-5b94-9b9b-be1bceab5801",
+      "created": "2026-01-15T00:00:00.000Z",
+      "modified": "2026-01-15T00:00:00.000Z",
+      "name": "lionsdenim.xyz",
+      "pattern": "[domain-name:value = 'lionsdenim.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0fa1660-2c9a-5029-8889-574251b90b92",
+      "created": "2026-01-15T00:00:00.000Z",
+      "modified": "2026-01-15T00:00:00.000Z",
+      "name": "www.mydropboxbackup.com",
+      "pattern": "[domain-name:value = 'www.mydropboxbackup.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-15T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

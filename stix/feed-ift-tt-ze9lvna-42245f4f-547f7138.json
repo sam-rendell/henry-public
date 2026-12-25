@@ -13,6 +13,15 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--7f7af66f-a1bd-5b3f-b685-5f06f59ff9e9",
+        "indicator--f19e9796-83d3-54f0-a3a4-33a28f76454a",
+        "indicator--a7b4cf96-4b3d-5a00-8eee-140bd167b368",
+        "indicator--fc6c2739-934a-5047-becc-566f0efce258",
+        "indicator--a1856c86-3898-5173-b39c-9c66def06506",
+        "indicator--aa591a5d-5cbb-5574-bf4a-aad530f1ec4e",
+        "indicator--93053931-8dcb-585d-b3d6-eba49a2177d4",
+        "indicator--72507b05-f336-5100-8e32-95611326ae3c",
+        "indicator--d47cffd7-29db-547e-80b1-7dce8b428646",
+        "indicator--123194f9-ee8d-520c-8696-0c5ba745dfd8",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
@@ -25,6 +34,105 @@
       "modified": "2026-03-11T00:00:00.000Z",
       "name": "192.161.60.132",
       "pattern": "[ipv4-addr:value = '192.161.60.132']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f19e9796-83d3-54f0-a3a4-33a28f76454a",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "cctest.kk5yuzmev2qbgulz.com",
+      "pattern": "[domain-name:value = 'cctest.kk5yuzmev2qbgulz.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7b4cf96-4b3d-5a00-8eee-140bd167b368",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "friday.stark-industries.solutions",
+      "pattern": "[domain-name:value = 'friday.stark-industries.solutions']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc6c2739-934a-5047-becc-566f0efce258",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "https://gy4q3fpx3gh77gw.kk5yuzmev2qbgulz.com/#/domin/list",
+      "pattern": "[url:value = 'https://gy4q3fpx3gh77gw.kk5yuzmev2qbgulz.com/#/domin/list']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1856c86-3898-5173-b39c-9c66def06506",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "https://vision.stark-industries.solutions/auth/login",
+      "pattern": "[url:value = 'https://vision.stark-industries.solutions/auth/login']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa591a5d-5cbb-5574-bf4a-aad530f1ec4e",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "https://www.mediafire.com/file/gflsp6ovigjnvms/@#Full_Istaller_Pc_Setup_2024_PaSSW%E1%B9%8FrD^$.zip/file",
+      "pattern": "[url:value = 'https://www.mediafire.com/file/gflsp6ovigjnvms/@#Full_Istaller_Pc_Setup_2024_PaSSW%E1%B9%8FrD^$.zip/file']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93053931-8dcb-585d-b3d6-eba49a2177d4",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "kk5yuzmev2qbgulz.com",
+      "pattern": "[domain-name:value = 'kk5yuzmev2qbgulz.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72507b05-f336-5100-8e32-95611326ae3c",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "polyfillcache.com",
+      "pattern": "[domain-name:value = 'polyfillcache.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d47cffd7-29db-547e-80b1-7dce8b428646",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "t2.funnull.host",
+      "pattern": "[domain-name:value = 't2.funnull.host']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--123194f9-ee8d-520c-8696-0c5ba745dfd8",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "vision.stark-industries.solutions",
+      "pattern": "[domain-name:value = 'vision.stark-industries.solutions']",
       "pattern_type": "stix",
       "valid_from": "2026-03-11T00:00:00.000Z"
     },

@@ -14,6 +14,7 @@
       "object_refs": [
         "indicator--3de3fc48-7fbc-54b5-8e95-d06c9a825610",
         "indicator--d1fb0448-364b-545d-8391-c7778d268acd",
+        "indicator--41863253-d1ab-5a3a-9ece-5dc334768899",
         "indicator--01ad95e0-0c50-521b-aeff-24bf620ce693",
         "indicator--f369f5fd-1d38-5c3f-aef5-0ab7f602e45a",
         "indicator--c204f3f4-e775-580e-81d8-aaecff03acb8",
@@ -24,6 +25,9 @@
         "indicator--cd295b9a-575d-5ae6-b851-2636d72e3aec",
         "indicator--ad749caf-1b79-539f-97eb-8853ab8e8fae",
         "indicator--d1f81478-e27e-5e3c-9575-0156f5c5708c",
+        "indicator--7a020c0b-eddc-5f89-8c2c-d99f3fde4581",
+        "indicator--0bc48f8e-2453-5608-90b3-b22c1c2bfef6",
+        "indicator--3ef2fe3b-b835-5d4b-bf84-87cccaa59d8c",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
@@ -48,6 +52,17 @@
       "modified": "2024-01-19T00:00:00.000Z",
       "name": "1bdf2e0bf8671f1993cd65ed37bbb148",
       "pattern": "[file:hashes.MD5 = '1bdf2e0bf8671f1993cd65ed37bbb148']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41863253-d1ab-5a3a-9ece-5dc334768899",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "420a13202d271babc32bf8259cdaddf3",
+      "pattern": "[file:hashes.MD5 = '420a13202d271babc32bf8259cdaddf3']",
       "pattern_type": "stix",
       "valid_from": "2024-01-19T00:00:00.000Z"
     },
@@ -158,6 +173,39 @@
       "modified": "2024-01-19T00:00:00.000Z",
       "name": "https://blockchain-newtech.com/download/download.asp",
       "pattern": "[url:value = 'https://blockchain-newtech.com/download/download.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a020c0b-eddc-5f89-8c2c-d99f3fde4581",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "https://codevexillium.org/image/download/download.asp",
+      "pattern": "[url:value = 'https://codevexillium.org/image/download/download.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0bc48f8e-2453-5608-90b3-b22c1c2bfef6",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "thumbcache_512.db",
+      "pattern": "[file:name = 'thumbcache_512.db']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ef2fe3b-b835-5d4b-bf84-87cccaa59d8c",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "usrgroup.dat",
+      "pattern": "[file:name = 'usrgroup.dat']",
       "pattern_type": "stix",
       "valid_from": "2024-01-19T00:00:00.000Z"
     },

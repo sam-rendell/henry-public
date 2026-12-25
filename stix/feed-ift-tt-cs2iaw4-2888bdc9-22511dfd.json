@@ -11,7 +11,56 @@
       "name": "SSD Advisory &#8211; Multiple Foscam X5 Vulnerabilities",
       "published": "2025-05-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8c33a754-7e0a-5e2e-85b2-f309fa48ebbe" ]
+      "object_refs": [
+        "indicator--74f71343-0438-551f-842f-6f20356ac993",
+        "indicator--a62cc074-86d3-5730-9e2e-43de07ef8951",
+        "indicator--c5399c54-70c3-5c7c-a438-67b2cc262ce2",
+        "indicator--0628204b-1171-5b1c-b9a4-03948b468e35"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74f71343-0438-551f-842f-6f20356ac993",
+      "created": "2025-05-20T00:00:00.000Z",
+      "modified": "2025-05-20T00:00:00.000Z",
+      "name": "dbe94cbf5c33b7c24e270ad1dc4073f1",
+      "pattern": "[file:hashes.MD5 = 'dbe94cbf5c33b7c24e270ad1dc4073f1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a62cc074-86d3-5730-9e2e-43de07ef8951",
+      "created": "2025-05-20T00:00:00.000Z",
+      "modified": "2025-05-20T00:00:00.000Z",
+      "name": "ooisbhsvtfinifuogmenm57t63x9uxbs1.oast.fun",
+      "pattern": "[domain-name:value = 'ooisbhsvtfinifuogmenm57t63x9uxbs1.oast.fun']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5399c54-70c3-5c7c-a438-67b2cc262ce2",
+      "created": "2025-05-20T00:00:00.000Z",
+      "modified": "2025-05-20T00:00:00.000Z",
+      "name": "xpl_UDTMediaServer_id_0x72_null_byte.py",
+      "pattern": "[file:name = 'xpl_UDTMediaServer_id_0x72_null_byte.py']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0628204b-1171-5b1c-b9a4-03948b468e35",
+      "created": "2025-05-20T00:00:00.000Z",
+      "modified": "2025-05-20T00:00:00.000Z",
+      "name": "xpl_UDTMediaServer_id_0xC.py",
+      "pattern": "[file:name = 'xpl_UDTMediaServer_id_0xC.py']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-20T00:00:00.000Z"
     }
   ]
 }

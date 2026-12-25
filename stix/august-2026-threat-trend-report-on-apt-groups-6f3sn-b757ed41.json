@@ -12,11 +12,23 @@
       "published": "2026-09-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--3326d7f1-5901-5dc1-b32e-96db52fd6cfe",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3326d7f1-5901-5dc1-b32e-96db52fd6cfe",
+      "created": "2026-09-18T00:00:00.000Z",
+      "modified": "2026-09-18T00:00:00.000Z",
+      "name": "webhook.site",
+      "pattern": "[domain-name:value = 'webhook.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-18T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

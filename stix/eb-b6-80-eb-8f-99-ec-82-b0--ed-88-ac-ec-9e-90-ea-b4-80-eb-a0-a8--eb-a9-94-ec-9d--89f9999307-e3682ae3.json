@@ -12,12 +12,48 @@
       "published": "2020-05-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--9254cce9-b877-59c5-a06d-0544926f4ed9",
+        "indicator--e517fbcb-a204-5c92-bfac-4d3858e24af7",
+        "indicator--8fac5d4b-39cd-5bd5-a880-670eaab6e228",
         "indicator--de2c262c-0140-5ab9-a29a-459dd9675133",
         "indicator--af5e0c20-b48c-5dc0-984c-37ed85476a6e",
         "indicator--37efac4e-8ac3-5e86-b08f-bed95a0f7861",
         "indicator--5172e942-efc6-5924-862e-78556256053e",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9254cce9-b877-59c5-a06d-0544926f4ed9",
+      "created": "2020-05-25T00:00:00.000Z",
+      "modified": "2020-05-25T00:00:00.000Z",
+      "name": "51.81.21.96",
+      "pattern": "[ipv4-addr:value = '51.81.21.96']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e517fbcb-a204-5c92-bfac-4d3858e24af7",
+      "created": "2020-05-25T00:00:00.000Z",
+      "modified": "2020-05-25T00:00:00.000Z",
+      "name": "f330fd818cbe3bb27173d6829341645830784c153ea4c58220c9e87074a9a8bf",
+      "pattern": "[file:hashes.'SHA-256' = 'f330fd818cbe3bb27173d6829341645830784c153ea4c58220c9e87074a9a8bf']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fac5d4b-39cd-5bd5-a880-670eaab6e228",
+      "created": "2020-05-25T00:00:00.000Z",
+      "modified": "2020-05-25T00:00:00.000Z",
+      "name": "fb62b1ef85a58b7a9f04d016fbe616f5",
+      "pattern": "[file:hashes.MD5 = 'fb62b1ef85a58b7a9f04d016fbe616f5']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-25T00:00:00.000Z"
     },
     {
       "type": "indicator",

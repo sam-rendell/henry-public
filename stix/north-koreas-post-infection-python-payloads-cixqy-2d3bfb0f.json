@@ -12,9 +12,93 @@
       "published": "2024-04-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--22b2a94c-14df-5542-bd81-81ec9e0a0b38",
+        "indicator--db7c1950-b79e-5e6f-81ee-adbf1e7cf641",
+        "indicator--6e06abcb-5894-5220-9b86-43c8ce047263",
+        "indicator--a4e73ee6-e1de-50f7-ac4b-ee7df5fedac1",
+        "indicator--7f425b05-cef3-54a7-959a-1793b1508dd7",
+        "indicator--01d0d1a9-c258-54b0-aeaa-4939d721bf93",
+        "indicator--17ccb6c5-441e-5f74-a8f0-fcb961fe7af3",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22b2a94c-14df-5542-bd81-81ec9e0a0b38",
+      "created": "2024-04-03T00:00:00.000Z",
+      "modified": "2024-04-03T00:00:00.000Z",
+      "name": ".n2",
+      "pattern": "[file:name = '.n2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db7c1950-b79e-5e6f-81ee-adbf1e7cf641",
+      "created": "2024-04-03T00:00:00.000Z",
+      "modified": "2024-04-03T00:00:00.000Z",
+      "name": "72400a957654371be9363fdd2753ffea8f240a8b3e6e03edc116f8da96fa3ce4",
+      "pattern": "[file:hashes.'SHA-256' = '72400a957654371be9363fdd2753ffea8f240a8b3e6e03edc116f8da96fa3ce4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e06abcb-5894-5220-9b86-43c8ce047263",
+      "created": "2024-04-03T00:00:00.000Z",
+      "modified": "2024-04-03T00:00:00.000Z",
+      "name": "8b2f2fad1d1f1e6ad915ea2224dd9f8544edf4aaf910ab9b3a3112cc5806f16d",
+      "pattern": "[file:hashes.'SHA-256' = '8b2f2fad1d1f1e6ad915ea2224dd9f8544edf4aaf910ab9b3a3112cc5806f16d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4e73ee6-e1de-50f7-ac4b-ee7df5fedac1",
+      "created": "2024-04-03T00:00:00.000Z",
+      "modified": "2024-04-03T00:00:00.000Z",
+      "name": "Frontend.zip",
+      "pattern": "[file:name = 'Frontend.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f425b05-cef3-54a7-959a-1793b1508dd7",
+      "created": "2024-04-03T00:00:00.000Z",
+      "modified": "2024-04-03T00:00:00.000Z",
+      "name": "Login.db",
+      "pattern": "[file:name = 'Login.db']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01d0d1a9-c258-54b0-aeaa-4939d721bf93",
+      "created": "2024-04-03T00:00:00.000Z",
+      "modified": "2024-04-03T00:00:00.000Z",
+      "name": "ba47df4e0cccdff1c6e81b7a9e347ac094efc8c94caab3f53ed0bd32d0293bf0",
+      "pattern": "[file:hashes.'SHA-256' = 'ba47df4e0cccdff1c6e81b7a9e347ac094efc8c94caab3f53ed0bd32d0293bf0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17ccb6c5-441e-5f74-a8f0-fcb961fe7af3",
+      "created": "2024-04-03T00:00:00.000Z",
+      "modified": "2024-04-03T00:00:00.000Z",
+      "name": "webdata.db",
+      "pattern": "[file:name = 'webdata.db']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-03T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

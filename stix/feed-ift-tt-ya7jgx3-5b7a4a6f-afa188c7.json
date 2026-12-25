@@ -11,7 +11,68 @@
       "name": "SSD Advisory &#8211; File History Service (fhsvc.dll) Elevation of Privilege",
       "published": "2023-08-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--90e67602-714b-55ad-9666-971573b202bf" ]
+      "object_refs": [
+        "indicator--2d0d9dca-f5ee-58b0-8108-962b11dc5f03",
+        "indicator--98bc4ee7-6a86-5717-89ff-1b69b0b0ee97",
+        "indicator--37359e90-375c-5472-a2aa-c2a81bdf63f2",
+        "indicator--82dcf0f4-b3dc-5aea-989b-b3d6f96ff2c6",
+        "indicator--6531f005-8d5f-5636-a678-031adf6cdb35"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d0d9dca-f5ee-58b0-8108-962b11dc5f03",
+      "created": "2023-08-31T00:00:00.000Z",
+      "modified": "2023-08-31T00:00:00.000Z",
+      "name": "Test.exe",
+      "pattern": "[file:name = 'Test.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98bc4ee7-6a86-5717-89ff-1b69b0b0ee97",
+      "created": "2023-08-31T00:00:00.000Z",
+      "modified": "2023-08-31T00:00:00.000Z",
+      "name": "fhcfg.dll",
+      "pattern": "[file:name = 'fhcfg.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37359e90-375c-5472-a2aa-c2a81bdf63f2",
+      "created": "2023-08-31T00:00:00.000Z",
+      "modified": "2023-08-31T00:00:00.000Z",
+      "name": "manifest.manifest",
+      "pattern": "[file:name = 'manifest.manifest']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82dcf0f4-b3dc-5aea-989b-b3d6f96ff2c6",
+      "created": "2023-08-31T00:00:00.000Z",
+      "modified": "2023-08-31T00:00:00.000Z",
+      "name": "msasn1.dll",
+      "pattern": "[file:name = 'msasn1.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6531f005-8d5f-5636-a678-031adf6cdb35",
+      "created": "2023-08-31T00:00:00.000Z",
+      "modified": "2023-08-31T00:00:00.000Z",
+      "name": "test.manifest",
+      "pattern": "[file:name = 'test.manifest']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-31T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,80 @@
       "name": "Trigona Ransomware Attacking MS-SQL Servers",
       "published": "2023-04-09T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6d95ba39-be8e-599c-85b1-23772be250d6" ]
+      "object_refs": [
+        "indicator--249daee5-d2ad-5927-881f-2cf799ab726f",
+        "indicator--356c0c83-4e5a-5f27-9e16-a835fbe4f8a1",
+        "indicator--c08b4ba7-6f33-5e89-b14f-d65e0bdb1356",
+        "indicator--7c485439-d9a2-5f7a-87ae-52e5c1801533",
+        "indicator--9f22f17d-3122-5f27-ba91-8714228bc4dc",
+        "indicator--7a83a9e6-6250-5b9d-985b-43b4f7421d57"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--249daee5-d2ad-5927-881f-2cf799ab726f",
+      "created": "2023-04-09T00:00:00.000Z",
+      "modified": "2023-04-09T00:00:00.000Z",
+      "name": "SVCHOST.exe",
+      "pattern": "[file:name = 'SVCHOST.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--356c0c83-4e5a-5f27-9e16-a835fbe4f8a1",
+      "created": "2023-04-09T00:00:00.000Z",
+      "modified": "2023-04-09T00:00:00.000Z",
+      "name": "evilclr.dll",
+      "pattern": "[file:name = 'evilclr.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c08b4ba7-6f33-5e89-b14f-d65e0bdb1356",
+      "created": "2023-04-09T00:00:00.000Z",
+      "modified": "2023-04-09T00:00:00.000Z",
+      "name": "how_to_decrypt.hta",
+      "pattern": "[file:name = 'how_to_decrypt.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c485439-d9a2-5f7a-87ae-52e5c1801533",
+      "created": "2023-04-09T00:00:00.000Z",
+      "modified": "2023-04-09T00:00:00.000Z",
+      "name": "http://3x55o3u2b7cjs54eifja5m3ottxntlubhjzt6k6htp5nrocjmsxxh7ad.onion/",
+      "pattern": "[url:value = 'http://3x55o3u2b7cjs54eifja5m3ottxntlubhjzt6k6htp5nrocjmsxxh7ad.onion/']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f22f17d-3122-5f27-ba91-8714228bc4dc",
+      "created": "2023-04-09T00:00:00.000Z",
+      "modified": "2023-04-09T00:00:00.000Z",
+      "name": "svchost.bat",
+      "pattern": "[file:name = 'svchost.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a83a9e6-6250-5b9d-985b-43b4f7421d57",
+      "created": "2023-04-09T00:00:00.000Z",
+      "modified": "2023-04-09T00:00:00.000Z",
+      "name": "svcservice.exe",
+      "pattern": "[file:name = 'svcservice.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-09T00:00:00.000Z"
     }
   ]
 }

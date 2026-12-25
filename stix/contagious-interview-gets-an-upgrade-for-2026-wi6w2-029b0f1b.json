@@ -12,10 +12,59 @@
       "published": "2026-01-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--1e91d5aa-689e-5343-b22f-c88fc79db7ef",
+        "indicator--7c4b4b69-3b60-5978-b2b8-4e25e54aa5ef",
+        "indicator--108c2486-9fd8-5218-8fc6-06045ea7f791",
+        "indicator--0a777c22-6d57-5df9-902c-da06d76beda6",
         "indicator--dc4371ec-6951-535b-95eb-c1241f30b8ba",
         "indicator--2ea8d97f-7237-5816-bcb2-c49a7a65a0d9",
-        "indicator--aabd1eba-39ae-5769-ae96-dc787da5fa9e"
+        "indicator--aabd1eba-39ae-5769-ae96-dc787da5fa9e",
+        "indicator--63c576f2-5666-5fd9-af01-ea49d5b8a9e4"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e91d5aa-689e-5343-b22f-c88fc79db7ef",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "153e2f27e035252d5f7ace69948e80b2",
+      "pattern": "[file:hashes.MD5 = '153e2f27e035252d5f7ace69948e80b2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c4b4b69-3b60-5978-b2b8-4e25e54aa5ef",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "1c8c1a693209c310e9089eb2d5713dc00e8d19f335bde34c68f6e30bccfbe781",
+      "pattern": "[file:hashes.'SHA-256' = '1c8c1a693209c310e9089eb2d5713dc00e8d19f335bde34c68f6e30bccfbe781']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--108c2486-9fd8-5218-8fc6-06045ea7f791",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "5a2c042b086a475dca4c7dcec62693c1",
+      "pattern": "[file:hashes.MD5 = '5a2c042b086a475dca4c7dcec62693c1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a777c22-6d57-5df9-902c-da06d76beda6",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "699cd6c292b8a5933dabee63c74a9a3069ed6432c3433ab945ab46fe816d9e2c",
+      "pattern": "[file:hashes.'SHA-256' = '699cd6c292b8a5933dabee63c74a9a3069ed6432c3433ab945ab46fe816d9e2c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-20T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -47,6 +96,17 @@
       "modified": "2026-01-20T00:00:00.000Z",
       "name": "eba9fdb2f077f9a3e14cf428162b967b5e6c189db19c33c5b11601efcd02b3d3",
       "pattern": "[file:hashes.'SHA-256' = 'eba9fdb2f077f9a3e14cf428162b967b5e6c189db19c33c5b11601efcd02b3d3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63c576f2-5666-5fd9-af01-ea49d5b8a9e4",
+      "created": "2026-01-20T00:00:00.000Z",
+      "modified": "2026-01-20T00:00:00.000Z",
+      "name": "https://api.npoint.io/9d94ec6053e75dbd933e",
+      "pattern": "[url:value = 'https://api.npoint.io/9d94ec6053e75dbd933e']",
       "pattern_type": "stix",
       "valid_from": "2026-01-20T00:00:00.000Z"
     }

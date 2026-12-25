@@ -13,6 +13,8 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--a2d16607-1718-5d75-b3b7-0a5fcde10426",
+        "indicator--48d08434-1779-554b-95af-45c82739c2a3",
+        "indicator--d5371d84-db38-5187-b4d8-434835ecfea6",
         "indicator--3cad963f-2ad4-5b45-bf0b-aabe5ab3d0f4",
         "indicator--2cb0f21f-9bbe-534e-9788-19e3696053c0",
         "indicator--d41a298c-80fc-5955-a9cf-f33d772e8c8b",
@@ -22,8 +24,10 @@
         "indicator--be840fcf-7243-570e-a259-e39ecd0aede8",
         "indicator--f10b4b16-685b-504e-82ec-e2495c58da55",
         "indicator--8ee1285d-d4d3-5255-b617-2adba8286c7f",
+        "indicator--933c329e-30d6-591a-a16c-99013e5824f6",
         "indicator--fd9ada8d-5372-5dc2-b20a-fc80c9c95c1c",
         "indicator--64e80379-7c26-59f8-8528-00d4fb68bc62",
+        "indicator--96da246e-b02d-582f-9556-1f95382e85f7",
         "indicator--d78f0dea-8e1d-5d66-9f03-e4a79e1e8453",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
@@ -37,6 +41,28 @@
       "modified": "2025-12-04T00:00:00.000Z",
       "name": "194.33.45.162",
       "pattern": "[ipv4-addr:value = '194.33.45.162']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48d08434-1779-554b-95af-45c82739c2a3",
+      "created": "2025-12-04T00:00:00.000Z",
+      "modified": "2025-12-04T00:00:00.000Z",
+      "name": "Email:jacksonkidd216@gmail.com",
+      "pattern": "[email-addr:value = 'Email:jacksonkidd216@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5371d84-db38-5187-b4d8-434835ecfea6",
+      "created": "2025-12-04T00:00:00.000Z",
+      "modified": "2025-12-04T00:00:00.000Z",
+      "name": "Email:kamaunjoroge296@gmail.com",
+      "pattern": "[email-addr:value = 'Email:kamaunjoroge296@gmail.com']",
       "pattern_type": "stix",
       "valid_from": "2025-12-04T00:00:00.000Z"
     },
@@ -142,6 +168,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--933c329e-30d6-591a-a16c-99013e5824f6",
+      "created": "2025-12-04T00:00:00.000Z",
+      "modified": "2025-12-04T00:00:00.000Z",
+      "name": "https://www.linkedin.com/in/jackson-kidd-1680b2339/",
+      "pattern": "[url:value = 'https://www.linkedin.com/in/jackson-kidd-1680b2339/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--fd9ada8d-5372-5dc2-b20a-fc80c9c95c1c",
       "created": "2025-12-04T00:00:00.000Z",
       "modified": "2025-12-04T00:00:00.000Z",
@@ -158,6 +195,17 @@
       "modified": "2025-12-04T00:00:00.000Z",
       "name": "kamaunjoroge296@gmail.com",
       "pattern": "[email-addr:value = 'kamaunjoroge296@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96da246e-b02d-582f-9556-1f95382e85f7",
+      "created": "2025-12-04T00:00:00.000Z",
+      "modified": "2025-12-04T00:00:00.000Z",
+      "name": "remoting_start_host.exe",
+      "pattern": "[file:name = 'remoting_start_host.exe']",
       "pattern_type": "stix",
       "valid_from": "2025-12-04T00:00:00.000Z"
     },

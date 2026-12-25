@@ -15,7 +15,11 @@
         "indicator--48c42c26-e3e6-5423-b0a9-20d316ede850",
         "indicator--0af8bc81-19eb-558e-83d8-c8e69181e7de",
         "indicator--c1d568fc-4848-5da3-8586-ac2cae687c7b",
+        "indicator--85d96f02-5566-5d77-96ba-080e3d4941d0",
         "indicator--6d3c460c-d8b7-5635-9ed9-6bb9bcbb0e62",
+        "indicator--e62c5958-299f-5937-9b76-36f3faec1184",
+        "indicator--7c969a03-ff08-5896-b878-4bafcea924fe",
+        "indicator--2d1a92ae-a89d-5e11-8892-255e5f69e4d3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -56,11 +60,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--85d96f02-5566-5d77-96ba-080e3d4941d0",
+      "created": "2023-05-21T00:00:00.000Z",
+      "modified": "2023-05-21T00:00:00.000Z",
+      "name": "http://45.58.52.82/cl.exe",
+      "pattern": "[url:value = 'http://45.58.52.82/cl.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--6d3c460c-d8b7-5635-9ed9-6bb9bcbb0e62",
       "created": "2023-05-21T00:00:00.000Z",
       "modified": "2023-05-21T00:00:00.000Z",
       "name": "http://45.58.52.82/up.dat",
       "pattern": "[url:value = 'http://45.58.52.82/up.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e62c5958-299f-5937-9b76-36f3faec1184",
+      "created": "2023-05-21T00:00:00.000Z",
+      "modified": "2023-05-21T00:00:00.000Z",
+      "name": "http://45.58.52.82:8443/",
+      "pattern": "[url:value = 'http://45.58.52.82:8443/']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c969a03-ff08-5896-b878-4bafcea924fe",
+      "created": "2023-05-21T00:00:00.000Z",
+      "modified": "2023-05-21T00:00:00.000Z",
+      "name": "img.dat",
+      "pattern": "[file:name = 'img.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d1a92ae-a89d-5e11-8892-255e5f69e4d3",
+      "created": "2023-05-21T00:00:00.000Z",
+      "modified": "2023-05-21T00:00:00.000Z",
+      "name": "up.dat",
+      "pattern": "[file:name = 'up.dat']",
       "pattern_type": "stix",
       "valid_from": "2023-05-21T00:00:00.000Z"
     },

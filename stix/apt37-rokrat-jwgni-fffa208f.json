@@ -20,7 +20,11 @@
         "indicator--51dc435c-3f4e-5525-b6b8-e66ce78756a9",
         "indicator--faddd35e-4942-5e1e-aea4-f83b23ba1357",
         "indicator--3eda040d-2dda-5a10-8872-8b4e35a93ab7",
+        "indicator--686456c0-614c-58bf-b23e-d812fd41929b",
+        "indicator--ac91c6f0-d7d4-5aab-978b-07cc6608450c",
         "indicator--e83f9e2b-6821-5b6d-93e9-f766fa9cee98",
+        "indicator--1103c27a-dfce-566b-9532-a59ce30fea3e",
+        "indicator--1161f22a-cb4c-55b9-aad1-62dedf08b17c",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
@@ -116,11 +120,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--686456c0-614c-58bf-b23e-d812fd41929b",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "KB400928_doc.exe",
+      "pattern": "[file:name = 'KB400928_doc.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac91c6f0-d7d4-5aab-978b-07cc6608450c",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "caption.dat",
+      "pattern": "[file:name = 'caption.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--e83f9e2b-6821-5b6d-93e9-f766fa9cee98",
       "created": "2025-03-10T00:00:00.000Z",
       "modified": "2025-03-10T00:00:00.000Z",
       "name": "cfc814a16547dd4e92607bd42d2722cc567492e88d2830d7d28a0cc20bf3950c",
       "pattern": "[file:hashes.'SHA-256' = 'cfc814a16547dd4e92607bd42d2722cc567492e88d2830d7d28a0cc20bf3950c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1103c27a-dfce-566b-9532-a59ce30fea3e",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "elephant.dat",
+      "pattern": "[file:name = 'elephant.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1161f22a-cb4c-55b9-aad1-62dedf08b17c",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "shark.bat",
+      "pattern": "[file:name = 'shark.bat']",
       "pattern_type": "stix",
       "valid_from": "2025-03-10T00:00:00.000Z"
     },

@@ -13,9 +13,16 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--5a91d304-7aa3-5c06-bc6e-56211c970eac",
+        "indicator--54e2b7a1-e885-5db5-b0e6-b9e6ce368c31",
+        "indicator--dc1d25d5-6cec-59ba-9857-c50897739a44",
+        "indicator--b9f60452-c9bd-55ae-8042-37378bba9727",
         "indicator--7bad4ddc-1e1b-5216-b76f-7d0c4696fd8b",
+        "indicator--cc589276-0655-5269-9de3-9a9c07837f29",
+        "indicator--5f7bbbf6-19dc-51ad-8362-7e78d89fbe89",
         "indicator--41c2d8a7-8402-59f9-a5aa-514080278bc2",
+        "indicator--dc966dd1-af11-5f72-a23a-2cbff5bfa758",
         "indicator--b4de5fb4-13da-5e6e-96f2-0e6a82ffe8a4",
+        "indicator--4676e278-cb5a-52f7-b226-b814127db31d",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -33,11 +40,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--54e2b7a1-e885-5db5-b0e6-b9e6ce368c31",
+      "created": "2019-04-03T00:00:00.000Z",
+      "modified": "2019-04-03T00:00:00.000Z",
+      "name": "BIN0001.eps",
+      "pattern": "[file:name = 'BIN0001.eps']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc1d25d5-6cec-59ba-9857-c50897739a44",
+      "created": "2019-04-03T00:00:00.000Z",
+      "modified": "2019-04-03T00:00:00.000Z",
+      "name": "cow.php",
+      "pattern": "[file:name = 'cow.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9f60452-c9bd-55ae-8042-37378bba9727",
+      "created": "2019-04-03T00:00:00.000Z",
+      "modified": "2019-04-03T00:00:00.000Z",
+      "name": "driving.ps1",
+      "pattern": "[file:name = 'driving.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--7bad4ddc-1e1b-5216-b76f-7d0c4696fd8b",
       "created": "2019-04-03T00:00:00.000Z",
       "modified": "2019-04-03T00:00:00.000Z",
       "name": "enindi25-142.godo.co.kr",
       "pattern": "[domain-name:value = 'enindi25-142.godo.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc589276-0655-5269-9de3-9a9c07837f29",
+      "created": "2019-04-03T00:00:00.000Z",
+      "modified": "2019-04-03T00:00:00.000Z",
+      "name": "expres.php",
+      "pattern": "[file:name = 'expres.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5f7bbbf6-19dc-51ad-8362-7e78d89fbe89",
+      "created": "2019-04-03T00:00:00.000Z",
+      "modified": "2019-04-03T00:00:00.000Z",
+      "name": "first.hta",
+      "pattern": "[file:name = 'first.hta']",
       "pattern_type": "stix",
       "valid_from": "2019-04-03T00:00:00.000Z"
     },
@@ -55,11 +117,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--dc966dd1-af11-5f72-a23a-2cbff5bfa758",
+      "created": "2019-04-03T00:00:00.000Z",
+      "modified": "2019-04-03T00:00:00.000Z",
+      "name": "moonx.hta",
+      "pattern": "[file:name = 'moonx.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--b4de5fb4-13da-5e6e-96f2-0e6a82ffe8a4",
       "created": "2019-04-03T00:00:00.000Z",
       "modified": "2019-04-03T00:00:00.000Z",
       "name": "tcjst.com",
       "pattern": "[domain-name:value = 'tcjst.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4676e278-cb5a-52f7-b226-b814127db31d",
+      "created": "2019-04-03T00:00:00.000Z",
+      "modified": "2019-04-03T00:00:00.000Z",
+      "name": "upload.php",
+      "pattern": "[file:name = 'upload.php']",
       "pattern_type": "stix",
       "valid_from": "2019-04-03T00:00:00.000Z"
     },

@@ -11,7 +11,44 @@
       "name": "GitHub - DK27ss/ColdCard-38M-PoC: `rng_get()` links to MicroPython software `PRNG` instead of the hardware `TRNG`, shrinking seed entropy to `~2⁴⁰`",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--93ce19b1-2199-5c45-a577-58c1c554a94a" ]
+      "object_refs": [
+        "indicator--e1c82d8b-f14b-57de-a2dc-942ecaac3935",
+        "indicator--694abb45-56c4-50b4-8250-44d9b57176df",
+        "indicator--bca7fc7c-15f5-5d10-b4fe-b03e071629df"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1c82d8b-f14b-57de-a2dc-942ecaac3935",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "b18723dddb6d751c39978e4364b56b2414f68b47",
+      "pattern": "[file:hashes.'SHA-1' = 'b18723dddb6d751c39978e4364b56b2414f68b47']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--694abb45-56c4-50b4-8250-44d9b57176df",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bc1q8s0xt9rz04cumw6jesccqncnajrnvh36jmh6qg",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1q8s0xt9rz04cumw6jesccqncnajrnvh36jmh6qg']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bca7fc7c-15f5-5d10-b4fe-b03e071629df",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bc1qnk4zh9qcnap2mycp56qjrgza3cc8ylrh8fecp0",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1qnk4zh9qcnap2mycp56qjrgza3cc8ylrh8fecp0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

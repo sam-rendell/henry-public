@@ -12,6 +12,7 @@
       "published": "2021-12-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--adfd3764-efe3-551f-ba56-8f8b9f7fc88f",
         "indicator--3862365d-08f5-5e57-8ce3-8e3d8d1642ee",
         "indicator--401b1915-f1ec-5e60-a976-f18bc65a5e50",
         "indicator--e30ba44e-6dfa-5dd6-a417-e7c14480ab92",
@@ -22,6 +23,17 @@
         "indicator--0364a38c-a81c-57ef-9898-6f285584c3b1",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--adfd3764-efe3-551f-ba56-8f8b9f7fc88f",
+      "created": "2021-12-21T00:00:00.000Z",
+      "modified": "2021-12-21T00:00:00.000Z",
+      "name": ".NetFramework.xml",
+      "pattern": "[file:name = '.NetFramework.xml']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-21T00:00:00.000Z"
     },
     {
       "type": "indicator",

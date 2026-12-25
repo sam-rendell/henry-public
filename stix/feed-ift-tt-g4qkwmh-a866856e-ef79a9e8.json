@@ -11,7 +11,92 @@
       "name": "SCARLETEEL: Operation leveraging Terraform, Kubernetes, and AWS for data theft",
       "published": "2023-02-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--db59a21d-f1d4-557a-8a43-b6d5136eedbe" ]
+      "object_refs": [
+        "indicator--6bc8b80a-0563-5d3a-a1af-7137619896a7",
+        "indicator--1bf532be-a148-58ea-a9ad-a048cd151cf0",
+        "indicator--cbc2c05d-826c-5253-a439-99e32db92461",
+        "indicator--9864700e-b3a5-5211-9323-7283d28e850c",
+        "indicator--ed86e782-f085-5184-afaa-d187758217c2",
+        "indicator--05b39414-ed1d-5f61-b212-12cb44966000",
+        "indicator--7213dfcb-d7fe-5c64-8e1a-0fd3f0f20c6e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6bc8b80a-0563-5d3a-a1af-7137619896a7",
+      "created": "2023-02-28T00:00:00.000Z",
+      "modified": "2023-02-28T00:00:00.000Z",
+      "name": "45.9.148.121",
+      "pattern": "[ipv4-addr:value = '45.9.148.121']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bf532be-a148-58ea-a9ad-a048cd151cf0",
+      "created": "2023-02-28T00:00:00.000Z",
+      "modified": "2023-02-28T00:00:00.000Z",
+      "name": "45.9.148.221",
+      "pattern": "[ipv4-addr:value = '45.9.148.221']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbc2c05d-826c-5253-a439-99e32db92461",
+      "created": "2023-02-28T00:00:00.000Z",
+      "modified": "2023-02-28T00:00:00.000Z",
+      "name": "45.9.249.58",
+      "pattern": "[ipv4-addr:value = '45.9.249.58']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9864700e-b3a5-5211-9323-7283d28e850c",
+      "created": "2023-02-28T00:00:00.000Z",
+      "modified": "2023-02-28T00:00:00.000Z",
+      "name": "80.239.140.66",
+      "pattern": "[ipv4-addr:value = '80.239.140.66']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed86e782-f085-5184-afaa-d187758217c2",
+      "created": "2023-02-28T00:00:00.000Z",
+      "modified": "2023-02-28T00:00:00.000Z",
+      "name": "config_background.json",
+      "pattern": "[file:name = 'config_background.json']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05b39414-ed1d-5f61-b212-12cb44966000",
+      "created": "2023-02-28T00:00:00.000Z",
+      "modified": "2023-02-28T00:00:00.000Z",
+      "name": "miner.sh",
+      "pattern": "[file:name = 'miner.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7213dfcb-d7fe-5c64-8e1a-0fd3f0f20c6e",
+      "created": "2023-02-28T00:00:00.000Z",
+      "modified": "2023-02-28T00:00:00.000Z",
+      "name": "terraform.tfstate",
+      "pattern": "[file:name = 'terraform.tfstate']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-28T00:00:00.000Z"
     }
   ]
 }

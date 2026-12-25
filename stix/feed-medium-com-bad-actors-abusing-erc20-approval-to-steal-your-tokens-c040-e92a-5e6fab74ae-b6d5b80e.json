@@ -11,7 +11,44 @@
       "name": "Bad Actors Abusing ERC20 Approval to Steal Your Tokens!",
       "published": "2021-02-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0faa5053-664b-511b-8505-c6957dabebbf" ]
+      "object_refs": [
+        "indicator--9a49ec32-0e29-5bac-a36f-2b45717094b3",
+        "indicator--2d102cb9-2585-5747-82d5-4345fb69f9e3",
+        "indicator--9cae74e7-931f-5ddf-b6bd-db0e3451f565"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a49ec32-0e29-5bac-a36f-2b45717094b3",
+      "created": "2021-02-25T00:00:00.000Z",
+      "modified": "2021-02-25T00:00:00.000Z",
+      "name": "0x71899b741e2316b756ad98cdf425d84f996017a0",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x71899b741e2316b756ad98cdf425d84f996017a0']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d102cb9-2585-5747-82d5-4345fb69f9e3",
+      "created": "2021-02-25T00:00:00.000Z",
+      "modified": "2021-02-25T00:00:00.000Z",
+      "name": "0x7ae7d6e2e61fbf0be780dd19b6a01f5d44bede89",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x7ae7d6e2e61fbf0be780dd19b6a01f5d44bede89']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9cae74e7-931f-5ddf-b6bd-db0e3451f565",
+      "created": "2021-02-25T00:00:00.000Z",
+      "modified": "2021-02-25T00:00:00.000Z",
+      "name": "0xe7f7d950e32b98a619439abd6f2e6463f3a2d908",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe7f7d950e32b98a619439abd6f2e6463f3a2d908']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-25T00:00:00.000Z"
     }
   ]
 }

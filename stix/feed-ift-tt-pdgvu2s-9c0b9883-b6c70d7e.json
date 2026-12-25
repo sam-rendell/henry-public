@@ -11,7 +11,18 @@
       "name": "Reprompt: The Single-Click Microsoft Copilot Attack that Silently Steals Your Personal Data",
       "published": "2026-01-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b4543ee8-6e3f-589e-91b3-54f504661739" ]
+      "object_refs": [ "indicator--7c582884-8a2a-5820-a3c7-29a4996c0d0f" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c582884-8a2a-5820-a3c7-29a4996c0d0f",
+      "created": "2026-01-14T00:00:00.000Z",
+      "modified": "2026-01-14T00:00:00.000Z",
+      "name": "https://malicious.com/$NAME",
+      "pattern": "[url:value = 'https://malicious.com/$NAME']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-14T00:00:00.000Z"
     }
   ]
 }

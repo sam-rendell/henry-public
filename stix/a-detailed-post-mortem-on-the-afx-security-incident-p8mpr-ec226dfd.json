@@ -16,6 +16,11 @@
         "indicator--78445596-8958-59e9-9b13-16aac0736c9a",
         "indicator--39992242-4903-53b0-9508-8a3cf8a30cc1",
         "indicator--0e018298-5945-50ff-adcc-6269eb0a84bb",
+        "indicator--ecd59d4d-7cfe-51ba-bfc9-34f6c3b4b474",
+        "indicator--3afa6d01-57cb-5d85-b548-8416645aab17",
+        "indicator--a0c74d17-1f9f-51f6-af58-7b1a9769e3b5",
+        "indicator--9115fe18-6bf1-5de7-b32d-f219830a5357",
+        "indicator--ae469b73-b5c4-5003-8666-706f4f63010e",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
     },
@@ -60,6 +65,61 @@
       "modified": "2026-07-31T00:00:00.000Z",
       "name": "https://git.oddium.io/dex/dex-aggregator.git",
       "pattern": "[url:value = 'https://git.oddium.io/dex/dex-aggregator.git']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ecd59d4d-7cfe-51ba-bfc9-34f6c3b4b474",
+      "created": "2026-07-31T00:00:00.000Z",
+      "modified": "2026-07-31T00:00:00.000Z",
+      "name": "jf.js",
+      "pattern": "[file:name = 'jf.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3afa6d01-57cb-5d85-b548-8416645aab17",
+      "created": "2026-07-31T00:00:00.000Z",
+      "modified": "2026-07-31T00:00:00.000Z",
+      "name": "libsn-proc.so",
+      "pattern": "[file:name = 'libsn-proc.so']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0c74d17-1f9f-51f6-af58-7b1a9769e3b5",
+      "created": "2026-07-31T00:00:00.000Z",
+      "modified": "2026-07-31T00:00:00.000Z",
+      "name": "nvm-init",
+      "pattern": "[file:name = 'nvm-init']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9115fe18-6bf1-5de7-b32d-f219830a5357",
+      "created": "2026-07-31T00:00:00.000Z",
+      "modified": "2026-07-31T00:00:00.000Z",
+      "name": "ops_maintenance.groovy",
+      "pattern": "[file:name = 'ops_maintenance.groovy']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae469b73-b5c4-5003-8666-706f4f63010e",
+      "created": "2026-07-31T00:00:00.000Z",
+      "modified": "2026-07-31T00:00:00.000Z",
+      "name": "pip-env",
+      "pattern": "[file:name = 'pip-env']",
       "pattern_type": "stix",
       "valid_from": "2026-07-31T00:00:00.000Z"
     },

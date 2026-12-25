@@ -11,7 +11,56 @@
       "name": "Hackers hijack npm packages with 2 billion weekly downloads in supply chain attack",
       "published": "2025-09-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--09b833a2-e9ba-54be-9e3c-e87fa4276d97" ]
+      "object_refs": [
+        "indicator--15cefe55-d82f-5d1d-b34e-b1fa594eac19",
+        "indicator--683ef7c9-6916-5e9f-881c-87a906b2d188",
+        "indicator--a0111eae-80c5-52ed-9113-238806de22ff",
+        "indicator--74667dac-6ff6-5b85-a415-1d83d2ee5f40"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15cefe55-d82f-5d1d-b34e-b1fa594eac19",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "https://websocket-api2.publicvm.com/images/jpg-to-png.php?name=[name]&pass=[password",
+      "pattern": "[url:value = 'https://websocket-api2.publicvm.com/images/jpg-to-png.php?name=[name]&pass=[password']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--683ef7c9-6916-5e9f-881c-87a906b2d188",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "https://websocket-api2.publicvm.com/images/jpg-to-png.php?name=[name]&pass=[password]",
+      "pattern": "[url:value = 'https://websocket-api2.publicvm.com/images/jpg-to-png.php?name=[name]&pass=[password]']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0111eae-80c5-52ed-9113-238806de22ff",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "npmjs.help",
+      "pattern": "[domain-name:value = 'npmjs.help']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74667dac-6ff6-5b85-a415-1d83d2ee5f40",
+      "created": "2025-09-08T00:00:00.000Z",
+      "modified": "2025-09-08T00:00:00.000Z",
+      "name": "websocket-api2.publicvm.com",
+      "pattern": "[domain-name:value = 'websocket-api2.publicvm.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-08T00:00:00.000Z"
     }
   ]
 }

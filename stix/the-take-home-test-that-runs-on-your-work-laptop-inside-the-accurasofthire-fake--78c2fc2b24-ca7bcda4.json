@@ -21,6 +21,9 @@
         "indicator--cadf452b-df30-5293-9cad-d420e703f327",
         "indicator--ff323f3f-e25d-5966-9cf0-e937b61bc433",
         "indicator--ebcbc380-a870-549f-a7c5-1c4fd67c8802",
+        "indicator--109108ce-11c4-52b1-a6d2-b5644a2fe4f1",
+        "indicator--2cbbcb7d-e6cf-5355-8c85-f6ab81444845",
+        "indicator--a2b74e52-ef07-560c-8bd2-e42bdf15b622",
         "indicator--65d561da-09cd-5a46-bd8f-ef13975e5f67",
         "indicator--09ceecb2-9061-5937-aa38-4f07a3321304",
         "indicator--54f35e83-f003-59e9-8256-6ad67b113145",
@@ -31,6 +34,8 @@
         "indicator--2da4bde8-682f-5d44-b836-172b98b1dee1",
         "indicator--87844e1a-ca51-547c-be43-9b0476309827",
         "indicator--94104c0a-4d52-596e-a965-fbe7ea5c85ab",
+        "indicator--c692c329-51f5-58c5-9e57-011e112979e2",
+        "indicator--9d1363d6-8c2a-5691-8857-f53969338d6c",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
@@ -132,6 +137,39 @@
       "modified": "2026-11-13T00:00:00.000Z",
       "name": "91.218.183.174",
       "pattern": "[ipv4-addr:value = '91.218.183.174']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--109108ce-11c4-52b1-a6d2-b5644a2fe4f1",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "CameraDriverUpdate-mac.zip",
+      "pattern": "[file:name = 'CameraDriverUpdate-mac.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2cbbcb7d-e6cf-5355-8c85-f6ab81444845",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "CameraDriverUpdate.deb",
+      "pattern": "[file:name = 'CameraDriverUpdate.deb']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2b74e52-ef07-560c-8bd2-e42bdf15b622",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "CameraDriverUpdate.msi",
+      "pattern": "[file:name = 'CameraDriverUpdate.msi']",
       "pattern_type": "stix",
       "valid_from": "2026-11-13T00:00:00.000Z"
     },
@@ -242,6 +280,28 @@
       "modified": "2026-11-13T00:00:00.000Z",
       "name": "https://accurasofthire.com/vscode-setup",
       "pattern": "[url:value = 'https://accurasofthire.com/vscode-setup']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c692c329-51f5-58c5-9e57-011e112979e2",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "job-new-alerts",
+      "pattern": "[file:name = 'job-new-alerts']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d1363d6-8c2a-5691-8857-f53969338d6c",
+      "created": "2026-11-13T00:00:00.000Z",
+      "modified": "2026-11-13T00:00:00.000Z",
+      "name": "setup-full-windows.ps1",
+      "pattern": "[file:name = 'setup-full-windows.ps1']",
       "pattern_type": "stix",
       "valid_from": "2026-11-13T00:00:00.000Z"
     },

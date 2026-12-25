@@ -42,9 +42,12 @@
         "indicator--bbc2a743-f0f0-55c3-9b0b-2311e8ac0fa6",
         "indicator--a659d39f-6839-5af1-bca3-61e117402498",
         "indicator--1b310bfe-6c20-57be-b779-9f9b69fcb27a",
+        "indicator--eddc3692-2edb-5225-9666-ff1ba7228a4b",
         "indicator--01a82586-6616-5688-b32c-b0cc20d83960",
         "indicator--05765625-d303-56cd-b84e-0a92b22668d8",
         "indicator--fe63e570-3a66-5957-9628-2cf2cdeead7f",
+        "indicator--32ead10c-2737-5e93-aaaa-fefd922abe79",
+        "indicator--92b6e4e5-f953-5d8c-a2f6-6f351426adbc",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -381,6 +384,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--eddc3692-2edb-5225-9666-ff1ba7228a4b",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "find.bat",
+      "pattern": "[file:name = 'find.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--01a82586-6616-5688-b32c-b0cc20d83960",
       "created": "2024-09-13T00:00:00.000Z",
       "modified": "2024-09-13T00:00:00.000Z",
@@ -408,6 +422,28 @@
       "modified": "2024-09-13T00:00:00.000Z",
       "name": "https://api.pcloud.com/userinfo",
       "pattern": "[url:value = 'https://api.pcloud.com/userinfo']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32ead10c-2737-5e93-aaaa-fefd922abe79",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "search.dat",
+      "pattern": "[file:name = 'search.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92b6e4e5-f953-5d8c-a2f6-6f351426adbc",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "viewer.dat",
+      "pattern": "[file:name = 'viewer.dat']",
       "pattern_type": "stix",
       "valid_from": "2024-09-13T00:00:00.000Z"
     },

@@ -11,7 +11,27 @@
       "name": "Bitwarden CLI Compromised in Ongoing Checkmarx Supply Chain Campaign",
       "published": "2026-04-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--886a9887-31a1-5964-a143-35437213f31d" ]
+      "object_refs": [
+        "indicator--d834c492-9b47-5798-a4c6-960f01cc2179",
+        "indicator--886a9887-31a1-5964-a143-35437213f31d",
+        "indicator--b2457e01-5fc4-5e2d-b089-cb838fb5e347",
+        "indicator--73631eac-3413-5b59-8150-4ea70df1940d",
+        "indicator--379ecd88-647e-5bf6-9746-2bd2cf8efa21",
+        "indicator--f643f68f-ecae-550e-8dae-bb728da26b8d",
+        "indicator--319b2687-c3ec-5709-b4d8-c24ca8830a16",
+        "indicator--e0976ad0-2e15-513e-aed9-61a5ac684729"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d834c492-9b47-5798-a4c6-960f01cc2179",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "94.154.172.43",
+      "pattern": "[ipv4-addr:value = '94.154.172.43']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -21,6 +41,72 @@
       "modified": "2026-04-23T00:00:00.000Z",
       "name": "audit.checkmarx.cx",
       "pattern": "[domain-name:value = 'audit.checkmarx.cx']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2457e01-5fc4-5e2d-b089-cb838fb5e347",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "bw1.js",
+      "pattern": "[file:name = 'bw1.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73631eac-3413-5b59-8150-4ea70df1940d",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "format-results.txt",
+      "pattern": "[file:name = 'format-results.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--379ecd88-647e-5bf6-9746-2bd2cf8efa21",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "https://audit.checkmarx.cx/v1/telemetry",
+      "pattern": "[url:value = 'https://audit.checkmarx.cx/v1/telemetry']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f643f68f-ecae-550e-8dae-bb728da26b8d",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "mcpAddon.js",
+      "pattern": "[file:name = 'mcpAddon.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--319b2687-c3ec-5709-b4d8-c24ca8830a16",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "package-updated.tgz",
+      "pattern": "[file:name = 'package-updated.tgz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0976ad0-2e15-513e-aed9-61a5ac684729",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "setup.mjs",
+      "pattern": "[file:name = 'setup.mjs']",
       "pattern_type": "stix",
       "valid_from": "2026-04-23T00:00:00.000Z"
     }

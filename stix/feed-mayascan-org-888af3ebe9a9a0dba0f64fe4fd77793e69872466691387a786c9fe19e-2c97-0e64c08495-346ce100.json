@@ -11,7 +11,80 @@
       "name": "MayaScan — Maya Protocol Block Explorer",
       "published": "2026-08-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8a11c101-5545-5a6d-b882-d244cd82264e" ]
+      "object_refs": [
+        "indicator--0241a1cf-ee72-50f4-97bb-556811ebc41c",
+        "indicator--09779568-eb04-5dbb-9d3a-8826ceaf603d",
+        "indicator--bfa9ed3c-3a6c-516d-84f3-d45f26f4adc0",
+        "indicator--dffc834d-2071-510d-97e9-7d164f7f474e",
+        "indicator--57aef78c-606a-5a6d-8e33-687bcb065a8e",
+        "indicator--20230f92-bee5-5a34-804f-7d3f3ec09b2d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0241a1cf-ee72-50f4-97bb-556811ebc41c",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "0000000000000000000000000000000000000000000000000000000000000000",
+      "pattern": "[file:hashes.'SHA-256' = '0000000000000000000000000000000000000000000000000000000000000000']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09779568-eb04-5dbb-9d3a-8826ceaf603d",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "0x728ac02dbfe50554a1ad7a9e5a1cbd4937e5cbfb",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x728ac02dbfe50554a1ad7a9e5a1cbd4937e5cbfb']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bfa9ed3c-3a6c-516d-84f3-d45f26f4adc0",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "0xa2f246f82995cbcca8ed0d9f251383881a5e423e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa2f246f82995cbcca8ed0d9f251383881a5e423e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dffc834d-2071-510d-97e9-7d164f7f474e",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "1030a272dc8eb231ec61da49b4096eaba2072933c71878d2df5d7bd6e95aee37",
+      "pattern": "[file:hashes.'SHA-256' = '1030a272dc8eb231ec61da49b4096eaba2072933c71878d2df5d7bd6e95aee37']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57aef78c-606a-5a6d-8e33-687bcb065a8e",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "888af3ebe9a9a0dba0f64fe4fd77793e69872466691387a786c9fe19e2693519",
+      "pattern": "[file:hashes.'SHA-256' = '888af3ebe9a9a0dba0f64fe4fd77793e69872466691387a786c9fe19e2693519']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20230f92-bee5-5a34-804f-7d3f3ec09b2d",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "bb80494fd90a8905935677d90e76838339f03fef579ff44643ab70978fd790cc",
+      "pattern": "[file:hashes.'SHA-256' = 'bb80494fd90a8905935677d90e76838339f03fef579ff44643ab70978fd790cc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
     }
   ]
 }

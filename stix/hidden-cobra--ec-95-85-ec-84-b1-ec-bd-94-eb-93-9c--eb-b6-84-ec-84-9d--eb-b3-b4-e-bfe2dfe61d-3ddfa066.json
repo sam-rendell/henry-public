@@ -13,9 +13,11 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--65bf0c3f-be4e-5e35-a2af-e38a5f4bd266",
+        "indicator--233ab2e7-2ec6-57fe-939c-765eaf61135f",
         "indicator--b22ff6a6-679c-5c63-9599-cb26546616d0",
         "indicator--52577046-7e03-51eb-b521-1a42c2dc0f7a",
-        "indicator--3f8933d5-3801-53d6-b4b7-bf19bd6e6ac0"
+        "indicator--3f8933d5-3801-53d6-b4b7-bf19bd6e6ac0",
+        "indicator--cf8051b3-e1c8-52ed-9795-cc609b782ba7"
       ]
     },
     {
@@ -26,6 +28,17 @@
       "modified": "2018-08-03T00:00:00.000Z",
       "name": "077d9e0e12357d27f7f0c336239e961a7049971446f7a3f10268d9439ef67885",
       "pattern": "[file:hashes.'SHA-256' = '077d9e0e12357d27f7f0c336239e961a7049971446f7a3f10268d9439ef67885']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--233ab2e7-2ec6-57fe-939c-765eaf61135f",
+      "created": "2018-08-03T00:00:00.000Z",
+      "modified": "2018-08-03T00:00:00.000Z",
+      "name": "Wmmvsvc.dll",
+      "pattern": "[file:name = 'Wmmvsvc.dll']",
       "pattern_type": "stix",
       "valid_from": "2018-08-03T00:00:00.000Z"
     },
@@ -59,6 +72,17 @@
       "modified": "2018-08-03T00:00:00.000Z",
       "name": "mssscardprv.ax",
       "pattern": "[domain-name:value = 'mssscardprv.ax']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf8051b3-e1c8-52ed-9795-cc609b782ba7",
+      "created": "2018-08-03T00:00:00.000Z",
+      "modified": "2018-08-03T00:00:00.000Z",
+      "name": "scardprv.dll",
+      "pattern": "[file:name = 'scardprv.dll']",
       "pattern_type": "stix",
       "valid_from": "2018-08-03T00:00:00.000Z"
     }

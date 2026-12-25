@@ -11,7 +11,56 @@
       "name": "Supply Chain Risk from Gigabyte App Center Backdoor",
       "published": "2023-05-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2f4cbbd3-4243-54ad-b149-cd4e603bfee3" ]
+      "object_refs": [
+        "indicator--a53f26f9-0f45-5c46-9c46-487aa0c3f69b",
+        "indicator--1cbd94c7-88e0-5552-8fd7-b9536a4aec16",
+        "indicator--4ab1c38a-54ad-5702-99be-85f2d6dcf3df",
+        "indicator--27737e77-853c-5ecd-8e1e-94e45d9b491b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a53f26f9-0f45-5c46-9c46-487aa0c3f69b",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "8ccbee6f7858ac6b92ce23594c9e2563ebcef59414b5ac13ebebde0c715971b2",
+      "pattern": "[file:hashes.'SHA-256' = '8ccbee6f7858ac6b92ce23594c9e2563ebcef59414b5ac13ebebde0c715971b2']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1cbd94c7-88e0-5552-8fd7-b9536a4aec16",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "GigabyteUpdateService.exe",
+      "pattern": "[file:name = 'GigabyteUpdateService.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ab1c38a-54ad-5702-99be-85f2d6dcf3df",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "IntelUpdater.exe",
+      "pattern": "[file:name = 'IntelUpdater.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27737e77-853c-5ecd-8e1e-94e45d9b491b",
+      "created": "2023-05-31T00:00:00.000Z",
+      "modified": "2023-05-31T00:00:00.000Z",
+      "name": "WpbtDxe.efi",
+      "pattern": "[file:name = 'WpbtDxe.efi']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-31T00:00:00.000Z"
     }
   ]
 }

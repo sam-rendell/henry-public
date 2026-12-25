@@ -11,7 +11,44 @@
       "name": "crypto-rekts/rekts/LianGo-Protocol.md at main · liqtags/crypto-rekts",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e0312e2d-0c6e-5141-ba73-7fc982ba95a6" ]
+      "object_refs": [
+        "indicator--785468e8-1c47-5e2f-bc8f-b1ced5e1244b",
+        "indicator--81e602dc-00e9-5b8a-a426-64d8d31038ec",
+        "indicator--6e3316c2-8373-51f4-a2cc-e4d1cef751db"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--785468e8-1c47-5e2f-bc8f-b1ced5e1244b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x29c29e9f1cdbc5e5d6b9d3b3cacc320a0a810242e7efeb611eeae596891e67d6",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x29c29e9f1cdbc5e5d6b9d3b3cacc320a0a810242e7efeb611eeae596891e67d6']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81e602dc-00e9-5b8a-a426-64d8d31038ec",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x36d173937f3e03074246adcfd6e4d06f3638c28a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x36d173937f3e03074246adcfd6e4d06f3638c28a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e3316c2-8373-51f4-a2cc-e4d1cef751db",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xbdd83d5d3b1ae99a1222d3aa6307026c6dc4b1d251b7dad3b29e29fc15073953",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xbdd83d5d3b1ae99a1222d3aa6307026c6dc4b1d251b7dad3b29e29fc15073953']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

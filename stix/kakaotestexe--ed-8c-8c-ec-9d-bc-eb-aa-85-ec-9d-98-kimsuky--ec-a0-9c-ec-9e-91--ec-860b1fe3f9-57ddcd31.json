@@ -12,8 +12,68 @@
       "published": "2021-09-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--45b420c8-afb2-5807-9a47-c36dec7605b0",
+        "indicator--f9e7a030-2b5a-5357-bc2b-f580cac2a94f",
+        "indicator--07fb79d2-db52-5a7f-be33-68c3cd0b7b8a",
+        "indicator--520e2f71-1395-5f41-b021-9824286bff41",
+        "indicator--548cccde-bc0a-5ca2-bb7d-6eaef60be8ae",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45b420c8-afb2-5807-9a47-c36dec7605b0",
+      "created": "2021-09-10T00:00:00.000Z",
+      "modified": "2021-09-10T00:00:00.000Z",
+      "name": "Pagefile.sys",
+      "pattern": "[file:name = 'Pagefile.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9e7a030-2b5a-5357-bc2b-f580cac2a94f",
+      "created": "2021-09-10T00:00:00.000Z",
+      "modified": "2021-09-10T00:00:00.000Z",
+      "name": "email_20210414.xls",
+      "pattern": "[file:name = 'email_20210414.xls']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07fb79d2-db52-5a7f-be33-68c3cd0b7b8a",
+      "created": "2021-09-10T00:00:00.000Z",
+      "modified": "2021-09-10T00:00:00.000Z",
+      "name": "email_20210516.xls",
+      "pattern": "[file:name = 'email_20210516.xls']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--520e2f71-1395-5f41-b021-9824286bff41",
+      "created": "2021-09-10T00:00:00.000Z",
+      "modified": "2021-09-10T00:00:00.000Z",
+      "name": "kakaoTest.exe",
+      "pattern": "[file:name = 'kakaoTest.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--548cccde-bc0a-5ca2-bb7d-6eaef60be8ae",
+      "created": "2021-09-10T00:00:00.000Z",
+      "modified": "2021-09-10T00:00:00.000Z",
+      "name": "test.ini",
+      "pattern": "[file:name = 'test.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-10T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

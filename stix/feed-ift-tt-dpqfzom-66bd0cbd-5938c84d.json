@@ -11,7 +11,32 @@
       "name": "2023 Microsoft Office XSS",
       "published": "2023-10-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--023c2703-8220-5596-a11d-203824ceea07" ]
+      "object_refs": [
+        "indicator--02fff4b7-df31-5dfb-8f8f-4e1e4bf24428",
+        "indicator--0827a657-df7d-5b1c-ad68-c023c724fbf8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02fff4b7-df31-5dfb-8f8f-4e1e4bf24428",
+      "created": "2023-10-04T00:00:00.000Z",
+      "modified": "2023-10-04T00:00:00.000Z",
+      "name": "158.247.239.32",
+      "pattern": "[ipv4-addr:value = '158.247.239.32']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0827a657-df7d-5b1c-ad68-c023c724fbf8",
+      "created": "2023-10-04T00:00:00.000Z",
+      "modified": "2023-10-04T00:00:00.000Z",
+      "name": "http://158.247.239.32/a.js",
+      "pattern": "[url:value = 'http://158.247.239.32/a.js']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-04T00:00:00.000Z"
     }
   ]
 }

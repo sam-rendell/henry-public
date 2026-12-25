@@ -13,9 +13,19 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--6789ba3d-5eb8-57ef-a0e4-959aa8fc5387",
+        "indicator--0cb6ba11-19ef-572d-8090-b84534185f20",
+        "indicator--1145c9c2-7130-5a75-9f04-f0cd61d9bb6e",
+        "indicator--1bc1b945-f7f6-5ed2-85da-c802f479abc5",
         "indicator--f04c763e-61c7-564d-ae6a-963da03db367",
+        "indicator--44ffe56d-8f3a-53c5-b02f-d076dbd67daf",
         "indicator--fa2660ba-692b-5b38-a719-e6db981fe97b",
-        "indicator--5f8df61e-b974-59f4-b236-0b1056ffd286"
+        "indicator--f6e2c456-4bad-5a58-8d62-21a518859135",
+        "indicator--33928f71-1ec5-5204-82ab-8876b584de30",
+        "indicator--55b3b505-8615-5f67-95d2-1a824b7c15ab",
+        "indicator--376043a7-ec4a-5527-b5b9-17c9ada6ae38",
+        "indicator--5f8df61e-b974-59f4-b236-0b1056ffd286",
+        "indicator--f2e512be-4fad-579e-9b37-77baef338cfb",
+        "indicator--286f247f-6fdc-5037-9aba-a32a05bf6d3a"
       ]
     },
     {
@@ -26,6 +36,39 @@
       "modified": "2026-10-21T00:00:00.000Z",
       "name": "0c5486f06620e26e316f4b33f318b0d646d5e1133789331aa2fed012360d1486",
       "pattern": "[file:hashes.'SHA-256' = '0c5486f06620e26e316f4b33f318b0d646d5e1133789331aa2fed012360d1486']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0cb6ba11-19ef-572d-8090-b84534185f20",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "134.154.64.199",
+      "pattern": "[ipv4-addr:value = '134.154.64.199']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1145c9c2-7130-5a75-9f04-f0cd61d9bb6e",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "134.199.154.64",
+      "pattern": "[ipv4-addr:value = '134.199.154.64']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bc1b945-f7f6-5ed2-85da-c802f479abc5",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "43898a0a53bbd25d31ad9f5018ed3182be98a66109b22c9cab545a9fc447992a",
+      "pattern": "[file:hashes.'SHA-256' = '43898a0a53bbd25d31ad9f5018ed3182be98a66109b22c9cab545a9fc447992a']",
       "pattern_type": "stix",
       "valid_from": "2026-10-21T00:00:00.000Z"
     },
@@ -43,6 +86,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--44ffe56d-8f3a-53c5-b02f-d076dbd67daf",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "5a3f2e7b8c9d0a6e3b4f7c8a1d5c2b0d6f1a0c3e2d8e4a091c7e5a4d3c2b6a08",
+      "pattern": "[file:hashes.'SHA-256' = '5a3f2e7b8c9d0a6e3b4f7c8a1d5c2b0d6f1a0c3e2d8e4a091c7e5a4d3c2b6a08']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--fa2660ba-692b-5b38-a719-e6db981fe97b",
       "created": "2026-10-21T00:00:00.000Z",
       "modified": "2026-10-21T00:00:00.000Z",
@@ -54,11 +108,77 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--f6e2c456-4bad-5a58-8d62-21a518859135",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "b61a098fc62a2c2696e196dca78da71a",
+      "pattern": "[file:hashes.MD5 = 'b61a098fc62a2c2696e196dca78da71a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33928f71-1ec5-5204-82ab-8876b584de30",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "godofthunder.st",
+      "pattern": "[domain-name:value = 'godofthunder.st']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55b3b505-8615-5f67-95d2-1a824b7c15ab",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "hackattackkaboom.botlesscucks.st",
+      "pattern": "[domain-name:value = 'hackattackkaboom.botlesscucks.st']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--376043a7-ec4a-5527-b5b9-17c9ada6ae38",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "hik.gettingheadfromduckysmom.st",
+      "pattern": "[domain-name:value = 'hik.gettingheadfromduckysmom.st']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5f8df61e-b974-59f4-b236-0b1056ffd286",
       "created": "2026-10-21T00:00:00.000Z",
       "modified": "2026-10-21T00:00:00.000Z",
       "name": "http://92.118.112.100/nfs",
       "pattern": "[url:value = 'http://92.118.112.100/nfs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2e512be-4fad-579e-9b37-77baef338cfb",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "nfs",
+      "pattern": "[file:name = 'nfs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--286f247f-6fdc-5037-9aba-a32a05bf6d3a",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "thunder.godofthunder.st",
+      "pattern": "[domain-name:value = 'thunder.godofthunder.st']",
       "pattern_type": "stix",
       "valid_from": "2026-10-21T00:00:00.000Z"
     }

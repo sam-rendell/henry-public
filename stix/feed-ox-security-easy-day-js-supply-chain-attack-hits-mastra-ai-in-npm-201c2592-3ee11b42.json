@@ -13,7 +13,8 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
-        "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798"
+        "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+        "indicator--b8e18171-d952-5942-af89-09ddc43874a3"
       ]
     },
     {
@@ -35,6 +36,17 @@
       "modified": "2026-06-17T00:00:00.000Z",
       "name": "23.254.164.92",
       "pattern": "[ipv4-addr:value = '23.254.164.92']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8e18171-d952-5942-af89-09ddc43874a3",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "setup.cjs",
+      "pattern": "[file:name = 'setup.cjs']",
       "pattern_type": "stix",
       "valid_from": "2026-06-17T00:00:00.000Z"
     }

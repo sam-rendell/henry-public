@@ -14,6 +14,7 @@
       "object_refs": [
         "indicator--2a52987e-ac8d-5f47-a84a-32d646e4aa7d",
         "indicator--b0465164-52c2-51a4-9698-14c500b792cf",
+        "indicator--3570ec2e-f719-5804-9bbb-60d068123f5a",
         "indicator--c85f07c9-328c-5f44-a915-a4bdcb0b7221",
         "indicator--d99c1464-90f5-5d66-868c-48ca634cb0ab",
         "indicator--ce7aeb05-594f-53a8-815a-9eb4e433ba9c",
@@ -22,8 +23,14 @@
         "indicator--cb787f8d-d062-5a5a-966e-6d845ab75245",
         "indicator--0b3529d6-0319-568c-a3ef-210b17603321",
         "indicator--efc8c71f-6d87-513e-959a-b8aa7dc1c7f2",
+        "indicator--803aca5c-5919-5237-9dfd-45d195d40437",
         "indicator--69b6687a-918b-547f-afac-acf820cbaa46",
+        "indicator--84950776-102f-5982-aaf3-9d5ec5bce3fe",
         "indicator--0f11b8d2-6096-5462-bd0c-3e2450c9bc24",
+        "indicator--99dc13d1-c266-5a5d-8efa-b004c7195377",
+        "indicator--898ed963-4375-5e1c-af4d-bb7f6fa5156c",
+        "indicator--b176f3dd-cd80-5e79-8722-2ae41d97e073",
+        "indicator--4ed9740b-1c6f-575c-8d1f-57b87ca114a0",
         "indicator--8dfc688e-2dde-51f7-9ea8-e1daa04e4ee8",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
@@ -48,6 +55,17 @@
       "modified": "2024-10-30T00:00:00.000Z",
       "name": "121.66.72.110",
       "pattern": "[ipv4-addr:value = '121.66.72.110']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3570ec2e-f719-5804-9bbb-60d068123f5a",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "90a7f83dd9cf5e58044cdf56e8ed7079",
+      "pattern": "[file:hashes.MD5 = '90a7f83dd9cf5e58044cdf56e8ed7079']",
       "pattern_type": "stix",
       "valid_from": "2024-10-30T00:00:00.000Z"
     },
@@ -142,6 +160,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--803aca5c-5919-5237-9dfd-45d195d40437",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "https://drive.google.com/file/d(/)1q",
+      "pattern": "[url:value = 'https://drive.google.com/file/d(/)1q']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--69b6687a-918b-547f-afac-acf820cbaa46",
       "created": "2024-10-30T00:00:00.000Z",
       "modified": "2024-10-30T00:00:00.000Z",
@@ -153,11 +182,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--84950776-102f-5982-aaf3-9d5ec5bce3fe",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "pnx01.apk",
+      "pattern": "[file:name = 'pnx01.apk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--0f11b8d2-6096-5462-bd0c-3e2450c9bc24",
       "created": "2024-10-30T00:00:00.000Z",
       "modified": "2024-10-30T00:00:00.000Z",
       "name": "s.kro.kr",
       "pattern": "[domain-name:value = 's.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99dc13d1-c266-5a5d-8efa-b004c7195377",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "sch_0918.xml",
+      "pattern": "[file:name = 'sch_0918.xml']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--898ed963-4375-5e1c-af4d-bb7f6fa5156c",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "sim.exe",
+      "pattern": "[file:name = 'sim.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b176f3dd-cd80-5e79-8722-2ae41d97e073",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "sim.exe.manifest",
+      "pattern": "[file:name = 'sim.exe.manifest']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ed9740b-1c6f-575c-8d1f-57b87ca114a0",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "sim.sid",
+      "pattern": "[file:name = 'sim.sid']",
       "pattern_type": "stix",
       "valid_from": "2024-10-30T00:00:00.000Z"
     },

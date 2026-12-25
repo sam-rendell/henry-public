@@ -11,7 +11,32 @@
       "name": "Archive: Assets worth over $6 Million seized from Incognito Market Admin Lin Rui-Siang",
       "published": "2026-01-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ec6b0624-208c-5fc4-a335-377a0a000092" ]
+      "object_refs": [
+        "indicator--6330c598-374d-56a4-857d-9d8ee69d9000",
+        "indicator--64d0de34-5e5a-5f0a-b6d8-89abf1f8a5c1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6330c598-374d-56a4-857d-9d8ee69d9000",
+      "created": "2026-01-04T00:00:00.000Z",
+      "modified": "2026-01-04T00:00:00.000Z",
+      "name": "https://antinalysis.org",
+      "pattern": "[url:value = 'https://antinalysis.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--64d0de34-5e5a-5f0a-b6d8-89abf1f8a5c1",
+      "created": "2026-01-04T00:00:00.000Z",
+      "modified": "2026-01-04T00:00:00.000Z",
+      "name": "sector.city",
+      "pattern": "[domain-name:value = 'sector.city']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-04T00:00:00.000Z"
     }
   ]
 }

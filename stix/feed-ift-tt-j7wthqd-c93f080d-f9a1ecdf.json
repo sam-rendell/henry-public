@@ -11,7 +11,38 @@
       "name": "Complete dissection of an APK with a suspicious C2 Server",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--c0af53c4-b845-5bf7-a9ad-c0ea1c1a4577" ]
+      "object_refs": [
+        "indicator--a312b5b6-ba4f-5dfb-9b31-775e23b3255e",
+        "indicator--da532654-d0c2-5459-8ada-3026f39775c2",
+        "indicator--c0af53c4-b845-5bf7-a9ad-c0ea1c1a4577",
+        "indicator--72d1ceb7-9cb9-5234-9846-e6309dd7d381",
+        "indicator--a59b0b33-2595-56b1-8d6a-bcbd6e6885a2",
+        "indicator--baf614f6-14e0-5c85-a86b-e788704ff12b",
+        "indicator--efd32279-55c7-52bd-8bdb-9b16f18ab503",
+        "indicator--5017d818-40a8-5d09-92e5-3327ba01c58c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a312b5b6-ba4f-5dfb-9b31-775e23b3255e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "51ab555404b7215af887df3146ead5e44603be9765d39c533c21b5737a88f176",
+      "pattern": "[file:hashes.'SHA-256' = '51ab555404b7215af887df3146ead5e44603be9765d39c533c21b5737a88f176']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da532654-d0c2-5459-8ada-3026f39775c2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "82.146.35.240",
+      "pattern": "[ipv4-addr:value = '82.146.35.240']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -21,6 +52,61 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "akankdev2017@gmail.com",
       "pattern": "[email-addr:value = 'akankdev2017@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72d1ceb7-9cb9-5234-9846-e6309dd7d381",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "e0eacd72afe39de3b327a164f9c69a78c9c0f672d3ad202271772d816db4fad8",
+      "pattern": "[file:hashes.'SHA-256' = 'e0eacd72afe39de3b327a164f9c69a78c9c0f672d3ad202271772d816db4fad8']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a59b0b33-2595-56b1-8d6a-bcbd6e6885a2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://d3hdbjtb1686tn.cloudfront.net/gpsdk.html",
+      "pattern": "[url:value = 'http://d3hdbjtb1686tn.cloudfront.net/gpsdk.html']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--baf614f6-14e0-5c85-a86b-e788704ff12b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://da.anythinktech.com",
+      "pattern": "[url:value = 'http://da.anythinktech.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--efd32279-55c7-52bd-8bdb-9b16f18ab503",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://ylink.cc/fqCV3",
+      "pattern": "[url:value = 'http://ylink.cc/fqCV3']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5017d818-40a8-5d09-92e5-3327ba01c58c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://videos-share-rozdhan.firebaseio.com",
+      "pattern": "[url:value = 'https://videos-share-rozdhan.firebaseio.com']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     }

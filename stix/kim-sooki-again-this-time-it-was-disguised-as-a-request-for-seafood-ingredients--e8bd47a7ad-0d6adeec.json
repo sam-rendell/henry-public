@@ -12,8 +12,44 @@
       "published": "2026-09-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--7a378ddd-82ed-5338-97dd-cd8979e56c23",
+        "indicator--596fd4a8-76bd-5814-a0d1-f7e59344cae0",
+        "indicator--c2ab2be2-5d8d-5b74-bd98-1e91dd0ead95",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a378ddd-82ed-5338-97dd-cd8979e56c23",
+      "created": "2026-09-02T00:00:00.000Z",
+      "modified": "2026-09-02T00:00:00.000Z",
+      "name": "aaa",
+      "pattern": "[file:name = 'aaa']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--596fd4a8-76bd-5814-a0d1-f7e59344cae0",
+      "created": "2026-09-02T00:00:00.000Z",
+      "modified": "2026-09-02T00:00:00.000Z",
+      "name": "poc.js",
+      "pattern": "[file:name = 'poc.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2ab2be2-5d8d-5b74-bd98-1e91dd0ead95",
+      "created": "2026-09-02T00:00:00.000Z",
+      "modified": "2026-09-02T00:00:00.000Z",
+      "name": "termsvc.Ps1",
+      "pattern": "[file:name = 'termsvc.Ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-02T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

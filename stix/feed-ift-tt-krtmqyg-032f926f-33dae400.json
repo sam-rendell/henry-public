@@ -11,7 +11,32 @@
       "name": "XRP supply chain attack: Official NPM package infected with crypto stealing backdoor",
       "published": "2025-04-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--34016c18-33c4-5d49-a41e-ea7c6b1cbf36" ]
+      "object_refs": [
+        "indicator--a4bc403a-a6ab-5d25-be98-47930b2e771c",
+        "indicator--c98df62a-e73e-5720-ab7c-712151e7c2ac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4bc403a-a6ab-5d25-be98-47930b2e771c",
+      "created": "2025-04-22T00:00:00.000Z",
+      "modified": "2025-04-22T00:00:00.000Z",
+      "name": "0x9c.xyz",
+      "pattern": "[domain-name:value = '0x9c.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c98df62a-e73e-5720-ab7c-712151e7c2ac",
+      "created": "2025-04-22T00:00:00.000Z",
+      "modified": "2025-04-22T00:00:00.000Z",
+      "name": "https://0x9c.xyz/xc",
+      "pattern": "[url:value = 'https://0x9c.xyz/xc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-22T00:00:00.000Z"
     }
   ]
 }

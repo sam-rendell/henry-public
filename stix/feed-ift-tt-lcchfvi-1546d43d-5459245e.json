@@ -11,7 +11,68 @@
       "name": "CVE-2023-36844 And Friends: RCE In Juniper Devices",
       "published": "2023-08-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f7def3b6-bf2d-530e-ab82-4689003c2404" ]
+      "object_refs": [
+        "indicator--fdd32f1b-85e8-50c3-b72e-52bca548ff47",
+        "indicator--11c1ee39-c110-5b63-acaa-2bd998aed73e",
+        "indicator--d97ca110-c9b1-54c0-b652-dea39923eabc",
+        "indicator--0e10a1b1-34b3-504f-a1a6-63b4635147a3",
+        "indicator--554c07fa-5a61-5280-9af4-d32f36766f6d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fdd32f1b-85e8-50c3-b72e-52bca548ff47",
+      "created": "2023-08-25T00:00:00.000Z",
+      "modified": "2023-08-25T00:00:00.000Z",
+      "name": "0c1de7614b936d72deebd90a99a6885960102ba051ab02e598ec209566e2a820.ini",
+      "pattern": "[file:name = '0c1de7614b936d72deebd90a99a6885960102ba051ab02e598ec209566e2a820.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11c1ee39-c110-5b63-acaa-2bd998aed73e",
+      "created": "2023-08-25T00:00:00.000Z",
+      "modified": "2023-08-25T00:00:00.000Z",
+      "name": "48cebc0d1548c854f2d5d52e65f3917f21e8c75894bcd9f9729c7322315f5ed0.txt",
+      "pattern": "[file:name = '48cebc0d1548c854f2d5d52e65f3917f21e8c75894bcd9f9729c7322315f5ed0.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d97ca110-c9b1-54c0-b652-dea39923eabc",
+      "created": "2023-08-25T00:00:00.000Z",
+      "modified": "2023-08-25T00:00:00.000Z",
+      "name": "7079310541ded7b00eae61d26427a997f956cd68a2836dde21e6b53406106bda.php",
+      "pattern": "[file:name = '7079310541ded7b00eae61d26427a997f956cd68a2836dde21e6b53406106bda.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e10a1b1-34b3-504f-a1a6-63b4635147a3",
+      "created": "2023-08-25T00:00:00.000Z",
+      "modified": "2023-08-25T00:00:00.000Z",
+      "name": "c2d9044eb69490365d370f0886fe7a30c608588acac21164e31319e046dd4f6e.so",
+      "pattern": "[file:name = 'c2d9044eb69490365d370f0886fe7a30c608588acac21164e31319e046dd4f6e.so']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--554c07fa-5a61-5280-9af4-d32f36766f6d",
+      "created": "2023-08-25T00:00:00.000Z",
+      "modified": "2023-08-25T00:00:00.000Z",
+      "name": "webauth_operation.php",
+      "pattern": "[file:name = 'webauth_operation.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-25T00:00:00.000Z"
     }
   ]
 }

@@ -17,9 +17,11 @@
         "indicator--15390844-255f-5156-a26a-51a4d2df62d3",
         "indicator--b99a4de2-83dd-590a-9bac-5d9d79312117",
         "indicator--dc4371ec-6951-535b-95eb-c1241f30b8ba",
+        "indicator--02a275d7-955c-5b24-9199-f5b440cf0dd8",
         "indicator--37571b43-2901-59d0-9b30-94845d5d19f7",
         "indicator--f2736c39-97ea-58fe-9d8b-299d898f08ab",
         "indicator--fd9afe17-2766-5981-bbce-a8eb67a3fe0e",
+        "indicator--24eec96a-5205-57ef-ab9e-b70d0a0161cc",
         "indicator--0ba19f33-70d6-5300-a838-704295710f88",
         "indicator--3057bdc8-6be2-5ae7-a64c-a5702fb44068",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
@@ -83,6 +85,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--02a275d7-955c-5b24-9199-f5b440cf0dd8",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "FCCCall.exe",
+      "pattern": "[file:name = 'FCCCall.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--37571b43-2901-59d0-9b30-94845d5d19f7",
       "created": "2024-08-13T00:00:00.000Z",
       "modified": "2024-08-13T00:00:00.000Z",
@@ -110,6 +123,17 @@
       "modified": "2024-08-13T00:00:00.000Z",
       "name": "dc77044fe8d35882015eaa99ca31f826",
       "pattern": "[file:hashes.MD5 = 'dc77044fe8d35882015eaa99ca31f826']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24eec96a-5205-57ef-ab9e-b70d0a0161cc",
+      "created": "2024-08-13T00:00:00.000Z",
+      "modified": "2024-08-13T00:00:00.000Z",
+      "name": "download.zip",
+      "pattern": "[domain-name:value = 'download.zip']",
       "pattern_type": "stix",
       "valid_from": "2024-08-13T00:00:00.000Z"
     },

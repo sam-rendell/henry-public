@@ -11,7 +11,32 @@
       "name": "The Bybit Incident: When Research Meets Reality",
       "published": "2025-02-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c671f05e-2244-5ab1-84f1-5d0ecad7b424" ]
+      "object_refs": [
+        "indicator--ed5f9736-3a7d-5c98-8fdf-50c5abd83592",
+        "indicator--4d3bed1c-8cf0-5dd8-9e8d-bb08cf2953f9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed5f9736-3a7d-5c98-8fdf-50c5abd83592",
+      "created": "2025-02-23T00:00:00.000Z",
+      "modified": "2025-02-23T00:00:00.000Z",
+      "name": "0x47666fab8bd0ac7003bce3f5c3585383f09486e2",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x47666fab8bd0ac7003bce3f5c3585383f09486e2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d3bed1c-8cf0-5dd8-9e8d-bb08cf2953f9",
+      "created": "2025-02-23T00:00:00.000Z",
+      "modified": "2025-02-23T00:00:00.000Z",
+      "name": "0xbdd077f651ebe7f7b3ce16fe5f2b025be2969516",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xbdd077f651ebe7f7b3ce16fe5f2b025be2969516']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-23T00:00:00.000Z"
     }
   ]
 }

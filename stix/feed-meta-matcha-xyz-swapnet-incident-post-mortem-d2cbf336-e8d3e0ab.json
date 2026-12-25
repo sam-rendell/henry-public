@@ -11,7 +11,32 @@
       "name": "Matcha Meta | Meta DEX Aggregator",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--76b86856-6bab-5a01-88e5-655a205717d9" ]
+      "object_refs": [
+        "indicator--38fdca59-c8cb-5a19-9f4f-aae0e745bff3",
+        "indicator--f46d717a-6d3e-5ed9-8262-98dd845f106f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38fdca59-c8cb-5a19-9f4f-aae0e745bff3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc15df1d131e98d24aa0f107a67e33e66cf2ea27903338cc437a3665b6404dd57",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xc15df1d131e98d24aa0f107a67e33e66cf2ea27903338cc437a3665b6404dd57']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f46d717a-6d3e-5ed9-8262-98dd845f106f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xdf81a643b03c4364dd2740d3ac177d0184c5b4e432257aaa0c277d4eef88a011",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xdf81a643b03c4364dd2740d3ac177d0184c5b4e432257aaa0c277d4eef88a011']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,44 @@
       "name": "Markdown Is the New Executable: Attackers Are Dropping Agent Instructions Into Your Downloads Folder From the Web · Forever Security",
       "published": "2026-10-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--546ed203-6e60-57ff-ba26-e267688c2fc7" ]
+      "object_refs": [
+        "indicator--7739a7db-e16a-574e-98c0-f1766ed32006",
+        "indicator--a2f4f5a0-7de4-5249-8856-0aed302bc09c",
+        "indicator--e7dc9964-d10f-5a00-b721-710dd3819088"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7739a7db-e16a-574e-98c0-f1766ed32006",
+      "created": "2026-10-22T00:00:00.000Z",
+      "modified": "2026-10-22T00:00:00.000Z",
+      "name": "AGENTS.md",
+      "pattern": "[file:name = 'AGENTS.md']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2f4f5a0-7de4-5249-8856-0aed302bc09c",
+      "created": "2026-10-22T00:00:00.000Z",
+      "modified": "2026-10-22T00:00:00.000Z",
+      "name": "CLAUDE.md",
+      "pattern": "[file:name = 'CLAUDE.md']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7dc9964-d10f-5a00-b721-710dd3819088",
+      "created": "2026-10-22T00:00:00.000Z",
+      "modified": "2026-10-22T00:00:00.000Z",
+      "name": "ai-gateway.internal-corp.com",
+      "pattern": "[domain-name:value = 'ai-gateway.internal-corp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-22T00:00:00.000Z"
     }
   ]
 }

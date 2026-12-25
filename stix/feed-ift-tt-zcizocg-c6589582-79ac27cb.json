@@ -11,7 +11,56 @@
       "name": "Investigating a backdoored PyPi package targeting FastAPI applications | Datadog Security Labs",
       "published": "2022-11-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e2b4575b-8f18-5662-af78-b18904f93941" ]
+      "object_refs": [
+        "indicator--d5b8df3a-3eb2-597e-88ad-3809d0ca6b88",
+        "indicator--76ef351b-5a64-5c6d-bc24-409b7024bd1f",
+        "indicator--6fed5611-9804-5aa2-8310-2fab931e4591",
+        "indicator--67280e8d-b4ae-53d8-b989-412405b64ee5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5b8df3a-3eb2-597e-88ad-3809d0ca6b88",
+      "created": "2022-11-23T00:00:00.000Z",
+      "modified": "2022-11-23T00:00:00.000Z",
+      "name": "2cd2223dcd90fa9d9c72851427602aa0e179e061",
+      "pattern": "[file:hashes.'SHA-1' = '2cd2223dcd90fa9d9c72851427602aa0e179e061']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76ef351b-5a64-5c6d-bc24-409b7024bd1f",
+      "created": "2022-11-23T00:00:00.000Z",
+      "modified": "2022-11-23T00:00:00.000Z",
+      "name": "81637589c86b297088d076a57af43f91",
+      "pattern": "[file:hashes.MD5 = '81637589c86b297088d076a57af43f91']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fed5611-9804-5aa2-8310-2fab931e4591",
+      "created": "2022-11-23T00:00:00.000Z",
+      "modified": "2022-11-23T00:00:00.000Z",
+      "name": "cfb459920ec91789f33e294007bf5da3384ab784",
+      "pattern": "[file:hashes.'SHA-1' = 'cfb459920ec91789f33e294007bf5da3384ab784']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--67280e8d-b4ae-53d8-b989-412405b64ee5",
+      "created": "2022-11-23T00:00:00.000Z",
+      "modified": "2022-11-23T00:00:00.000Z",
+      "name": "tima@fitspire.app",
+      "pattern": "[email-addr:value = 'tima@fitspire.app']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-23T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,164 @@
       "name": "Kasseika Ransomware Deploys BYOVD Attacks Abuses PsExec and Exploits Martini Driver ",
       "published": "2024-01-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d92a1f7d-b4f4-51da-8de9-551a30693bd0" ]
+      "object_refs": [
+        "indicator--77f6429d-f30b-5b43-9827-14f8fb7f4e80",
+        "indicator--590ecbed-dd8f-546d-9e14-477307a699c1",
+        "indicator--e58fa386-5392-514f-a163-3b5234d17107",
+        "indicator--d823a7cb-9ade-57b9-a4b7-37556f14595a",
+        "indicator--a93ea7f7-e11f-5fb9-ac23-65d652cd83aa",
+        "indicator--358c5a47-d5b8-561c-9a56-fd95dcbb57a5",
+        "indicator--baf60689-e2e7-5b04-a63f-bf43a11c0d7d",
+        "indicator--6a74898b-13e1-50a3-a72a-ff9e54da0805",
+        "indicator--8b3cbcb0-5377-50b6-822b-65256e5d53a0",
+        "indicator--22769cd1-2716-5390-8908-d40aa93f9ec3",
+        "indicator--ad910f4a-1543-5ca9-a05f-854facc4b6c4",
+        "indicator--2e585e9d-1eb3-5ee0-b60c-d72161ab7a2d",
+        "indicator--520c0ba1-ae7a-5469-b94f-e1c9a30408e2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77f6429d-f30b-5b43-9827-14f8fb7f4e80",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "CBhwKBgQD.README.txt",
+      "pattern": "[file:name = 'CBhwKBgQD.README.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--590ecbed-dd8f-546d-9e14-477307a699c1",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "FRDTSC.SYS",
+      "pattern": "[file:name = 'FRDTSC.SYS']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e58fa386-5392-514f-a163-3b5234d17107",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "HanOlly.sys",
+      "pattern": "[file:name = 'HanOlly.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d823a7cb-9ade-57b9-a4b7-37556f14595a",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "Martini.exe",
+      "pattern": "[file:name = 'Martini.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a93ea7f7-e11f-5fb9-ac23-65d652cd83aa",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "Martini.sys",
+      "pattern": "[file:name = 'Martini.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--358c5a47-d5b8-561c-9a56-fd95dcbb57a5",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "Syser.sys",
+      "pattern": "[file:name = 'Syser.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--baf60689-e2e7-5b04-a63f-bf43a11c0d7d",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "clear.bat",
+      "pattern": "[file:name = 'clear.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a74898b-13e1-50a3-a72a-ff9e54da0805",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "extrem.sys",
+      "pattern": "[file:name = 'extrem.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b3cbcb0-5377-50b6-822b-65256e5d53a0",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "fengyue.sys",
+      "pattern": "[file:name = 'fengyue.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--22769cd1-2716-5390-8908-d40aa93f9ec3",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "iceext.sys",
+      "pattern": "[file:name = 'iceext.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad910f4a-1543-5ca9-a05f-854facc4b6c4",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "ntice.sys",
+      "pattern": "[file:name = 'ntice.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e585e9d-1eb3-5ee0-b60c-d72161ab7a2d",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "smartscreen_protected.exe",
+      "pattern": "[file:name = 'smartscreen_protected.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--520c0ba1-ae7a-5469-b94f-e1c9a30408e2",
+      "created": "2024-01-23T00:00:00.000Z",
+      "modified": "2024-01-23T00:00:00.000Z",
+      "name": "viragt64.sys",
+      "pattern": "[file:name = 'viragt64.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-23T00:00:00.000Z"
     }
   ]
 }

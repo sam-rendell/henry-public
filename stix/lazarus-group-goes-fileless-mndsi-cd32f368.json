@@ -12,18 +12,45 @@
       "published": "2019-12-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--48edafa3-3895-5569-8a65-4367dda156cd",
+        "indicator--01f23caf-b224-5c38-8217-aceee2e6a815",
         "indicator--0a3d1a41-f74d-5781-8efa-6f5021068de6",
         "indicator--8fb25449-41ab-5d2e-9879-899679aee368",
         "indicator--e428fa0b-e0ae-591e-a6e4-d45dad96da26",
         "indicator--89b7bf5b-12dc-511f-980e-910cdb5e30bb",
         "indicator--23ae7279-3a27-5821-bb3c-3b11748920af",
+        "indicator--ee5ade24-641f-5fc8-8333-47a94cf7e7b2",
+        "indicator--5c87af11-e01a-5d80-b080-565efead44be",
         "indicator--6524aac5-2d8b-5d03-91ba-c07f90abb596",
         "indicator--23525d10-0616-5c63-be76-dab1628d734e",
-        "indicator--961f127f-9b7e-50a2-b05a-1817c9a97cbd",
+        "indicator--88af7554-b515-5ee3-9332-62029c4cf671",
         "indicator--7dcf8528-dfc9-5c02-935c-90cc75dbf8c6",
+        "indicator--6498e17b-1000-5cbe-90fc-46c31c079f44",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48edafa3-3895-5569-8a65-4367dda156cd",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": ".unioncryptoupdater",
+      "pattern": "[file:name = '.unioncryptoupdater']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01f23caf-b224-5c38-8217-aceee2e6a815",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": ".vip.unioncrypto.plist",
+      "pattern": "[file:name = '.vip.unioncrypto.plist']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -83,6 +110,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ee5ade24-641f-5fc8-8333-47a94cf7e7b2",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "UnionCryptoTrader.dmg",
+      "pattern": "[file:name = 'UnionCryptoTrader.dmg']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c87af11-e01a-5d80-b080-565efead44be",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "UnionCryptoTrader.pkg",
+      "pattern": "[file:name = 'UnionCryptoTrader.pkg']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--6524aac5-2d8b-5d03-91ba-c07f90abb596",
       "created": "2019-12-03T00:00:00.000Z",
       "modified": "2019-12-03T00:00:00.000Z",
@@ -105,11 +154,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--961f127f-9b7e-50a2-b05a-1817c9a97cbd",
+      "id": "indicator--88af7554-b515-5ee3-9332-62029c4cf671",
       "created": "2019-12-03T00:00:00.000Z",
       "modified": "2019-12-03T00:00:00.000Z",
-      "name": "https://www.unioncrypto.vip/download/w6c2dq8by7lumhcmya2v97yen",
-      "pattern": "[url:value = 'https://www.unioncrypto.vip/download/w6c2dq8by7lumhcmya2v97yen']",
+      "name": "https://www.unioncrypto.vip/download/W6c2dq8By7luMhCmya2v97YeN",
+      "pattern": "[url:value = 'https://www.unioncrypto.vip/download/W6c2dq8By7luMhCmya2v97YeN']",
       "pattern_type": "stix",
       "valid_from": "2019-12-03T00:00:00.000Z"
     },
@@ -121,6 +170,17 @@
       "modified": "2019-12-03T00:00:00.000Z",
       "name": "unioncrypto.vip",
       "pattern": "[domain-name:value = 'unioncrypto.vip']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6498e17b-1000-5cbe-90fc-46c31c079f44",
+      "created": "2019-12-03T00:00:00.000Z",
+      "modified": "2019-12-03T00:00:00.000Z",
+      "name": "unioncryptoupdater",
+      "pattern": "[file:name = 'unioncryptoupdater']",
       "pattern_type": "stix",
       "valid_from": "2019-12-03T00:00:00.000Z"
     },

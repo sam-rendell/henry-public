@@ -11,7 +11,212 @@
       "name": "Check Point Research detects Crypto Miner malware disguised as Google translate desktop and other legitimate applications",
       "published": "2022-08-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e9621263-2d49-5251-8851-a93a00ec6053" ]
+      "object_refs": [
+        "indicator--0a0bdb83-eaa7-58b3-a0dd-99eb04b2e3e0",
+        "indicator--c870efb3-6a93-5fb1-a07c-f048389e4f96",
+        "indicator--bccf1cbe-6246-50e7-81dc-6531f488fe20",
+        "indicator--b5dc0045-21b7-5651-aa4a-fb101acbf818",
+        "indicator--f3f2754b-8937-50ff-94aa-52d3b513feb8",
+        "indicator--ccb9b814-0cb5-5155-9051-cb3e551253fe",
+        "indicator--2a7dd287-4104-5aa2-bc34-2969b79ab291",
+        "indicator--217eb6a1-d23e-5190-bbcc-bfa1a2f008fd",
+        "indicator--6a7426c2-38d1-520a-88d2-01c8d7889f67",
+        "indicator--085eb24b-d780-5c7e-8f57-21c286ca236e",
+        "indicator--dd1456ab-8bd4-5589-ab5e-da4d74564ee8",
+        "indicator--ab0e18cd-06ab-5198-ad53-013c8f67a0e7",
+        "indicator--1ac3ca74-6e64-5c5e-b032-67110068a9fa",
+        "indicator--e227e450-3fdd-5921-aaf5-a70a82dc8cbc",
+        "indicator--a5d5e2b0-6bdd-58e9-b2a6-2fea1be7ab0e",
+        "indicator--a3f274e1-11d2-54b4-bf8d-5905ca42f570",
+        "indicator--8590e3f9-df22-53a1-aa08-40c9e08af2ec"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a0bdb83-eaa7-58b3-a0dd-99eb04b2e3e0",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "017781535bdbe116740b6e569657eedf",
+      "pattern": "[file:hashes.MD5 = '017781535bdbe116740b6e569657eedf']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c870efb3-6a93-5fb1-a07c-f048389e4f96",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "0cabd67c69355be4b17b0b8a57a9a53c",
+      "pattern": "[file:hashes.MD5 = '0cabd67c69355be4b17b0b8a57a9a53c']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bccf1cbe-6246-50e7-81dc-6531f488fe20",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "27d32f245aaae58c1caa52b349bed6fb",
+      "pattern": "[file:hashes.MD5 = '27d32f245aaae58c1caa52b349bed6fb']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5dc0045-21b7-5651-aa4a-fb101acbf818",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "668f228c2b2ff54b4f960f7d23cb4737",
+      "pattern": "[file:hashes.MD5 = '668f228c2b2ff54b4f960f7d23cb4737']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3f2754b-8937-50ff-94aa-52d3b513feb8",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "GoogleTranslateDesktop.exe",
+      "pattern": "[file:name = 'GoogleTranslateDesktop.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ccb9b814-0cb5-5155-9051-cb3e551253fe",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "GoogleTranslateDesktop2.50.exe",
+      "pattern": "[file:name = 'GoogleTranslateDesktop2.50.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a7dd287-4104-5aa2-bc34-2969b79ab291",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "a3d1702ada15ef384d1c8b2994b0cf2e",
+      "pattern": "[file:hashes.MD5 = 'a3d1702ada15ef384d1c8b2994b0cf2e']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--217eb6a1-d23e-5190-bbcc-bfa1a2f008fd",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "abe0fb9cd0a6c72b280d15f62e09c776",
+      "pattern": "[file:hashes.MD5 = 'abe0fb9cd0a6c72b280d15f62e09c776']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a7426c2-38d1-520a-88d2-01c8d7889f67",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "chainlink1.07.exe",
+      "pattern": "[file:name = 'chainlink1.07.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--085eb24b-d780-5c7e-8f57-21c286ca236e",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "http://nitrokod.com/download/GoogleTranslateDesktop.rar",
+      "pattern": "[url:value = 'http://nitrokod.com/download/GoogleTranslateDesktop.rar']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd1456ab-8bd4-5589-ab5e-da4d74564ee8",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "intelserviceupdate.com",
+      "pattern": "[domain-name:value = 'intelserviceupdate.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab0e18cd-06ab-5198-ad53-013c8f67a0e7",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "nitrokod.com",
+      "pattern": "[domain-name:value = 'nitrokod.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ac3ca74-6e64-5c5e-b032-67110068a9fa",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "nniawsoykfo.exe",
+      "pattern": "[file:name = 'nniawsoykfo.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e227e450-3fdd-5921-aaf5-a70a82dc8cbc",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "nniawsoykfo1.8.exe",
+      "pattern": "[file:name = 'nniawsoykfo1.8.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5d5e2b0-6bdd-58e9-b2a6-2fea1be7ab0e",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "nvidiacenter.com",
+      "pattern": "[domain-name:value = 'nvidiacenter.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3f274e1-11d2-54b4-bf8d-5905ca42f570",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "powermanager.exe",
+      "pattern": "[file:name = 'powermanager.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8590e3f9-df22-53a1-aa08-40c9e08af2ec",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "update.exe",
+      "pattern": "[file:name = 'update.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
     }
   ]
 }

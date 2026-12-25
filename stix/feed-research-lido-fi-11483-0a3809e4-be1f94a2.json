@@ -11,7 +11,32 @@
       "name": "Lido DAO contribution to coordinated rsETH relief effort",
       "published": "2026-04-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3fc0f929-29e8-5095-83cf-bc1a1b9389fe" ]
+      "object_refs": [
+        "indicator--87b57ae2-2f6f-539d-adb3-a1d40c68f2d7",
+        "indicator--de3b4f28-b617-5d25-8bc9-fe9143efa98d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87b57ae2-2f6f-539d-adb3-a1d40c68f2d7",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "0x3e40d73eb977dc6a537af587d48316fee66e9c8c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3e40d73eb977dc6a537af587d48316fee66e9c8c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de3b4f28-b617-5d25-8bc9-fe9143efa98d",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "0x95b521b4f55a447db89f6a27f951713fc2035f3f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x95b521b4f55a447db89f6a27f951713fc2035f3f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
     }
   ]
 }

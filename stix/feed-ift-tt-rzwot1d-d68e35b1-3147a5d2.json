@@ -11,7 +11,44 @@
       "name": "One Bug Wasn’t Enough: Escalating Twice Through SAP’s Setuid Landscape",
       "published": "2025-04-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4deeff78-b9de-5e58-84d5-ef27db9921a5" ]
+      "object_refs": [
+        "indicator--2c42c8f6-d3b1-553b-8aaf-d14213f8d5c6",
+        "indicator--bd9a650d-cab7-54b5-b53a-94aa43c02f20",
+        "indicator--e7ceac78-3a83-5559-98d3-d79cf1fbcd2a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c42c8f6-d3b1-553b-8aaf-d14213f8d5c6",
+      "created": "2025-04-07T00:00:00.000Z",
+      "modified": "2025-04-07T00:00:00.000Z",
+      "name": "a19098e76e675b2bd1269fa6e44042d71a411019dd3ac56a3487c65408a39ee5",
+      "pattern": "[file:hashes.'SHA-256' = 'a19098e76e675b2bd1269fa6e44042d71a411019dd3ac56a3487c65408a39ee5']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd9a650d-cab7-54b5-b53a-94aa43c02f20",
+      "created": "2025-04-07T00:00:00.000Z",
+      "modified": "2025-04-07T00:00:00.000Z",
+      "name": "c6e9fb02ab59e7580fcaea6c37ae6ae6f6f5151d4ca8843659a649670fa2f6ee",
+      "pattern": "[file:hashes.'SHA-256' = 'c6e9fb02ab59e7580fcaea6c37ae6ae6f6f5151d4ca8843659a649670fa2f6ee']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7ceac78-3a83-5559-98d3-d79cf1fbcd2a",
+      "created": "2025-04-07T00:00:00.000Z",
+      "modified": "2025-04-07T00:00:00.000Z",
+      "name": "sapcar_output",
+      "pattern": "[file:name = 'sapcar_output']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-07T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,68 @@
       "name": "Shielder - How to Decrypt Manage Engine PMP Passwords for Fun and Domain Admin - a Red Teaming Tale",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--49d52934-4a45-552a-9bec-afdc7bed1c35" ]
+      "object_refs": [
+        "indicator--41486eb8-9c2a-5d54-b895-7ac496268290",
+        "indicator--8505b2da-8a63-5ed0-8e37-7abe0730cb45",
+        "indicator--7de009a9-0f0a-5f4a-86aa-f6ecc16a82e9",
+        "indicator--aa4478b1-a572-5ee2-a8c2-4f3cf5fc475c",
+        "indicator--ba683160-426e-5a08-8d95-e7007f67c445"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41486eb8-9c2a-5d54-b895-7ac496268290",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "1.3.3.7",
+      "pattern": "[ipv4-addr:value = '1.3.3.7']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8505b2da-8a63-5ed0-8e37-7abe0730cb45",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "3mql62c7omj4kywt9lmurf4j1a70vp.oastify.com",
+      "pattern": "[domain-name:value = '3mql62c7omj4kywt9lmurf4j1a70vp.oastify.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7de009a9-0f0a-5f4a-86aa-f6ecc16a82e9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "database_params.conf",
+      "pattern": "[file:name = 'database_params.conf']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa4478b1-a572-5ee2-a8c2-4f3cf5fc475c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "manage_key.conf",
+      "pattern": "[file:name = 'manage_key.conf']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba683160-426e-5a08-8d95-e7007f67c445",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "pmp_key.key",
+      "pattern": "[file:name = 'pmp_key.key']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -23,6 +23,8 @@
         "indicator--476b13fa-07e9-54d1-9dbe-e0a8573347dd",
         "indicator--50abc3c9-5d77-50cc-9a08-5dd3b0ee1ebf",
         "indicator--f6bd2f4c-f81f-5e1e-b0a1-6fb46641b776",
+        "indicator--725f3d61-53ac-5453-9021-c7a5009537fa",
+        "indicator--da114ae1-f07b-50e2-99c3-db55f79087f0",
         "indicator--af888cf3-d0cf-5ace-a046-9e49b8406778",
         "indicator--591f2bd6-75ac-5a2a-9a18-d56a13e0ca4c",
         "indicator--eb4d56a4-1053-5c86-9c46-e5cff3488317",
@@ -154,6 +156,28 @@
       "modified": "2026-04-30T00:00:00.000Z",
       "name": "git.luckyguys.site",
       "pattern": "[domain-name:value = 'git.luckyguys.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--725f3d61-53ac-5453-9021-c7a5009537fa",
+      "created": "2026-04-30T00:00:00.000Z",
+      "modified": "2026-04-30T00:00:00.000Z",
+      "name": "http://luckyguys.cloud/login",
+      "pattern": "[url:value = 'http://luckyguys.cloud/login']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da114ae1-f07b-50e2-99c3-db55f79087f0",
+      "created": "2026-04-30T00:00:00.000Z",
+      "modified": "2026-04-30T00:00:00.000Z",
+      "name": "http://luckyguys.site/login",
+      "pattern": "[url:value = 'http://luckyguys.site/login']",
       "pattern_type": "stix",
       "valid_from": "2026-04-30T00:00:00.000Z"
     },

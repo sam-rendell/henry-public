@@ -11,7 +11,56 @@
       "name": "You Had Me at \"Hello\": Inside The Greeter, A Chinese-Language Framework Targeting AI Infrastructure",
       "published": "2026-11-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--aa78b321-cd22-524c-b80b-eafcf3c05de6" ]
+      "object_refs": [
+        "indicator--bd2f95bc-d944-5dd4-9207-e13c5f47e678",
+        "indicator--500df1e1-c061-51dc-b482-96e467eac8f8",
+        "indicator--b90f02c6-b909-5635-9860-4b08b4c5b5cd",
+        "indicator--98beabb6-0ba6-55a5-8c80-50bb8cb2e46c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd2f95bc-d944-5dd4-9207-e13c5f47e678",
+      "created": "2026-11-03T00:00:00.000Z",
+      "modified": "2026-11-03T00:00:00.000Z",
+      "name": "07f8464533b3446e918feff1ea14c4ae",
+      "pattern": "[file:hashes.MD5 = '07f8464533b3446e918feff1ea14c4ae']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--500df1e1-c061-51dc-b482-96e467eac8f8",
+      "created": "2026-11-03T00:00:00.000Z",
+      "modified": "2026-11-03T00:00:00.000Z",
+      "name": "185.246.188.74",
+      "pattern": "[ipv4-addr:value = '185.246.188.74']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b90f02c6-b909-5635-9860-4b08b4c5b5cd",
+      "created": "2026-11-03T00:00:00.000Z",
+      "modified": "2026-11-03T00:00:00.000Z",
+      "name": "polld-keeper",
+      "pattern": "[file:name = 'polld-keeper']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98beabb6-0ba6-55a5-8c80-50bb8cb2e46c",
+      "created": "2026-11-03T00:00:00.000Z",
+      "modified": "2026-11-03T00:00:00.000Z",
+      "name": "varrun-watcher",
+      "pattern": "[file:name = 'varrun-watcher']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-03T00:00:00.000Z"
     }
   ]
 }

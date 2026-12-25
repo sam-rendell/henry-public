@@ -22,11 +22,14 @@
         "indicator--7d830a97-d02d-5217-90fa-2c93891ee8ae",
         "indicator--fa4d8c24-7ca2-5961-bf7a-53f46fb9bd98",
         "indicator--d0d92949-22da-588b-820e-4b844d09f218",
+        "indicator--5166c13f-6a97-50c6-aa42-e533fedb4750",
+        "indicator--1a05acd2-804c-50e4-84b9-0df446ce6a31",
         "indicator--dd6eff72-aad9-56e5-b99d-750b2fee4efc",
         "indicator--00281f58-cd56-5fb5-ad96-d94d912f8ce2",
         "indicator--a514b2b2-f0fd-5c40-86bf-0a1e81d179d9",
         "indicator--32a6f13f-b11e-5542-8fb9-dab47cbd7649",
         "indicator--88cb8fd1-9439-515e-9fd8-270864e9dbf5",
+        "indicator--e9f6cf34-e924-55c1-a2ac-db46fedfa3df",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -143,6 +146,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--5166c13f-6a97-50c6-aa42-e533fedb4750",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "help.ini",
+      "pattern": "[file:name = 'help.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a05acd2-804c-50e4-84b9-0df446ce6a31",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "http://gitlab.com/rabbit779/giraff88",
+      "pattern": "[url:value = 'http://gitlab.com/rabbit779/giraff88']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--dd6eff72-aad9-56e5-b99d-750b2fee4efc",
       "created": "2026-10-30T00:00:00.000Z",
       "modified": "2026-10-30T00:00:00.000Z",
@@ -192,6 +217,17 @@
       "modified": "2026-10-30T00:00:00.000Z",
       "name": "https://gitlab.com/rabbit779/giraff88/-/raw/main/us8i.pdf?ref_type=heads",
       "pattern": "[url:value = 'https://gitlab.com/rabbit779/giraff88/-/raw/main/us8i.pdf?ref_type=heads']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9f6cf34-e924-55c1-a2ac-db46fedfa3df",
+      "created": "2026-10-30T00:00:00.000Z",
+      "modified": "2026-10-30T00:00:00.000Z",
+      "name": "us8i.pdf",
+      "pattern": "[file:name = 'us8i.pdf']",
       "pattern_type": "stix",
       "valid_from": "2026-10-30T00:00:00.000Z"
     },

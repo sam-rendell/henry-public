@@ -11,7 +11,116 @@
       "name": "Analysis of Spyware That Helped to Compromise a Syrian Army from Within - Mobile Hacker",
       "published": "2025-06-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ff25aba5-b45f-57e8-bb23-daccdf972739" ]
+      "object_refs": [
+        "indicator--0ad0b4a5-511b-5b63-84f7-d2eb06cbfdb5",
+        "indicator--2fa11c74-2cf1-54f4-be16-52183a8b9531",
+        "indicator--641b609c-721d-56ee-82e6-c83f627de91e",
+        "indicator--d62d1e52-179c-51af-a3c2-b49acfc586ef",
+        "indicator--83b61522-073f-5a83-85de-3454197e7ec0",
+        "indicator--b9fa5133-d8a4-5863-9b17-5094ba811455",
+        "indicator--cd3e6312-e248-5665-bae6-8924c16a9684",
+        "indicator--faa5e67e-000d-5204-a3fd-bd4896683363",
+        "indicator--45a90315-09f7-576c-a024-833d8a800a26"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ad0b4a5-511b-5b63-84f7-d2eb06cbfdb5",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "28fef58c7817926cf7dc0f44e92c1e6716d125b2675e753d415dafe8e7094b37",
+      "pattern": "[file:hashes.'SHA-256' = '28fef58c7817926cf7dc0f44e92c1e6716d125b2675e753d415dafe8e7094b37']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2fa11c74-2cf1-54f4-be16-52183a8b9531",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "2c1aa8139f55b6566ff8fcb88efccd169040b8cff932683e8d4e1401f9c64644",
+      "pattern": "[file:hashes.'SHA-256' = '2c1aa8139f55b6566ff8fcb88efccd169040b8cff932683e8d4e1401f9c64644']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--641b609c-721d-56ee-82e6-c83f627de91e",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "60ca970a774c5ff1ada52170857989721158064b932e999714bff7f4bd8b570c",
+      "pattern": "[file:hashes.'SHA-256' = '60ca970a774c5ff1ada52170857989721158064b932e999714bff7f4bd8b570c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d62d1e52-179c-51af-a3c2-b49acfc586ef",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "c82aa80d45022ae7f009e82586e34f990288625c1c876c85e07df74ab3136450",
+      "pattern": "[file:hashes.'SHA-256' = 'c82aa80d45022ae7f009e82586e34f990288625c1c876c85e07df74ab3136450']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--83b61522-073f-5a83-85de-3454197e7ec0",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "d83204a01d3c6f14096f6fe1b59e3f11e8f2c6fb2736792febffb1701fe9a5bc",
+      "pattern": "[file:hashes.'SHA-256' = 'd83204a01d3c6f14096f6fe1b59e3f11e8f2c6fb2736792febffb1701fe9a5bc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9fa5133-d8a4-5863-9b17-5094ba811455",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "db041da97c1f30a6fc7765994b556839f8550774af1662ae0ab105e2fc324487",
+      "pattern": "[file:hashes.'SHA-256' = 'db041da97c1f30a6fc7765994b556839f8550774af1662ae0ab105e2fc324487']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd3e6312-e248-5665-bae6-8924c16a9684",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "syr1.online",
+      "pattern": "[domain-name:value = 'syr1.online']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--faa5e67e-000d-5204-a3fd-bd4896683363",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "syr1.store",
+      "pattern": "[domain-name:value = 'syr1.store']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45a90315-09f7-576c-a024-833d8a800a26",
+      "created": "2025-06-05T00:00:00.000Z",
+      "modified": "2025-06-05T00:00:00.000Z",
+      "name": "west2.shop",
+      "pattern": "[domain-name:value = 'west2.shop']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-05T00:00:00.000Z"
     }
   ]
 }

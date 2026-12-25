@@ -11,7 +11,44 @@
       "name": "Kimi Desktop Ships With a Group Chat Updater That Can Install Unverified Code",
       "published": "2026-08-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--794feb94-3c7e-5b70-b766-eee83f6a0de9" ]
+      "object_refs": [
+        "indicator--86d7dd87-e849-589c-96d2-df3030115f0a",
+        "indicator--55ea53d9-4ac7-59f8-97be-9fa73635919d",
+        "indicator--d9b2f3a5-4510-541e-bde8-60b5e3aba37a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86d7dd87-e849-589c-96d2-df3030115f0a",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "231e0b9d475dcc0d99db0da712477014d97f575c",
+      "pattern": "[file:hashes.'SHA-1' = '231e0b9d475dcc0d99db0da712477014d97f575c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55ea53d9-4ac7-59f8-97be-9fa73635919d",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "kimiim-cli.exe",
+      "pattern": "[file:name = 'kimiim-cli.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d9b2f3a5-4510-541e-bde8-60b5e3aba37a",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "kimiim-cli_windows_amd64.zip",
+      "pattern": "[file:name = 'kimiim-cli_windows_amd64.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,104 @@
       "name": "900K Users Compromised: Chrome Extensions Steal ChatGPT and DeepSeek Conversations",
       "published": "2025-12-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--edb58948-0ee3-5f5e-a7c7-5d065a52f4f0" ]
+      "object_refs": [
+        "indicator--ddd0e49b-67b5-58c0-a35b-c00aed17ea43",
+        "indicator--28868915-a548-5526-ac04-08a1aa735d6e",
+        "indicator--2f131b69-54f0-5696-bb80-040131c2d927",
+        "indicator--cc154a07-9c3a-5a9f-866a-c1cb99166ad4",
+        "indicator--f3021af2-ed86-5a15-b2aa-fd18746d113d",
+        "indicator--97c4106c-ffa7-5c23-870c-f4ea031fec82",
+        "indicator--b70c5ecc-9784-5bf9-a623-7f61d1c677d6",
+        "indicator--1b4a7546-0dc6-5a73-9480-d6884ca26a4c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddd0e49b-67b5-58c0-a35b-c00aed17ea43",
+      "created": "2025-12-30T00:00:00.000Z",
+      "modified": "2025-12-30T00:00:00.000Z",
+      "name": "20ba72e91d7685926c8c1c5b4646616fa9d769e32c1bc4e9f15dddaf3429cea7",
+      "pattern": "[file:hashes.'SHA-256' = '20ba72e91d7685926c8c1c5b4646616fa9d769e32c1bc4e9f15dddaf3429cea7']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28868915-a548-5526-ac04-08a1aa735d6e",
+      "created": "2025-12-30T00:00:00.000Z",
+      "modified": "2025-12-30T00:00:00.000Z",
+      "name": "98d1f151872c27d0abae3887f7d6cb6e4ce29e99ad827cb077e1232bc4a69c00",
+      "pattern": "[file:hashes.'SHA-256' = '98d1f151872c27d0abae3887f7d6cb6e4ce29e99ad827cb077e1232bc4a69c00']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f131b69-54f0-5696-bb80-040131c2d927",
+      "created": "2025-12-30T00:00:00.000Z",
+      "modified": "2025-12-30T00:00:00.000Z",
+      "name": "chataigpt.pro",
+      "pattern": "[domain-name:value = 'chataigpt.pro']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc154a07-9c3a-5a9f-866a-c1cb99166ad4",
+      "created": "2025-12-30T00:00:00.000Z",
+      "modified": "2025-12-30T00:00:00.000Z",
+      "name": "chatgptbuddy.com",
+      "pattern": "[domain-name:value = 'chatgptbuddy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3021af2-ed86-5a15-b2aa-fd18746d113d",
+      "created": "2025-12-30T00:00:00.000Z",
+      "modified": "2025-12-30T00:00:00.000Z",
+      "name": "chatgptsidebar.pro",
+      "pattern": "[domain-name:value = 'chatgptsidebar.pro']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97c4106c-ffa7-5c23-870c-f4ea031fec82",
+      "created": "2025-12-30T00:00:00.000Z",
+      "modified": "2025-12-30T00:00:00.000Z",
+      "name": "chatsaigpt.com",
+      "pattern": "[domain-name:value = 'chatsaigpt.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b70c5ecc-9784-5bf9-a623-7f61d1c677d6",
+      "created": "2025-12-30T00:00:00.000Z",
+      "modified": "2025-12-30T00:00:00.000Z",
+      "name": "deepaichats.com",
+      "pattern": "[domain-name:value = 'deepaichats.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b4a7546-0dc6-5a73-9480-d6884ca26a4c",
+      "created": "2025-12-30T00:00:00.000Z",
+      "modified": "2025-12-30T00:00:00.000Z",
+      "name": "deepseek.ai",
+      "pattern": "[domain-name:value = 'deepseek.ai']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-30T00:00:00.000Z"
     }
   ]
 }

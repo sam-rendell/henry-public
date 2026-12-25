@@ -17,7 +17,8 @@
         "indicator--c38a2b01-522c-59e0-8f84-f18833d9fb97",
         "indicator--71e688df-ef71-58cf-b010-041ab43ed458",
         "indicator--e1c1b407-daca-5b2b-a1ee-3a993d586e02",
-        "indicator--3e989b6a-69af-5772-84a8-aadbe8354865",
+        "indicator--10e364aa-c156-5eab-932c-068b0e781736",
+        "indicator--2f2747ba-8e22-5bc3-89a4-70767a424a22",
         "indicator--eb27695f-198b-5d62-a8be-dfbe9c82f6eb",
         "indicator--a8d835f8-271e-5ff2-978f-d1e9bdf857a0",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
@@ -81,11 +82,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3e989b6a-69af-5772-84a8-aadbe8354865",
+      "id": "indicator--10e364aa-c156-5eab-932c-068b0e781736",
       "created": "2019-11-18T00:00:00.000Z",
       "modified": "2019-11-18T00:00:00.000Z",
-      "name": "http://engine-center.pe.hu/ping.php?word=com_%5bgetadaptersinfo]&note=[(base64)getversion]",
-      "pattern": "[url:value = 'http://engine-center.pe.hu/ping.php?word=com_%5bgetadaptersinfo]&note=[(base64)getversion]']",
+      "name": "http://engine-center.pe.hu/Ping.php?WORD=com_%5BGetAdaptersInfo]&NOTE=[(BASE64)GetVersion",
+      "pattern": "[url:value = 'http://engine-center.pe.hu/Ping.php?WORD=com_%5BGetAdaptersInfo]&NOTE=[(BASE64)GetVersion']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f2747ba-8e22-5bc3-89a4-70767a424a22",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "http://engine-center.pe.hu/Ping.php?WORD=com_%5BGetAdaptersInfo]&NOTE=[(BASE64)GetVersion]",
+      "pattern": "[url:value = 'http://engine-center.pe.hu/Ping.php?WORD=com_%5BGetAdaptersInfo]&NOTE=[(BASE64)GetVersion]']",
       "pattern_type": "stix",
       "valid_from": "2019-11-18T00:00:00.000Z"
     },

@@ -11,7 +11,44 @@
       "name": "SPA Selloff Post-Mortem - Sperax - Medium",
       "published": "2022-06-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--04a35488-6e3b-5fad-9c15-e2285a8734ca" ]
+      "object_refs": [
+        "indicator--9f386cff-a20d-5744-97e8-7af4b237a791",
+        "indicator--f4b2d0e1-9fca-5f18-a633-1bae454b9c90",
+        "indicator--3f003c86-4d71-5c7d-9ea0-b2b7aa452304"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f386cff-a20d-5744-97e8-7af4b237a791",
+      "created": "2022-06-17T00:00:00.000Z",
+      "modified": "2022-06-17T00:00:00.000Z",
+      "name": "0x397af9d4d18e888e25ef7608b1ce632e4fbd7c36e63eaa56499a8d39514561e8",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x397af9d4d18e888e25ef7608b1ce632e4fbd7c36e63eaa56499a8d39514561e8']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4b2d0e1-9fca-5f18-a633-1bae454b9c90",
+      "created": "2022-06-17T00:00:00.000Z",
+      "modified": "2022-06-17T00:00:00.000Z",
+      "name": "0xb9cd9ab5610c69ca36784606dfb256334fbc10e8a3a13f2bff817be4df5ed3b0",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xb9cd9ab5610c69ca36784606dfb256334fbc10e8a3a13f2bff817be4df5ed3b0']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f003c86-4d71-5c7d-9ea0-b2b7aa452304",
+      "created": "2022-06-17T00:00:00.000Z",
+      "modified": "2022-06-17T00:00:00.000Z",
+      "name": "0xe1e2a52a21226ba37f28ba6cdf59f20156798f94",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe1e2a52a21226ba37f28ba6cdf59f20156798f94']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-17T00:00:00.000Z"
     }
   ]
 }

@@ -12,8 +12,44 @@
       "published": "2020-06-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--c7b6d6a8-b2be-5632-a06e-e02266fd44ae",
+        "indicator--4ffd068e-9739-5f65-9572-75463383309f",
+        "indicator--8e063e80-0bdb-5dc7-ac96-53cb47f9d274",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7b6d6a8-b2be-5632-a06e-e02266fd44ae",
+      "created": "2020-06-24T00:00:00.000Z",
+      "modified": "2020-06-24T00:00:00.000Z",
+      "name": "gsb7E47.tmp",
+      "pattern": "[file:name = 'gsb7E47.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ffd068e-9739-5f65-9572-75463383309f",
+      "created": "2020-06-24T00:00:00.000Z",
+      "modified": "2020-06-24T00:00:00.000Z",
+      "name": "https://www.thestreetsmartsalesman.com/wp-content/uploads/wp-logs/category.php",
+      "pattern": "[url:value = 'https://www.thestreetsmartsalesman.com/wp-content/uploads/wp-logs/category.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e063e80-0bdb-5dc7-ac96-53cb47f9d274",
+      "created": "2020-06-24T00:00:00.000Z",
+      "modified": "2020-06-24T00:00:00.000Z",
+      "name": "www.thestreetsmartsalesman.com",
+      "pattern": "[domain-name:value = 'www.thestreetsmartsalesman.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-24T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

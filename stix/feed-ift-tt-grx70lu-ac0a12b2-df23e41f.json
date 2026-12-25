@@ -11,7 +11,200 @@
       "name": "Hijacking AUR Packages by Searching for Expired Domains",
       "published": "2022-10-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6f00a34c-dd7b-57b0-9ec1-d7f1d505c4f5" ]
+      "object_refs": [
+        "indicator--b95e4a65-29fe-5be8-b0d8-5e7b2dda9e5b",
+        "indicator--808650bb-a2ef-52b6-9709-b5a2a7b3655f",
+        "indicator--f08e65d7-c92a-5a5c-913e-a4d562d2757f",
+        "indicator--b2adc0a9-2a37-51c5-8c4a-0128c5ed8d6c",
+        "indicator--bbb93c1d-0bcd-5595-803b-52d16258fee4",
+        "indicator--a065d7b5-becb-548c-abb2-83392c276c06",
+        "indicator--d65e2cc8-1d20-533a-9615-bca1fb38c9b4",
+        "indicator--8d307435-ef89-5928-b394-0b4803fd8f72",
+        "indicator--141fb16e-d5eb-5ef1-9564-1dbd6bed2187",
+        "indicator--c600245e-4fbc-51b6-ba2a-1106624e8b47",
+        "indicator--52296ca4-8628-5a28-a2bc-5fce86f41833",
+        "indicator--a1fc2fb1-63e7-5455-81d2-7d6256e5bad4",
+        "indicator--895b4657-f6cb-585e-89c1-acfbded8cdfe",
+        "indicator--2dd02da2-3752-53f6-9302-e6ff4edcf45d",
+        "indicator--a7ca8be5-4b45-5b49-9a96-11bde65f8f7b",
+        "indicator--0ed71fc7-2d6a-540e-8777-230d0bcf77f9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b95e4a65-29fe-5be8-b0d8-5e7b2dda9e5b",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "1b7f28dedfa78998e7b36f12b16e21d79bd1a6ac2055abeb04c61ca22ffb688953f92bfdc5d7e9fd489b6b8baa936fa5fec1c78c53a085c5c9d668da436570c3",
+      "pattern": "[file:hashes.'SHA-512' = '1b7f28dedfa78998e7b36f12b16e21d79bd1a6ac2055abeb04c61ca22ffb688953f92bfdc5d7e9fd489b6b8baa936fa5fec1c78c53a085c5c9d668da436570c3']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--808650bb-a2ef-52b6-9709-b5a2a7b3655f",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "601551a70f27acbf4214570532ede9eed011e0382a142e30b883ac7847b3cf51",
+      "pattern": "[file:hashes.'SHA-256' = '601551a70f27acbf4214570532ede9eed011e0382a142e30b883ac7847b3cf51']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f08e65d7-c92a-5a5c-913e-a4d562d2757f",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "acidhub.click",
+      "pattern": "[domain-name:value = 'acidhub.click']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2adc0a9-2a37-51c5-8c4a-0128c5ed8d6c",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "alunamation.com",
+      "pattern": "[domain-name:value = 'alunamation.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbb93c1d-0bcd-5595-803b-52d16258fee4",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "chugunkov.website",
+      "pattern": "[domain-name:value = 'chugunkov.website']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a065d7b5-becb-548c-abb2-83392c276c06",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "cqp.im",
+      "pattern": "[domain-name:value = 'cqp.im']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d65e2cc8-1d20-533a-9615-bca1fb38c9b4",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "crankysupertoon.live",
+      "pattern": "[domain-name:value = 'crankysupertoon.live']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d307435-ef89-5928-b394-0b4803fd8f72",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "danym.org",
+      "pattern": "[domain-name:value = 'danym.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--141fb16e-d5eb-5ef1-9564-1dbd6bed2187",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "erwiz.de",
+      "pattern": "[domain-name:value = 'erwiz.de']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c600245e-4fbc-51b6-ba2a-1106624e8b47",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "hostedinspace.de",
+      "pattern": "[domain-name:value = 'hostedinspace.de']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52296ca4-8628-5a28-a2bc-5fce86f41833",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "kygekteam.org",
+      "pattern": "[domain-name:value = 'kygekteam.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1fc2fb1-63e7-5455-81d2-7d6256e5bad4",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "relatif.moi",
+      "pattern": "[domain-name:value = 'relatif.moi']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--895b4657-f6cb-585e-89c1-acfbded8cdfe",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "semi.works",
+      "pattern": "[domain-name:value = 'semi.works']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2dd02da2-3752-53f6-9302-e6ff4edcf45d",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "syw4e.info",
+      "pattern": "[domain-name:value = 'syw4e.info']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7ca8be5-4b45-5b49-9a96-11bde65f8f7b",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "tc.ink",
+      "pattern": "[domain-name:value = 'tc.ink']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ed71fc7-2d6a-540e-8777-230d0bcf77f9",
+      "created": "2022-10-26T00:00:00.000Z",
+      "modified": "2022-10-26T00:00:00.000Z",
+      "name": "yugioh.vip",
+      "pattern": "[domain-name:value = 'yugioh.vip']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-26T00:00:00.000Z"
     }
   ]
 }

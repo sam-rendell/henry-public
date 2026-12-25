@@ -11,7 +11,56 @@
       "name": "feed-ift-tt-emwwtd6-e3e8572c",
       "published": "2022-08-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0aa7794a-8fd2-5393-a498-49e5a021dd17" ]
+      "object_refs": [
+        "indicator--ed63fd6e-d332-5379-ae12-e0bee8de26a3",
+        "indicator--32521257-79bb-5bf2-987b-b5edc90dcd02",
+        "indicator--72be41bf-78f5-584f-a6c9-9258cdf33a9f",
+        "indicator--eab37eea-fdbf-5941-b402-849d81ad2e83"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed63fd6e-d332-5379-ae12-e0bee8de26a3",
+      "created": "2022-08-11T00:00:00.000Z",
+      "modified": "2022-08-11T00:00:00.000Z",
+      "name": "69e9fb988522c92e98d2910cc106ba4348d61851",
+      "pattern": "[file:hashes.'SHA-1' = '69e9fb988522c92e98d2910cc106ba4348d61851']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32521257-79bb-5bf2-987b-b5edc90dcd02",
+      "created": "2022-08-11T00:00:00.000Z",
+      "modified": "2022-08-11T00:00:00.000Z",
+      "name": "certproxyService.sh",
+      "pattern": "[file:name = 'certproxyService.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72be41bf-78f5-584f-a6c9-9258cdf33a9f",
+      "created": "2022-08-11T00:00:00.000Z",
+      "modified": "2022-08-11T00:00:00.000Z",
+      "name": "identity-manager-21.08.0.1-19010796_OVF10.ova",
+      "pattern": "[file:name = 'identity-manager-21.08.0.1-19010796_OVF10.ova']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eab37eea-fdbf-5941-b402-849d81ad2e83",
+      "created": "2022-08-11T00:00:00.000Z",
+      "modified": "2022-08-11T00:00:00.000Z",
+      "name": "licensecheck-1.1.5.jar",
+      "pattern": "[file:name = 'licensecheck-1.1.5.jar']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-11T00:00:00.000Z"
     }
   ]
 }

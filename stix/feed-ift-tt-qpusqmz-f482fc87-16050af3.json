@@ -11,7 +11,92 @@
       "name": "Chromeloader browser hijacker – CYBER GEEKS",
       "published": "2022-08-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--94dfa11f-3b15-5bd8-ab88-6fc75691f431" ]
+      "object_refs": [
+        "indicator--84b1e031-446c-5ffb-a1e9-9f1a2a6113e8",
+        "indicator--e6ac7e97-1112-5577-b464-38eb5b69164d",
+        "indicator--035eddc8-9689-5187-8510-b9295f25f06a",
+        "indicator--2f41f460-c95f-56a2-8bb7-c7afac9ef782",
+        "indicator--39400af2-73a9-5605-a998-4bf6929f5047",
+        "indicator--1566d1b2-3dc3-534d-8b8a-e0a176db7413",
+        "indicator--23c1aa15-4c5c-5205-b775-b1d69ab57cf0"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84b1e031-446c-5ffb-a1e9-9f1a2a6113e8",
+      "created": "2022-08-30T00:00:00.000Z",
+      "modified": "2022-08-30T00:00:00.000Z",
+      "name": "6a84fe906ebbeed933d7776731fe7118e1e028c1",
+      "pattern": "[file:hashes.'SHA-1' = '6a84fe906ebbeed933d7776731fe7118e1e028c1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e6ac7e97-1112-5577-b464-38eb5b69164d",
+      "created": "2022-08-30T00:00:00.000Z",
+      "modified": "2022-08-30T00:00:00.000Z",
+      "name": "b7cd274e9c4036dc3f27d347a8428b40437a7afa",
+      "pattern": "[file:hashes.'SHA-1' = 'b7cd274e9c4036dc3f27d347a8428b40437a7afa']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--035eddc8-9689-5187-8510-b9295f25f06a",
+      "created": "2022-08-30T00:00:00.000Z",
+      "modified": "2022-08-30T00:00:00.000Z",
+      "name": "e1dcd96b5d14141e2f6ee50246e68ee7499e4d87",
+      "pattern": "[file:hashes.'SHA-1' = 'e1dcd96b5d14141e2f6ee50246e68ee7499e4d87']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f41f460-c95f-56a2-8bb7-c7afac9ef782",
+      "created": "2022-08-30T00:00:00.000Z",
+      "modified": "2022-08-30T00:00:00.000Z",
+      "name": "freychang.fun",
+      "pattern": "[domain-name:value = 'freychang.fun']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39400af2-73a9-5605-a998-4bf6929f5047",
+      "created": "2022-08-30T00:00:00.000Z",
+      "modified": "2022-08-30T00:00:00.000Z",
+      "name": "goog.withyourrety.xyz",
+      "pattern": "[domain-name:value = 'goog.withyourrety.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1566d1b2-3dc3-534d-8b8a-e0a176db7413",
+      "created": "2022-08-30T00:00:00.000Z",
+      "modified": "2022-08-30T00:00:00.000Z",
+      "name": "mplayeran.autos",
+      "pattern": "[domain-name:value = 'mplayeran.autos']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23c1aa15-4c5c-5205-b775-b1d69ab57cf0",
+      "created": "2022-08-30T00:00:00.000Z",
+      "modified": "2022-08-30T00:00:00.000Z",
+      "name": "withyourrety.xyz",
+      "pattern": "[domain-name:value = 'withyourrety.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-30T00:00:00.000Z"
     }
   ]
 }

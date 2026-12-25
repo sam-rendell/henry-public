@@ -12,15 +12,29 @@
       "published": "2023-04-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ba2d8e61-7f29-5b3e-bbe4-d5279191a99d",
         "indicator--4e9f45f9-3c10-5051-874a-6fca6a4901ab",
         "indicator--e428fa0b-e0ae-591e-a6e4-d45dad96da26",
         "indicator--da3b7e93-5d0d-531f-b4c2-8f570d818845",
         "indicator--90c097b9-e9b9-593e-82d8-54de900beefc",
+        "indicator--0f571221-7eab-52fb-a21c-db35a45ce517",
+        "indicator--83118607-b4b7-59ae-9cf9-dc3a819eada7",
         "indicator--4b739493-365e-536b-bc6a-6da34c7b9f79",
         "indicator--bf8f040e-3193-5e13-b34e-5e9dc24d266a",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba2d8e61-7f29-5b3e-bbe4-d5279191a99d",
+      "created": "2023-04-01T00:00:00.000Z",
+      "modified": "2023-04-01T00:00:00.000Z",
+      "name": ".main_storage",
+      "pattern": "[file:name = '.main_storage']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-01T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -63,6 +77,28 @@
       "modified": "2023-04-01T00:00:00.000Z",
       "name": "9e9a5f8d86356796162cee881c843cde9eaedfb3",
       "pattern": "[file:hashes.'SHA-1' = '9e9a5f8d86356796162cee881c843cde9eaedfb3']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f571221-7eab-52fb-a21c-db35a45ce517",
+      "created": "2023-04-01T00:00:00.000Z",
+      "modified": "2023-04-01T00:00:00.000Z",
+      "name": "UpdateAgent",
+      "pattern": "[file:name = 'UpdateAgent']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--83118607-b4b7-59ae-9cf9-dc3a819eada7",
+      "created": "2023-04-01T00:00:00.000Z",
+      "modified": "2023-04-01T00:00:00.000Z",
+      "name": "config.json",
+      "pattern": "[file:name = 'config.json']",
       "pattern_type": "stix",
       "valid_from": "2023-04-01T00:00:00.000Z"
     },

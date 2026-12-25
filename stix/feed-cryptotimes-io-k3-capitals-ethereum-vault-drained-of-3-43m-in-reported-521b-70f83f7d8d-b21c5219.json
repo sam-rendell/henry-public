@@ -11,7 +11,44 @@
       "name": "K3 Capital&#039;s Ethereum Vault Drained of $3.43M in Reported Exploit",
       "published": "2026-11-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--938efce3-7d3d-57d2-84ad-8cfffd1aa133" ]
+      "object_refs": [
+        "indicator--2b0ae4f5-2562-5d8d-b532-2a1e00eaa94c",
+        "indicator--6120ac22-e637-5080-8e5c-6d76e4478ef7",
+        "indicator--4cdf5870-dd70-57ba-b41d-e7c7fa5e6a2e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b0ae4f5-2562-5d8d-b532-2a1e00eaa94c",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "0x19ad153b83f9a1cbcac2182dcef14d0e825a9634",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x19ad153b83f9a1cbcac2182dcef14d0e825a9634']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6120ac22-e637-5080-8e5c-6d76e4478ef7",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "0x50bd66d59911f5e086ec87ae43c811e0d059dd11",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x50bd66d59911f5e086ec87ae43c811e0d059dd11']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4cdf5870-dd70-57ba-b41d-e7c7fa5e6a2e",
+      "created": "2026-11-18T00:00:00.000Z",
+      "modified": "2026-11-18T00:00:00.000Z",
+      "name": "0xdc0e2fdeb89d2f363f2ea1b50e923d464c414daa",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdc0e2fdeb89d2f363f2ea1b50e923d464c414daa']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-18T00:00:00.000Z"
     }
   ]
 }

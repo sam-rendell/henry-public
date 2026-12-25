@@ -11,7 +11,32 @@
       "name": "Bangladesh central bank hacking issue",
       "published": "2016-06-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0a50a6d9-29e0-56d0-84eb-d6f035fbb556" ]
+      "object_refs": [
+        "indicator--36f1289d-640c-5d38-89a5-e5ef61123bba",
+        "indicator--94103a1e-52b2-57a8-9ee3-057bf071d04f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36f1289d-640c-5d38-89a5-e5ef61123bba",
+      "created": "2016-06-01T00:00:00.000Z",
+      "modified": "2016-06-01T00:00:00.000Z",
+      "name": "21.0.0.226",
+      "pattern": "[ipv4-addr:value = '21.0.0.226']",
+      "pattern_type": "stix",
+      "valid_from": "2016-06-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94103a1e-52b2-57a8-9ee3-057bf071d04f",
+      "created": "2016-06-01T00:00:00.000Z",
+      "modified": "2016-06-01T00:00:00.000Z",
+      "name": "techholic.co.kr",
+      "pattern": "[domain-name:value = 'techholic.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2016-06-01T00:00:00.000Z"
     }
   ]
 }

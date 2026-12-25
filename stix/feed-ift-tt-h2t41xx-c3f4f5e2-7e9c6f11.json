@@ -11,7 +11,32 @@
       "name": "Instagram account takeover via Meta Pixel script abuse",
       "published": "2026-01-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a83c94c1-c024-59be-9535-e9f7c3eb45e7" ]
+      "object_refs": [
+        "indicator--c3867727-b171-590d-a0f0-005ad154509d",
+        "indicator--93c1dd24-9dfa-564e-99ea-dae843e48636"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3867727-b171-590d-a0f0-005ad154509d",
+      "created": "2026-01-15T00:00:00.000Z",
+      "modified": "2026-01-15T00:00:00.000Z",
+      "name": "second.html",
+      "pattern": "[file:name = 'second.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93c1dd24-9dfa-564e-99ea-dae843e48636",
+      "created": "2026-01-15T00:00:00.000Z",
+      "modified": "2026-01-15T00:00:00.000Z",
+      "name": "wait.html",
+      "pattern": "[file:name = 'wait.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-15T00:00:00.000Z"
     }
   ]
 }

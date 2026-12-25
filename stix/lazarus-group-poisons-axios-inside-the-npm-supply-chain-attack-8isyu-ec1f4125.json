@@ -29,6 +29,8 @@
         "indicator--89666d12-c2be-5a78-b8a2-dc7fe6b5ce23",
         "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
         "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+        "indicator--2d5cabdf-c328-53f9-8d5f-2fefb5828cb8",
+        "indicator--6f5c4dfd-b7d2-55d8-9bd4-a1a65c63b9db",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -217,6 +219,28 @@
       "modified": "2026-03-31T00:00:00.000Z",
       "name": "sfrclak.com",
       "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d5cabdf-c328-53f9-8d5f-2fefb5828cb8",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "system.bat",
+      "pattern": "[file:name = 'system.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f5c4dfd-b7d2-55d8-9bd4-a1a65c63b9db",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "temp.ps1",
+      "pattern": "[file:name = 'temp.ps1']",
       "pattern_type": "stix",
       "valid_from": "2026-03-31T00:00:00.000Z"
     },

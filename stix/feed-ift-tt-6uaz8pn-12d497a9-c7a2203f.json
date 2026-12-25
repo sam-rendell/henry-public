@@ -11,7 +11,32 @@
       "name": "Rental Car Vendor's Security Flaw Exposed Damage Claims Reports",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--02cffe49-5577-5a72-acdd-98c39149d97c" ]
+      "object_refs": [
+        "indicator--3ea38b69-9bbc-545b-8f34-c72d2ff4cd88",
+        "indicator--efe1a938-ff30-563c-89c4-a7685215cc0f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ea38b69-9bbc-545b-8f34-c72d2ff4cd88",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://bit.ly/3H6KNYw?r=qr",
+      "pattern": "[url:value = 'http://bit.ly/3H6KNYw?r=qr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--efe1a938-ff30-563c-89c4-a7685215cc0f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://eclaim.htzra.com/",
+      "pattern": "[url:value = 'https://eclaim.htzra.com/']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

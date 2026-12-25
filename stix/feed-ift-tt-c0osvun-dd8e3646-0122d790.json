@@ -11,7 +11,56 @@
       "name": "Remote Code Execution and Authentication Bypass in Materialise OrthoView (CVE-2025-23049)",
       "published": "2025-09-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2d20fb18-5332-56a5-a1c3-09b93b1c4c3e" ]
+      "object_refs": [
+        "indicator--2a8b8b35-3100-57a9-a727-b46afcd4e8df",
+        "indicator--1537b86a-d61f-5c7a-8c3b-51f97987f51f",
+        "indicator--34561e2c-8925-56ce-82bc-fe3245c54655",
+        "indicator--65e1563b-12d0-5426-ba3f-c06b0d43f54c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a8b8b35-3100-57a9-a727-b46afcd4e8df",
+      "created": "2025-09-29T00:00:00.000Z",
+      "modified": "2025-09-29T00:00:00.000Z",
+      "name": "cc9f85a1c17d8d6baecbabb4273e41c8a56049ace265b3d01b47c5dd3b4ba416",
+      "pattern": "[file:hashes.'SHA-256' = 'cc9f85a1c17d8d6baecbabb4273e41c8a56049ace265b3d01b47c5dd3b4ba416']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1537b86a-d61f-5c7a-8c3b-51f97987f51f",
+      "created": "2025-09-29T00:00:00.000Z",
+      "modified": "2025-09-29T00:00:00.000Z",
+      "name": "d448946be8448a9eae48dda296c5abe690e74288",
+      "pattern": "[file:hashes.'SHA-1' = 'd448946be8448a9eae48dda296c5abe690e74288']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--34561e2c-8925-56ce-82bc-fe3245c54655",
+      "created": "2025-09-29T00:00:00.000Z",
+      "modified": "2025-09-29T00:00:00.000Z",
+      "name": "test.asp",
+      "pattern": "[file:name = 'test.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65e1563b-12d0-5426-ba3f-c06b0d43f54c",
+      "created": "2025-09-29T00:00:00.000Z",
+      "modified": "2025-09-29T00:00:00.000Z",
+      "name": "test.txt",
+      "pattern": "[file:name = 'test.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-29T00:00:00.000Z"
     }
   ]
 }

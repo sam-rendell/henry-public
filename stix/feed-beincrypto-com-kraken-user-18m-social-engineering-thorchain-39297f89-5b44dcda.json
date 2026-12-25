@@ -11,7 +11,32 @@
       "name": "Kraken User Allegedly Drained in Suspected Social Engineering Heist",
       "published": "2026-03-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--5cba91f1-256e-58d3-81c4-c6bc248bfcb5" ]
+      "object_refs": [
+        "indicator--a427025b-c46c-5789-8dd1-2322a185737a",
+        "indicator--55041107-63be-5dca-b499-ff6fa15984a9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a427025b-c46c-5789-8dd1-2322a185737a",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "0xc55149bbd560435a9fbeabfdcf9711cf928aca21",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc55149bbd560435a9fbeabfdcf9711cf928aca21']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55041107-63be-5dca-b499-ff6fa15984a9",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "1D8f8956EEFLXN28AHfioEx4ywVbxCz8KN",
+      "pattern": "[x-cryptocurrency-wallet:address = '1D8f8956EEFLXN28AHfioEx4ywVbxCz8KN']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
     }
   ]
 }

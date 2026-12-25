@@ -11,7 +11,44 @@
       "name": "Feeld dating app &#8211; Your nudes and data were publicly available",
       "published": "2024-09-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--bfe4f7e5-5eb6-5175-a65f-98820402c5e5" ]
+      "object_refs": [
+        "indicator--44298e57-e05d-5115-9820-4ff82c08fb1b",
+        "indicator--66f2c239-253c-5980-90ed-8626cdaa7bf5",
+        "indicator--b8b45602-048d-5ad2-bf58-94dbb855e475"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44298e57-e05d-5115-9820-4ff82c08fb1b",
+      "created": "2024-09-05T00:00:00.000Z",
+      "modified": "2024-09-05T00:00:00.000Z",
+      "name": "https://chat.stream-io-api.com/channels?user_id=&connection_id=&api_key=y4tp4akjeb49",
+      "pattern": "[url:value = 'https://chat.stream-io-api.com/channels?user_id=&connection_id=&api_key=y4tp4akjeb49']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66f2c239-253c-5980-90ed-8626cdaa7bf5",
+      "created": "2024-09-05T00:00:00.000Z",
+      "modified": "2024-09-05T00:00:00.000Z",
+      "name": "https://core.api.feeld.co/cdn/chat-attachment/x/c07c3360-c787-4be9-9cd6-b1ef9d06fff4",
+      "pattern": "[url:value = 'https://core.api.feeld.co/cdn/chat-attachment/x/c07c3360-c787-4be9-9cd6-b1ef9d06fff4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8b45602-048d-5ad2-bf58-94dbb855e475",
+      "created": "2024-09-05T00:00:00.000Z",
+      "modified": "2024-09-05T00:00:00.000Z",
+      "name": "us-east.stream-io-cdn.com",
+      "pattern": "[domain-name:value = 'us-east.stream-io-cdn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-05T00:00:00.000Z"
     }
   ]
 }

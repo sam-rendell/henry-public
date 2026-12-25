@@ -11,7 +11,116 @@
       "name": "CVE-2023-36884 MS Office Zero-Day Vulnerability Exploited For Espionage - Detection and Mitigation",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e01cd64d-4fc2-5324-8d5e-58174b26dda3" ]
+      "object_refs": [
+        "indicator--cfd811ba-c832-5be9-b3e2-d33b3651ff24",
+        "indicator--47d63437-013d-5b38-b6ae-8dc729f401c6",
+        "indicator--cf59440d-43c3-5d70-9d04-3888832f7e78",
+        "indicator--b6b45ac1-c8f9-59e2-8cbf-2ccce5509ca3",
+        "indicator--c3363fcc-83bc-5b8e-9690-3a242ae0156a",
+        "indicator--f22e6513-5d48-54fa-8e58-3ec9d46ec919",
+        "indicator--7e07d341-ee0b-5eaf-8f31-243d7cac5710",
+        "indicator--bdf03a69-124e-5cec-a803-6bcdf6ccf124",
+        "indicator--9c949af8-09fe-5195-b94b-33b7291da7c9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfd811ba-c832-5be9-b3e2-d33b3651ff24",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "excel.exe",
+      "pattern": "[file:name = 'excel.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47d63437-013d-5b38-b6ae-8dc729f401c6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "graph.exe",
+      "pattern": "[file:name = 'graph.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf59440d-43c3-5d70-9d04-3888832f7e78",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "msaccess.exe",
+      "pattern": "[file:name = 'msaccess.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6b45ac1-c8f9-59e2-8cbf-2ccce5509ca3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "mspub.exe",
+      "pattern": "[file:name = 'mspub.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3363fcc-83bc-5b8e-9690-3a242ae0156a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "powerpoint.exe",
+      "pattern": "[file:name = 'powerpoint.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f22e6513-5d48-54fa-8e58-3ec9d46ec919",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "visio.exe",
+      "pattern": "[file:name = 'visio.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e07d341-ee0b-5eaf-8f31-243d7cac5710",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "winproj.exe",
+      "pattern": "[file:name = 'winproj.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bdf03a69-124e-5cec-a803-6bcdf6ccf124",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "winword.exe",
+      "pattern": "[file:name = 'winword.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c949af8-09fe-5195-b94b-33b7291da7c9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "wordpad.exe",
+      "pattern": "[file:name = 'wordpad.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

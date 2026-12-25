@@ -12,9 +12,57 @@
       "published": "2024-12-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d87a518c-bff2-550a-896e-78734bafa6e8",
+        "indicator--aecfd6b0-5e48-59ac-a49a-e8ab2d6a0f52",
+        "indicator--f29703ff-f813-51ce-b212-993dc9435000",
+        "indicator--4ed9740b-1c6f-575c-8d1f-57b87ca114a0",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d87a518c-bff2-550a-896e-78734bafa6e8",
+      "created": "2024-12-24T00:00:00.000Z",
+      "modified": "2024-12-24T00:00:00.000Z",
+      "name": "PEST.EXE",
+      "pattern": "[file:name = 'PEST.EXE']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aecfd6b0-5e48-59ac-a49a-e8ab2d6a0f52",
+      "created": "2024-12-24T00:00:00.000Z",
+      "modified": "2024-12-24T00:00:00.000Z",
+      "name": "pest.exe.manifest",
+      "pattern": "[file:name = 'pest.exe.manifest']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f29703ff-f813-51ce-b212-993dc9435000",
+      "created": "2024-12-24T00:00:00.000Z",
+      "modified": "2024-12-24T00:00:00.000Z",
+      "name": "sim.bat",
+      "pattern": "[file:name = 'sim.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ed9740b-1c6f-575c-8d1f-57b87ca114a0",
+      "created": "2024-12-24T00:00:00.000Z",
+      "modified": "2024-12-24T00:00:00.000Z",
+      "name": "sim.sid",
+      "pattern": "[file:name = 'sim.sid']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-24T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

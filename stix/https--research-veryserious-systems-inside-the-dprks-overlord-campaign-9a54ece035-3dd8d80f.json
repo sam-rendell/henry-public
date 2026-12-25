@@ -12,6 +12,7 @@
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a556d1ec-301e-5b0b-9683-a25e5fc25526",
         "indicator--051809b4-b60b-59d9-b64c-86133e49cea5",
         "indicator--a5d9f33c-046f-547d-a028-0d37650f064f",
         "indicator--f6d6b1fc-2399-5209-a688-2b79bfcbaaf2",
@@ -22,6 +23,7 @@
         "indicator--f212070d-ea42-5df5-a822-7720b1b389dc",
         "indicator--6661bb9b-e9d3-5748-884f-f5e39183f99f",
         "indicator--8c479b88-d14c-55ed-9ded-fc855f3700c5",
+        "indicator--e8a75dc0-2249-5d52-84a9-87eb0d622180",
         "indicator--93488c52-8084-5a1e-8c40-bcb577148590",
         "indicator--67ac6991-6387-53d7-8873-b4c87f7ed6ef",
         "indicator--6b30ec48-0312-5933-8ec9-09df80bec797",
@@ -41,8 +43,11 @@
         "indicator--8700babe-3f29-579e-836d-de24c481a9c7",
         "indicator--c7228584-4049-54d3-901d-1b6843856ebe",
         "indicator--4dc71e04-d6d7-5d73-b56e-275cc6ce3c92",
+        "indicator--994ae6ee-5ac0-537d-9f1f-1244ab73e550",
+        "indicator--83118607-b4b7-59ae-9cf9-dc3a819eada7",
         "indicator--2edf366d-1477-5d77-8495-3dd2f6a10fd1",
         "indicator--8344f9bc-a584-5db6-b71b-7e7b1b8b42ad",
+        "indicator--cd67b42e-c006-54f2-98a1-845825c8d948",
         "indicator--eb0ac115-95f4-5da1-a0e2-10e25c98caaa",
         "indicator--15162366-c30b-5b42-b473-a39e25a1a9fb",
         "indicator--dae01a85-56fa-5ceb-9aa9-6c52239ca0e7",
@@ -51,7 +56,10 @@
         "indicator--733706a3-aff7-5c4d-8e63-148116aeba35",
         "indicator--813718c6-4310-55c3-8355-9ac39d4f4fa3",
         "indicator--ea50f787-b93f-59d9-8cc0-5a354fa3035a",
+        "indicator--febd4e0e-fcb5-503d-a6ea-bae8e68d85bd",
         "indicator--4f5fb0aa-fb28-537d-ab61-a70fbdb468b1",
+        "indicator--089c9f9b-f860-5a16-811f-e714a8c63e0d",
+        "indicator--9297a8ee-5a4f-5ee5-a27a-883a8204fd66",
         "indicator--90879c22-4168-5427-9137-533254a3453f",
         "indicator--34a117be-9f2c-5c16-b664-a36b23d776d1",
         "indicator--61e27a21-ac6b-52b0-95a1-a5e92a3d7102",
@@ -79,11 +87,23 @@
         "indicator--1fd8c497-376a-575b-977e-202854f0cffe",
         "indicator--82431f92-7c5f-5d5d-893b-55a29bf77250",
         "indicator--598a3e28-485c-5087-b6f7-8cde555da47e",
+        "indicator--155f7907-bf3a-5fbf-9e7c-08a3e4747884",
         "indicator--f63628b1-0eb2-56a0-bd58-a89c1ae16af5",
         "indicator--dac7a05f-a370-584b-8d93-13df4bc33ade",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a556d1ec-301e-5b0b-9683-a25e5fc25526",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "172.16.11.140-1104_0321-0956_info.txt",
+      "pattern": "[file:name = '172.16.11.140-1104_0321-0956_info.txt']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -192,6 +212,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "7f287aa27edecd135400060c3581bcbcf6320b53bb23da4f1bc0421bfd2c239c",
       "pattern": "[file:hashes.'SHA-256' = '7f287aa27edecd135400060c3581bcbcf6320b53bb23da4f1bc0421bfd2c239c']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8a75dc0-2249-5d52-84a9-87eb0d622180",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "9ed87c0c7b5f161c89db82af53e5adb5b77c129c",
+      "pattern": "[file:hashes.'SHA-1' = '9ed87c0c7b5f161c89db82af53e5adb5b77c129c']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },
@@ -407,6 +438,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--994ae6ee-5ac0-537d-9f1f-1244ab73e550",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "com.google.UpdateSupporter",
+      "pattern": "[file:name = 'com.google.UpdateSupporter']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--83118607-b4b7-59ae-9cf9-dc3a819eada7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "config.json",
+      "pattern": "[file:name = 'config.json']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--2edf366d-1477-5d77-8495-3dd2f6a10fd1",
       "created": "1970-01-01T00:00:00.000Z",
       "modified": "1970-01-01T00:00:00.000Z",
@@ -423,6 +476,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "dashboard.gaganata.ink",
       "pattern": "[domain-name:value = 'dashboard.gaganata.ink']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd67b42e-c006-54f2-98a1-845825c8d948",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "de1169ec320dc12bce509273c03bd6a745ef9645",
+      "pattern": "[file:hashes.'SHA-1' = 'de1169ec320dc12bce509273c03bd6a745ef9645']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },
@@ -517,11 +581,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--febd4e0e-fcb5-503d-a6ea-bae8e68d85bd",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "google-agent.service",
+      "pattern": "[file:name = 'google-agent.service']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--4f5fb0aa-fb28-537d-ab61-a70fbdb468b1",
       "created": "1970-01-01T00:00:00.000Z",
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "groundvy.space",
       "pattern": "[domain-name:value = 'groundvy.space']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--089c9f9b-f860-5a16-811f-e714a8c63e0d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://github.com/yuki-devtek/diobenuDoc1",
+      "pattern": "[url:value = 'http://github.com/yuki-devtek/diobenuDoc1']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9297a8ee-5a4f-5ee5-a27a-883a8204fd66",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://gitlab.com/drop-indexings/tasks",
+      "pattern": "[url:value = 'http://gitlab.com/drop-indexings/tasks']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },
@@ -819,6 +916,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "veriearth.space",
       "pattern": "[domain-name:value = 'veriearth.space']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--155f7907-bf3a-5fbf-9e7c-08a3e4747884",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "view.pdf",
+      "pattern": "[file:name = 'view.pdf']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },

@@ -12,8 +12,15 @@
       "published": "2025-12-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--47847b7e-1655-59bf-94a7-92b0efad9a6b",
+        "indicator--e3beb1f5-d75e-5c31-85ee-511efd77a0af",
+        "indicator--71646f73-7e79-5a5c-98c6-bc418797991c",
+        "indicator--dde2a399-85ef-5d19-96ae-b0480bb0793c",
+        "indicator--6602e333-04f3-5490-8954-6ce448b88f98",
         "indicator--1615fbf1-54ac-5b5e-851e-2b05582a2bd2",
         "indicator--a6306e0c-eb74-50e8-b4c3-91464628b00b",
+        "indicator--51de8b21-2348-5136-9a9e-7ce545f210fc",
+        "indicator--df9dc2aa-ca39-50ed-893f-b58d88ae268d",
         "indicator--731fbbec-44fb-5cf3-be0f-9ebfe3377417",
         "indicator--0ebc377c-97ab-5d52-928a-136fec290852",
         "indicator--ccbd7cd4-9fe2-5db8-8b9b-cc5c1fe910f4",
@@ -25,9 +32,65 @@
         "indicator--8aed8e7b-87dc-5d93-9d06-49c9f1784049",
         "indicator--61236970-3314-57ab-96f0-bc047231e90a",
         "indicator--e5b4b129-6291-5659-b8f4-cbd5c642790f",
+        "indicator--03ef9426-7e9c-5c87-b813-80ac9cd0234f",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47847b7e-1655-59bf-94a7-92b0efad9a6b",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": ".1d5j6rm2mg2d",
+      "pattern": "[file:name = '.1d5j6rm2mg2d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3beb1f5-d75e-5c31-85ee-511efd77a0af",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": ".7vfgycfd01.js",
+      "pattern": "[file:name = '.7vfgycfd01.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71646f73-7e79-5a5c-98c6-bc418797991c",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": ".kxnzl4mtez.js",
+      "pattern": "[file:name = '.kxnzl4mtez.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dde2a399-85ef-5d19-96ae-b0480bb0793c",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "0x22f96d61cf118efabc7c5bf3384734fad2f6ead4",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x22f96d61cf118efabc7c5bf3384734fad2f6ead4']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6602e333-04f3-5490-8954-6ce448b88f98",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "0xe941a9b283006f5163ee6b01c1f23aa5951c4c8d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe941a9b283006f5163ee6b01c1f23aa5951c4c8d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -48,6 +111,28 @@
       "modified": "2025-12-08T00:00:00.000Z",
       "name": "eth.merkle.io",
       "pattern": "[domain-name:value = 'eth.merkle.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--51de8b21-2348-5136-9a9e-7ce545f210fc",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "gfdsgsdfhfsd_ghsfdgsfdgsdfg.sh",
+      "pattern": "[file:name = 'gfdsgsdfhfsd_ghsfdgsfdgsdfg.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df9dc2aa-ca39-50ed-893f-b58d88ae268d",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "hidden.js",
+      "pattern": "[file:name = 'hidden.js']",
       "pattern_type": "stix",
       "valid_from": "2025-12-08T00:00:00.000Z"
     },
@@ -169,6 +254,17 @@
       "modified": "2025-12-08T00:00:00.000Z",
       "name": "rpc.payload.de",
       "pattern": "[domain-name:value = 'rpc.payload.de']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03ef9426-7e9c-5c87-b813-80ac9cd0234f",
+      "created": "2025-12-08T00:00:00.000Z",
+      "modified": "2025-12-08T00:00:00.000Z",
+      "name": "s.sh",
+      "pattern": "[file:name = 's.sh']",
       "pattern_type": "stix",
       "valid_from": "2025-12-08T00:00:00.000Z"
     },

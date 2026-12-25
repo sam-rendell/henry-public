@@ -14,17 +14,23 @@
       "object_refs": [
         "indicator--77f9708b-2d03-56a7-9c5f-94c9de78d689",
         "indicator--45178697-0120-572c-a1f2-f5e733e19034",
+        "indicator--953b8119-4494-544a-b776-ec3c9a7b835b",
         "indicator--7d188180-7493-591c-8ba3-d6438ab4e350",
         "indicator--2fcf5b1f-9961-5975-ad79-3628194cf0d9",
         "indicator--9dba5789-d316-5638-b997-49d8fd9dfffd",
         "indicator--3da6deb3-9fe4-540d-a8ad-a6ac8d2cbef2",
         "indicator--440a0642-10cc-5358-9fa3-5d585530014b",
+        "indicator--d0718927-56a6-539a-a0b9-6893d1f06876",
         "indicator--97ce49c0-8882-5cbf-a00b-2fb67f384ff5",
+        "indicator--ec0cbf66-f3f7-5a5d-a89f-2801079f838d",
+        "indicator--8c8c50c1-5426-57ea-97f5-3ab9a372b5a1",
         "indicator--99c5471a-8a06-53cf-825d-71c9d72338da",
         "indicator--77922475-fe89-59a3-9d93-9bf8174ed06b",
         "indicator--448a438b-d586-5026-a3ea-d534b2fa3413",
         "indicator--ca48e064-e3f3-541b-9c4a-b31763e0283a",
+        "indicator--68c4876e-3a14-5110-a2db-1cd59a9f3eff",
         "indicator--f9992b7d-ba8f-561a-9e9b-96cf4050deb2",
+        "indicator--6d193f93-f31c-5434-9a88-90799e8836ee",
         "indicator--827154f2-c677-50da-bb0b-b20bcea248ba",
         "indicator--ca756981-4477-554b-9333-6c2025bd1aec",
         "indicator--fb709dd1-ea13-5a7c-a6a0-ecd24b3a5380",
@@ -42,6 +48,7 @@
         "indicator--9bd25bc9-d733-5565-85b8-38101eb7620d",
         "indicator--250801e7-12e7-5f3d-afc3-bffc61aaf0eb",
         "indicator--0e9a66f9-b734-5562-a8b2-b2c746fab79f",
+        "indicator--97c36503-31dc-5a2b-8f94-d1d3847d5f89",
         "indicator--0d7737d9-46ee-58c6-9836-8f1346c0722b",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -65,6 +72,17 @@
       "modified": "2023-12-18T00:00:00.000Z",
       "name": "1426269940ef6036941ccfbf68b0b65259bc72918f30481465a11d8b97250f07",
       "pattern": "[file:hashes.'SHA-256' = '1426269940ef6036941ccfbf68b0b65259bc72918f30481465a11d8b97250f07']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--953b8119-4494-544a-b776-ec3c9a7b835b",
+      "created": "2023-12-18T00:00:00.000Z",
+      "modified": "2023-12-18T00:00:00.000Z",
+      "name": "2000215005_20231107_20231127_rvim.html.lnk",
+      "pattern": "[file:name = '2000215005_20231107_20231127_rvim.html.lnk']",
       "pattern_type": "stix",
       "valid_from": "2023-12-18T00:00:00.000Z"
     },
@@ -126,11 +144,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d0718927-56a6-539a-a0b9-6893d1f06876",
+      "created": "2023-12-18T00:00:00.000Z",
+      "modified": "2023-12-18T00:00:00.000Z",
+      "name": "7c08b9178c05ab765a3d7754ac99f4ba1abddb226dbb6cc898bc692bba1898a1",
+      "pattern": "[file:hashes.'SHA-256' = '7c08b9178c05ab765a3d7754ac99f4ba1abddb226dbb6cc898bc692bba1898a1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--97ce49c0-8882-5cbf-a00b-2fb67f384ff5",
       "created": "2023-12-18T00:00:00.000Z",
       "modified": "2023-12-18T00:00:00.000Z",
       "name": "92ae1fb12ca2907460e120d09e43f358dfd99ca656a35ac7fb2198eb7c9b60f2",
       "pattern": "[file:hashes.'SHA-256' = '92ae1fb12ca2907460e120d09e43f358dfd99ca656a35ac7fb2198eb7c9b60f2']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec0cbf66-f3f7-5a5d-a89f-2801079f838d",
+      "created": "2023-12-18T00:00:00.000Z",
+      "modified": "2023-12-18T00:00:00.000Z",
+      "name": "96aa3feb9b809194ba706505202e7244492216ac2f544fab78b8686d83cc4b8b",
+      "pattern": "[file:hashes.'SHA-256' = '96aa3feb9b809194ba706505202e7244492216ac2f544fab78b8686d83cc4b8b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c8c50c1-5426-57ea-97f5-3ab9a372b5a1",
+      "created": "2023-12-18T00:00:00.000Z",
+      "modified": "2023-12-18T00:00:00.000Z",
+      "name": "b14c55007f6adf0f8d2036e8bc8753229f968376911ba13bb719dbe8c51c6668",
+      "pattern": "[file:hashes.'SHA-256' = 'b14c55007f6adf0f8d2036e8bc8753229f968376911ba13bb719dbe8c51c6668']",
       "pattern_type": "stix",
       "valid_from": "2023-12-18T00:00:00.000Z"
     },
@@ -181,11 +232,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--68c4876e-3a14-5110-a2db-1cd59a9f3eff",
+      "created": "2023-12-18T00:00:00.000Z",
+      "modified": "2023-12-18T00:00:00.000Z",
+      "name": "e631222de34a094f0dff24d76843923f83cdd436453a35d5cae4536b4a565ea8",
+      "pattern": "[file:hashes.'SHA-256' = 'e631222de34a094f0dff24d76843923f83cdd436453a35d5cae4536b4a565ea8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--f9992b7d-ba8f-561a-9e9b-96cf4050deb2",
       "created": "2023-12-18T00:00:00.000Z",
       "modified": "2023-12-18T00:00:00.000Z",
       "name": "ebpp.airport.kr",
       "pattern": "[domain-name:value = 'ebpp.airport.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d193f93-f31c-5434-9a88-90799e8836ee",
+      "created": "2023-12-18T00:00:00.000Z",
+      "modified": "2023-12-18T00:00:00.000Z",
+      "name": "fb5aec165279015f17b29f9f2c730976",
+      "pattern": "[file:hashes.MD5 = 'fb5aec165279015f17b29f9f2c730976']",
       "pattern_type": "stix",
       "valid_from": "2023-12-18T00:00:00.000Z"
     },
@@ -373,6 +446,17 @@
       "modified": "2023-12-18T00:00:00.000Z",
       "name": "shaira1885.com",
       "pattern": "[domain-name:value = 'shaira1885.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97c36503-31dc-5a2b-8f94-d1d3847d5f89",
+      "created": "2023-12-18T00:00:00.000Z",
+      "modified": "2023-12-18T00:00:00.000Z",
+      "name": "tl6VewKBBU.lnk",
+      "pattern": "[file:name = 'tl6VewKBBU.lnk']",
       "pattern_type": "stix",
       "valid_from": "2023-12-18T00:00:00.000Z"
     },

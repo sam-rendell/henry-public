@@ -14,6 +14,9 @@
       "object_refs": [
         "indicator--8851aa3d-40d4-5249-a884-b31552df04ee",
         "indicator--f7ecd854-4187-59c9-8716-23073ec040df",
+        "indicator--46f592e5-cf9e-59e0-82de-797e2cee669c",
+        "indicator--685959b2-6a86-56e4-b426-2dcfbdeeeaef",
+        "indicator--cf199890-36b4-566f-8faa-13309da9c87f",
         "indicator--4af20c66-b363-5b42-adc0-109ff472a282",
         "indicator--de539ba3-286f-5702-a1d3-482f6064fbf2",
         "indicator--258cf44c-7b47-5f29-b638-bb5306b9a884",
@@ -43,6 +46,39 @@
       "modified": "2024-08-12T00:00:00.000Z",
       "name": "avist.store",
       "pattern": "[domain-name:value = 'avist.store']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--46f592e5-cf9e-59e0-82de-797e2cee669c",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "https://mail.yonsei.ac",
+      "pattern": "[url:value = 'https://mail.yonsei.ac']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--685959b2-6a86-56e4-b426-2dcfbdeeeaef",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "login.php",
+      "pattern": "[file:name = 'login.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf199890-36b4-566f-8faa-13309da9c87f",
+      "created": "2024-08-12T00:00:00.000Z",
+      "modified": "2024-08-12T00:00:00.000Z",
+      "name": "logoFile_1643014429.jpg",
+      "pattern": "[file:name = 'logoFile_1643014429.jpg']",
       "pattern_type": "stix",
       "valid_from": "2024-08-12T00:00:00.000Z"
     },

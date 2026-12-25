@@ -11,7 +11,32 @@
       "name": "UNISOC T612 RCE",
       "published": "2026-03-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0223a111-a9b8-5e30-b58c-276e30cfadbd" ]
+      "object_refs": [
+        "indicator--e128dde4-5d84-596f-a023-bbf54caca852",
+        "indicator--559da39a-7256-50f6-8768-d940ff8b2bf6"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e128dde4-5d84-596f-a023-bbf54caca852",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "exploit.py",
+      "pattern": "[file:name = 'exploit.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--559da39a-7256-50f6-8768-d940ff8b2bf6",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "with.space",
+      "pattern": "[domain-name:value = 'with.space']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
     }
   ]
 }

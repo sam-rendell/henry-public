@@ -12,11 +12,60 @@
       "published": "2024-09-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--9e188100-b17d-5540-a3b4-d7ae523af834",
+        "indicator--6ede6c1e-e04e-5a8c-9bd4-9a4d62d3dcf1",
+        "indicator--8bcaf084-2385-59d7-8c37-811bc4376007",
+        "indicator--4e0053d7-adf9-5fbe-bf78-4a9c5f7a3ec1",
         "indicator--5f042e9d-a8a0-5695-96f4-99aed4c45764",
+        "indicator--69e20456-3ab2-55bd-9d14-cc345862c54e",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e188100-b17d-5540-a3b4-d7ae523af834",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "PasswordManager.py",
+      "pattern": "[file:name = 'PasswordManager.py']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ede6c1e-e04e-5a8c-9bd4-9a4d62d3dcf1",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "RookeryCapital_PythonTest.zip",
+      "pattern": "[file:name = 'RookeryCapital_PythonTest.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bcaf084-2385-59d7-8c37-811bc4376007",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "__init__.py",
+      "pattern": "[file:name = '__init__.py']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e0053d7-adf9-5fbe-bf78-4a9c5f7a3ec1",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "__inity__.py",
+      "pattern": "[file:name = '__inity__.py']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -26,6 +75,17 @@
       "modified": "2024-09-18T00:00:00.000Z",
       "name": "akamaitechnologies.online",
       "pattern": "[domain-name:value = 'akamaitechnologies.online']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69e20456-3ab2-55bd-9d14-cc345862c54e",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "https://akamaitechnologies.online",
+      "pattern": "[url:value = 'https://akamaitechnologies.online']",
       "pattern_type": "stix",
       "valid_from": "2024-09-18T00:00:00.000Z"
     },

@@ -12,8 +12,32 @@
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--f5443929-0d69-5988-8fd4-0c2fdcf0901d",
+        "indicator--71f8eacd-c3b4-5885-868b-1c87e2ac0432",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5443929-0d69-5988-8fd4-0c2fdcf0901d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x629e7da20197a5429d30da36e77d06cdf796b71a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x629e7da20197a5429d30da36e77d06cdf796b71a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71f8eacd-c3b4-5885-868b-1c87e2ac0432",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x96d13cbeffe7bae169b9032fe69ed56eb07b300f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x96d13cbeffe7bae169b9032fe69ed56eb07b300f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

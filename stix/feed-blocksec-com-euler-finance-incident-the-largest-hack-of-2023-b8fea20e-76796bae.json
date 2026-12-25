@@ -11,7 +11,56 @@
       "name": "#2: Euler Finance Incident: The Largest Hack of 2023",
       "published": "2024-02-09T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7e01eaec-4f34-567d-9dc2-992512ff1f8d" ]
+      "object_refs": [
+        "indicator--26f5a349-a326-59a5-9023-9a48afb1e396",
+        "indicator--d16ae1de-18b6-5dae-8222-922b1c16484c",
+        "indicator--a41a0704-2017-59a7-b93d-cda227a9e442",
+        "indicator--0915d18f-ee21-57a3-83c2-ff8052ed75f4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26f5a349-a326-59a5-9023-9a48afb1e396",
+      "created": "2024-02-09T00:00:00.000Z",
+      "modified": "2024-02-09T00:00:00.000Z",
+      "name": "0x3097830e9921e4063d334acb82f6a79374f76f0b1a8f857e89b89bc58df1f311",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x3097830e9921e4063d334acb82f6a79374f76f0b1a8f857e89b89bc58df1f311']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d16ae1de-18b6-5dae-8222-922b1c16484c",
+      "created": "2024-02-09T00:00:00.000Z",
+      "modified": "2024-02-09T00:00:00.000Z",
+      "name": "0x47ac3527d02e6b9631c77fad1cdee7bfa77a8a7bfd4880dccbda5146ace4088f",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x47ac3527d02e6b9631c77fad1cdee7bfa77a8a7bfd4880dccbda5146ace4088f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a41a0704-2017-59a7-b93d-cda227a9e442",
+      "created": "2024-02-09T00:00:00.000Z",
+      "modified": "2024-02-09T00:00:00.000Z",
+      "name": "0x62bd3d31a7b75c098ccf28bc4d4af8c4a191b4b9e451fab4232258079e8b18c4",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x62bd3d31a7b75c098ccf28bc4d4af8c4a191b4b9e451fab4232258079e8b18c4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0915d18f-ee21-57a3-83c2-ff8052ed75f4",
+      "created": "2024-02-09T00:00:00.000Z",
+      "modified": "2024-02-09T00:00:00.000Z",
+      "name": "0xc310a0affe2169d1f6feec1c63dbc7f7c62a887fa48795d327d4d2da2d6b111d",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xc310a0affe2169d1f6feec1c63dbc7f7c62a887fa48795d327d4d2da2d6b111d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-09T00:00:00.000Z"
     }
   ]
 }

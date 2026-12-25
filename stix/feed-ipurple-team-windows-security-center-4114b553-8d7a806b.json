@@ -11,7 +11,68 @@
       "name": "Windows Security Center",
       "published": "2026-09-09T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3aec0b56-c6cc-5cac-84db-d8c72bbcb808" ]
+      "object_refs": [
+        "indicator--e22e2ecc-37da-51ce-a878-fdbf32f043ae",
+        "indicator--fc45a442-9698-54ec-8a58-c41c1a64f548",
+        "indicator--71ae9476-572b-5f48-9f9d-d44b56f4d777",
+        "indicator--8c98991c-39f0-5ad1-8ded-9160d95a9a9d",
+        "indicator--32aa97ec-2246-57cf-b489-9d00ff5a61aa"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e22e2ecc-37da-51ce-a878-fdbf32f043ae",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "ctx.bin",
+      "pattern": "[file:name = 'ctx.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc45a442-9698-54ec-8a58-c41c1a64f548",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "defendnot-loader.exe",
+      "pattern": "[file:name = 'defendnot-loader.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71ae9476-572b-5f48-9f9d-d44b56f4d777",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "defendnot.dll",
+      "pattern": "[file:name = 'defendnot.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c98991c-39f0-5ad1-8ded-9160d95a9a9d",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "defendnot.exe",
+      "pattern": "[file:name = 'defendnot.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32aa97ec-2246-57cf-b489-9d00ff5a61aa",
+      "created": "2026-09-09T00:00:00.000Z",
+      "modified": "2026-09-09T00:00:00.000Z",
+      "name": "dnot.sh",
+      "pattern": "[domain-name:value = 'dnot.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-09T00:00:00.000Z"
     }
   ]
 }

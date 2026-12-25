@@ -12,9 +12,46 @@
       "published": "2026-01-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--7bfb5856-22e6-59a7-8fab-3ac6236a1461",
+        "indicator--cebcd696-b966-5442-904b-e3ef5110ca3e",
+        "indicator--a2caa2c8-b89f-5291-aa4e-30ce13bdeed9",
         "indicator--94655200-aef2-5adc-915e-d075b7b0fdfb",
+        "indicator--1ac733f8-d489-52c6-82cd-4561f0b91f9d",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7bfb5856-22e6-59a7-8fab-3ac6236a1461",
+      "created": "2026-01-21T00:00:00.000Z",
+      "modified": "2026-01-21T00:00:00.000Z",
+      "name": "115.68.110.73",
+      "pattern": "[ipv4-addr:value = '115.68.110.73']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cebcd696-b966-5442-904b-e3ef5110ca3e",
+      "created": "2026-01-21T00:00:00.000Z",
+      "modified": "2026-01-21T00:00:00.000Z",
+      "name": "9fe43e08c8f446554340f972dac8a68c",
+      "pattern": "[file:hashes.MD5 = '9fe43e08c8f446554340f972dac8a68c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2caa2c8-b89f-5291-aa4e-30ce13bdeed9",
+      "created": "2026-01-21T00:00:00.000Z",
+      "modified": "2026-01-21T00:00:00.000Z",
+      "name": "code.exe",
+      "pattern": "[file:name = 'code.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-21T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +61,17 @@
       "modified": "2026-01-21T00:00:00.000Z",
       "name": "https://www.yespp.co.kr/common/include/code/out.php",
       "pattern": "[url:value = 'https://www.yespp.co.kr/common/include/code/out.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ac733f8-d489-52c6-82cd-4561f0b91f9d",
+      "created": "2026-01-21T00:00:00.000Z",
+      "modified": "2026-01-21T00:00:00.000Z",
+      "name": "out.txt",
+      "pattern": "[file:name = 'out.txt']",
       "pattern_type": "stix",
       "valid_from": "2026-01-21T00:00:00.000Z"
     },

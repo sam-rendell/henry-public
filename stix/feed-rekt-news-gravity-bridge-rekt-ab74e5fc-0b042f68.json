@@ -11,7 +11,140 @@
       "name": "Rekt - Gravity Bridge - Rekt",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9c84663a-9821-5b94-bbd6-bcf4531c306c" ]
+      "object_refs": [
+        "indicator--50673511-ff3c-5145-ad6a-4f65c3313e55",
+        "indicator--3967dc81-fa47-5d25-bbc4-130aea09f052",
+        "indicator--283a28eb-40ad-59ae-a73e-0d96b39baf80",
+        "indicator--42d2a1f8-2863-5cbb-ad44-31f15d48c86c",
+        "indicator--de8c7f02-7d72-59d9-a0e8-3dc1bd158cb0",
+        "indicator--3f8394d6-4e1f-5598-841b-dec967993acc",
+        "indicator--2dec4980-204e-57fb-b45a-5edb1d744d89",
+        "indicator--61b5de6c-8574-5997-ada2-6cd0171e62c8",
+        "indicator--6d9c6cc0-1802-52a6-905b-171a6e34052b",
+        "indicator--d03cb95e-7f06-550a-b13f-b6add3159a73",
+        "indicator--3e16ce47-0c6c-502f-a97f-7d5853520b3f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50673511-ff3c-5145-ad6a-4f65c3313e55",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x4d3ca32e687e871a58b78acac73be59ac37c7a47",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4d3ca32e687e871a58b78acac73be59ac37c7a47']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3967dc81-fa47-5d25-bbc4-130aea09f052",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x73e95ae5f3b87e02d4547afe86d0d466e9450d6b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x73e95ae5f3b87e02d4547afe86d0d466e9450d6b']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--283a28eb-40ad-59ae-a73e-0d96b39baf80",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x7b582033061b96cc3f9421e73a749ed7c62da1f9",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x7b582033061b96cc3f9421e73a749ed7c62da1f9']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42d2a1f8-2863-5cbb-ad44-31f15d48c86c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x91b52e07132a49dad1b7a3939a51547f79468ec7",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x91b52e07132a49dad1b7a3939a51547f79468ec7']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de8c7f02-7d72-59d9-a0e8-3dc1bd158cb0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc8c71ae4261e55a66d9967f2ac252be4e669f562",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc8c71ae4261e55a66d9967f2ac252be4e669f562']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f8394d6-4e1f-5598-841b-dec967993acc",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xdaf38ad7f8f7431978d6bfffa78a23e4c5f010c6",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdaf38ad7f8f7431978d6bfffa78a23e4c5f010c6']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2dec4980-204e-57fb-b45a-5edb1d744d89",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "14bc7a377f959973613473a5efb623d4011aed86be00d68b782db6d6720f9a37",
+      "pattern": "[file:hashes.'SHA-256' = '14bc7a377f959973613473a5efb623d4011aed86be00d68b782db6d6720f9a37']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61b5de6c-8574-5997-ada2-6cd0171e62c8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "388112d6c4bedd74d34157aec689195b942a8edc4f476c4230c638cdf399e499",
+      "pattern": "[file:hashes.'SHA-256' = '388112d6c4bedd74d34157aec689195b942a8edc4f476c4230c638cdf399e499']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d9c6cc0-1802-52a6-905b-171a6e34052b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "786c41f0b9da6eb8f59a1bc3299504ae47efc4bbab13673e391e307db1bcee49",
+      "pattern": "[file:hashes.'SHA-256' = '786c41f0b9da6eb8f59a1bc3299504ae47efc4bbab13673e391e307db1bcee49']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d03cb95e-7f06-550a-b13f-b6add3159a73",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "9df358f96e2bde91fa96d1cc1cbebe42e5ca2dd2f5745cd2ada2591751101a9d",
+      "pattern": "[file:hashes.'SHA-256' = '9df358f96e2bde91fa96d1cc1cbebe42e5ca2dd2f5745cd2ada2591751101a9d']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e16ce47-0c6c-502f-a97f-7d5853520b3f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "f6aa34e8d01c55a5f1e38310e816dbb4bee25b2fdb29acd7ed1e25352ba62009",
+      "pattern": "[file:hashes.'SHA-256' = 'f6aa34e8d01c55a5f1e38310e816dbb4bee25b2fdb29acd7ed1e25352ba62009']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

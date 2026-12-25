@@ -11,7 +11,200 @@
       "name": "Anatomia de um Infostealer Moderno: Três Camadas, Uma Botnet",
       "published": "2026-03-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--bc09f285-afcc-53c1-9755-79f5122f3873" ]
+      "object_refs": [
+        "indicator--28e2f455-7535-518c-95fb-00b887868a63",
+        "indicator--3e9b8d90-4d53-5ab9-9610-cbaf4c810a03",
+        "indicator--6f569d11-157b-505d-b8de-4cb8d6740a5d",
+        "indicator--58731160-35bb-56de-b136-861fb177e075",
+        "indicator--001736a9-816a-5377-9777-028115b88043",
+        "indicator--0a041f05-77c2-5a4d-856a-b0251dc9270f",
+        "indicator--9fddce5b-7a5e-5ae7-aed2-da2c73350705",
+        "indicator--b55079f6-163a-5962-bb84-fa004bf66030",
+        "indicator--f8c84e26-bb03-5db2-aa5d-91cfc6498e14",
+        "indicator--c0b6216b-a384-575b-a316-48efb9ec5b3c",
+        "indicator--947eee68-0645-5291-8288-07ea80a19fdd",
+        "indicator--21ff5511-f260-520e-b003-77ba860134e1",
+        "indicator--e5f1d4e0-8a29-5aa4-990e-6e2dd02054c4",
+        "indicator--66de12bd-44b8-59af-bcd4-5bab19b2aafc",
+        "indicator--65346515-e27b-5e10-bddb-ffdf385358f7",
+        "indicator--9a89e917-2809-5251-8ee5-5ac5c5f0e81a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28e2f455-7535-518c-95fb-00b887868a63",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "6cf223aea68b0e8031ff68251e30b6017a0513fe152e235c26f248ba1e15c92a",
+      "pattern": "[file:hashes.'SHA-256' = '6cf223aea68b0e8031ff68251e30b6017a0513fe152e235c26f248ba1e15c92a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e9b8d90-4d53-5ab9-9610-cbaf4c810a03",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "71e35aef03099cd1f2d6446734273025a163597de93912df321ef118bf135238",
+      "pattern": "[file:hashes.'SHA-256' = '71e35aef03099cd1f2d6446734273025a163597de93912df321ef118bf135238']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f569d11-157b-505d-b8de-4cb8d6740a5d",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "a0d229be8efcb2f9135e2ad55ba275b76ddcfeb55fa4370e0a522a5bdee0120b",
+      "pattern": "[file:hashes.'SHA-256' = 'a0d229be8efcb2f9135e2ad55ba275b76ddcfeb55fa4370e0a522a5bdee0120b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58731160-35bb-56de-b136-861fb177e075",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "checkmarx.zone",
+      "pattern": "[domain-name:value = 'checkmarx.zone']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--001736a9-816a-5377-9777-028115b88043",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "http://checkmarx.zone/raw",
+      "pattern": "[url:value = 'http://checkmarx.zone/raw']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a041f05-77c2-5a4d-856a-b0251dc9270f",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "https://checkmarx.zone/raw",
+      "pattern": "[url:value = 'https://checkmarx.zone/raw']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9fddce5b-7a5e-5ae7-aed2-da2c73350705",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "https://models.litellm.cloud/",
+      "pattern": "[url:value = 'https://models.litellm.cloud/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b55079f6-163a-5962-bb84-fa004bf66030",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "litellm.cloud",
+      "pattern": "[domain-name:value = 'litellm.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8c84e26-bb03-5db2-aa5d-91cfc6498e14",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "litellm_init.pth",
+      "pattern": "[file:name = 'litellm_init.pth']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c0b6216b-a384-575b-a316-48efb9ec5b3c",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "models.litellm.cloud",
+      "pattern": "[domain-name:value = 'models.litellm.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--947eee68-0645-5291-8288-07ea80a19fdd",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "payload.enc",
+      "pattern": "[file:name = 'payload.enc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21ff5511-f260-520e-b003-77ba860134e1",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "proxy_server.py",
+      "pattern": "[file:name = 'proxy_server.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5f1d4e0-8a29-5aa4-990e-6e2dd02054c4",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "session.key.enc",
+      "pattern": "[file:name = 'session.key.enc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66de12bd-44b8-59af-bcd4-5bab19b2aafc",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "sysmon.py",
+      "pattern": "[domain-name:value = 'sysmon.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65346515-e27b-5e10-bddb-ffdf385358f7",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "sysmon.service",
+      "pattern": "[file:name = 'sysmon.service']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a89e917-2809-5251-8ee5-5ac5c5f0e81a",
+      "created": "2026-03-25T00:00:00.000Z",
+      "modified": "2026-03-25T00:00:00.000Z",
+      "name": "tpcp.tar.gz",
+      "pattern": "[file:name = 'tpcp.tar.gz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-25T00:00:00.000Z"
     }
   ]
 }

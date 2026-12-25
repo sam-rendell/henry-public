@@ -12,8 +12,20 @@
       "published": "2026-04-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--194c4b5b-1474-5051-bc01-b55f77543d5d",
         "intrusion-set--85808f4c-5a41-58cb-bcca-4a169c93962e"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--194c4b5b-1474-5051-bc01-b55f77543d5d",
+      "created": "2026-04-26T00:00:00.000Z",
+      "modified": "2026-04-26T00:00:00.000Z",
+      "name": "nixsora.com",
+      "pattern": "[domain-name:value = 'nixsora.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-26T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

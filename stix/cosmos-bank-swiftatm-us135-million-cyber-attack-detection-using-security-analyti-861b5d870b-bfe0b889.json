@@ -12,13 +12,30 @@
       "published": "2018-08-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--9d097b15-c02a-5552-b47e-6e69960533ea",
         "indicator--ad1b27ff-219c-54bf-9939-3eae1dbd6325",
+        "indicator--1884c5cc-de12-5920-baee-9db650dea6ac",
+        "indicator--c2850967-bbf3-5483-8447-d2df178cfdd9",
+        "indicator--13468ab2-e4eb-551e-bff0-653a72078197",
+        "indicator--8b528161-91da-58db-addc-3e49c555a9b8",
         "indicator--c40726f3-737c-5adb-97a9-977aab1116fd",
+        "indicator--72f40e2a-1f10-5c75-bd6a-929625d42fe3",
         "indicator--8e09a5de-7d58-50c8-8566-f49ac5810fa7",
         "indicator--b7999f5f-0f63-5ad2-8a90-450df2c69471",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d097b15-c02a-5552-b47e-6e69960533ea",
+      "created": "2018-08-28T00:00:00.000Z",
+      "modified": "2018-08-28T00:00:00.000Z",
+      "name": "10ac312c8dd02e417dd24d53c99525c29d74dcbc84730351ad7a4e0a4b1a0eba",
+      "pattern": "[file:hashes.'SHA-256' = '10ac312c8dd02e417dd24d53c99525c29d74dcbc84730351ad7a4e0a4b1a0eba']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-28T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -34,11 +51,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--1884c5cc-de12-5920-baee-9db650dea6ac",
+      "created": "2018-08-28T00:00:00.000Z",
+      "modified": "2018-08-28T00:00:00.000Z",
+      "name": "4a740227eeb82c20286d9c112ef95f0c1380d0e90ffb39fc75c8456db4f60756",
+      "pattern": "[file:hashes.'SHA-256' = '4a740227eeb82c20286d9c112ef95f0c1380d0e90ffb39fc75c8456db4f60756']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2850967-bbf3-5483-8447-d2df178cfdd9",
+      "created": "2018-08-28T00:00:00.000Z",
+      "modified": "2018-08-28T00:00:00.000Z",
+      "name": "75.99.63.27",
+      "pattern": "[ipv4-addr:value = '75.99.63.27']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13468ab2-e4eb-551e-bff0-653a72078197",
+      "created": "2018-08-28T00:00:00.000Z",
+      "modified": "2018-08-28T00:00:00.000Z",
+      "name": "820ca1903a30516263d630c7c08f2b95f7b65dffceb21129c51c9e21cf9551c6",
+      "pattern": "[file:hashes.'SHA-256' = '820ca1903a30516263d630c7c08f2b95f7b65dffceb21129c51c9e21cf9551c6']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b528161-91da-58db-addc-3e49c555a9b8",
+      "created": "2018-08-28T00:00:00.000Z",
+      "modified": "2018-08-28T00:00:00.000Z",
+      "name": "a9bc09a17d55fc790568ac864e3885434a43c33834551e027adb1896a463aafc",
+      "pattern": "[file:hashes.'SHA-256' = 'a9bc09a17d55fc790568ac864e3885434a43c33834551e027adb1896a463aafc']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--c40726f3-737c-5adb-97a9-977aab1116fd",
       "created": "2018-08-28T00:00:00.000Z",
       "modified": "2018-08-28T00:00:00.000Z",
       "name": "ab88f12f0a30b4601dc26dbae57646efb77d5c6382fb25522c529437e5428629",
       "pattern": "[file:hashes.'SHA-256' = 'ab88f12f0a30b4601dc26dbae57646efb77d5c6382fb25522c529437e5428629']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72f40e2a-1f10-5c75-bd6a-929625d42fe3",
+      "created": "2018-08-28T00:00:00.000Z",
+      "modified": "2018-08-28T00:00:00.000Z",
+      "name": "ca9ab48d293cc84092e8db8f0ca99cb155b30c61d32a1da7cd3687de454fe86c",
+      "pattern": "[file:hashes.'SHA-256' = 'ca9ab48d293cc84092e8db8f0ca99cb155b30c61d32a1da7cd3687de454fe86c']",
       "pattern_type": "stix",
       "valid_from": "2018-08-28T00:00:00.000Z"
     },

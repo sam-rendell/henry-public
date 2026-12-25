@@ -15,6 +15,10 @@
         "indicator--cb493f9e-5d7c-582e-a776-b0eb13f7e1c6",
         "indicator--1249a16b-a466-5487-b84f-9e5d00e179f8",
         "indicator--c7475860-7a4d-527a-8a8e-d764bcb1bde6",
+        "indicator--3e787aaa-9cee-5ec7-9def-5ad3baca6639",
+        "indicator--7ef37494-cdf4-59d1-adde-b3fb20a720d4",
+        "indicator--0e46301a-a9cb-5630-afcc-14c1bbbb2e1d",
+        "indicator--891ba066-6c9a-5e2b-9d80-6472a853701f",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
       ]
     },
@@ -48,6 +52,50 @@
       "modified": "2022-11-01T00:00:00.000Z",
       "name": "95237d0c6e6b1822cecca34994c0d273",
       "pattern": "[file:hashes.MD5 = '95237d0c6e6b1822cecca34994c0d273']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e787aaa-9cee-5ec7-9def-5ad3baca6639",
+      "created": "2022-11-01T00:00:00.000Z",
+      "modified": "2022-11-01T00:00:00.000Z",
+      "name": "http://158.247.221.23/",
+      "pattern": "[url:value = 'http://158.247.221.23/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ef37494-cdf4-59d1-adde-b3fb20a720d4",
+      "created": "2022-11-01T00:00:00.000Z",
+      "modified": "2022-11-01T00:00:00.000Z",
+      "name": "x64_install.msi",
+      "pattern": "[file:name = 'x64_install.msi']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e46301a-a9cb-5630-afcc-14c1bbbb2e1d",
+      "created": "2022-11-01T00:00:00.000Z",
+      "modified": "2022-11-01T00:00:00.000Z",
+      "name": "x64_nix",
+      "pattern": "[file:name = 'x64_nix']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--891ba066-6c9a-5e2b-9d80-6472a853701f",
+      "created": "2022-11-01T00:00:00.000Z",
+      "modified": "2022-11-01T00:00:00.000Z",
+      "name": "x86_nix",
+      "pattern": "[file:name = 'x86_nix']",
       "pattern_type": "stix",
       "valid_from": "2022-11-01T00:00:00.000Z"
     },

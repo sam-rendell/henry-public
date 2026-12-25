@@ -12,9 +12,81 @@
       "published": "2025-09-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ba28ff80-f2d5-59fc-86b6-0d8c63a41091",
+        "indicator--dadd9704-a4b0-513e-95bb-e3165a3651e2",
+        "indicator--6153e5f5-4823-5b77-9241-55b7c9aad9f7",
+        "indicator--5699a2a4-1bc3-5bc7-983b-13155ca50e1a",
+        "indicator--fb2fcc66-b7b5-5906-8cb4-d9065ea3daee",
+        "indicator--bed88267-8c1a-5979-b681-f91d6d3624c9",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba28ff80-f2d5-59fc-86b6-0d8c63a41091",
+      "created": "2025-09-04T00:00:00.000Z",
+      "modified": "2025-09-04T00:00:00.000Z",
+      "name": "clean.sh",
+      "pattern": "[file:name = 'clean.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dadd9704-a4b0-513e-95bb-e3165a3651e2",
+      "created": "2025-09-04T00:00:00.000Z",
+      "modified": "2025-09-04T00:00:00.000Z",
+      "name": "redtail.arm7",
+      "pattern": "[file:name = 'redtail.arm7']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6153e5f5-4823-5b77-9241-55b7c9aad9f7",
+      "created": "2025-09-04T00:00:00.000Z",
+      "modified": "2025-09-04T00:00:00.000Z",
+      "name": "redtail.arm8",
+      "pattern": "[file:name = 'redtail.arm8']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5699a2a4-1bc3-5bc7-983b-13155ca50e1a",
+      "created": "2025-09-04T00:00:00.000Z",
+      "modified": "2025-09-04T00:00:00.000Z",
+      "name": "redtail.i686",
+      "pattern": "[file:name = 'redtail.i686']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb2fcc66-b7b5-5906-8cb4-d9065ea3daee",
+      "created": "2025-09-04T00:00:00.000Z",
+      "modified": "2025-09-04T00:00:00.000Z",
+      "name": "redtail.x86_64",
+      "pattern": "[file:name = 'redtail.x86_64']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bed88267-8c1a-5979-b681-f91d6d3624c9",
+      "created": "2025-09-04T00:00:00.000Z",
+      "modified": "2025-09-04T00:00:00.000Z",
+      "name": "setup.sh",
+      "pattern": "[file:name = 'setup.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-04T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

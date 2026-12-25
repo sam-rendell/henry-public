@@ -22,6 +22,8 @@
         "indicator--45642f86-bb62-5cd6-9ea4-be6eab49f7bd",
         "indicator--aab06b80-6233-536d-aa84-735850ecb782",
         "indicator--61ae00d5-ed04-56a4-af45-fe095fa59be3",
+        "indicator--d0c65592-18e0-5a28-8e39-d2b14953ce72",
+        "indicator--8e952228-45c8-565a-8f0d-98eddbed10b4",
         "indicator--5d0fca25-776b-54d1-8790-17b5ce6a4662",
         "indicator--b6936ed8-5971-55b9-976e-0c353f69486c",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
@@ -135,6 +137,28 @@
       "modified": "2023-09-07T00:00:00.000Z",
       "name": "http://navercorp.ru/dashboard/image/202302/com.php",
       "pattern": "[url:value = 'http://navercorp.ru/dashboard/image/202302/com.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0c65592-18e0-5a28-8e39-d2b14953ce72",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "https://naver-file.com/download/list.php?q=e1&18467=41",
+      "pattern": "[url:value = 'https://naver-file.com/download/list.php?q=e1&18467=41']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e952228-45c8-565a-8f0d-98eddbed10b4",
+      "created": "2023-09-07T00:00:00.000Z",
+      "modified": "2023-09-07T00:00:00.000Z",
+      "name": "mfc100.dll",
+      "pattern": "[file:name = 'mfc100.dll']",
       "pattern_type": "stix",
       "valid_from": "2023-09-07T00:00:00.000Z"
     },

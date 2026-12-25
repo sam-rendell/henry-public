@@ -11,7 +11,32 @@
       "name": "feed-vxtwitter-com-1905538785175019893-863f18e1",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--15a55f80-567d-5b7d-b0ad-19c06daa23bb" ]
+      "object_refs": [
+        "indicator--0e39118b-beb9-5cb0-8091-6d64d75b73a4",
+        "indicator--44ae408e-48d1-5cd7-a956-87f673843560"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e39118b-beb9-5cb0-8091-6d64d75b73a4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x17e0e39da162e17afc566f835fe41a5df56e4ea5",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x17e0e39da162e17afc566f835fe41a5df56e4ea5']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44ae408e-48d1-5cd7-a956-87f673843560",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x293195a523f005e9a8598460bbbc9f5e89b235d2",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x293195a523f005e9a8598460bbbc9f5e89b235d2']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

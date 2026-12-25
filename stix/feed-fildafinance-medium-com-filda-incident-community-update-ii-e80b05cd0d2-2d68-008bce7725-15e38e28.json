@@ -11,7 +11,44 @@
       "name": "FilDA Incident: Community Update",
       "published": "2022-04-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6bb8e055-c4cd-548c-b747-f8a55d3b3706" ]
+      "object_refs": [
+        "indicator--e5b2c60a-0735-5b3e-983d-9cfc06143137",
+        "indicator--7e369370-c556-5efe-a57c-8fa3bdd08b80",
+        "indicator--4177b80d-27d3-59aa-aec7-cf1c758b47b0"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5b2c60a-0735-5b3e-983d-9cfc06143137",
+      "created": "2022-04-14T00:00:00.000Z",
+      "modified": "2022-04-14T00:00:00.000Z",
+      "name": "0x00ff915e663f4037d18b0c83575ac8f3d4d05bc3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x00ff915e663f4037d18b0c83575ac8f3d4d05bc3']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e369370-c556-5efe-a57c-8fa3bdd08b80",
+      "created": "2022-04-14T00:00:00.000Z",
+      "modified": "2022-04-14T00:00:00.000Z",
+      "name": "0x4a9a0cc103199f67730bdc61337d192788858874",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4a9a0cc103199f67730bdc61337d192788858874']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4177b80d-27d3-59aa-aec7-cf1c758b47b0",
+      "created": "2022-04-14T00:00:00.000Z",
+      "modified": "2022-04-14T00:00:00.000Z",
+      "name": "0x93c3a8051b8ba814eb5fb22d655681720e6a4d74",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x93c3a8051b8ba814eb5fb22d655681720e6a4d74']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-14T00:00:00.000Z"
     }
   ]
 }

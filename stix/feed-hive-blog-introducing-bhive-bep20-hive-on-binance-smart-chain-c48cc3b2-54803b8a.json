@@ -11,7 +11,44 @@
       "name": "Introducing BHIVE - BEP20 Hive on Binance Smart Chain! — Hive",
       "published": "2021-02-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0f5db841-27d8-5bc8-a8a9-6a406c98c634" ]
+      "object_refs": [
+        "indicator--0447e2cf-a40b-5d2e-aff0-813df585f01f",
+        "indicator--7611406b-a32c-5fa9-9744-f5c23eb8cc0f",
+        "indicator--b51555a5-2df1-596b-a41f-c83eda095d1e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0447e2cf-a40b-5d2e-aff0-813df585f01f",
+      "created": "2021-02-06T00:00:00.000Z",
+      "modified": "2021-02-06T00:00:00.000Z",
+      "name": "0x347f041189fb4f005999db07a009d2ff63646c4a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x347f041189fb4f005999db07a009d2ff63646c4a']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7611406b-a32c-5fa9-9744-f5c23eb8cc0f",
+      "created": "2021-02-06T00:00:00.000Z",
+      "modified": "2021-02-06T00:00:00.000Z",
+      "name": "0x3693f7449bd461f74975d571e7e3bc031ef73586",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3693f7449bd461f74975d571e7e3bc031ef73586']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b51555a5-2df1-596b-a41f-c83eda095d1e",
+      "created": "2021-02-06T00:00:00.000Z",
+      "modified": "2021-02-06T00:00:00.000Z",
+      "name": "admin@fbslo.net",
+      "pattern": "[email-addr:value = 'admin@fbslo.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-06T00:00:00.000Z"
     }
   ]
 }

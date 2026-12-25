@@ -11,7 +11,44 @@
       "name": "DataDAO Finance Rug Pulled - CoinCodeCap",
       "published": "2022-01-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--477b176d-7d8b-51ad-b1c2-392d45aca99f" ]
+      "object_refs": [
+        "indicator--7a647b37-e74f-5419-8783-4e4fee478a9a",
+        "indicator--bbd2c852-9623-5486-9a0e-bcfc3cd6c988",
+        "indicator--ab68d8dd-74f1-5e41-a3f5-c15d408edb89"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a647b37-e74f-5419-8783-4e4fee478a9a",
+      "created": "2022-01-31T00:00:00.000Z",
+      "modified": "2022-01-31T00:00:00.000Z",
+      "name": "0x364fcd4b24d858246939d7e4891adc8e44e9c00a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x364fcd4b24d858246939d7e4891adc8e44e9c00a']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbd2c852-9623-5486-9a0e-bcfc3cd6c988",
+      "created": "2022-01-31T00:00:00.000Z",
+      "modified": "2022-01-31T00:00:00.000Z",
+      "name": "0x689e0205d21337cfebbe0beabf33e1bae2a1ae06",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x689e0205d21337cfebbe0beabf33e1bae2a1ae06']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab68d8dd-74f1-5e41-a3f5-c15d408edb89",
+      "created": "2022-01-31T00:00:00.000Z",
+      "modified": "2022-01-31T00:00:00.000Z",
+      "name": "0xdff6135cfa21f0a5b6c7bd95a98210f1d168456d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdff6135cfa21f0a5b6c7bd95a98210f1d168456d']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-31T00:00:00.000Z"
     }
   ]
 }

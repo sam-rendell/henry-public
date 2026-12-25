@@ -11,7 +11,44 @@
       "name": "The Nearest Neighbor Attack: How A Russian APT Weaponized Nearby Wi-Fi Networks for Covert Access",
       "published": "2024-11-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--495c02c6-2a12-543f-919a-afaf887b58cd" ]
+      "object_refs": [
+        "indicator--ef3c9840-9820-54ee-b39b-4e5f4e29dcb9",
+        "indicator--006833de-b560-5a34-a0eb-3ce9f838a87f",
+        "indicator--db336301-293a-58a9-970c-4139736e9d90"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef3c9840-9820-54ee-b39b-4e5f4e29dcb9",
+      "created": "2024-11-22T00:00:00.000Z",
+      "modified": "2024-11-22T00:00:00.000Z",
+      "name": "ntds.dit",
+      "pattern": "[file:name = 'ntds.dit']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--006833de-b560-5a34-a0eb-3ce9f838a87f",
+      "created": "2024-11-22T00:00:00.000Z",
+      "modified": "2024-11-22T00:00:00.000Z",
+      "name": "out.zip",
+      "pattern": "[file:name = 'out.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db336301-293a-58a9-970c-4139736e9d90",
+      "created": "2024-11-22T00:00:00.000Z",
+      "modified": "2024-11-22T00:00:00.000Z",
+      "name": "servtask.bat",
+      "pattern": "[file:name = 'servtask.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-22T00:00:00.000Z"
     }
   ]
 }

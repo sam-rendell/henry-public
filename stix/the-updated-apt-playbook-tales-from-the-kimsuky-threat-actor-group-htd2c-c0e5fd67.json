@@ -13,8 +13,12 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--6e930ebf-00c7-5a69-8c04-9eb5fa81a11e",
+        "indicator--60445744-1d98-52a0-a6c9-41117423d6fa",
+        "indicator--4330423c-96b8-51b7-b514-623208928fb5",
+        "indicator--cde096d6-8eec-5c3c-bc20-a993858c678e",
         "indicator--3c3b5f07-b35e-57b7-9fcf-6bb25cea216c",
         "indicator--6cb6ad2d-8b01-5d2a-b6c2-8419ee68c592",
+        "indicator--9e719476-f630-5268-8c46-a16d61b37694",
         "indicator--568a3697-a1e8-5193-84e0-0e4a6400aa7d",
         "indicator--cd482307-b5fe-56d6-85d8-d8547ee28a49",
         "indicator--07d1cac0-76b8-5f94-85f6-ae15999ec42f",
@@ -22,9 +26,13 @@
         "indicator--cf8baf5e-00a7-5857-9697-915ff94350e5",
         "indicator--dcd7070c-fc96-551b-a128-5b19070cb957",
         "indicator--68a8da00-61aa-5ace-8284-879acdbe87a1",
+        "indicator--4bfb3e89-598c-5199-8520-150911135f41",
         "indicator--6f61ba92-6410-5fe8-a4c1-c036019da197",
-        "indicator--40aea6d5-76fb-5756-a347-d59bacbc0699",
+        "indicator--57e8bd5d-4812-51c6-b904-64a258f3d8ed",
+        "indicator--6c6a4ded-e92b-502f-ac88-1d24aa4e0b37",
+        "indicator--5a4be88c-fbd2-569e-8e65-3b284ab439c3",
         "indicator--5051cd6e-1bb3-5f19-8cf9-9fff0b4ee11c",
+        "indicator--56efc57a-1283-5b9e-ab4f-32c7c1f492c3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -37,6 +45,39 @@
       "modified": "2024-03-20T00:00:00.000Z",
       "name": "00701111.000webhostapp.com",
       "pattern": "[domain-name:value = '00701111.000webhostapp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--60445744-1d98-52a0-a6c9-41117423d6fa",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "1295049.bat",
+      "pattern": "[file:name = '1295049.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4330423c-96b8-51b7-b514-623208928fb5",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "2034923.bat",
+      "pattern": "[file:name = '2034923.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cde096d6-8eec-5c3c-bc20-a993858c678e",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "364d4fdf430477222fe854b3cd5b6d40",
+      "pattern": "[file:hashes.MD5 = '364d4fdf430477222fe854b3cd5b6d40']",
       "pattern_type": "stix",
       "valid_from": "2024-03-20T00:00:00.000Z"
     },
@@ -59,6 +100,17 @@
       "modified": "2024-03-20T00:00:00.000Z",
       "name": "71db2ae9c36403cec1fd38864d64f239",
       "pattern": "[file:hashes.MD5 = '71db2ae9c36403cec1fd38864d64f239']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e719476-f630-5268-8c46-a16d61b37694",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "9583423.bat",
+      "pattern": "[file:name = '9583423.bat']",
       "pattern_type": "stix",
       "valid_from": "2024-03-20T00:00:00.000Z"
     },
@@ -142,6 +194,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--4bfb3e89-598c-5199-8520-150911135f41",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "home.html",
+      "pattern": "[file:name = 'home.html']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--6f61ba92-6410-5fe8-a4c1-c036019da197",
       "created": "2024-03-20T00:00:00.000Z",
       "modified": "2024-03-20T00:00:00.000Z",
@@ -153,11 +216,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--40aea6d5-76fb-5756-a347-d59bacbc0699",
+      "id": "indicator--57e8bd5d-4812-51c6-b904-64a258f3d8ed",
       "created": "2024-03-20T00:00:00.000Z",
       "modified": "2024-03-20T00:00:00.000Z",
-      "name": "https://niscarea.com/in.php?cn=[base64]&fn=[datetime]",
-      "pattern": "[url:value = 'https://niscarea.com/in.php?cn=[base64]&fn=[datetime]']",
+      "name": "https://niscarea.com/in.php?cn=[base64]&fn=[DateTime",
+      "pattern": "[url:value = 'https://niscarea.com/in.php?cn=[base64]&fn=[DateTime']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c6a4ded-e92b-502f-ac88-1d24aa4e0b37",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "https://niscarea.com/in.php?cn=[base64]&fn=[DateTime]",
+      "pattern": "[url:value = 'https://niscarea.com/in.php?cn=[base64]&fn=[DateTime]']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a4be88c-fbd2-569e-8e65-3b284ab439c3",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "info.txt",
+      "pattern": "[file:name = 'info.txt']",
       "pattern_type": "stix",
       "valid_from": "2024-03-20T00:00:00.000Z"
     },
@@ -169,6 +254,17 @@
       "modified": "2024-03-20T00:00:00.000Z",
       "name": "niscarea.com",
       "pattern": "[domain-name:value = 'niscarea.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56efc57a-1283-5b9e-ab4f-32c7c1f492c3",
+      "created": "2024-03-20T00:00:00.000Z",
+      "modified": "2024-03-20T00:00:00.000Z",
+      "name": "sys.txt",
+      "pattern": "[file:name = 'sys.txt']",
       "pattern_type": "stix",
       "valid_from": "2024-03-20T00:00:00.000Z"
     },

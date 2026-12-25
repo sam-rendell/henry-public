@@ -11,7 +11,18 @@
       "name": "Why Use App-Level Auth When Every Database Has Auth? (Splunk Enterprise CVE-2026-20253 Pre-Auth RCE)",
       "published": "2026-06-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9e771373-6734-5237-8097-3cee8d040413" ]
+      "object_refs": [ "indicator--a7f5b85f-c731-578d-b6f1-430755e9bd64" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7f5b85f-c731-578d-b6f1-430755e9bd64",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "backuptest",
+      "pattern": "[file:name = 'backuptest']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
     }
   ]
 }

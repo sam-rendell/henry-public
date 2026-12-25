@@ -11,7 +11,32 @@
       "name": "Rekt - Ankr & Helio - REKT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2fa8ea5a-53ca-5173-846c-47a970baa2e2" ]
+      "object_refs": [
+        "indicator--248cfc97-5417-5410-bdb5-4bbf05290130",
+        "indicator--05a8a47f-3fc9-5168-ba20-aa80d4a50ffb"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--248cfc97-5417-5410-bdb5-4bbf05290130",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x2ffc59d32a524611bb891cab759112a51f9e33c0",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x2ffc59d32a524611bb891cab759112a51f9e33c0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05a8a47f-3fc9-5168-ba20-aa80d4a50ffb",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xf3a465c9fa6663ff50794c698f600faa4b05c777",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf3a465c9fa6663ff50794c698f600faa4b05c777']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

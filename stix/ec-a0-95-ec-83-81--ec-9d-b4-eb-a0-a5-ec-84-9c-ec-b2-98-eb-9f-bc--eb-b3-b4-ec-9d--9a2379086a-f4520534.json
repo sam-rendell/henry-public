@@ -12,8 +12,56 @@
       "published": "2026-06-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--bc0b9ccd-5737-5ddb-a34c-d83f9edb103c",
+        "indicator--61ae5b4a-6e19-5721-97d2-be1f7ecfdb09",
+        "indicator--19305e0d-3f48-5787-b716-d6ca48c55c71",
+        "indicator--f53f974a-fe7d-5e4c-9080-3035d6ba1fa0",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc0b9ccd-5737-5ddb-a34c-d83f9edb103c",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "MicrosoftBing.lnk",
+      "pattern": "[file:name = 'MicrosoftBing.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61ae5b4a-6e19-5721-97d2-be1f7ecfdb09",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "proximitycommon.dll",
+      "pattern": "[file:name = 'proximitycommon.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19305e0d-3f48-5787-b716-d6ca48c55c71",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "proximityuxhost.exe",
+      "pattern": "[file:name = 'proximityuxhost.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f53f974a-fe7d-5e4c-9080-3035d6ba1fa0",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "settings.dat",
+      "pattern": "[file:name = 'settings.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

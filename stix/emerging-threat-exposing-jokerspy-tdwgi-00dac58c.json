@@ -12,10 +12,50 @@
       "published": "2023-06-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--fc3b6291-20e6-535c-85e0-6e575cbab963",
+        "indicator--62ce9631-eb76-5fe6-af3b-9415eaf01917",
+        "indicator--ac6ac964-ed54-5a55-9970-6351349c5e2a",
         "indicator--ec62c6be-5896-5287-8119-ed0775da4688",
+        "indicator--76ba568b-0f21-5ba4-83b1-2e61f777d873",
         "indicator--9ad43a36-7bc2-5e79-9b3d-443d957a7a56",
+        "indicator--58909213-e957-5139-88be-064336c9d847",
+        "indicator--086e70a9-d873-51d1-8f10-d13fe49563c0",
+        "indicator--3adfba6c-8dc7-5916-9346-186d3112ab35",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc3b6291-20e6-535c-85e0-6e575cbab963",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "452c832a17436f61ad5f32ee1c97db05575160105ed1dcd0d3c6db9fb5a9aea1",
+      "pattern": "[file:hashes.'SHA-256' = '452c832a17436f61ad5f32ee1c97db05575160105ed1dcd0d3c6db9fb5a9aea1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--62ce9631-eb76-5fe6-af3b-9415eaf01917",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "55554944f74096a836b73310bd55d97d1dff5cd4",
+      "pattern": "[file:hashes.'SHA-1' = '55554944f74096a836b73310bd55d97d1dff5cd4']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac6ac964-ed54-5a55-9970-6351349c5e2a",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "8ca86f78f0c73a46f31be366538423ea0ec58089f3880e041543d08ce11fa626",
+      "pattern": "[file:hashes.'SHA-256' = '8ca86f78f0c73a46f31be366538423ea0ec58089f3880e041543d08ce11fa626']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-21T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -31,11 +71,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--76ba568b-0f21-5ba4-83b1-2e61f777d873",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "app.influmarket.org",
+      "pattern": "[domain-name:value = 'app.influmarket.org']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9ad43a36-7bc2-5e79-9b3d-443d957a7a56",
       "created": "2023-06-21T00:00:00.000Z",
       "modified": "2023-06-21T00:00:00.000Z",
       "name": "d895075057e491b34b0f8c0392b44e43ade425d19eaaacea6ef8c5c9bd3487d8",
       "pattern": "[file:hashes.'SHA-256' = 'd895075057e491b34b0f8c0392b44e43ade425d19eaaacea6ef8c5c9bd3487d8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58909213-e957-5139-88be-064336c9d847",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "libcrypto.1.0.0.dylib",
+      "pattern": "[file:name = 'libcrypto.1.0.0.dylib']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--086e70a9-d873-51d1-8f10-d13fe49563c0",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "libncursesw.5.dylib",
+      "pattern": "[file:name = 'libncursesw.5.dylib']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3adfba6c-8dc7-5916-9346-186d3112ab35",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "libssl.1.0.0.dylib",
+      "pattern": "[file:name = 'libssl.1.0.0.dylib']",
       "pattern_type": "stix",
       "valid_from": "2023-06-21T00:00:00.000Z"
     },

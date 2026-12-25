@@ -11,7 +11,18 @@
       "name": "ArubaOS 8.13.2.0 Pre-Auth XXE → OOB SSRF & Internal Port Scan on Port 32000 | CWE-611 HPE Bugcrowd",
       "published": "2026-06-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ec54941b-9d03-5771-8d5a-7fd0813c2f35" ]
+      "object_refs": [ "indicator--0d68eac7-19b3-5ba6-a61d-6c115524f2b2" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d68eac7-19b3-5ba6-a61d-6c115524f2b2",
+      "created": "2026-06-01T00:00:00.000Z",
+      "modified": "2026-06-01T00:00:00.000Z",
+      "name": "evil.dtd",
+      "pattern": "[file:name = 'evil.dtd']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-01T00:00:00.000Z"
     }
   ]
 }

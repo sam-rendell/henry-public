@@ -11,7 +11,68 @@
       "name": "feed-vxtwitter-com-1864357823163060316-2f1ccc87",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9eeb30c3-c3c3-5ae7-a626-2abbab355448" ]
+      "object_refs": [
+        "indicator--4ba85349-63a5-50cf-bc0d-6755c09020ff",
+        "indicator--90b47e84-23eb-5bb5-b95e-b1820675ada2",
+        "indicator--e5edc462-22d2-512a-8a7f-4a24d73aca52",
+        "indicator--f170f0cc-9e0d-5ec9-94bb-340c81d78731",
+        "indicator--e80fbf71-ebc2-56c1-83af-53ff8a245fbe"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ba85349-63a5-50cf-bc0d-6755c09020ff",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "DCJDfXGLWBy5psR5QkiTTq62dK1VmGKTtn",
+      "pattern": "[x-cryptocurrency-wallet:address = 'DCJDfXGLWBy5psR5QkiTTq62dK1VmGKTtn']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90b47e84-23eb-5bb5-b95e-b1820675ada2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bc8cca48968dfa3f60b5eae6a2b92bdd2870eee3",
+      "pattern": "[file:hashes.'SHA-1' = 'bc8cca48968dfa3f60b5eae6a2b92bdd2870eee3']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5edc462-22d2-512a-8a7f-4a24d73aca52",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "c0316b81038bb3c45f50f9cfa929afebcbb17770f95e5cabd133581a147e26e8",
+      "pattern": "[file:hashes.'SHA-256' = 'c0316b81038bb3c45f50f9cfa929afebcbb17770f95e5cabd133581a147e26e8']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f170f0cc-9e0d-5ec9-94bb-340c81d78731",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "roqqit@proton.me",
+      "pattern": "[email-addr:value = 'roqqit@proton.me']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e80fbf71-ebc2-56c1-83af-53ff8a245fbe",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "tobias.ruck@be.cash",
+      "pattern": "[email-addr:value = 'tobias.ruck@be.cash']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

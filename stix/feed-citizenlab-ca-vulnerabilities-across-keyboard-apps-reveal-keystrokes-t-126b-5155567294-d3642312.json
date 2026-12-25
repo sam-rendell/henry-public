@@ -11,7 +11,176 @@
       "name": "The Not-So-Silent Type: Vulnerabilities Across Keyboard Apps Reveal Keystrokes to Network Eavesdroppers - The Citizen Lab",
       "published": "2024-04-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ba3a9492-a681-5fa3-89db-5213a0c03c54" ]
+      "object_refs": [
+        "indicator--52a6969d-86aa-5adf-b795-055b0313b01d",
+        "indicator--c5b5c7f3-dbfb-5129-b2b4-89fd22355de9",
+        "indicator--86945839-8b13-5663-9c42-73ab2ed8b9e4",
+        "indicator--94a214ba-9b04-5f4f-b0c8-4204532ae6f7",
+        "indicator--8d0f0fdd-bc67-545d-b2e2-9aff3ae87cac",
+        "indicator--6e5978bb-d4ae-5374-8ccc-8f7b6517036e",
+        "indicator--540992af-d762-5fe5-9391-eb305c33fede",
+        "indicator--f85c5088-2e3a-5685-9a0b-d5a49bf882cd",
+        "indicator--815bd926-cda3-56af-94be-a261b50534d3",
+        "indicator--fa534d94-c974-568a-9f6e-27ec3607a713",
+        "indicator--4bba00bb-bb18-5ac9-8ef1-e0d6d4c58443",
+        "indicator--496ac128-eae2-5c0e-a4c4-feb57ed2dc14",
+        "indicator--c2e69dfc-2157-55f9-9a5a-01d48af2694c",
+        "indicator--b238c6cc-8a54-5ce3-9f58-3a68c4e37edc"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52a6969d-86aa-5adf-b795-055b0313b01d",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "11.7.19.9",
+      "pattern": "[ipv4-addr:value = '11.7.19.9']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5b5c7f3-dbfb-5129-b2b4-89fd22355de9",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "1133d4c64afbf1feda85d3c497dd6164",
+      "pattern": "[file:hashes.MD5 = '1133d4c64afbf1feda85d3c497dd6164']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86945839-8b13-5663-9c42-73ab2ed8b9e4",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "5.6.10.26",
+      "pattern": "[ipv4-addr:value = '5.6.10.26']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94a214ba-9b04-5f4f-b0c8-4204532ae6f7",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "6.0.3.44",
+      "pattern": "[ipv4-addr:value = '6.0.3.44']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d0f0fdd-bc67-545d-b2e2-9aff3ae87cac",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "8.5.20.4",
+      "pattern": "[ipv4-addr:value = '8.5.20.4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e5978bb-d4ae-5374-8ccc-8f7b6517036e",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "HoneyBoard.apk",
+      "pattern": "[file:name = 'HoneyBoard.apk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--540992af-d762-5fe5-9391-eb305c33fede",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "com.facemoji.lite.vivo",
+      "pattern": "[domain-name:value = 'com.facemoji.lite.vivo']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f85c5088-2e3a-5685-9a0b-d5a49bf882cd",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "com.facemoji.lite.xiaomi.gp",
+      "pattern": "[domain-name:value = 'com.facemoji.lite.xiaomi.gp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--815bd926-cda3-56af-94be-a261b50534d3",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "com.sogou.reader.free",
+      "pattern": "[domain-name:value = 'com.sogou.reader.free']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa534d94-c974-568a-9f6e-27ec3607a713",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "com.sohu.inputmethod.sogou.samsung",
+      "pattern": "[domain-name:value = 'com.sohu.inputmethod.sogou.samsung']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4bba00bb-bb18-5ac9-8ef1-e0d6d4c58443",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "com.tencent.docs",
+      "pattern": "[domain-name:value = 'com.tencent.docs']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--496ac128-eae2-5c0e-a4c4-feb57ed2dc14",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "mark.via.gp",
+      "pattern": "[domain-name:value = 'mark.via.gp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2e69dfc-2157-55f9-9a5a-01d48af2694c",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "sogou.llq.online",
+      "pattern": "[domain-name:value = 'sogou.llq.online']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b238c6cc-8a54-5ce3-9f58-3a68c4e37edc",
+      "created": "2024-04-23T00:00:00.000Z",
+      "modified": "2024-04-23T00:00:00.000Z",
+      "name": "sogou.mobile.explorer.online",
+      "pattern": "[domain-name:value = 'sogou.mobile.explorer.online']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-23T00:00:00.000Z"
     }
   ]
 }

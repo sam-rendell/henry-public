@@ -11,7 +11,116 @@
       "name": "KV Botnet Investigation: How Compromised Routers Fueled Cyber Threats",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b371867b-955d-5ca4-ad07-22ffc10e36d9" ]
+      "object_refs": [
+        "indicator--88f47dab-5342-51dd-b8bc-4176fb29da97",
+        "indicator--79821e4d-6c50-592a-a48f-880165af8aea",
+        "indicator--f4e41bf1-310c-5ff0-ab8a-34a775642bc2",
+        "indicator--d2bcc6c7-47e4-5a67-b524-d0579c0d7b48",
+        "indicator--ae10f969-c9bc-5b06-9349-e16c2483a321",
+        "indicator--cf955e19-d797-572d-8a19-85cbc215de35",
+        "indicator--7f3dd3b0-cb05-59fe-bd78-74693bd8b07e",
+        "indicator--23dce3c8-bf0d-5f7d-a67a-85e7ccb678b2",
+        "indicator--2f19fd49-94dc-58fc-a8e7-e92e89d87acb"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88f47dab-5342-51dd-b8bc-4176fb29da97",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "149.28.119.73",
+      "pattern": "[ipv4-addr:value = '149.28.119.73']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79821e4d-6c50-592a-a48f-880165af8aea",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "155.138.146.162",
+      "pattern": "[ipv4-addr:value = '155.138.146.162']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4e41bf1-310c-5ff0-ab8a-34a775642bc2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "216.128.179.235",
+      "pattern": "[ipv4-addr:value = '216.128.179.235']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d2bcc6c7-47e4-5a67-b524-d0579c0d7b48",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "45.11.92.176",
+      "pattern": "[ipv4-addr:value = '45.11.92.176']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae10f969-c9bc-5b06-9349-e16c2483a321",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "45.32.88.250",
+      "pattern": "[ipv4-addr:value = '45.32.88.250']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf955e19-d797-572d-8a19-85cbc215de35",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "a.elf",
+      "pattern": "[file:name = 'a.elf']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f3dd3b0-cb05-59fe-bd78-74693bd8b07e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "kv-all.sh",
+      "pattern": "[file:name = 'kv-all.sh']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23dce3c8-bf0d-5f7d-a67a-85e7ccb678b2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "kv-mips",
+      "pattern": "[file:name = 'kv-mips']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f19fd49-94dc-58fc-a8e7-e92e89d87acb",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "mips_ff",
+      "pattern": "[file:name = 'mips_ff']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

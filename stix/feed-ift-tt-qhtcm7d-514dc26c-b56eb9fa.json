@@ -11,7 +11,116 @@
       "name": "A technical analysis of the leaked LockBit 3.0 builder – CYBER GEEKS",
       "published": "2022-09-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c67bddd2-abf2-5577-b896-283ff4569d43" ]
+      "object_refs": [
+        "indicator--bc2e99ad-e01c-5660-8cff-14424a8157ba",
+        "indicator--df9004f3-5926-57b4-9dfc-967b4528d3c8",
+        "indicator--37a9a69d-734f-5dec-ad86-94b90da2c64d",
+        "indicator--31c3cef0-caf3-5979-9d6c-f27b167a84d8",
+        "indicator--a3289166-6dbf-5013-a526-c796be80a7c4",
+        "indicator--83118607-b4b7-59ae-9cf9-dc3a819eada7",
+        "indicator--4e95727b-fb73-54e8-afab-7d3c20e5bdbe",
+        "indicator--38d9dfef-1eac-54ef-b52d-e6e2b3b910ab",
+        "indicator--cb11222a-247d-5e86-b614-e350eeb00bd3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc2e99ad-e01c-5660-8cff-14424a8157ba",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "LB3.exe",
+      "pattern": "[file:name = 'LB3.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df9004f3-5926-57b4-9dfc-967b4528d3c8",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "LB3Decryptor.exe",
+      "pattern": "[file:name = 'LB3Decryptor.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37a9a69d-734f-5dec-ad86-94b90da2c64d",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "LB3_Rundll32.dll",
+      "pattern": "[file:name = 'LB3_Rundll32.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31c3cef0-caf3-5979-9d6c-f27b167a84d8",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "a736269f5f3a9f2e11dd776e352e1801bc28bb699e47876784b8ef761e0062db",
+      "pattern": "[file:hashes.'SHA-256' = 'a736269f5f3a9f2e11dd776e352e1801bc28bb699e47876784b8ef761e0062db']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3289166-6dbf-5013-a526-c796be80a7c4",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "builder.exe",
+      "pattern": "[file:name = 'builder.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--83118607-b4b7-59ae-9cf9-dc3a819eada7",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "config.json",
+      "pattern": "[file:name = 'config.json']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e95727b-fb73-54e8-afab-7d3c20e5bdbe",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "keygen.exe",
+      "pattern": "[file:name = 'keygen.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38d9dfef-1eac-54ef-b52d-e6e2b3b910ab",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "priv.key",
+      "pattern": "[file:name = 'priv.key']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb11222a-247d-5e86-b614-e350eeb00bd3",
+      "created": "2022-09-22T00:00:00.000Z",
+      "modified": "2022-09-22T00:00:00.000Z",
+      "name": "pub.key",
+      "pattern": "[file:name = 'pub.key']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-22T00:00:00.000Z"
     }
   ]
 }

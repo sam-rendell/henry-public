@@ -11,7 +11,32 @@
       "name": "Rekt - Frankenclaw",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8e999622-8c00-5680-a6c9-3b845dc7597a" ]
+      "object_refs": [
+        "indicator--55c66f93-0a76-59b6-bf18-4ceda4c34b66",
+        "indicator--8016ac30-2704-5394-b803-1703f4a17f69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55c66f93-0a76-59b6-bf18-4ceda4c34b66",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "MEMORY.md",
+      "pattern": "[file:name = 'MEMORY.md']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8016ac30-2704-5394-b803-1703f4a17f69",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "soul.md",
+      "pattern": "[file:name = 'soul.md']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

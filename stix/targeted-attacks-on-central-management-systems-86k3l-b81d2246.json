@@ -11,7 +11,92 @@
       "name": "Targeted Attacks on Central Management Systems",
       "published": "2018-01-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0eea8dc2-796e-5dd3-9098-1bcbc01beedc" ]
+      "object_refs": [
+        "indicator--ce41ee69-9f3a-55b6-8369-5eb7bafd149a",
+        "indicator--ebc00077-ebf1-5c3e-a16f-ab94a4c0c288",
+        "indicator--1678568f-df8a-5315-a2ab-eb073c9389d7",
+        "indicator--bae8b1b2-8a46-5d5d-a9ba-0fb71f2dafb0",
+        "indicator--573cff44-2392-5bb6-98d8-f3b5be267005",
+        "indicator--5e6c4d1c-8a61-5204-b828-f9becd90bcef",
+        "indicator--6884848a-be51-503f-bacd-8bcb5d808ba1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce41ee69-9f3a-55b6-8369-5eb7bafd149a",
+      "created": "2018-01-25T00:00:00.000Z",
+      "modified": "2018-01-25T00:00:00.000Z",
+      "name": "Bin.exe",
+      "pattern": "[file:name = 'Bin.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ebc00077-ebf1-5c3e-a16f-ab94a4c0c288",
+      "created": "2018-01-25T00:00:00.000Z",
+      "modified": "2018-01-25T00:00:00.000Z",
+      "name": "nc.exe",
+      "pattern": "[file:name = 'nc.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1678568f-df8a-5315-a2ab-eb073c9389d7",
+      "created": "2018-01-25T00:00:00.000Z",
+      "modified": "2018-01-25T00:00:00.000Z",
+      "name": "nc5rt2.exe",
+      "pattern": "[file:name = 'nc5rt2.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bae8b1b2-8a46-5d5d-a9ba-0fb71f2dafb0",
+      "created": "2018-01-25T00:00:00.000Z",
+      "modified": "2018-01-25T00:00:00.000Z",
+      "name": "nt.exe",
+      "pattern": "[file:name = 'nt.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--573cff44-2392-5bb6-98d8-f3b5be267005",
+      "created": "2018-01-25T00:00:00.000Z",
+      "modified": "2018-01-25T00:00:00.000Z",
+      "name": "pscan.exe",
+      "pattern": "[file:name = 'pscan.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e6c4d1c-8a61-5204-b828-f9becd90bcef",
+      "created": "2018-01-25T00:00:00.000Z",
+      "modified": "2018-01-25T00:00:00.000Z",
+      "name": "vs1.vbs",
+      "pattern": "[file:name = 'vs1.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6884848a-be51-503f-bacd-8bcb5d808ba1",
+      "created": "2018-01-25T00:00:00.000Z",
+      "modified": "2018-01-25T00:00:00.000Z",
+      "name": "winrm.vbs",
+      "pattern": "[file:name = 'winrm.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-25T00:00:00.000Z"
     }
   ]
 }

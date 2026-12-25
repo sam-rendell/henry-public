@@ -12,9 +12,35 @@
       "published": "2019-02-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--2bc76a90-8ca0-544e-9777-2bc86cf73bb4",
+        "indicator--0e1f6f5c-2ea9-5831-af5e-aa08a6ec4390",
         "indicator--1f9d41f5-6809-52f8-9489-7ebcf7a07d36",
+        "indicator--bccb8d79-4319-5ea2-9ded-3fba5a02ec53",
+        "indicator--cad6940f-ef87-5ca7-968d-374110bbcb3f",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2bc76a90-8ca0-544e-9777-2bc86cf73bb4",
+      "created": "2019-02-21T00:00:00.000Z",
+      "modified": "2019-02-21T00:00:00.000Z",
+      "name": "BIN0003.eps",
+      "pattern": "[file:name = 'BIN0003.eps']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e1f6f5c-2ea9-5831-af5e-aa08a6ec4390",
+      "created": "2019-02-21T00:00:00.000Z",
+      "modified": "2019-02-21T00:00:00.000Z",
+      "name": "http://itoassn.mireene.co.kr/shop/shop/mail/com/mun/down.php",
+      "pattern": "[url:value = 'http://itoassn.mireene.co.kr/shop/shop/mail/com/mun/down.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-21T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +50,28 @@
       "modified": "2019-02-21T00:00:00.000Z",
       "name": "itoassn.mireene.co.kr",
       "pattern": "[domain-name:value = 'itoassn.mireene.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bccb8d79-4319-5ea2-9ded-3fba5a02ec53",
+      "created": "2019-02-21T00:00:00.000Z",
+      "modified": "2019-02-21T00:00:00.000Z",
+      "name": "~emp.dll",
+      "pattern": "[file:name = '~emp.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cad6940f-ef87-5ca7-968d-374110bbcb3f",
+      "created": "2019-02-21T00:00:00.000Z",
+      "modified": "2019-02-21T00:00:00.000Z",
+      "name": "~emp.exe",
+      "pattern": "[file:name = '~emp.exe']",
       "pattern_type": "stix",
       "valid_from": "2019-02-21T00:00:00.000Z"
     },

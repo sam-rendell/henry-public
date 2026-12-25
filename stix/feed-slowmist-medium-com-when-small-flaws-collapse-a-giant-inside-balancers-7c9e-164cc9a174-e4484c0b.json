@@ -11,7 +11,128 @@
       "name": "When Small Flaws Collapse a Giant — Inside Balancer’s $120M Hack",
       "published": "2025-11-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8c2f318a-1e06-57b7-a790-88a606404d91" ]
+      "object_refs": [
+        "indicator--bebbce00-bed7-5e4e-8389-01c2ea2c4e3d",
+        "indicator--d8a05253-aaba-5bb5-bc96-a500d86334ff",
+        "indicator--98ee576c-e376-5c31-92a5-a2094bf1b165",
+        "indicator--d14650a2-ae61-5a2e-a3fc-dd8fd06dca47",
+        "indicator--5b1e9038-2bdf-50a9-b2f3-145d47cedaea",
+        "indicator--5fd30246-ceef-56b7-8fec-2394e04835a1",
+        "indicator--0021275b-1bda-5b9a-aedd-f6fb11c6be39",
+        "indicator--082b90b4-db63-5b55-a98b-8467300e6ba1",
+        "indicator--6f1b9338-e5f9-51a4-8d1c-b1133861b856",
+        "indicator--e187fd6b-2f54-58ce-9e09-add429d94740"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bebbce00-bed7-5e4e-8389-01c2ea2c4e3d",
+      "created": "2025-11-06T00:00:00.000Z",
+      "modified": "2025-11-06T00:00:00.000Z",
+      "name": "0x045371528a01071d6e5c934d42d641fd3cbe941c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x045371528a01071d6e5c934d42d641fd3cbe941c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8a05253-aaba-5bb5-bc96-a500d86334ff",
+      "created": "2025-11-06T00:00:00.000Z",
+      "modified": "2025-11-06T00:00:00.000Z",
+      "name": "0x506d1f9efe24f0d47853adca907eb8d89ae03207",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x506d1f9efe24f0d47853adca907eb8d89ae03207']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98ee576c-e376-5c31-92a5-a2094bf1b165",
+      "created": "2025-11-06T00:00:00.000Z",
+      "modified": "2025-11-06T00:00:00.000Z",
+      "name": "0x506de24d01e6c8623307c9ff5e3c8a945b553207",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x506de24d01e6c8623307c9ff5e3c8a945b553207']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d14650a2-ae61-5a2e-a3fc-dd8fd06dca47",
+      "created": "2025-11-06T00:00:00.000Z",
+      "modified": "2025-11-06T00:00:00.000Z",
+      "name": "0x6ed07db1a9fe5c0794d44cd36081d6a6df103fab868cdd75d581e3bd23bc9742",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x6ed07db1a9fe5c0794d44cd36081d6a6df103fab868cdd75d581e3bd23bc9742']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b1e9038-2bdf-50a9-b2f3-145d47cedaea",
+      "created": "2025-11-06T00:00:00.000Z",
+      "modified": "2025-11-06T00:00:00.000Z",
+      "name": "0x766a892f8ba102556c8537d02fca0ff4cacfc492",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x766a892f8ba102556c8537d02fca0ff4cacfc492']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5fd30246-ceef-56b7-8fec-2394e04835a1",
+      "created": "2025-11-06T00:00:00.000Z",
+      "modified": "2025-11-06T00:00:00.000Z",
+      "name": "0x86fedad11c4765700934639f1efe1fc01355c982",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x86fedad11c4765700934639f1efe1fc01355c982']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0021275b-1bda-5b9a-aedd-f6fb11c6be39",
+      "created": "2025-11-06T00:00:00.000Z",
+      "modified": "2025-11-06T00:00:00.000Z",
+      "name": "0x872757006b6f2fd65244c0a2a5fdd1f70a7780f4",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x872757006b6f2fd65244c0a2a5fdd1f70a7780f4']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--082b90b4-db63-5b55-a98b-8467300e6ba1",
+      "created": "2025-11-06T00:00:00.000Z",
+      "modified": "2025-11-06T00:00:00.000Z",
+      "name": "0xaa760d53541d8390074c61defeaba314675b8e3f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xaa760d53541d8390074c61defeaba314675b8e3f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f1b9338-e5f9-51a4-8d1c-b1133861b856",
+      "created": "2025-11-06T00:00:00.000Z",
+      "modified": "2025-11-06T00:00:00.000Z",
+      "name": "0xd155207261712c35fa3d472ed1e51bfcd816e616dd4f517fa5959836f5b48569",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xd155207261712c35fa3d472ed1e51bfcd816e616dd4f517fa5959836f5b48569']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e187fd6b-2f54-58ce-9e09-add429d94740",
+      "created": "2025-11-06T00:00:00.000Z",
+      "modified": "2025-11-06T00:00:00.000Z",
+      "name": "0xf19fd5c683a958ce9210948858b80d433f6bfae2",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf19fd5c683a958ce9210948858b80d433f6bfae2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-06T00:00:00.000Z"
     }
   ]
 }

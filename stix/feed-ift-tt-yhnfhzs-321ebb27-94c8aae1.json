@@ -12,9 +12,28 @@
       "published": "2025-06-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--8210aeef-f894-5562-a9a2-57e84854180b",
         "indicator--d7920246-c09a-5ca5-a604-c4a52604f606",
+        "indicator--703a55bc-cb00-5228-a814-e79df39178c1",
+        "indicator--d39252c0-db12-5266-9f72-614d17d61ab8",
+        "indicator--3c9b0bc4-f5f5-5496-958d-e5bcbd8f9ba8",
+        "indicator--51330dd4-04b2-51af-bf61-9faf6aedb7fb",
+        "indicator--db56978c-7a16-5abe-9d82-345b2ead7cd4",
+        "indicator--9cea8405-2712-57d4-b54b-415c80ef46f3",
+        "indicator--67111b89-d178-5673-beb2-5957ee201793",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8210aeef-f894-5562-a9a2-57e84854180b",
+      "created": "2025-06-21T00:00:00.000Z",
+      "modified": "2025-06-21T00:00:00.000Z",
+      "name": "blockassets.app",
+      "pattern": "[domain-name:value = 'blockassets.app']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-21T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +43,83 @@
       "modified": "2025-06-21T00:00:00.000Z",
       "name": "cdnkit.io",
       "pattern": "[domain-name:value = 'cdnkit.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--703a55bc-cb00-5228-a814-e79df39178c1",
+      "created": "2025-06-21T00:00:00.000Z",
+      "modified": "2025-06-21T00:00:00.000Z",
+      "name": "coinmarketcap.supply",
+      "pattern": "[domain-name:value = 'coinmarketcap.supply']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d39252c0-db12-5266-9f72-614d17d61ab8",
+      "created": "2025-06-21T00:00:00.000Z",
+      "modified": "2025-06-21T00:00:00.000Z",
+      "name": "f43f9316-f6a5-4626-bafd-fd4fd52cb490.js",
+      "pattern": "[file:name = 'f43f9316-f6a5-4626-bafd-fd4fd52cb490.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c9b0bc4-f5f5-5496-958d-e5bcbd8f9ba8",
+      "created": "2025-06-21T00:00:00.000Z",
+      "modified": "2025-06-21T00:00:00.000Z",
+      "name": "https://static.cdnkit.io/cmc/6855a83d80876056dab0a5cf.json",
+      "pattern": "[url:value = 'https://static.cdnkit.io/cmc/6855a83d80876056dab0a5cf.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--51330dd4-04b2-51af-bf61-9faf6aedb7fb",
+      "created": "2025-06-21T00:00:00.000Z",
+      "modified": "2025-06-21T00:00:00.000Z",
+      "name": "https://static.cdnkit.io/cmc/popup.js",
+      "pattern": "[url:value = 'https://static.cdnkit.io/cmc/popup.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db56978c-7a16-5abe-9d82-345b2ead7cd4",
+      "created": "2025-06-21T00:00:00.000Z",
+      "modified": "2025-06-21T00:00:00.000Z",
+      "name": "popup.js",
+      "pattern": "[file:name = 'popup.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9cea8405-2712-57d4-b54b-415c80ef46f3",
+      "created": "2025-06-21T00:00:00.000Z",
+      "modified": "2025-06-21T00:00:00.000Z",
+      "name": "reown.com",
+      "pattern": "[domain-name:value = 'reown.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--67111b89-d178-5673-beb2-5957ee201793",
+      "created": "2025-06-21T00:00:00.000Z",
+      "modified": "2025-06-21T00:00:00.000Z",
+      "name": "walletconnect.com",
+      "pattern": "[domain-name:value = 'walletconnect.com']",
       "pattern_type": "stix",
       "valid_from": "2025-06-21T00:00:00.000Z"
     },

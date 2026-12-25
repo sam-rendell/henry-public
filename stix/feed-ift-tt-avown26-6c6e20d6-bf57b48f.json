@@ -11,7 +11,128 @@
       "name": "TeamPCP deploys CanisterWorm on NPM following Trivy compromise",
       "published": "2026-03-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--42e79a77-5045-5241-97ba-65b00d734072" ]
+      "object_refs": [
+        "indicator--e9c7f2b3-e676-5d42-988b-4386a7de981d",
+        "indicator--ab2d9091-2ebe-5b7d-b0cf-1e80bc060463",
+        "indicator--704ada61-21d5-50b7-ae27-d38d35a273ff",
+        "indicator--5404ef8c-e148-5ab9-a6c4-e450e5dfc4aa",
+        "indicator--f5181345-9e20-568e-a22a-b429d632134f",
+        "indicator--b0d09a9f-df8b-5c58-bcae-c3d79d235a66",
+        "indicator--f885d6e4-79a3-5f0b-b84a-9b9bf12c3118",
+        "indicator--44f084e3-d4d6-5998-86a4-7041cc4ff161",
+        "indicator--cad35550-bb94-593d-8be4-c0b07b3aa498",
+        "indicator--66de12bd-44b8-59af-bcd4-5bab19b2aafc"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9c7f2b3-e676-5d42-988b-4386a7de981d",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "0c0d206d5e68c0cf64d57ffa8bc5b1dad54f2dda52f24e96e02e237498cb9c3a",
+      "pattern": "[file:hashes.'SHA-256' = '0c0d206d5e68c0cf64d57ffa8bc5b1dad54f2dda52f24e96e02e237498cb9c3a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab2d9091-2ebe-5b7d-b0cf-1e80bc060463",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "5e2ba7c4c53fa6e0cef58011acdd50682cf83fb7b989712d2fcf1b5173bad956",
+      "pattern": "[file:hashes.'SHA-256' = '5e2ba7c4c53fa6e0cef58011acdd50682cf83fb7b989712d2fcf1b5173bad956']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--704ada61-21d5-50b7-ae27-d38d35a273ff",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "61ff00a81b19624adaad425b9129ba2f312f4ab76fb5ddc2c628a5037d31a4ba",
+      "pattern": "[file:hashes.'SHA-256' = '61ff00a81b19624adaad425b9129ba2f312f4ab76fb5ddc2c628a5037d31a4ba']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5404ef8c-e148-5ab9-a6c4-e450e5dfc4aa",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "7df6cef7ab9aae2ea08f2f872f6456b5d51d896ddda907a238cd6668ccdc4bb7",
+      "pattern": "[file:hashes.'SHA-256' = '7df6cef7ab9aae2ea08f2f872f6456b5d51d896ddda907a238cd6668ccdc4bb7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5181345-9e20-568e-a22a-b429d632134f",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "c37c0ae9641d2e5329fcdee847a756bf1140fdb7f0b7c78a40fdc39055e7d926",
+      "pattern": "[file:hashes.'SHA-256' = 'c37c0ae9641d2e5329fcdee847a756bf1140fdb7f0b7c78a40fdc39055e7d926']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0d09a9f-df8b-5c58-bcae-c3d79d235a66",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "deploy.js",
+      "pattern": "[file:name = 'deploy.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f885d6e4-79a3-5f0b-b84a-9b9bf12c3118",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "e9b1e069efc778c1e77fb3f5fcc3bd3580bbc810604cbf4347897ddb4b8c163b",
+      "pattern": "[file:hashes.'SHA-256' = 'e9b1e069efc778c1e77fb3f5fcc3bd3580bbc810604cbf4347897ddb4b8c163b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44f084e3-d4d6-5998-86a4-7041cc4ff161",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "f398f06eefcd3558c38820a397e3193856e4e6e7c67f81ecc8e533275284b152",
+      "pattern": "[file:hashes.'SHA-256' = 'f398f06eefcd3558c38820a397e3193856e4e6e7c67f81ecc8e533275284b152']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cad35550-bb94-593d-8be4-c0b07b3aa498",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "service.py",
+      "pattern": "[file:name = 'service.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66de12bd-44b8-59af-bcd4-5bab19b2aafc",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "sysmon.py",
+      "pattern": "[domain-name:value = 'sysmon.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
     }
   ]
 }

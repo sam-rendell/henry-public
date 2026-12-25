@@ -14,12 +14,17 @@
       "object_refs": [
         "indicator--1130baa7-4eac-5967-84c3-745b13790e5e",
         "indicator--48178cbc-2a20-5c0a-9efc-7f3d4558865d",
+        "indicator--ce43f509-3789-5b3d-8681-d2e27c960afe",
         "indicator--471da01a-d1b8-5d5e-966c-219765f1d319",
         "indicator--abd5a909-c767-5130-bf6f-72d61dd3f28c",
         "indicator--b780db0a-8055-51c0-9bd1-d2b3405fff0d",
         "indicator--58cea467-20ab-58dd-bdd9-12f3daeaaa37",
         "indicator--c74055fb-b57d-5f86-8580-f8216e4589da",
         "indicator--ec33bc20-fb44-51a2-8703-c3fbca14a978",
+        "indicator--84dd03b1-a05f-5e65-8ed8-49808e75207b",
+        "indicator--8d666f2e-ed42-52ee-8fba-520ce02dacfe",
+        "indicator--c2ac49bb-9651-5236-90d1-fa25f8ad8af0",
+        "indicator--66d2f1c2-4edf-5df5-9178-6c7f86b01218",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -42,6 +47,17 @@
       "modified": "2015-09-01T00:00:00.000Z",
       "name": "71abdc099d4cc2848e1eb3dda7f798ae819028052a34bc6a2b47bc3ec4fca59c",
       "pattern": "[file:hashes.'SHA-256' = '71abdc099d4cc2848e1eb3dda7f798ae819028052a34bc6a2b47bc3ec4fca59c']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce43f509-3789-5b3d-8681-d2e27c960afe",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "c_38649.nls",
+      "pattern": "[file:name = 'c_38649.nls']",
       "pattern_type": "stix",
       "valid_from": "2015-09-01T00:00:00.000Z"
     },
@@ -108,6 +124,50 @@
       "modified": "2015-09-01T00:00:00.000Z",
       "name": "sch*******@hotmail.com",
       "pattern": "[email-addr:value = 'sch*******@hotmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84dd03b1-a05f-5e65-8ed8-49808e75207b",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "telnet.dll",
+      "pattern": "[file:name = 'telnet.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d666f2e-ed42-52ee-8fba-520ce02dacfe",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "websec.dll",
+      "pattern": "[file:name = 'websec.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2ac49bb-9651-5236-90d1-fa25f8ad8af0",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "~tmp.dll",
+      "pattern": "[file:name = '~tmp.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2015-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66d2f1c2-4edf-5df5-9178-6c7f86b01218",
+      "created": "2015-09-01T00:00:00.000Z",
+      "modified": "2015-09-01T00:00:00.000Z",
+      "name": "~tmp.dlll",
+      "pattern": "[file:name = '~tmp.dlll']",
       "pattern_type": "stix",
       "valid_from": "2015-09-01T00:00:00.000Z"
     },

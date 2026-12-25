@@ -11,7 +11,44 @@
       "name": "Killnet cyber attacks against Italy and NATO countries",
       "published": "2022-05-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--fbef0eb5-46e4-59fb-b5d3-cac88de1f798" ]
+      "object_refs": [
+        "indicator--ac66f2ca-18b4-5e32-8acd-e993f7b79387",
+        "indicator--4ebdea68-e3fa-54ba-ab4a-620d01f65d4d",
+        "indicator--33e5d427-598d-568a-a318-7e7eb93197b0"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac66f2ca-18b4-5e32-8acd-e993f7b79387",
+      "created": "2022-05-18T00:00:00.000Z",
+      "modified": "2022-05-18T00:00:00.000Z",
+      "name": "0xc86306527da67556f23caff709d49257221cd6e7",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc86306527da67556f23caff709d49257221cd6e7']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ebdea68-e3fa-54ba-ab4a-620d01f65d4d",
+      "created": "2022-05-18T00:00:00.000Z",
+      "modified": "2022-05-18T00:00:00.000Z",
+      "name": "TXofMf9ELVxvPg24xoF34zM97PhBPte2qQ",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TXofMf9ELVxvPg24xoF34zM97PhBPte2qQ']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33e5d427-598d-568a-a318-7e7eb93197b0",
+      "created": "2022-05-18T00:00:00.000Z",
+      "modified": "2022-05-18T00:00:00.000Z",
+      "name": "bc1qx9nu6lvlq5squ7afm6swzcc2ryng8dp9c6d92z",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1qx9nu6lvlq5squ7afm6swzcc2ryng8dp9c6d92z']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-18T00:00:00.000Z"
     }
   ]
 }

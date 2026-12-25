@@ -12,9 +12,45 @@
       "published": "2022-08-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--746a2631-76ef-5816-9b85-74cad4abf225",
+        "indicator--11c9a789-c96e-5015-821a-29705d9ad5ab",
+        "indicator--ffc1006f-d34a-5aff-a5f2-4504e7123901",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--746a2631-76ef-5816-9b85-74cad4abf225",
+      "created": "2022-08-08T00:00:00.000Z",
+      "modified": "2022-08-08T00:00:00.000Z",
+      "name": "hanacard.navceo.website",
+      "pattern": "[domain-name:value = 'hanacard.navceo.website']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11c9a789-c96e-5015-821a-29705d9ad5ab",
+      "created": "2022-08-08T00:00:00.000Z",
+      "modified": "2022-08-08T00:00:00.000Z",
+      "name": "share.myboxes.navers.tech",
+      "pattern": "[domain-name:value = 'share.myboxes.navers.tech']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ffc1006f-d34a-5aff-a5f2-4504e7123901",
+      "created": "2022-08-08T00:00:00.000Z",
+      "modified": "2022-08-08T00:00:00.000Z",
+      "name": "view.boxfile.click",
+      "pattern": "[domain-name:value = 'view.boxfile.click']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-08T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

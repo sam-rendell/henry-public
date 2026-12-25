@@ -12,9 +12,69 @@
       "published": "2024-06-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--582512b9-6167-51bb-8c5b-2166d8ff2c65",
+        "indicator--5528fe04-3b47-5f9d-be17-fefed1b79017",
+        "indicator--dd5c63d5-4dce-5d01-b8bb-a961ba21b609",
+        "indicator--65dae06f-14d5-5771-a5ec-240997c2ba1f",
+        "indicator--fb9ebe5d-6b18-553d-bd9d-c85986f14dbd",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--582512b9-6167-51bb-8c5b-2166d8ff2c65",
+      "created": "2024-06-08T00:00:00.000Z",
+      "modified": "2024-06-08T00:00:00.000Z",
+      "name": "https://t.me/IndiaOutbd",
+      "pattern": "[url:value = 'https://t.me/IndiaOutbd']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5528fe04-3b47-5f9d-be17-fefed1b79017",
+      "created": "2024-06-08T00:00:00.000Z",
+      "modified": "2024-06-08T00:00:00.000Z",
+      "name": "https://t.me/systemadminbd",
+      "pattern": "[url:value = 'https://t.me/systemadminbd']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd5c63d5-4dce-5d01-b8bb-a961ba21b609",
+      "created": "2024-06-08T00:00:00.000Z",
+      "modified": "2024-06-08T00:00:00.000Z",
+      "name": "keech.com",
+      "pattern": "[domain-name:value = 'keech.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65dae06f-14d5-5771-a5ec-240997c2ba1f",
+      "created": "2024-06-08T00:00:00.000Z",
+      "modified": "2024-06-08T00:00:00.000Z",
+      "name": "keech.com.au",
+      "pattern": "[domain-name:value = 'keech.com.au']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb9ebe5d-6b18-553d-bd9d-c85986f14dbd",
+      "created": "2024-06-08T00:00:00.000Z",
+      "modified": "2024-06-08T00:00:00.000Z",
+      "name": "www.granvuehomes.com.au",
+      "pattern": "[domain-name:value = 'www.granvuehomes.com.au']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-08T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

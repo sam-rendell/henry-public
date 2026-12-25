@@ -12,13 +12,28 @@
       "published": "2026-03-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--59ddbe0f-e42b-5f12-912d-a0b3a36d21fa",
         "indicator--d1555997-dd1b-5168-bcbe-0d7be182678d",
         "indicator--4ad93cad-66b9-571f-b5ce-566f91635001",
         "indicator--888334e3-78da-5725-865c-744c4fb35486",
         "indicator--1b8290a7-081c-5475-85f0-3e43b1fb760a",
         "indicator--6941b1c8-2b48-50ce-801c-eaa3de88c63b",
+        "indicator--4ac22508-d44a-5a11-a775-a420b82ef34e",
+        "indicator--56e28edc-3bd9-5c8d-94ce-f6e5a0b513f2",
+        "indicator--31fd1b56-d3b3-5f63-b45b-d7177959bad8",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--59ddbe0f-e42b-5f12-912d-a0b3a36d21fa",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "17.vbs",
+      "pattern": "[file:name = '17.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -72,6 +87,39 @@
       "modified": "2026-03-17T00:00:00.000Z",
       "name": "bedc8bd676a84df2e82f15a42ecec2a001a24725ee269334d46bde2983ea5f6b",
       "pattern": "[file:hashes.'SHA-256' = 'bedc8bd676a84df2e82f15a42ecec2a001a24725ee269334d46bde2983ea5f6b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ac22508-d44a-5a11-a775-a420b82ef34e",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "sch_0514.db",
+      "pattern": "[file:name = 'sch_0514.db']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56e28edc-3bd9-5c8d-94ce-f6e5a0b513f2",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "sch_ha.db",
+      "pattern": "[file:name = 'sch_ha.db']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31fd1b56-d3b3-5f63-b45b-d7177959bad8",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "www.ps1",
+      "pattern": "[file:name = 'www.ps1']",
       "pattern_type": "stix",
       "valid_from": "2026-03-17T00:00:00.000Z"
     },

@@ -13,10 +13,12 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--3e09c71a-2033-5677-9456-015d08d60372",
+        "indicator--2c239a29-9c21-5b31-9830-46f3aba98556",
+        "indicator--4d2f49b7-178b-52f3-bfa6-aad9bc367d3a",
         "indicator--92a0439e-9d62-5d4b-9ff8-3b0283efd3ef",
         "indicator--66e025ee-483a-5e7e-82c3-371f0ff502a0",
         "indicator--aab06b80-6233-536d-aa84-735850ecb782",
-        "indicator--80348e16-8f00-52b8-b40e-7f08bd6ad0b1",
+        "indicator--81a82c07-5124-5021-bc0d-437d4abc7338",
         "indicator--b6936ed8-5971-55b9-976e-0c353f69486c",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
@@ -29,6 +31,28 @@
       "modified": "2023-09-06T00:00:00.000Z",
       "name": "9e6a2914a35256dd450db549fb975f45",
       "pattern": "[file:hashes.MD5 = '9e6a2914a35256dd450db549fb975f45']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c239a29-9c21-5b31-9830-46f3aba98556",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "Fukushima.rar",
+      "pattern": "[file:name = 'Fukushima.rar']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d2f49b7-178b-52f3-bfa6-aad9bc367d3a",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "a4ac2b37cd35ad8b4f4cb737a7dbf5ae594fc2b62fea2efa192acac4d14fe254",
+      "pattern": "[file:hashes.'SHA-256' = 'a4ac2b37cd35ad8b4f4cb737a7dbf5ae594fc2b62fea2efa192acac4d14fe254']",
       "pattern_type": "stix",
       "valid_from": "2023-09-06T00:00:00.000Z"
     },
@@ -68,11 +92,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--80348e16-8f00-52b8-b40e-7f08bd6ad0b1",
+      "id": "indicator--81a82c07-5124-5021-bc0d-437d4abc7338",
       "created": "2023-09-06T00:00:00.000Z",
       "modified": "2023-09-06T00:00:00.000Z",
-      "name": "http://navercorp.ru/dashboard/image/202302/com.php?u=",
-      "pattern": "[url:value = 'http://navercorp.ru/dashboard/image/202302/com.php?u=']",
+      "name": "http://navercorp.ru/dashboard/image/202302/com.php?U=",
+      "pattern": "[url:value = 'http://navercorp.ru/dashboard/image/202302/com.php?U=']",
       "pattern_type": "stix",
       "valid_from": "2023-09-06T00:00:00.000Z"
     },

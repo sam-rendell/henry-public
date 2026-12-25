@@ -13,9 +13,17 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--f68b7268-d2a8-5b6b-b92b-8c143140a632",
+        "indicator--ae04322a-0790-515b-84e4-72b769ce6a80",
+        "indicator--2517867e-d78b-5223-b3ea-b6c8dd56dcb1",
         "indicator--3185c940-86c9-5475-9dba-ad82e8f44b6b",
         "indicator--50158360-788e-5200-aa4c-f52c44672a48",
         "indicator--38f26712-baf5-5bbf-99d7-3f6a5609be7f",
+        "indicator--cd1b0c16-e9ff-509d-960a-28ea0475b34c",
+        "indicator--e03dea56-3cff-5063-ad0f-908781a2ee1b",
+        "indicator--6f4e3dde-a516-539d-8c31-e5a49995fbe5",
+        "indicator--05db4868-df6a-5e13-b2f5-d643a20e962d",
+        "indicator--68aed47f-c392-53e3-9822-bc5f2ed50f90",
+        "indicator--2fc0ea40-d063-5463-888d-393be67f52d1",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -27,6 +35,28 @@
       "modified": "2018-08-14T00:00:00.000Z",
       "name": "071790.000webhostapp.com",
       "pattern": "[domain-name:value = '071790.000webhostapp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae04322a-0790-515b-84e4-72b769ce6a80",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "1.bat",
+      "pattern": "[file:name = '1.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2517867e-d78b-5223-b3ea-b6c8dd56dcb1",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "1.txt",
+      "pattern": "[file:name = '1.txt']",
       "pattern_type": "stix",
       "valid_from": "2018-08-14T00:00:00.000Z"
     },
@@ -60,6 +90,72 @@
       "modified": "2018-08-14T00:00:00.000Z",
       "name": "https://071790.000webhostapp.com/vic/setup2.txt",
       "pattern": "[url:value = 'https://071790.000webhostapp.com/vic/setup2.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd1b0c16-e9ff-509d-960a-28ea0475b34c",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "install.bat",
+      "pattern": "[file:name = 'install.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e03dea56-3cff-5063-ad0f-908781a2ee1b",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "setup.cab",
+      "pattern": "[file:name = 'setup.cab']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f4e3dde-a516-539d-8c31-e5a49995fbe5",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "setup.txt",
+      "pattern": "[file:name = 'setup.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05db4868-df6a-5e13-b2f5-d643a20e962d",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "setup2.txt",
+      "pattern": "[file:name = 'setup2.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68aed47f-c392-53e3-9822-bc5f2ed50f90",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "spoolsve.exe",
+      "pattern": "[file:name = 'spoolsve.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2fc0ea40-d063-5463-888d-393be67f52d1",
+      "created": "2018-08-14T00:00:00.000Z",
+      "modified": "2018-08-14T00:00:00.000Z",
+      "name": "winniet.ini",
+      "pattern": "[file:name = 'winniet.ini']",
       "pattern_type": "stix",
       "valid_from": "2018-08-14T00:00:00.000Z"
     },

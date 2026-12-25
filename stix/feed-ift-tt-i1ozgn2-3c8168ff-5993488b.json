@@ -11,7 +11,18 @@
       "name": "Malicious npm Packages Strike Again: Exfiltrating Kubernetes Configurations and SSH Keys",
       "published": "2023-09-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--13a6fcfc-a246-5333-8f78-91f1f464f936" ]
+      "object_refs": [ "indicator--c83f2a1d-b788-5b77-8cf0-2bc0f7d8ab7d" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c83f2a1d-b788-5b77-8cf0-2bc0f7d8ab7d",
+      "created": "2023-09-26T00:00:00.000Z",
+      "modified": "2023-09-26T00:00:00.000Z",
+      "name": "app.threatest.com",
+      "pattern": "[domain-name:value = 'app.threatest.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-26T00:00:00.000Z"
     }
   ]
 }

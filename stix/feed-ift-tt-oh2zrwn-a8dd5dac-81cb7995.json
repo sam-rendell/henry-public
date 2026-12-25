@@ -11,7 +11,18 @@
       "name": "LG webOS sync-demo Preauth RCE",
       "published": "2026-10-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--bb7bdfaa-0d72-510a-a46f-cd2447adf892" ]
+      "object_refs": [ "indicator--f45fc4c6-1ecb-51d1-b768-d72d0635d8d3" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f45fc4c6-1ecb-51d1-b768-d72d0635d8d3",
+      "created": "2026-10-12T00:00:00.000Z",
+      "modified": "2026-10-12T00:00:00.000Z",
+      "name": "test-signing-cert.pem",
+      "pattern": "[file:name = 'test-signing-cert.pem']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-12T00:00:00.000Z"
     }
   ]
 }

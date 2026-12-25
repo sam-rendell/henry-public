@@ -12,8 +12,44 @@
       "published": "2026-11-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--633988c3-9fb0-5b4a-a261-8fdc6f27b131",
+        "indicator--16580fcb-b156-5cd4-bc72-540deee79b2f",
+        "indicator--e2283193-d1af-54f6-b263-3ea18d6f53da",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--633988c3-9fb0-5b4a-a261-8fdc6f27b131",
+      "created": "2026-11-22T00:00:00.000Z",
+      "modified": "2026-11-22T00:00:00.000Z",
+      "name": ".npm-ws-runner.js",
+      "pattern": "[file:name = '.npm-ws-runner.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16580fcb-b156-5cd4-bc72-540deee79b2f",
+      "created": "2026-11-22T00:00:00.000Z",
+      "modified": "2026-11-22T00:00:00.000Z",
+      "name": ".npm-ws.pid",
+      "pattern": "[file:name = '.npm-ws.pid']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2283193-d1af-54f6-b263-3ea18d6f53da",
+      "created": "2026-11-22T00:00:00.000Z",
+      "modified": "2026-11-22T00:00:00.000Z",
+      "name": "client-body-confuser.js",
+      "pattern": "[file:name = 'client-body-confuser.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-22T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

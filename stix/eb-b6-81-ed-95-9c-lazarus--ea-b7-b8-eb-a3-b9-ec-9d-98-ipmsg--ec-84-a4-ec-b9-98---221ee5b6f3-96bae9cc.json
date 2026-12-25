@@ -14,11 +14,16 @@
       "object_refs": [
         "indicator--4c71a8fe-2dc5-5290-8e86-510c1025acce",
         "indicator--7bdc8695-b8b2-5d12-b007-d04ee9a34e9c",
+        "indicator--be68fa27-6765-5371-9af8-e442910dd8b2",
+        "indicator--c4f350a2-1c2e-520f-9ca2-8730b4975c38",
+        "indicator--55d6dc68-701c-5fd4-917a-f325f062ed8c",
+        "indicator--71fa8296-9052-5e7b-afcc-dc1e8e79bf34",
         "indicator--e94eb511-6505-58f0-aae1-f0f1e4b7faa3",
         "indicator--d569baf3-19b4-516a-84c8-859400aa9cba",
         "indicator--7e266171-a273-563e-be5f-cd5c19b6b2c4",
         "indicator--0aa03594-ee26-52ae-b0d8-73b3b7c2a29e",
         "indicator--1b71c2e3-dc2d-5abc-8958-1195cd1bb637",
+        "indicator--161f70bb-58d9-5ce2-8858-bdafea1e01d8",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
@@ -43,6 +48,50 @@
       "modified": "2025-05-16T00:00:00.000Z",
       "name": "8459e1c6f6c1d3996b3a86146eb961bf",
       "pattern": "[file:hashes.MD5 = '8459e1c6f6c1d3996b3a86146eb961bf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be68fa27-6765-5371-9af8-e442910dd8b2",
+      "created": "2025-05-16T00:00:00.000Z",
+      "modified": "2025-05-16T00:00:00.000Z",
+      "name": "ATT_Loader_DLL.dll",
+      "pattern": "[file:name = 'ATT_Loader_DLL.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4f350a2-1c2e-520f-9ca2-8730b4975c38",
+      "created": "2025-05-16T00:00:00.000Z",
+      "modified": "2025-05-16T00:00:00.000Z",
+      "name": "DLL64.dll",
+      "pattern": "[file:name = 'DLL64.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55d6dc68-701c-5fd4-917a-f325f062ed8c",
+      "created": "2025-05-16T00:00:00.000Z",
+      "modified": "2025-05-16T00:00:00.000Z",
+      "name": "Installer.exe",
+      "pattern": "[file:name = 'Installer.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71fa8296-9052-5e7b-afcc-dc1e8e79bf34",
+      "created": "2025-05-16T00:00:00.000Z",
+      "modified": "2025-05-16T00:00:00.000Z",
+      "name": "Loader1.dll",
+      "pattern": "[file:name = 'Loader1.dll']",
       "pattern_type": "stix",
       "valid_from": "2025-05-16T00:00:00.000Z"
     },
@@ -98,6 +147,17 @@
       "modified": "2025-05-16T00:00:00.000Z",
       "name": "https://cryptocopedia.com/upgrade/latest.asp",
       "pattern": "[url:value = 'https://cryptocopedia.com/upgrade/latest.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--161f70bb-58d9-5ce2-8858-bdafea1e01d8",
+      "created": "2025-05-16T00:00:00.000Z",
+      "modified": "2025-05-16T00:00:00.000Z",
+      "name": "ipmsg5.6.18_installer.exe",
+      "pattern": "[file:name = 'ipmsg5.6.18_installer.exe']",
       "pattern_type": "stix",
       "valid_from": "2025-05-16T00:00:00.000Z"
     },

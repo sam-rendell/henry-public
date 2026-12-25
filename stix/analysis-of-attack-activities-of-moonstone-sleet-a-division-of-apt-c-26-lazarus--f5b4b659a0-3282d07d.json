@@ -19,6 +19,8 @@
         "indicator--ff9b6bcd-66e4-55b5-b9f2-8977dbb3c607",
         "indicator--0207fa14-4856-59e2-81f8-0fbef3422ff1",
         "indicator--faf59920-030f-512d-92e0-a733666d5cd4",
+        "indicator--0bc48f8e-2453-5608-90b3-b22c1c2bfef6",
+        "indicator--3ef2fe3b-b835-5d4b-bf84-87cccaa59d8c",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
@@ -97,6 +99,28 @@
       "modified": "2025-02-16T00:00:00.000Z",
       "name": "fcb687685f71615c83e9af26087e6036d7dd52a91339ef5c58d3150fd402a586",
       "pattern": "[file:hashes.'SHA-256' = 'fcb687685f71615c83e9af26087e6036d7dd52a91339ef5c58d3150fd402a586']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0bc48f8e-2453-5608-90b3-b22c1c2bfef6",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "thumbcache_512.db",
+      "pattern": "[file:name = 'thumbcache_512.db']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ef2fe3b-b835-5d4b-bf84-87cccaa59d8c",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "usrgroup.dat",
+      "pattern": "[file:name = 'usrgroup.dat']",
       "pattern_type": "stix",
       "valid_from": "2025-02-16T00:00:00.000Z"
     },

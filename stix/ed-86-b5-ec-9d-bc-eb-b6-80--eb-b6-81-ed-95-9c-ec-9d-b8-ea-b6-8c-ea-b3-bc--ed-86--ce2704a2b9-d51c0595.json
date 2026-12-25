@@ -12,8 +12,104 @@
       "published": "2023-02-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--f9a2c8ad-5ad7-5395-8a0b-546e79f50d2a",
+        "indicator--86c5a3e6-2595-5b4f-ac5a-3940478d41d2",
+        "indicator--9761336a-fdf9-55df-bd87-7607617f7076",
+        "indicator--75a70318-1b15-5a30-a238-a35c3381aaac",
+        "indicator--16f89fc2-5f4c-5663-9a53-e0d59c30cd93",
+        "indicator--cb8e4f6e-959a-5cd1-82af-455cc453ce24",
+        "indicator--5bede94e-9585-59c8-9db0-87e2355f05a8",
+        "indicator--72cf482a-cc7c-5d55-9c84-2aa74fcf1634",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9a2c8ad-5ad7-5395-8a0b-546e79f50d2a",
+      "created": "2023-02-13T00:00:00.000Z",
+      "modified": "2023-02-13T00:00:00.000Z",
+      "name": "8cae06ef26d06863701c78240b2c6535",
+      "pattern": "[file:hashes.MD5 = '8cae06ef26d06863701c78240b2c6535']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86c5a3e6-2595-5b4f-ac5a-3940478d41d2",
+      "created": "2023-02-13T00:00:00.000Z",
+      "modified": "2023-02-13T00:00:00.000Z",
+      "name": "dcb6944f0c7b6881bed68c2d50e4874d7df6a9214a8d8ebe2c1b97be1e4c6b0b",
+      "pattern": "[file:hashes.'SHA-256' = 'dcb6944f0c7b6881bed68c2d50e4874d7df6a9214a8d8ebe2c1b97be1e4c6b0b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9761336a-fdf9-55df-bd87-7607617f7076",
+      "created": "2023-02-13T00:00:00.000Z",
+      "modified": "2023-02-13T00:00:00.000Z",
+      "name": "df8b05c389ac9d1b07d2f825efe6512d",
+      "pattern": "[file:hashes.MD5 = 'df8b05c389ac9d1b07d2f825efe6512d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--75a70318-1b15-5a30-a238-a35c3381aaac",
+      "created": "2023-02-13T00:00:00.000Z",
+      "modified": "2023-02-13T00:00:00.000Z",
+      "name": "http://taedusa.com/bbs/data/e_bbs31/opf.php",
+      "pattern": "[url:value = 'http://taedusa.com/bbs/data/e_bbs31/opf.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16f89fc2-5f4c-5663-9a53-e0d59c30cd93",
+      "created": "2023-02-13T00:00:00.000Z",
+      "modified": "2023-02-13T00:00:00.000Z",
+      "name": "http://taedusa.com/bbs/data/e_bbs31/val.php",
+      "pattern": "[url:value = 'http://taedusa.com/bbs/data/e_bbs31/val.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb8e4f6e-959a-5cd1-82af-455cc453ce24",
+      "created": "2023-02-13T00:00:00.000Z",
+      "modified": "2023-02-13T00:00:00.000Z",
+      "name": "style.php",
+      "pattern": "[file:name = 'style.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5bede94e-9585-59c8-9db0-87e2355f05a8",
+      "created": "2023-02-13T00:00:00.000Z",
+      "modified": "2023-02-13T00:00:00.000Z",
+      "name": "taedusa.com",
+      "pattern": "[domain-name:value = 'taedusa.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72cf482a-cc7c-5d55-9c84-2aa74fcf1634",
+      "created": "2023-02-13T00:00:00.000Z",
+      "modified": "2023-02-13T00:00:00.000Z",
+      "name": "val.php",
+      "pattern": "[file:name = 'val.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-13T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

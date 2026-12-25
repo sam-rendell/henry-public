@@ -11,7 +11,18 @@
       "name": "Beyond HTTP: InterceptSuite for TCP/TLS Traffic Interception",
       "published": "2025-05-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--438cf103-560e-5862-9bfd-a63f9cadbe3b" ]
+      "object_refs": [ "indicator--720bcd8b-54db-555d-8415-a5da9599b650" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--720bcd8b-54db-555d-8415-a5da9599b650",
+      "created": "2025-05-31T00:00:00.000Z",
+      "modified": "2025-05-31T00:00:00.000Z",
+      "name": "Intercept_Suite_Cert.pem",
+      "pattern": "[file:name = 'Intercept_Suite_Cert.pem']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-31T00:00:00.000Z"
     }
   ]
 }

@@ -12,6 +12,8 @@
       "published": "2026-01-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--1c59ff37-f2c4-56b3-9e77-a84a655e76b4",
+        "indicator--353b1cb2-ff00-5662-8929-4177955823ad",
         "indicator--ad0335c6-10f9-5fb0-95f9-fca029c0a54a",
         "indicator--c922e6c9-ad96-501d-b67d-c4934deb148e",
         "indicator--debac7cf-afe7-5282-957c-fb4454ff29e0",
@@ -20,9 +22,35 @@
         "indicator--212dca0b-0964-5455-abf3-ec662db966e8",
         "indicator--7a82eaf0-a37d-58f1-b4d4-22574daaf6d1",
         "indicator--51ea0cbe-379f-5172-9a5b-304da5801420",
+        "indicator--e125c82c-9852-50ac-94f5-f97045a95ae6",
+        "indicator--2c90335f-18a7-520c-b3f1-b29fe1212ee0",
+        "indicator--bd2574a5-d26e-5426-bdb5-dd248fcd13c7",
+        "indicator--3c14ee5e-7287-5feb-9b30-20e54a6ab7bd",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c59ff37-f2c4-56b3-9e77-a84a655e76b4",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": ".nlp",
+      "pattern": "[file:name = '.nlp']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--353b1cb2-ff00-5662-8929-4177955823ad",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": ".npm",
+      "pattern": "[file:name = '.npm']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -109,6 +137,50 @@
       "modified": "2026-01-13T00:00:00.000Z",
       "name": "https://bitbucket.org/0xmvptechlab/ctrading",
       "pattern": "[url:value = 'https://bitbucket.org/0xmvptechlab/ctrading']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e125c82c-9852-50ac-94f5-f97045a95ae6",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "https://github.com/pietroETH",
+      "pattern": "[url:value = 'https://github.com/pietroETH']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c90335f-18a7-520c-b3f1-b29fe1212ee0",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "msedge.exe",
+      "pattern": "[file:name = 'msedge.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd2574a5-d26e-5426-bdb5-dd248fcd13c7",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "pow.py",
+      "pattern": "[file:name = 'pow.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c14ee5e-7287-5feb-9b30-20e54a6ab7bd",
+      "created": "2026-01-13T00:00:00.000Z",
+      "modified": "2026-01-13T00:00:00.000Z",
+      "name": "way.py",
+      "pattern": "[file:name = 'way.py']",
       "pattern_type": "stix",
       "valid_from": "2026-01-13T00:00:00.000Z"
     },

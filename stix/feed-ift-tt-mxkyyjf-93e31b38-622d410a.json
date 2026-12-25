@@ -11,7 +11,44 @@
       "name": "Auth. Bypass In (Un)Limited Scenarios - Progress MOVEit Transfer (CVE-2024-5806)",
       "published": "2024-06-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--fdc720b8-36b3-5738-81a7-b8756009cd91" ]
+      "object_refs": [
+        "indicator--fce9ace2-4d54-580a-ba0d-23ea053fab66",
+        "indicator--3c66da83-f085-5d16-bc58-1446e5b2be39",
+        "indicator--6e32ea3f-7cd5-5185-b3fd-1b9d3778eca0"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fce9ace2-4d54-580a-ba0d-23ea053fab66",
+      "created": "2024-06-25T00:00:00.000Z",
+      "modified": "2024-06-25T00:00:00.000Z",
+      "name": "http://ilike.to/moveit/patched.tgz",
+      "pattern": "[url:value = 'http://ilike.to/moveit/patched.tgz']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c66da83-f085-5d16-bc58-1446e5b2be39",
+      "created": "2024-06-25T00:00:00.000Z",
+      "modified": "2024-06-25T00:00:00.000Z",
+      "name": "http://ilike.to/moveit/unpatched.tgz",
+      "pattern": "[url:value = 'http://ilike.to/moveit/unpatched.tgz']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e32ea3f-7cd5-5185-b3fd-1b9d3778eca0",
+      "created": "2024-06-25T00:00:00.000Z",
+      "modified": "2024-06-25T00:00:00.000Z",
+      "name": "ilike.to",
+      "pattern": "[domain-name:value = 'ilike.to']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-25T00:00:00.000Z"
     }
   ]
 }

@@ -13,6 +13,7 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--55d02b15-b28e-5f30-bc39-73da66d9d600",
+        "indicator--0c2d3049-35bf-533f-9e42-43f934a15c09",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -24,6 +25,17 @@
       "modified": "2020-06-11T00:00:00.000Z",
       "name": "wave.posadadesantiago.com",
       "pattern": "[domain-name:value = 'wave.posadadesantiago.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c2d3049-35bf-533f-9e42-43f934a15c09",
+      "created": "2020-06-11T00:00:00.000Z",
+      "modified": "2020-06-11T00:00:00.000Z",
+      "name": "winload.exe",
+      "pattern": "[file:name = 'winload.exe']",
       "pattern_type": "stix",
       "valid_from": "2020-06-11T00:00:00.000Z"
     },

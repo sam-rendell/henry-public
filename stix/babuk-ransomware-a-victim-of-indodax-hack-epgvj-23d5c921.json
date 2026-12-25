@@ -11,7 +11,68 @@
       "name": "BABUK RANSOMWARE: A VICTIM OF INDODAX HACK",
       "published": "2025-02-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f6352e58-c888-513e-ad03-336e6f7c9258" ]
+      "object_refs": [
+        "indicator--574a07f1-8e8d-5687-b1d6-5d155d40139a",
+        "indicator--385df6c4-78a0-5e78-9667-2e3c9d9e0dfa",
+        "indicator--bcd1e679-d55d-50d3-a7d3-074ea615ca04",
+        "indicator--395ecef9-54ef-5e8f-9d4c-3e1ac313bb62",
+        "indicator--57c4a5a4-62ad-523e-a69a-c66dce759966"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--574a07f1-8e8d-5687-b1d6-5d155d40139a",
+      "created": "2025-02-06T00:00:00.000Z",
+      "modified": "2025-02-06T00:00:00.000Z",
+      "name": "1JUToCyRL5UwgeucjnFAagKs4v1YqhjT1d",
+      "pattern": "[x-cryptocurrency-wallet:address = '1JUToCyRL5UwgeucjnFAagKs4v1YqhjT1d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--385df6c4-78a0-5e78-9667-2e3c9d9e0dfa",
+      "created": "2025-02-06T00:00:00.000Z",
+      "modified": "2025-02-06T00:00:00.000Z",
+      "name": "1JdvS63gBEFH3auYStgeSB3Q2xMdi5cZiF",
+      "pattern": "[x-cryptocurrency-wallet:address = '1JdvS63gBEFH3auYStgeSB3Q2xMdi5cZiF']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bcd1e679-d55d-50d3-a7d3-074ea615ca04",
+      "created": "2025-02-06T00:00:00.000Z",
+      "modified": "2025-02-06T00:00:00.000Z",
+      "name": "bc1qvnk8xkw9esmujpjz00hs4706j3803s9nf5z2px",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1qvnk8xkw9esmujpjz00hs4706j3803s9nf5z2px']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--395ecef9-54ef-5e8f-9d4c-3e1ac313bb62",
+      "created": "2025-02-06T00:00:00.000Z",
+      "modified": "2025-02-06T00:00:00.000Z",
+      "name": "bitmain.shopping",
+      "pattern": "[domain-name:value = 'bitmain.shopping']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57c4a5a4-62ad-523e-a69a-c66dce759966",
+      "created": "2025-02-06T00:00:00.000Z",
+      "modified": "2025-02-06T00:00:00.000Z",
+      "name": "westfarmersglobal.com",
+      "pattern": "[domain-name:value = 'westfarmersglobal.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-06T00:00:00.000Z"
     }
   ]
 }

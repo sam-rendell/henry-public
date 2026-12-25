@@ -12,8 +12,80 @@
       "published": "2022-11-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--01a5256d-1680-59b5-bb99-239873a77518",
+        "indicator--5aef8895-21b7-57c0-a289-ebfd8a1621af",
+        "indicator--8de6974f-4a01-5b11-ae7a-22c8348b37fd",
+        "indicator--14de6a23-1a46-5ff6-ba72-f007730c466f",
+        "indicator--82636fe9-0658-5914-b23c-4a012470c01e",
+        "indicator--fdec9379-84c2-5647-b111-8e8cd18cff50",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01a5256d-1680-59b5-bb99-239873a77518",
+      "created": "2022-11-08T00:00:00.000Z",
+      "modified": "2022-11-08T00:00:00.000Z",
+      "name": "0x58f56615180a8eea4c462235d9e215f72484b4a3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x58f56615180a8eea4c462235d9e215f72484b4a3']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5aef8895-21b7-57c0-a289-ebfd8a1621af",
+      "created": "2022-11-08T00:00:00.000Z",
+      "modified": "2022-11-08T00:00:00.000Z",
+      "name": "0x8d08aad4b2bac2bb761ac4781cf62468c9ec47b4",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8d08aad4b2bac2bb761ac4781cf62468c9ec47b4']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8de6974f-4a01-5b11-ae7a-22c8348b37fd",
+      "created": "2022-11-08T00:00:00.000Z",
+      "modified": "2022-11-08T00:00:00.000Z",
+      "name": "0xb0606f433496bf66338b8ad6b6d51fc4d84a44cd",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb0606f433496bf66338b8ad6b6d51fc4d84a44cd']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14de6a23-1a46-5ff6-ba72-f007730c466f",
+      "created": "2022-11-08T00:00:00.000Z",
+      "modified": "2022-11-08T00:00:00.000Z",
+      "name": "bc1qw5g8lw4kzltpdcraehy2dt6dqda8080xd6vhl4kg4wwsypwerg9s3x6pvk",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1qw5g8lw4kzltpdcraehy2dt6dqda8080xd6vhl4kg4wwsypwerg9s3x6pvk']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82636fe9-0658-5914-b23c-4a012470c01e",
+      "created": "2022-11-08T00:00:00.000Z",
+      "modified": "2022-11-08T00:00:00.000Z",
+      "name": "https://insights.deribit.com/exchange-updates/1-november-incident-report-and-next-steps/",
+      "pattern": "[url:value = 'https://insights.deribit.com/exchange-updates/1-november-incident-report-and-next-steps/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fdec9379-84c2-5647-b111-8e8cd18cff50",
+      "created": "2022-11-08T00:00:00.000Z",
+      "modified": "2022-11-08T00:00:00.000Z",
+      "name": "insights.deribit.com",
+      "pattern": "[domain-name:value = 'insights.deribit.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-08T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -11,7 +11,140 @@
       "name": "UltimateUpdate",
       "published": "2022-10-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2348e4c4-2798-5417-9084-065477409b23" ]
+      "object_refs": [
+        "indicator--c21e8b76-7e98-5414-b648-b8478a664f1d",
+        "indicator--d44c4a18-1fab-54ed-be87-721783075d79",
+        "indicator--1ec4c7b4-fa3d-585e-9b4e-7cb5be63d670",
+        "indicator--52fbb957-2451-5b2c-93a5-c5371948cdfb",
+        "indicator--0b7b3c57-00c8-52df-b9ed-062c6c907a57",
+        "indicator--000ba106-ee6b-5070-b387-445522a62e9b",
+        "indicator--385059f3-4d86-511d-8152-dca08d54465e",
+        "indicator--e9ebdcea-976b-5ddc-801b-d5a166c708b3",
+        "indicator--5d7ac9d5-eebe-5221-81c4-000f5d953a30",
+        "indicator--27328862-f22a-5c5b-812c-8f2b8a29b313",
+        "indicator--9d21cb96-2576-5b5f-8ebd-b8d10e90fc15"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c21e8b76-7e98-5414-b648-b8478a664f1d",
+      "created": "2022-10-08T00:00:00.000Z",
+      "modified": "2022-10-08T00:00:00.000Z",
+      "name": "1e5c.internal.blessedfoodshalalmeat.com",
+      "pattern": "[domain-name:value = '1e5c.internal.blessedfoodshalalmeat.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d44c4a18-1fab-54ed-be87-721783075d79",
+      "created": "2022-10-08T00:00:00.000Z",
+      "modified": "2022-10-08T00:00:00.000Z",
+      "name": "Installer.106.77570.17215.ded29e4a.js",
+      "pattern": "[file:name = 'Installer.106.77570.17215.ded29e4a.js']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ec4c7b4-fa3d-585e-9b4e-7cb5be63d670",
+      "created": "2022-10-08T00:00:00.000Z",
+      "modified": "2022-10-08T00:00:00.000Z",
+      "name": "bad.js",
+      "pattern": "[file:name = 'bad.js']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52fbb957-2451-5b2c-93a5-c5371948cdfb",
+      "created": "2022-10-08T00:00:00.000Z",
+      "modified": "2022-10-08T00:00:00.000Z",
+      "name": "blessedfoodshalalmeat.com",
+      "pattern": "[domain-name:value = 'blessedfoodshalalmeat.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b7b3c57-00c8-52df-b9ed-062c6c907a57",
+      "created": "2022-10-08T00:00:00.000Z",
+      "modified": "2022-10-08T00:00:00.000Z",
+      "name": "c1ypsilanti.org",
+      "pattern": "[domain-name:value = 'c1ypsilanti.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--000ba106-ee6b-5070-b387-445522a62e9b",
+      "created": "2022-10-08T00:00:00.000Z",
+      "modified": "2022-10-08T00:00:00.000Z",
+      "name": "c1ypsilanti@gmail.com",
+      "pattern": "[email-addr:value = 'c1ypsilanti@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--385059f3-4d86-511d-8152-dca08d54465e",
+      "created": "2022-10-08T00:00:00.000Z",
+      "modified": "2022-10-08T00:00:00.000Z",
+      "name": "https://1e5c.internal.blessedfoodshalalmeat.com/ajaxTimeout",
+      "pattern": "[url:value = 'https://1e5c.internal.blessedfoodshalalmeat.com/ajaxTimeout']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9ebdcea-976b-5ddc-801b-d5a166c708b3",
+      "created": "2022-10-08T00:00:00.000Z",
+      "modified": "2022-10-08T00:00:00.000Z",
+      "name": "https://training.c1ypsilanti.org/report?r=dj01MDY1NDg3MTIwZTU2ZmQ1ZTZlNCZjaWQ9MjY0",
+      "pattern": "[url:value = 'https://training.c1ypsilanti.org/report?r=dj01MDY1NDg3MTIwZTU2ZmQ1ZTZlNCZjaWQ9MjY0']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d7ac9d5-eebe-5221-81c4-000f5d953a30",
+      "created": "2022-10-08T00:00:00.000Z",
+      "modified": "2022-10-08T00:00:00.000Z",
+      "name": "https://www.weddingrule.com/wedding-venues/virginia/north-va/",
+      "pattern": "[url:value = 'https://www.weddingrule.com/wedding-venues/virginia/north-va/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27328862-f22a-5c5b-812c-8f2b8a29b313",
+      "created": "2022-10-08T00:00:00.000Z",
+      "modified": "2022-10-08T00:00:00.000Z",
+      "name": "training.c1ypsilanti.org",
+      "pattern": "[domain-name:value = 'training.c1ypsilanti.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d21cb96-2576-5b5f-8ebd-b8d10e90fc15",
+      "created": "2022-10-08T00:00:00.000Z",
+      "modified": "2022-10-08T00:00:00.000Z",
+      "name": "weddingrule.org",
+      "pattern": "[domain-name:value = 'weddingrule.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-08T00:00:00.000Z"
     }
   ]
 }

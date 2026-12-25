@@ -11,7 +11,68 @@
       "name": "TanStack and 160+ npm/PyPI Packages Compromised in Supply Chain Worm Attack",
       "published": "2026-05-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--305b76b7-9913-59cb-8f7d-4f6de8208eef" ]
+      "object_refs": [
+        "indicator--2be95918-7e0a-5bca-b41a-743e9d0e232d",
+        "indicator--8be1ac83-1364-597d-ae00-053af38a0386",
+        "indicator--0b5ef67f-05cf-5f59-802c-e723a8ced989",
+        "indicator--d300f45d-a2e2-5216-9b9f-bd6dde6d5c44",
+        "indicator--e0976ad0-2e15-513e-aed9-61a5ac684729"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2be95918-7e0a-5bca-b41a-743e9d0e232d",
+      "created": "2026-05-12T00:00:00.000Z",
+      "modified": "2026-05-12T00:00:00.000Z",
+      "name": "83.142.209.194",
+      "pattern": "[ipv4-addr:value = '83.142.209.194']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8be1ac83-1364-597d-ae00-053af38a0386",
+      "created": "2026-05-12T00:00:00.000Z",
+      "modified": "2026-05-12T00:00:00.000Z",
+      "name": "getsession.org",
+      "pattern": "[domain-name:value = 'getsession.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b5ef67f-05cf-5f59-802c-e723a8ced989",
+      "created": "2026-05-12T00:00:00.000Z",
+      "modified": "2026-05-12T00:00:00.000Z",
+      "name": "git-tanstack.com",
+      "pattern": "[domain-name:value = 'git-tanstack.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d300f45d-a2e2-5216-9b9f-bd6dde6d5c44",
+      "created": "2026-05-12T00:00:00.000Z",
+      "modified": "2026-05-12T00:00:00.000Z",
+      "name": "router_runtime.js",
+      "pattern": "[file:name = 'router_runtime.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0976ad0-2e15-513e-aed9-61a5ac684729",
+      "created": "2026-05-12T00:00:00.000Z",
+      "modified": "2026-05-12T00:00:00.000Z",
+      "name": "setup.mjs",
+      "pattern": "[file:name = 'setup.mjs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-12T00:00:00.000Z"
     }
   ]
 }

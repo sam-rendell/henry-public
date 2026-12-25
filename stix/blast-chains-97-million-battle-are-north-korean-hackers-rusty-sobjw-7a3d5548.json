@@ -12,9 +12,69 @@
       "published": "2024-03-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0fb8e091-278d-55a8-aa89-31e9a5658114",
+        "indicator--ce157dbc-d0d5-59fe-93fe-ebc38d81fdbc",
+        "indicator--6db8baf9-2954-5cb8-8f47-e43384e4ded8",
+        "indicator--4764545b-ff0b-5e4f-b1b5-b5a9b3eb8c1b",
+        "indicator--c2aafb98-00c1-5ef9-8ec8-88113505a866",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0fb8e091-278d-55a8-aa89-31e9a5658114",
+      "created": "2024-03-27T00:00:00.000Z",
+      "modified": "2024-03-27T00:00:00.000Z",
+      "name": "0x0000000000000000000000004300000000000000000000000000000000000003",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x0000000000000000000000004300000000000000000000000000000000000003']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce157dbc-d0d5-59fe-93fe-ebc38d81fdbc",
+      "created": "2024-03-27T00:00:00.000Z",
+      "modified": "2024-03-27T00:00:00.000Z",
+      "name": "0x0000000000000000000000004300000000000000000000000000000000000004",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x0000000000000000000000004300000000000000000000000000000000000004']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6db8baf9-2954-5cb8-8f47-e43384e4ded8",
+      "created": "2024-03-27T00:00:00.000Z",
+      "modified": "2024-03-27T00:00:00.000Z",
+      "name": "0x29958e8e4d8a9899cf1a0aba5883dbc7699a5e1f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x29958e8e4d8a9899cf1a0aba5883dbc7699a5e1f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4764545b-ff0b-5e4f-b1b5-b5a9b3eb8c1b",
+      "created": "2024-03-27T00:00:00.000Z",
+      "modified": "2024-03-27T00:00:00.000Z",
+      "name": "0x6e8836f050a315611208a5cd7e228701563d09c5",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x6e8836f050a315611208a5cd7e228701563d09c5']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2aafb98-00c1-5ef9-8ec8-88113505a866",
+      "created": "2024-03-27T00:00:00.000Z",
+      "modified": "2024-03-27T00:00:00.000Z",
+      "name": "0xf563ce437e3ab8e0b79585df5122700fbc42afcd",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf563ce437e3ab8e0b79585df5122700fbc42afcd']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-27T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

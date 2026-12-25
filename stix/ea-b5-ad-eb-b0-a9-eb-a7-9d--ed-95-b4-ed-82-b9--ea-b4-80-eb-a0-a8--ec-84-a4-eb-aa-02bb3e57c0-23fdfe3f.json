@@ -11,7 +11,44 @@
       "name": "Explanatory materials related to defense network hacking",
       "published": "2016-12-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--857c11aa-7ccc-571a-9706-46d0b23fe6a6" ]
+      "object_refs": [
+        "indicator--d6237c80-26ed-5485-ba90-920722c9ed37",
+        "indicator--251791e9-325b-5276-9730-79e064a13d0c",
+        "indicator--58ff0076-5e0a-56d8-8ee4-e6640a2de959"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6237c80-26ed-5485-ba90-920722c9ed37",
+      "created": "2016-12-08T00:00:00.000Z",
+      "modified": "2016-12-08T00:00:00.000Z",
+      "name": "10704dac059dc4333e55898244b034d7a785b7ff42056376f2aa7b569ea06d5e",
+      "pattern": "[file:hashes.'SHA-256' = '10704dac059dc4333e55898244b034d7a785b7ff42056376f2aa7b569ea06d5e']",
+      "pattern_type": "stix",
+      "valid_from": "2016-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--251791e9-325b-5276-9730-79e064a13d0c",
+      "created": "2016-12-08T00:00:00.000Z",
+      "modified": "2016-12-08T00:00:00.000Z",
+      "name": "af832e58db3bafc023ac03fdcf819552",
+      "pattern": "[file:hashes.MD5 = 'af832e58db3bafc023ac03fdcf819552']",
+      "pattern_type": "stix",
+      "valid_from": "2016-12-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58ff0076-5e0a-56d8-8ee4-e6640a2de959",
+      "created": "2016-12-08T00:00:00.000Z",
+      "modified": "2016-12-08T00:00:00.000Z",
+      "name": "ee424c40a041f9d8c9821f3da35d7d1308785864",
+      "pattern": "[file:hashes.'SHA-1' = 'ee424c40a041f9d8c9821f3da35d7d1308785864']",
+      "pattern_type": "stix",
+      "valid_from": "2016-12-08T00:00:00.000Z"
     }
   ]
 }

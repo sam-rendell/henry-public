@@ -12,6 +12,8 @@
       "published": "2023-10-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--eb3afd25-ae0e-5b34-8fad-ee5d7af8f11f",
+        "indicator--fb95d31d-ab59-5f6c-a497-d86bf16ce7a5",
         "indicator--cdd29713-afc9-5822-b46b-d2246c4329ce",
         "indicator--4c5a5357-29f9-573c-a5ee-0f16e9ca50f8",
         "indicator--7354a2ff-f0fb-56be-90b0-8e41ab2b00ef",
@@ -21,11 +23,14 @@
         "indicator--f7d0cca7-10d2-5486-a539-a782970b2cec",
         "indicator--4892b972-d4f1-54c3-948e-38acd27ef2dc",
         "indicator--d70ab233-2292-5184-aecf-311ec5426535",
+        "indicator--13639def-89ce-5c58-922e-bccc9f89fbc9",
         "indicator--a1e1bfcf-9f2d-5150-8d87-ce6f36915c3b",
         "indicator--e3345b09-4480-5508-b6d4-2eda106d708e",
         "indicator--eb3c481f-8619-5dd4-bf4a-9fdd6b076b66",
         "indicator--70375e5d-8398-5e69-96f6-fed166e7b680",
         "indicator--d5ae2301-ed7e-5204-91f0-635a983df8c1",
+        "indicator--78b8a232-ed7e-5ec6-908a-ba79e51bcd0c",
+        "indicator--9e363590-da76-5e1d-a84a-176761ee4173",
         "indicator--6eb76b45-4734-5cd5-a245-8631a20c76eb",
         "indicator--11b9454c-5968-5aa8-a298-3e87d9aafbed",
         "indicator--139f7d7b-f3e8-51a8-80a8-c17f37881cd3",
@@ -33,8 +38,31 @@
         "indicator--5302aaa5-d9ec-5517-8758-86920553e560",
         "indicator--d6252d36-2aa1-59ec-8a56-39737bbbc873",
         "indicator--795f337c-0abd-506e-b764-3952cb90951b",
+        "indicator--e874feb4-1d2b-594f-bb25-e701095a9ea6",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb3afd25-ae0e-5b34-8fad-ee5d7af8f11f",
+      "created": "2023-10-30T00:00:00.000Z",
+      "modified": "2023-10-30T00:00:00.000Z",
+      "name": "bigbricks.org",
+      "pattern": "[domain-name:value = 'bigbricks.org']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb95d31d-ab59-5f6c-a497-d86bf16ce7a5",
+      "created": "2023-10-30T00:00:00.000Z",
+      "modified": "2023-10-30T00:00:00.000Z",
+      "name": "bingbuy.com",
+      "pattern": "[domain-name:value = 'bingbuy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-30T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -138,6 +166,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--13639def-89ce-5c58-922e-bccc9f89fbc9",
+      "created": "2023-10-30T00:00:00.000Z",
+      "modified": "2023-10-30T00:00:00.000Z",
+      "name": "cinaprofilm.com",
+      "pattern": "[domain-name:value = 'cinaprofilm.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a1e1bfcf-9f2d-5150-8d87-ce6f36915c3b",
       "created": "2023-10-30T00:00:00.000Z",
       "modified": "2023-10-30T00:00:00.000Z",
@@ -187,6 +226,28 @@
       "modified": "2023-10-30T00:00:00.000Z",
       "name": "documentoffice.club",
       "pattern": "[domain-name:value = 'documentoffice.club']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--78b8a232-ed7e-5ec6-908a-ba79e51bcd0c",
+      "created": "2023-10-30T00:00:00.000Z",
+      "modified": "2023-10-30T00:00:00.000Z",
+      "name": "fortect.com",
+      "pattern": "[domain-name:value = 'fortect.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e363590-da76-5e1d-a84a-176761ee4173",
+      "created": "2023-10-30T00:00:00.000Z",
+      "modified": "2023-10-30T00:00:00.000Z",
+      "name": "frightysever.org",
+      "pattern": "[domain-name:value = 'frightysever.org']",
       "pattern_type": "stix",
       "valid_from": "2023-10-30T00:00:00.000Z"
     },
@@ -264,6 +325,17 @@
       "modified": "2023-10-30T00:00:00.000Z",
       "name": "voldemort.myvnc.com",
       "pattern": "[domain-name:value = 'voldemort.myvnc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e874feb4-1d2b-594f-bb25-e701095a9ea6",
+      "created": "2023-10-30T00:00:00.000Z",
+      "modified": "2023-10-30T00:00:00.000Z",
+      "name": "www.bitscrunch.co",
+      "pattern": "[domain-name:value = 'www.bitscrunch.co']",
       "pattern_type": "stix",
       "valid_from": "2023-10-30T00:00:00.000Z"
     },

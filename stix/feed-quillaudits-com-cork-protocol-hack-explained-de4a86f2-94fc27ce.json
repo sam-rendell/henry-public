@@ -11,7 +11,80 @@
       "name": "How a Critical Bug in Cork Protocol Led to a $12M Exploit [Full Hack Analysis]",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6d53708e-4fb5-5090-b778-247d5ef3bfba" ]
+      "object_refs": [
+        "indicator--8694ae86-808b-5c1e-b4a1-2eda251622a3",
+        "indicator--6ef0c677-e71c-5a34-9b12-b580d6f437fe",
+        "indicator--500abfcf-c978-533e-b176-3a91ce266e05",
+        "indicator--ca3c49f2-158e-5529-ab09-a25f74293661",
+        "indicator--12fd887d-07e7-5a7f-a7dc-a1dcef53138c",
+        "indicator--b481aa69-cd0c-50bb-812a-36ac115c1864"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8694ae86-808b-5c1e-b4a1-2eda251622a3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x1d2724ca345e1889cecddefa5f8f83666a442c86",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1d2724ca345e1889cecddefa5f8f83666a442c86']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ef0c677-e71c-5a34-9b12-b580d6f437fe",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x51f70fe94e7ccd9f2efe45a4f2ea3a7ae0c62f8c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x51f70fe94e7ccd9f2efe45a4f2ea3a7ae0c62f8c']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--500abfcf-c978-533e-b176-3a91ce266e05",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x9af3dce0813fd7428c47f57a39da2f6dd7c9bb09",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9af3dce0813fd7428c47f57a39da2f6dd7c9bb09']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca3c49f2-158e-5529-ab09-a25f74293661",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc54284c8cd62687b1271b485737f9751cbc92ca307d37f5ca7cc76516c329b86",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xc54284c8cd62687b1271b485737f9751cbc92ca307d37f5ca7cc76516c329b86']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12fd887d-07e7-5a7f-a7dc-a1dcef53138c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xea6f30e360192bae715599e15e2f765b49e4da98",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xea6f30e360192bae715599e15e2f765b49e4da98']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b481aa69-cd0c-50bb-812a-36ac115c1864",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xfd89cdd0be468a564dd525b222b728386d7c6780cf7b2f90d2b54493be09f64d",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xfd89cdd0be468a564dd525b222b728386d7c6780cf7b2f90d2b54493be09f64d']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

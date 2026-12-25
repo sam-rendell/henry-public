@@ -11,7 +11,92 @@
       "name": "Hacks | Crypto Training",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--37b021d8-0efc-5333-95ce-ea9f9c0e9cec" ]
+      "object_refs": [
+        "indicator--abdb8d9a-b585-570b-a9c2-d8a217a2ae44",
+        "indicator--6c3c51e3-e717-5cec-b673-06d6f9cfdfea",
+        "indicator--13579347-f5af-55d1-a8a1-585b2a3cc239",
+        "indicator--5e92a727-5284-51f5-b9cf-6f2b81ac0a1e",
+        "indicator--e5411b20-1123-5ff9-a66f-a21dfe02e028",
+        "indicator--5d199b10-0c42-502e-bced-26d06af2eeba",
+        "indicator--5670683f-43c4-5a3c-9faf-b128f452ee92"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abdb8d9a-b585-570b-a9c2-d8a217a2ae44",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "EHIVE.sol",
+      "pattern": "[file:name = 'EHIVE.sol']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c3c51e3-e717-5cec-b673-06d6f9cfdfea",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "GSS.sol",
+      "pattern": "[file:name = 'GSS.sol']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13579347-f5af-55d1-a8a1-585b2a3cc239",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Split.sol",
+      "pattern": "[file:name = 'Split.sol']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e92a727-5284-51f5-b9cf-6f2b81ac0a1e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "b5b5b76aeafd26c3607d1f0cda6835934d9e7b9e",
+      "pattern": "[file:hashes.'SHA-1' = 'b5b5b76aeafd26c3607d1f0cda6835934d9e7b9e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5411b20-1123-5ff9-a66f-a21dfe02e028",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "contracts_MainHelper.sol",
+      "pattern": "[file:name = 'contracts_MainHelper.sol']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d199b10-0c42-502e-bced-26d06af2eeba",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "contracts_ZS.sol",
+      "pattern": "[file:name = 'contracts_ZS.sol']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5670683f-43c4-5a3c-9faf-b128f452ee92",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "contracts_core_Vault.sol",
+      "pattern": "[file:name = 'contracts_core_Vault.sol']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

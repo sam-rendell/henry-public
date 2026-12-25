@@ -11,7 +11,116 @@
       "name": "BTCPay Server Hack: $1.6M Swept From Merchant Hot Wallets",
       "published": "2026-11-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0f3a97ac-6562-5a95-9960-a3625e87fe6b" ]
+      "object_refs": [
+        "indicator--b790ca67-f379-5493-8a63-c67a4c595cce",
+        "indicator--b2257f29-800d-5fff-a95a-7520989936d2",
+        "indicator--ddbfec67-de15-518c-b794-aa8218cc5b01",
+        "indicator--f8576253-efa7-5012-aab5-023ccba71874",
+        "indicator--02b8b67a-3923-5507-9ad1-9fb4e4a59171",
+        "indicator--3c33e57e-92bc-57b5-8289-c51ffe565d9b",
+        "indicator--b9628e0b-c93d-5937-a0fb-afc1817b3fa3",
+        "indicator--7062f349-1f27-5bff-aeff-dd8a4b17ed8b",
+        "indicator--b19caa45-f17c-59c6-b3b4-50904e3ea9ce"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b790ca67-f379-5493-8a63-c67a4c595cce",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "7a81bddd918af1fb49b323f56820491e9e4147355adca9a1a4418c9ec1bb1b1d",
+      "pattern": "[file:hashes.'SHA-256' = '7a81bddd918af1fb49b323f56820491e9e4147355adca9a1a4418c9ec1bb1b1d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2257f29-800d-5fff-a95a-7520989936d2",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "870ec7afc3792dc02e81718e8fbaaad7ccdfdc77dbd89f45523393427703b82c",
+      "pattern": "[file:hashes.'SHA-256' = '870ec7afc3792dc02e81718e8fbaaad7ccdfdc77dbd89f45523393427703b82c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddbfec67-de15-518c-b794-aa8218cc5b01",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "8e25f0a572f562dd12514607eac4687408af09df8ccacd41e9acc66cea54ec11",
+      "pattern": "[file:hashes.'SHA-256' = '8e25f0a572f562dd12514607eac4687408af09df8ccacd41e9acc66cea54ec11']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8576253-efa7-5012-aab5-023ccba71874",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "bc1p0f7wmcnesrapznymf9ljdn04pudgmh96sqtrm9vmgqxdh666fh8qvn63r7",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1p0f7wmcnesrapznymf9ljdn04pudgmh96sqtrm9vmgqxdh666fh8qvn63r7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02b8b67a-3923-5507-9ad1-9fb4e4a59171",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "bc1q8hyw6c47t4cskvn655csdc8ym7wc7tcnj6ws4j",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1q8hyw6c47t4cskvn655csdc8ym7wc7tcnj6ws4j']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c33e57e-92bc-57b5-8289-c51ffe565d9b",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "bc1qn3fze9w3c0m38y84v76qr2z5dz9cjx0hz4aeva",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1qn3fze9w3c0m38y84v76qr2z5dz9cjx0hz4aeva']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9628e0b-c93d-5937-a0fb-afc1817b3fa3",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "bc1qqjynymlsxuanp5tavacqjz6588pt0n9nh6aru5",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1qqjynymlsxuanp5tavacqjz6588pt0n9nh6aru5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7062f349-1f27-5bff-aeff-dd8a4b17ed8b",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "bc1qxy6r4hznukvwkavz7aq9rnresr53trx6zn644k",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1qxy6r4hznukvwkavz7aq9rnresr53trx6zn644k']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b19caa45-f17c-59c6-b3b4-50904e3ea9ce",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "ltc1qp49tmfdueyaqrmgrx0uyx4uegyygt8yt02whee",
+      "pattern": "[x-cryptocurrency-wallet:address = 'ltc1qp49tmfdueyaqrmgrx0uyx4uegyygt8yt02whee']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
     }
   ]
 }

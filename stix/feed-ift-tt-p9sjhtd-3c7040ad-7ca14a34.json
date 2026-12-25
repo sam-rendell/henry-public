@@ -11,7 +11,56 @@
       "name": "feed-ift-tt-p9sjhtd-3c7040ad",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--624611bd-8840-57df-8d01-8aec0de8833c" ]
+      "object_refs": [
+        "indicator--f14f7021-5e87-5dcf-ba26-0321a9957ae2",
+        "indicator--e28d9a95-9618-5070-a404-a208e8c5f9fc",
+        "indicator--1738f200-5f1e-5203-8c4c-a64f90666705",
+        "indicator--3b61208d-b4bf-5b81-831c-98c3175e34d5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f14f7021-5e87-5dcf-ba26-0321a9957ae2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Swi_Compiler.exe",
+      "pattern": "[file:name = 'Swi_Compiler.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e28d9a95-9618-5070-a404-a208e8c5f9fc",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://teamsapi.net/s.php?an=2",
+      "pattern": "[url:value = 'https://teamsapi.net/s.php?an=2']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1738f200-5f1e-5203-8c4c-a64f90666705",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "launch_traffic3.au3",
+      "pattern": "[file:name = 'launch_traffic3.au3']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b61208d-b4bf-5b81-831c-98c3175e34d5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "teamsapi.net",
+      "pattern": "[domain-name:value = 'teamsapi.net']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

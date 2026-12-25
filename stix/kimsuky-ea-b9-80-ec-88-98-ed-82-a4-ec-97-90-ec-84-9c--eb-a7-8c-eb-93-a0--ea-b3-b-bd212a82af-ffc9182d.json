@@ -15,7 +15,10 @@
         "indicator--203a1a25-ccaf-59d4-9e90-68267631ae15",
         "indicator--1009c02e-0386-5c7b-aa8d-babc1390fa71",
         "indicator--51dc435c-3f4e-5525-b6b8-e66ce78756a9",
+        "indicator--ac91c6f0-d7d4-5aab-978b-07cc6608450c",
+        "indicator--1103c27a-dfce-566b-9532-a59ce30fea3e",
         "indicator--0510eb53-003e-5ba9-b63a-5c75e956cc50",
+        "indicator--4adf2ed8-ad8b-5b58-b7f2-55e65df74f55",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -55,11 +58,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ac91c6f0-d7d4-5aab-978b-07cc6608450c",
+      "created": "2025-01-21T00:00:00.000Z",
+      "modified": "2025-01-21T00:00:00.000Z",
+      "name": "caption.dat",
+      "pattern": "[file:name = 'caption.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1103c27a-dfce-566b-9532-a59ce30fea3e",
+      "created": "2025-01-21T00:00:00.000Z",
+      "modified": "2025-01-21T00:00:00.000Z",
+      "name": "elephant.dat",
+      "pattern": "[file:name = 'elephant.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--0510eb53-003e-5ba9-b63a-5c75e956cc50",
       "created": "2025-01-21T00:00:00.000Z",
       "modified": "2025-01-21T00:00:00.000Z",
       "name": "hvil-telegram.org",
       "pattern": "[domain-name:value = 'hvil-telegram.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4adf2ed8-ad8b-5b58-b7f2-55e65df74f55",
+      "created": "2025-01-21T00:00:00.000Z",
+      "modified": "2025-01-21T00:00:00.000Z",
+      "name": "sharke.bat",
+      "pattern": "[file:name = 'sharke.bat']",
       "pattern_type": "stix",
       "valid_from": "2025-01-21T00:00:00.000Z"
     },

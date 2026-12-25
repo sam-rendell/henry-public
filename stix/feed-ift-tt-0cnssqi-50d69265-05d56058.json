@@ -11,7 +11,32 @@
       "name": "Unpack RedLine stealer to extract config using pe-sieve -Part 2",
       "published": "2024-02-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--bce8e959-acfa-5e04-b199-6f83128f16c9" ]
+      "object_refs": [
+        "indicator--c2584b5b-8620-5420-8c2a-173cec100063",
+        "indicator--3b9cda46-1304-5101-a640-debe77138b7e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2584b5b-8620-5420-8c2a-173cec100063",
+      "created": "2024-02-06T00:00:00.000Z",
+      "modified": "2024-02-06T00:00:00.000Z",
+      "name": "400000.InstallUtil.exe",
+      "pattern": "[file:name = '400000.InstallUtil.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b9cda46-1304-5101-a640-debe77138b7e",
+      "created": "2024-02-06T00:00:00.000Z",
+      "modified": "2024-02-06T00:00:00.000Z",
+      "name": "line.exe",
+      "pattern": "[file:name = 'line.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-06T00:00:00.000Z"
     }
   ]
 }

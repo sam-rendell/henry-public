@@ -11,7 +11,68 @@
       "name": "New 'Cuckoo' Persistent macOS Spyware Targeting Intel and Arm Macs",
       "published": "2024-05-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f4db3ab7-c552-56fe-8856-9c8acbd2b931" ]
+      "object_refs": [
+        "indicator--aeae02c6-a45e-5a23-a1c8-461f4fc4f693",
+        "indicator--a30fe65a-a708-50fb-94be-ba5f4f4724b9",
+        "indicator--3019a695-3151-5ee4-ad2f-78b5b1fe2627",
+        "indicator--e939f313-ef19-519b-bd44-f6d70adceb88",
+        "indicator--7a3e7193-d8e8-5067-8cd9-2aa39c8a9734"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aeae02c6-a45e-5a23-a1c8-461f4fc4f693",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "dumpmedia.com",
+      "pattern": "[domain-name:value = 'dumpmedia.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a30fe65a-a708-50fb-94be-ba5f4f4724b9",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "fonedog.com",
+      "pattern": "[domain-name:value = 'fonedog.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3019a695-3151-5ee4-ad2f-78b5b1fe2627",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "tunefab.com",
+      "pattern": "[domain-name:value = 'tunefab.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e939f313-ef19-519b-bd44-f6d70adceb88",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "tunesfun.com",
+      "pattern": "[domain-name:value = 'tunesfun.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a3e7193-d8e8-5067-8cd9-2aa39c8a9734",
+      "created": "2024-05-06T00:00:00.000Z",
+      "modified": "2024-05-06T00:00:00.000Z",
+      "name": "tunesolo.com",
+      "pattern": "[domain-name:value = 'tunesolo.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-06T00:00:00.000Z"
     }
   ]
 }

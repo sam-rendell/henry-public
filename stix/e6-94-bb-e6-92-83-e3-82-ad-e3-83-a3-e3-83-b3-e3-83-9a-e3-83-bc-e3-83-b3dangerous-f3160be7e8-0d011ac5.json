@@ -14,6 +14,7 @@
       "object_refs": [
         "indicator--c41f3e84-65f4-5fbc-98cf-df75edac7d2c",
         "indicator--51951029-51c5-5b5e-a5df-102d843dd7a5",
+        "indicator--ccbd4b37-9218-5e45-a671-1bcfe75309e7",
         "indicator--d0b13be6-9f68-553d-b7cc-8d7f0fdbc9e3",
         "indicator--7becbdfc-18f7-58c0-b26a-acd6b8dbc658",
         "indicator--f0551ddf-598d-5a94-a673-96e326f4601f",
@@ -37,6 +38,7 @@
         "indicator--fa50108c-d24d-5bef-833e-64aedbe8934e",
         "indicator--df79d426-7809-544a-a9a8-c93000349afd",
         "indicator--74186b37-7dd1-5704-b1ad-31276102a908",
+        "indicator--7d946701-e80a-5044-a69b-bc915f355e27",
         "indicator--cb2e8126-fe92-53ce-aef1-bd7d5786bb10",
         "indicator--cd38a1f8-3869-52b9-9959-5dae40775492",
         "indicator--a8b2016d-55e5-56c9-8711-f85ef630bc47",
@@ -60,6 +62,7 @@
         "indicator--2ce13c02-7cd4-5204-8c8a-6698a7ca5cbb",
         "indicator--07278458-9ec1-5931-9abb-f86f5ca41189",
         "indicator--2dfaf8b4-0fc8-5fe6-b06c-10f2a49cadb7",
+        "indicator--e73b53f7-8070-58c4-b1a0-00716b8bf5cf",
         "indicator--42024a21-eb87-515b-82aa-4e27d79a679c",
         "indicator--85f0daec-236f-5067-ac26-c97a6979e707",
         "indicator--49db1200-573f-559e-b58c-36b558850d76",
@@ -91,6 +94,17 @@
       "modified": "2023-05-01T00:00:00.000Z",
       "name": "049bfff97fbb2c5e53eeed6df36d2c93c7cca199d42c0247c784b39db90f173b",
       "pattern": "[file:hashes.'SHA-256' = '049bfff97fbb2c5e53eeed6df36d2c93c7cca199d42c0247c784b39db90f173b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ccbd4b37-9218-5e45-a671-1bcfe75309e7",
+      "created": "2023-05-01T00:00:00.000Z",
+      "modified": "2023-05-01T00:00:00.000Z",
+      "name": "104.200.137.32",
+      "pattern": "[ipv4-addr:value = '104.200.137.32']",
       "pattern_type": "stix",
       "valid_from": "2023-05-01T00:00:00.000Z"
     },
@@ -350,6 +364,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7d946701-e80a-5044-a69b-bc915f355e27",
+      "created": "2023-05-01T00:00:00.000Z",
+      "modified": "2023-05-01T00:00:00.000Z",
+      "name": "Administrator-a214051.msi",
+      "pattern": "[file:name = 'Administrator-a214051.msi']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--cb2e8126-fe92-53ce-aef1-bd7d5786bb10",
       "created": "2023-05-01T00:00:00.000Z",
       "modified": "2023-05-01T00:00:00.000Z",
@@ -597,6 +622,17 @@
       "modified": "2023-05-01T00:00:00.000Z",
       "name": "fc07a2468fafc762e106dd33fd0734a05118eb96d66fcc7ed358669e888d53ca",
       "pattern": "[file:hashes.'SHA-256' = 'fc07a2468fafc762e106dd33fd0734a05118eb96d66fcc7ed358669e888d53ca']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e73b53f7-8070-58c4-b1a0-00716b8bf5cf",
+      "created": "2023-05-01T00:00:00.000Z",
+      "modified": "2023-05-01T00:00:00.000Z",
+      "name": "main.scpt",
+      "pattern": "[file:name = 'main.scpt']",
       "pattern_type": "stix",
       "valid_from": "2023-05-01T00:00:00.000Z"
     },

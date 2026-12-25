@@ -12,6 +12,8 @@
       "published": "2023-06-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--61b9d1a2-d160-5de0-a8b4-3d981eef035a",
+        "indicator--ff6d476e-5a7b-5297-9dc2-9ccc54efbe7d",
         "indicator--7585675e-4b20-58c2-aade-b82231cf7e39",
         "indicator--72a9a2c8-f4b1-548d-a917-98ee5a91e11d",
         "indicator--a8b85a76-3d45-5380-8934-e3bbcec4e138",
@@ -21,6 +23,9 @@
         "indicator--87a44257-287f-5614-a267-e6c08b698771",
         "indicator--4fedfd75-271b-5bb0-b941-83df77394f9d",
         "indicator--45826f45-a416-51c2-b7c3-80e94ad1bb1b",
+        "indicator--557afffd-5c5d-525a-97a2-339e1290a236",
+        "indicator--3da47a56-71c8-5da0-9016-3d21c33d30f5",
+        "indicator--7b910e84-70ea-517c-ad6d-33b666eb7f0f",
         "indicator--a03acf74-c0ae-5e29-8ad2-9c19f9265992",
         "indicator--b6a1c2ee-5ff1-52d5-a191-64d5a8ad7a88",
         "indicator--12ab9897-8793-539c-9069-4096d78fdd0e",
@@ -29,6 +34,7 @@
         "indicator--e68a1cb7-ddd8-5088-8ec2-5b8b7c22b9b3",
         "indicator--e059f02e-a9ff-5347-9373-c35f014e0c12",
         "indicator--cd1482b4-1a79-55a6-93c4-21e988b199fc",
+        "indicator--f2002185-e70b-56d8-9cbc-a5bd2c1e3c78",
         "indicator--e4f46901-6b51-54ec-aa6a-72b2d2f8979e",
         "indicator--95250ae8-907e-52c0-848b-67da81dc6906",
         "indicator--55424f10-f26b-50b5-92cb-7bd4edbbef59",
@@ -38,6 +44,8 @@
         "indicator--3985cb9b-9d6f-5d53-ad54-58f07f120242",
         "indicator--3c7aeb45-60cd-59a5-aaa2-dc1c1dc62596",
         "indicator--8998a458-a1a7-5aa1-b02a-ea0f958acc5e",
+        "indicator--e5715f95-53b2-532b-a418-2f856ff38830",
+        "indicator--7c206d3b-810f-501b-9cbd-db2a9f801083",
         "indicator--f0728086-8d04-5abc-8784-57da08d3079f",
         "indicator--a8546cfe-d273-5aa3-8a15-39b26cffbf76",
         "indicator--32a1734f-0b3c-5035-916b-3253502e8074",
@@ -53,6 +61,28 @@
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61b9d1a2-d160-5de0-a8b4-3d981eef035a",
+      "created": "2023-06-20T00:00:00.000Z",
+      "modified": "2023-06-20T00:00:00.000Z",
+      "name": ".com.apple.windowserver.plist",
+      "pattern": "[file:name = '.com.apple.windowserver.plist']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff6d476e-5a7b-5297-9dc2-9ccc54efbe7d",
+      "created": "2023-06-20T00:00:00.000Z",
+      "modified": "2023-06-20T00:00:00.000Z",
+      "name": ".loginwindow",
+      "pattern": "[file:name = '.loginwindow']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-20T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -156,6 +186,39 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--557afffd-5c5d-525a-97a2-339e1290a236",
+      "created": "2023-06-20T00:00:00.000Z",
+      "modified": "2023-06-20T00:00:00.000Z",
+      "name": "AppIcon.icns",
+      "pattern": "[file:name = 'AppIcon.icns']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3da47a56-71c8-5da0-9016-3d21c33d30f5",
+      "created": "2023-06-20T00:00:00.000Z",
+      "modified": "2023-06-20T00:00:00.000Z",
+      "name": "Image",
+      "pattern": "[file:name = 'Image']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b910e84-70ea-517c-ad6d-33b666eb7f0f",
+      "created": "2023-06-20T00:00:00.000Z",
+      "modified": "2023-06-20T00:00:00.000Z",
+      "name": "MyEWork_Auto.exe",
+      "pattern": "[file:name = 'MyEWork_Auto.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a03acf74-c0ae-5e29-8ad2-9c19f9265992",
       "created": "2023-06-20T00:00:00.000Z",
       "modified": "2023-06-20T00:00:00.000Z",
@@ -238,6 +301,17 @@
       "modified": "2023-06-20T00:00:00.000Z",
       "name": "claudiaback0910@yandex.com",
       "pattern": "[email-addr:value = 'claudiaback0910@yandex.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2002185-e70b-56d8-9cbc-a5bd2c1e3c78",
+      "created": "2023-06-20T00:00:00.000Z",
+      "modified": "2023-06-20T00:00:00.000Z",
+      "name": "com.apple.auto_update",
+      "pattern": "[file:name = 'com.apple.auto_update']",
       "pattern_type": "stix",
       "valid_from": "2023-06-20T00:00:00.000Z"
     },
@@ -337,6 +411,28 @@
       "modified": "2023-06-20T00:00:00.000Z",
       "name": "link.b4a.app",
       "pattern": "[domain-name:value = 'link.b4a.app']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5715f95-53b2-532b-a418-2f856ff38830",
+      "created": "2023-06-20T00:00:00.000Z",
+      "modified": "2023-06-20T00:00:00.000Z",
+      "name": "mdworker",
+      "pattern": "[file:name = 'mdworker']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c206d3b-810f-501b-9cbd-db2a9f801083",
+      "created": "2023-06-20T00:00:00.000Z",
+      "modified": "2023-06-20T00:00:00.000Z",
+      "name": "mdworker3",
+      "pattern": "[file:name = 'mdworker3']",
       "pattern_type": "stix",
       "valid_from": "2023-06-20T00:00:00.000Z"
     },

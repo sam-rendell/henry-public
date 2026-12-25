@@ -13,6 +13,7 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--16c6910f-ae28-5f2b-a48d-90ed25b6dc2d",
+        "indicator--2077664d-bf5c-5401-ab0d-59f8e9d640aa",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -24,6 +25,17 @@
       "modified": "2022-03-24T00:00:00.000Z",
       "name": "1xjoikzd.naveicoipa.tech",
       "pattern": "[domain-name:value = '1xjoikzd.naveicoipa.tech']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2077664d-bf5c-5401-ab0d-59f8e9d640aa",
+      "created": "2022-03-24T00:00:00.000Z",
+      "modified": "2022-03-24T00:00:00.000Z",
+      "name": "http://1xjoikzd.naveicoipa.tech/ACMS/Cjtpp17D/Cjtpp17D32.acm",
+      "pattern": "[url:value = 'http://1xjoikzd.naveicoipa.tech/ACMS/Cjtpp17D/Cjtpp17D32.acm']",
       "pattern_type": "stix",
       "valid_from": "2022-03-24T00:00:00.000Z"
     },

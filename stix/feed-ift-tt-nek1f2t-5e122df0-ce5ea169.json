@@ -11,7 +11,68 @@
       "name": "How to analyze malicious documents – Case study of an attack targeting Ukrainian Organizations – CYBER GEEKS",
       "published": "2022-02-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--35ef8eb0-16da-5462-b7c0-b68a880d5c39" ]
+      "object_refs": [
+        "indicator--4589aced-4972-5109-94f6-57ce0bee8a78",
+        "indicator--98c6925c-1d4f-5063-a1ca-91dc6ac1cdbc",
+        "indicator--610b076f-c601-550b-8b9a-4f2648938757",
+        "indicator--215eb36a-3dc3-5ebe-ad6c-1d559e5e5852",
+        "indicator--959ef69f-b86a-59a4-a2da-7ef3ef3f3692"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4589aced-4972-5109-94f6-57ce0bee8a78",
+      "created": "2022-02-28T00:00:00.000Z",
+      "modified": "2022-02-28T00:00:00.000Z",
+      "name": "992df82cf31a91acd034411bb43a1ec127fa15d613b108287384882807f81764",
+      "pattern": "[file:hashes.'SHA-256' = '992df82cf31a91acd034411bb43a1ec127fa15d613b108287384882807f81764']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98c6925c-1d4f-5063-a1ca-91dc6ac1cdbc",
+      "created": "2022-02-28T00:00:00.000Z",
+      "modified": "2022-02-28T00:00:00.000Z",
+      "name": "GoogleChromeUpdate.exe",
+      "pattern": "[file:name = 'GoogleChromeUpdate.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--610b076f-c601-550b-8b9a-4f2648938757",
+      "created": "2022-02-28T00:00:00.000Z",
+      "modified": "2022-02-28T00:00:00.000Z",
+      "name": "Ugrfa.bat",
+      "pattern": "[file:name = 'Ugrfa.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--215eb36a-3dc3-5ebe-ad6c-1d559e5e5852",
+      "created": "2022-02-28T00:00:00.000Z",
+      "modified": "2022-02-28T00:00:00.000Z",
+      "name": "c2672e6fd55b129125a19c7837943c0844c03ec02dcf165af183f9e4df4dccbc",
+      "pattern": "[file:hashes.'SHA-256' = 'c2672e6fd55b129125a19c7837943c0844c03ec02dcf165af183f9e4df4dccbc']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--959ef69f-b86a-59a4-a2da-7ef3ef3f3692",
+      "created": "2022-02-28T00:00:00.000Z",
+      "modified": "2022-02-28T00:00:00.000Z",
+      "name": "putty.exe",
+      "pattern": "[file:name = 'putty.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-28T00:00:00.000Z"
     }
   ]
 }

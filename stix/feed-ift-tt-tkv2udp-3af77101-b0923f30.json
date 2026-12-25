@@ -11,7 +11,18 @@
       "name": "Abusing title reporting and tmux integration in iTerm2 for code execution",
       "published": "2024-06-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--56f5b9fe-e79a-53c7-b6e3-d2942395c3df" ]
+      "object_refs": [ "indicator--0032de7a-5a63-5ee4-b565-b67557163c7f" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0032de7a-5a63-5ee4-b565-b67557163c7f",
+      "created": "2024-06-16T00:00:00.000Z",
+      "modified": "2024-06-16T00:00:00.000Z",
+      "name": "poc-iterm2-rce.txt",
+      "pattern": "[file:name = 'poc-iterm2-rce.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-16T00:00:00.000Z"
     }
   ]
 }

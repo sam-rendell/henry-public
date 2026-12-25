@@ -16,6 +16,8 @@
         "indicator--7ec99027-d7fd-533a-9fdf-e5595bf87737",
         "indicator--54fcb953-27d2-578a-8708-0a1ece9399eb",
         "indicator--d6f937e1-a139-594d-9d77-9723d61ac6bf",
+        "indicator--eaaded65-b119-5ea3-bc1c-f6d7347337ef",
+        "indicator--8ec4191a-628f-54d9-9a3f-51a3b1bf4bbc",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -61,6 +63,28 @@
       "modified": "2024-10-01T00:00:00.000Z",
       "name": "ck.org",
       "pattern": "[domain-name:value = 'ck.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eaaded65-b119-5ea3-bc1c-f6d7347337ef",
+      "created": "2024-10-01T00:00:00.000Z",
+      "modified": "2024-10-01T00:00:00.000Z",
+      "name": "pow.ps1",
+      "pattern": "[file:name = 'pow.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ec4191a-628f-54d9-9a3f-51a3b1bf4bbc",
+      "created": "2024-10-01T00:00:00.000Z",
+      "modified": "2024-10-01T00:00:00.000Z",
+      "name": "system.io",
+      "pattern": "[domain-name:value = 'system.io']",
       "pattern_type": "stix",
       "valid_from": "2024-10-01T00:00:00.000Z"
     },

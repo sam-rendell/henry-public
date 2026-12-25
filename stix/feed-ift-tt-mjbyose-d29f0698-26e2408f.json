@@ -11,7 +11,56 @@
       "name": "The Cloudflare Appstore (Appflare) Malware Audit",
       "published": "2026-10-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e82c3d37-7ae9-5e72-bd61-b7e92bce1dc4" ]
+      "object_refs": [
+        "indicator--4b221040-1947-5641-9e43-5d0fcdca0fef",
+        "indicator--f10519c4-7d3a-587e-8520-1facf920ee5f",
+        "indicator--13eddf2d-80a6-59a9-897a-8c4eec5e545f",
+        "indicator--ff25a840-acbb-52c1-a71f-4fac35678883"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b221040-1947-5641-9e43-5d0fcdca0fef",
+      "created": "2026-10-16T00:00:00.000Z",
+      "modified": "2026-10-16T00:00:00.000Z",
+      "name": "box.david888.com",
+      "pattern": "[domain-name:value = 'box.david888.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f10519c4-7d3a-587e-8520-1facf920ee5f",
+      "created": "2026-10-16T00:00:00.000Z",
+      "modified": "2026-10-16T00:00:00.000Z",
+      "name": "flow.aiurl.tw",
+      "pattern": "[domain-name:value = 'flow.aiurl.tw']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13eddf2d-80a6-59a9-897a-8c4eec5e545f",
+      "created": "2026-10-16T00:00:00.000Z",
+      "modified": "2026-10-16T00:00:00.000Z",
+      "name": "http://flow.aiurl.tw/collect",
+      "pattern": "[url:value = 'http://flow.aiurl.tw/collect']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff25a840-acbb-52c1-a71f-4fac35678883",
+      "created": "2026-10-16T00:00:00.000Z",
+      "modified": "2026-10-16T00:00:00.000Z",
+      "name": "stats.brnr.dev",
+      "pattern": "[domain-name:value = 'stats.brnr.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-16T00:00:00.000Z"
     }
   ]
 }

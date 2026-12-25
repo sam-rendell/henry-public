@@ -17,10 +17,16 @@
         "indicator--fd7c4f46-f550-5c53-957d-a441210bd50b",
         "indicator--385b5363-b69d-572d-b477-ac800a412d38",
         "indicator--8bcf68d9-4dc9-51a5-b540-39a9333d0d54",
+        "indicator--8e356288-ec9b-53ef-bd92-e4b4b432a1e1",
+        "indicator--56620627-cee9-5b6a-9bf1-1b1095a68dcf",
         "indicator--4962bb7e-5653-58a7-8a1a-a00e9b8cca59",
         "indicator--8a9cb560-1536-5fcf-9a7e-a3513a63f011",
         "indicator--be6f1f58-e16e-5084-87fb-5ec8d8f1c7e4",
         "indicator--b6fa522b-e3ce-535a-bceb-ac8c6dbe8b83",
+        "indicator--3b4b0fe3-f2fe-5cca-a192-386f29d88cb9",
+        "indicator--965d5f5a-c84c-5720-992b-fda120f086b2",
+        "indicator--4fc6956d-594f-5cd7-a415-7e8e63d6f3e5",
+        "indicator--ee6a04e5-1e3e-5f90-be12-3ec02b936d76",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -83,6 +89,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--8e356288-ec9b-53ef-bd92-e4b4b432a1e1",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "bd717b467075e051242456dd00511c90a39afc62b1da71a80714c0fb3986cb4d",
+      "pattern": "[file:hashes.'SHA-256' = 'bd717b467075e051242456dd00511c90a39afc62b1da71a80714c0fb3986cb4d']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56620627-cee9-5b6a-9bf1-1b1095a68dcf",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "common.php",
+      "pattern": "[file:name = 'common.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--4962bb7e-5653-58a7-8a1a-a00e9b8cca59",
       "created": "2020-12-18T00:00:00.000Z",
       "modified": "2020-12-18T00:00:00.000Z",
@@ -121,6 +149,50 @@
       "modified": "2020-12-18T00:00:00.000Z",
       "name": "http://www.bwaprzemysl.pl/formularz/form_zgloszenie_uk.php",
       "pattern": "[url:value = 'http://www.bwaprzemysl.pl/formularz/form_zgloszenie_uk.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b4b0fe3-f2fe-5cca-a192-386f29d88cb9",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "mini.ps1",
+      "pattern": "[file:name = 'mini.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--965d5f5a-c84c-5720-992b-fda120f086b2",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "mm.ps1",
+      "pattern": "[file:name = 'mm.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fc6956d-594f-5cd7-a415-7e8e63d6f3e5",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "up.exe",
+      "pattern": "[file:name = 'up.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee6a04e5-1e3e-5f90-be12-3ec02b936d76",
+      "created": "2020-12-18T00:00:00.000Z",
+      "modified": "2020-12-18T00:00:00.000Z",
+      "name": "up_new.php",
+      "pattern": "[file:name = 'up_new.php']",
       "pattern_type": "stix",
       "valid_from": "2020-12-18T00:00:00.000Z"
     },

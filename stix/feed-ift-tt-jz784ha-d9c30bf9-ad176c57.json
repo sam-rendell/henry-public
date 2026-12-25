@@ -11,7 +11,18 @@
       "name": "Pre-authentication SQL injection to RCE in GLPI (CVE-2025-24799/CVE-2025-24801)",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--62cf3312-1bd1-5ebb-8ff0-e1ea4d185ec6" ]
+      "object_refs": [ "indicator--b4de4be2-12be-5fb2-bb7f-09d308443c07" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4de4be2-12be-5fb2-bb7f-09d308443c07",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "rz.php",
+      "pattern": "[file:name = 'rz.php']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

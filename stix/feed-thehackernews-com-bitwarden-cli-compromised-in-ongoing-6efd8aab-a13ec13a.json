@@ -11,7 +11,10 @@
       "name": "Bitwarden CLI Compromised in Ongoing Checkmarx Supply Chain Campaign",
       "published": "2026-04-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--886a9887-31a1-5964-a143-35437213f31d" ]
+      "object_refs": [
+        "indicator--886a9887-31a1-5964-a143-35437213f31d",
+        "indicator--b2457e01-5fc4-5e2d-b089-cb838fb5e347"
+      ]
     },
     {
       "type": "indicator",
@@ -21,6 +24,17 @@
       "modified": "2026-04-23T00:00:00.000Z",
       "name": "audit.checkmarx.cx",
       "pattern": "[domain-name:value = 'audit.checkmarx.cx']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2457e01-5fc4-5e2d-b089-cb838fb5e347",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "bw1.js",
+      "pattern": "[file:name = 'bw1.js']",
       "pattern_type": "stix",
       "valid_from": "2026-04-23T00:00:00.000Z"
     }

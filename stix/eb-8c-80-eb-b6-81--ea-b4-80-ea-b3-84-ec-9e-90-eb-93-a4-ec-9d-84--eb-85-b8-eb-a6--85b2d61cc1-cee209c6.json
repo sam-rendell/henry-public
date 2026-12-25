@@ -12,15 +12,30 @@
       "published": "2023-04-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--aef1a9d9-8e80-5c32-ba95-1cca32d7a4bd",
         "indicator--0bc4ecd7-1528-5eee-a3fe-e888cfb19dc6",
         "indicator--c6065387-bff5-5a29-85dd-f0262e77f612",
         "indicator--a0f2eb68-6acf-5e24-9fe4-40e23700cc10",
         "indicator--5a7362f8-fba3-5584-be09-214642b4a98c",
         "indicator--472e3a87-d7ed-5cca-91be-380c949bdb5a",
         "indicator--95250ae8-907e-52c0-848b-67da81dc6906",
+        "indicator--57531861-bc39-5629-ba9d-616160f2357e",
+        "indicator--2d691844-963f-58ef-9749-a1de9d4da65e",
+        "indicator--8f7a9068-9181-56f1-9d01-ebdd3805d175",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aef1a9d9-8e80-5c32-ba95-1cca32d7a4bd",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "0ede215e2667738cbc5a6dcbc51a49658b5f670bdd2dfed1c9abc96a30fc5355632659362e55e0bb4c15aef43dffd5f841e9b955d0988dbd6ebbdd5454270e12",
+      "pattern": "[file:hashes.'SHA-512' = '0ede215e2667738cbc5a6dcbc51a49658b5f670bdd2dfed1c9abc96a30fc5355632659362e55e0bb4c15aef43dffd5f841e9b955d0988dbd6ebbdd5454270e12']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-10T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -85,6 +100,39 @@
       "modified": "2023-04-10T00:00:00.000Z",
       "name": "docx1.b4a.app",
       "pattern": "[domain-name:value = 'docx1.b4a.app']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57531861-bc39-5629-ba9d-616160f2357e",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "https://docx1.b4a.app/download.html?id=88&search=TUh3M0xEZ3NPQzR4TERFd2ZHSnZaSGt1ZEdGaWJHVXFLazkwYUdWeWZIeGliMlI1TG5SaFlteGw=",
+      "pattern": "[url:value = 'https://docx1.b4a.app/download.html?id=88&search=TUh3M0xEZ3NPQzR4TERFd2ZHSnZaSGt1ZEdGaWJHVXFLazkwYUdWeWZIeGliMlI1TG5SaFlteGw=']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d691844-963f-58ef-9749-a1de9d4da65e",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "~DF731C2799BFDB8083.TMP",
+      "pattern": "[file:name = '~DF731C2799BFDB8083.TMP']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f7a9068-9181-56f1-9d01-ebdd3805d175",
+      "created": "2023-04-10T00:00:00.000Z",
+      "modified": "2023-04-10T00:00:00.000Z",
+      "name": "~DFE9C5D56BB8494E1B.TMP",
+      "pattern": "[file:name = '~DFE9C5D56BB8494E1B.TMP']",
       "pattern_type": "stix",
       "valid_from": "2023-04-10T00:00:00.000Z"
     },

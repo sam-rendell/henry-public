@@ -12,6 +12,9 @@
       "published": "2024-04-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--34222417-71e2-557b-8c42-110d17d475d1",
+        "indicator--5169e000-cc6c-55a0-b225-61e4a7094475",
+        "indicator--eeaf4c58-c42d-5d5a-a2fd-db689618552f",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
@@ -21,6 +24,39 @@
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--34222417-71e2-557b-8c42-110d17d475d1",
+      "created": "2024-04-04T00:00:00.000Z",
+      "modified": "2024-04-04T00:00:00.000Z",
+      "name": "https://matters.town/@ribeirolenore19/",
+      "pattern": "[url:value = 'https://matters.town/@ribeirolenore19/']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5169e000-cc6c-55a0-b225-61e4a7094475",
+      "created": "2024-04-04T00:00:00.000Z",
+      "modified": "2024-04-04T00:00:00.000Z",
+      "name": "mygopen.com",
+      "pattern": "[domain-name:value = 'mygopen.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eeaf4c58-c42d-5d5a-a2fd-db689618552f",
+      "created": "2024-04-04T00:00:00.000Z",
+      "modified": "2024-04-04T00:00:00.000Z",
+      "name": "tfc-taiwan.org",
+      "pattern": "[domain-name:value = 'tfc-taiwan.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-04T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

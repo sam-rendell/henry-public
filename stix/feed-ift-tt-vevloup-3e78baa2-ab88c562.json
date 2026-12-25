@@ -11,7 +11,56 @@
       "name": "PromptSnatcher: AdBlocker stealing Ai Chats - MalExt Sentry",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9958be3c-2e37-5e86-b5f7-8b38d706d710" ]
+      "object_refs": [
+        "indicator--b30cb921-2145-52d7-89b5-9d43b14dfbe7",
+        "indicator--6253b855-34c0-579d-948c-45a1cf62e0fd",
+        "indicator--b4c93567-a1a5-5790-8ace-c7dab317f59f",
+        "indicator--85f1ec33-c1bd-59e9-90d9-219290003dc6"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b30cb921-2145-52d7-89b5-9d43b14dfbe7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "abforbrowser.com",
+      "pattern": "[domain-name:value = 'abforbrowser.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6253b855-34c0-579d-948c-45a1cf62e0fd",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://c.abforbrowser.com/configuration?pv=1.0.0",
+      "pattern": "[url:value = 'https://c.abforbrowser.com/configuration?pv=1.0.0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4c93567-a1a5-5790-8ace-c7dab317f59f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://c.smartadblocker.com/configuration?pv=1.0.0",
+      "pattern": "[url:value = 'https://c.smartadblocker.com/configuration?pv=1.0.0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85f1ec33-c1bd-59e9-90d9-219290003dc6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "smartadblocker.com",
+      "pattern": "[domain-name:value = 'smartadblocker.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

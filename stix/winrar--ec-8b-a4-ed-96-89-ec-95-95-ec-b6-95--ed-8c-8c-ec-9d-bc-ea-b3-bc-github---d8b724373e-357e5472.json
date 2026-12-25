@@ -11,7 +11,32 @@
       "name": "$eeert=$iuyiti.Replace('yreywetgdfg','');",
       "published": "2024-04-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a7b5ba54-afa5-5888-8191-e2ef455d12b8" ]
+      "object_refs": [
+        "indicator--e4aba189-fcb0-5e23-a817-5807eaf1c343",
+        "indicator--1f1bf7c1-8087-56d3-9655-99f8cbf73939"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e4aba189-fcb0-5e23-a817-5807eaf1c343",
+      "created": "2024-04-26T00:00:00.000Z",
+      "modified": "2024-04-26T00:00:00.000Z",
+      "name": "8c0b84910816a5d223f53080961bd8b3e5c56d049a87905cd0d50e10cd88722b",
+      "pattern": "[file:hashes.'SHA-256' = '8c0b84910816a5d223f53080961bd8b3e5c56d049a87905cd0d50e10cd88722b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f1bf7c1-8087-56d3-9655-99f8cbf73939",
+      "created": "2024-04-26T00:00:00.000Z",
+      "modified": "2024-04-26T00:00:00.000Z",
+      "name": "http://www.sampleblog365.com/ares/hades.txt",
+      "pattern": "[url:value = 'http://www.sampleblog365.com/ares/hades.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-26T00:00:00.000Z"
     }
   ]
 }

@@ -30,7 +30,9 @@
         "indicator--2ff7c968-413f-5a17-996b-a6e9b2d9d20f",
         "indicator--5081a3cf-d567-5c01-9077-380a7ff2dab8",
         "indicator--a414eee9-9cbe-564d-b416-3bcbfd6c4f56",
+        "indicator--dbf1013f-5213-594a-b5be-63f429b28845",
         "indicator--dbf2a249-8ff8-5cc0-85da-0174b268b146",
+        "indicator--234025cb-99c1-5b43-8b9c-f74d35daea5a",
         "indicator--ce561204-e33a-52d3-bad3-c17832cc0004",
         "indicator--de629368-ba68-523e-952f-5bda1951af88",
         "indicator--3bcff61b-b61a-5561-bd32-13f0edebfe76",
@@ -41,9 +43,12 @@
         "indicator--297962b0-c00b-58f9-8a92-2cfe1e840240",
         "indicator--aea75b02-3e5e-5a2a-83c9-3c652a67a0ba",
         "indicator--98a9f6cb-9713-5401-91e9-2b5eae30fe8e",
+        "indicator--c0f410f4-0049-5a30-9a84-423e520ebd39",
         "indicator--d6bc354d-b786-53b9-a491-28a962e973db",
         "indicator--2bfea3bd-67be-5c32-9a28-f2462df4bd5e",
         "indicator--d4df0f05-afe5-56ac-90a2-dbdb48c9c124",
+        "indicator--0ffbcede-af4e-5f92-b1f4-c3d7aeca4a69",
+        "indicator--d007fb17-8691-506d-8468-a72810698b19",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -248,11 +253,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--dbf1013f-5213-594a-b5be-63f429b28845",
+      "created": "2020-01-23T00:00:00.000Z",
+      "modified": "2020-01-23T00:00:00.000Z",
+      "name": "alive.bat",
+      "pattern": "[file:name = 'alive.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--dbf2a249-8ff8-5cc0-85da-0174b268b146",
       "created": "2020-01-23T00:00:00.000Z",
       "modified": "2020-01-23T00:00:00.000Z",
       "name": "bdd90ed7e40c8324894efe9600f2b26fd18b22dcbf3c72548fee647a81d3c099",
       "pattern": "[file:hashes.'SHA-256' = 'bdd90ed7e40c8324894efe9600f2b26fd18b22dcbf3c72548fee647a81d3c099']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--234025cb-99c1-5b43-8b9c-f74d35daea5a",
+      "created": "2020-01-23T00:00:00.000Z",
+      "modified": "2020-01-23T00:00:00.000Z",
+      "name": "bpu.dll",
+      "pattern": "[file:name = 'bpu.dll']",
       "pattern_type": "stix",
       "valid_from": "2020-01-23T00:00:00.000Z"
     },
@@ -369,6 +396,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--c0f410f4-0049-5a30-9a84-423e520ebd39",
+      "created": "2020-01-23T00:00:00.000Z",
+      "modified": "2020-01-23T00:00:00.000Z",
+      "name": "mama.bat",
+      "pattern": "[file:name = 'mama.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--d6bc354d-b786-53b9-a491-28a962e973db",
       "created": "2020-01-23T00:00:00.000Z",
       "modified": "2020-01-23T00:00:00.000Z",
@@ -396,6 +434,28 @@
       "modified": "2020-01-23T00:00:00.000Z",
       "name": "rusrnirasaf@yandex.ru",
       "pattern": "[email-addr:value = 'rusrnirasaf@yandex.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ffbcede-af4e-5f92-b1f4-c3d7aeca4a69",
+      "created": "2020-01-23T00:00:00.000Z",
+      "modified": "2020-01-23T00:00:00.000Z",
+      "name": "syssec.bin",
+      "pattern": "[file:name = 'syssec.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d007fb17-8691-506d-8468-a72810698b19",
+      "created": "2020-01-23T00:00:00.000Z",
+      "modified": "2020-01-23T00:00:00.000Z",
+      "name": "syssec.dll",
+      "pattern": "[file:name = 'syssec.dll']",
       "pattern_type": "stix",
       "valid_from": "2020-01-23T00:00:00.000Z"
     },

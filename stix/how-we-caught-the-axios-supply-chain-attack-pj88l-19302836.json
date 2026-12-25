@@ -12,8 +12,32 @@
       "published": "2026-04-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--02b213c4-f072-5656-b2af-3c09102e9ffb",
+        "indicator--b04fb35a-d4fd-5208-a72d-bd474ce0e336",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02b213c4-f072-5656-b2af-3c09102e9ffb",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "_client.py",
+      "pattern": "[file:name = '_client.py']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b04fb35a-d4fd-5208-a72d-bd474ce0e336",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "msbuild.exe",
+      "pattern": "[file:name = 'msbuild.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

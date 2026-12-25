@@ -12,13 +12,28 @@
       "published": "2026-11-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--28d62c47-d458-5a85-9049-571bd6f10dc8",
         "indicator--3a62c979-0d13-5f78-a5f2-e5b3dacdd548",
+        "indicator--9fffde1c-6fc8-5739-8e35-f40f3f69954c",
         "indicator--5ae52e39-428b-565b-b368-31c5d48c89e9",
+        "indicator--5a4be88c-fbd2-569e-8e65-3b284ab439c3",
         "indicator--a0c64520-76c4-58e4-967b-3d76aa9c8df2",
+        "indicator--608264e4-1224-59dc-b896-95c4d9870d49",
         "indicator--89e9c697-e20d-579b-8857-8c2a380c7131",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28d62c47-d458-5a85-9049-571bd6f10dc8",
+      "created": "2026-11-03T00:00:00.000Z",
+      "modified": "2026-11-03T00:00:00.000Z",
+      "name": "applevbs",
+      "pattern": "[file:name = 'applevbs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-03T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -28,6 +43,17 @@
       "modified": "2026-11-03T00:00:00.000Z",
       "name": "asdkjcn30r9.mygamesonline.org",
       "pattern": "[domain-name:value = 'asdkjcn30r9.mygamesonline.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9fffde1c-6fc8-5739-8e35-f40f3f69954c",
+      "created": "2026-11-03T00:00:00.000Z",
+      "modified": "2026-11-03T00:00:00.000Z",
+      "name": "bananaps1",
+      "pattern": "[file:name = 'bananaps1']",
       "pattern_type": "stix",
       "valid_from": "2026-11-03T00:00:00.000Z"
     },
@@ -45,11 +71,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--5a4be88c-fbd2-569e-8e65-3b284ab439c3",
+      "created": "2026-11-03T00:00:00.000Z",
+      "modified": "2026-11-03T00:00:00.000Z",
+      "name": "info.txt",
+      "pattern": "[file:name = 'info.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a0c64520-76c4-58e4-967b-3d76aa9c8df2",
       "created": "2026-11-03T00:00:00.000Z",
       "modified": "2026-11-03T00:00:00.000Z",
       "name": "minecrafter.mygamesonline.org",
       "pattern": "[domain-name:value = 'minecrafter.mygamesonline.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--608264e4-1224-59dc-b896-95c4d9870d49",
+      "created": "2026-11-03T00:00:00.000Z",
+      "modified": "2026-11-03T00:00:00.000Z",
+      "name": "tomatoxml",
+      "pattern": "[file:name = 'tomatoxml']",
       "pattern_type": "stix",
       "valid_from": "2026-11-03T00:00:00.000Z"
     },

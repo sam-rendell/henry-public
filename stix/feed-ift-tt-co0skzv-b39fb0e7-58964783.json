@@ -11,7 +11,128 @@
       "name": "CVE-2024-37084: Spring Cloud Remote Code Execution",
       "published": "2024-09-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4f2bdd90-dad4-5ce7-8f51-61ec0750dfc0" ]
+      "object_refs": [
+        "indicator--4c6e0174-2efd-52ee-bb21-ee360ad51276",
+        "indicator--3efb291e-dcf1-5263-a648-c90346a6c7d1",
+        "indicator--999970ec-cb2e-5fb9-b0ef-f75e41ed92e6",
+        "indicator--416e17a0-1a90-5ac6-921b-8db0f30e7aed",
+        "indicator--0d892382-1d24-5df5-b6f8-36b2e15ef176",
+        "indicator--4d75f058-a3ea-589a-a29d-c05b383a970f",
+        "indicator--223d596e-c487-5629-9e6e-1473f6523a40",
+        "indicator--cad2ab2c-9a2d-5223-92c2-f0688b16f3e3",
+        "indicator--f68c3237-5de0-58d6-916d-3c870c660f46",
+        "indicator--263782b3-38c6-539c-a50f-3d18b86efda7"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4c6e0174-2efd-52ee-bb21-ee360ad51276",
+      "created": "2024-09-03T00:00:00.000Z",
+      "modified": "2024-09-03T00:00:00.000Z",
+      "name": "argumentsanitizer.java",
+      "pattern": "[domain-name:value = 'argumentsanitizer.java']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3efb291e-dcf1-5263-a648-c90346a6c7d1",
+      "created": "2024-09-03T00:00:00.000Z",
+      "modified": "2024-09-03T00:00:00.000Z",
+      "name": "basedocumentation.java",
+      "pattern": "[domain-name:value = 'basedocumentation.java']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--999970ec-cb2e-5fb9-b0ef-f75e41ed92e6",
+      "created": "2024-09-03T00:00:00.000Z",
+      "modified": "2024-09-03T00:00:00.000Z",
+      "name": "configvalueutilstests.java",
+      "pattern": "[domain-name:value = 'configvalueutilstests.java']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--416e17a0-1a90-5ac6-921b-8db0f30e7aed",
+      "created": "2024-09-03T00:00:00.000Z",
+      "modified": "2024-09-03T00:00:00.000Z",
+      "name": "defaultpackagereader.java",
+      "pattern": "[domain-name:value = 'defaultpackagereader.java']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d892382-1d24-5df5-b6f8-36b2e15ef176",
+      "created": "2024-09-03T00:00:00.000Z",
+      "modified": "2024-09-03T00:00:00.000Z",
+      "name": "defaultpackagewriter.java",
+      "pattern": "[domain-name:value = 'defaultpackagewriter.java']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d75f058-a3ea-589a-a29d-c05b383a970f",
+      "created": "2024-09-03T00:00:00.000Z",
+      "modified": "2024-09-03T00:00:00.000Z",
+      "name": "defaultyamlconverter.java",
+      "pattern": "[domain-name:value = 'defaultyamlconverter.java']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--223d596e-c487-5629-9e6e-1473f6523a40",
+      "created": "2024-09-03T00:00:00.000Z",
+      "modified": "2024-09-03T00:00:00.000Z",
+      "name": "manifestcommands.java",
+      "pattern": "[domain-name:value = 'manifestcommands.java']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cad2ab2c-9a2d-5223-92c2-f0688b16f3e3",
+      "created": "2024-09-03T00:00:00.000Z",
+      "modified": "2024-09-03T00:00:00.000Z",
+      "name": "manifestutils.java",
+      "pattern": "[domain-name:value = 'manifestutils.java']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f68c3237-5de0-58d6-916d-3c870c660f46",
+      "created": "2024-09-03T00:00:00.000Z",
+      "modified": "2024-09-03T00:00:00.000Z",
+      "name": "packagewritertests.java",
+      "pattern": "[domain-name:value = 'packagewritertests.java']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--263782b3-38c6-539c-a50f-3d18b86efda7",
+      "created": "2024-09-03T00:00:00.000Z",
+      "modified": "2024-09-03T00:00:00.000Z",
+      "name": "releasereportservice.java",
+      "pattern": "[domain-name:value = 'releasereportservice.java']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-03T00:00:00.000Z"
     }
   ]
 }

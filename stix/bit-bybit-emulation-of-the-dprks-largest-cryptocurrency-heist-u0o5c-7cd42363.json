@@ -14,10 +14,18 @@
       "object_refs": [
         "indicator--55b2188a-630b-5f21-bd95-3830536691b1",
         "indicator--c13d7f89-eecb-5874-a686-9d0e943ea240",
+        "indicator--8bcaf084-2385-59d7-8c37-811bc4376007",
+        "indicator--78e79d57-7b25-5309-850d-9a02f58168c8",
+        "indicator--3ba934b5-08b5-5840-a62c-d82535ed1b7e",
         "indicator--4ad38b42-30a8-5cda-840a-a4557b6756c4",
+        "indicator--6e8064a8-ae2f-5282-aeda-1160533f80a9",
+        "indicator--0f996510-e8ba-5681-a456-8393eeb9cd2d",
+        "indicator--616914ae-8072-5756-996d-357849349d3e",
         "indicator--6807e70c-cd9a-5eba-902f-0d63b47807ea",
         "indicator--363b998e-20e4-5292-b3ac-af25f0a4ffb0",
         "indicator--1a6cdc1f-1dc6-5cf9-b9f7-ad4937832ba1",
+        "indicator--4d16b33d-d142-5193-855b-7768b78211ee",
+        "indicator--43693985-dfb0-5db4-b02b-8f28fb7b8928",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
@@ -47,11 +55,77 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--8bcaf084-2385-59d7-8c37-811bc4376007",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "__init__.py",
+      "pattern": "[file:name = '__init__.py']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--78e79d57-7b25-5309-850d-9a02f58168c8",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "_app-52c9031bfa03da47.js",
+      "pattern": "[file:name = '_app-52c9031bfa03da47.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ba934b5-08b5-5840-a62c-d82535ed1b7e",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "app.py",
+      "pattern": "[file:name = 'app.py']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--4ad38b42-30a8-5cda-840a-a4557b6756c4",
       "created": "2025-05-06T00:00:00.000Z",
       "modified": "2025-05-06T00:00:00.000Z",
       "name": "app.safe.global",
       "pattern": "[domain-name:value = 'app.safe.global']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e8064a8-ae2f-5282-aeda-1160533f80a9",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "data_fetcher.py",
+      "pattern": "[file:name = 'data_fetcher.py']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f996510-e8ba-5681-a456-8393eeb9cd2d",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "docker-init",
+      "pattern": "[file:name = 'docker-init']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--616914ae-8072-5756-996d-357849349d3e",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "dockerd",
+      "pattern": "[file:name = 'dockerd']",
       "pattern_type": "stix",
       "valid_from": "2025-05-06T00:00:00.000Z"
     },
@@ -85,6 +159,28 @@
       "modified": "2025-05-06T00:00:00.000Z",
       "name": "https://app.safe.global/_next/static/chunks/pages/_app-52c9031bfa03da47.js",
       "pattern": "[url:value = 'https://app.safe.global/_next/static/chunks/pages/_app-52c9031bfa03da47.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d16b33d-d142-5193-855b-7768b78211ee",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "init.dll",
+      "pattern": "[file:name = 'init.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43693985-dfb0-5db4-b02b-8f28fb7b8928",
+      "created": "2025-05-06T00:00:00.000Z",
+      "modified": "2025-05-06T00:00:00.000Z",
+      "name": "login.keychain-db",
+      "pattern": "[file:name = 'login.keychain-db']",
       "pattern_type": "stix",
       "valid_from": "2025-05-06T00:00:00.000Z"
     },

@@ -16,8 +16,11 @@
         "indicator--000d537c-33ea-556e-8186-2c50fe105969",
         "indicator--c4629764-9c05-5f8c-be29-2956e163767b",
         "indicator--30ad18cb-b087-5a91-8efa-a4dd3d0ef98d",
+        "indicator--9ce22f1f-d2a4-531e-ad22-360c5cbe8735",
+        "indicator--384e0837-97b5-507b-8bdf-52bd147f1a15",
         "indicator--6b225b0a-606c-5f2b-bd18-d38adfda28ad",
         "indicator--b7966965-ccf6-5ea3-93e3-c34bdecf6f90",
+        "indicator--c026ed42-1a40-52bc-9494-e5ade2efa18b",
         "indicator--4cbc79f6-a918-52aa-b816-bb4223e62dfd",
         "indicator--1f20cba3-d934-5962-98be-640cd2b8dd49",
         "indicator--47d2dc91-b399-5274-a1b5-f35baea18e4c",
@@ -71,6 +74,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--9ce22f1f-d2a4-531e-ad22-360c5cbe8735",
+      "created": "2019-01-22T00:00:00.000Z",
+      "modified": "2019-01-22T00:00:00.000Z",
+      "name": "HSMBalance.exe",
+      "pattern": "[file:name = 'HSMBalance.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--384e0837-97b5-507b-8bdf-52bd147f1a15",
+      "created": "2019-01-22T00:00:00.000Z",
+      "modified": "2019-01-22T00:00:00.000Z",
+      "name": "Syschk.ps1",
+      "pattern": "[file:name = 'Syschk.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--6b225b0a-606c-5f2b-bd18-d38adfda28ad",
       "created": "2019-01-22T00:00:00.000Z",
       "modified": "2019-01-22T00:00:00.000Z",
@@ -87,6 +112,17 @@
       "modified": "2019-01-22T00:00:00.000Z",
       "name": "c6930e298bba86c01d0fe2c8262c46b4fce97c6c5037a193904cfc634246fbec",
       "pattern": "[file:hashes.'SHA-256' = 'c6930e298bba86c01d0fe2c8262c46b4fce97c6c5037a193904cfc634246fbec']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c026ed42-1a40-52bc-9494-e5ade2efa18b",
+      "created": "2019-01-22T00:00:00.000Z",
+      "modified": "2019-01-22T00:00:00.000Z",
+      "name": "chromeupdater_pk",
+      "pattern": "[file:name = 'chromeupdater_pk']",
       "pattern_type": "stix",
       "valid_from": "2019-01-22T00:00:00.000Z"
     },

@@ -11,7 +11,80 @@
       "name": "CVE-2020-16040 Analysis and Exploitation",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c020f37b-64c5-5049-9971-d264ed0cdbef" ]
+      "object_refs": [
+        "indicator--3d9dbbf6-764e-55bf-bbd4-3d6a62a236be",
+        "indicator--3fa86cd6-b184-5a56-970f-b54892dd7027",
+        "indicator--cd4a5566-aa1d-5d26-8558-5e822a2eddb0",
+        "indicator--a7c67e43-6a11-5108-b2d6-6926a8fedcf6",
+        "indicator--d5c86ef1-f9c7-510d-bbb8-7ec8c1dc01ca",
+        "indicator--5d1c90a6-7870-5307-9a1b-42fd9db25882"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d9dbbf6-764e-55bf-bbd4-3d6a62a236be",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "2781d585038b97ed375f2ec06651dc9e5e04f916",
+      "pattern": "[file:hashes.'SHA-1' = '2781d585038b97ed375f2ec06651dc9e5e04f916']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3fa86cd6-b184-5a56-970f-b54892dd7027",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "7bb6dc0e06fa158df508bc8997f0fce4e33512a5",
+      "pattern": "[file:hashes.'SHA-1' = '7bb6dc0e06fa158df508bc8997f0fce4e33512a5']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd4a5566-aa1d-5d26-8558-5e822a2eddb0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "8d2aecc2e87a4f36ddc1b80d57178b846e1632a9",
+      "pattern": "[file:hashes.'SHA-1' = '8d2aecc2e87a4f36ddc1b80d57178b846e1632a9']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7c67e43-6a11-5108-b2d6-6926a8fedcf6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ba1b2cc09ab98b51ca3828d29d19ae3b0a7c3a92",
+      "pattern": "[file:hashes.'SHA-1' = 'ba1b2cc09ab98b51ca3828d29d19ae3b0a7c3a92']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5c86ef1-f9c7-510d-bbb8-7ec8c1dc01ca",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "d4aafa4022b718596b3deadcc3cdcb9209896154",
+      "pattern": "[file:hashes.'SHA-1' = 'd4aafa4022b718596b3deadcc3cdcb9209896154']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d1c90a6-7870-5307-9a1b-42fd9db25882",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "getTargetOS.js",
+      "pattern": "[file:name = 'getTargetOS.js']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

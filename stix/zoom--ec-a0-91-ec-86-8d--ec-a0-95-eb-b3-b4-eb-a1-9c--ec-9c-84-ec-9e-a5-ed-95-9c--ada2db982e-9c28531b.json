@@ -12,7 +12,9 @@
       "published": "2023-08-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0bd40780-c7b6-5402-af34-96d5bbab27bf",
         "indicator--0c24d82a-374c-54e1-8d13-7db0c326bbf4",
+        "indicator--b3bceef2-5638-5051-93e2-2f5fb14646de",
         "indicator--6b5d2bb8-b0c9-5b62-8e5c-002434cf1f31",
         "indicator--29e65540-80e2-5e6a-9e37-4f2104f1f034",
         "indicator--20b19fc6-1331-50b3-8272-a3dd87255d10",
@@ -20,10 +22,22 @@
         "indicator--affb9406-8a9f-5fc6-9dd0-ccefb7dc1231",
         "indicator--331c0f84-9e88-5eb4-a4c5-9433a7f15fd9",
         "indicator--6159f1a1-5e1e-5342-9c99-0fd34ff87f4c",
+        "indicator--96133f2f-5817-5eb7-9922-9f54656e5ef6",
         "indicator--190fa5bf-7a99-5730-8c0f-7f8f50c3d975",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0bd40780-c7b6-5402-af34-96d5bbab27bf",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "asdfg.vbs",
+      "pattern": "[file:name = 'asdfg.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -33,6 +47,17 @@
       "modified": "2023-08-21T00:00:00.000Z",
       "name": "ea986b990b17c7ef847b7abf1b108373",
       "pattern": "[file:hashes.MD5 = 'ea986b990b17c7ef847b7abf1b108373']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3bceef2-5638-5051-93e2-2f5fb14646de",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "fe68e073246189c2abbc5c317f627b7f9bf8203e1e3abb73554fccfa913d2c4a",
+      "pattern": "[file:hashes.'SHA-256' = 'fe68e073246189c2abbc5c317f627b7f9bf8203e1e3abb73554fccfa913d2c4a']",
       "pattern_type": "stix",
       "valid_from": "2023-08-21T00:00:00.000Z"
     },
@@ -110,6 +135,17 @@
       "modified": "2023-08-21T00:00:00.000Z",
       "name": "https://mngrdp.site/hiro/share.docx",
       "pattern": "[url:value = 'https://mngrdp.site/hiro/share.docx']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96133f2f-5817-5eb7-9922-9f54656e5ef6",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "keymaya.txt",
+      "pattern": "[file:name = 'keymaya.txt']",
       "pattern_type": "stix",
       "valid_from": "2023-08-21T00:00:00.000Z"
     },

@@ -14,6 +14,9 @@
       "object_refs": [
         "indicator--1c26c173-3294-568a-b229-6a51bc01f540",
         "indicator--e4c8c758-143d-5437-a955-07d4304150c7",
+        "indicator--fce9ceae-38e4-57b4-a7b3-77602c0c6ee0",
+        "indicator--7d37257e-aefc-5cbe-902b-cd72ba04045c",
+        "indicator--dcc6e2e9-0e9e-52de-9913-159c6472a1ca",
         "indicator--01520372-8652-5753-83a6-efbba8d5dce7",
         "indicator--0aacc8a3-6ce6-5894-9879-4ea61010316d",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
@@ -38,6 +41,39 @@
       "modified": "2018-02-27T00:00:00.000Z",
       "name": "1989f0b5c1f3281b2ce8d8087e5d8110",
       "pattern": "[file:hashes.MD5 = '1989f0b5c1f3281b2ce8d8087e5d8110']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fce9ceae-38e4-57b4-a7b3-77602c0c6ee0",
+      "created": "2018-02-27T00:00:00.000Z",
+      "modified": "2018-02-27T00:00:00.000Z",
+      "name": "210.105.38.xxx",
+      "pattern": "[domain-name:value = '210.105.38.xxx']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d37257e-aefc-5cbe-902b-cd72ba04045c",
+      "created": "2018-02-27T00:00:00.000Z",
+      "modified": "2018-02-27T00:00:00.000Z",
+      "name": "223.194.70.xxx",
+      "pattern": "[domain-name:value = '223.194.70.xxx']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcc6e2e9-0e9e-52de-9913-159c6472a1ca",
+      "created": "2018-02-27T00:00:00.000Z",
+      "modified": "2018-02-27T00:00:00.000Z",
+      "name": "GHOST419",
+      "pattern": "[file:name = 'GHOST419']",
       "pattern_type": "stix",
       "valid_from": "2018-02-27T00:00:00.000Z"
     },

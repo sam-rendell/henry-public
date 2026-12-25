@@ -11,7 +11,11 @@
       "name": "Weaponized open source software",
       "published": "2023-06-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--5aee6f64-0ddf-578c-8e4c-d4c2fd078fe6" ]
+      "object_refs": [
+        "indicator--5aee6f64-0ddf-578c-8e4c-d4c2fd078fe6",
+        "indicator--400061b7-4b24-5adf-beb2-8cadfea6cb00",
+        "indicator--f795acdd-1f17-5532-8f31-0b24b36256cd"
+      ]
     },
     {
       "type": "indicator",
@@ -21,6 +25,28 @@
       "modified": "2023-06-19T00:00:00.000Z",
       "name": "42f76f37742103bd599a68ef508b515efeb9e9ffddbfdcc43eb552b70b2440e9",
       "pattern": "[file:hashes.'SHA-256' = '42f76f37742103bd599a68ef508b515efeb9e9ffddbfdcc43eb552b70b2440e9']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--400061b7-4b24-5adf-beb2-8cadfea6cb00",
+      "created": "2023-06-19T00:00:00.000Z",
+      "modified": "2023-06-19T00:00:00.000Z",
+      "name": "861a0b52b3676fb46f4d97699cd3dc02f2f8b5964633491f61a8b22ce9221b1d",
+      "pattern": "[file:hashes.'SHA-256' = '861a0b52b3676fb46f4d97699cd3dc02f2f8b5964633491f61a8b22ce9221b1d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f795acdd-1f17-5532-8f31-0b24b36256cd",
+      "created": "2023-06-19T00:00:00.000Z",
+      "modified": "2023-06-19T00:00:00.000Z",
+      "name": "https://www.jeannecampos.com/wp-includes/blocks/avatar/editor-rtl.php",
+      "pattern": "[url:value = 'https://www.jeannecampos.com/wp-includes/blocks/avatar/editor-rtl.php']",
       "pattern_type": "stix",
       "valid_from": "2023-06-19T00:00:00.000Z"
     }

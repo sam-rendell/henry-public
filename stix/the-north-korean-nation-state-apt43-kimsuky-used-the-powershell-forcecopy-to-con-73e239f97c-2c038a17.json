@@ -13,6 +13,8 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--2eae7421-4373-5283-a40e-4496f8b67eb8",
+        "indicator--9491bf45-cdc2-5da8-850d-9ea7340d1f52",
+        "indicator--39fe9e6c-186d-5b88-aac2-22a96c4e4086",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -25,6 +27,28 @@
       "modified": "2025-02-12T00:00:00.000Z",
       "name": "1e9d94d88fdac3c4a0a47a3a1d07e329",
       "pattern": "[file:hashes.MD5 = '1e9d94d88fdac3c4a0a47a3a1d07e329']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9491bf45-cdc2-5da8-850d-9ea7340d1f52",
+      "created": "2025-02-12T00:00:00.000Z",
+      "modified": "2025-02-12T00:00:00.000Z",
+      "name": "e73e089165c3fd5ff713d658ded55a9c9f873ec98aba1c7e42f171c5215e1b5f",
+      "pattern": "[file:hashes.'SHA-256' = 'e73e089165c3fd5ff713d658ded55a9c9f873ec98aba1c7e42f171c5215e1b5f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39fe9e6c-186d-5b88-aac2-22a96c4e4086",
+      "created": "2025-02-12T00:00:00.000Z",
+      "modified": "2025-02-12T00:00:00.000Z",
+      "name": "tmps4.ps1",
+      "pattern": "[file:name = 'tmps4.ps1']",
       "pattern_type": "stix",
       "valid_from": "2025-02-12T00:00:00.000Z"
     },

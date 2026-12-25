@@ -11,7 +11,104 @@
       "name": "How My Unicorn Founder Friend Was Phished",
       "published": "2026-09-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7a20cd7f-c1d2-5e85-a07f-c4d958683d04" ]
+      "object_refs": [
+        "indicator--54f5359b-89b1-58e7-8e21-1274b800f2c3",
+        "indicator--f9551b98-7e4a-507f-ac67-8748f5f8fbd1",
+        "indicator--b8ef7088-2a3b-58e5-a730-474c9d8a32bf",
+        "indicator--5c4bf39a-87f1-54d8-8167-1cb2ea0a600d",
+        "indicator--87841912-a658-592a-9380-9dda6b92e56c",
+        "indicator--187b7b7a-d24c-562b-a8a0-22a6717e2537",
+        "indicator--f88e8757-b752-5388-86d7-a3d50adca2ca",
+        "indicator--8c9df526-daa4-5325-9dfd-ee90eea37c4c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54f5359b-89b1-58e7-8e21-1274b800f2c3",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "111.90.148.101",
+      "pattern": "[ipv4-addr:value = '111.90.148.101']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9551b98-7e4a-507f-ac67-8748f5f8fbd1",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "2a06:1700:0:91c::f766:a952",
+      "pattern": "[ipv6-addr:value = '2a06:1700:0:91c::f766:a952']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8ef7088-2a3b-58e5-a730-474c9d8a32bf",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "30min-meetings.com",
+      "pattern": "[domain-name:value = '30min-meetings.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c4bf39a-87f1-54d8-8167-1cb2ea0a600d",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "asteriapanls.com",
+      "pattern": "[domain-name:value = 'asteriapanls.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87841912-a658-592a-9380-9dda6b92e56c",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "booking.js",
+      "pattern": "[file:name = 'booking.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--187b7b7a-d24c-562b-a8a0-22a6717e2537",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "bookings.caiendly.com",
+      "pattern": "[domain-name:value = 'bookings.caiendly.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f88e8757-b752-5388-86d7-a3d50adca2ca",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "http://calendly.com/30min-calls/interviews",
+      "pattern": "[url:value = 'http://calendly.com/30min-calls/interviews']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c9df526-daa4-5325-9dfd-ee90eea37c4c",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "http://calendly.com/d/dvrt-y6w-vb4",
+      "pattern": "[url:value = 'http://calendly.com/d/dvrt-y6w-vb4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,44 @@
       "name": "Threat Intelligence: Analysis of the NOFX AI Automated Trading Vulnerability",
       "published": "2025-11-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c7a92262-d6f9-5696-8c18-9a70826e2c4e" ]
+      "object_refs": [
+        "indicator--4f912f43-5b07-53e3-83c6-99110955a41d",
+        "indicator--6a6810df-ce60-5ffb-81da-4e85b4b68a6d",
+        "indicator--810b4ed0-28b2-5b6b-80eb-a8d32dd978d2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f912f43-5b07-53e3-83c6-99110955a41d",
+      "created": "2025-11-17T00:00:00.000Z",
+      "modified": "2025-11-17T00:00:00.000Z",
+      "name": "517d0caf6fb091235e56c27889170b53a16e4e6b",
+      "pattern": "[file:hashes.'SHA-1' = '517d0caf6fb091235e56c27889170b53a16e4e6b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a6810df-ce60-5ffb-81da-4e85b4b68a6d",
+      "created": "2025-11-17T00:00:00.000Z",
+      "modified": "2025-11-17T00:00:00.000Z",
+      "name": "b2e4be91523dc606be8708ec6602fecbbb0c20ea",
+      "pattern": "[file:hashes.'SHA-1' = 'b2e4be91523dc606be8708ec6602fecbbb0c20ea']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--810b4ed0-28b2-5b6b-80eb-a8d32dd978d2",
+      "created": "2025-11-17T00:00:00.000Z",
+      "modified": "2025-11-17T00:00:00.000Z",
+      "name": "be768d91a3969b39741623c9507f3119e583eb16",
+      "pattern": "[file:hashes.'SHA-1' = 'be768d91a3969b39741623c9507f3119e583eb16']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-17T00:00:00.000Z"
     }
   ]
 }

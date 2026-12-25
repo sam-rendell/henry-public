@@ -12,18 +12,43 @@
       "published": "2024-09-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--372734c1-a991-575c-8327-26d4b3d9d4d7",
+        "indicator--61df66e8-8071-5812-9492-1c158c2c134b",
         "indicator--00d20567-4253-54cc-9f2e-b38dcc5017c2",
         "indicator--480a99dc-8d7c-5878-856f-c36bf4dc8572",
         "indicator--05ca9e31-67e3-5da7-87b6-868cbbb41058",
         "indicator--2153eaf7-1aff-52df-90bc-ba0369904ed3",
         "indicator--5f766678-91e4-5e8e-8dba-2a3f09eec746",
         "indicator--92fd7e48-9a3f-5e04-8f42-0a8355ae247e",
-        "indicator--8ab62c2e-7ff4-511b-89b9-a449f9f089e1",
-        "indicator--f41cb0a7-6251-550a-a43c-129b8db83c71",
+        "indicator--17c250a4-3b5c-595a-947a-fcf0fdc017c6",
+        "indicator--679779c6-2527-5278-8bdd-c595c3417686",
         "indicator--003ed0b1-eb78-5d2b-a6a8-bf05b70e1401",
         "indicator--5e77a9db-fe13-55ce-81f1-bf06ea6185fc",
+        "indicator--b800c033-29fa-5ddf-b9f0-e35e367142e0",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--372734c1-a991-575c-8327-26d4b3d9d4d7",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "12539ac37a81cc2e19338a67d237f833",
+      "pattern": "[file:hashes.MD5 = '12539ac37a81cc2e19338a67d237f833']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61df66e8-8071-5812-9492-1c158c2c134b",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "156428d254e4e6da5e83cd82e24e58fd5034a54b09a1950c0ae426f4e5337782b3949e23b83c5ae99fcb8666e880c7e114f1234c435ce3c37f276ee0f7bdeee3",
+      "pattern": "[file:hashes.'SHA-512' = '156428d254e4e6da5e83cd82e24e58fd5034a54b09a1950c0ae426f4e5337782b3949e23b83c5ae99fcb8666e880c7e114f1234c435ce3c37f276ee0f7bdeee3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -94,22 +119,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--8ab62c2e-7ff4-511b-89b9-a449f9f089e1",
+      "id": "indicator--17c250a4-3b5c-595a-947a-fcf0fdc017c6",
       "created": "2024-09-17T00:00:00.000Z",
       "modified": "2024-09-17T00:00:00.000Z",
-      "name": "https://protected-onlinestorage.store/rrw",
-      "pattern": "[url:value = 'https://protected-onlinestorage.store/rrw']",
+      "name": "https://protected-onlinestorage.store/RRW",
+      "pattern": "[url:value = 'https://protected-onlinestorage.store/RRW']",
       "pattern_type": "stix",
       "valid_from": "2024-09-17T00:00:00.000Z"
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f41cb0a7-6251-550a-a43c-129b8db83c71",
+      "id": "indicator--679779c6-2527-5278-8bdd-c595c3417686",
       "created": "2024-09-17T00:00:00.000Z",
       "modified": "2024-09-17T00:00:00.000Z",
-      "name": "https://protected-onlinestorage.store/rrwy(r)hbwndhghj/:5e",
-      "pattern": "[url:value = 'https://protected-onlinestorage.store/rrwy(r)hbwndhghj/:5e']",
+      "name": "https://protected-onlinestorage.store/RRWY(R)hbWNdhGhj/:5e",
+      "pattern": "[url:value = 'https://protected-onlinestorage.store/RRWY(R)hbWNdhGhj/:5e']",
       "pattern_type": "stix",
       "valid_from": "2024-09-17T00:00:00.000Z"
     },
@@ -132,6 +157,17 @@
       "modified": "2024-09-17T00:00:00.000Z",
       "name": "qwert.mine.bz",
       "pattern": "[domain-name:value = 'qwert.mine.bz']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b800c033-29fa-5ddf-b9f0-e35e367142e0",
+      "created": "2024-09-17T00:00:00.000Z",
+      "modified": "2024-09-17T00:00:00.000Z",
+      "name": "wg5Du.iWJ446.bat",
+      "pattern": "[file:name = 'wg5Du.iWJ446.bat']",
       "pattern_type": "stix",
       "valid_from": "2024-09-17T00:00:00.000Z"
     },

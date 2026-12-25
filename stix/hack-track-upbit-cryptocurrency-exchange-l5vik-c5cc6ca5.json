@@ -12,8 +12,44 @@
       "published": "2019-12-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--6b0ffdde-540b-5526-b690-9409ef5a6fba",
+        "indicator--71405669-884d-5918-abb4-a594da8af97b",
+        "indicator--9df488ad-a2c4-5239-93a3-eac0eeb325ea",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b0ffdde-540b-5526-b690-9409ef5a6fba",
+      "created": "2019-12-12T00:00:00.000Z",
+      "modified": "2019-12-12T00:00:00.000Z",
+      "name": "0x5e032243d507c743b061ef021e2ec7fcc6d3ab89",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x5e032243d507c743b061ef021e2ec7fcc6d3ab89']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71405669-884d-5918-abb4-a594da8af97b",
+      "created": "2019-12-12T00:00:00.000Z",
+      "modified": "2019-12-12T00:00:00.000Z",
+      "name": "0xa09871aeadf4994ca12f5c0b6056bbd1d343c029",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa09871aeadf4994ca12f5c0b6056bbd1d343c029']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9df488ad-a2c4-5239-93a3-eac0eeb325ea",
+      "created": "2019-12-12T00:00:00.000Z",
+      "modified": "2019-12-12T00:00:00.000Z",
+      "name": "60cek.org",
+      "pattern": "[domain-name:value = '60cek.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-12T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

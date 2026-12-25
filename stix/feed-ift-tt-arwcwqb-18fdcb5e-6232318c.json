@@ -12,8 +12,92 @@
       "published": "2022-09-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--4fd02747-6063-5be3-8b0e-a117c219f9cf",
+        "indicator--a336cb2d-8555-5d9a-90fc-0d10282cddd7",
+        "indicator--03691fb1-4a33-5886-b17e-68248a5dc7fe",
+        "indicator--fd71469b-bb48-58ee-8751-6b983e7dc6b7",
+        "indicator--d1ad7be2-da8f-5c9f-a787-aa6c291eb4d1",
+        "indicator--96a1da3c-e55f-55c6-bcc3-c715e1e738b7",
+        "indicator--de31ef04-91c4-5fc7-a24b-2e7095e34d49",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fd02747-6063-5be3-8b0e-a117c219f9cf",
+      "created": "2022-09-23T00:00:00.000Z",
+      "modified": "2022-09-23T00:00:00.000Z",
+      "name": "api.circle-cdn.com",
+      "pattern": "[domain-name:value = 'api.circle-cdn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a336cb2d-8555-5d9a-90fc-0d10282cddd7",
+      "created": "2022-09-23T00:00:00.000Z",
+      "modified": "2022-09-23T00:00:00.000Z",
+      "name": "circle-cdn.com",
+      "pattern": "[domain-name:value = 'circle-cdn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03691fb1-4a33-5886-b17e-68248a5dc7fe",
+      "created": "2022-09-23T00:00:00.000Z",
+      "modified": "2022-09-23T00:00:00.000Z",
+      "name": "cisetup.py",
+      "pattern": "[file:name = 'cisetup.py']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd71469b-bb48-58ee-8751-6b983e7dc6b7",
+      "created": "2022-09-23T00:00:00.000Z",
+      "modified": "2022-09-23T00:00:00.000Z",
+      "name": "http://api.circle-cdn.com/api.php",
+      "pattern": "[url:value = 'http://api.circle-cdn.com/api.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1ad7be2-da8f-5c9f-a787-aa6c291eb4d1",
+      "created": "2022-09-23T00:00:00.000Z",
+      "modified": "2022-09-23T00:00:00.000Z",
+      "name": "http://api.circle-cdn.com/ci.js",
+      "pattern": "[url:value = 'http://api.circle-cdn.com/ci.js']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96a1da3c-e55f-55c6-bcc3-c715e1e738b7",
+      "created": "2022-09-23T00:00:00.000Z",
+      "modified": "2022-09-23T00:00:00.000Z",
+      "name": "http://api.circle-cdn.com/setup.py",
+      "pattern": "[url:value = 'http://api.circle-cdn.com/setup.py']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de31ef04-91c4-5fc7-a24b-2e7095e34d49",
+      "created": "2022-09-23T00:00:00.000Z",
+      "modified": "2022-09-23T00:00:00.000Z",
+      "name": "http://api.circle-cdn.com/uploader.php",
+      "pattern": "[url:value = 'http://api.circle-cdn.com/uploader.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-23T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

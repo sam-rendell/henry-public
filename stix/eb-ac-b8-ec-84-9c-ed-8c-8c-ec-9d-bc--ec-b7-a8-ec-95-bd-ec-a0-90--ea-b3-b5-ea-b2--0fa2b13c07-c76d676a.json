@@ -12,8 +12,20 @@
       "published": "2017-12-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0389a39c-f142-5ad4-80e7-791bd145eb57",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0389a39c-f142-5ad4-80e7-791bd145eb57",
+      "created": "2017-12-15T00:00:00.000Z",
+      "modified": "2017-12-15T00:00:00.000Z",
+      "name": "eng.co.kr",
+      "pattern": "[domain-name:value = 'eng.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2017-12-15T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

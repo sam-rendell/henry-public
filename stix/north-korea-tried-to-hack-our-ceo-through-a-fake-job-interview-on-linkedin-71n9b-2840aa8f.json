@@ -12,6 +12,8 @@
       "published": "2026-03-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--6d0f4d19-bcbc-5d5f-b61a-d3c8cfb882d3",
+        "indicator--754f5b6f-c921-5dfa-aa18-f2456f3142c2",
         "indicator--60a086d3-dcf4-5cc6-867a-9b8e0907d0c1",
         "indicator--048ffd85-3c6e-5ad1-a0ec-7ba6852e3a86",
         "indicator--69b11192-4cff-5225-a50b-d64348e18a3a",
@@ -31,14 +33,20 @@
         "indicator--902dffb4-cd7c-5d68-b66b-4c46f2c29f57",
         "indicator--bad75190-6b06-5451-9e34-9f6b448714eb",
         "indicator--a2676877-b0b7-59c1-9c99-db50d7493aea",
+        "indicator--3eb54333-11ce-512a-93aa-8424ad18ef0e",
+        "indicator--3124bf85-86e9-549f-8e47-f3a7c24421cf",
+        "indicator--765399fe-e0b1-5db9-8ca8-6a5f82c53637",
         "indicator--a1b82721-a98a-5929-a409-82cfe9191d12",
+        "indicator--84fac55c-7719-5602-8d94-2eda3c8896aa",
         "indicator--dbfd5a39-5dce-52ab-8bdc-c496cb2c8cac",
         "indicator--f028b643-6ffa-56ee-9ca0-2a43ad1f5090",
         "indicator--3edb2913-6410-53bd-8cce-107892adeb75",
         "indicator--a99a5e1d-e996-5a4f-a720-aa900499833e",
+        "indicator--16676752-4491-5170-b23f-19aa659e85b4",
         "indicator--fd2ace88-62d1-5be8-bee1-b22b4da1a423",
         "indicator--1b9ee0cb-1c84-59f3-9fa6-b90f3a9ccbf0",
         "indicator--146ebad7-a5b6-573f-aa54-7e1bd44983c4",
+        "indicator--e60d3a70-ee42-5858-baf1-c6100b1e006b",
         "indicator--76f84b25-8a74-5f85-9d40-43a65846fec8",
         "indicator--8d1e7f4e-5fb1-52cd-9e8f-b1d0d0f52463",
         "indicator--f73bcc12-023c-59bf-98f5-41d7cbe3cdf7",
@@ -48,6 +56,28 @@
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d0f4d19-bcbc-5d5f-b61a-d3c8cfb882d3",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": ".env",
+      "pattern": "[file:name = '.env']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--754f5b6f-c921-5dfa-aa18-f2456f3142c2",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": ".env.local",
+      "pattern": "[file:name = '.env.local']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -261,11 +291,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3eb54333-11ce-512a-93aa-8424ad18ef0e",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "http://104.192.42.117:3000/api/errorMessage",
+      "pattern": "[url:value = 'http://104.192.42.117:3000/api/errorMessage']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3124bf85-86e9-549f-8e47-f3a7c24421cf",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "http://104.192.42.117:3000/api/handleErrors",
+      "pattern": "[url:value = 'http://104.192.42.117:3000/api/handleErrors']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--765399fe-e0b1-5db9-8ca8-6a5f82c53637",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "http://104.192.42.117:3000/api/reportErrors",
+      "pattern": "[url:value = 'http://104.192.42.117:3000/api/reportErrors']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a1b82721-a98a-5929-a409-82cfe9191d12",
       "created": "2026-03-05T00:00:00.000Z",
       "modified": "2026-03-05T00:00:00.000Z",
       "name": "http://bitbucket.org/0g_labs/rollplay-i",
       "pattern": "[url:value = 'http://bitbucket.org/0g_labs/rollplay-i']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84fac55c-7719-5602-8d94-2eda3c8896aa",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "https://bitbucket.org/0g_labs/rollplay-i.git",
+      "pattern": "[url:value = 'https://bitbucket.org/0g_labs/rollplay-i.git']",
       "pattern_type": "stix",
       "valid_from": "2026-03-05T00:00:00.000Z"
     },
@@ -316,6 +390,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--16676752-4491-5170-b23f-19aa659e85b4",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "ip-checking-notification-pic.vercel.app",
+      "pattern": "[domain-name:value = 'ip-checking-notification-pic.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--fd2ace88-62d1-5be8-bee1-b22b4da1a423",
       "created": "2026-03-05T00:00:00.000Z",
       "modified": "2026-03-05T00:00:00.000Z",
@@ -343,6 +428,17 @@
       "modified": "2026-03-05T00:00:00.000Z",
       "name": "mjlescano@protonmail.com",
       "pattern": "[email-addr:value = 'mjlescano@protonmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e60d3a70-ee42-5858-baf1-c6100b1e006b",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "oracle-reg-check.vercel.app",
+      "pattern": "[domain-name:value = 'oracle-reg-check.vercel.app']",
       "pattern_type": "stix",
       "valid_from": "2026-03-05T00:00:00.000Z"
     },

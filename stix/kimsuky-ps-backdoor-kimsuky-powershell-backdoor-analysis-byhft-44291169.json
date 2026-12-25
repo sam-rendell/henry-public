@@ -12,8 +12,44 @@
       "published": "2024-03-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0d7e4e8b-b9b0-5a31-80eb-ccee89fc61fb",
+        "indicator--3b4958ef-11fa-58ec-9480-184b43c90a38",
+        "indicator--9b992a80-ba37-571b-b3aa-668d726008d4",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d7e4e8b-b9b0-5a31-80eb-ccee89fc61fb",
+      "created": "2024-03-07T00:00:00.000Z",
+      "modified": "2024-03-07T00:00:00.000Z",
+      "name": "dir.name",
+      "pattern": "[domain-name:value = 'dir.name']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b4958ef-11fa-58ec-9480-184b43c90a38",
+      "created": "2024-03-07T00:00:00.000Z",
+      "modified": "2024-03-07T00:00:00.000Z",
+      "name": "drive.name",
+      "pattern": "[domain-name:value = 'drive.name']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b992a80-ba37-571b-b3aa-668d726008d4",
+      "created": "2024-03-07T00:00:00.000Z",
+      "modified": "2024-03-07T00:00:00.000Z",
+      "name": "file.name",
+      "pattern": "[domain-name:value = 'file.name']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-07T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -14,6 +14,9 @@
       "object_refs": [
         "indicator--5b0aa312-5ed8-5a57-8759-5ccb449d3f36",
         "indicator--c15d640e-1954-5440-91fd-d44e4ab4431c",
+        "indicator--88acce14-f5d3-506b-9d49-7ada4686ce5c",
+        "indicator--12fafdf6-a2f4-55a6-a507-883371eea3c7",
+        "indicator--cfaa6019-fbce-58ed-8f0e-cc89fc2dab01",
         "indicator--af93d372-84eb-509e-9240-d8ed7868fce6"
       ]
     },
@@ -36,6 +39,39 @@
       "modified": "2025-03-21T00:00:00.000Z",
       "name": "camallupdate.cloud",
       "pattern": "[domain-name:value = 'camallupdate.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88acce14-f5d3-506b-9d49-7ada4686ce5c",
+      "created": "2025-03-21T00:00:00.000Z",
+      "modified": "2025-03-21T00:00:00.000Z",
+      "name": "https://api.camallupdate.cloud/mediadriver-kf6h.sh",
+      "pattern": "[url:value = 'https://api.camallupdate.cloud/mediadriver-kf6h.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12fafdf6-a2f4-55a6-a507-883371eea3c7",
+      "created": "2025-03-21T00:00:00.000Z",
+      "modified": "2025-03-21T00:00:00.000Z",
+      "name": "https://quantumnodespro.com/invite/P4xXXXXXXXX3P",
+      "pattern": "[url:value = 'https://quantumnodespro.com/invite/P4xXXXXXXXX3P']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfaa6019-fbce-58ed-8f0e-cc89fc2dab01",
+      "created": "2025-03-21T00:00:00.000Z",
+      "modified": "2025-03-21T00:00:00.000Z",
+      "name": "mediadriver-kf6h.sh",
+      "pattern": "[file:name = 'mediadriver-kf6h.sh']",
       "pattern_type": "stix",
       "valid_from": "2025-03-21T00:00:00.000Z"
     },

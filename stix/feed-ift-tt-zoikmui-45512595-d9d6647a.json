@@ -11,7 +11,44 @@
       "name": "Finding bugs to trigger Unauthenticated Command Injection in a NETGEAR router (PSV-2022–0044)",
       "published": "2022-03-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--49f5eb86-92df-583b-ac5b-f1d91da97a97" ]
+      "object_refs": [
+        "indicator--5faf29cc-4883-5b0f-a553-eef5343fde8b",
+        "indicator--f7d6441b-01fd-5cd0-ae45-1e1ebcde79bb",
+        "indicator--24c4f0e3-ec9c-5dbb-b467-7b1778af0c3d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5faf29cc-4883-5b0f-a553-eef5343fde8b",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "evil.xml",
+      "pattern": "[file:name = 'evil.xml']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7d6441b-01fd-5cd0-ae45-1e1ebcde79bb",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "exploit.xml",
+      "pattern": "[file:name = 'exploit.xml']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24c4f0e3-ec9c-5dbb-b467-7b1778af0c3d",
+      "created": "2022-03-25T00:00:00.000Z",
+      "modified": "2022-03-25T00:00:00.000Z",
+      "name": "usb_new_fld.htm",
+      "pattern": "[file:name = 'usb_new_fld.htm']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-25T00:00:00.000Z"
     }
   ]
 }

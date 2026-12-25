@@ -14,10 +14,13 @@
       "object_refs": [
         "indicator--f55186c7-5839-5b14-bbb9-a2ef148f1fa7",
         "indicator--06007d43-5a4b-5160-8bca-f7e40a68fe07",
+        "indicator--7d4a548f-6f44-57b6-a3be-0de522d2fcf7",
+        "indicator--f774e381-040a-5099-8afe-bf660e3400bd",
         "indicator--ffe9057f-912d-5b2b-b9fb-08bc91164b93",
         "indicator--16601a95-0aa8-574d-bbf5-770446f51fd6",
         "indicator--ee4dec4b-0d8f-512b-a81b-dc584bfe627a",
         "indicator--0b10b93e-0747-536b-a38f-5c94142adcd4",
+        "indicator--50521acc-6497-505d-9dbf-7954de48e04e",
         "indicator--6c686c71-7fad-59fa-8266-a94c72dab89e",
         "indicator--1dd269f5-1b40-56c3-8cca-0b314a2e582e",
         "indicator--b3a06350-93d5-563f-bff8-97c0fc0e8653",
@@ -27,8 +30,13 @@
         "indicator--67063d84-a931-5352-a26d-b31c53bd6d00",
         "indicator--047dddd1-49c8-5117-ac0f-1e7298f2eab0",
         "indicator--8762a513-da16-5f56-a070-c788a71c163c",
+        "indicator--cd1b0c16-e9ff-509d-960a-28ea0475b34c",
         "indicator--1881c212-e95e-5055-92cf-e7561ac3fec6",
+        "indicator--d474ee83-e26d-596b-bd30-b8a545b95cc4",
+        "indicator--8c7767d0-9ef6-59a7-9bb5-17d061c5ade0",
+        "indicator--e03dea56-3cff-5063-ad0f-908781a2ee1b",
         "indicator--28a65628-1168-5291-a18c-b2f1e8f04e1f",
+        "indicator--d0dbc61e-5873-5054-80ca-9f247bf8bc3b",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -51,6 +59,28 @@
       "modified": "2019-05-16T00:00:00.000Z",
       "name": "1apps.com",
       "pattern": "[domain-name:value = '1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d4a548f-6f44-57b6-a3be-0de522d2fcf7",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "1df5cd85693dc2ce2ba5f7f251785b00b542d93f8e067539cadb550aa673759d",
+      "pattern": "[file:hashes.'SHA-256' = '1df5cd85693dc2ce2ba5f7f251785b00b542d93f8e067539cadb550aa673759d']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f774e381-040a-5099-8afe-bf660e3400bd",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "2b94c694a6279eaa08ce4a17fb848c8431c14beb9f811f1b2732b778c1703fbf",
+      "pattern": "[file:hashes.'SHA-256' = '2b94c694a6279eaa08ce4a17fb848c8431c14beb9f811f1b2732b778c1703fbf']",
       "pattern_type": "stix",
       "valid_from": "2019-05-16T00:00:00.000Z"
     },
@@ -95,6 +125,17 @@
       "modified": "2019-05-16T00:00:00.000Z",
       "name": "charley-online.com",
       "pattern": "[domain-name:value = 'charley-online.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50521acc-6497-505d-9dbf-7954de48e04e",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "ct.exe",
+      "pattern": "[file:name = 'ct.exe']",
       "pattern_type": "stix",
       "valid_from": "2019-05-16T00:00:00.000Z"
     },
@@ -200,6 +241,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--cd1b0c16-e9ff-509d-960a-28ea0475b34c",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "install.bat",
+      "pattern": "[file:name = 'install.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--1881c212-e95e-5055-92cf-e7561ac3fec6",
       "created": "2019-05-16T00:00:00.000Z",
       "modified": "2019-05-16T00:00:00.000Z",
@@ -211,11 +263,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d474ee83-e26d-596b-bd30-b8a545b95cc4",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "modif8.doc",
+      "pattern": "[file:name = 'modif8.doc']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c7767d0-9ef6-59a7-9bb5-17d061c5ade0",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "picture.exe",
+      "pattern": "[file:name = 'picture.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e03dea56-3cff-5063-ad0f-908781a2ee1b",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "setup.cab",
+      "pattern": "[file:name = 'setup.cab']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--28a65628-1168-5291-a18c-b2f1e8f04e1f",
       "created": "2019-05-16T00:00:00.000Z",
       "modified": "2019-05-16T00:00:00.000Z",
       "name": "tgbabcrfv.1apps.com",
       "pattern": "[domain-name:value = 'tgbabcrfv.1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0dbc61e-5873-5054-80ca-9f247bf8bc3b",
+      "created": "2019-05-16T00:00:00.000Z",
+      "modified": "2019-05-16T00:00:00.000Z",
+      "name": "victory.exe",
+      "pattern": "[file:name = 'victory.exe']",
       "pattern_type": "stix",
       "valid_from": "2019-05-16T00:00:00.000Z"
     },

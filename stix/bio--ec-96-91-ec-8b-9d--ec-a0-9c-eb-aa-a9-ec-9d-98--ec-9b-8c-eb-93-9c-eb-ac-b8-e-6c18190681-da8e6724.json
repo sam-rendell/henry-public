@@ -12,9 +12,46 @@
       "published": "2021-08-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--5908a16b-7af2-5781-b48b-c77ca27a62f5",
+        "indicator--5a7d3b5a-eafd-5dbf-8d18-c1860366f72e",
+        "indicator--24d9e272-5fd4-58cd-961c-a3164082f7d3",
         "indicator--fa360924-85bc-5be1-8733-57b8a4fa5899",
+        "indicator--5ce50ebb-7ee6-5a19-9449-19a2d73865c1",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5908a16b-7af2-5781-b48b-c77ca27a62f5",
+      "created": "2021-08-03T00:00:00.000Z",
+      "modified": "2021-08-03T00:00:00.000Z",
+      "name": "BIO.dotm",
+      "pattern": "[file:name = 'BIO.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a7d3b5a-eafd-5dbf-8d18-c1860366f72e",
+      "created": "2021-08-03T00:00:00.000Z",
+      "modified": "2021-08-03T00:00:00.000Z",
+      "name": "http://jupit.getenjoyment.net/Package/2",
+      "pattern": "[url:value = 'http://jupit.getenjoyment.net/Package/2']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24d9e272-5fd4-58cd-961c-a3164082f7d3",
+      "created": "2021-08-03T00:00:00.000Z",
+      "modified": "2021-08-03T00:00:00.000Z",
+      "name": "http://zenma.getenjoyment.net/ja/ng.txt",
+      "pattern": "[url:value = 'http://zenma.getenjoyment.net/ja/ng.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-03T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +61,17 @@
       "modified": "2021-08-03T00:00:00.000Z",
       "name": "jupit.getenjoyment.net",
       "pattern": "[domain-name:value = 'jupit.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ce50ebb-7ee6-5a19-9449-19a2d73865c1",
+      "created": "2021-08-03T00:00:00.000Z",
+      "modified": "2021-08-03T00:00:00.000Z",
+      "name": "zenma.getenjoyment.net",
+      "pattern": "[domain-name:value = 'zenma.getenjoyment.net']",
       "pattern_type": "stix",
       "valid_from": "2021-08-03T00:00:00.000Z"
     },

@@ -12,8 +12,32 @@
       "published": "2025-02-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--c1d76b7b-540c-5857-8401-3db7be83dcb6",
+        "indicator--034f7fb9-1c1a-5a03-b192-62f1ac104a4a",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1d76b7b-540c-5857-8401-3db7be83dcb6",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "SumatraPDF.exe",
+      "pattern": "[file:name = 'SumatraPDF.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--034f7fb9-1c1a-5a03-b192-62f1ac104a4a",
+      "created": "2025-02-16T00:00:00.000Z",
+      "modified": "2025-02-16T00:00:00.000Z",
+      "name": "libmupdf.dll",
+      "pattern": "[file:name = 'libmupdf.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-16T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

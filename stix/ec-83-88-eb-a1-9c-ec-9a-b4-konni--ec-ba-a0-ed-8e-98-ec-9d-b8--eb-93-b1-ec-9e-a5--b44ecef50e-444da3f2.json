@@ -12,8 +12,20 @@
       "published": "2018-10-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--9a89ece2-5e60-5d92-bbd6-07fdd000ce20",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a89ece2-5e60-5d92-bbd6-07fdd000ce20",
+      "created": "2018-10-18T00:00:00.000Z",
+      "modified": "2018-10-18T00:00:00.000Z",
+      "name": "happy.exe",
+      "pattern": "[file:name = 'happy.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-10-18T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

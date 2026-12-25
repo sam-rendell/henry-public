@@ -11,7 +11,80 @@
       "name": "Disrupting the Mercado Bitcoin Attack: How Chainalysis Led the Freeze of Nearly $10M in Stolen Funds",
       "published": "2026-11-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4a49dbfd-fdf1-5ced-96ae-57e187aeb1e8" ]
+      "object_refs": [
+        "indicator--14223795-06f8-5f70-a792-2bae2ea7e249",
+        "indicator--eebe8834-3a4d-51fb-9694-d73c857f3929",
+        "indicator--691da29a-caca-52cc-965c-f77d1adc0c3a",
+        "indicator--401bc0c6-be74-5bfc-a6e7-b9ed8b69f69d",
+        "indicator--afd32db3-2e51-5178-897f-2cb16bf492e8",
+        "indicator--4b5641df-4dcb-555d-bd9d-ed2c3e92b3c8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14223795-06f8-5f70-a792-2bae2ea7e249",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "0bcc244d2f3a2e72696b0a0467d4e5009b3f21bc",
+      "pattern": "[file:hashes.'SHA-1' = '0bcc244d2f3a2e72696b0a0467d4e5009b3f21bc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eebe8834-3a4d-51fb-9694-d73c857f3929",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "271bff28f96c354e6318400d7099082a486af162de0fa2fccff03867baa517a7",
+      "pattern": "[file:hashes.'SHA-256' = '271bff28f96c354e6318400d7099082a486af162de0fa2fccff03867baa517a7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--691da29a-caca-52cc-965c-f77d1adc0c3a",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "55ce8d21a42662ed9c696cc1864282e5cc07603f",
+      "pattern": "[file:hashes.'SHA-1' = '55ce8d21a42662ed9c696cc1864282e5cc07603f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--401bc0c6-be74-5bfc-a6e7-b9ed8b69f69d",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "935bd565262ee66174503be4f676100916aaace0ff01585a1629a2966c3a6a97",
+      "pattern": "[file:hashes.'SHA-256' = '935bd565262ee66174503be4f676100916aaace0ff01585a1629a2966c3a6a97']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--afd32db3-2e51-5178-897f-2cb16bf492e8",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "a77685d418aae14df830d776488fbc5a",
+      "pattern": "[file:hashes.MD5 = 'a77685d418aae14df830d776488fbc5a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b5641df-4dcb-555d-bd9d-ed2c3e92b3c8",
+      "created": "2026-11-02T00:00:00.000Z",
+      "modified": "2026-11-02T00:00:00.000Z",
+      "name": "b5937eb378654b6c49ade6d63e2f95a9",
+      "pattern": "[file:hashes.MD5 = 'b5937eb378654b6c49ade6d63e2f95a9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-02T00:00:00.000Z"
     }
   ]
 }

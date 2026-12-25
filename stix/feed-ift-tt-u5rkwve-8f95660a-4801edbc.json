@@ -11,7 +11,32 @@
       "name": "Moodle 2nd Order Sqli – muffSec",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8c29051f-775a-51e8-a2f8-43feda6fca6c" ]
+      "object_refs": [
+        "indicator--5e526378-dd23-5ad3-8bcd-6e8b1e4a0a7f",
+        "indicator--807d9241-cc40-5066-9b7a-b927b5b2701d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e526378-dd23-5ad3-8bcd-6e8b1e4a0a7f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "award_criteria_profile.php",
+      "pattern": "[file:name = 'award_criteria_profile.php']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--807d9241-cc40-5066-9b7a-b927b5b2701d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "moodle-tamper.py",
+      "pattern": "[file:name = 'moodle-tamper.py']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

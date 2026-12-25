@@ -15,6 +15,7 @@
         "indicator--ba61c0de-8ed3-54c7-a4dc-6a39c42502b3",
         "indicator--d151aa08-150f-56eb-a74d-2d6ea311b967",
         "indicator--a9e70de7-f108-5f1e-83f7-8b684fd32e84",
+        "indicator--6615cbbf-c16a-542d-aa3f-2f8146f417de",
         "indicator--a4468006-c213-53af-af1b-e759e511c4ba",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
@@ -49,6 +50,17 @@
       "modified": "2023-03-03T00:00:00.000Z",
       "name": "http://shacc.kr/skin/product/1.html",
       "pattern": "[url:value = 'http://shacc.kr/skin/product/1.html']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6615cbbf-c16a-542d-aa3f-2f8146f417de",
+      "created": "2023-03-03T00:00:00.000Z",
+      "modified": "2023-03-03T00:00:00.000Z",
+      "name": "http://shacc.kr/skin/product/mid.php?R=[BASE64",
+      "pattern": "[url:value = 'http://shacc.kr/skin/product/mid.php?R=[BASE64']",
       "pattern_type": "stix",
       "valid_from": "2023-03-03T00:00:00.000Z"
     },

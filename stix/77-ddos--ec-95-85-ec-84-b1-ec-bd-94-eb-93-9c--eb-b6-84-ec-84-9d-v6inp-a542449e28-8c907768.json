@@ -11,7 +11,56 @@
       "name": "7.7 DDoS malware analysis",
       "published": "2009-07-09T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--76a83b09-5f4c-5ffa-bf03-d8777c2b0e55" ]
+      "object_refs": [
+        "indicator--393f8fa6-2e6a-5d37-b07f-b26b8c247acf",
+        "indicator--d6428aeb-6869-50a1-b32d-a502540cd877",
+        "indicator--4a1f6c32-8abc-5d10-98a6-44f8aaff9f7c",
+        "indicator--1f22e49c-4fb1-5a57-bfbb-092d06e2c071"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--393f8fa6-2e6a-5d37-b07f-b26b8c247acf",
+      "created": "2009-07-09T00:00:00.000Z",
+      "modified": "2009-07-09T00:00:00.000Z",
+      "name": "65ba85102aaec5daf021f9bfb9cddd16",
+      "pattern": "[file:hashes.MD5 = '65ba85102aaec5daf021f9bfb9cddd16']",
+      "pattern_type": "stix",
+      "valid_from": "2009-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6428aeb-6869-50a1-b32d-a502540cd877",
+      "created": "2009-07-09T00:00:00.000Z",
+      "modified": "2009-07-09T00:00:00.000Z",
+      "name": "7c6c89b7a7c31bcb492a581dfb6c52d09dffca9107b8fd25991c708a0069625f",
+      "pattern": "[file:hashes.'SHA-256' = '7c6c89b7a7c31bcb492a581dfb6c52d09dffca9107b8fd25991c708a0069625f']",
+      "pattern_type": "stix",
+      "valid_from": "2009-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a1f6c32-8abc-5d10-98a6-44f8aaff9f7c",
+      "created": "2009-07-09T00:00:00.000Z",
+      "modified": "2009-07-09T00:00:00.000Z",
+      "name": "bcb69c1bab27f53a0223e255d9b60d87",
+      "pattern": "[file:hashes.MD5 = 'bcb69c1bab27f53a0223e255d9b60d87']",
+      "pattern_type": "stix",
+      "valid_from": "2009-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f22e49c-4fb1-5a57-bfbb-092d06e2c071",
+      "created": "2009-07-09T00:00:00.000Z",
+      "modified": "2009-07-09T00:00:00.000Z",
+      "name": "f9feee6ebbc3dc0d35eea8bf00fc96cf075d59588621b0132b423a4bbf4427d4",
+      "pattern": "[file:hashes.'SHA-256' = 'f9feee6ebbc3dc0d35eea8bf00fc96cf075d59588621b0132b423a4bbf4427d4']",
+      "pattern_type": "stix",
+      "valid_from": "2009-07-09T00:00:00.000Z"
     }
   ]
 }

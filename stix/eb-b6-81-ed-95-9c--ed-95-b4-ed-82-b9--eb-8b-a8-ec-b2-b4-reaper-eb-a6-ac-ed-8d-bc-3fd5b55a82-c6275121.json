@@ -17,7 +17,9 @@
         "indicator--6c832597-7693-5b28-ab87-b36e25d81f8e",
         "indicator--cf48f7c3-a5ee-5a25-8334-17f0f35fc9d1",
         "indicator--45642f86-bb62-5cd6-9ea4-be6eab49f7bd",
+        "indicator--d0c65592-18e0-5a28-8e39-d2b14953ce72",
         "indicator--0c66f6c7-eb22-5b9a-8c06-a9bd319e0fb2",
+        "indicator--8e952228-45c8-565a-8f0d-98eddbed10b4",
         "indicator--5d0fca25-776b-54d1-8790-17b5ce6a4662",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
@@ -81,11 +83,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d0c65592-18e0-5a28-8e39-d2b14953ce72",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "https://naver-file.com/download/list.php?q=e1&18467=41",
+      "pattern": "[url:value = 'https://naver-file.com/download/list.php?q=e1&18467=41']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--0c66f6c7-eb22-5b9a-8c06-a9bd319e0fb2",
       "created": "2023-06-09T00:00:00.000Z",
       "modified": "2023-06-09T00:00:00.000Z",
       "name": "malware.ai",
       "pattern": "[domain-name:value = 'malware.ai']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e952228-45c8-565a-8f0d-98eddbed10b4",
+      "created": "2023-06-09T00:00:00.000Z",
+      "modified": "2023-06-09T00:00:00.000Z",
+      "name": "mfc100.dll",
+      "pattern": "[file:name = 'mfc100.dll']",
       "pattern_type": "stix",
       "valid_from": "2023-06-09T00:00:00.000Z"
     },

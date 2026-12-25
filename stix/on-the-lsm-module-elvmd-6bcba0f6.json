@@ -12,9 +12,69 @@
       "published": "2024-10-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--00fa7f08-4e3b-56ad-a7f7-baa8b5164bff",
+        "indicator--730f0448-e5aa-5fb9-807b-e0c5cb134641",
+        "indicator--dd34fd92-a267-5ee6-8779-ef7eb10dc5d6",
+        "indicator--7b410b0d-7080-5186-b447-fe7c44c623b0",
+        "indicator--50900467-9697-518c-9d4f-305dda7da2f3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00fa7f08-4e3b-56ad-a7f7-baa8b5164bff",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "allinbits.com",
+      "pattern": "[domain-name:value = 'allinbits.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--730f0448-e5aa-5fb9-807b-e0c5cb134641",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "https://github.com/0xskydb",
+      "pattern": "[url:value = 'https://github.com/0xskydb']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd34fd92-a267-5ee6-8779-ef7eb10dc5d6",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "https://github.com/icafa",
+      "pattern": "[url:value = 'https://github.com/icafa']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b410b0d-7080-5186-b447-fe7c44c623b0",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "https://github.com/iqlusioninc/liquidity-staking-module/commit/faf413d4624af0a6fa8aac2c359d1b1b4f6adbc9",
+      "pattern": "[url:value = 'https://github.com/iqlusioninc/liquidity-staking-module/commit/faf413d4624af0a6fa8aac2c359d1b1b4f6adbc9']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50900467-9697-518c-9d4f-305dda7da2f3",
+      "created": "2024-10-15T00:00:00.000Z",
+      "modified": "2024-10-15T00:00:00.000Z",
+      "name": "https://github.com/ssdbkey",
+      "pattern": "[url:value = 'https://github.com/ssdbkey']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-15T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

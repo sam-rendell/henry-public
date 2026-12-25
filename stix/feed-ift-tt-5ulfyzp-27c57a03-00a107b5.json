@@ -11,7 +11,18 @@
       "name": "Breaking the M365 Copilot Sandbox with ChatMate",
       "published": "2026-08-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e72a4fda-17d6-5fc9-936f-43b293199b54" ]
+      "object_refs": [ "indicator--af7f3fb8-780d-53b4-b876-cb9d549ce65d" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af7f3fb8-780d-53b4-b876-cb9d549ce65d",
+      "created": "2026-08-06T00:00:00.000Z",
+      "modified": "2026-08-06T00:00:00.000Z",
+      "name": "hosts.toml",
+      "pattern": "[file:name = 'hosts.toml']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-06T00:00:00.000Z"
     }
   ]
 }

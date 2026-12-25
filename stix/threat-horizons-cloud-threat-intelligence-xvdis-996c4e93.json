@@ -12,8 +12,32 @@
       "published": "2022-02-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--52b22e5a-4501-5759-9880-4f401ed5fb91",
+        "indicator--6a9035eb-857f-5c84-ac41-35ec4aaa7564",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52b22e5a-4501-5759-9880-4f401ed5fb91",
+      "created": "2022-02-16T00:00:00.000Z",
+      "modified": "2022-02-16T00:00:00.000Z",
+      "name": "ubmi.ing",
+      "pattern": "[domain-name:value = 'ubmi.ing']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a9035eb-857f-5c84-ac41-35ec4aaa7564",
+      "created": "2022-02-16T00:00:00.000Z",
+      "modified": "2022-02-16T00:00:00.000Z",
+      "name": "xempli.es",
+      "pattern": "[domain-name:value = 'xempli.es']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-16T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

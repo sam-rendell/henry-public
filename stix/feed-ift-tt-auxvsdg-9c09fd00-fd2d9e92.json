@@ -11,7 +11,92 @@
       "name": "Shai-Hulud 2.0: the supply chain attack that learned",
       "published": "2025-11-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--cbcedae8-efff-5f8e-8d8e-056bd5ecb309" ]
+      "object_refs": [
+        "indicator--4ddd9908-44ea-5f6b-bddf-f13ac6f599ff",
+        "indicator--96b1fa99-80ac-51f5-8b0c-9831b5ad3a74",
+        "indicator--eb5fcdf4-12e2-500e-b063-4d0e636d7b98",
+        "indicator--b5e4f7e5-359e-5147-8017-48d46a9eb1f8",
+        "indicator--d1dfbdab-58d9-5d79-b53e-5c01a82fc2dd",
+        "indicator--35f1ff02-2af4-55fa-b825-a21b1d64fca2",
+        "indicator--db55275f-0036-5fca-a568-ba66b5619822"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ddd9908-44ea-5f6b-bddf-f13ac6f599ff",
+      "created": "2025-11-27T00:00:00.000Z",
+      "modified": "2025-11-27T00:00:00.000Z",
+      "name": "actionsSecrets.json",
+      "pattern": "[file:name = 'actionsSecrets.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96b1fa99-80ac-51f5-8b0c-9831b5ad3a74",
+      "created": "2025-11-27T00:00:00.000Z",
+      "modified": "2025-11-27T00:00:00.000Z",
+      "name": "cloud.json",
+      "pattern": "[file:name = 'cloud.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb5fcdf4-12e2-500e-b063-4d0e636d7b98",
+      "created": "2025-11-27T00:00:00.000Z",
+      "modified": "2025-11-27T00:00:00.000Z",
+      "name": "contents.json",
+      "pattern": "[file:name = 'contents.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5e4f7e5-359e-5147-8017-48d46a9eb1f8",
+      "created": "2025-11-27T00:00:00.000Z",
+      "modified": "2025-11-27T00:00:00.000Z",
+      "name": "environment.json",
+      "pattern": "[file:name = 'environment.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1dfbdab-58d9-5d79-b53e-5c01a82fc2dd",
+      "created": "2025-11-27T00:00:00.000Z",
+      "modified": "2025-11-27T00:00:00.000Z",
+      "name": "post-obfuscate.js",
+      "pattern": "[file:name = 'post-obfuscate.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35f1ff02-2af4-55fa-b825-a21b1d64fca2",
+      "created": "2025-11-27T00:00:00.000Z",
+      "modified": "2025-11-27T00:00:00.000Z",
+      "name": "setup_bun.js",
+      "pattern": "[file:name = 'setup_bun.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db55275f-0036-5fca-a568-ba66b5619822",
+      "created": "2025-11-27T00:00:00.000Z",
+      "modified": "2025-11-27T00:00:00.000Z",
+      "name": "trufflesecrets.json",
+      "pattern": "[file:name = 'trufflesecrets.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-27T00:00:00.000Z"
     }
   ]
 }

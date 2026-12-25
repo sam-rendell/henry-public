@@ -16,6 +16,9 @@
         "indicator--28163a76-0e04-5bc8-a637-794774a7e3db",
         "indicator--c8022dea-80cb-5cfb-bf95-5da681552330",
         "indicator--5d674ed0-b99f-5139-9478-fe61c2fc8aca",
+        "indicator--2ad05995-45ae-5682-b9f8-4db3b479ffa5",
+        "indicator--8e9802ca-a00d-5dc0-9492-fcfd7dfe883e",
+        "indicator--8b42163a-56f8-5383-aa90-8f7276c90cad",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
@@ -61,6 +64,39 @@
       "modified": "2026-07-15T00:00:00.000Z",
       "name": "453f2de79f5b4bed8d47aaec2d1941f9",
       "pattern": "[file:hashes.MD5 = '453f2de79f5b4bed8d47aaec2d1941f9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ad05995-45ae-5682-b9f8-4db3b479ffa5",
+      "created": "2026-07-15T00:00:00.000Z",
+      "modified": "2026-07-15T00:00:00.000Z",
+      "name": "KKernel.exe",
+      "pattern": "[file:name = 'KKernel.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e9802ca-a00d-5dc0-9492-fcfd7dfe883e",
+      "created": "2026-07-15T00:00:00.000Z",
+      "modified": "2026-07-15T00:00:00.000Z",
+      "name": "debug.log",
+      "pattern": "[file:name = 'debug.log']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b42163a-56f8-5383-aa90-8f7276c90cad",
+      "created": "2026-07-15T00:00:00.000Z",
+      "modified": "2026-07-15T00:00:00.000Z",
+      "name": "sentences.txt",
+      "pattern": "[file:name = 'sentences.txt']",
       "pattern_type": "stix",
       "valid_from": "2026-07-15T00:00:00.000Z"
     },

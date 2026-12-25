@@ -11,7 +11,44 @@
       "name": "CrediX Finance Faces 4.5M Exploit (Exit Scam Analysis)",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--46df67c2-9ce8-58d8-8e66-ac94726f41fb" ]
+      "object_refs": [
+        "indicator--701ce9d6-0960-58d8-a4b9-46da3cb8e847",
+        "indicator--bb123948-d621-54b8-81fa-cc4180891217",
+        "indicator--cd4cfdfd-423d-5113-ad10-09471aaa3e02"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--701ce9d6-0960-58d8-a4b9-46da3cb8e847",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x0cc3520951a2b41281dcc9a0d37ef3f7f139b75675d83ae72e3b8e903334f35e",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x0cc3520951a2b41281dcc9a0d37ef3f7f139b75675d83ae72e3b8e903334f35e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb123948-d621-54b8-81fa-cc4180891217",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x0dd010513f7abb8f9c628dc164a24d953bca09cf",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0dd010513f7abb8f9c628dc164a24d953bca09cf']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd4cfdfd-423d-5113-ad10-09471aaa3e02",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xf321683831be16eed74dfa58b02a37483cec662e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf321683831be16eed74dfa58b02a37483cec662e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

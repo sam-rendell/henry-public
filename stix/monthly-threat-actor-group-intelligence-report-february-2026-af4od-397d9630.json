@@ -12,8 +12,32 @@
       "published": "2026-03-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--5c7fd8ad-38e2-5672-9000-f5864940ea77",
+        "indicator--e66c8ba2-2ce8-5a7a-897f-6e3cc31f7985",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c7fd8ad-38e2-5672-9000-f5864940ea77",
+      "created": "2026-03-16T00:00:00.000Z",
+      "modified": "2026-03-16T00:00:00.000Z",
+      "name": "MeetBisht.iso",
+      "pattern": "[file:name = 'MeetBisht.iso']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e66c8ba2-2ce8-5a7a-897f-6e3cc31f7985",
+      "created": "2026-03-16T00:00:00.000Z",
+      "modified": "2026-03-16T00:00:00.000Z",
+      "name": "windows_api.vbs",
+      "pattern": "[file:name = 'windows_api.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-16T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

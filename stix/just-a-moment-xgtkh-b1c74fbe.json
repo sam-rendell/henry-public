@@ -18,6 +18,13 @@
         "indicator--bfbe4205-7f83-5a3d-8597-29ba044b59dc",
         "indicator--7effae2c-75f7-55fe-aa5a-da939f55f852",
         "indicator--24d0d2c2-2dd6-57e3-8343-de682e4e59f0",
+        "indicator--bd7ebfbe-e6e5-518f-9b89-d0492324f88b",
+        "indicator--5229857f-d788-5ea0-bcf4-d90e3da1b478",
+        "indicator--b843f3d9-1320-5298-b192-357cf8dcda9c",
+        "indicator--1925e524-a5d8-581c-87b6-601437061e7b",
+        "indicator--85dd9594-3e19-52a4-998f-acc1c1673d5e",
+        "indicator--3edb83a0-405b-593c-a341-a2831d2fd673",
+        "indicator--e00900c5-a645-5f21-af4d-2dd257c6ff1a",
         "indicator--9a814165-8a8c-594a-96c9-87fa4d11b2c3",
         "indicator--38db1b73-f841-5bbd-b78c-f0514bb48509",
         "indicator--e9f8828f-9de8-5375-a765-a0e5a43310aa",
@@ -26,6 +33,7 @@
         "indicator--bc29dfeb-cd75-5680-a8e5-d5c607bab54b",
         "indicator--5c99f9c9-4428-582d-a2c8-497be06f31ae",
         "indicator--c5a0bc6a-e6c8-520e-844a-4ed86edb2c69",
+        "indicator--37c4aed5-b3f8-50ce-8d41-ed6fa9132906",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
@@ -93,6 +101,83 @@
       "modified": "2026-03-05T00:00:00.000Z",
       "name": "97fe475a4177de4e55f3791276fb0553f28fcc19d4edb73038c1ad7238ae265f",
       "pattern": "[file:hashes.'SHA-256' = '97fe475a4177de4e55f3791276fb0553f28fcc19d4edb73038c1ad7238ae265f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd7ebfbe-e6e5-518f-9b89-d0492324f88b",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "CDriver.ChAudioFixer",
+      "pattern": "[file:name = 'CDriver.ChAudioFixer']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5229857f-d788-5ea0-bcf4-d90e3da1b478",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "ChAudioFixer.debug.dylib",
+      "pattern": "[file:name = 'ChAudioFixer.debug.dylib']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b843f3d9-1320-5298-b192-357cf8dcda9c",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "DrivFixerNow.app",
+      "pattern": "[file:name = 'DrivFixerNow.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1925e524-a5d8-581c-87b6-601437061e7b",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "Update.zip",
+      "pattern": "[file:name = 'Update.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85dd9594-3e19-52a4-998f-acc1c1673d5e",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "drivfixer",
+      "pattern": "[file:name = 'drivfixer']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3edb83a0-405b-593c-a341-a2831d2fd673",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "extdata.zip",
+      "pattern": "[file:name = 'extdata.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e00900c5-a645-5f21-af4d-2dd257c6ff1a",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "gather.tar.gz",
+      "pattern": "[file:name = 'gather.tar.gz']",
       "pattern_type": "stix",
       "valid_from": "2026-03-05T00:00:00.000Z"
     },
@@ -181,6 +266,17 @@
       "modified": "2026-03-05T00:00:00.000Z",
       "name": "kit-haus.net",
       "pattern": "[domain-name:value = 'kit-haus.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37c4aed5-b3f8-50ce-8d41-ed6fa9132906",
+      "created": "2026-03-05T00:00:00.000Z",
+      "modified": "2026-03-05T00:00:00.000Z",
+      "name": "macpatch.sh",
+      "pattern": "[domain-name:value = 'macpatch.sh']",
       "pattern_type": "stix",
       "valid_from": "2026-03-05T00:00:00.000Z"
     },

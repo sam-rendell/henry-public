@@ -11,7 +11,188 @@
       "name": "Threat Intelligence｜From Python to Bun: Cross-Runtime Attack Chain Analysis of the Shai-Hulud Hades…",
       "published": "2026-06-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--087cb1e0-d611-56dc-965a-bb488878aaf8" ]
+      "object_refs": [
+        "indicator--13615c3d-2a4f-5563-b40a-955926c7e317",
+        "indicator--cdebc40f-b3a7-55e3-aa93-da4e645cd0e5",
+        "indicator--06470935-b517-5cf4-b996-9083bc22ff26",
+        "indicator--8f063176-3f2f-51df-a5aa-a98b121e002d",
+        "indicator--ddfef871-e0b3-5481-b31c-1ddda93d7161",
+        "indicator--3ac81201-a50f-54d2-9a53-9f100ce648c5",
+        "indicator--6fe9459a-40fe-5e27-8d64-0e4ec8ac0d14",
+        "indicator--fac3ff0f-6bf9-51e2-9542-a32a6b83e7ea",
+        "indicator--4e779a60-b8eb-55f7-9063-96b2fbdefa00",
+        "indicator--54e283ea-49b1-5ea6-898f-3cac0d47412d",
+        "indicator--73631eac-3413-5b59-8150-4ea70df1940d",
+        "indicator--3d5225aa-c92a-5ef6-ae41-716833639e8e",
+        "indicator--caa798e1-6a1b-52e9-97ad-f4ab086bc5eb",
+        "indicator--bec4b359-112d-53c3-918b-13d40a2ca0ba",
+        "indicator--c14ea74e-8680-583d-b54a-aac051d69ce7"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13615c3d-2a4f-5563-b40a-955926c7e317",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": ".npmrc",
+      "pattern": "[file:name = '.npmrc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cdebc40f-b3a7-55e3-aa93-da4e645cd0e5",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "372776448fcd2f38a937fd9de60625c0",
+      "pattern": "[file:hashes.MD5 = '372776448fcd2f38a937fd9de60625c0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06470935-b517-5cf4-b996-9083bc22ff26",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "4154c95b4b96481cc85e89ac644f422a",
+      "pattern": "[file:hashes.MD5 = '4154c95b4b96481cc85e89ac644f422a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f063176-3f2f-51df-a5aa-a98b121e002d",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "5f61956f8827a84977cd3501a4e1caea12b39bf5",
+      "pattern": "[file:hashes.'SHA-1' = '5f61956f8827a84977cd3501a4e1caea12b39bf5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddfef871-e0b3-5481-b31c-1ddda93d7161",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "99249a99a1a7c705622d2cd1c55b93f0ccce0c99",
+      "pattern": "[file:hashes.'SHA-1' = '99249a99a1a7c705622d2cd1c55b93f0ccce0c99']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ac81201-a50f-54d2-9a53-9f100ce648c5",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "_index.js",
+      "pattern": "[file:name = '_index.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fe9459a-40fe-5e27-8d64-0e4ec8ac0d14",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "bramin-0.0.4-py3-none-any.whl",
+      "pattern": "[file:name = 'bramin-0.0.4-py3-none-any.whl']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fac3ff0f-6bf9-51e2-9542-a32a6b83e7ea",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "bramin-setup.pth",
+      "pattern": "[file:name = 'bramin-setup.pth']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e779a60-b8eb-55f7-9063-96b2fbdefa00",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "ce8ceb71a012b5d44e2241fb44fe269c6233f03f0586b15c833d4904cc30f3ba",
+      "pattern": "[file:hashes.'SHA-256' = 'ce8ceb71a012b5d44e2241fb44fe269c6233f03f0586b15c833d4904cc30f3ba']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54e283ea-49b1-5ea6-898f-3cac0d47412d",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "d85f876a32f9b60370b107daddebf4911eec6caecd65db7a6aa870b11fd30cbf",
+      "pattern": "[file:hashes.'SHA-256' = 'd85f876a32f9b60370b107daddebf4911eec6caecd65db7a6aa870b11fd30cbf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73631eac-3413-5b59-8150-4ea70df1940d",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "format-results.txt",
+      "pattern": "[file:name = 'format-results.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d5225aa-c92a-5ef6-ae41-716833639e8e",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "openai-setup.pth",
+      "pattern": "[file:name = 'openai-setup.pth']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--caa798e1-6a1b-52e9-97ad-f4ab086bc5eb",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "openai_mcp-2.41.2-py3-none-any.whl",
+      "pattern": "[file:name = 'openai_mcp-2.41.2-py3-none-any.whl']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bec4b359-112d-53c3-918b-13d40a2ca0ba",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "openai_mcp-setup.pth",
+      "pattern": "[file:name = 'openai_mcp-setup.pth']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c14ea74e-8680-583d-b54a-aac051d69ce7",
+      "created": "2026-06-12T00:00:00.000Z",
+      "modified": "2026-06-12T00:00:00.000Z",
+      "name": "to.api.aws",
+      "pattern": "[domain-name:value = 'to.api.aws']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-12T00:00:00.000Z"
     }
   ]
 }

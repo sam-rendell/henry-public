@@ -12,11 +12,61 @@
       "published": "2020-07-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b76337bb-3ba8-56a8-910d-9f3da182b9e6",
+        "indicator--20b9e08d-ced3-523f-9f43-59c8a9faec7b",
+        "indicator--cbd72e98-528e-5b60-a297-8717b0491e29",
+        "indicator--98bf326a-a9d5-5311-abee-08c02662ec45",
         "indicator--1aea8a7b-3521-551a-8284-277148b19e72",
         "indicator--67d64076-ae74-5bc2-9589-c583263c8ae2",
         "indicator--f7992b30-46b6-5e8e-a3c0-e1304271e206",
+        "indicator--e770f0a0-62d6-580e-b0f5-b74f5eafa449",
+        "indicator--5f3340ef-8953-50bb-8b2b-a29f3d13da9f",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b76337bb-3ba8-56a8-910d-9f3da182b9e6",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "HimTray.exe",
+      "pattern": "[file:name = 'HimTray.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20b9e08d-ced3-523f-9f43-59c8a9faec7b",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "HncCommTCP.exe",
+      "pattern": "[file:name = 'HncCommTCP.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbd72e98-528e-5b60-a297-8717b0491e29",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "a_4aff.bat",
+      "pattern": "[file:name = 'a_4aff.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98bf326a-a9d5-5311-abee-08c02662ec45",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "gbb.exe",
+      "pattern": "[file:name = 'gbb.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -48,6 +98,28 @@
       "modified": "2020-07-03T00:00:00.000Z",
       "name": "lovelovelove.atwebpages.com",
       "pattern": "[domain-name:value = 'lovelovelove.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e770f0a0-62d6-580e-b0f5-b74f5eafa449",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "userinit.exe",
+      "pattern": "[file:name = 'userinit.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5f3340ef-8953-50bb-8b2b-a29f3d13da9f",
+      "created": "2020-07-03T00:00:00.000Z",
+      "modified": "2020-07-03T00:00:00.000Z",
+      "name": "zyx.dll",
+      "pattern": "[file:name = 'zyx.dll']",
       "pattern_type": "stix",
       "valid_from": "2020-07-03T00:00:00.000Z"
     },

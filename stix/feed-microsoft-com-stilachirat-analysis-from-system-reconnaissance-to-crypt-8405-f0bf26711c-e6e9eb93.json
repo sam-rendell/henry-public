@@ -12,8 +12,68 @@
       "published": "2025-03-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--8fafa654-c4c0-5d6c-8c59-83e4f61f7589",
+        "indicator--8d1e0aae-2b72-58ac-8ff0-39ce8c2c7799",
+        "indicator--de2250b7-d641-5d39-bfeb-6c52029430ad",
+        "indicator--bd99c414-f69b-58f6-b3ca-2aba0212fa0f",
+        "indicator--f9d2e9dd-b96d-5cc2-8d43-aa69b53141bc",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fafa654-c4c0-5d6c-8c59-83e4f61f7589",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "194.195.89.47",
+      "pattern": "[ipv4-addr:value = '194.195.89.47']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d1e0aae-2b72-58ac-8ff0-39ce8c2c7799",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "394743dd67eb018b02e069e915f64417bc1cd8b33e139b92240a8cf45ce10fcb",
+      "pattern": "[file:hashes.'SHA-256' = '394743dd67eb018b02e069e915f64417bc1cd8b33e139b92240a8cf45ce10fcb']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de2250b7-d641-5d39-bfeb-6c52029430ad",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "WWStartupCtrl64.dll",
+      "pattern": "[file:name = 'WWStartupCtrl64.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd99c414-f69b-58f6-b3ca-2aba0212fa0f",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "app.95560.cc",
+      "pattern": "[domain-name:value = 'app.95560.cc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9d2e9dd-b96d-5cc2-8d43-aa69b53141bc",
+      "created": "2025-03-17T00:00:00.000Z",
+      "modified": "2025-03-17T00:00:00.000Z",
+      "name": "tcpview.exe",
+      "pattern": "[file:name = 'tcpview.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-17T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -18,9 +18,10 @@
         "indicator--311f4706-1bcc-53eb-9c8d-0dd876a9aae5",
         "indicator--bf21dc59-bcbf-53e0-a482-95c4ba001011",
         "indicator--544be4d5-687e-50ca-b9f7-f737ce424007",
+        "indicator--5da9b50e-bfb8-5caf-bc83-7eba599fdab9",
         "indicator--352f28d9-c5b9-577c-b284-0bf01d49c388",
         "indicator--e4031a0e-5546-5cc2-aef2-5d7e41627230",
-        "indicator--dd36640c-b1ea-54c2-a7da-e9d2ff529520",
+        "indicator--06835ae0-ee54-5f7e-9ba1-6138aef1bbea",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -93,6 +94,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--5da9b50e-bfb8-5caf-bc83-7eba599fdab9",
+      "created": "2024-08-14T00:00:00.000Z",
+      "modified": "2024-08-14T00:00:00.000Z",
+      "name": "NewAct.dat",
+      "pattern": "[file:name = 'NewAct.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--352f28d9-c5b9-577c-b284-0bf01d49c388",
       "created": "2024-08-14T00:00:00.000Z",
       "modified": "2024-08-14T00:00:00.000Z",
@@ -115,11 +127,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--dd36640c-b1ea-54c2-a7da-e9d2ff529520",
+      "id": "indicator--06835ae0-ee54-5f7e-9ba1-6138aef1bbea",
       "created": "2024-08-14T00:00:00.000Z",
       "modified": "2024-08-14T00:00:00.000Z",
-      "name": "http://antichrist.or.kr/data/cheditor/dir1/F.php",
-      "pattern": "[url:value = 'http://antichrist.or.kr/data/cheditor/dir1/F.php']",
+      "name": "http://antichrist.or.kr/data/cheditor/dir1/f.php",
+      "pattern": "[url:value = 'http://antichrist.or.kr/data/cheditor/dir1/f.php']",
       "pattern_type": "stix",
       "valid_from": "2024-08-14T00:00:00.000Z"
     },

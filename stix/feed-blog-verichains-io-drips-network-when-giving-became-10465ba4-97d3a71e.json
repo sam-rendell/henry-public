@@ -11,7 +11,80 @@
       "name": "Drips Network: When Giving Became Receiving",
       "published": "2026-07-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--07221174-a19d-53db-896f-c2c91f2e5e62" ]
+      "object_refs": [
+        "indicator--05ddfac7-4f76-505d-871c-89f9be8caf0f",
+        "indicator--8415f86c-6239-5163-bfca-157b592c8ccb",
+        "indicator--4f9e5ab7-e615-5410-93d0-15ebaed586ba",
+        "indicator--4e263b84-a292-5c78-9cc4-dbdf9d864f2d",
+        "indicator--3b6bdb17-924f-599b-8f3f-899650d0948c",
+        "indicator--f6e9b876-a73d-5f94-802f-b3b76abd70e8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05ddfac7-4f76-505d-871c-89f9be8caf0f",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "0x00c64b5a926ba1fcec30efad88c344c619f54f12",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x00c64b5a926ba1fcec30efad88c344c619f54f12']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8415f86c-6239-5163-bfca-157b592c8ccb",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "0x73043143e0a6418cc45d82d4505b096b802fd365",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x73043143e0a6418cc45d82d4505b096b802fd365']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f9e5ab7-e615-5410-93d0-15ebaed586ba",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "0x84da7a5e2315eb798f04b75554aeb15047269cce",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x84da7a5e2315eb798f04b75554aeb15047269cce']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e263b84-a292-5c78-9cc4-dbdf9d864f2d",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "0x8d321e80487356c846f34456d31ce761776ef697",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8d321e80487356c846f34456d31ce761776ef697']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b6bdb17-924f-599b-8f3f-899650d0948c",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "0xc38a6e2259a85ced94238a0b0a49697992f2a6b8140c28f3fd2343d3d8434130",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xc38a6e2259a85ced94238a0b0a49697992f2a6b8140c28f3fd2343d3d8434130']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6e9b876-a73d-5f94-802f-b3b76abd70e8",
+      "created": "2026-07-24T00:00:00.000Z",
+      "modified": "2026-07-24T00:00:00.000Z",
+      "name": "0xf9bbb2df44cfe46e501cf91c99b2f8fef9d9d44a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf9bbb2df44cfe46e501cf91c99b2f8fef9d9d44a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-24T00:00:00.000Z"
     }
   ]
 }

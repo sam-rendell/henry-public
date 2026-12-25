@@ -11,7 +11,56 @@
       "name": "GitHub - xairy/lights-out: Tools for controlling webcam LED on ThinkPad X230",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--095ec743-993d-5501-b480-84315bb88815" ]
+      "object_refs": [
+        "indicator--c70883b0-5002-52a6-a845-b482dc8857a4",
+        "indicator--68adaa1c-b8b3-5820-8014-6820aacaec4a",
+        "indicator--eac28b7c-2b0f-5104-950b-726f58fe1a62",
+        "indicator--843fab3d-7f0a-5ade-86c0-114c7ca75741"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c70883b0-5002-52a6-a845-b482dc8857a4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "fetch.py",
+      "pattern": "[file:name = 'fetch.py']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68adaa1c-b8b3-5820-8014-6820aacaec4a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "led.py",
+      "pattern": "[file:name = 'led.py']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eac28b7c-2b0f-5104-950b-726f58fe1a62",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "patch_srom.py",
+      "pattern": "[file:name = 'patch_srom.py']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--843fab3d-7f0a-5ade-86c0-114c7ca75741",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "srom.py",
+      "pattern": "[file:name = 'srom.py']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -12,9 +12,21 @@
       "published": "2024-07-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--010af5a1-8bd1-5987-9969-c2dce22d2ba0",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--010af5a1-8bd1-5987-9969-c2dce22d2ba0",
+      "created": "2024-07-28T00:00:00.000Z",
+      "modified": "2024-07-28T00:00:00.000Z",
+      "name": "https://wrx.gg/raa",
+      "pattern": "[url:value = 'https://wrx.gg/raa']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-28T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

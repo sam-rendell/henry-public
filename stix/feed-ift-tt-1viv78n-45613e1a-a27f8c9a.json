@@ -11,7 +11,80 @@
       "name": "Dissecting Npm Malware: Five Packages And Their Evil Install Scripts",
       "published": "2023-04-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7a16fd1b-7792-5843-bf39-08799428d95a" ]
+      "object_refs": [
+        "indicator--6c423ad9-c9b5-50f6-839f-d75fe8582858",
+        "indicator--f0dfe56c-17e5-5717-a6f0-582b5d150b00",
+        "indicator--bf50f7a4-a021-5701-8d2d-b86ab2930a64",
+        "indicator--f204e55e-404c-55ee-96c4-9e8fbcf74dfd",
+        "indicator--aeb3fc97-c558-507f-ae51-fcf3131818a6",
+        "indicator--99e1fd6b-2de1-5d4e-b5e2-deedf4ec1c71"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c423ad9-c9b5-50f6-839f-d75fe8582858",
+      "created": "2023-04-15T00:00:00.000Z",
+      "modified": "2023-04-15T00:00:00.000Z",
+      "name": ".vim.hint",
+      "pattern": "[file:name = '.vim.hint']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0dfe56c-17e5-5717-a6f0-582b5d150b00",
+      "created": "2023-04-15T00:00:00.000Z",
+      "modified": "2023-04-15T00:00:00.000Z",
+      "name": "121.196.214.81",
+      "pattern": "[ipv4-addr:value = '121.196.214.81']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf50f7a4-a021-5701-8d2d-b86ab2930a64",
+      "created": "2023-04-15T00:00:00.000Z",
+      "modified": "2023-04-15T00:00:00.000Z",
+      "name": "https://121.196.214.81:8083/p.py",
+      "pattern": "[url:value = 'https://121.196.214.81:8083/p.py']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f204e55e-404c-55ee-96c4-9e8fbcf74dfd",
+      "created": "2023-04-15T00:00:00.000Z",
+      "modified": "2023-04-15T00:00:00.000Z",
+      "name": "https://www.pkgio.com/.x773/env.json",
+      "pattern": "[url:value = 'https://www.pkgio.com/.x773/env.json']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aeb3fc97-c558-507f-ae51-fcf3131818a6",
+      "created": "2023-04-15T00:00:00.000Z",
+      "modified": "2023-04-15T00:00:00.000Z",
+      "name": "https://www.pkgio.com/.x773/package.json",
+      "pattern": "[url:value = 'https://www.pkgio.com/.x773/package.json']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99e1fd6b-2de1-5d4e-b5e2-deedf4ec1c71",
+      "created": "2023-04-15T00:00:00.000Z",
+      "modified": "2023-04-15T00:00:00.000Z",
+      "name": "www.pkgio.com",
+      "pattern": "[domain-name:value = 'www.pkgio.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-15T00:00:00.000Z"
     }
   ]
 }

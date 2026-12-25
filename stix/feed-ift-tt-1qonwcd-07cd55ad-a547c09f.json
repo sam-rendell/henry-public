@@ -11,7 +11,18 @@
       "name": "Command Injection in the GitHub Pages Build Pipeline",
       "published": "2022-08-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9e6e2a5e-e0ed-5b7e-9d8a-4a9679677629" ]
+      "object_refs": [ "indicator--c52f26f6-454c-578e-ad55-ec220752547f" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c52f26f6-454c-578e-ad55-ec220752547f",
+      "created": "2022-08-25T00:00:00.000Z",
+      "modified": "2022-08-25T00:00:00.000Z",
+      "name": "evil.com",
+      "pattern": "[domain-name:value = 'evil.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-25T00:00:00.000Z"
     }
   ]
 }

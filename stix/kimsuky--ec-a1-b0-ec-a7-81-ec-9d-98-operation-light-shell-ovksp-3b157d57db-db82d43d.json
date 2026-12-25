@@ -12,8 +12,20 @@
       "published": "2021-11-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--1f50a743-2599-5e1b-b436-cedd1d7cb34b",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f50a743-2599-5e1b-b436-cedd1d7cb34b",
+      "created": "2021-11-15T00:00:00.000Z",
+      "modified": "2021-11-15T00:00:00.000Z",
+      "name": "light-shell",
+      "pattern": "[file:name = 'light-shell']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-15T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -11,7 +11,32 @@
       "name": "Harvesting credentials via HTTP Request Smuggling",
       "published": "2021-04-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--47134bd3-ecb8-515c-8427-a7178fa5127e" ]
+      "object_refs": [
+        "indicator--dc405fef-b78a-5b36-86fc-df9f000eef08",
+        "indicator--fb307143-e92c-5225-8af0-eb86f1573589"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc405fef-b78a-5b36-86fc-df9f000eef08",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "hacker.com",
+      "pattern": "[domain-name:value = 'hacker.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb307143-e92c-5225-8af0-eb86f1573589",
+      "created": "2021-04-19T00:00:00.000Z",
+      "modified": "2021-04-19T00:00:00.000Z",
+      "name": "rogue-server.com",
+      "pattern": "[domain-name:value = 'rogue-server.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-04-19T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,92 @@
       "name": "Critical Security Alert: Malicious VSCode Extension \"solidity-macos\" Contains Backdoor",
       "published": "2026-03-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--5dd8306a-ed81-5e68-8ea7-3b1289b7f505" ]
+      "object_refs": [
+        "indicator--09216d0b-8524-58ad-a9b8-068ed7ff91a0",
+        "indicator--e9c300a2-3c1d-59ef-be0b-0f0e3c5c682d",
+        "indicator--57bb3c77-31f8-59d5-a71c-a7c23d0c70ab",
+        "indicator--4cf54d86-3a56-50d6-8756-634d1484af10",
+        "indicator--dc296d8f-0307-5194-8dec-213094e2eaa8",
+        "indicator--79a3d711-474e-5ebc-b583-891219092710",
+        "indicator--065d1f00-da66-5bab-aa62-3686c78677f7"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09216d0b-8524-58ad-a9b8-068ed7ff91a0",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "apple",
+      "pattern": "[file:name = 'apple']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9c300a2-3c1d-59ef-be0b-0f0e3c5c682d",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "cdn.rraghh.com",
+      "pattern": "[domain-name:value = 'cdn.rraghh.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57bb3c77-31f8-59d5-a71c-a7c23d0c70ab",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "fcd398abc51fd16e8bc93ef8d88a23d7dec28081b6dfce4b933020322a610508",
+      "pattern": "[file:hashes.'SHA-256' = 'fcd398abc51fd16e8bc93ef8d88a23d7dec28081b6dfce4b933020322a610508']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4cf54d86-3a56-50d6-8756-634d1484af10",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "https://cdn.rraghh.com/gt/doc",
+      "pattern": "[url:value = 'https://cdn.rraghh.com/gt/doc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc296d8f-0307-5194-8dec-213094e2eaa8",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "https://cdn.rraghh.com/gt/doc.sh",
+      "pattern": "[url:value = 'https://cdn.rraghh.com/gt/doc.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79a3d711-474e-5ebc-b583-891219092710",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "https://rraghh.com/gt/calc.bat",
+      "pattern": "[url:value = 'https://rraghh.com/gt/calc.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--065d1f00-da66-5bab-aa62-3686c78677f7",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "rraghh.com",
+      "pattern": "[domain-name:value = 'rraghh.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
     }
   ]
 }

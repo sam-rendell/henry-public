@@ -12,8 +12,20 @@
       "published": "2024-09-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--c51af240-d972-5838-ac85-3cf3e0253601",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c51af240-d972-5838-ac85-3cf3e0253601",
+      "created": "2024-09-19T00:00:00.000Z",
+      "modified": "2024-09-19T00:00:00.000Z",
+      "name": "TiWorker.exe",
+      "pattern": "[file:name = 'TiWorker.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-19T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

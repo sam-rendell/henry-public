@@ -11,7 +11,80 @@
       "name": "Gnosis Pay breach exposes card details, personal data and crypto wallet information",
       "published": "2026-11-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--64431ed1-76bf-537d-9b07-6043ff511a5e" ]
+      "object_refs": [
+        "indicator--9c5b2169-4cda-515e-92e7-6175a46a999c",
+        "indicator--8208ac06-b2a5-5a6d-b770-1454bef3688f",
+        "indicator--152ad969-c6c7-5812-96b9-64780814e05b",
+        "indicator--e5d532bf-faed-565b-a311-32ec5fe25a5e",
+        "indicator--48711a3d-0e19-5f92-b54f-9bf303e71fa5",
+        "indicator--8e55ee69-0784-5aa0-99ad-bf06ccd437bf"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c5b2169-4cda-515e-92e7-6175a46a999c",
+      "created": "2026-11-06T00:00:00.000Z",
+      "modified": "2026-11-06T00:00:00.000Z",
+      "name": "204db5d173d2fbd262c77a1b61c521a7",
+      "pattern": "[file:hashes.MD5 = '204db5d173d2fbd262c77a1b61c521a7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8208ac06-b2a5-5a6d-b770-1454bef3688f",
+      "created": "2026-11-06T00:00:00.000Z",
+      "modified": "2026-11-06T00:00:00.000Z",
+      "name": "409377416aeab0abeb0ad141887574d1b47e3b29",
+      "pattern": "[file:hashes.'SHA-1' = '409377416aeab0abeb0ad141887574d1b47e3b29']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--152ad969-c6c7-5812-96b9-64780814e05b",
+      "created": "2026-11-06T00:00:00.000Z",
+      "modified": "2026-11-06T00:00:00.000Z",
+      "name": "90cef5b09c2f4ab9e62f66b901a89f1c",
+      "pattern": "[file:hashes.MD5 = '90cef5b09c2f4ab9e62f66b901a89f1c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5d532bf-faed-565b-a311-32ec5fe25a5e",
+      "created": "2026-11-06T00:00:00.000Z",
+      "modified": "2026-11-06T00:00:00.000Z",
+      "name": "92bfd2b799931d9a723988e6602beddb370f3b312d87d375752c336ecc7125bf",
+      "pattern": "[file:hashes.'SHA-256' = '92bfd2b799931d9a723988e6602beddb370f3b312d87d375752c336ecc7125bf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48711a3d-0e19-5f92-b54f-9bf303e71fa5",
+      "created": "2026-11-06T00:00:00.000Z",
+      "modified": "2026-11-06T00:00:00.000Z",
+      "name": "a634e4350ba13aedfe98fabdf9e853b70230e4e5",
+      "pattern": "[file:hashes.'SHA-1' = 'a634e4350ba13aedfe98fabdf9e853b70230e4e5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e55ee69-0784-5aa0-99ad-bf06ccd437bf",
+      "created": "2026-11-06T00:00:00.000Z",
+      "modified": "2026-11-06T00:00:00.000Z",
+      "name": "dd3d75edffb2301f63d49a858cd8bf1d2c837c483ade1762a63f53d20d765508",
+      "pattern": "[file:hashes.'SHA-256' = 'dd3d75edffb2301f63d49a858cd8bf1d2c837c483ade1762a63f53d20d765508']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-06T00:00:00.000Z"
     }
   ]
 }

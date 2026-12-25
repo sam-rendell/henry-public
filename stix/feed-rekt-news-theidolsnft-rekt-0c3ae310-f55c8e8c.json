@@ -11,7 +11,44 @@
       "name": "Rekt - The Idols NFT - Rekt",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0b61cd24-875f-5b9a-8212-26dc14b6e771" ]
+      "object_refs": [
+        "indicator--73ebf548-ee66-506c-89d2-64207227f23f",
+        "indicator--57268219-26fd-5bad-b0bd-3d4bea2e65d4",
+        "indicator--17c74abd-c4eb-5cf6-a8a4-f320ab6d5e88"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73ebf548-ee66-506c-89d2-64207227f23f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x26aba26511874128b2bf075c4d5f801b27a42082c1ce7aa25327f61fa0185981",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x26aba26511874128b2bf075c4d5f801b27a42082c1ce7aa25327f61fa0185981']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57268219-26fd-5bad-b0bd-3d4bea2e65d4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x5e989304b1fb61ea0652db4d0f9476b8882f27191c1f1d2841f8977cb8c5284c",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x5e989304b1fb61ea0652db4d0f9476b8882f27191c1f1d2841f8977cb8c5284c']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17c74abd-c4eb-5cf6-a8a4-f320ab6d5e88",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xe546480138d50bb841b204691c39cc514858d101",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe546480138d50bb841b204691c39cc514858d101']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

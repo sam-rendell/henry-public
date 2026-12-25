@@ -11,7 +11,56 @@
       "name": "Evade Windows Defender Mimikatz detection by patching the amsi.dll",
       "published": "2022-07-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--88965501-03d8-57b2-94c3-029ad861ded2" ]
+      "object_refs": [
+        "indicator--3637af25-1bf2-5c71-a684-b25590fbd9b8",
+        "indicator--03686e3c-5be3-5451-84ea-e95cac59a4c6",
+        "indicator--c799d906-b30e-5971-96af-9d8dbe8ece6a",
+        "indicator--15488cab-9965-5142-81f3-c17460720b03"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3637af25-1bf2-5c71-a684-b25590fbd9b8",
+      "created": "2022-07-31T00:00:00.000Z",
+      "modified": "2022-07-31T00:00:00.000Z",
+      "name": "65ad2f6401724d2f73e7b7721dd28853",
+      "pattern": "[file:hashes.MD5 = '65ad2f6401724d2f73e7b7721dd28853']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03686e3c-5be3-5451-84ea-e95cac59a4c6",
+      "created": "2022-07-31T00:00:00.000Z",
+      "modified": "2022-07-31T00:00:00.000Z",
+      "name": "AMSI_bypass_Reflection.ps1",
+      "pattern": "[file:name = 'AMSI_bypass_Reflection.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c799d906-b30e-5971-96af-9d8dbe8ece6a",
+      "created": "2022-07-31T00:00:00.000Z",
+      "modified": "2022-07-31T00:00:00.000Z",
+      "name": "amsi-bypass.ps1",
+      "pattern": "[file:name = 'amsi-bypass.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15488cab-9965-5142-81f3-c17460720b03",
+      "created": "2022-07-31T00:00:00.000Z",
+      "modified": "2022-07-31T00:00:00.000Z",
+      "name": "launcher.bat",
+      "pattern": "[file:name = 'launcher.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-31T00:00:00.000Z"
     }
   ]
 }

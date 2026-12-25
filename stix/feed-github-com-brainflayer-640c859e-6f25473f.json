@@ -11,7 +11,68 @@
       "name": "GitHub - ryancdotorg/brainflayer: A proof-of-concept cracker for cryptocurrency brainwallets and other low entropy key algorithms.",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e1715a99-16db-5fc5-a92b-a71507462c1e" ]
+      "object_refs": [
+        "indicator--a2d987b2-031d-560b-905d-fa5eec90b604",
+        "indicator--a3809500-6f8b-5d57-ab4d-a62ac68756d1",
+        "indicator--901a2c71-8b2c-52b5-b4c3-5d6b6c6e7585",
+        "indicator--3edc1ad9-d9f4-5211-b97e-9db92ff53b3f",
+        "indicator--b5338f0a-3402-5dda-8b8e-21ebde64d851"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2d987b2-031d-560b-905d-fa5eec90b604",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0000000000000000000000000000000000000000000000000000000000000001",
+      "pattern": "[file:hashes.'SHA-256' = '0000000000000000000000000000000000000000000000000000000000000001']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3809500-6f8b-5d57-ab4d-a62ac68756d1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "example.bin",
+      "pattern": "[file:name = 'example.bin']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--901a2c71-8b2c-52b5-b4c3-5d6b6c6e7585",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "example.blf",
+      "pattern": "[file:name = 'example.blf']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3edc1ad9-d9f4-5211-b97e-9db92ff53b3f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "example.hex",
+      "pattern": "[file:name = 'example.hex']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5338f0a-3402-5dda-8b8e-21ebde64d851",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "phraselist.txt",
+      "pattern": "[file:name = 'phraselist.txt']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

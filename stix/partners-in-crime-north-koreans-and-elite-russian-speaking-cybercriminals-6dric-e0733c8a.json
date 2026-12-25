@@ -12,11 +12,24 @@
       "published": "2020-09-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--e4bc026c-9fdf-5cd7-9577-9d8f883474da",
         "indicator--4dcff9ed-2454-570e-af67-3d5ae10fcfeb",
+        "indicator--5546d126-dfff-5875-9c46-70aea43aecc5",
         "indicator--45828c7d-a4c2-54dd-b78d-af2f1a7438ef",
         "indicator--5072631c-22d4-567b-a4ba-18be5ef774fe",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e4bc026c-9fdf-5cd7-9577-9d8f883474da",
+      "created": "2020-09-16T00:00:00.000Z",
+      "modified": "2020-09-16T00:00:00.000Z",
+      "name": "ApplicationPDF.exe",
+      "pattern": "[file:name = 'ApplicationPDF.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-16T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -26,6 +39,17 @@
       "modified": "2020-09-16T00:00:00.000Z",
       "name": "ecombox.store",
       "pattern": "[domain-name:value = 'ecombox.store']",
+      "pattern_type": "stix",
+      "valid_from": "2020-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5546d126-dfff-5875-9c46-70aea43aecc5",
+      "created": "2020-09-16T00:00:00.000Z",
+      "modified": "2020-09-16T00:00:00.000Z",
+      "name": "evtdiag.exe",
+      "pattern": "[file:name = 'evtdiag.exe']",
       "pattern_type": "stix",
       "valid_from": "2020-09-16T00:00:00.000Z"
     },

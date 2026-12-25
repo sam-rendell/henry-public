@@ -12,12 +12,40 @@
       "published": "2023-01-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--97d5ccb3-b49b-5648-b82c-8723ed9ea411",
+        "indicator--ac096079-1195-566f-b5a3-06e71ecd876f",
         "indicator--a10173d2-1432-5a1c-8a11-fb99df28edec",
+        "indicator--1b86384b-ec76-5da4-9d6e-6af3b6fb1ece",
         "indicator--cf7c2877-265a-5f29-abb2-60da2570ce32",
+        "indicator--e6fb602a-30d5-5c66-a324-5025400eb9db",
+        "indicator--0c34ac70-00bc-5de7-bc09-fe096a1d0d41",
         "indicator--e9064a15-49dd-5aa3-9d72-ec15b89575d0",
+        "indicator--86b06762-d8ee-5ffe-8af0-ed7f6dd0e4d3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97d5ccb3-b49b-5648-b82c-8723ed9ea411",
+      "created": "2023-01-11T00:00:00.000Z",
+      "modified": "2023-01-11T00:00:00.000Z",
+      "name": "10d0ad8268ced4558153c235d0b95fdf",
+      "pattern": "[file:hashes.MD5 = '10d0ad8268ced4558153c235d0b95fdf']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac096079-1195-566f-b5a3-06e71ecd876f",
+      "created": "2023-01-11T00:00:00.000Z",
+      "modified": "2023-01-11T00:00:00.000Z",
+      "name": "3099980ca44cae6a68887bbcb37ac5e6",
+      "pattern": "[file:hashes.MD5 = '3099980ca44cae6a68887bbcb37ac5e6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-11T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -27,6 +55,17 @@
       "modified": "2023-01-11T00:00:00.000Z",
       "name": "4e058e7d9a3a58b5e61205c73f083997a973fde4d1afc6dbadf5d49ed4be88b6",
       "pattern": "[file:hashes.'SHA-256' = '4e058e7d9a3a58b5e61205c73f083997a973fde4d1afc6dbadf5d49ed4be88b6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b86384b-ec76-5da4-9d6e-6af3b6fb1ece",
+      "created": "2023-01-11T00:00:00.000Z",
+      "modified": "2023-01-11T00:00:00.000Z",
+      "name": "90231bdcab5532fec182f0150e001634",
+      "pattern": "[file:hashes.MD5 = '90231bdcab5532fec182f0150e001634']",
       "pattern_type": "stix",
       "valid_from": "2023-01-11T00:00:00.000Z"
     },
@@ -44,11 +83,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--e6fb602a-30d5-5c66-a324-5025400eb9db",
+      "created": "2023-01-11T00:00:00.000Z",
+      "modified": "2023-01-11T00:00:00.000Z",
+      "name": "d71a8f5d20bf54ea9004881dd94a14e2",
+      "pattern": "[file:hashes.MD5 = 'd71a8f5d20bf54ea9004881dd94a14e2']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c34ac70-00bc-5de7-bc09-fe096a1d0d41",
+      "created": "2023-01-11T00:00:00.000Z",
+      "modified": "2023-01-11T00:00:00.000Z",
+      "name": "db5c662750952b87fc9d7e820664acc6",
+      "pattern": "[file:hashes.MD5 = 'db5c662750952b87fc9d7e820664acc6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--e9064a15-49dd-5aa3-9d72-ec15b89575d0",
       "created": "2023-01-11T00:00:00.000Z",
       "modified": "2023-01-11T00:00:00.000Z",
       "name": "droidnation.net",
       "pattern": "[domain-name:value = 'droidnation.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86b06762-d8ee-5ffe-8af0-ed7f6dd0e4d3",
+      "created": "2023-01-11T00:00:00.000Z",
+      "modified": "2023-01-11T00:00:00.000Z",
+      "name": "http://droidnation.net/nation.php",
+      "pattern": "[url:value = 'http://droidnation.net/nation.php']",
       "pattern_type": "stix",
       "valid_from": "2023-01-11T00:00:00.000Z"
     },

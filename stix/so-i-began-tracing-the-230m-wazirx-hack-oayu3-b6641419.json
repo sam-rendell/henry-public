@@ -11,7 +11,116 @@
       "name": "So I began tracing the $230M+ WazirX hack",
       "published": "2024-07-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--723e23f3-8a2b-58e8-8edd-0cfb5e84c12b" ]
+      "object_refs": [
+        "indicator--5c3c5a25-9ca6-5fc1-96ac-258b19690e6b",
+        "indicator--f7f887cd-e44e-5e01-9cf4-bedee29f4673",
+        "indicator--990ef985-0815-5d78-abba-3de223440d8b",
+        "indicator--5a9c104a-e4b0-587a-809e-3e5d31b0ae97",
+        "indicator--8e23112d-d1a2-53c2-9815-6a39a092259c",
+        "indicator--744d2d7a-1000-5dcc-97b1-1c36ce3c8b7e",
+        "indicator--82e29d60-e9bd-5f07-a200-89f2cbeea9f4",
+        "indicator--309c0a58-5bd8-5a19-98b7-cbd179de5f5a",
+        "indicator--24eec96a-5205-57ef-ab9e-b70d0a0161cc"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c3c5a25-9ca6-5fc1-96ac-258b19690e6b",
+      "created": "2024-07-18T00:00:00.000Z",
+      "modified": "2024-07-18T00:00:00.000Z",
+      "name": "0x6eedf92fb92dd68a270c3205e96dccc527728066",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x6eedf92fb92dd68a270c3205e96dccc527728066']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7f887cd-e44e-5e01-9cf4-bedee29f4673",
+      "created": "2024-07-18T00:00:00.000Z",
+      "modified": "2024-07-18T00:00:00.000Z",
+      "name": "0x87c01ca1f56ef3663651b05cd8ebcf133281c5fdd0ef1016f83a16a862c4a235",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x87c01ca1f56ef3663651b05cd8ebcf133281c5fdd0ef1016f83a16a862c4a235']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--990ef985-0815-5d78-abba-3de223440d8b",
+      "created": "2024-07-18T00:00:00.000Z",
+      "modified": "2024-07-18T00:00:00.000Z",
+      "name": "0xa62685d8a8b39920e957e0aaf56d527aec6d65bc9323d3d219e11f44e150e224",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xa62685d8a8b39920e957e0aaf56d527aec6d65bc9323d3d219e11f44e150e224']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a9c104a-e4b0-587a-809e-3e5d31b0ae97",
+      "created": "2024-07-18T00:00:00.000Z",
+      "modified": "2024-07-18T00:00:00.000Z",
+      "name": "0xc2fdc27f98cf02c2da2a180fa35824dc365c63795e7a7ce12ba88c1e06edd4f7",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xc2fdc27f98cf02c2da2a180fa35824dc365c63795e7a7ce12ba88c1e06edd4f7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e23112d-d1a2-53c2-9815-6a39a092259c",
+      "created": "2024-07-18T00:00:00.000Z",
+      "modified": "2024-07-18T00:00:00.000Z",
+      "name": "0xc6873ce725229099caf5ac6078f30f48ec6c7e2e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc6873ce725229099caf5ac6078f30f48ec6c7e2e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--744d2d7a-1000-5dcc-97b1-1c36ce3c8b7e",
+      "created": "2024-07-18T00:00:00.000Z",
+      "modified": "2024-07-18T00:00:00.000Z",
+      "name": "0xe3b4cf64e0fc25fafb10d226984b18addc038879ed77f730abbed4737db6a5fc",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xe3b4cf64e0fc25fafb10d226984b18addc038879ed77f730abbed4737db6a5fc']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82e29d60-e9bd-5f07-a200-89f2cbeea9f4",
+      "created": "2024-07-18T00:00:00.000Z",
+      "modified": "2024-07-18T00:00:00.000Z",
+      "name": "53795dd1629026c2f92a87d5cd2447736f1afc9cae71262f3af9e62a4ac83b92",
+      "pattern": "[file:hashes.'SHA-256' = '53795dd1629026c2f92a87d5cd2447736f1afc9cae71262f3af9e62a4ac83b92']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--309c0a58-5bd8-5a19-98b7-cbd179de5f5a",
+      "created": "2024-07-18T00:00:00.000Z",
+      "modified": "2024-07-18T00:00:00.000Z",
+      "name": "ddfd189125ce88c622ec2453b2e9f2dbe5c5c0931f16e3389eac4976c757e5b9",
+      "pattern": "[file:hashes.'SHA-256' = 'ddfd189125ce88c622ec2453b2e9f2dbe5c5c0931f16e3389eac4976c757e5b9']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24eec96a-5205-57ef-ab9e-b70d0a0161cc",
+      "created": "2024-07-18T00:00:00.000Z",
+      "modified": "2024-07-18T00:00:00.000Z",
+      "name": "download.zip",
+      "pattern": "[domain-name:value = 'download.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-18T00:00:00.000Z"
     }
   ]
 }

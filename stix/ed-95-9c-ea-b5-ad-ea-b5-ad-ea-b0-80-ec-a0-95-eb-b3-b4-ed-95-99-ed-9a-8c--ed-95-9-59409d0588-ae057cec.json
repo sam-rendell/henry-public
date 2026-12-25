@@ -12,8 +12,44 @@
       "published": "2019-11-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d45be70f-785d-5667-87a7-fe65681c91af",
+        "indicator--3ac79bf5-9d81-5c26-a08e-e4aa9bc2e6ac",
+        "indicator--bc9ac34c-b1db-50f5-9b89-57ad17e4d5c3",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d45be70f-785d-5667-87a7-fe65681c91af",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "72fd996d651baaad444ac7664b39f66e1eb030a924fe3544ff7c7d80dff768ea",
+      "pattern": "[file:hashes.'SHA-256' = '72fd996d651baaad444ac7664b39f66e1eb030a924fe3544ff7c7d80dff768ea']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ac79bf5-9d81-5c26-a08e-e4aa9bc2e6ac",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "Zeorder88.0.2.vbs",
+      "pattern": "[file:name = 'Zeorder88.0.2.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc9ac34c-b1db-50f5-9b89-57ad17e4d5c3",
+      "created": "2019-11-18T00:00:00.000Z",
+      "modified": "2019-11-18T00:00:00.000Z",
+      "name": "e232ee98e0777fe589f600aa6e62d967",
+      "pattern": "[file:hashes.MD5 = 'e232ee98e0777fe589f600aa6e62d967']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-18T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

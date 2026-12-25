@@ -11,7 +11,44 @@
       "name": "Liquid Network Incident Analysis",
       "published": "2026-09-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--dc842ba9-3eba-5e4a-9ce8-d81c718ca96c" ]
+      "object_refs": [
+        "indicator--03789a22-44aa-5aaa-8273-22fbfc4dec3e",
+        "indicator--278078bf-efc3-589e-a1d4-da89a56126c1",
+        "indicator--06d6038b-369b-51bf-905a-2de706b259b1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03789a22-44aa-5aaa-8273-22fbfc4dec3e",
+      "created": "2026-09-07T00:00:00.000Z",
+      "modified": "2026-09-07T00:00:00.000Z",
+      "name": "271147100a94f6337b6c3db39b30c92d5b97ed91597307b6f721f73a15187ec5",
+      "pattern": "[file:hashes.'SHA-256' = '271147100a94f6337b6c3db39b30c92d5b97ed91597307b6f721f73a15187ec5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--278078bf-efc3-589e-a1d4-da89a56126c1",
+      "created": "2026-09-07T00:00:00.000Z",
+      "modified": "2026-09-07T00:00:00.000Z",
+      "name": "bc1ql4mfu6aundtkksxklfajs2h3t9nzcd6gyqjlte",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1ql4mfu6aundtkksxklfajs2h3t9nzcd6gyqjlte']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06d6038b-369b-51bf-905a-2de706b259b1",
+      "created": "2026-09-07T00:00:00.000Z",
+      "modified": "2026-09-07T00:00:00.000Z",
+      "name": "f24a4b179b5cc7e88b25a763911f7cbdf2bf45d1d1b5ab611e94461cef0a183f",
+      "pattern": "[file:hashes.'SHA-256' = 'f24a4b179b5cc7e88b25a763911f7cbdf2bf45d1d1b5ab611e94461cef0a183f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-07T00:00:00.000Z"
     }
   ]
 }

@@ -13,14 +13,18 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--511ea5f4-b0c5-560d-a61e-82e6bb3b1460",
+        "indicator--72977593-d2e2-5aca-a276-93aaf8fe114c",
         "indicator--3154824e-766b-50bf-822a-37c838042486",
         "indicator--2509fcb6-ca13-573f-8df5-1e8820873ee6",
         "indicator--00dfa37b-8d61-5102-a4d7-433341d475fe",
         "indicator--62f48668-3d8b-5c83-a0b5-6b5b5062c13c",
+        "indicator--1f00fe50-d435-5da6-ba17-07cff9bc7b52",
         "indicator--ddadeabb-abce-5597-8106-4d3fd704f916",
         "indicator--c6a60049-57a3-5516-aa7a-a8afe53c26e1",
+        "indicator--915e05de-15a5-5c04-b0fe-d35b8a275eb7",
         "indicator--8d9daebf-b5c5-50ad-9983-b7225dbddbe2",
         "indicator--94757d45-5a48-574f-8c0a-793a83a83fe3",
+        "indicator--fd19c5ea-18a6-5fc5-9ec1-06cbc26d2d3a",
         "indicator--818f6d00-ba48-5b70-b269-c25b745e279b",
         "indicator--ae6d38e9-0772-5d5c-a066-156a0996db9f",
         "indicator--8b9a38bf-0e8a-5b35-bd73-11fb6a6cbe04",
@@ -36,6 +40,17 @@
       "modified": "2021-02-17T00:00:00.000Z",
       "name": "022298cf16c0c44d7b01b5de2cf84023",
       "pattern": "[file:hashes.MD5 = '022298cf16c0c44d7b01b5de2cf84023']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72977593-d2e2-5aca-a276-93aaf8fe114c",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "194.36.191.196",
+      "pattern": "[ipv4-addr:value = '194.36.191.196']",
       "pattern_type": "stix",
       "valid_from": "2021-02-17T00:00:00.000Z"
     },
@@ -86,6 +101,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--1f00fe50-d435-5da6-ba17-07cff9bc7b52",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "Ants2Whale.dmg",
+      "pattern": "[file:name = 'Ants2Whale.dmg']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--ddadeabb-abce-5597-8106-4d3fd704f916",
       "created": "2021-02-17T00:00:00.000Z",
       "modified": "2021-02-17T00:00:00.000Z",
@@ -108,6 +134,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--915e05de-15a5-5c04-b0fe-d35b8a275eb7",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "bda62d09606bbf5a0ee17dac06f1f3cfc77919f98e5fc14bd50b4f41f794df521aeced7b0f2a769a89498b7a6cd69be37689dab1652c3c16e7a8b1295c245ffa",
+      "pattern": "[file:hashes.'SHA-512' = 'bda62d09606bbf5a0ee17dac06f1f3cfc77919f98e5fc14bd50b4f41f794df521aeced7b0f2a769a89498b7a6cd69be37689dab1652c3c16e7a8b1295c245ffa']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8d9daebf-b5c5-50ad-9983-b7225dbddbe2",
       "created": "2021-02-17T00:00:00.000Z",
       "modified": "2021-02-17T00:00:00.000Z",
@@ -124,6 +161,17 @@
       "modified": "2021-02-17T00:00:00.000Z",
       "name": "d5ac680e14b013e0624470da7f46e84809d00b59a7544f6a42b110cf0e29254e",
       "pattern": "[file:hashes.'SHA-256' = 'd5ac680e14b013e0624470da7f46e84809d00b59a7544f6a42b110cf0e29254e']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd19c5ea-18a6-5fc5-9ec1-06cbc26d2d3a",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "eb9b518f95658c605b1bb3a548d7bfe630f9bff93b1f84919476377f9aabcd187db28ead9bc504ffd5c982a3985d12708888505f3d70fa5eaa046c5ebf567c31",
+      "pattern": "[file:hashes.'SHA-512' = 'eb9b518f95658c605b1bb3a548d7bfe630f9bff93b1f84919476377f9aabcd187db28ead9bc504ffd5c982a3985d12708888505f3d70fa5eaa046c5ebf567c31']",
       "pattern_type": "stix",
       "valid_from": "2021-02-17T00:00:00.000Z"
     },

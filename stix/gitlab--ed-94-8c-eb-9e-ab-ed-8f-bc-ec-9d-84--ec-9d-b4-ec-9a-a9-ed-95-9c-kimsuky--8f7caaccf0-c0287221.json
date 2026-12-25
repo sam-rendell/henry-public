@@ -13,9 +13,19 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--8086fc97-a611-58e3-b879-55178a55322f",
+        "indicator--e8a1ec35-b97e-54dd-8f4a-5125b9324bcc",
+        "indicator--82c51468-e726-5068-8074-08740aaabc14",
         "indicator--4a122145-81d3-5b9c-94bc-d944bb5e0c7b",
+        "indicator--4156f601-aa03-5c75-96cb-afec435e21e8",
+        "indicator--21cf557a-0658-5c7a-a91d-7d9ed2e0cc7d",
+        "indicator--207f5150-0791-553e-80fd-68404955d8dc",
+        "indicator--ff7612b0-fcd6-523c-a743-765f46d887a8",
+        "indicator--9cd0c829-cbbc-5666-9168-048fec4c6ee4",
+        "indicator--1001fafb-6ad3-561f-8962-1810db507731",
         "indicator--2dfe9358-816f-5f41-9012-980119d6374c",
         "indicator--b97f89e6-19cf-5eca-ac92-0e106adf877e",
+        "indicator--69da3dd5-66f6-5685-a582-8f5446ae6baf",
+        "indicator--45c46bcc-e18c-56a9-83a8-c2bfb192a650",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -33,11 +43,99 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--e8a1ec35-b97e-54dd-8f4a-5125b9324bcc",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "302725413076d1aeaee2d7f2b3692646",
+      "pattern": "[file:hashes.MD5 = '302725413076d1aeaee2d7f2b3692646']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82c51468-e726-5068-8074-08740aaabc14",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "5577fffb5b5acd3771ef9dc696498f1e",
+      "pattern": "[file:hashes.MD5 = '5577fffb5b5acd3771ef9dc696498f1e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--4a122145-81d3-5b9c-94bc-d944bb5e0c7b",
       "created": "2026-04-03T00:00:00.000Z",
       "modified": "2026-04-03T00:00:00.000Z",
       "name": "863f1405a190e2d87f06c5a9383b91b660bf4a0cd1b7c1c4987a071ee1c7dbb1",
       "pattern": "[file:hashes.'SHA-256' = '863f1405a190e2d87f06c5a9383b91b660bf4a0cd1b7c1c4987a071ee1c7dbb1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4156f601-aa03-5c75-96cb-afec435e21e8",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "Yahoo.jse",
+      "pattern": "[file:name = 'Yahoo.jse']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21cf557a-0658-5c7a-a91d-7d9ed2e0cc7d",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "Yahoo.rtf",
+      "pattern": "[file:name = 'Yahoo.rtf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--207f5150-0791-553e-80fd-68404955d8dc",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "ajobcall.txt",
+      "pattern": "[file:name = 'ajobcall.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff7612b0-fcd6-523c-a743-765f46d887a8",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "docx.pdf",
+      "pattern": "[file:name = 'docx.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9cd0c829-cbbc-5666-9168-048fec4c6ee4",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "facebook.ps1",
+      "pattern": "[file:name = 'facebook.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1001fafb-6ad3-561f-8962-1810db507731",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "firefox.ps1",
+      "pattern": "[file:name = 'firefox.ps1']",
       "pattern_type": "stix",
       "valid_from": "2026-04-03T00:00:00.000Z"
     },
@@ -60,6 +158,28 @@
       "modified": "2026-04-03T00:00:00.000Z",
       "name": "https://gitlab.com/kevin-group5101713/ri/hifer",
       "pattern": "[url:value = 'https://gitlab.com/kevin-group5101713/ri/hifer']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69da3dd5-66f6-5685-a582-8f5446ae6baf",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "news.ps1",
+      "pattern": "[file:name = 'news.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45c46bcc-e18c-56a9-83a8-c2bfb192a650",
+      "created": "2026-04-03T00:00:00.000Z",
+      "modified": "2026-04-03T00:00:00.000Z",
+      "name": "scall.txt",
+      "pattern": "[file:name = 'scall.txt']",
       "pattern_type": "stix",
       "valid_from": "2026-04-03T00:00:00.000Z"
     },

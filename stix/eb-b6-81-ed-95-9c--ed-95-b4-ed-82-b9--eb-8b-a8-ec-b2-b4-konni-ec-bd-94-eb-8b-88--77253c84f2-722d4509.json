@@ -15,13 +15,20 @@
         "indicator--f01d1b50-375d-5f7a-aa7e-87ec7ff47258",
         "indicator--18a9f801-abe4-539a-b7f1-525f3f2e832d",
         "indicator--3243fde2-cff9-570c-befc-dd45cad42479",
+        "indicator--a9df1b30-7444-592b-ac2b-ee673083d772",
         "indicator--4e30ca3f-052f-5e2c-96a6-9fb8bd1885db",
+        "indicator--3d7a6ecd-f024-5389-80e5-18cbf9912564",
         "indicator--b790796f-dbb9-58cd-9f1f-ef5b1fee4c31",
+        "indicator--fe85f735-bed4-5d2f-aa68-58e6a44e8cbe",
         "indicator--01af5968-1156-56ca-bce8-2c768a9c22e2",
         "indicator--6d791ea1-ac20-5935-91d9-1b5956bb1c1a",
         "indicator--1bbda34c-6e77-5d6e-8eb6-33187ead51a9",
         "indicator--30fd5668-ef37-5bb4-9c4c-537761842136",
+        "indicator--f42dd193-bc3d-5b09-bcf5-ca78b3d7e0d2",
         "indicator--4e70c700-6628-5793-adab-adba944672d8",
+        "indicator--8ec4191a-628f-54d9-9a3f-51a3b1bf4bbc",
+        "indicator--0b64d2a0-1963-515b-9354-d281b3a18b6c",
+        "indicator--4676e278-cb5a-52f7-b226-b814127db31d",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -62,6 +69,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--a9df1b30-7444-592b-ac2b-ee673083d772",
+      "created": "2024-03-11T00:00:00.000Z",
+      "modified": "2024-03-11T00:00:00.000Z",
+      "name": "7a4a32b57bb087f3bfe0a640bd068108abb8ffe846f9fd2b5718774fc725efe3",
+      "pattern": "[file:hashes.'SHA-256' = '7a4a32b57bb087f3bfe0a640bd068108abb8ffe846f9fd2b5718774fc725efe3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--4e30ca3f-052f-5e2c-96a6-9fb8bd1885db",
       "created": "2024-03-11T00:00:00.000Z",
       "modified": "2024-03-11T00:00:00.000Z",
@@ -73,11 +91,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3d7a6ecd-f024-5389-80e5-18cbf9912564",
+      "created": "2024-03-11T00:00:00.000Z",
+      "modified": "2024-03-11T00:00:00.000Z",
+      "name": "99548182.bat",
+      "pattern": "[file:name = '99548182.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--b790796f-dbb9-58cd-9f1f-ef5b1fee4c31",
       "created": "2024-03-11T00:00:00.000Z",
       "modified": "2024-03-11T00:00:00.000Z",
       "name": "ca64ca50a07e1936fe00f2ff8509f03c5e1b3826",
       "pattern": "[file:hashes.'SHA-1' = 'ca64ca50a07e1936fe00f2ff8509f03c5e1b3826']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe85f735-bed4-5d2f-aa68-58e6a44e8cbe",
+      "created": "2024-03-11T00:00:00.000Z",
+      "modified": "2024-03-11T00:00:00.000Z",
+      "name": "deb57f8c9d1aaf45dba7f9eda16ccde6636eef06b274faa7807488cc449e3689",
+      "pattern": "[file:hashes.'SHA-256' = 'deb57f8c9d1aaf45dba7f9eda16ccde6636eef06b274faa7807488cc449e3689']",
       "pattern_type": "stix",
       "valid_from": "2024-03-11T00:00:00.000Z"
     },
@@ -128,11 +168,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--f42dd193-bc3d-5b09-bcf5-ca78b3d7e0d2",
+      "created": "2024-03-11T00:00:00.000Z",
+      "modified": "2024-03-11T00:00:00.000Z",
+      "name": "start.vbs",
+      "pattern": "[file:name = 'start.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--4e70c700-6628-5793-adab-adba944672d8",
       "created": "2024-03-11T00:00:00.000Z",
       "modified": "2024-03-11T00:00:00.000Z",
       "name": "stuckss.com",
       "pattern": "[domain-name:value = 'stuckss.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ec4191a-628f-54d9-9a3f-51a3b1bf4bbc",
+      "created": "2024-03-11T00:00:00.000Z",
+      "modified": "2024-03-11T00:00:00.000Z",
+      "name": "system.io",
+      "pattern": "[domain-name:value = 'system.io']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b64d2a0-1963-515b-9354-d281b3a18b6c",
+      "created": "2024-03-11T00:00:00.000Z",
+      "modified": "2024-03-11T00:00:00.000Z",
+      "name": "uhcybg.cab",
+      "pattern": "[file:name = 'uhcybg.cab']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4676e278-cb5a-52f7-b226-b814127db31d",
+      "created": "2024-03-11T00:00:00.000Z",
+      "modified": "2024-03-11T00:00:00.000Z",
+      "name": "upload.php",
+      "pattern": "[file:name = 'upload.php']",
       "pattern_type": "stix",
       "valid_from": "2024-03-11T00:00:00.000Z"
     },

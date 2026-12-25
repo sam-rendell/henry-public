@@ -11,7 +11,32 @@
       "name": "Rhysida Ransomware: History, TTPs and Adversary Emulation Plans",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9f695fea-280f-537b-825c-b9097ffef3aa" ]
+      "object_refs": [
+        "indicator--dad2fa72-e902-59a7-9c2b-dddb2c8fa8c3",
+        "indicator--252914eb-7187-51a2-8cf0-acd575be0ea8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dad2fa72-e902-59a7-9c2b-dddb2c8fa8c3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": ".rhysida",
+      "pattern": "[file:name = '.rhysida']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--252914eb-7187-51a2-8cf0-acd575be0ea8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "69b3d913a3967153d1e91ba1a31ebed839b297ed",
+      "pattern": "[file:hashes.'SHA-1' = '69b3d913a3967153d1e91ba1a31ebed839b297ed']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

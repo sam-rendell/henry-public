@@ -11,7 +11,18 @@
       "name": "Pwning ManageEngine — From Endpoint to Exploit",
       "published": "2022-10-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--fe9a90f1-ebc9-5bc5-837d-c2ba870fd2a9" ]
+      "object_refs": [ "indicator--2e056704-579b-51d2-afcc-d854cf9d8d09" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e056704-579b-51d2-afcc-d854cf9d8d09",
+      "created": "2022-10-12T00:00:00.000Z",
+      "modified": "2022-10-12T00:00:00.000Z",
+      "name": "evil.ps1",
+      "pattern": "[file:name = 'evil.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-12T00:00:00.000Z"
     }
   ]
 }

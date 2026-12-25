@@ -14,7 +14,9 @@
       "object_refs": [
         "indicator--f7cf0805-59dc-5c4c-b924-f7d3efa89e0b",
         "indicator--f3bb04ee-79f4-597c-8a4f-a996213c90c1",
-        "indicator--8bccc785-4c1a-5f45-94ab-9998ebb396f8",
+        "indicator--929a0309-03ee-58f1-a4e2-563349bc3b61",
+        "indicator--61b6255e-b3be-5edc-9249-dc1dd9ed5ead",
+        "indicator--a72ded55-cd75-56cb-aaa5-7fae3239d449",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
     },
@@ -43,11 +45,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--8bccc785-4c1a-5f45-94ab-9998ebb396f8",
+      "id": "indicator--929a0309-03ee-58f1-a4e2-563349bc3b61",
       "created": "2025-04-09T00:00:00.000Z",
       "modified": "2025-04-09T00:00:00.000Z",
-      "name": "https://download.datatabletemplate.xyz/account/register/id=8118555902061899&secret=qwloozsdakfh",
-      "pattern": "[url:value = 'https://download.datatabletemplate.xyz/account/register/id=8118555902061899&secret=qwloozsdakfh']",
+      "name": "https://download.datatabletemplate.xyz/account/register/id=8118555902061899&secret=QwLoOZSDakFh",
+      "pattern": "[url:value = 'https://download.datatabletemplate.xyz/account/register/id=8118555902061899&secret=QwLoOZSDakFh']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61b6255e-b3be-5edc-9249-dc1dd9ed5ead",
+      "created": "2025-04-09T00:00:00.000Z",
+      "modified": "2025-04-09T00:00:00.000Z",
+      "name": "https://tildes.net/~comp/1n9o/having_fun_with_a_scamming_crypto_job#comment-fbl8",
+      "pattern": "[url:value = 'https://tildes.net/~comp/1n9o/having_fun_with_a_scamming_crypto_job#comment-fbl8']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a72ded55-cd75-56cb-aaa5-7fae3239d449",
+      "created": "2025-04-09T00:00:00.000Z",
+      "modified": "2025-04-09T00:00:00.000Z",
+      "name": "init",
+      "pattern": "[file:name = 'init']",
       "pattern_type": "stix",
       "valid_from": "2025-04-09T00:00:00.000Z"
     },

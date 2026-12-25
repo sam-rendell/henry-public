@@ -11,7 +11,32 @@
       "name": "Rekt - Radiant Capital - REKT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4ac4e439-5042-5783-9298-83eb365f65d5" ]
+      "object_refs": [
+        "indicator--91824a4e-102a-5b82-a251-9dde62939a5e",
+        "indicator--9cfc8bb3-6a76-599e-9059-c5d4d3468602"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91824a4e-102a-5b82-a251-9dde62939a5e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x39519c027b503f40867548fb0c890b11728faa8f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x39519c027b503f40867548fb0c890b11728faa8f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9cfc8bb3-6a76-599e-9059-c5d4d3468602",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x826d5f4d8084980366f975e10db6c4cf1f9dde6d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x826d5f4d8084980366f975e10db6c4cf1f9dde6d']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

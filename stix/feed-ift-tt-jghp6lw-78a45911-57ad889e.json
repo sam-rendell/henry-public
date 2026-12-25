@@ -11,7 +11,32 @@
       "name": "Novel Pipeline Vulnerability Discovered; Rust  Found Vulnerable",
       "published": "2022-12-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8ed5ca86-393b-5a2c-ae86-5e321e284e51" ]
+      "object_refs": [
+        "indicator--5c05b033-9db1-5d22-ab45-745823ab125b",
+        "indicator--9d28f58d-c6b3-5782-8755-19b64eaaf893"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c05b033-9db1-5d22-ab45-745823ab125b",
+      "created": "2022-12-01T00:00:00.000Z",
+      "modified": "2022-12-01T00:00:00.000Z",
+      "name": "build.yml",
+      "pattern": "[file:name = 'build.yml']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d28f58d-c6b3-5782-8755-19b64eaaf893",
+      "created": "2022-12-01T00:00:00.000Z",
+      "modified": "2022-12-01T00:00:00.000Z",
+      "name": "libgccjit.so",
+      "pattern": "[file:name = 'libgccjit.so']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-01T00:00:00.000Z"
     }
   ]
 }

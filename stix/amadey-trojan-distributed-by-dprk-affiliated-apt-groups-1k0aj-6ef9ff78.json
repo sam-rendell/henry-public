@@ -14,11 +14,17 @@
       "object_refs": [
         "indicator--e9f5f8c5-b48d-5dd4-8a3c-fb631ece9af6",
         "indicator--00031e30-c9fa-5ec1-86d3-02a6328c6798",
+        "indicator--762f417f-c7da-5826-a605-495717301002",
+        "indicator--5a80a8b2-1a0f-50a9-a86d-2c5fab0598a5",
+        "indicator--c4783a14-3730-596d-a060-14413b2088ea",
         "indicator--8d8e5c79-9c64-5885-82d2-967d9508f855",
         "indicator--d00b09b5-c9eb-5f96-bcac-368ff84785cb",
         "indicator--1b99bd88-80cc-5357-8613-1b00d9cac86d",
         "indicator--08d01ac0-6e91-574a-8299-5dfb83d71027",
         "indicator--179a2698-fdb2-5ef4-970c-4e803c77590f",
+        "indicator--f0e8d3c7-8818-55a6-bbd7-1f709ab05bdb",
+        "indicator--f6dbbdd8-f956-5f9c-87eb-413f440a0bd7",
+        "indicator--0d40d72e-9642-5cc0-8114-08a308587fe2",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -42,6 +48,39 @@
       "modified": "2021-02-02T00:00:00.000Z",
       "name": "186.122.150.107",
       "pattern": "[ipv4-addr:value = '186.122.150.107']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--762f417f-c7da-5826-a605-495717301002",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "189215def4bbba391070eaa31b850ed0189afbbef607731c733e89d129baf8b2",
+      "pattern": "[file:hashes.'SHA-256' = '189215def4bbba391070eaa31b850ed0189afbbef607731c733e89d129baf8b2']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a80a8b2-1a0f-50a9-a86d-2c5fab0598a5",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "70fa2300d7932ab901c19878bf109bdd9e078e96380879ca2ce2c3f9fc5c7665",
+      "pattern": "[file:hashes.'SHA-256' = '70fa2300d7932ab901c19878bf109bdd9e078e96380879ca2ce2c3f9fc5c7665']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4783a14-3730-596d-a060-14413b2088ea",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "aab683fd88bc5f50e6eed4aaed3f53f66be874de4f27bdcf33ce58f9b86a6054",
+      "pattern": "[file:hashes.'SHA-256' = 'aab683fd88bc5f50e6eed4aaed3f53f66be874de4f27bdcf33ce58f9b86a6054']",
       "pattern_type": "stix",
       "valid_from": "2021-02-02T00:00:00.000Z"
     },
@@ -97,6 +136,39 @@
       "modified": "2021-02-02T00:00:00.000Z",
       "name": "http://186.122.150.107/cc/index.php",
       "pattern": "[url:value = 'http://186.122.150.107/cc/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0e8d3c7-8818-55a6-bbd7-1f709ab05bdb",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "https://fd-com.fr/wp-content/themes/consultingservices/upload/tmp.txt",
+      "pattern": "[url:value = 'https://fd-com.fr/wp-content/themes/consultingservices/upload/tmp.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6dbbdd8-f956-5f9c-87eb-413f440a0bd7",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "https://www.rabadaun.com/wordpress/wp-content/themes/TEMP.so",
+      "pattern": "[url:value = 'https://www.rabadaun.com/wordpress/wp-content/themes/TEMP.so']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d40d72e-9642-5cc0-8114-08a308587fe2",
+      "created": "2021-02-02T00:00:00.000Z",
+      "modified": "2021-02-02T00:00:00.000Z",
+      "name": "tlworker.exe",
+      "pattern": "[file:name = 'tlworker.exe']",
       "pattern_type": "stix",
       "valid_from": "2021-02-02T00:00:00.000Z"
     },

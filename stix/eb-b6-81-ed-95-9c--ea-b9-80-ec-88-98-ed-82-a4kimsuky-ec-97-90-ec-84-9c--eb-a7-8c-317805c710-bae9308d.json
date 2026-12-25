@@ -15,8 +15,13 @@
         "indicator--2747de84-2179-581d-a09d-b002628d2bae",
         "indicator--2faa0e39-8057-57fd-956c-52ac512c4e08",
         "indicator--f360275b-a8db-59e8-99f1-a87df9b86d68",
+        "indicator--f068d4f9-8a67-5938-9f2d-6fb38af32b46",
+        "indicator--7341ea75-d7a9-5d35-944a-04d58e49a2bb",
+        "indicator--3efe235b-0587-50c1-8fb3-a930d422f8c9",
         "indicator--6087788a-663e-5bad-ba97-10736fcf2dbd",
         "indicator--dbb60315-80b1-51f0-914d-a731feffccb0",
+        "indicator--92d4e2f8-acb3-566c-836c-edf583ca2c81",
+        "indicator--73349eb7-9eb0-5fee-b478-ceb38600ab78",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -56,6 +61,39 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--f068d4f9-8a67-5938-9f2d-6fb38af32b46",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "apple-ky.txt",
+      "pattern": "[file:name = 'apple-ky.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7341ea75-d7a9-5d35-944a-04d58e49a2bb",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "apple-luc.txt",
+      "pattern": "[file:name = 'apple-luc.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3efe235b-0587-50c1-8fb3-a930d422f8c9",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "emp0748634889.ps1",
+      "pattern": "[file:name = 'emp0748634889.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--6087788a-663e-5bad-ba97-10736fcf2dbd",
       "created": "2025-04-17T00:00:00.000Z",
       "modified": "2025-04-17T00:00:00.000Z",
@@ -72,6 +110,28 @@
       "modified": "2025-04-17T00:00:00.000Z",
       "name": "https://dl.dropboxusercontent.com/scl/fi/indu6yv",
       "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/indu6yv']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92d4e2f8-acb3-566c-836c-edf583ca2c81",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "operaupdate.ps1",
+      "pattern": "[file:name = 'operaupdate.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73349eb7-9eb0-5fee-b478-ceb38600ab78",
+      "created": "2025-04-17T00:00:00.000Z",
+      "modified": "2025-04-17T00:00:00.000Z",
+      "name": "test.docx",
+      "pattern": "[file:name = 'test.docx']",
       "pattern_type": "stix",
       "valid_from": "2025-04-17T00:00:00.000Z"
     },

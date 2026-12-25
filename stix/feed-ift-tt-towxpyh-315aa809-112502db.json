@@ -11,7 +11,44 @@
       "name": "Who’s Trying to Get Into Our Fridge Freezer? There's nowt in it!",
       "published": "2026-11-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c8e9730d-6195-59b1-b7b5-1508fec1fcc3" ]
+      "object_refs": [
+        "indicator--6ff2a6d4-bdc8-5ec9-8f54-94378014ea6a",
+        "indicator--af22d527-ea3d-5a4d-997f-22e8dd6b4ace",
+        "indicator--bf2fb792-02cd-54c7-9bfe-db0c218574ba"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ff2a6d4-bdc8-5ec9-8f54-94378014ea6a",
+      "created": "2026-11-05T00:00:00.000Z",
+      "modified": "2026-11-05T00:00:00.000Z",
+      "name": "188.208.141.210",
+      "pattern": "[ipv4-addr:value = '188.208.141.210']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af22d527-ea3d-5a4d-997f-22e8dd6b4ace",
+      "created": "2026-11-05T00:00:00.000Z",
+      "modified": "2026-11-05T00:00:00.000Z",
+      "name": "SVB5.ver",
+      "pattern": "[file:name = 'SVB5.ver']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf2fb792-02cd-54c7-9bfe-db0c218574ba",
+      "created": "2026-11-05T00:00:00.000Z",
+      "modified": "2026-11-05T00:00:00.000Z",
+      "name": "metadata.json",
+      "pattern": "[file:name = 'metadata.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-05T00:00:00.000Z"
     }
   ]
 }

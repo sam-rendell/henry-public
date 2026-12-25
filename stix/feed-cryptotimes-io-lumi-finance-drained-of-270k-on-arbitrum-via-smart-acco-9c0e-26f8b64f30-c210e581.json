@@ -11,7 +11,32 @@
       "name": "Lumi Finance Drained of $270K on Arbitrum via Smart Account Exploit",
       "published": "2026-07-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--cc0e5295-7388-5b28-87da-ad35df23d43a" ]
+      "object_refs": [
+        "indicator--b2336586-66f5-567c-bc27-b4247444c5b1",
+        "indicator--a8dde9c3-1061-5aa8-b0b1-7f9d0a8b015b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2336586-66f5-567c-bc27-b4247444c5b1",
+      "created": "2026-07-14T00:00:00.000Z",
+      "modified": "2026-07-14T00:00:00.000Z",
+      "name": "0x56362412ae17cac443aafbab4289946ad958e8a1",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x56362412ae17cac443aafbab4289946ad958e8a1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8dde9c3-1061-5aa8-b0b1-7f9d0a8b015b",
+      "created": "2026-07-14T00:00:00.000Z",
+      "modified": "2026-07-14T00:00:00.000Z",
+      "name": "0xce1a3bb0b98d0d90c7dd0620ab86c9a771888d88",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xce1a3bb0b98d0d90c7dd0620ab86c9a771888d88']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-14T00:00:00.000Z"
     }
   ]
 }

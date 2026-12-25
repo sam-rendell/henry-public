@@ -11,7 +11,32 @@
       "name": "The Last Proof of Human Craft: Forging a Microsoft Edge Full Chain with Logic Bugs Only!",
       "published": "2026-10-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4e9da18c-fa4c-584f-9e91-545cfa70d901" ]
+      "object_refs": [
+        "indicator--dad6baeb-eef2-5c00-a706-501409082eec",
+        "indicator--7fec699a-8b25-5ee6-9ef3-cfcbe048dcff"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dad6baeb-eef2-5c00-a706-501409082eec",
+      "created": "2026-10-28T00:00:00.000Z",
+      "modified": "2026-10-28T00:00:00.000Z",
+      "name": "LOL.ZIP",
+      "pattern": "[file:name = 'LOL.ZIP']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7fec699a-8b25-5ee6-9ef3-cfcbe048dcff",
+      "created": "2026-10-28T00:00:00.000Z",
+      "modified": "2026-10-28T00:00:00.000Z",
+      "name": "ORANGE.json",
+      "pattern": "[file:name = 'ORANGE.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-28T00:00:00.000Z"
     }
   ]
 }

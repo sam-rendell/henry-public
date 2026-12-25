@@ -18,6 +18,10 @@
         "indicator--b494b8a0-ce62-5e21-9179-51128fe921a0",
         "indicator--29003dac-dc2d-5ae4-ba60-3219778d6825",
         "indicator--23080b52-0905-5bdf-a9a7-6947f8248647",
+        "indicator--04ad076b-127e-522c-af2e-f307c5c7783d",
+        "indicator--dd31c01b-96a7-5de8-b171-1da04e8ce332",
+        "indicator--d260f7af-a879-5963-a043-4b8baadc903c",
+        "indicator--942a83d1-5804-5b56-8f3f-904578ea8db1",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -84,6 +88,50 @@
       "modified": "2020-04-02T00:00:00.000Z",
       "name": "http://www.sofa.rs/wp-admin/network/server_test.php",
       "pattern": "[url:value = 'http://www.sofa.rs/wp-admin/network/server_test.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04ad076b-127e-522c-af2e-f307c5c7783d",
+      "created": "2020-04-02T00:00:00.000Z",
+      "modified": "2020-04-02T00:00:00.000Z",
+      "name": "www.afuocolento.it",
+      "pattern": "[domain-name:value = 'www.afuocolento.it']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd31c01b-96a7-5de8-b171-1da04e8ce332",
+      "created": "2020-04-02T00:00:00.000Z",
+      "modified": "2020-04-02T00:00:00.000Z",
+      "name": "www.kingsvc.cc",
+      "pattern": "[domain-name:value = 'www.kingsvc.cc']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d260f7af-a879-5963-a043-4b8baadc903c",
+      "created": "2020-04-02T00:00:00.000Z",
+      "modified": "2020-04-02T00:00:00.000Z",
+      "name": "www.mbrainingevents.com",
+      "pattern": "[domain-name:value = 'www.mbrainingevents.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--942a83d1-5804-5b56-8f3f-904578ea8db1",
+      "created": "2020-04-02T00:00:00.000Z",
+      "modified": "2020-04-02T00:00:00.000Z",
+      "name": "www.sofa.rs",
+      "pattern": "[domain-name:value = 'www.sofa.rs']",
       "pattern_type": "stix",
       "valid_from": "2020-04-02T00:00:00.000Z"
     },

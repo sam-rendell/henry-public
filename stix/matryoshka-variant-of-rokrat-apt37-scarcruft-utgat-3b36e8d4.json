@@ -14,11 +14,15 @@
       "object_refs": [
         "indicator--bc22800f-9b0d-58f0-a160-202400a498bd",
         "indicator--f7b13889-53b9-516b-b9c8-e59e373e5d24",
+        "indicator--cf8585e6-632b-50c2-922e-648ffb1e0d9f",
         "indicator--c6b1399d-ab9f-5569-8590-0cafb4338d0f",
         "indicator--f6ccd4d8-0cf2-5d66-ad06-bf6abf2f9c02",
         "indicator--89ea212d-32b8-5444-a2ea-87f3ba82a638",
         "indicator--b7d33766-35d2-590d-8999-97ebc11eb6fe",
+        "indicator--bd654bab-dd26-51e8-817a-87bead083f2a",
+        "indicator--76a9356e-6c2e-5872-80ff-586f101d776e",
         "indicator--7974503c-4c6e-5559-89c4-fa1e29bfe024",
+        "indicator--b4611707-c15d-56a7-992c-8755e5624dbb",
         "indicator--11594cac-e780-5a92-9876-ed9ff0a092cd",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
@@ -42,6 +46,17 @@
       "modified": "2021-07-14T00:00:00.000Z",
       "name": "5afb61fd9c0bdf9468045291cc9c4e4f",
       "pattern": "[file:hashes.MD5 = '5afb61fd9c0bdf9468045291cc9c4e4f']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf8585e6-632b-50c2-922e-648ffb1e0d9f",
+      "created": "2021-07-14T00:00:00.000Z",
+      "modified": "2021-07-14T00:00:00.000Z",
+      "name": "5bc52f6c1c0d0131cee30b4f192ce738ad70bcb56e84180f464a5125d1a784b2",
+      "pattern": "[file:hashes.'SHA-256' = '5bc52f6c1c0d0131cee30b4f192ce738ad70bcb56e84180f464a5125d1a784b2']",
       "pattern_type": "stix",
       "valid_from": "2021-07-14T00:00:00.000Z"
     },
@@ -92,11 +107,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--bd654bab-dd26-51e8-817a-87bead083f2a",
+      "created": "2021-07-14T00:00:00.000Z",
+      "modified": "2021-07-14T00:00:00.000Z",
+      "name": "ab04ba5b2de4f5d5dac2e07dfd593a0965e3aadaea7af1cd28d54952145f684d",
+      "pattern": "[file:hashes.'SHA-256' = 'ab04ba5b2de4f5d5dac2e07dfd593a0965e3aadaea7af1cd28d54952145f684d']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76a9356e-6c2e-5872-80ff-586f101d776e",
+      "created": "2021-07-14T00:00:00.000Z",
+      "modified": "2021-07-14T00:00:00.000Z",
+      "name": "history.mo.urls",
+      "pattern": "[file:name = 'history.mo.urls']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--7974503c-4c6e-5559-89c4-fa1e29bfe024",
       "created": "2021-07-14T00:00:00.000Z",
       "modified": "2021-07-14T00:00:00.000Z",
       "name": "mobile-analytics-d0558.web.app",
       "pattern": "[domain-name:value = 'mobile-analytics-d0558.web.app']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4611707-c15d-56a7-992c-8755e5624dbb",
+      "created": "2021-07-14T00:00:00.000Z",
+      "modified": "2021-07-14T00:00:00.000Z",
+      "name": "mobile.analytics6.min",
+      "pattern": "[file:name = 'mobile.analytics6.min']",
       "pattern_type": "stix",
       "valid_from": "2021-07-14T00:00:00.000Z"
     },

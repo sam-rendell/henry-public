@@ -19,10 +19,18 @@
         "indicator--327f7475-318f-5338-b96b-7fc9cf4ea928",
         "indicator--b8139142-3fbe-5a6f-bf2b-6f2d3c249e93",
         "indicator--42c3f07f-766b-54d0-80f1-4d8a6bdaaf7e",
+        "indicator--1ae24406-d464-54e6-8154-b8c48c0826a2",
         "indicator--4ab96230-eb62-5abb-b6e3-b4a0c74ff45a",
         "indicator--76437182-cb1f-5670-bf1b-8f61c08f11cb",
+        "indicator--e5fc5b2f-4701-5a02-9d8b-b6b51797093a",
         "indicator--106d6672-b604-53fe-80a3-6e4c26d566ea",
         "indicator--55758ee1-196b-5b67-ad79-00841b6c98aa",
+        "indicator--0ca2696c-7237-5967-9fe3-18d0b0a35b7c",
+        "indicator--2e176e23-d4f5-5dff-928f-09be97d2f7f2",
+        "indicator--b54ae26d-a834-508f-bdf3-1fab58ea3f77",
+        "indicator--044997f8-7a2b-55dc-b6e9-96bdce51c8ac",
+        "indicator--8468be06-9874-502c-819b-35b805730a40",
+        "indicator--7cb9b29e-1a95-507d-ba11-3b93b3fdef57",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -107,6 +115,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--1ae24406-d464-54e6-8154-b8c48c0826a2",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "Paypal.docx",
+      "pattern": "[file:name = 'Paypal.docx']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--4ab96230-eb62-5abb-b6e3-b4a0c74ff45a",
       "created": "2023-01-30T00:00:00.000Z",
       "modified": "2023-01-30T00:00:00.000Z",
@@ -129,6 +148,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--e5fc5b2f-4701-5a02-9d8b-b6b51797093a",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "check.bat",
+      "pattern": "[file:name = 'check.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--106d6672-b604-53fe-80a3-6e4c26d566ea",
       "created": "2023-01-30T00:00:00.000Z",
       "modified": "2023-01-30T00:00:00.000Z",
@@ -145,6 +175,72 @@
       "modified": "2023-01-30T00:00:00.000Z",
       "name": "http://4895750.c1.biz/dn.php",
       "pattern": "[url:value = 'http://4895750.c1.biz/dn.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ca2696c-7237-5967-9fe3-18d0b0a35b7c",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "http://4895750.c1.biz/up.php?name=",
+      "pattern": "[url:value = 'http://4895750.c1.biz/up.php?name=']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e176e23-d4f5-5dff-928f-09be97d2f7f2",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "paypal.dotm",
+      "pattern": "[file:name = 'paypal.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b54ae26d-a834-508f-bdf3-1fab58ea3f77",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "rdssvc.dat",
+      "pattern": "[file:name = 'rdssvc.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--044997f8-7a2b-55dc-b6e9-96bdce51c8ac",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "rdssvc.dll",
+      "pattern": "[file:name = 'rdssvc.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8468be06-9874-502c-819b-35b805730a40",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "trap.bat",
+      "pattern": "[file:name = 'trap.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7cb9b29e-1a95-507d-ba11-3b93b3fdef57",
+      "created": "2023-01-30T00:00:00.000Z",
+      "modified": "2023-01-30T00:00:00.000Z",
+      "name": "wpnprv.dll",
+      "pattern": "[file:name = 'wpnprv.dll']",
       "pattern_type": "stix",
       "valid_from": "2023-01-30T00:00:00.000Z"
     },

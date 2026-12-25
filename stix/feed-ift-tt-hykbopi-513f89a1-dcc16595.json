@@ -11,7 +11,56 @@
       "name": "Trivy Under Attack Again: Widespread GitHub Actions Tag Compromise Exposes CI/CD Secrets",
       "published": "2026-03-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0f470ed9-03c7-5b8c-baef-08de2c2a904b" ]
+      "object_refs": [
+        "indicator--a4b8341b-e76e-5544-8147-4083ac55d06e",
+        "indicator--4410aa1c-6f6a-5586-9f30-87d38b6825cb",
+        "indicator--17f0420d-a5bc-5594-a1a5-166cbb37d6c2",
+        "indicator--9a89e917-2809-5251-8ee5-5ac5c5f0e81a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4b8341b-e76e-5544-8147-4083ac55d06e",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "57a97c7e7821a5776cebc9bb87c984fa69cba8f1",
+      "pattern": "[file:hashes.'SHA-1' = '57a97c7e7821a5776cebc9bb87c984fa69cba8f1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4410aa1c-6f6a-5586-9f30-87d38b6825cb",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "entrypoint.sh",
+      "pattern": "[file:name = 'entrypoint.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17f0420d-a5bc-5594-a1a5-166cbb37d6c2",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "scan.aquasecurtiy.org",
+      "pattern": "[domain-name:value = 'scan.aquasecurtiy.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a89e917-2809-5251-8ee5-5ac5c5f0e81a",
+      "created": "2026-03-20T00:00:00.000Z",
+      "modified": "2026-03-20T00:00:00.000Z",
+      "name": "tpcp.tar.gz",
+      "pattern": "[file:name = 'tpcp.tar.gz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-20T00:00:00.000Z"
     }
   ]
 }

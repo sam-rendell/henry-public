@@ -11,7 +11,32 @@
       "name": "Rekt - Bad Math Homework",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c62ad988-9bc7-533a-b98b-16c71b93dbcc" ]
+      "object_refs": [
+        "indicator--53f1183f-4a85-5d2c-b32f-8517c6b2f05f",
+        "indicator--97e723e0-4fef-5643-9dc3-905d5acd7b9b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53f1183f-4a85-5d2c-b32f-8517c6b2f05f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x47b03049f4bd037856c08f6255cadf8bd252290e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x47b03049f4bd037856c08f6255cadf8bd252290e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97e723e0-4fef-5643-9dc3-905d5acd7b9b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xe1e08b46ff9cf97a8c2b41c106de0e53d54d9af9",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe1e08b46ff9cf97a8c2b41c106de0e53d54d9af9']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,32 @@
       "name": "PoC/advisories/Pwn2Own/Austin_2021/flashback_connects/flashback_connects.md at master · pedrib/PoC",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--29e19470-f429-553f-ae45-bb37bebc002a" ]
+      "object_refs": [
+        "indicator--3d5204fb-2195-5b90-949a-79328678e5c3",
+        "indicator--2ee5736a-6f7a-5a87-9fcb-6d132c9e3a13"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d5204fb-2195-5b90-949a-79328678e5c3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "5.5.5.1",
+      "pattern": "[ipv4-addr:value = '5.5.5.1']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ee5736a-6f7a-5a87-9fcb-6d132c9e3a13",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "5.55.55.1",
+      "pattern": "[ipv4-addr:value = '5.55.55.1']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

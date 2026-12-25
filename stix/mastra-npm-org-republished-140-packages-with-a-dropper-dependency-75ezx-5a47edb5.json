@@ -22,6 +22,7 @@
         "indicator--d4c39473-74cc-5eef-bc30-f5fe2e9e5c1a",
         "indicator--5fc1029d-e610-5ea0-8f53-fdb5c74cdecf",
         "indicator--8e838428-4e63-5dd2-bc4b-58dd9d8440a3",
+        "indicator--b8e18171-d952-5942-af89-09ddc43874a3",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -133,6 +134,17 @@
       "modified": "2026-06-17T00:00:00.000Z",
       "name": "https://23.254.164.92:8000",
       "pattern": "[url:value = 'https://23.254.164.92:8000']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8e18171-d952-5942-af89-09ddc43874a3",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "setup.cjs",
+      "pattern": "[file:name = 'setup.cjs']",
       "pattern_type": "stix",
       "valid_from": "2026-06-17T00:00:00.000Z"
     },

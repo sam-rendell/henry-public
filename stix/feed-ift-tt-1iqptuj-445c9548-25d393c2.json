@@ -11,7 +11,32 @@
       "name": "Uncovering a 0-Click RCE in the SuperNote Nomad E-ink Tablet",
       "published": "2025-04-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ece50d13-9483-525f-a77a-366c81e1761e" ]
+      "object_refs": [
+        "indicator--726b7340-174a-5d68-b724-950efdd2676c",
+        "indicator--1925e524-a5d8-581c-87b6-601437061e7b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--726b7340-174a-5d68-b724-950efdd2676c",
+      "created": "2025-04-06T00:00:00.000Z",
+      "modified": "2025-04-06T00:00:00.000Z",
+      "name": "SuperNoteLauncher.apk",
+      "pattern": "[file:name = 'SuperNoteLauncher.apk']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1925e524-a5d8-581c-87b6-601437061e7b",
+      "created": "2025-04-06T00:00:00.000Z",
+      "modified": "2025-04-06T00:00:00.000Z",
+      "name": "Update.zip",
+      "pattern": "[file:name = 'Update.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-06T00:00:00.000Z"
     }
   ]
 }

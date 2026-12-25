@@ -11,7 +11,116 @@
       "name": "Popular Tinycolor npm Package Compromised in Supply Chain Attack Affecting 40+ Packages",
       "published": "2025-09-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9046d84d-8cf9-52fb-846d-ff51ccfebf7e" ]
+      "object_refs": [
+        "indicator--4ea03ff6-a645-5160-b056-88ee76c81df8",
+        "indicator--c6a71dae-0aba-5c32-a58e-8db2e81c3e95",
+        "indicator--a6d227c1-fbdc-5f5e-b950-bbc1a4a1bd98",
+        "indicator--348b5b09-d2ea-57f0-8430-c45d5ba7bb66",
+        "indicator--9466978e-3bb1-53c2-aff2-14936381fc5f",
+        "indicator--b15fc8e0-a17f-5bde-a8df-d731d0aabdf9",
+        "indicator--545d15bf-a7f4-53f3-8f22-3d720bc97d7c",
+        "indicator--ddf506c5-f974-5362-9411-8f5cdb2c13d2",
+        "indicator--3326d7f1-5901-5dc1-b32e-96db52fd6cfe"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ea03ff6-a645-5160-b056-88ee76c81df8",
+      "created": "2025-09-15T00:00:00.000Z",
+      "modified": "2025-09-15T00:00:00.000Z",
+      "name": "46faab8ab153fae6e80e7cca38eab363075bb524edd79e42269217a083628f09",
+      "pattern": "[file:hashes.'SHA-256' = '46faab8ab153fae6e80e7cca38eab363075bb524edd79e42269217a083628f09']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6a71dae-0aba-5c32-a58e-8db2e81c3e95",
+      "created": "2025-09-15T00:00:00.000Z",
+      "modified": "2025-09-15T00:00:00.000Z",
+      "name": "bundle.js",
+      "pattern": "[file:name = 'bundle.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6d227c1-fbdc-5f5e-b950-bbc1a4a1bd98",
+      "created": "2025-09-15T00:00:00.000Z",
+      "modified": "2025-09-15T00:00:00.000Z",
+      "name": "data.json",
+      "pattern": "[file:name = 'data.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--348b5b09-d2ea-57f0-8430-c45d5ba7bb66",
+      "created": "2025-09-15T00:00:00.000Z",
+      "modified": "2025-09-15T00:00:00.000Z",
+      "name": "findings.json",
+      "pattern": "[file:name = 'findings.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9466978e-3bb1-53c2-aff2-14936381fc5f",
+      "created": "2025-09-15T00:00:00.000Z",
+      "modified": "2025-09-15T00:00:00.000Z",
+      "name": "https://github.com/trufflesecurity/trufflehog/releases/download/.../trufflehog_darwin_all.tar.gz",
+      "pattern": "[url:value = 'https://github.com/trufflesecurity/trufflehog/releases/download/.../trufflehog_darwin_all.tar.gz']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b15fc8e0-a17f-5bde-a8df-d731d0aabdf9",
+      "created": "2025-09-15T00:00:00.000Z",
+      "modified": "2025-09-15T00:00:00.000Z",
+      "name": "https://github.com/trufflesecurity/trufflehog/releases/download/.../trufflehog_linux_x86_64.tar.gz",
+      "pattern": "[url:value = 'https://github.com/trufflesecurity/trufflehog/releases/download/.../trufflehog_linux_x86_64.tar.gz']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--545d15bf-a7f4-53f3-8f22-3d720bc97d7c",
+      "created": "2025-09-15T00:00:00.000Z",
+      "modified": "2025-09-15T00:00:00.000Z",
+      "name": "https://github.com/trufflesecurity/trufflehog/releases/download/.../trufflehog_windows_x86_64.zip",
+      "pattern": "[url:value = 'https://github.com/trufflesecurity/trufflehog/releases/download/.../trufflehog_windows_x86_64.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddf506c5-f974-5362-9411-8f5cdb2c13d2",
+      "created": "2025-09-15T00:00:00.000Z",
+      "modified": "2025-09-15T00:00:00.000Z",
+      "name": "https://webhook.site/bb8ca5f6-4175-45d2-b042-fc9ebb8170b7",
+      "pattern": "[url:value = 'https://webhook.site/bb8ca5f6-4175-45d2-b042-fc9ebb8170b7']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3326d7f1-5901-5dc1-b32e-96db52fd6cfe",
+      "created": "2025-09-15T00:00:00.000Z",
+      "modified": "2025-09-15T00:00:00.000Z",
+      "name": "webhook.site",
+      "pattern": "[domain-name:value = 'webhook.site']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-15T00:00:00.000Z"
     }
   ]
 }

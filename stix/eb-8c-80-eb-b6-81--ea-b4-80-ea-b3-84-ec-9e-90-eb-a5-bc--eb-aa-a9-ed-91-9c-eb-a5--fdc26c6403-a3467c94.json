@@ -12,6 +12,7 @@
       "published": "2023-11-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--538457d0-fca6-5b35-ada7-4c390c2feadc",
         "indicator--4716c532-c3b3-5afb-887e-c151028a6916",
         "indicator--a3c2880d-f6fd-55d3-88df-8e3c55b57a35",
         "indicator--b6ee9280-40b2-5dc1-a1a3-aaaf288e5a1c",
@@ -24,9 +25,22 @@
         "indicator--0ef4a206-cc8c-5a52-b93b-772865883984",
         "indicator--b6f461a7-d633-58d0-8f93-67e9d24908f1",
         "indicator--1e2d21ed-7375-5b0f-9a53-d916b477525f",
+        "indicator--cd9c37c3-4fe5-55ab-ac0c-f1ba4c5db72d",
+        "indicator--f6e33b87-ad34-5b73-8cd3-6db90b24ebdb",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--538457d0-fca6-5b35-ada7-4c390c2feadc",
+      "created": "2023-11-01T00:00:00.000Z",
+      "modified": "2023-11-01T00:00:00.000Z",
+      "name": "002fd493096214a9a44d82acb7f1ac30",
+      "pattern": "[file:hashes.MD5 = '002fd493096214a9a44d82acb7f1ac30']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-01T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -157,6 +171,28 @@
       "modified": "2023-11-01T00:00:00.000Z",
       "name": "http://file.com-port.space/indeed/show.php?query=50",
       "pattern": "[url:value = 'http://file.com-port.space/indeed/show.php?query=50']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd9c37c3-4fe5-55ab-ac0c-f1ba4c5db72d",
+      "created": "2023-11-01T00:00:00.000Z",
+      "modified": "2023-11-01T00:00:00.000Z",
+      "name": "mini.vbs",
+      "pattern": "[file:name = 'mini.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6e33b87-ad34-5b73-8cd3-6db90b24ebdb",
+      "created": "2023-11-01T00:00:00.000Z",
+      "modified": "2023-11-01T00:00:00.000Z",
+      "name": "page_1.html",
+      "pattern": "[file:name = 'page_1.html']",
       "pattern_type": "stix",
       "valid_from": "2023-11-01T00:00:00.000Z"
     },

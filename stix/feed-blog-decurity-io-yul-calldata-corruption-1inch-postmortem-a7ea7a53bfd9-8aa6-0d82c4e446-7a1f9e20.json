@@ -11,7 +11,188 @@
       "name": "Yul Calldata Corruption — 1inch Postmortem",
       "published": "2025-03-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--881f695d-83c9-5fe6-a6eb-6e0e27fc2a52" ]
+      "object_refs": [
+        "indicator--0241a1cf-ee72-50f4-97bb-556811ebc41c",
+        "indicator--a2d987b2-031d-560b-905d-fa5eec90b604",
+        "indicator--441bc33c-05e9-57c7-8387-5d7dd70c2dbe",
+        "indicator--3c9b6152-b1f9-5041-bf9f-6ad0f53b3e74",
+        "indicator--8adb2ea2-8d6a-55fb-8adb-1acc1434e415",
+        "indicator--be2297e1-5b0f-5b64-86dc-06ca8d19f920",
+        "indicator--712868d1-e43d-5c3d-9b78-8bff55caa56a",
+        "indicator--a5e27344-cd2f-5d3b-a228-618f04ec065b",
+        "indicator--6b987497-9681-5ec1-a2a4-fde50e27d09c",
+        "indicator--c1a606a4-5ff3-5868-811b-b46827031339",
+        "indicator--3c2a35b1-a765-5f9d-84c0-974cc2a3c599",
+        "indicator--33e1924c-d58e-5144-b2b8-1169bdca1277",
+        "indicator--fe2bf972-f676-5942-ab14-6168c4666fa1",
+        "indicator--32039f91-89e7-5cef-bf4f-a6f8910dcc68",
+        "indicator--48832625-e59f-5479-ae35-eccadc89dd92"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0241a1cf-ee72-50f4-97bb-556811ebc41c",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "0000000000000000000000000000000000000000000000000000000000000000",
+      "pattern": "[file:hashes.'SHA-256' = '0000000000000000000000000000000000000000000000000000000000000000']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2d987b2-031d-560b-905d-fa5eec90b604",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "0000000000000000000000000000000000000000000000000000000000000001",
+      "pattern": "[file:hashes.'SHA-256' = '0000000000000000000000000000000000000000000000000000000000000001']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--441bc33c-05e9-57c7-8387-5d7dd70c2dbe",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "0000000000000000000000000000000000000000000000000000000000000040",
+      "pattern": "[file:hashes.'SHA-256' = '0000000000000000000000000000000000000000000000000000000000000040']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c9b6152-b1f9-5041-bf9f-6ad0f53b3e74",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "0000000000000000000000000000000000000000000000000000000000000140",
+      "pattern": "[file:hashes.'SHA-256' = '0000000000000000000000000000000000000000000000000000000000000140']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8adb2ea2-8d6a-55fb-8adb-1acc1434e415",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "0000000000000000000000000000000000000000000000000000000000000240",
+      "pattern": "[file:hashes.'SHA-256' = '0000000000000000000000000000000000000000000000000000000000000240']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be2297e1-5b0f-5b64-86dc-06ca8d19f920",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "0000000000000000000000000000000000000000000000000000000000000460",
+      "pattern": "[file:hashes.'SHA-256' = '0000000000000000000000000000000000000000000000000000000000000460']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--712868d1-e43d-5c3d-9b78-8bff55caa56a",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "000000000000000000000000019bfc71d43c3492926d4a9a6c781f36706970c9",
+      "pattern": "[file:hashes.'SHA-256' = '000000000000000000000000019bfc71d43c3492926d4a9a6c781f36706970c9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5e27344-cd2f-5d3b-a228-618f04ec065b",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "pattern": "[file:hashes.'SHA-256' = '000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b987497-9681-5ec1-a2a4-fde50e27d09c",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "000000000000000000000000a88800cd213da5ae406ce248380802bd53b47647",
+      "pattern": "[file:hashes.'SHA-256' = '000000000000000000000000a88800cd213da5ae406ce248380802bd53b47647']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1a606a4-5ff3-5868-811b-b46827031339",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "000000000000000000000000b02f39e382c90160eb816de5e0e428ac771d77b5",
+      "pattern": "[file:hashes.'SHA-256' = '000000000000000000000000b02f39e382c90160eb816de5e0e428ac771d77b5']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c2a35b1-a765-5f9d-84c0-974cc2a3c599",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "000000000000000000000000bbb587e59251d219a7a05ce989ec1969c01522c0",
+      "pattern": "[file:hashes.'SHA-256' = '000000000000000000000000bbb587e59251d219a7a05ce989ec1969c01522c0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33e1924c-d58e-5144-b2b8-1169bdca1277",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "000000000000000000000000dac17f958d2ee523a2206206994597c13d831ec7",
+      "pattern": "[file:hashes.'SHA-256' = '000000000000000000000000dac17f958d2ee523a2206206994597c13d831ec7']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe2bf972-f676-5942-ab14-6168c4666fa1",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "a88800cd213da5ae406ce248380802bd53b47647",
+      "pattern": "[file:hashes.'SHA-1' = 'a88800cd213da5ae406ce248380802bd53b47647']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32039f91-89e7-5cef-bf4f-a6f8910dcc68",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "b02f39e382c90160eb816de5e0e428ac771d77b5",
+      "pattern": "[file:hashes.'SHA-1' = 'b02f39e382c90160eb816de5e0e428ac771d77b5']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48832625-e59f-5479-ae35-eccadc89dd92",
+      "created": "2025-03-07T00:00:00.000Z",
+      "modified": "2025-03-07T00:00:00.000Z",
+      "name": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe00",
+      "pattern": "[file:hashes.'SHA-256' = 'fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe00']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-07T00:00:00.000Z"
     }
   ]
 }

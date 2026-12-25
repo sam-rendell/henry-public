@@ -13,10 +13,13 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--4f7cb9df-93c7-5a30-8153-9a04e74839eb",
+        "indicator--249daee5-d2ad-5927-881f-2cf799ab726f",
         "indicator--d4ca90e7-fbd3-500a-acd6-b852088e6bb2",
         "indicator--cdd8920d-f13b-592f-b093-54a1e194cd4d",
         "indicator--8e2b8375-b3d6-50ee-aff7-73e6eccd067b",
+        "indicator--247bfd23-6a2e-5c9b-a67a-a9a7d6aa5585",
         "indicator--038534fe-059f-5c25-8e93-506837aaa529",
+        "indicator--8abd9fc5-b215-5901-b85f-ed8d9856f893",
         "indicator--514b65b9-0c9f-50d9-9bae-85a79f16c00f",
         "indicator--6482b71a-a20e-529b-bb37-3c3357f1b24a",
         "indicator--14ac1a67-f52a-56f8-bb0d-79e183a051f9",
@@ -31,6 +34,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "162.216.114.133",
       "pattern": "[ipv4-addr:value = '162.216.114.133']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--249daee5-d2ad-5927-881f-2cf799ab726f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "SVCHOST.exe",
+      "pattern": "[file:name = 'SVCHOST.exe']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },
@@ -70,11 +84,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--247bfd23-6a2e-5c9b-a67a-a9a7d6aa5585",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ex.pdf_",
+      "pattern": "[file:name = 'ex.pdf_']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--038534fe-059f-5c25-8e93-506837aaa529",
       "created": "1970-01-01T00:00:00.000Z",
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "http://june.drydate.p-e.kr:53/",
       "pattern": "[url:value = 'http://june.drydate.p-e.kr:53/']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8abd9fc5-b215-5901-b85f-ed8d9856f893",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "icon.db",
+      "pattern": "[file:name = 'icon.db']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },

@@ -12,8 +12,32 @@
       "published": "2019-04-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--9fca0647-7ca2-5944-9306-f8d93df675e2",
+        "indicator--eba8027c-3b68-5c1c-88a8-a86d40ec7a1e",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9fca0647-7ca2-5944-9306-f8d93df675e2",
+      "created": "2019-04-24T00:00:00.000Z",
+      "modified": "2019-04-24T00:00:00.000Z",
+      "name": "0xa7f72bf63edeca25636f0b13ec5135296ca2ebb2",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa7f72bf63edeca25636f0b13ec5135296ca2ebb2']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eba8027c-3b68-5c1c-88a8-a86d40ec7a1e",
+      "created": "2019-04-24T00:00:00.000Z",
+      "modified": "2019-04-24T00:00:00.000Z",
+      "name": "zb.com",
+      "pattern": "[domain-name:value = 'zb.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-04-24T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

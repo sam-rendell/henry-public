@@ -11,7 +11,44 @@
       "name": "Zip Slip meets Artifactory: A Bug Bounty Story | Karma(In)Security",
       "published": "2024-06-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--5efb9f7a-1a41-57db-a36e-5a07aeb22305" ]
+      "object_refs": [
+        "indicator--8a6f2a58-91a8-58cc-acaa-9a1c2e329a40",
+        "indicator--1f6e8db7-fdc9-566f-949c-056aeea6685f",
+        "indicator--2464b7e0-12d5-5d2e-86d9-57c8525bf3c9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a6f2a58-91a8-58cc-acaa-9a1c2e329a40",
+      "created": "2024-06-23T00:00:00.000Z",
+      "modified": "2024-06-23T00:00:00.000Z",
+      "name": "rce.tar.gz",
+      "pattern": "[file:name = 'rce.tar.gz']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f6e8db7-fdc9-566f-949c-056aeea6685f",
+      "created": "2024-06-23T00:00:00.000Z",
+      "modified": "2024-06-23T00:00:00.000Z",
+      "name": "rce.war",
+      "pattern": "[file:name = 'rce.war']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2464b7e0-12d5-5d2e-86d9-57c8525bf3c9",
+      "created": "2024-06-23T00:00:00.000Z",
+      "modified": "2024-06-23T00:00:00.000Z",
+      "name": "shellservlet.java",
+      "pattern": "[domain-name:value = 'shellservlet.java']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-23T00:00:00.000Z"
     }
   ]
 }

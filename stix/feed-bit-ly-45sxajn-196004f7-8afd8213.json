@@ -11,7 +11,140 @@
       "name": "The Silent, Fileless Threat of VShell",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a4c891f2-0ba5-53ac-be13-f69c9ec96ed3" ]
+      "object_refs": [
+        "indicator--126cea4c-a8d9-5bd8-9643-5bccc13d6a3c",
+        "indicator--d1081f48-c9eb-53ea-8824-965ce169364a",
+        "indicator--77acacd1-103f-57cf-8d45-09649e830c5a",
+        "indicator--a65521ce-5113-54a4-931a-c30324b0907f",
+        "indicator--a3b5c9fd-fcd3-5d2a-800e-cd98cbd40cd7",
+        "indicator--c9ca97a0-84bd-5063-9853-d2d66b994e9b",
+        "indicator--b58a597b-0410-5ccf-830e-91be6dd58901",
+        "indicator--2431e90a-1b4d-54b8-b1c4-646a96728299",
+        "indicator--93d73e6d-1400-501c-921b-89feaee4391e",
+        "indicator--e9f1fe81-be8c-556d-b7d2-dc3932632a8e",
+        "indicator--9cba82da-f949-56d6-ad28-b7967a847720"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--126cea4c-a8d9-5bd8-9643-5bccc13d6a3c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "47.98.194.60",
+      "pattern": "[ipv4-addr:value = '47.98.194.60']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1081f48-c9eb-53ea-8824-965ce169364a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "5712d8a629d607c86a9d094dd24b4747b212d5a37b68ad7f10a84dd601fac751",
+      "pattern": "[file:hashes.'SHA-256' = '5712d8a629d607c86a9d094dd24b4747b212d5a37b68ad7f10a84dd601fac751']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77acacd1-103f-57cf-8d45-09649e830c5a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "5bde055523d3b5b10f002c5d881bed882e60fa47393dff41d155cab8b72fc5f4",
+      "pattern": "[file:hashes.'SHA-256' = '5bde055523d3b5b10f002c5d881bed882e60fa47393dff41d155cab8b72fc5f4']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a65521ce-5113-54a4-931a-c30324b0907f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "69e9eabfd18445352ece9383be55077cdb5bfb790a30a86758bc5249ff6b45bb",
+      "pattern": "[file:hashes.'SHA-256' = '69e9eabfd18445352ece9383be55077cdb5bfb790a30a86758bc5249ff6b45bb']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3b5c9fd-fcd3-5d2a-800e-cd98cbd40cd7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "72702d6ddb671dc75e2ee6caf15f98b752df6125a43dae71cda35d305d989cf4",
+      "pattern": "[file:hashes.'SHA-256' = '72702d6ddb671dc75e2ee6caf15f98b752df6125a43dae71cda35d305d989cf4']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9ca97a0-84bd-5063-9853-d2d66b994e9b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "73000ab2f68ecf2764af133d1b7b9f0312d5885a75bf4b7e51cd7b906b36e2d4",
+      "pattern": "[file:hashes.'SHA-256' = '73000ab2f68ecf2764af133d1b7b9f0312d5885a75bf4b7e51cd7b906b36e2d4']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b58a597b-0410-5ccf-830e-91be6dd58901",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "8ef56b48ac164482dddf6a80f7367298d7b4d21be3aadf0ee1d82d63e3ac0c0a",
+      "pattern": "[file:hashes.'SHA-256' = '8ef56b48ac164482dddf6a80f7367298d7b4d21be3aadf0ee1d82d63e3ac0c0a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2431e90a-1b4d-54b8-b1c4-646a96728299",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "9064ce0ews",
+      "pattern": "[file:name = '9064ce0ews']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93d73e6d-1400-501c-921b-89feaee4391e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "dd1b1e6d548b32a3cde72418f1fb77353e42142676266641a9bb12447303e871",
+      "pattern": "[file:hashes.'SHA-256' = 'dd1b1e6d548b32a3cde72418f1fb77353e42142676266641a9bb12447303e871']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9f1fe81-be8c-556d-b7d2-dc3932632a8e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://47.98.194.60:443/slw",
+      "pattern": "[url:value = 'http://47.98.194.60:443/slw']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9cba82da-f949-56d6-ad28-b7967a847720",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "yy.rar",
+      "pattern": "[file:name = 'yy.rar']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

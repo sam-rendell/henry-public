@@ -12,8 +12,32 @@
       "published": "2025-08-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--9a5e0e3e-5185-5eb8-a891-59b8cd95c157",
+        "indicator--6f5c92e9-ef50-5f38-b23c-1708ab17fc97",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a5e0e3e-5185-5eb8-a891-59b8cd95c157",
+      "created": "2025-08-14T00:00:00.000Z",
+      "modified": "2025-08-14T00:00:00.000Z",
+      "name": "tracker-fs.service",
+      "pattern": "[file:name = 'tracker-fs.service']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f5c92e9-ef50-5f38-b23c-1708ab17fc97",
+      "created": "2025-08-14T00:00:00.000Z",
+      "modified": "2025-08-14T00:00:00.000Z",
+      "name": "vmwfxs",
+      "pattern": "[file:name = 'vmwfxs']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-14T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

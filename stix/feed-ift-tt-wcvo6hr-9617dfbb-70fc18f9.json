@@ -11,7 +11,80 @@
       "name": "Leaked Secrets and Unlimited Miles: Hacking the Largest Airline and Hotel Rewards Platform",
       "published": "2023-08-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e1f39a3d-2095-51fb-900a-79dee1e69807" ]
+      "object_refs": [
+        "indicator--c75c85c8-6f19-588e-aca5-fd5ad40cb4b3",
+        "indicator--9c438d90-87b2-5240-9c2b-cf2959d50656",
+        "indicator--62d5da23-a30e-5106-8ef7-73bad09173ed",
+        "indicator--2aa53dfb-c983-57d9-8998-d2fe5fc6e588",
+        "indicator--80655dec-4c0e-5d10-aabb-ad2284caa493",
+        "indicator--a829d29d-57b1-58cb-86da-130bed16a538"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c75c85c8-6f19-588e-aca5-fd5ad40cb4b3",
+      "created": "2023-08-03T00:00:00.000Z",
+      "modified": "2023-08-03T00:00:00.000Z",
+      "name": "8d261003b476497e8be4c2c077d69b5f",
+      "pattern": "[file:hashes.MD5 = '8d261003b476497e8be4c2c077d69b5f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c438d90-87b2-5240-9c2b-cf2959d50656",
+      "created": "2023-08-03T00:00:00.000Z",
+      "modified": "2023-08-03T00:00:00.000Z",
+      "name": "a76abcdda16ed36f131df6e5f30c7e9cf142131ebcd4c0706b4c05ec720006daeaef804fcd925743954f10c8a5b3e10018216585157c88e6aedaa8fb42702dd3",
+      "pattern": "[file:hashes.'SHA-512' = 'a76abcdda16ed36f131df6e5f30c7e9cf142131ebcd4c0706b4c05ec720006daeaef804fcd925743954f10c8a5b3e10018216585157c88e6aedaa8fb42702dd3']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--62d5da23-a30e-5106-8ef7-73bad09173ed",
+      "created": "2023-08-03T00:00:00.000Z",
+      "modified": "2023-08-03T00:00:00.000Z",
+      "name": "bb2cf0e85b20f13dcfebecb436c91b160f392fa2555961c23b3fcc67775edc50",
+      "pattern": "[file:hashes.'SHA-256' = 'bb2cf0e85b20f13dcfebecb436c91b160f392fa2555961c23b3fcc67775edc50']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2aa53dfb-c983-57d9-8998-d2fe5fc6e588",
+      "created": "2023-08-03T00:00:00.000Z",
+      "modified": "2023-08-03T00:00:00.000Z",
+      "name": "bd2e7256bf1011eda2410242ac11000a",
+      "pattern": "[file:hashes.MD5 = 'bd2e7256bf1011eda2410242ac11000a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80655dec-4c0e-5d10-aabb-ad2284caa493",
+      "created": "2023-08-03T00:00:00.000Z",
+      "modified": "2023-08-03T00:00:00.000Z",
+      "name": "https://buymiles.mileageplus.com/united/united_landing_page/#/en-US",
+      "pattern": "[url:value = 'https://buymiles.mileageplus.com/united/united_landing_page/#/en-US']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a829d29d-57b1-58cb-86da-130bed16a538",
+      "created": "2023-08-03T00:00:00.000Z",
+      "modified": "2023-08-03T00:00:00.000Z",
+      "name": "login1.php",
+      "pattern": "[file:name = 'login1.php']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-03T00:00:00.000Z"
     }
   ]
 }

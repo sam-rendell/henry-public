@@ -11,7 +11,68 @@
       "name": "Github scam investigation: Thousands of &quot;mods&quot; and &quot;cracks&quot; stealing your data",
       "published": "2025-02-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d6a78db0-89ef-58c7-9ba6-0f33051d3bce" ]
+      "object_refs": [
+        "indicator--6806e269-a230-5b2a-b3cb-7e4f97fdfe6f",
+        "indicator--d76a2b3d-8490-5cc6-b67e-589a560526c2",
+        "indicator--98c44cb6-3e70-5f2a-91df-3952305d2e46",
+        "indicator--a26d1767-b4a9-5006-bd06-0d784f1f4b1c",
+        "indicator--2233b2b3-2b78-5fce-9774-79d84f594c24"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6806e269-a230-5b2a-b3cb-7e4f97fdfe6f",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "RedoxCookies.txt",
+      "pattern": "[file:name = 'RedoxCookies.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d76a2b3d-8490-5cc6-b67e-589a560526c2",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "https://discord.com/api/webhooks/1050437982584324138/VJByvmBKESSUv4fYn0LIjlBR4VzMRTEPOKVJoWFvCeHd7o3LtclQMJDMuiLzT57iqn7B",
+      "pattern": "[url:value = 'https://discord.com/api/webhooks/1050437982584324138/VJByvmBKESSUv4fYn0LIjlBR4VzMRTEPOKVJoWFvCeHd7o3LtclQMJDMuiLzT57iqn7B']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98c44cb6-3e70-5f2a-91df-3952305d2e46",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "https://github.com/SoloYasko/Aimbot-Valorant",
+      "pattern": "[url:value = 'https://github.com/SoloYasko/Aimbot-Valorant']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a26d1767-b4a9-5006-bd06-0d784f1f4b1c",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "loginusers.vdf",
+      "pattern": "[file:name = 'loginusers.vdf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2233b2b3-2b78-5fce-9774-79d84f594c24",
+      "created": "2025-02-27T00:00:00.000Z",
+      "modified": "2025-02-27T00:00:00.000Z",
+      "name": "no.onion",
+      "pattern": "[domain-name:value = 'no.onion']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-27T00:00:00.000Z"
     }
   ]
 }

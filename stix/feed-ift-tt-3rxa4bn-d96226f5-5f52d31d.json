@@ -11,7 +11,18 @@
       "name": "Detecting and mitigating CVE-2021-4034: “Pwnkit” local privilege escalation",
       "published": "2022-01-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f9cbbb96-52be-56d4-8520-17443f911a1a" ]
+      "object_refs": [ "indicator--f3e73fa0-0135-55f6-a498-4fcf5c251a03" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3e73fa0-0135-55f6-a498-4fcf5c251a03",
+      "created": "2022-01-28T00:00:00.000Z",
+      "modified": "2022-01-28T00:00:00.000Z",
+      "name": "pwnkit.so",
+      "pattern": "[file:name = 'pwnkit.so']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-28T00:00:00.000Z"
     }
   ]
 }

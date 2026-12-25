@@ -11,7 +11,32 @@
       "name": "Rekt - Polter Finance",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ac8ed1fe-df16-5efe-9fea-6b4ddd38113a" ]
+      "object_refs": [
+        "indicator--21e31f96-3ee5-5ece-8478-36699408027e",
+        "indicator--d53e4975-8b1a-5b2b-9dd9-ef62ba2af625"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21e31f96-3ee5-5ece-8478-36699408027e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x511f427cdf0c4e463655856db382e05d79ac44a6",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x511f427cdf0c4e463655856db382e05d79ac44a6']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d53e4975-8b1a-5b2b-9dd9-ef62ba2af625",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xa21451ac32372c123191b3a4fc01deb69f91533a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa21451ac32372c123191b3a4fc01deb69f91533a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -15,8 +15,13 @@
         "indicator--ed609fd5-7307-574d-baba-321e361db61c",
         "indicator--dcd4569e-31e7-5d29-844f-67bb3056d1e2",
         "indicator--f7f7296a-4dbc-5392-951f-97e1f241e2a9",
+        "indicator--0325b3f6-50e8-56ab-985b-758d2ef17e49",
+        "indicator--54e2b7a1-e885-5db5-b0e6-b9e6ce368c31",
+        "indicator--ee44c4be-c739-540e-b9c1-712d7ca43d1f",
         "indicator--2ad1fee8-779e-5d77-9fe5-c3f684124764",
         "indicator--f74c563b-e7c4-581a-b191-987ed7666260",
+        "indicator--b817faa1-add7-5121-abfd-74e9b53d2552",
+        "indicator--789ee0a2-7b46-546d-85e6-d16f36af8749",
         "indicator--35fedb77-8a87-5c03-9079-169c2dbe2804",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -57,6 +62,39 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--0325b3f6-50e8-56ab-985b-758d2ef17e49",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "Ahnlab~.dll",
+      "pattern": "[file:name = 'Ahnlab~.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54e2b7a1-e885-5db5-b0e6-b9e6ce368c31",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "BIN0001.eps",
+      "pattern": "[file:name = 'BIN0001.eps']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee44c4be-c739-540e-b9c1-712d7ca43d1f",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "Cookies.dat",
+      "pattern": "[file:name = 'Cookies.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--2ad1fee8-779e-5d77-9fe5-c3f684124764",
       "created": "2019-06-27T00:00:00.000Z",
       "modified": "2019-06-27T00:00:00.000Z",
@@ -73,6 +111,28 @@
       "modified": "2019-06-27T00:00:00.000Z",
       "name": "http://smalldeal.mypressonline.com/post/post.php",
       "pattern": "[url:value = 'http://smalldeal.mypressonline.com/post/post.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b817faa1-add7-5121-abfd-74e9b53d2552",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "k001~.dat",
+      "pattern": "[file:name = 'k001~.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--789ee0a2-7b46-546d-85e6-d16f36af8749",
+      "created": "2019-06-27T00:00:00.000Z",
+      "modified": "2019-06-27T00:00:00.000Z",
+      "name": "loves111",
+      "pattern": "[file:name = 'loves111']",
       "pattern_type": "stix",
       "valid_from": "2019-06-27T00:00:00.000Z"
     },

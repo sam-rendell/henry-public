@@ -11,7 +11,44 @@
       "name": "UNIfication",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--325e8104-cff2-54e8-8656-79318120e72b" ]
+      "object_refs": [
+        "indicator--6af3519c-d320-5f09-9e29-4a1a181c934f",
+        "indicator--c82e5cd8-d960-5420-8207-778b669fa6a8",
+        "indicator--33c6e750-e7c1-5144-84bd-433fe03705d2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6af3519c-d320-5f09-9e29-4a1a181c934f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x576613b871f61f21e14a7caf5970cb9e472e82f993e10e13e2d995703471f011",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x576613b871f61f21e14a7caf5970cb9e472e82f993e10e13e2d995703471f011']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c82e5cd8-d960-5420-8207-778b669fa6a8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x96861f436ef11b12dc8df810ab733ea8c7ea16cad6fd476942075ec28d5cf18a",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x96861f436ef11b12dc8df810ab733ea8c7ea16cad6fd476942075ec28d5cf18a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33c6e750-e7c1-5144-84bd-433fe03705d2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xb7a5a04f613e49ce4a8c2fb142a37c6781bda05c62d46a782f36bb6e97068d3b",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xb7a5a04f613e49ce4a8c2fb142a37c6781bda05c62d46a782f36bb6e97068d3b']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

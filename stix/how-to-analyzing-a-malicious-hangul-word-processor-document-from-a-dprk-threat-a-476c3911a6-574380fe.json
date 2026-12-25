@@ -12,8 +12,68 @@
       "published": "2019-02-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--6035b8e8-26ab-591c-8a7e-a9787aa0ffba",
+        "indicator--352d5fa8-6657-5d2f-9a51-9584bcce3911",
+        "indicator--2bc76a90-8ca0-544e-9777-2bc86cf73bb4",
+        "indicator--9ee92eec-d2b5-59e9-9b51-951b00395142",
+        "indicator--76a7463e-03b1-593c-b4bc-e14ef7f1f24f",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6035b8e8-26ab-591c-8a7e-a9787aa0ffba",
+      "created": "2019-02-25T00:00:00.000Z",
+      "modified": "2019-02-25T00:00:00.000Z",
+      "name": "5d9e5c7b1b71af3c5f058f8521d383dbee88c99ebe8d509ebc8aeb52d4b6267b",
+      "pattern": "[file:hashes.'SHA-256' = '5d9e5c7b1b71af3c5f058f8521d383dbee88c99ebe8d509ebc8aeb52d4b6267b']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--352d5fa8-6657-5d2f-9a51-9584bcce3911",
+      "created": "2019-02-25T00:00:00.000Z",
+      "modified": "2019-02-25T00:00:00.000Z",
+      "name": "7a86e6bffba91997553ac4cf0baec407bc255212",
+      "pattern": "[file:hashes.'SHA-1' = '7a86e6bffba91997553ac4cf0baec407bc255212']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2bc76a90-8ca0-544e-9777-2bc86cf73bb4",
+      "created": "2019-02-25T00:00:00.000Z",
+      "modified": "2019-02-25T00:00:00.000Z",
+      "name": "BIN0003.eps",
+      "pattern": "[file:name = 'BIN0003.eps']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ee92eec-d2b5-59e9-9b51-951b00395142",
+      "created": "2019-02-25T00:00:00.000Z",
+      "modified": "2019-02-25T00:00:00.000Z",
+      "name": "f2e936ff1977d123809d167a2a51cdeb",
+      "pattern": "[file:hashes.MD5 = 'f2e936ff1977d123809d167a2a51cdeb']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76a7463e-03b1-593c-b4bc-e14ef7f1f24f",
+      "created": "2019-02-25T00:00:00.000Z",
+      "modified": "2019-02-25T00:00:00.000Z",
+      "name": "thumbs.db",
+      "pattern": "[file:name = 'thumbs.db']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-25T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

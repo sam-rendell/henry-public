@@ -11,7 +11,80 @@
       "name": "From: anyone@icloud.com - Spoofing Arbitrary Apple iCloud Identities",
       "published": "2026-10-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8b5c4727-04ca-5c7c-b611-7ab83305f15c" ]
+      "object_refs": [
+        "indicator--90dcfc7d-b82b-5f03-977e-6c2ef541cc01",
+        "indicator--8f839a0a-1b6a-53fd-b3ea-3a76e0d0932d",
+        "indicator--e5046b3f-15ef-5279-842c-fe736e340c2d",
+        "indicator--158cabf6-8876-5b7b-911e-5714f45d5af2",
+        "indicator--af991ba9-30e3-5b03-be71-ba4a4640fb8f",
+        "indicator--bf68bb4b-eb6d-56ff-9728-d7a2612a1c7d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90dcfc7d-b82b-5f03-977e-6c2ef541cc01",
+      "created": "2026-10-01T00:00:00.000Z",
+      "modified": "2026-10-01T00:00:00.000Z",
+      "name": "17.57.155.19",
+      "pattern": "[ipv4-addr:value = '17.57.155.19']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f839a0a-1b6a-53fd-b3ea-3a76e0d0932d",
+      "created": "2026-10-01T00:00:00.000Z",
+      "modified": "2026-10-01T00:00:00.000Z",
+      "name": "attacker@icloud.com",
+      "pattern": "[email-addr:value = 'attacker@icloud.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5046b3f-15ef-5279-842c-fe736e340c2d",
+      "created": "2026-10-01T00:00:00.000Z",
+      "modified": "2026-10-01T00:00:00.000Z",
+      "name": "fastmail.com",
+      "pattern": "[domain-name:value = 'fastmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--158cabf6-8876-5b7b-911e-5714f45d5af2",
+      "created": "2026-10-01T00:00:00.000Z",
+      "modified": "2026-10-01T00:00:00.000Z",
+      "name": "mailbox.org",
+      "pattern": "[domain-name:value = 'mailbox.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af991ba9-30e3-5b03-be71-ba4a4640fb8f",
+      "created": "2026-10-01T00:00:00.000Z",
+      "modified": "2026-10-01T00:00:00.000Z",
+      "name": "runbox.com",
+      "pattern": "[domain-name:value = 'runbox.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf68bb4b-eb6d-56ff-9728-d7a2612a1c7d",
+      "created": "2026-10-01T00:00:00.000Z",
+      "modified": "2026-10-01T00:00:00.000Z",
+      "name": "startmail.com",
+      "pattern": "[domain-name:value = 'startmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-01T00:00:00.000Z"
     }
   ]
 }

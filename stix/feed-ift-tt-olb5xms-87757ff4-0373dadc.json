@@ -11,7 +11,44 @@
       "name": "Microsoft Windows MSI Installer - Repair to SYSTEM - A detailed journey",
       "published": "2024-09-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--5c8a74f2-57cc-5ffa-a9b2-620b9658cb5d" ]
+      "object_refs": [
+        "indicator--5285effa-a1d7-54e0-be46-9ff54c793e3c",
+        "indicator--792f6287-1714-5e22-a68e-13e27abac92c",
+        "indicator--f894b075-8b87-5492-b1dc-82f186014e9b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5285effa-a1d7-54e0-be46-9ff54c793e3c",
+      "created": "2024-09-12T00:00:00.000Z",
+      "modified": "2024-09-12T00:00:00.000Z",
+      "name": "cmd.exe",
+      "pattern": "[file:name = 'cmd.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--792f6287-1714-5e22-a68e-13e27abac92c",
+      "created": "2024-09-12T00:00:00.000Z",
+      "modified": "2024-09-12T00:00:00.000Z",
+      "name": "powershell.exe",
+      "pattern": "[file:name = 'powershell.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f894b075-8b87-5492-b1dc-82f186014e9b",
+      "created": "2024-09-12T00:00:00.000Z",
+      "modified": "2024-09-12T00:00:00.000Z",
+      "name": "pwsh.dll",
+      "pattern": "[file:name = 'pwsh.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-12T00:00:00.000Z"
     }
   ]
 }

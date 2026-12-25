@@ -11,7 +11,188 @@
       "name": "Pakistan Telecommunication Company (PTCL) Targeted by Bitter APT During Heightened Regional Conflict",
       "published": "2025-05-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3af8c0de-8c37-5ee1-953c-979872d87ad8" ]
+      "object_refs": [
+        "indicator--2820b4e8-2880-56d6-a6c3-a1dc2b69c2d4",
+        "indicator--bbdf4bab-e751-5721-af10-69a88b128f09",
+        "indicator--48b6b1c4-c6dd-53fa-badb-7dcdb1670e91",
+        "indicator--7f8eac14-2806-50e2-9fd5-36bb574633b4",
+        "indicator--9ac722f9-04fe-5781-9c71-1660ccd15cb3",
+        "indicator--94f316dc-3d34-5f80-89cb-840c61b4cc3e",
+        "indicator--9717a9b7-7eb5-566d-ad25-c44dd2bd4103",
+        "indicator--47266ed7-df07-5a54-94b3-b9026dd7b499",
+        "indicator--0c373777-0ebc-5855-8b2a-47ca439015e1",
+        "indicator--a747b26b-1696-51ea-884b-2e2714a86313",
+        "indicator--8a5c7185-413a-52d8-a156-d837b1b80470",
+        "indicator--4c734b9c-c1b6-5fad-8af4-94f61f8e53a7",
+        "indicator--185ec125-3368-5042-bc54-a836e5d5ee26",
+        "indicator--21cc3c78-4b0f-5f6e-a036-d7ffb7389676",
+        "indicator--114317eb-d574-5db9-8477-83b6dc64b881"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2820b4e8-2880-56d6-a6c3-a1dc2b69c2d4",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "185.244.151.84",
+      "pattern": "[ipv4-addr:value = '185.244.151.84']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbdf4bab-e751-5721-af10-69a88b128f09",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "185.244.151.87",
+      "pattern": "[ipv4-addr:value = '185.244.151.87']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48b6b1c4-c6dd-53fa-badb-7dcdb1670e91",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "36dbf119cb0cca52aed82ca3e69bbe09d96fa92f2831f8e14dc1bd1b6a5e9590",
+      "pattern": "[file:hashes.'SHA-256' = '36dbf119cb0cca52aed82ca3e69bbe09d96fa92f2831f8e14dc1bd1b6a5e9590']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f8eac14-2806-50e2-9fd5-36bb574633b4",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "de6b41ab72bfa4114c79464d1083737c6dfa55767339d732db8d2edd462832ed",
+      "pattern": "[file:hashes.'SHA-256' = 'de6b41ab72bfa4114c79464d1083737c6dfa55767339d732db8d2edd462832ed']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ac722f9-04fe-5781-9c71-1660ccd15cb3",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "edb68223db3e583f9a4dd52fd91867fa3c1ce93a98b3c93df3832318fd0a3a56",
+      "pattern": "[file:hashes.'SHA-256' = 'edb68223db3e583f9a4dd52fd91867fa3c1ce93a98b3c93df3832318fd0a3a56']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94f316dc-3d34-5f80-89cb-840c61b4cc3e",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "fogomyart.com",
+      "pattern": "[domain-name:value = 'fogomyart.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9717a9b7-7eb5-566d-ad25-c44dd2bd4103",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "gentwin.exe",
+      "pattern": "[file:name = 'gentwin.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47266ed7-df07-5a54-94b3-b9026dd7b499",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "greenadelhouse.com",
+      "pattern": "[domain-name:value = 'greenadelhouse.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c373777-0ebc-5855-8b2a-47ca439015e1",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "http://fogomyart.com/random.php",
+      "pattern": "[url:value = 'http://fogomyart.com/random.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a747b26b-1696-51ea-884b-2e2714a86313",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "http://fogomyart.com/vcswin.png",
+      "pattern": "[url:value = 'http://fogomyart.com/vcswin.png']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a5c7185-413a-52d8-a156-d837b1b80470",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "https://fogomyart.com/vcswin",
+      "pattern": "[url:value = 'https://fogomyart.com/vcswin']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4c734b9c-c1b6-5fad-8af4-94f61f8e53a7",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "jacknwoods.com",
+      "pattern": "[domain-name:value = 'jacknwoods.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--185ec125-3368-5042-bc54-a836e5d5ee26",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "tradesmarkets.greenadelhouse.com",
+      "pattern": "[domain-name:value = 'tradesmarkets.greenadelhouse.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21cc3c78-4b0f-5f6e-a036-d7ffb7389676",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "vcswin.exe",
+      "pattern": "[file:name = 'vcswin.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--114317eb-d574-5db9-8477-83b6dc64b881",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "vcswin.png",
+      "pattern": "[file:name = 'vcswin.png']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
     }
   ]
 }

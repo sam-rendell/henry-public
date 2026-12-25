@@ -12,9 +12,74 @@
       "published": "2024-09-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--abe13112-7129-5d67-ac30-7c58ea9e0f18",
+        "indicator--f5a6ce69-3e37-5007-a318-189288970912",
+        "indicator--bdbad0a2-27e6-57d6-a798-9869a29439d2",
+        "indicator--4dfe0f42-86c5-581e-a4c4-2572a55fa9bf",
+        "indicator--6db2e1bc-0721-505f-96f6-70d13347bb79",
         "indicator--50a75a7d-7655-5704-99fb-07ac3d864e38",
+        "indicator--fd89b65f-c2f8-53c6-9da4-3f96bee77262",
+        "indicator--9469d070-3696-569c-bfef-99f384d750c7",
+        "indicator--003cc68a-e8cf-5bbe-8389-f8ec3c771237",
+        "indicator--a98b6180-dcf3-5673-b4e4-bddcf4428673",
+        "indicator--7d2521b8-bcc9-5100-ab76-7def56992596",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abe13112-7129-5d67-ac30-7c58ea9e0f18",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "08111135bae27c8aafd08457e95b7380",
+      "pattern": "[file:hashes.MD5 = '08111135bae27c8aafd08457e95b7380']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5a6ce69-3e37-5007-a318-189288970912",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "100e0fdae087054dbc1d8fc364b07e2e",
+      "pattern": "[file:hashes.MD5 = '100e0fdae087054dbc1d8fc364b07e2e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bdbad0a2-27e6-57d6-a798-9869a29439d2",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "7c451e8d5605536363d897fa9e389ecd",
+      "pattern": "[file:hashes.MD5 = '7c451e8d5605536363d897fa9e389ecd']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4dfe0f42-86c5-581e-a4c4-2572a55fa9bf",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "7ed620ca3fdbf2e3900cac5fc99f037f",
+      "pattern": "[file:hashes.MD5 = '7ed620ca3fdbf2e3900cac5fc99f037f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6db2e1bc-0721-505f-96f6-70d13347bb79",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "92ac0465a474e9bb83154c01bb914b52",
+      "pattern": "[file:hashes.MD5 = '92ac0465a474e9bb83154c01bb914b52']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +89,61 @@
       "modified": "2024-09-18T00:00:00.000Z",
       "name": "communiquer.be",
       "pattern": "[domain-name:value = 'communiquer.be']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd89b65f-c2f8-53c6-9da4-3f96bee77262",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "http://communiquer.be/modules/mod_users_latest/src/Helper/0902_pprb/d.php?na=myapp",
+      "pattern": "[url:value = 'http://communiquer.be/modules/mod_users_latest/src/Helper/0902_pprb/d.php?na=myapp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9469d070-3696-569c-bfef-99f384d750c7",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "http://communiquer.be/modules/mod_users_latest/src/Helper/0902_pprb/d.php?na=myappfest",
+      "pattern": "[url:value = 'http://communiquer.be/modules/mod_users_latest/src/Helper/0902_pprb/d.php?na=myappfest']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--003cc68a-e8cf-5bbe-8389-f8ec3c771237",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "http://communiquer.be/modules/mod_users_latest/src/Helper/0902_pprb/d.php?na=view",
+      "pattern": "[url:value = 'http://communiquer.be/modules/mod_users_latest/src/Helper/0902_pprb/d.php?na=view']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a98b6180-dcf3-5673-b4e4-bddcf4428673",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "http://communiquer.be/modules/mod_users_latest/src/Helper/0907_pprb/d.php?na=comline",
+      "pattern": "[url:value = 'http://communiquer.be/modules/mod_users_latest/src/Helper/0907_pprb/d.php?na=comline']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d2521b8-bcc9-5100-ab76-7def56992596",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "http://communiquer.be/modules/mod_users_latest/src/Helper/0907_pprb/d.php?na=myapp",
+      "pattern": "[url:value = 'http://communiquer.be/modules/mod_users_latest/src/Helper/0907_pprb/d.php?na=myapp']",
       "pattern_type": "stix",
       "valid_from": "2024-09-18T00:00:00.000Z"
     },

@@ -11,7 +11,176 @@
       "name": "Gunra Ransomware Group Unveils Efficient Linux Variant",
       "published": "2025-07-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a8b07e17-379a-5bf1-b2a9-00a8af83aec0" ]
+      "object_refs": [
+        "indicator--2dfa5f27-65ac-5453-97fb-f5ff792b51d6",
+        "indicator--5af33c03-e019-5745-83ab-9d498eca5f18",
+        "indicator--4745cf1e-83f5-5710-96ac-de55baecaa9c",
+        "indicator--01f9f563-7ada-5e73-8b55-4d68869e1fc9",
+        "indicator--b96c1f4c-d2ba-5700-a9ac-e8c239f7a8b8",
+        "indicator--e3fe0a6a-9ca1-55ae-9175-6ca40cfc9ca6",
+        "indicator--706d6cf4-1347-5443-a7ca-1401d79781b7",
+        "indicator--23e51988-af0b-513c-9276-926f54e42b4e",
+        "indicator--a710ba32-be5b-51ec-8b8c-2cfdd49ee60e",
+        "indicator--bda59b0d-a92f-5dfe-8fd1-a4f85a516363",
+        "indicator--dfac0231-daac-5c1e-bd3f-d75542407f44",
+        "indicator--13fc5fc1-8a98-500c-acd6-83c471cb21c4",
+        "indicator--b13d8f1d-08e9-54d1-9dea-781fd5f87aac",
+        "indicator--c59f0cc7-7efd-56a0-a45d-48bd4c901ec7"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2dfa5f27-65ac-5453-97fb-f5ff792b51d6",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "0c3c878b678c7254446e84cca6f0d63caeb51880",
+      "pattern": "[file:hashes.'SHA-1' = '0c3c878b678c7254446e84cca6f0d63caeb51880']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5af33c03-e019-5745-83ab-9d498eca5f18",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "22c47ec98718ab243f2f474170366a1780368e084d1bf6adcd60450a9289e4be",
+      "pattern": "[file:hashes.'SHA-256' = '22c47ec98718ab243f2f474170366a1780368e084d1bf6adcd60450a9289e4be']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4745cf1e-83f5-5710-96ac-de55baecaa9c",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "2bw7r32r5eshwk2h7uekj3lwzorxds2jyhyzqyilphid3r27x5hsf4yd.onion",
+      "pattern": "[domain-name:value = '2bw7r32r5eshwk2h7uekj3lwzorxds2jyhyzqyilphid3r27x5hsf4yd.onion']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01f9f563-7ada-5e73-8b55-4d68869e1fc9",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "5530363373dfe8fa474c9394184d2c56a0682c6a178d6f1c3536a1a3796dff42",
+      "pattern": "[file:hashes.'SHA-256' = '5530363373dfe8fa474c9394184d2c56a0682c6a178d6f1c3536a1a3796dff42']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b96c1f4c-d2ba-5700-a9ac-e8c239f7a8b8",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "76f13279f2ea05c8895394f57b71716847857d2beac269272375ce8a71c80e40",
+      "pattern": "[file:hashes.'SHA-256' = '76f13279f2ea05c8895394f57b71716847857d2beac269272375ce8a71c80e40']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3fe0a6a-9ca1-55ae-9175-6ca40cfc9ca6",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "79e19d3d8405425735e4b3cd36a8507d99dfee20",
+      "pattern": "[file:hashes.'SHA-1' = '79e19d3d8405425735e4b3cd36a8507d99dfee20']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--706d6cf4-1347-5443-a7ca-1401d79781b7",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "854e5f77f788bbbe6e224195e115c749172cd12302afca370d4f9e3d53d005fd",
+      "pattern": "[file:hashes.'SHA-256' = '854e5f77f788bbbe6e224195e115c749172cd12302afca370d4f9e3d53d005fd']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23e51988-af0b-513c-9276-926f54e42b4e",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "912217b09b13e1e53f7f26335f7f84b3c3918491",
+      "pattern": "[file:hashes.'SHA-1' = '912217b09b13e1e53f7f26335f7f84b3c3918491']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a710ba32-be5b-51ec-8b8c-2cfdd49ee60e",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "91f8fc7a3290611e28a35a403fd815554d9d856006cc2ee91ccdb64057ae53b0",
+      "pattern": "[file:hashes.'SHA-256' = '91f8fc7a3290611e28a35a403fd815554d9d856006cc2ee91ccdb64057ae53b0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bda59b0d-a92f-5dfe-8fd1-a4f85a516363",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "944a1a411abb97f9ae547099c4834beb49de0745740ba450efb747bd62d8d83b",
+      "pattern": "[file:hashes.'SHA-256' = '944a1a411abb97f9ae547099c4834beb49de0745740ba450efb747bd62d8d83b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dfac0231-daac-5c1e-bd3f-d75542407f44",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "a82e496b7b5279cb6b93393ec167dd3f50aff1557366784b25f9e51cb23689d9",
+      "pattern": "[file:hashes.'SHA-256' = 'a82e496b7b5279cb6b93393ec167dd3f50aff1557366784b25f9e51cb23689d9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13fc5fc1-8a98-500c-acd6-83c471cb21c4",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "bb79502d301ba77745b7dbc5df4269fc7b074cda",
+      "pattern": "[file:hashes.'SHA-1' = 'bb79502d301ba77745b7dbc5df4269fc7b074cda']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b13d8f1d-08e9-54d1-9dea-781fd5f87aac",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "gunrabxbig445sjqa535uaymzerj6fp4nwc6ngc2xughf2pedjdhk4ad.onion",
+      "pattern": "[domain-name:value = 'gunrabxbig445sjqa535uaymzerj6fp4nwc6ngc2xughf2pedjdhk4ad.onion']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c59f0cc7-7efd-56a0-a45d-48bd4c901ec7",
+      "created": "2025-07-29T00:00:00.000Z",
+      "modified": "2025-07-29T00:00:00.000Z",
+      "name": "jzbhtsuwysslrzi2n5is3gmzsyh6ayhm7jt3xowldhk7rej4dqqubxqd.onion",
+      "pattern": "[domain-name:value = 'jzbhtsuwysslrzi2n5is3gmzsyh6ayhm7jt3xowldhk7rej4dqqubxqd.onion']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-29T00:00:00.000Z"
     }
   ]
 }

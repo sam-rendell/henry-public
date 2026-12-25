@@ -11,7 +11,18 @@
       "name": "IoT Bug Hunting - Part 2 - Walkthrough of discovering command injections in firmware binaries",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7f5824b4-853a-59ab-9c16-7ecf2a5e4d75" ]
+      "object_refs": [ "indicator--39e3d788-dbdc-53fc-9c69-ad4c7e2ae029" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39e3d788-dbdc-53fc-9c69-ad4c7e2ae029",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://zavio.com",
+      "pattern": "[url:value = 'http://zavio.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

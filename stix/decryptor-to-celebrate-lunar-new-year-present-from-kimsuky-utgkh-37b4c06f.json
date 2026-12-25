@@ -21,6 +21,8 @@
         "indicator--00bb6aa5-e13d-5ab2-b2a5-c37d9df79fe0",
         "indicator--9ae821fc-5fe9-5642-bca4-43eb2326df8f",
         "indicator--6140ddc2-4b17-54fc-be65-9fb58557cf8c",
+        "indicator--533247ea-2ce7-50f3-93d2-e68f15196273",
+        "indicator--6f00da20-f5c5-5e94-8ca4-6ed6219acf0a",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -120,6 +122,28 @@
       "modified": "2020-01-23T00:00:00.000Z",
       "name": "f7e04d06690cc6c2fa699c70b9f95ac47e1393e0f6b5470ba2d85dfef28af996",
       "pattern": "[file:hashes.'SHA-256' = 'f7e04d06690cc6c2fa699c70b9f95ac47e1393e0f6b5470ba2d85dfef28af996']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--533247ea-2ce7-50f3-93d2-e68f15196273",
+      "created": "2020-01-23T00:00:00.000Z",
+      "modified": "2020-01-23T00:00:00.000Z",
+      "name": "resource_DLL",
+      "pattern": "[file:name = 'resource_DLL']",
+      "pattern_type": "stix",
+      "valid_from": "2020-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f00da20-f5c5-5e94-8ca4-6ed6219acf0a",
+      "created": "2020-01-23T00:00:00.000Z",
+      "modified": "2020-01-23T00:00:00.000Z",
+      "name": "resource_PDF",
+      "pattern": "[file:name = 'resource_PDF']",
       "pattern_type": "stix",
       "valid_from": "2020-01-23T00:00:00.000Z"
     },

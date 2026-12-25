@@ -11,7 +11,68 @@
       "name": "Electron JS ASAR Integrity Bypass - InfoSec Write-ups",
       "published": "2024-07-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--af056619-b5e1-5915-8fec-2837a561afbe" ]
+      "object_refs": [
+        "indicator--17b7ac32-9bdf-52aa-b2f8-f7d0f297a723",
+        "indicator--3b443b76-38c3-5318-8bba-7f33ddda3e41",
+        "indicator--3030e726-8cf8-5d7c-a2f3-2aa44f2fbff6",
+        "indicator--9e01b868-027c-53a5-91e2-1558311e96db",
+        "indicator--0a65f79e-3b04-5d68-84e1-fcc178bd3ae9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17b7ac32-9bdf-52aa-b2f8-f7d0f297a723",
+      "created": "2024-07-19T00:00:00.000Z",
+      "modified": "2024-07-19T00:00:00.000Z",
+      "name": "070b0da7337c63b8db23de52e99a235df9858cf95dbb585c03fcdc594530a33a",
+      "pattern": "[file:hashes.'SHA-256' = '070b0da7337c63b8db23de52e99a235df9858cf95dbb585c03fcdc594530a33a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b443b76-38c3-5318-8bba-7f33ddda3e41",
+      "created": "2024-07-19T00:00:00.000Z",
+      "modified": "2024-07-19T00:00:00.000Z",
+      "name": "2a6e8324f650f57819d9130b7e52a1a3ab7265851b611ffd3c5f07cd67263744",
+      "pattern": "[file:hashes.'SHA-256' = '2a6e8324f650f57819d9130b7e52a1a3ab7265851b611ffd3c5f07cd67263744']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3030e726-8cf8-5d7c-a2f3-2aa44f2fbff6",
+      "created": "2024-07-19T00:00:00.000Z",
+      "modified": "2024-07-19T00:00:00.000Z",
+      "name": "Integrity-Bypass.exe",
+      "pattern": "[file:name = 'Integrity-Bypass.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e01b868-027c-53a5-91e2-1558311e96db",
+      "created": "2024-07-19T00:00:00.000Z",
+      "modified": "2024-07-19T00:00:00.000Z",
+      "name": "app.asar",
+      "pattern": "[file:name = 'app.asar']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a65f79e-3b04-5d68-84e1-fcc178bd3ae9",
+      "created": "2024-07-19T00:00:00.000Z",
+      "modified": "2024-07-19T00:00:00.000Z",
+      "name": "e68bc08744b5dc9ffd749f30f8212f2cdfd898755cb9b6afed56647e2683c8fc",
+      "pattern": "[file:hashes.'SHA-256' = 'e68bc08744b5dc9ffd749f30f8212f2cdfd898755cb9b6afed56647e2683c8fc']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-19T00:00:00.000Z"
     }
   ]
 }

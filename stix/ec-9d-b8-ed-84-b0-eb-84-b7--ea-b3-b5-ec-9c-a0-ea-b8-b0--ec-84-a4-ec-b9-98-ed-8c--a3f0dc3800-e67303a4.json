@@ -12,6 +12,7 @@
       "published": "2022-05-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--931f417b-3d3a-58a7-9d8b-02723a79af71",
         "indicator--2451b039-5e0a-57be-b476-7fbcc4a10e67",
         "indicator--a44c983d-4bce-579e-a52d-a79cee52280c",
         "indicator--c37522e4-2586-5110-9ca8-513510c19bea",
@@ -21,12 +22,24 @@
         "indicator--5136fd1c-b06c-5166-a228-cc18478ef62a",
         "indicator--3f081fd0-3963-51bb-bf5c-71b3d52dbe83",
         "indicator--08535e48-64fa-5a67-a894-04bf9e82039b",
+        "indicator--cd07204a-07be-5c3b-9dc0-526ebb888215",
         "indicator--8bcbb33d-3002-5e34-8446-b46392354ce4",
         "indicator--0384d356-eb34-50fb-9544-e89d2fa623fa",
         "indicator--3d983c34-e6f2-5dde-9cbc-a4b65f08534a",
         "indicator--a8d903bf-3914-50c5-b6fa-f21b59676781",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--931f417b-3d3a-58a7-9d8b-02723a79af71",
+      "created": "2022-05-31T00:00:00.000Z",
+      "modified": "2022-05-31T00:00:00.000Z",
+      "name": "37176cde0c796107c2cf7383a083d1568e821ac4334e505524e0a8446c37ec74",
+      "pattern": "[file:hashes.'SHA-256' = '37176cde0c796107c2cf7383a083d1568e821ac4334e505524e0a8446c37ec74']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-31T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -124,6 +137,17 @@
       "modified": "2022-05-31T00:00:00.000Z",
       "name": "http://fedra.p-e.kr//",
       "pattern": "[url:value = 'http://fedra.p-e.kr//']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd07204a-07be-5c3b-9dc0-526ebb888215",
+      "created": "2022-05-31T00:00:00.000Z",
+      "modified": "2022-05-31T00:00:00.000Z",
+      "name": "http://fedra.p-e.kr//http://leomin.dothome.co.kr/update/?mode=login",
+      "pattern": "[url:value = 'http://fedra.p-e.kr//http://leomin.dothome.co.kr/update/?mode=login']",
       "pattern_type": "stix",
       "valid_from": "2022-05-31T00:00:00.000Z"
     },

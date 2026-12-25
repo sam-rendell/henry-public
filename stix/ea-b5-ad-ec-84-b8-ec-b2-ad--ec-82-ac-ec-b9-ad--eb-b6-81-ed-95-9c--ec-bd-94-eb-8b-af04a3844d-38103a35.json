@@ -12,15 +12,37 @@
       "published": "2025-08-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--9d9b29ea-c3f9-52d4-a4c9-392e3e4b4671",
         "indicator--b68e37c1-7a92-5a62-a81e-6c5c7be414f7",
         "indicator--390a18b8-7b8b-5ad0-9550-8f60ca703ee3",
+        "indicator--ae9501b3-491a-54dc-925d-ef34c8bbde74",
         "indicator--63fd4ad8-6a6d-52b8-a87a-ad174dd4d1d0",
         "indicator--621f0483-f13f-5ac7-a5d4-915cd496583f",
+        "indicator--385275f7-c51e-5b10-a762-a4ec7965de01",
+        "indicator--65ed4d02-d7dd-5584-837a-be510d1948d6",
+        "indicator--12492949-53e7-56c5-bb89-2fecb1f1d2ab",
+        "indicator--d9ab124e-245f-523f-a59d-7cf02b57b225",
+        "indicator--a8362613-42bc-5f30-921a-30cf5934e1ad",
         "indicator--ef1d0da0-8ec5-513c-af17-8f1e02b57be2",
+        "indicator--e576e72e-3126-58aa-83e3-66a2ac03ac10",
         "indicator--150d7784-694b-5a8a-9a68-b967363c06e2",
+        "indicator--14411344-76bf-5d30-924b-437e9b6628b3",
+        "indicator--f8810178-f45f-5fed-a1c7-62c2b78629b3",
+        "indicator--973d89d9-2f90-57b3-9f02-360fdc150ca0",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d9b29ea-c3f9-52d4-a4c9-392e3e4b4671",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "02486757.bat",
+      "pattern": "[file:name = '02486757.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -41,6 +63,17 @@
       "modified": "2025-08-08T00:00:00.000Z",
       "name": "33057c8c7f277e89872239907792f6f2319713d4",
       "pattern": "[file:hashes.'SHA-1' = '33057c8c7f277e89872239907792f6f2319713d4']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae9501b3-491a-54dc-925d-ef34c8bbde74",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "60503685.bat",
+      "pattern": "[file:name = '60503685.bat']",
       "pattern_type": "stix",
       "valid_from": "2025-08-08T00:00:00.000Z"
     },
@@ -69,6 +102,61 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--385275f7-c51e-5b10-a762-a4ec7965de01",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "92830105.bat",
+      "pattern": "[file:name = '92830105.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65ed4d02-d7dd-5584-837a-be510d1948d6",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "d1.txt",
+      "pattern": "[file:name = 'd1.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12492949-53e7-56c5-bb89-2fecb1f1d2ab",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "d2.txt",
+      "pattern": "[file:name = 'd2.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d9ab124e-245f-523f-a59d-7cf02b57b225",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "d3.txt",
+      "pattern": "[file:name = 'd3.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8362613-42bc-5f30-921a-30cf5934e1ad",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "d4.txt",
+      "pattern": "[file:name = 'd4.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--ef1d0da0-8ec5-513c-af17-8f1e02b57be2",
       "created": "2025-08-08T00:00:00.000Z",
       "modified": "2025-08-08T00:00:00.000Z",
@@ -80,11 +168,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--e576e72e-3126-58aa-83e3-66a2ac03ac10",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "list.php",
+      "pattern": "[file:name = 'list.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--150d7784-694b-5a8a-9a68-b967363c06e2",
       "created": "2025-08-08T00:00:00.000Z",
       "modified": "2025-08-08T00:00:00.000Z",
       "name": "mrtech-solutions.com",
       "pattern": "[domain-name:value = 'mrtech-solutions.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14411344-76bf-5d30-924b-437e9b6628b3",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "rshell.exe",
+      "pattern": "[file:name = 'rshell.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8810178-f45f-5fed-a1c7-62c2b78629b3",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "talent.cab",
+      "pattern": "[file:name = 'talent.cab']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--973d89d9-2f90-57b3-9f02-360fdc150ca0",
+      "created": "2025-08-08T00:00:00.000Z",
+      "modified": "2025-08-08T00:00:00.000Z",
+      "name": "upok.txt",
+      "pattern": "[file:name = 'upok.txt']",
       "pattern_type": "stix",
       "valid_from": "2025-08-08T00:00:00.000Z"
     },

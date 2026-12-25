@@ -11,7 +11,18 @@
       "name": "Linux Bridge STP Timer Use-After-Free",
       "published": "2026-08-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--51172f6d-e7aa-53cd-a343-f1a7d4c24834" ]
+      "object_refs": [ "indicator--872ea4d6-898f-5ad7-bbf4-f4c49c7317d8" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--872ea4d6-898f-5ad7-bbf4-f4c49c7317d8",
+      "created": "2026-08-05T00:00:00.000Z",
+      "modified": "2026-08-05T00:00:00.000Z",
+      "name": "2a00517db8de4be7df3d483b215c5544fb30a191",
+      "pattern": "[file:hashes.'SHA-1' = '2a00517db8de4be7df3d483b215c5544fb30a191']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-05T00:00:00.000Z"
     }
   ]
 }

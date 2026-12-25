@@ -12,11 +12,42 @@
       "published": "2021-01-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--106b6b22-7779-5974-a54d-3dd0e75e6647",
+        "indicator--3ff662a0-4f84-5db3-8f08-c176b9c37dea",
         "indicator--5e94833f-d08e-5788-a09b-856938b11365",
+        "indicator--e17ad526-fe91-554a-947b-1e161142d4d4",
         "indicator--de4b1d9b-ed7b-5f63-8efe-c0246e62075e",
-        "indicator--672dc778-bcd5-54de-bdae-72e9ff7e5e87",
+        "indicator--3a5d12c2-2e22-5289-b695-4601a53828c4",
+        "indicator--4288bbd8-9726-5a1e-b4d0-da4ad5409255",
+        "indicator--8035160d-fa26-5ed9-bdc0-c462b464b5b4",
+        "indicator--b3d8ae6c-715f-5d2a-9431-3b6b577720d2",
+        "indicator--f9d4a0da-7453-5b9c-abc6-58c722bc5178",
+        "indicator--14104dd6-98b1-5abc-bee2-0544f2841898",
+        "indicator--8022f0a2-e570-5973-8d42-dbd8fad1921f",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--106b6b22-7779-5974-a54d-3dd0e75e6647",
+      "created": "2021-01-23T00:00:00.000Z",
+      "modified": "2021-01-23T00:00:00.000Z",
+      "name": "47a342545d8df9c2c1e0e945f2c4fca3a440dc00cff40727abff12d307c8c788",
+      "pattern": "[file:hashes.'SHA-256' = '47a342545d8df9c2c1e0e945f2c4fca3a440dc00cff40727abff12d307c8c788']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3ff662a0-4f84-5db3-8f08-c176b9c37dea",
+      "created": "2021-01-23T00:00:00.000Z",
+      "modified": "2021-01-23T00:00:00.000Z",
+      "name": "949bfce2125d76f2d21084f187c681397d113e1bbdc550694a7bce7f451a6e69",
+      "pattern": "[file:hashes.'SHA-256' = '949bfce2125d76f2d21084f187c681397d113e1bbdc550694a7bce7f451a6e69']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-23T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -26,6 +57,17 @@
       "modified": "2021-01-23T00:00:00.000Z",
       "name": "bdf9fffe1c9ffbeec307c536a2369eefb2a2c5d70f33a1646a15d6d152c2a6fa",
       "pattern": "[file:hashes.'SHA-256' = 'bdf9fffe1c9ffbeec307c536a2369eefb2a2c5d70f33a1646a15d6d152c2a6fa']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e17ad526-fe91-554a-947b-1e161142d4d4",
+      "created": "2021-01-23T00:00:00.000Z",
+      "modified": "2021-01-23T00:00:00.000Z",
+      "name": "c0c8a97a04b4d3c7709760fcbe36dc61e3cec294ed4180069131df53b4211da3",
+      "pattern": "[file:hashes.'SHA-256' = 'c0c8a97a04b4d3c7709760fcbe36dc61e3cec294ed4180069131df53b4211da3']",
       "pattern_type": "stix",
       "valid_from": "2021-01-23T00:00:00.000Z"
     },
@@ -43,11 +85,77 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--672dc778-bcd5-54de-bdae-72e9ff7e5e87",
+      "id": "indicator--3a5d12c2-2e22-5289-b695-4601a53828c4",
       "created": "2021-01-23T00:00:00.000Z",
       "modified": "2021-01-23T00:00:00.000Z",
-      "name": "https://www.advantims.com/gfxcpl.xsl",
-      "pattern": "[url:value = 'https://www.advantims.com/gfxcpl.xsl']",
+      "name": "crmute.com",
+      "pattern": "[domain-name:value = 'crmute.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4288bbd8-9726-5a1e-b4d0-da4ad5409255",
+      "created": "2021-01-23T00:00:00.000Z",
+      "modified": "2021-01-23T00:00:00.000Z",
+      "name": "d6b55dae813a4acd461d1d36ff7ef2597b6a8112feb07fac0cfc46af963690dc",
+      "pattern": "[file:hashes.'SHA-256' = 'd6b55dae813a4acd461d1d36ff7ef2597b6a8112feb07fac0cfc46af963690dc']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8035160d-fa26-5ed9-bdc0-c462b464b5b4",
+      "created": "2021-01-23T00:00:00.000Z",
+      "modified": "2021-01-23T00:00:00.000Z",
+      "name": "f188eec1268fd49bdc7375fc5b77ded657c150875fede1a4d797f818d2514e88",
+      "pattern": "[file:hashes.'SHA-256' = 'f188eec1268fd49bdc7375fc5b77ded657c150875fede1a4d797f818d2514e88']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3d8ae6c-715f-5d2a-9431-3b6b577720d2",
+      "created": "2021-01-23T00:00:00.000Z",
+      "modified": "2021-01-23T00:00:00.000Z",
+      "name": "http://crmute.com/custom.css",
+      "pattern": "[url:value = 'http://crmute.com/custom.css']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9d4a0da-7453-5b9c-abc6-58c722bc5178",
+      "created": "2021-01-23T00:00:00.000Z",
+      "modified": "2021-01-23T00:00:00.000Z",
+      "name": "http://ropgadget.com/posts/abusing_win_functions.html",
+      "pattern": "[url:value = 'http://ropgadget.com/posts/abusing_win_functions.html']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14104dd6-98b1-5abc-bee2-0544f2841898",
+      "created": "2021-01-23T00:00:00.000Z",
+      "modified": "2021-01-23T00:00:00.000Z",
+      "name": "https://www.advantims.com/GfxCPL.xsl",
+      "pattern": "[url:value = 'https://www.advantims.com/GfxCPL.xsl']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8022f0a2-e570-5973-8d42-dbd8fad1921f",
+      "created": "2021-01-23T00:00:00.000Z",
+      "modified": "2021-01-23T00:00:00.000Z",
+      "name": "https://www.advantims.com/Sync.xsl",
+      "pattern": "[url:value = 'https://www.advantims.com/Sync.xsl']",
       "pattern_type": "stix",
       "valid_from": "2021-01-23T00:00:00.000Z"
     },

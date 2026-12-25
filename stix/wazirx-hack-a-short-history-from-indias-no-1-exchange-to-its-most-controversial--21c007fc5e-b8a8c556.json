@@ -11,7 +11,44 @@
       "name": "WazirX Hack - A short history from #India's No. 1 Exchange to its most controversial",
       "published": "2024-10-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4e5ed55a-2fa9-5907-9f5f-37a82a824afd" ]
+      "object_refs": [
+        "indicator--310adc50-95ad-5088-bea0-cadf862dfa75",
+        "indicator--71b6a868-be4e-5d1c-9450-f2897fc0e095",
+        "indicator--0ca31ebf-ebb3-5765-8805-368d57fe17a2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--310adc50-95ad-5088-bea0-cadf862dfa75",
+      "created": "2024-10-29T00:00:00.000Z",
+      "modified": "2024-10-29T00:00:00.000Z",
+      "name": "coinedition.com",
+      "pattern": "[domain-name:value = 'coinedition.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71b6a868-be4e-5d1c-9450-f2897fc0e095",
+      "created": "2024-10-29T00:00:00.000Z",
+      "modified": "2024-10-29T00:00:00.000Z",
+      "name": "https://calendly.com/d/cpx9-yvd-vpp/demo-call?utm_source=twitter",
+      "pattern": "[url:value = 'https://calendly.com/d/cpx9-yvd-vpp/demo-call?utm_source=twitter']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ca31ebf-ebb3-5765-8805-368d57fe17a2",
+      "created": "2024-10-29T00:00:00.000Z",
+      "modified": "2024-10-29T00:00:00.000Z",
+      "name": "https://www.corpzo.com/the-wazirx-hack-a-wakeup-call-for-cybersecurity",
+      "pattern": "[url:value = 'https://www.corpzo.com/the-wazirx-hack-a-wakeup-call-for-cybersecurity']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-29T00:00:00.000Z"
     }
   ]
 }

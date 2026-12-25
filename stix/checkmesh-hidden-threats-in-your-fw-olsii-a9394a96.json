@@ -11,7 +11,176 @@
       "name": "CheckMesh: Hidden Threats in Your FW",
       "published": "2024-07-09T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ccbfc34a-9633-554f-bb8b-84a456681d36" ]
+      "object_refs": [
+        "indicator--6589e895-0a26-5b71-81de-67cb0a6d2bec",
+        "indicator--58143316-6154-5532-a1e8-78c403578ff4",
+        "indicator--4274dd70-47e6-54f2-a1db-f8c6718c74c9",
+        "indicator--106f1d59-0b3c-5242-9227-91361e988d02",
+        "indicator--a9b0bba8-3a8e-5ee7-9a10-edc1de0455d9",
+        "indicator--b0dd4579-b9f6-5db2-a899-7b13f9de2179",
+        "indicator--ee8a9c33-469d-5deb-801a-d2912a49421d",
+        "indicator--fbe1394a-8ec4-514c-bd2e-4669585b3c27",
+        "indicator--c770f737-4669-5abe-bd1e-04e2f7253e8e",
+        "indicator--bf96219d-d139-59b9-97af-ec93b1f7cdd4",
+        "indicator--ed0eda53-fd75-5abf-9920-2cde83f45ba9",
+        "indicator--c20cfdc1-df0a-5930-8d4e-e688affd214b",
+        "indicator--49747022-cb80-56c5-acdd-3444f72f0a60",
+        "indicator--93bfd533-c2f3-5b7f-bff4-d2fee5c1156d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6589e895-0a26-5b71-81de-67cb0a6d2bec",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "1134af27bea8518c62444a56f4bd4bcc95db40a9bb6132688cf31515da08b9aa",
+      "pattern": "[file:hashes.'SHA-256' = '1134af27bea8518c62444a56f4bd4bcc95db40a9bb6132688cf31515da08b9aa']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58143316-6154-5532-a1e8-78c403578ff4",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "277e376f8e521b5127d45da965a5a43d",
+      "pattern": "[file:hashes.MD5 = '277e376f8e521b5127d45da965a5a43d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4274dd70-47e6-54f2-a1db-f8c6718c74c9",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "3840acb15880f6cb0a77347d4a3893c5a3fbfcc2167bd5e3f86e2ce0f7cdbf19",
+      "pattern": "[file:hashes.'SHA-256' = '3840acb15880f6cb0a77347d4a3893c5a3fbfcc2167bd5e3f86e2ce0f7cdbf19']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--106f1d59-0b3c-5242-9227-91361e988d02",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "460acbb38b0bdb3d227de65010b1a323f448ec196860ce4979c0b8314763eb56",
+      "pattern": "[file:hashes.'SHA-256' = '460acbb38b0bdb3d227de65010b1a323f448ec196860ce4979c0b8314763eb56']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9b0bba8-3a8e-5ee7-9a10-edc1de0455d9",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "51.16.51.81",
+      "pattern": "[ipv4-addr:value = '51.16.51.81']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0dd4579-b9f6-5db2-a899-7b13f9de2179",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "78.141.238.182",
+      "pattern": "[ipv4-addr:value = '78.141.238.182']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee8a9c33-469d-5deb-801a-d2912a49421d",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "IPHelper",
+      "pattern": "[file:name = 'IPHelper']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbe1394a-8ec4-514c-bd2e-4669585b3c27",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "IPSHelper.msh",
+      "pattern": "[file:name = 'IPSHelper.msh']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c770f737-4669-5abe-bd1e-04e2f7253e8e",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "Meshinstall.sh",
+      "pattern": "[file:name = 'Meshinstall.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf96219d-d139-59b9-97af-ec93b1f7cdd4",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "api.gupdate.net",
+      "pattern": "[domain-name:value = 'api.gupdate.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed0eda53-fd75-5abf-9920-2cde83f45ba9",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "b1b15e09ea98228203e110456d514327ce6b7438",
+      "pattern": "[file:hashes.'SHA-1' = 'b1b15e09ea98228203e110456d514327ce6b7438']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c20cfdc1-df0a-5930-8d4e-e688affd214b",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "c3f35c99bf40d43b4eaa759a92f9a1bc5fc3ddcd0f35d338302a9e88cbdf995a",
+      "pattern": "[file:hashes.'SHA-256' = 'c3f35c99bf40d43b4eaa759a92f9a1bc5fc3ddcd0f35d338302a9e88cbdf995a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49747022-cb80-56c5-acdd-3444f72f0a60",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "gupdate.net",
+      "pattern": "[domain-name:value = 'gupdate.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93bfd533-c2f3-5b7f-bff4-d2fee5c1156d",
+      "created": "2024-07-09T00:00:00.000Z",
+      "modified": "2024-07-09T00:00:00.000Z",
+      "name": "wss://api.gupdate.net:443/agent.ashx",
+      "pattern": "[url:value = 'wss://api.gupdate.net:443/agent.ashx']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-09T00:00:00.000Z"
     }
   ]
 }

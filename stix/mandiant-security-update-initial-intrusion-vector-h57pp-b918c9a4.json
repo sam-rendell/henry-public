@@ -13,8 +13,12 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--6ef8a3fa-b8f4-5980-85f0-5e088919ed86",
+        "indicator--e03cab36-b57d-5af0-aaaf-7965b1586f52",
         "indicator--9b79de10-9cb4-5e44-bff2-72d71fb7f84d",
         "indicator--9b842560-2eb0-596d-9c04-feb1f36ad7b0",
+        "indicator--2278fad6-34cb-519c-8f5d-40f0d6445d8b",
+        "indicator--a92ba6ac-c900-5414-a69b-435b93c90721",
+        "indicator--10c75769-01cf-540f-bbd3-fa4db8bca15c",
         "indicator--687bccd2-16d7-56c4-8ee5-a8034143bbea",
         "indicator--d8bd9e8a-ca6f-5899-9ccb-19403152da79",
         "indicator--20adc056-a24d-5444-8d88-f3c5891eb309",
@@ -22,6 +26,7 @@
         "indicator--62941db5-7835-5217-af53-810e4f853b9c",
         "indicator--b245205a-c03b-5376-be9e-d2897ab25cb2",
         "indicator--f5a964ae-a9c1-5d7d-8a2f-364d1ac4c283",
+        "indicator--f4fa8366-1b85-5529-8e69-9a4689e2a508",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
@@ -35,6 +40,17 @@
       "modified": "2023-04-20T00:00:00.000Z",
       "name": "00a43d64f9b5187a1e1f922b99b09b77",
       "pattern": "[file:hashes.MD5 = '00a43d64f9b5187a1e1f922b99b09b77']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e03cab36-b57d-5af0-aaaf-7965b1586f52",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "19dbffec4e359a198daf4ffca1ab9165",
+      "pattern": "[file:hashes.MD5 = '19dbffec4e359a198daf4ffca1ab9165']",
       "pattern_type": "stix",
       "valid_from": "2023-04-20T00:00:00.000Z"
     },
@@ -57,6 +73,39 @@
       "modified": "2023-04-20T00:00:00.000Z",
       "name": "3bda9ca504146ad5558939de9fece0700f57c1c0",
       "pattern": "[file:hashes.'SHA-1' = '3bda9ca504146ad5558939de9fece0700f57c1c0']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2278fad6-34cb-519c-8f5d-40f0d6445d8b",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "6e11c02485ddd5a3798bf0f77206f2be37487ba04d3119e2d5ce12501178b378",
+      "pattern": "[file:hashes.'SHA-256' = '6e11c02485ddd5a3798bf0f77206f2be37487ba04d3119e2d5ce12501178b378']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a92ba6ac-c900-5414-a69b-435b93c90721",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "Setup.exe",
+      "pattern": "[file:name = 'Setup.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10c75769-01cf-540f-bbd3-fa4db8bca15c",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "X_TRADER_r7.17.90p608.exe",
+      "pattern": "[file:name = 'X_TRADER_r7.17.90p608.exe']",
       "pattern_type": "stix",
       "valid_from": "2023-04-20T00:00:00.000Z"
     },
@@ -134,6 +183,17 @@
       "modified": "2023-04-20T00:00:00.000Z",
       "name": "https://download.tradingtechnologies.com",
       "pattern": "[url:value = 'https://download.tradingtechnologies.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4fa8366-1b85-5529-8e69-9a4689e2a508",
+      "created": "2023-04-20T00:00:00.000Z",
+      "modified": "2023-04-20T00:00:00.000Z",
+      "name": "msmpeng.exe",
+      "pattern": "[file:name = 'msmpeng.exe']",
       "pattern_type": "stix",
       "valid_from": "2023-04-20T00:00:00.000Z"
     },

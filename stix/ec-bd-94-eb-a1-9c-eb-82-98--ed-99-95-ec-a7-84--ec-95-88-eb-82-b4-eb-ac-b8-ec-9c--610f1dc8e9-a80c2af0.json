@@ -12,9 +12,33 @@
       "published": "2022-03-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--7c19373f-1a97-57fb-8be2-c7eb802325ac",
+        "indicator--079c1e12-c3e9-5ce0-8860-1025e3cf107a",
         "indicator--a1172581-2336-5588-9af9-290baaccc5d8",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c19373f-1a97-57fb-8be2-c7eb802325ac",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "IntelRST.exe",
+      "pattern": "[file:name = 'IntelRST.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--079c1e12-c3e9-5ce0-8860-1025e3cf107a",
+      "created": "2022-03-31T00:00:00.000Z",
+      "modified": "2022-03-31T00:00:00.000Z",
+      "name": "chmext.exe",
+      "pattern": "[file:name = 'chmext.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-31T00:00:00.000Z"
     },
     {
       "type": "indicator",

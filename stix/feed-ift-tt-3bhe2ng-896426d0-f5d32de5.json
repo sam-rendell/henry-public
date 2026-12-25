@@ -11,7 +11,140 @@
       "name": "GitHub - lutzenfried/Delegate: Tool to perform GCP Domain Wide Delegation abuse and access Gmail and Drive data",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--44acc3c5-16d9-54a0-b5cb-800f57ac35d2" ]
+      "object_refs": [
+        "indicator--3e52c221-7fe0-5008-9202-49b9601b92c5",
+        "indicator--185eb5f0-0c95-5369-add6-1490b4e6b1d1",
+        "indicator--ec9659d4-1cda-54d7-ae3f-cfca0157f1a0",
+        "indicator--2ae3e54e-ef01-5a62-b1c1-47dc4aa81b2b",
+        "indicator--621bab8d-a7e9-51fc-9274-8521d7ad08cd",
+        "indicator--1e969458-1a0b-5e43-9f38-5e1fb1b8b3c3",
+        "indicator--6e1ab437-a1e7-5184-b100-0311cdc57809",
+        "indicator--3398eb7d-c33a-5dbc-ae2c-0252f562f541",
+        "indicator--ab8d7417-4006-5b10-983e-eea4bc91af87",
+        "indicator--47f805cb-5c44-5bbd-903e-04f7962f893f",
+        "indicator--68ba0b17-a16a-5e00-abec-85182b27d337"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e52c221-7fe0-5008-9202-49b9601b92c5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Confidential_Report.xlsx",
+      "pattern": "[file:name = 'Confidential_Report.xlsx']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--185eb5f0-0c95-5369-add6-1490b4e6b1d1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Customer_Database.csv",
+      "pattern": "[file:name = 'Customer_Database.csv']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec9659d4-1cda-54d7-ae3f-cfca0157f1a0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Q4_Financial_Report.xlsx",
+      "pattern": "[file:name = 'Q4_Financial_Report.xlsx']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ae3e54e-ef01-5a62-b1c1-47dc4aa81b2b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Sensitive_Data.xlsx",
+      "pattern": "[file:name = 'Sensitive_Data.xlsx']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--621bab8d-a7e9-51fc-9274-8521d7ad08cd",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "System_Update.exe",
+      "pattern": "[file:name = 'System_Update.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e969458-1a0b-5e43-9f38-5e1fb1b8b3c3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "attacker@evil.com",
+      "pattern": "[email-addr:value = 'attacker@evil.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e1ab437-a1e7-5184-b100-0311cdc57809",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "attacker@gmail.com",
+      "pattern": "[email-addr:value = 'attacker@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3398eb7d-c33a-5dbc-ae2c-0252f562f541",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://phishing-site.com",
+      "pattern": "[url:value = 'https://phishing-site.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab8d7417-4006-5b10-983e-eea4bc91af87",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "phishing-site.com",
+      "pattern": "[domain-name:value = 'phishing-site.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47f805cb-5c44-5bbd-903e-04f7962f893f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "sa_key.json",
+      "pattern": "[file:name = 'sa_key.json']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68ba0b17-a16a-5e00-abec-85182b27d337",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "target@company.com",
+      "pattern": "[email-addr:value = 'target@company.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

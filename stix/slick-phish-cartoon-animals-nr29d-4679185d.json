@@ -12,9 +12,21 @@
       "published": "2023-02-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--24b0ca97-7a3d-5d72-bf4f-a6c79f9a8392",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24b0ca97-7a3d-5d72-bf4f-a6c79f9a8392",
+      "created": "2023-02-16T00:00:00.000Z",
+      "modified": "2023-02-16T00:00:00.000Z",
+      "name": "sossecinc.com",
+      "pattern": "[domain-name:value = 'sossecinc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-16T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

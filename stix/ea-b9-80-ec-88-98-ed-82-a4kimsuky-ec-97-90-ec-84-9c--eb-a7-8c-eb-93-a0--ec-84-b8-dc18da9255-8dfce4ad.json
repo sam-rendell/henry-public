@@ -13,6 +13,7 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--8c8ea40e-a229-51b6-a79a-c08097e35825",
+        "indicator--dea8bec0-1cd7-52cc-bc2e-2d7ef3e33d0d",
         "indicator--4b093d27-d3dd-52f5-bdda-27c7a9fb24a6",
         "indicator--7c38e973-e283-5253-a4ff-2424f58ae830",
         "indicator--bdd50f17-42ed-5d9a-a7ed-aa6bfc22c825",
@@ -20,8 +21,11 @@
         "indicator--68ed0e63-13a9-52ae-833d-00bf7c4f062c",
         "indicator--2476d7a5-d317-5d7d-8140-86c3bfb2ca65",
         "indicator--32ba1dbb-fc4a-5c31-ba87-fc4b4c57d8b4",
+        "indicator--43767e54-db93-5d84-98f4-620988051b78",
         "indicator--f5e8a767-e397-5492-8256-88c69ef26e67",
         "indicator--4ae5b79d-c844-5dfa-a057-a0cddc5e920c",
+        "indicator--5ecb2c92-b485-51de-a738-2f2633a6a625",
+        "indicator--96aa50b1-26eb-54e2-847d-032f4ebd6b1e",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -34,6 +38,17 @@
       "modified": "2025-05-28T00:00:00.000Z",
       "name": "95.163.59.116",
       "pattern": "[ipv4-addr:value = '95.163.59.116']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dea8bec0-1cd7-52cc-bc2e-2d7ef3e33d0d",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "Return-Path):notice-mail@inbox.ru",
+      "pattern": "[email-addr:value = 'Return-Path):notice-mail@inbox.ru']",
       "pattern_type": "stix",
       "valid_from": "2025-05-28T00:00:00.000Z"
     },
@@ -117,6 +132,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--43767e54-db93-5d84-98f4-620988051b78",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "http://doc-info.versioninfo.r-e.kr/nts/?wreply=????@naver.com&m=hxxps://nid.naver.com/nidlogin.login",
+      "pattern": "[url:value = 'http://doc-info.versioninfo.r-e.kr/nts/?wreply=????@naver.com&m=hxxps://nid.naver.com/nidlogin.login']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--f5e8a767-e397-5492-8256-88c69ef26e67",
       "created": "2025-05-28T00:00:00.000Z",
       "modified": "2025-05-28T00:00:00.000Z",
@@ -133,6 +159,28 @@
       "modified": "2025-05-28T00:00:00.000Z",
       "name": "notice-mail@inbox.ru",
       "pattern": "[email-addr:value = 'notice-mail@inbox.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ecb2c92-b485-51de-a738-2f2633a6a625",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "사람:????@naver.com",
+      "pattern": "[email-addr:value = '사람:????@naver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96aa50b1-26eb-54e2-847d-032f4ebd6b1e",
+      "created": "2025-05-28T00:00:00.000Z",
+      "modified": "2025-05-28T00:00:00.000Z",
+      "name": "사람:notice-mail@inbox.ru",
+      "pattern": "[email-addr:value = '사람:notice-mail@inbox.ru']",
       "pattern_type": "stix",
       "valid_from": "2025-05-28T00:00:00.000Z"
     },

@@ -11,7 +11,80 @@
       "name": "RoguePlanet - 2 million installs, one hijacked search bar - MalExt Sentry",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7bfb2def-b0b6-55c4-b6ea-809b33045d60" ]
+      "object_refs": [
+        "indicator--c3b2898a-8e95-5dac-be72-34a526da281c",
+        "indicator--8b22b2dc-b12a-543f-bc5d-1616e6689b5e",
+        "indicator--1c6401f1-a2e9-5b3f-bcd7-6340aab2cf8e",
+        "indicator--68871efb-23cc-5bd2-a83a-fde9eb709f62",
+        "indicator--6247e39b-1e31-5e5d-b57e-101f832868e0",
+        "indicator--56425b40-65fa-54a8-bea3-089c81db83d7"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3b2898a-8e95-5dac-be72-34a526da281c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "andsstmaster.com",
+      "pattern": "[domain-name:value = 'andsstmaster.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b22b2dc-b12a-543f-bc5d-1616e6689b5e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://nextgeeker.com/B151001.php",
+      "pattern": "[url:value = 'http://nextgeeker.com/B151001.php']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c6401f1-a2e9-5b3f-bcd7-6340aab2cf8e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://sstmaster.com/edge/PN1021",
+      "pattern": "[url:value = 'http://sstmaster.com/edge/PN1021']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68871efb-23cc-5bd2-a83a-fde9eb709f62",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "nextgeeker.com",
+      "pattern": "[domain-name:value = 'nextgeeker.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6247e39b-1e31-5e5d-b57e-101f832868e0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "planet-search.com",
+      "pattern": "[domain-name:value = 'planet-search.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56425b40-65fa-54a8-bea3-089c81db83d7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "sstmaster.com",
+      "pattern": "[domain-name:value = 'sstmaster.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

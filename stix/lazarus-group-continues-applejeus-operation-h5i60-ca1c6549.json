@@ -13,7 +13,9 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--f680aea9-792c-5f97-b251-8756b6b2bb35",
+        "indicator--39b04df9-0269-5aa3-b02e-f80448c523c9",
         "indicator--0130f77a-b7ce-5cdd-82bb-6738e43f0434",
+        "indicator--8037c866-cb01-501d-a5b4-564821331a0a",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
@@ -32,11 +34,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--39b04df9-0269-5aa3-b02e-f80448c523c9",
+      "created": "2021-10-11T00:00:00.000Z",
+      "modified": "2021-10-11T00:00:00.000Z",
+      "name": "CertEnrollCtrl.exe",
+      "pattern": "[file:name = 'CertEnrollCtrl.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--0130f77a-b7ce-5cdd-82bb-6738e43f0434",
       "created": "2021-10-11T00:00:00.000Z",
       "modified": "2021-10-11T00:00:00.000Z",
       "name": "digitalguarder.com",
       "pattern": "[domain-name:value = 'digitalguarder.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8037c866-cb01-501d-a5b4-564821331a0a",
+      "created": "2021-10-11T00:00:00.000Z",
+      "modified": "2021-10-11T00:00:00.000Z",
+      "name": "dsparse.dll",
+      "pattern": "[file:name = 'dsparse.dll']",
       "pattern_type": "stix",
       "valid_from": "2021-10-11T00:00:00.000Z"
     },

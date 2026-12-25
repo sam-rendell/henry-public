@@ -11,7 +11,44 @@
       "name": "QuietBoost: Silent Activation of a Commerce-Tracking SDK - MalExt Sentry",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6a37f77b-543a-5513-a484-34f1fc82c3fe" ]
+      "object_refs": [
+        "indicator--a4c3730b-21d2-5d49-b0ce-2cf5a48eb2a1",
+        "indicator--334552bc-8bce-520c-93c4-9fae61a6cd9c",
+        "indicator--338be633-2f0b-5b89-83b2-679efca6afcf"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4c3730b-21d2-5d49-b0ce-2cf5a48eb2a1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cdn.givefreely.com",
+      "pattern": "[domain-name:value = 'cdn.givefreely.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--334552bc-8bce-520c-93c4-9fae61a6cd9c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://cdn.givefreely.com/adunit/config/global.json",
+      "pattern": "[url:value = 'https://cdn.givefreely.com/adunit/config/global.json']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--338be633-2f0b-5b89-83b2-679efca6afcf",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://cdn.givefreely.com/adunit/config/volumeboosterprod.json",
+      "pattern": "[url:value = 'https://cdn.givefreely.com/adunit/config/volumeboosterprod.json']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

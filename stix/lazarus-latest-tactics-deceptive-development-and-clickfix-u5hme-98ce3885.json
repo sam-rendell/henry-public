@@ -12,13 +12,42 @@
       "published": "2025-07-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--1b572239-5264-5454-a791-c875e498c6e3",
+        "indicator--20d1e7af-16f5-5e10-8575-7aac647ef807",
         "indicator--68ed88f7-ac8c-5bcb-8354-bd317d1b9f30",
+        "indicator--240e0598-c1a0-5555-baf0-3cb497bb0820",
+        "indicator--9b68e532-b8dd-50db-bcf1-ab7a208f472a",
+        "indicator--e4de8f1c-967b-5e6f-921a-08111af47d72",
         "indicator--dfc1bb59-d70c-5ff0-adef-8b1d3094b5bf",
         "indicator--c4e470ba-f3c9-5b88-a6d5-a2f61417bad3",
+        "indicator--bbee53b7-e54a-5601-a41c-f23703507f34",
+        "indicator--8e3e7529-f46e-51c5-937e-3e10609aae8f",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b572239-5264-5454-a791-c875e498c6e3",
+      "created": "2025-07-22T00:00:00.000Z",
+      "modified": "2025-07-22T00:00:00.000Z",
+      "name": "00bef70cd031a830f2ee1ec4ce750947a9c8838995289ecbb253426cca53d046",
+      "pattern": "[file:hashes.'SHA-256' = '00bef70cd031a830f2ee1ec4ce750947a9c8838995289ecbb253426cca53d046']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20d1e7af-16f5-5e10-8575-7aac647ef807",
+      "created": "2025-07-22T00:00:00.000Z",
+      "modified": "2025-07-22T00:00:00.000Z",
+      "name": "03ad194456951695eb4d4ceb40d9e52aaadbc9a4f4b8b1d020077115103e5359",
+      "pattern": "[file:hashes.'SHA-256' = '03ad194456951695eb4d4ceb40d9e52aaadbc9a4f4b8b1d020077115103e5359']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-22T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -28,6 +57,39 @@
       "modified": "2025-07-22T00:00:00.000Z",
       "name": "36541fad68e79cdedb965b1afcdc45385646611aa72903ddbe9d4d064d7bffb9",
       "pattern": "[file:hashes.'SHA-256' = '36541fad68e79cdedb965b1afcdc45385646611aa72903ddbe9d4d064d7bffb9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--240e0598-c1a0-5555-baf0-3cb497bb0820",
+      "created": "2025-07-22T00:00:00.000Z",
+      "modified": "2025-07-22T00:00:00.000Z",
+      "name": "7013822c0a794712c5fe8f62c126e5992dca4a744882a039040569ae4ec1a868",
+      "pattern": "[file:hashes.'SHA-256' = '7013822c0a794712c5fe8f62c126e5992dca4a744882a039040569ae4ec1a868']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b68e532-b8dd-50db-bcf1-ab7a208f472a",
+      "created": "2025-07-22T00:00:00.000Z",
+      "modified": "2025-07-22T00:00:00.000Z",
+      "name": "9757780860ec5637c412a8756f25c56f7d1d89358e447782164ba418def1c64e",
+      "pattern": "[file:hashes.'SHA-256' = '9757780860ec5637c412a8756f25c56f7d1d89358e447782164ba418def1c64e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e4de8f1c-967b-5e6f-921a-08111af47d72",
+      "created": "2025-07-22T00:00:00.000Z",
+      "modified": "2025-07-22T00:00:00.000Z",
+      "name": "ChromeUpdate.exe",
+      "pattern": "[file:name = 'ChromeUpdate.exe']",
       "pattern_type": "stix",
       "valid_from": "2025-07-22T00:00:00.000Z"
     },
@@ -50,6 +112,28 @@
       "modified": "2025-07-22T00:00:00.000Z",
       "name": "bc7bd27e94e24a301edb3d3e7fad982225ac59430fc476bda4e1459faa1c1647",
       "pattern": "[file:hashes.'SHA-256' = 'bc7bd27e94e24a301edb3d3e7fad982225ac59430fc476bda4e1459faa1c1647']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbee53b7-e54a-5601-a41c-f23703507f34",
+      "created": "2025-07-22T00:00:00.000Z",
+      "modified": "2025-07-22T00:00:00.000Z",
+      "name": "https://assessdome.com/invite/7e462f3c/8002565804",
+      "pattern": "[url:value = 'https://assessdome.com/invite/7e462f3c/8002565804']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e3e7529-f46e-51c5-937e-3e10609aae8f",
+      "created": "2025-07-22T00:00:00.000Z",
+      "modified": "2025-07-22T00:00:00.000Z",
+      "name": "metakenproxy.com",
+      "pattern": "[domain-name:value = 'metakenproxy.com']",
       "pattern_type": "stix",
       "valid_from": "2025-07-22T00:00:00.000Z"
     },

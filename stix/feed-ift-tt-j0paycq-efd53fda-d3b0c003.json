@@ -11,7 +11,80 @@
       "name": "Bitwarden Heist - How to Break Into Password Vaults Without Using Passwords",
       "published": "2024-01-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4161838f-cb47-5592-8e0c-567ddc7bc01d" ]
+      "object_refs": [
+        "indicator--8f6abb59-f80b-5a3e-93a3-961b0d9a5ab3",
+        "indicator--797af875-388c-55bf-8c09-0c59dccf54c5",
+        "indicator--cdc17e31-9a9f-5be8-916a-5247c0d9503c",
+        "indicator--c04df317-3b35-511e-8a15-e3718f128d79",
+        "indicator--d0ff3027-99df-5012-9d6f-92f30d7caf52",
+        "indicator--a6d227c1-fbdc-5f5e-b950-bbc1a4a1bd98"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f6abb59-f80b-5a3e-93a3-961b0d9a5ab3",
+      "created": "2024-01-03T00:00:00.000Z",
+      "modified": "2024-01-03T00:00:00.000Z",
+      "name": "14c8d0db-8c7c-4bf8-a857-eb20500a3893",
+      "pattern": "[file:name = '14c8d0db-8c7c-4bf8-a857-eb20500a3893']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--797af875-388c-55bf-8c09-0c59dccf54c5",
+      "created": "2024-01-03T00:00:00.000Z",
+      "modified": "2024-01-03T00:00:00.000Z",
+      "name": "1a52dc5ca68038a3e4216121aa1a7e0e",
+      "pattern": "[file:hashes.MD5 = '1a52dc5ca68038a3e4216121aa1a7e0e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cdc17e31-9a9f-5be8-916a-5247c0d9503c",
+      "created": "2024-01-03T00:00:00.000Z",
+      "modified": "2024-01-03T00:00:00.000Z",
+      "name": "backupkey.pvk",
+      "pattern": "[file:name = 'backupkey.pvk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c04df317-3b35-511e-8a15-e3718f128d79",
+      "created": "2024-01-03T00:00:00.000Z",
+      "modified": "2024-01-03T00:00:00.000Z",
+      "name": "c6530b1481d73604a6a51d114372f1aa",
+      "pattern": "[file:hashes.MD5 = 'c6530b1481d73604a6a51d114372f1aa']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0ff3027-99df-5012-9d6f-92f30d7caf52",
+      "created": "2024-01-03T00:00:00.000Z",
+      "modified": "2024-01-03T00:00:00.000Z",
+      "name": "daf81666731c8e899e9464647512792b",
+      "pattern": "[file:hashes.MD5 = 'daf81666731c8e899e9464647512792b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6d227c1-fbdc-5f5e-b950-bbc1a4a1bd98",
+      "created": "2024-01-03T00:00:00.000Z",
+      "modified": "2024-01-03T00:00:00.000Z",
+      "name": "data.json",
+      "pattern": "[file:name = 'data.json']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-03T00:00:00.000Z"
     }
   ]
 }

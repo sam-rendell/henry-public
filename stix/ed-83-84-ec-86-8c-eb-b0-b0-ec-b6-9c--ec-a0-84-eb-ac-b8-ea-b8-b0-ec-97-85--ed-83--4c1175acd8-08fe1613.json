@@ -12,9 +12,61 @@
       "published": "2022-03-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ab2483fe-108f-51f1-a7ff-25aec0a6c423",
+        "indicator--2d4fbafe-dcbc-5e98-bf79-6a4b122bf383",
+        "indicator--6846de15-b1db-5483-8135-4fd7ebd4c9f3",
+        "indicator--7afcf7a7-c617-5726-b302-8aeba6c2a107",
         "indicator--063d419c-0c0d-5141-ab05-bdaa08f91311",
+        "indicator--1f61cc9a-b02e-584c-ad12-78cd91d98521",
+        "indicator--157bcc25-6f9f-5312-9cbe-55b7342af035",
+        "indicator--ec42b847-9a00-5c0d-ab79-a4a5aff8b225",
+        "indicator--8402b6c8-b877-5734-918b-f835d82b8beb",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab2483fe-108f-51f1-a7ff-25aec0a6c423",
+      "created": "2022-03-18T00:00:00.000Z",
+      "modified": "2022-03-18T00:00:00.000Z",
+      "name": "FreedsStore.feedsdb-ms",
+      "pattern": "[file:name = 'FreedsStore.feedsdb-ms']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d4fbafe-dcbc-5e98-bf79-6a4b122bf383",
+      "created": "2022-03-18T00:00:00.000Z",
+      "modified": "2022-03-18T00:00:00.000Z",
+      "name": "PI_000.dat",
+      "pattern": "[file:name = 'PI_000.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6846de15-b1db-5483-8135-4fd7ebd4c9f3",
+      "created": "2022-03-18T00:00:00.000Z",
+      "modified": "2022-03-18T00:00:00.000Z",
+      "name": "PI_001.dat",
+      "pattern": "[file:name = 'PI_001.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7afcf7a7-c617-5726-b302-8aeba6c2a107",
+      "created": "2022-03-18T00:00:00.000Z",
+      "modified": "2022-03-18T00:00:00.000Z",
+      "name": "c096ceaaecd4c8fccfe765280a6dac1e",
+      "pattern": "[file:hashes.MD5 = 'c096ceaaecd4c8fccfe765280a6dac1e']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-18T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +76,50 @@
       "modified": "2022-03-18T00:00:00.000Z",
       "name": "dd468bb6daff412f0205b21d50ddd641",
       "pattern": "[file:hashes.MD5 = 'dd468bb6daff412f0205b21d50ddd641']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f61cc9a-b02e-584c-ad12-78cd91d98521",
+      "created": "2022-03-18T00:00:00.000Z",
+      "modified": "2022-03-18T00:00:00.000Z",
+      "name": "https://osp06397.net/view.php?id=21504",
+      "pattern": "[url:value = 'https://osp06397.net/view.php?id=21504']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--157bcc25-6f9f-5312-9cbe-55b7342af035",
+      "created": "2022-03-18T00:00:00.000Z",
+      "modified": "2022-03-18T00:00:00.000Z",
+      "name": "https://us43784.org/report.php",
+      "pattern": "[url:value = 'https://us43784.org/report.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec42b847-9a00-5c0d-ab79-a4a5aff8b225",
+      "created": "2022-03-18T00:00:00.000Z",
+      "modified": "2022-03-18T00:00:00.000Z",
+      "name": "version.ini",
+      "pattern": "[file:name = 'version.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8402b6c8-b877-5734-918b-f835d82b8beb",
+      "created": "2022-03-18T00:00:00.000Z",
+      "modified": "2022-03-18T00:00:00.000Z",
+      "name": "wieb.dat",
+      "pattern": "[file:name = 'wieb.dat']",
       "pattern_type": "stix",
       "valid_from": "2022-03-18T00:00:00.000Z"
     },

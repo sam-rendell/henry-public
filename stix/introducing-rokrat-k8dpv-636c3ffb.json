@@ -12,10 +12,74 @@
       "published": "2017-04-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--31fd47b5-089c-553a-81ac-f11d80745401",
+        "indicator--ef89fe31-be90-53a4-9b48-4aad04da06a5",
+        "indicator--289efebf-361f-52fe-b9e3-69451b335c39",
+        "indicator--420675c8-31ec-5337-b748-5dc91bc0bec9",
+        "indicator--54e2b7a1-e885-5db5-b0e6-b9e6ce368c31",
         "indicator--3a1c9b0b-e5a3-5d21-b41e-d142ecaeb806",
+        "indicator--04426394-a2d3-5973-a52d-6ce102569a46",
+        "indicator--cdbd9a21-f032-52e7-9c93-9417377789ee",
+        "indicator--44e99cb0-67d2-5d91-a459-858bb2c20da3",
+        "indicator--14c9e148-2637-5b89-ad25-7fc42d1bd8bc",
         "indicator--1878232e-a67d-544a-8b3b-0bad0c52aa24",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31fd47b5-089c-553a-81ac-f11d80745401",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "051463a14767c6477b6dacd639f30a8a5b9e126ff31532b58fc29c8364604d00",
+      "pattern": "[file:hashes.'SHA-256' = '051463a14767c6477b6dacd639f30a8a5b9e126ff31532b58fc29c8364604d00']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef89fe31-be90-53a4-9b48-4aad04da06a5",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "165.132.10.103",
+      "pattern": "[ipv4-addr:value = '165.132.10.103']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--289efebf-361f-52fe-b9e3-69451b335c39",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "5441f45df22af63498c63a49aae82065086964f9067cfa75987951831017bd4f",
+      "pattern": "[file:hashes.'SHA-256' = '5441f45df22af63498c63a49aae82065086964f9067cfa75987951831017bd4f']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--420675c8-31ec-5337-b748-5dc91bc0bec9",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "7d163e36f47ec56c9fe08d758a0770f1778fa30af68f39aac80441a3f037761e",
+      "pattern": "[file:hashes.'SHA-256' = '7d163e36f47ec56c9fe08d758a0770f1778fa30af68f39aac80441a3f037761e']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54e2b7a1-e885-5db5-b0e6-b9e6ce368c31",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "BIN0001.eps",
+      "pattern": "[file:name = 'BIN0001.eps']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-03T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -25,6 +89,50 @@
       "modified": "2017-04-03T00:00:00.000Z",
       "name": "acddesigns.com.au",
       "pattern": "[domain-name:value = 'acddesigns.com.au']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04426394-a2d3-5973-a52d-6ce102569a46",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "cd166565ce09ef410c5bba40bad0b49441af6cfb48772e7e4a9de3d646b4851c",
+      "pattern": "[file:hashes.'SHA-256' = 'cd166565ce09ef410c5bba40bad0b49441af6cfb48772e7e4a9de3d646b4851c']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cdbd9a21-f032-52e7-9c93-9417377789ee",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "discgolfglow.com",
+      "pattern": "[domain-name:value = 'discgolfglow.com']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44e99cb0-67d2-5d91-a459-858bb2c20da3",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "http://acddesigns.com.au/clients/acprcm/kingstone.jpg",
+      "pattern": "[url:value = 'http://acddesigns.com.au/clients/acprcm/kingstone.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2017-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14c9e148-2637-5b89-ad25-7fc42d1bd8bc",
+      "created": "2017-04-03T00:00:00.000Z",
+      "modified": "2017-04-03T00:00:00.000Z",
+      "name": "http://discgolfglow.com/wp-content/plugins/maintenance/images/worker.jpg",
+      "pattern": "[url:value = 'http://discgolfglow.com/wp-content/plugins/maintenance/images/worker.jpg']",
       "pattern_type": "stix",
       "valid_from": "2017-04-03T00:00:00.000Z"
     },

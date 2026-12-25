@@ -12,6 +12,7 @@
       "published": "2023-02-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--90109e84-ae48-53d8-aff7-c68b1bdcc8d5",
         "indicator--1ad1bedc-307b-5ce2-988b-17a0cce43bfb",
         "indicator--85de7c26-4ae0-5904-bd2b-f82dae366d48",
         "indicator--0e16d118-6e3a-5800-9671-724153dec39d",
@@ -24,6 +25,7 @@
         "indicator--ff7c8ec0-ec9a-5a87-88de-86ca5d53bbd7",
         "indicator--5b889bb2-a12e-5b17-a38c-55c91b28d838",
         "indicator--2d7d01d3-0581-5e45-af2e-a5799010f6b2",
+        "indicator--b85b9fc4-9017-5f1f-a0f8-b6f48ccdcd10",
         "indicator--3d127c8d-fc71-5b2a-953d-c8f27732e6dc",
         "indicator--2d18eef4-7da6-5bbd-bd4c-3da3d3964115",
         "indicator--7481df97-e04e-5ea4-9298-d0f3f111e393",
@@ -37,6 +39,17 @@
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90109e84-ae48-53d8-aff7-c68b1bdcc8d5",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "064d696a93a3790bd3a1b8b76baaeef3",
+      "pattern": "[file:hashes.MD5 = '064d696a93a3790bd3a1b8b76baaeef3']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -167,6 +180,17 @@
       "modified": "2023-02-15T00:00:00.000Z",
       "name": "97bc894205d696023395cbd844fa4e37",
       "pattern": "[file:hashes.MD5 = '97bc894205d696023395cbd844fa4e37']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b85b9fc4-9017-5f1f-a0f8-b6f48ccdcd10",
+      "created": "2023-02-15T00:00:00.000Z",
+      "modified": "2023-02-15T00:00:00.000Z",
+      "name": "DapowSyncProvider.dll",
+      "pattern": "[file:name = 'DapowSyncProvider.dll']",
       "pattern_type": "stix",
       "valid_from": "2023-02-15T00:00:00.000Z"
     },

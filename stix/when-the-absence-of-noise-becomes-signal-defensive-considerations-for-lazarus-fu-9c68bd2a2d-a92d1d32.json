@@ -12,9 +12,29 @@
       "published": "2023-03-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--9973effd-684d-50d5-b454-afff9901f246",
         "indicator--c93325ab-e86f-5aed-aead-f2183f58d82c",
+        "indicator--52366d02-493f-50f7-91aa-3fb217d448da",
+        "indicator--50c62202-7535-5b93-bdee-a8d3b99bf55c",
+        "indicator--936f68d7-f4a3-5e8a-baeb-8e2bd5fc1959",
+        "indicator--540bc619-f60a-54ae-bd17-bca69e4652c1",
+        "indicator--97b3736c-dd0b-52de-ad06-0ebca2ea6375",
+        "indicator--c25212e1-2f03-5104-a482-ae2bf97e970c",
+        "indicator--b741ea8a-d8dc-5a4c-8ffc-651d5c9eace6",
+        "indicator--f0973fba-8328-5657-b4f7-0bd7b9cb6c4c",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9973effd-684d-50d5-b454-afff9901f246",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "0296e2ce999e67c76352613a718e11516fe1b0efc3ffdb8918fc999dd76a73a5",
+      "pattern": "[file:hashes.'SHA-256' = '0296e2ce999e67c76352613a718e11516fe1b0efc3ffdb8918fc999dd76a73a5']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +44,94 @@
       "modified": "2023-03-20T00:00:00.000Z",
       "name": "97c78020eedfcd5611872ad7c57f812b069529e96107b9a33b4da7bc967bf38f",
       "pattern": "[file:hashes.'SHA-256' = '97c78020eedfcd5611872ad7c57f812b069529e96107b9a33b4da7bc967bf38f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52366d02-493f-50f7-91aa-3fb217d448da",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "Dbutil_2_3.sys",
+      "pattern": "[file:name = 'Dbutil_2_3.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50c62202-7535-5b93-bdee-a8d3b99bf55c",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "FudModule.dll",
+      "pattern": "[file:name = 'FudModule.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--936f68d7-f4a3-5e8a-baeb-8e2bd5fc1959",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "circlassmgr.sys",
+      "pattern": "[file:name = 'circlassmgr.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--540bc619-f60a-54ae-bd17-bca69e4652c1",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "dmvscmgr.sys",
+      "pattern": "[file:name = 'dmvscmgr.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97b3736c-dd0b-52de-ad06-0ebca2ea6375",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "hidirmgr.sys",
+      "pattern": "[file:name = 'hidirmgr.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c25212e1-2f03-5104-a482-ae2bf97e970c",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "isapnpmgr.sys",
+      "pattern": "[file:name = 'isapnpmgr.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b741ea8a-d8dc-5a4c-8ffc-651d5c9eace6",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "mspqmmgr.sys",
+      "pattern": "[file:name = 'mspqmmgr.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0973fba-8328-5657-b4f7-0bd7b9cb6c4c",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "umpassmgr.sys",
+      "pattern": "[file:name = 'umpassmgr.sys']",
       "pattern_type": "stix",
       "valid_from": "2023-03-20T00:00:00.000Z"
     },

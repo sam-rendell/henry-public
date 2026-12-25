@@ -11,7 +11,128 @@
       "name": "GitHub - DesktopECHO/T95-H616-Malware: \"Pre-Owned\" malware in ROM for AllWinner H616/H618 & RockChip RK3328 Android TV Boxes",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--71c21331-36ec-5853-8c7b-7f2e9130f6e6" ]
+      "object_refs": [
+        "indicator--7174db7f-0e2a-59d6-9a67-d79b6dbd4af1",
+        "indicator--5924b170-27bc-5491-8528-30e5fbf74dd2",
+        "indicator--2b386457-c207-52c3-94f3-de87ed5fd0e9",
+        "indicator--e4bba150-0978-5fca-b107-2bc27dc56a90",
+        "indicator--45f81c03-3786-52bf-912c-f6df066e5b2a",
+        "indicator--6457e86b-2dd4-5e1d-b62f-0361f1b47a20",
+        "indicator--05a3df29-f3c7-53ad-b7d3-9ed3ded39f4b",
+        "indicator--43d9cd5c-0f54-5538-8aad-09d046eb2b7c",
+        "indicator--d83140dc-9b60-5ec6-b547-0ffbe4fb4e0b",
+        "indicator--b4a53b9e-23c3-515e-8e40-2f6e8b3d05a0"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7174db7f-0e2a-59d6-9a67-d79b6dbd4af1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "128.199.97.77",
+      "pattern": "[ipv4-addr:value = '128.199.97.77']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5924b170-27bc-5491-8528-30e5fbf74dd2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "adc.flyermobi.com",
+      "pattern": "[domain-name:value = 'adc.flyermobi.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b386457-c207-52c3-94f3-de87ed5fd0e9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cbphe.com",
+      "pattern": "[domain-name:value = 'cbphe.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e4bba150-0978-5fca-b107-2bc27dc56a90",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cbpheback.com",
+      "pattern": "[domain-name:value = 'cbpheback.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45f81c03-3786-52bf-912c-f6df066e5b2a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "classes.dex",
+      "pattern": "[file:name = 'classes.dex']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6457e86b-2dd4-5e1d-b62f-0361f1b47a20",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "dsp.dotinapp.com",
+      "pattern": "[domain-name:value = 'dsp.dotinapp.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05a3df29-f3c7-53ad-b7d3-9ed3ded39f4b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://adc.flyermobi.com/data/b2802.data",
+      "pattern": "[url:value = 'http://adc.flyermobi.com/data/b2802.data']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43d9cd5c-0f54-5538-8aad-09d046eb2b7c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://adc.flyermobi.com/update/update.conf",
+      "pattern": "[url:value = 'http://adc.flyermobi.com/update/update.conf']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d83140dc-9b60-5ec6-b547-0ffbe4fb4e0b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ycxrl.com",
+      "pattern": "[domain-name:value = 'ycxrl.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4a53b9e-23c3-515e-8e40-2f6e8b3d05a0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ycxrldow.com",
+      "pattern": "[domain-name:value = 'ycxrldow.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -13,8 +13,16 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--61a331b0-477f-5efa-992c-9f52199c15ad",
+        "indicator--24eec96a-5205-57ef-ab9e-b70d0a0161cc",
         "indicator--a87d5af8-42ac-5a67-a7f5-b79cab88fc10",
+        "indicator--caa2c896-9804-52be-837c-99467b792c91",
+        "indicator--92efdf00-f00d-574d-89b2-b34c28f598c2",
+        "indicator--489304a7-ee19-5bc7-8f52-4dcbcea35317",
+        "indicator--0a9723f4-f97a-5d20-9a6e-61e2e4033b58",
+        "indicator--404b3111-653a-5c88-9982-946e91bd11aa",
+        "indicator--89db2c2e-979b-5a12-8e7c-37d121574976",
         "indicator--1a0308e5-2484-553c-84ec-fa5cf589c3e4",
+        "indicator--eef1efdb-54b3-5d79-85ba-e505db9c2a3a",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
     },
@@ -32,6 +40,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--24eec96a-5205-57ef-ab9e-b70d0a0161cc",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "download.zip",
+      "pattern": "[domain-name:value = 'download.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a87d5af8-42ac-5a67-a7f5-b79cab88fc10",
       "created": "2026-04-15T00:00:00.000Z",
       "modified": "2026-04-15T00:00:00.000Z",
@@ -43,11 +62,88 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--caa2c896-9804-52be-837c-99467b792c91",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "http://linkedin.com/in/taro-aikuch",
+      "pattern": "[url:value = 'http://linkedin.com/in/taro-aikuch']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92efdf00-f00d-574d-89b2-b34c28f598c2",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "http://t.me/Blockchain_Job",
+      "pattern": "[url:value = 'http://t.me/Blockchain_Job']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--489304a7-ee19-5bc7-8f52-4dcbcea35317",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "http://t.me/miniappstg_cha",
+      "pattern": "[url:value = 'http://t.me/miniappstg_cha']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a9723f4-f97a-5d20-9a6e-61e2e4033b58",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "http://t.me/softwaredevelo",
+      "pattern": "[url:value = 'http://t.me/softwaredevelo']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--404b3111-653a-5c88-9982-946e91bd11aa",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "https://taro-aikuchi.vercel.app",
+      "pattern": "[url:value = 'https://taro-aikuchi.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89db2c2e-979b-5a12-8e7c-37d121574976",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "narutohiro098@gmail.com",
+      "pattern": "[email-addr:value = 'narutohiro098@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--1a0308e5-2484-553c-84ec-fa5cf589c3e4",
       "created": "2026-04-15T00:00:00.000Z",
       "modified": "2026-04-15T00:00:00.000Z",
       "name": "snowwind0215@gmail.com",
       "pattern": "[email-addr:value = 'snowwind0215@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eef1efdb-54b3-5d79-85ba-e505db9c2a3a",
+      "created": "2026-04-15T00:00:00.000Z",
+      "modified": "2026-04-15T00:00:00.000Z",
+      "name": "taro-aikuchi.vercel.app",
+      "pattern": "[domain-name:value = 'taro-aikuchi.vercel.app']",
       "pattern_type": "stix",
       "valid_from": "2026-04-15T00:00:00.000Z"
     },

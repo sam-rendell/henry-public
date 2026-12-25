@@ -11,7 +11,44 @@
       "name": "Exploitation of Openfire CVE-2023-32315 | Blog | VulnCheck",
       "published": "2023-08-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--1d42c804-ff17-5770-8c52-197636ded7ce" ]
+      "object_refs": [
+        "indicator--2a9eea99-991c-5c7e-b4e2-2c3f730cfa84",
+        "indicator--073d107a-c0b8-53e3-ab2d-cce85e1932ee",
+        "indicator--c5f01c19-6c36-5db8-976b-7f86ba01f771"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a9eea99-991c-5c7e-b4e2-2c3f730cfa84",
+      "created": "2023-08-22T00:00:00.000Z",
+      "modified": "2023-08-22T00:00:00.000Z",
+      "name": "exampleplugin-page.jsp",
+      "pattern": "[file:name = 'exampleplugin-page.jsp']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--073d107a-c0b8-53e3-ab2d-cce85e1932ee",
+      "created": "2023-08-22T00:00:00.000Z",
+      "modified": "2023-08-22T00:00:00.000Z",
+      "name": "exampleplugin.jar",
+      "pattern": "[file:name = 'exampleplugin.jar']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5f01c19-6c36-5db8-976b-7f86ba01f771",
+      "created": "2023-08-22T00:00:00.000Z",
+      "modified": "2023-08-22T00:00:00.000Z",
+      "name": "webshell.jsp",
+      "pattern": "[file:name = 'webshell.jsp']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-22T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,32 @@
       "name": "CSS:the bomb inside your inbox",
       "published": "2026-08-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8df2c8d5-5260-5ff4-ba80-fb8f4df9b0f2" ]
+      "object_refs": [
+        "indicator--1e009b86-54e2-5ff5-b86c-bc54e73f3820",
+        "indicator--75215b31-0bbf-517e-a5a1-e6f642c7cc93"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e009b86-54e2-5ff5-b86c-bc54e73f3820",
+      "created": "2026-08-06T00:00:00.000Z",
+      "modified": "2026-08-06T00:00:00.000Z",
+      "name": "02.rs",
+      "pattern": "[file:name = '02.rs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--75215b31-0bbf-517e-a5a1-e6f642c7cc93",
+      "created": "2026-08-06T00:00:00.000Z",
+      "modified": "2026-08-06T00:00:00.000Z",
+      "name": "https://02.rs/debug",
+      "pattern": "[url:value = 'https://02.rs/debug']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-06T00:00:00.000Z"
     }
   ]
 }

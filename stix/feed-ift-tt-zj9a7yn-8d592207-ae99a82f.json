@@ -11,7 +11,56 @@
       "name": "CVE-2026-59309 & CVE-2026-59310: Patch-diffing VMware vCenter to auth bypass and RCE",
       "published": "2026-09-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--68c255ee-d5a6-5428-9216-499370bfe27f" ]
+      "object_refs": [
+        "indicator--622a1475-f170-5556-9f90-9e8ff6ab1f19",
+        "indicator--b9d3bc82-a032-595a-b2bc-4770895941ec",
+        "indicator--0ac5eae7-a972-561e-8119-be4433e7a517",
+        "indicator--b9f54369-9184-542b-ba4c-1bf9c741e650"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--622a1475-f170-5556-9f90-9e8ff6ab1f19",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "297202248b747d8a8235efb617f9c0ae",
+      "pattern": "[file:hashes.MD5 = '297202248b747d8a8235efb617f9c0ae']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9d3bc82-a032-595a-b2bc-4770895941ec",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "6072618775ff3c0b9ea2314c9c256576",
+      "pattern": "[file:hashes.MD5 = '6072618775ff3c0b9ea2314c9c256576']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ac5eae7-a972-561e-8119-be4433e7a517",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "ac6bdb41324a9a9bf606e8c3973be736",
+      "pattern": "[file:hashes.MD5 = 'ac6bdb41324a9a9bf606e8c3973be736']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9f54369-9184-542b-ba4c-1bf9c741e650",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "eeaf0ab9adb38dd69c33f80afa8fc5e8",
+      "pattern": "[file:hashes.MD5 = 'eeaf0ab9adb38dd69c33f80afa8fc5e8']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
     }
   ]
 }

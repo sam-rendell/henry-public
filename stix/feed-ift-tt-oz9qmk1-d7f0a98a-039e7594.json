@@ -11,7 +11,32 @@
       "name": "CVE-2023-38146: Arbitrary Code Execution via Windows Themes",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f3b497f2-f220-5bc0-8a45-e077306488d7" ]
+      "object_refs": [
+        "indicator--fbb6d419-f3fd-5aec-8f9b-6703139dafed",
+        "indicator--115889d3-7b25-5a2e-b2e3-dc12c6a3be57"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbb6d419-f3fd-5aec-8f9b-6703139dafed",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "_vrf.dll",
+      "pattern": "[file:name = '_vrf.dll']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--115889d3-7b25-5a2e-b2e3-dc12c6a3be57",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "exploit.theme",
+      "pattern": "[file:name = 'exploit.theme']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

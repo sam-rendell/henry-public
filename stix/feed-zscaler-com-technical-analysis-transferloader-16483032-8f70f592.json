@@ -11,7 +11,116 @@
       "name": "Technical Analysis of TransferLoader | ThreatLabz",
       "published": "2025-05-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f0953a9b-ebc4-582b-b8ba-8582d81a8fad" ]
+      "object_refs": [
+        "indicator--7de96d25-d162-5eb8-9ee7-118051f5e11f",
+        "indicator--237d84f5-72b5-58b4-8a97-d3136f9a328e",
+        "indicator--a2ddbdb6-6621-5c1e-8434-d174e8a9b3a0",
+        "indicator--d888a271-729b-5a04-a769-4cf406218f1a",
+        "indicator--61ef7076-5369-5f26-b869-605edee40c31",
+        "indicator--dd9f44e6-9737-5253-b86c-55680b264ae6",
+        "indicator--38b05a36-9042-5396-bf62-ba7be7de3fba",
+        "indicator--b1db4247-97e7-58ce-bc52-a7c09125ef5a",
+        "indicator--00ec0615-b568-539f-9148-f1e68f42accc"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7de96d25-d162-5eb8-9ee7-118051f5e11f",
+      "created": "2025-05-14T00:00:00.000Z",
+      "modified": "2025-05-14T00:00:00.000Z",
+      "name": "11d0b292ed6315c3bf47f5df4c7804edccbd0f6018777e530429cc7709ba6207",
+      "pattern": "[file:hashes.'SHA-256' = '11d0b292ed6315c3bf47f5df4c7804edccbd0f6018777e530429cc7709ba6207']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--237d84f5-72b5-58b4-8a97-d3136f9a328e",
+      "created": "2025-05-14T00:00:00.000Z",
+      "modified": "2025-05-14T00:00:00.000Z",
+      "name": "b55ba0f869f6408674ee9c5229f261e06ad1572c52eaa23f5a10389616d62efe",
+      "pattern": "[file:hashes.'SHA-256' = 'b55ba0f869f6408674ee9c5229f261e06ad1572c52eaa23f5a10389616d62efe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2ddbdb6-6621-5c1e-8434-d174e8a9b3a0",
+      "created": "2025-05-14T00:00:00.000Z",
+      "modified": "2025-05-14T00:00:00.000Z",
+      "name": "b8f00bd6cb8f004641ebc562e570685787f1851ecb53cd918bc6d08a1caae750",
+      "pattern": "[file:hashes.'SHA-256' = 'b8f00bd6cb8f004641ebc562e570685787f1851ecb53cd918bc6d08a1caae750']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d888a271-729b-5a04-a769-4cf406218f1a",
+      "created": "2025-05-14T00:00:00.000Z",
+      "modified": "2025-05-14T00:00:00.000Z",
+      "name": "defender.user.tmp",
+      "pattern": "[file:name = 'defender.user.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61ef7076-5369-5f26-b869-605edee40c31",
+      "created": "2025-05-14T00:00:00.000Z",
+      "modified": "2025-05-14T00:00:00.000Z",
+      "name": "https://baza.com/loader.bin",
+      "pattern": "[url:value = 'https://baza.com/loader.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd9f44e6-9737-5253-b86c-55680b264ae6",
+      "created": "2025-05-14T00:00:00.000Z",
+      "modified": "2025-05-14T00:00:00.000Z",
+      "name": "https://ipfs.io/ipns/k51qzi5uqu5djqy6wp9nng1igaatx8nxwpye9iz18ce6b8ycihw8nt04khemao",
+      "pattern": "[url:value = 'https://ipfs.io/ipns/k51qzi5uqu5djqy6wp9nng1igaatx8nxwpye9iz18ce6b8ycihw8nt04khemao']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38b05a36-9042-5396-bf62-ba7be7de3fba",
+      "created": "2025-05-14T00:00:00.000Z",
+      "modified": "2025-05-14T00:00:00.000Z",
+      "name": "https://mainstomp.cloud/MDcMkjAxsLKsT",
+      "pattern": "[url:value = 'https://mainstomp.cloud/MDcMkjAxsLKsT']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1db4247-97e7-58ce-bc52-a7c09125ef5a",
+      "created": "2025-05-14T00:00:00.000Z",
+      "modified": "2025-05-14T00:00:00.000Z",
+      "name": "https://sharemoc.space/XdYUmFd2xX",
+      "pattern": "[url:value = 'https://sharemoc.space/XdYUmFd2xX']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00ec0615-b568-539f-9148-f1e68f42accc",
+      "created": "2025-05-14T00:00:00.000Z",
+      "modified": "2025-05-14T00:00:00.000Z",
+      "name": "https://temptransfer.live/SkwkUTIoFTrXYRMd",
+      "pattern": "[url:value = 'https://temptransfer.live/SkwkUTIoFTrXYRMd']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-14T00:00:00.000Z"
     }
   ]
 }

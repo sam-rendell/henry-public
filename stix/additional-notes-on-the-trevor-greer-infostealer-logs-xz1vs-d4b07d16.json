@@ -12,11 +12,36 @@
       "published": "2025-12-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--baf87328-3e88-5e3f-bb0b-527170f7af82",
+        "indicator--ae5647cb-1128-5fdf-87fe-a5519371bed7",
         "indicator--37cf7da6-3aa1-59e8-8636-75441ec90904",
+        "indicator--41546cc9-a559-5228-97e7-c53e21e4141d",
         "indicator--e1ffd05f-7b60-59f1-972f-73d18aee0a0c",
         "indicator--08af1435-ea6c-500c-a509-40a33f085988",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--baf87328-3e88-5e3f-bb0b-527170f7af82",
+      "created": "2025-12-16T00:00:00.000Z",
+      "modified": "2025-12-16T00:00:00.000Z",
+      "name": "Call3.0.exe",
+      "pattern": "[file:name = 'Call3.0.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae5647cb-1128-5fdf-87fe-a5519371bed7",
+      "created": "2025-12-16T00:00:00.000Z",
+      "modified": "2025-12-16T00:00:00.000Z",
+      "name": "CallRT.exe",
+      "pattern": "[file:name = 'CallRT.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-16T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -26,6 +51,17 @@
       "modified": "2025-12-16T00:00:00.000Z",
       "name": "blockbounce.org",
       "pattern": "[domain-name:value = 'blockbounce.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41546cc9-a559-5228-97e7-c53e21e4141d",
+      "created": "2025-12-16T00:00:00.000Z",
+      "modified": "2025-12-16T00:00:00.000Z",
+      "name": "call.exe",
+      "pattern": "[file:name = 'call.exe']",
       "pattern_type": "stix",
       "valid_from": "2025-12-16T00:00:00.000Z"
     },

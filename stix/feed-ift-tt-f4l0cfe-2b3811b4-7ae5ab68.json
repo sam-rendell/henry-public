@@ -11,7 +11,32 @@
       "name": "An analysis of an in-the-wild iOS Safari WebContent to GPU Process exploit",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a65ed0ec-e436-5c49-b39c-b31f31831dbf" ]
+      "object_refs": [
+        "indicator--d4c86921-b5d2-54a2-82b4-dd263e5876b6",
+        "indicator--4ba487d5-5521-53b1-879e-6a1524224a31"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4c86921-b5d2-54a2-82b4-dd263e5876b6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "suffix.messages.in",
+      "pattern": "[domain-name:value = 'suffix.messages.in']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ba487d5-5521-53b1-879e-6a1524224a31",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "the.dot",
+      "pattern": "[domain-name:value = 'the.dot']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

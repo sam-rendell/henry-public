@@ -15,12 +15,14 @@
         "indicator--f8a1c2c1-4494-523a-a535-f423120922af",
         "indicator--3ef17155-3f10-58a5-8034-d675b447b8bf",
         "indicator--52bbd825-9878-5f0e-a0d1-b4255f3f912c",
+        "indicator--249daee5-d2ad-5927-881f-2cf799ab726f",
         "indicator--e535a81b-f6d6-5fc6-9b6a-67b0899e406b",
         "indicator--ea27a62c-c741-5d4d-8aeb-f5590f26361d",
         "indicator--a937c008-16ec-58c6-a104-ebfc252565be",
         "indicator--3d7d5ca8-cfc0-5f08-bc2c-ecb589abf860",
-        "indicator--80d184cb-a45d-5385-b28d-b8d682f3aa2d",
+        "indicator--f981b922-4a93-5128-a9a7-d79d8c83a5c9",
         "indicator--0510eb53-003e-5ba9-b63a-5c75e956cc50",
+        "indicator--8bf6d4d1-ab24-5c3b-8713-4b99002b21f8",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -55,6 +57,17 @@
       "modified": "2025-01-16T00:00:00.000Z",
       "name": "8d3dd8b5a883a2080525a11807b2a6e1",
       "pattern": "[file:hashes.MD5 = '8d3dd8b5a883a2080525a11807b2a6e1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--249daee5-d2ad-5927-881f-2cf799ab726f",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "SVCHOST.exe",
+      "pattern": "[file:name = 'SVCHOST.exe']",
       "pattern_type": "stix",
       "valid_from": "2025-01-16T00:00:00.000Z"
     },
@@ -105,11 +118,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--80d184cb-a45d-5385-b28d-b8d682f3aa2d",
+      "id": "indicator--f981b922-4a93-5128-a9a7-d79d8c83a5c9",
       "created": "2025-01-16T00:00:00.000Z",
       "modified": "2025-01-16T00:00:00.000Z",
-      "name": "http://c-csigns.com:443/686c6c647a_b.gif",
-      "pattern": "[url:value = 'http://c-csigns.com:443/686c6c647a_b.gif']",
+      "name": "http://c-csigns.com:443/686c6c647a_B.gif",
+      "pattern": "[url:value = 'http://c-csigns.com:443/686c6c647a_B.gif']",
       "pattern_type": "stix",
       "valid_from": "2025-01-16T00:00:00.000Z"
     },
@@ -121,6 +134,17 @@
       "modified": "2025-01-16T00:00:00.000Z",
       "name": "hvil-telegram.org",
       "pattern": "[domain-name:value = 'hvil-telegram.org']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bf6d4d1-ab24-5c3b-8713-4b99002b21f8",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "test.zip",
+      "pattern": "[file:name = 'test.zip']",
       "pattern_type": "stix",
       "valid_from": "2025-01-16T00:00:00.000Z"
     },

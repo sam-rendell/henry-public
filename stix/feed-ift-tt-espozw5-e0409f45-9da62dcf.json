@@ -11,7 +11,80 @@
       "name": "EMERALDWHALE:  15k Cloud credentials stolen in operation targeting exposed Git config files",
       "published": "2024-10-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--622c736f-ffda-5333-bd3c-16c37399a4b0" ]
+      "object_refs": [
+        "indicator--21407f6a-0672-58fc-9b26-d78fe86f6495",
+        "indicator--dd50cf8b-d548-5e3e-b764-5abaee98bbf4",
+        "indicator--0b76eec4-a54b-5560-824f-8f83853e6f43",
+        "indicator--adc65eeb-76f6-5774-a99c-eae63334bbb2",
+        "indicator--f229191f-082e-5294-ae2f-fcb8f1254ad4",
+        "indicator--3723a954-9c5a-527c-904f-d70066eed4e8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21407f6a-0672-58fc-9b26-d78fe86f6495",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "api_sms.txt",
+      "pattern": "[file:name = 'api_sms.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd50cf8b-d548-5e3e-b764-5abaee98bbf4",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "ex.sh",
+      "pattern": "[file:name = 'ex.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b76eec4-a54b-5560-824f-8f83853e6f43",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "git.txt",
+      "pattern": "[file:name = 'git.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--adc65eeb-76f6-5774-a99c-eae63334bbb2",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "healthy_aws_smtp.txt",
+      "pattern": "[file:name = 'healthy_aws_smtp.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f229191f-082e-5294-ae2f-fcb8f1254ad4",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "ses_valid.txt",
+      "pattern": "[file:name = 'ses_valid.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3723a954-9c5a-527c-904f-d70066eed4e8",
+      "created": "2024-10-30T00:00:00.000Z",
+      "modified": "2024-10-30T00:00:00.000Z",
+      "name": "smtp.txt",
+      "pattern": "[file:name = 'smtp.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-30T00:00:00.000Z"
     }
   ]
 }

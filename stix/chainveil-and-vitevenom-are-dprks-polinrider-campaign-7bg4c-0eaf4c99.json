@@ -12,10 +12,46 @@
       "published": "2026-07-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--6847452b-b0f4-5111-9468-6c80b3ac7f54",
+        "indicator--cd27f5b4-4e67-5adb-b0ca-b57b9cefbcb7",
+        "indicator--4ea13dba-07cb-5d01-9e8a-6e5a0d552783",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6847452b-b0f4-5111-9468-6c80b3ac7f54",
+      "created": "2026-07-17T00:00:00.000Z",
+      "modified": "2026-07-17T00:00:00.000Z",
+      "name": "0xbe037400670fbf1c32364f762975908dc43eeb38759263e7dfcdabc76380811e",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xbe037400670fbf1c32364f762975908dc43eeb38759263e7dfcdabc76380811e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd27f5b4-4e67-5adb-b0ca-b57b9cefbcb7",
+      "created": "2026-07-17T00:00:00.000Z",
+      "modified": "2026-07-17T00:00:00.000Z",
+      "name": "TMfKQEd7TJJa5xNZJZ2Lep838vrzrs7mAP",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TMfKQEd7TJJa5xNZJZ2Lep838vrzrs7mAP']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ea13dba-07cb-5d01-9e8a-6e5a0d552783",
+      "created": "2026-07-17T00:00:00.000Z",
+      "modified": "2026-07-17T00:00:00.000Z",
+      "name": "TXfxHUet9pJVU1BgVkBAbrES4YUc1nGzcG",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TXfxHUet9pJVU1BgVkBAbrES4YUc1nGzcG']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-17T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

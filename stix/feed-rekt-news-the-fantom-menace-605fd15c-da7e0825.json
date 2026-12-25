@@ -11,7 +11,32 @@
       "name": "Rekt - The Fantom Menace",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2657e2d5-7157-550e-bf22-e3d033a72e12" ]
+      "object_refs": [
+        "indicator--54eeb269-767b-54b8-a9b0-46e8d638ec9d",
+        "indicator--c77e3f66-4d57-591f-a403-57932aca9c41"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54eeb269-767b-54b8-a9b0-46e8d638ec9d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x431e81e5dfb5a24541b5ff8762bdef3f32f96354",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x431e81e5dfb5a24541b5ff8762bdef3f32f96354']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c77e3f66-4d57-591f-a403-57932aca9c41",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x57900b3dc6206994d3b2d593db8f6c6bfdbb61a9",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x57900b3dc6206994d3b2d593db8f6c6bfdbb61a9']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

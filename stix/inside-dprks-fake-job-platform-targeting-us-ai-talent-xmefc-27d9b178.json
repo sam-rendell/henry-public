@@ -14,10 +14,14 @@
       "object_refs": [
         "indicator--55718c7a-bd3f-525f-a5e8-b1e78feb3332",
         "indicator--4a1254b8-d285-5190-952f-b9bb0ed87938",
+        "indicator--25f3fb6e-8c00-58d8-bd75-97b676af0f30",
         "indicator--ae192bbc-7ca2-5401-bbec-e885c5ed1969",
         "indicator--afd7f526-8179-5a1a-93ba-9ad75b8150a6",
         "indicator--b98dc248-cc8b-5a16-bfbc-6c341adae8ba",
         "indicator--31f6da34-d27a-599a-ac41-d9f1ddfc320b",
+        "indicator--497c8b93-ab51-544e-ab1e-d9cc68c1d9ae",
+        "indicator--fc8dd1b2-4d4b-5ec4-a85a-3629fccf5429",
+        "indicator--48e58168-1e3f-5f72-b512-c7cda5b10a7e",
         "indicator--40287695-b7b7-5c37-a771-83c471a39772",
         "indicator--f7f8ebc2-4d0d-5d3e-a441-d6870f246acf",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
@@ -43,6 +47,17 @@
       "modified": "2025-11-20T00:00:00.000Z",
       "name": "72.61.9.45",
       "pattern": "[ipv4-addr:value = '72.61.9.45']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25f3fb6e-8c00-58d8-bd75-97b676af0f30",
+      "created": "2025-11-20T00:00:00.000Z",
+      "modified": "2025-11-20T00:00:00.000Z",
+      "name": "Update.vbs",
+      "pattern": "[file:name = 'Update.vbs']",
       "pattern_type": "stix",
       "valid_from": "2025-11-20T00:00:00.000Z"
     },
@@ -87,6 +102,39 @@
       "modified": "2025-11-20T00:00:00.000Z",
       "name": "carrerlilla.com",
       "pattern": "[domain-name:value = 'carrerlilla.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--497c8b93-ab51-544e-ab1e-d9cc68c1d9ae",
+      "created": "2025-11-20T00:00:00.000Z",
+      "modified": "2025-11-20T00:00:00.000Z",
+      "name": "driver-update.exe",
+      "pattern": "[file:name = 'driver-update.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc8dd1b2-4d4b-5ec4-a85a-3629fccf5429",
+      "created": "2025-11-20T00:00:00.000Z",
+      "modified": "2025-11-20T00:00:00.000Z",
+      "name": "driver-update.pkg",
+      "pattern": "[file:name = 'driver-update.pkg']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48e58168-1e3f-5f72-b512-c7cda5b10a7e",
+      "created": "2025-11-20T00:00:00.000Z",
+      "modified": "2025-11-20T00:00:00.000Z",
+      "name": "fixed.zip",
+      "pattern": "[file:name = 'fixed.zip']",
       "pattern_type": "stix",
       "valid_from": "2025-11-20T00:00:00.000Z"
     },

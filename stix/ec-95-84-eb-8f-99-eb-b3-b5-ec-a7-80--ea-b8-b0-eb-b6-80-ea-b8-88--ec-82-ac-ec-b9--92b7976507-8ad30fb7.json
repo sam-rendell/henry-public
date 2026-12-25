@@ -15,7 +15,11 @@
         "indicator--c6344991-c359-5c10-94d3-202fc2d259e1",
         "indicator--15631c90-127d-5071-96fd-6cad0794bedb",
         "indicator--c1938479-8155-58df-8e12-90b7540832f9",
+        "indicator--13107ba3-1db3-5199-8878-a728c773f4f2",
+        "indicator--fc142fae-dcb0-59db-a841-19ffc5335151",
+        "indicator--d67acbf6-3006-58a3-a74a-a6839caad159",
         "indicator--8e3437e0-1437-5c83-bbf4-de4b4c0553c4",
+        "indicator--792f6287-1714-5e22-a68e-13e27abac92c",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -56,11 +60,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--13107ba3-1db3-5199-8878-a728c773f4f2",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "gibu.pdf",
+      "pattern": "[file:name = 'gibu.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc142fae-dcb0-59db-a841-19ffc5335151",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "gibu_first.txt",
+      "pattern": "[file:name = 'gibu_first.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d67acbf6-3006-58a3-a74a-a6839caad159",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "gibu_real.txt",
+      "pattern": "[file:name = 'gibu_real.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8e3437e0-1437-5c83-bbf4-de4b4c0553c4",
       "created": "2025-09-01T00:00:00.000Z",
       "modified": "2025-09-01T00:00:00.000Z",
       "name": "https://raw.githubusercontent.com/.../gibu.pdf",
       "pattern": "[url:value = 'https://raw.githubusercontent.com/.../gibu.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--792f6287-1714-5e22-a68e-13e27abac92c",
+      "created": "2025-09-01T00:00:00.000Z",
+      "modified": "2025-09-01T00:00:00.000Z",
+      "name": "powershell.exe",
+      "pattern": "[file:name = 'powershell.exe']",
       "pattern_type": "stix",
       "valid_from": "2025-09-01T00:00:00.000Z"
     },

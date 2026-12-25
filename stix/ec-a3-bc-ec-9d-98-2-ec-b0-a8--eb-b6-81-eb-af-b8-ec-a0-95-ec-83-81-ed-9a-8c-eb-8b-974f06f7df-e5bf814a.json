@@ -12,9 +12,34 @@
       "published": "2019-02-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--c8d632d3-a52f-5b6c-b39b-6b73fbbec1cc",
+        "indicator--0e1f6f5c-2ea9-5831-af5e-aa08a6ec4390",
         "indicator--1f9d41f5-6809-52f8-9489-7ebcf7a07d36",
+        "indicator--bccb8d79-4319-5ea2-9ded-3fba5a02ec53",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c8d632d3-a52f-5b6c-b39b-6b73fbbec1cc",
+      "created": "2019-02-21T00:00:00.000Z",
+      "modified": "2019-02-21T00:00:00.000Z",
+      "name": "http://itoassn.mireene.co.kr/shop/shop/mail/com/mun/down%5B.%5Dphp",
+      "pattern": "[url:value = 'http://itoassn.mireene.co.kr/shop/shop/mail/com/mun/down%5B.%5Dphp']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e1f6f5c-2ea9-5831-af5e-aa08a6ec4390",
+      "created": "2019-02-21T00:00:00.000Z",
+      "modified": "2019-02-21T00:00:00.000Z",
+      "name": "http://itoassn.mireene.co.kr/shop/shop/mail/com/mun/down.php",
+      "pattern": "[url:value = 'http://itoassn.mireene.co.kr/shop/shop/mail/com/mun/down.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-21T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +49,17 @@
       "modified": "2019-02-21T00:00:00.000Z",
       "name": "itoassn.mireene.co.kr",
       "pattern": "[domain-name:value = 'itoassn.mireene.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2019-02-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bccb8d79-4319-5ea2-9ded-3fba5a02ec53",
+      "created": "2019-02-21T00:00:00.000Z",
+      "modified": "2019-02-21T00:00:00.000Z",
+      "name": "~emp.dll",
+      "pattern": "[file:name = '~emp.dll']",
       "pattern_type": "stix",
       "valid_from": "2019-02-21T00:00:00.000Z"
     },

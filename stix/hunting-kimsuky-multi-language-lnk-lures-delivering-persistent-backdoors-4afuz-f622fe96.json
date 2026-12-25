@@ -20,10 +20,17 @@
         "indicator--1771fbe5-89da-5f6b-b657-ca4ec40de3e0",
         "indicator--90b2034a-4907-5904-b00c-614e13d6464e",
         "indicator--ec4e49bb-95b4-5baf-9d73-5c626a769b22",
+        "indicator--133169cb-813f-5f97-a1ef-c3d476012b29",
+        "indicator--5db69d4d-d07c-53db-966f-0e6e9419bde0",
+        "indicator--e950ac8f-e854-5740-ad2c-17bdd34ebe0c",
+        "indicator--caae2932-205b-5410-ac3d-b800ae4b657d",
         "indicator--e7f3fb94-d4c1-52c4-8184-439418c48242",
         "indicator--d988cadd-fe22-5568-933c-142f259c1282",
         "indicator--c5dbb32a-e400-5922-bd2b-abc070d2c028",
+        "indicator--98a0fa38-178f-5585-a49c-090ffd9354d2",
+        "indicator--c11c5660-09a0-5f6e-b88b-afe36bfa3c89",
         "indicator--947c004c-3cf6-5886-a77a-b78f2d05907a",
+        "indicator--352347a0-54af-5412-9eec-1f0dc454502c",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -118,6 +125,50 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--133169cb-813f-5f97-a1ef-c3d476012b29",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "Invoice_FS804378_3049618338_1736728927.pdf.lnk",
+      "pattern": "[file:name = 'Invoice_FS804378_3049618338_1736728927.pdf.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5db69d4d-d07c-53db-966f-0e6e9419bde0",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "Kaufvertrag_CS520423048_828429484.pdf.lnk",
+      "pattern": "[file:name = 'Kaufvertrag_CS520423048_828429484.pdf.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e950ac8f-e854-5740-ad2c-17bdd34ebe0c",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "Kaufvertrag_MS560482056_928030948.lnk",
+      "pattern": "[file:name = 'Kaufvertrag_MS560482056_928030948.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--caae2932-205b-5410-ac3d-b800ae4b657d",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "Mexc_F20260730181137614nwZc2p0AR4Se02_212614603.png.lnk",
+      "pattern": "[file:name = 'Mexc_F20260730181137614nwZc2p0AR4Se02_212614603.png.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--e7f3fb94-d4c1-52c4-8184-439418c48242",
       "created": "2026-10-21T00:00:00.000Z",
       "modified": "2026-10-21T00:00:00.000Z",
@@ -151,11 +202,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--98a0fa38-178f-5585-a49c-090ffd9354d2",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "init.dat",
+      "pattern": "[file:name = 'init.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c11c5660-09a0-5f6e-b88b-afe36bfa3c89",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "key.enc",
+      "pattern": "[file:name = 'key.enc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--947c004c-3cf6-5886-a77a-b78f2d05907a",
       "created": "2026-10-21T00:00:00.000Z",
       "modified": "2026-10-21T00:00:00.000Z",
       "name": "mf3goke.getenjoyment.net",
       "pattern": "[domain-name:value = 'mf3goke.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--352347a0-54af-5412-9eec-1f0dc454502c",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "token.dat",
+      "pattern": "[file:name = 'token.dat']",
       "pattern_type": "stix",
       "valid_from": "2026-10-21T00:00:00.000Z"
     },

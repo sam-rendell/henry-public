@@ -12,11 +12,13 @@
       "published": "2025-03-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--7f27daed-9eef-5cf6-a01d-fded6867b01d",
+        "indicator--86497348-e302-576c-91fe-1534091b0619",
+        "indicator--a6bba04e-e1c5-5968-8bf7-7103a9a5d0fc",
+        "indicator--e5db26b0-14d4-5a87-8ba6-cd2cb5a50c42",
         "indicator--c9f6a1e6-df9c-5ed7-8e4a-49c39775d2bb",
         "indicator--301f7aca-b028-547e-a305-26b729c6a348",
-        "indicator--612fd396-cc78-581f-a14a-fded497e2d42",
         "indicator--0883e15f-e518-58d0-b929-3a9488be6855",
-        "indicator--9d244c65-653a-5366-9743-0681292427fc",
         "indicator--4a746a05-1911-59b1-8456-e259a78c920b",
         "indicator--6be735c7-dec4-5cc4-b905-5437cd4a4457",
         "indicator--dbeeb8cf-c154-577e-abfc-9ec4aef610d4",
@@ -24,14 +26,56 @@
         "indicator--0dc5eac6-980c-5bb0-a1b4-4ed7742de79c",
         "indicator--cfab3c9f-7a88-5359-985e-a693d2812c3f",
         "indicator--f77f6e0f-11e4-5577-a2ab-b44e826ca92a",
-        "indicator--d69820ba-11c3-515f-89ca-7b8514db36d0",
         "indicator--b1ed3845-8ba7-5fef-af18-f3840372d3b9",
-        "indicator--f45ee369-7a93-5fb1-b890-cf771874bddd",
         "indicator--1cba9785-9dd7-5546-a1f5-2883b37637f2",
         "indicator--04eb8d6d-323d-5b8a-afb3-a1411a577bac",
         "indicator--04609663-e386-5497-a12d-47de0435cf6e",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f27daed-9eef-5cf6-a01d-fded6867b01d",
+      "created": "2025-03-22T00:00:00.000Z",
+      "modified": "2025-03-22T00:00:00.000Z",
+      "name": "http://github.com/Blue630",
+      "pattern": "[url:value = 'http://github.com/Blue630']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86497348-e302-576c-91fe-1534091b0619",
+      "created": "2025-03-22T00:00:00.000Z",
+      "modified": "2025-03-22T00:00:00.000Z",
+      "name": "http://github.com/EliteDev619",
+      "pattern": "[url:value = 'http://github.com/EliteDev619']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6bba04e-e1c5-5968-8bf7-7103a9a5d0fc",
+      "created": "2025-03-22T00:00:00.000Z",
+      "modified": "2025-03-22T00:00:00.000Z",
+      "name": "http://github.com/Redmon540",
+      "pattern": "[url:value = 'http://github.com/Redmon540']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5db26b0-14d4-5a87-8ba6-cd2cb5a50c42",
+      "created": "2025-03-22T00:00:00.000Z",
+      "modified": "2025-03-22T00:00:00.000Z",
+      "name": "http://github.com/TOP-DEVELOPER",
+      "pattern": "[url:value = 'http://github.com/TOP-DEVELOPER']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-22T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -58,33 +102,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--612fd396-cc78-581f-a14a-fded497e2d42",
-      "created": "2025-03-22T00:00:00.000Z",
-      "modified": "2025-03-22T00:00:00.000Z",
-      "name": "http://github.com/blue630",
-      "pattern": "[url:value = 'http://github.com/blue630']",
-      "pattern_type": "stix",
-      "valid_from": "2025-03-22T00:00:00.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--0883e15f-e518-58d0-b929-3a9488be6855",
       "created": "2025-03-22T00:00:00.000Z",
       "modified": "2025-03-22T00:00:00.000Z",
       "name": "http://github.com/dotmaker619",
       "pattern": "[url:value = 'http://github.com/dotmaker619']",
-      "pattern_type": "stix",
-      "valid_from": "2025-03-22T00:00:00.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--9d244c65-653a-5366-9743-0681292427fc",
-      "created": "2025-03-22T00:00:00.000Z",
-      "modified": "2025-03-22T00:00:00.000Z",
-      "name": "http://github.com/elitedev619",
-      "pattern": "[url:value = 'http://github.com/elitedev619']",
       "pattern_type": "stix",
       "valid_from": "2025-03-22T00:00:00.000Z"
     },
@@ -168,33 +190,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d69820ba-11c3-515f-89ca-7b8514db36d0",
-      "created": "2025-03-22T00:00:00.000Z",
-      "modified": "2025-03-22T00:00:00.000Z",
-      "name": "http://github.com/redmon540",
-      "pattern": "[url:value = 'http://github.com/redmon540']",
-      "pattern_type": "stix",
-      "valid_from": "2025-03-22T00:00:00.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--b1ed3845-8ba7-5fef-af18-f3840372d3b9",
       "created": "2025-03-22T00:00:00.000Z",
       "modified": "2025-03-22T00:00:00.000Z",
       "name": "http://github.com/sp0t/",
       "pattern": "[url:value = 'http://github.com/sp0t/']",
-      "pattern_type": "stix",
-      "valid_from": "2025-03-22T00:00:00.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f45ee369-7a93-5fb1-b890-cf771874bddd",
-      "created": "2025-03-22T00:00:00.000Z",
-      "modified": "2025-03-22T00:00:00.000Z",
-      "name": "http://github.com/top-developer",
-      "pattern": "[url:value = 'http://github.com/top-developer']",
       "pattern_type": "stix",
       "valid_from": "2025-03-22T00:00:00.000Z"
     },

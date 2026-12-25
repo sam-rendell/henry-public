@@ -11,7 +11,32 @@
       "name": "Rekt - Harmony - Rekt",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2a5177ce-7e24-52cb-8087-1cb6b21b7614" ]
+      "object_refs": [
+        "indicator--c4f9ea1e-4b69-53c6-9f47-e6ab798992b1",
+        "indicator--311e4f88-8fcb-5914-8d50-2f19e69c0bbc"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4f9ea1e-4b69-53c6-9f47-e6ab798992b1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x9a756ef9f95a4c737b3c7e87f04419e9391f226c631ff7b81c401619b0a4d678",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x9a756ef9f95a4c737b3c7e87f04419e9391f226c631ff7b81c401619b0a4d678']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--311e4f88-8fcb-5914-8d50-2f19e69c0bbc",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xf3d4e8b12479ae14cd5eae973a5f61b07d567b142a6ca1385471d5c288242c7f",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xf3d4e8b12479ae14cd5eae973a5f61b07d567b142a6ca1385471d5c288242c7f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

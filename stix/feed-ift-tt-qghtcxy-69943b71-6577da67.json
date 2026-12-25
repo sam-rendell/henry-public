@@ -11,7 +11,56 @@
       "name": "Retreading The AMLogic A113X TrustZone Exploit Process - BoredPentester",
       "published": "2023-06-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--74724cdb-67f9-5940-8957-af2f28166139" ]
+      "object_refs": [
+        "indicator--dba36197-82f5-5f49-bdab-89a32abd4af9",
+        "indicator--7b84aa53-d791-57a1-9785-13b6327ac4f6",
+        "indicator--9d4359c1-5671-5256-92c0-963e13219082",
+        "indicator--32966fdf-5256-589b-aa42-d69f86a67be6"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dba36197-82f5-5f49-bdab-89a32abd4af9",
+      "created": "2023-06-30T00:00:00.000Z",
+      "modified": "2023-06-30T00:00:00.000Z",
+      "name": "00000020494e4731060000000400000004000000",
+      "pattern": "[file:hashes.'SHA-1' = '00000020494e4731060000000400000004000000']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b84aa53-d791-57a1-9785-13b6327ac4f6",
+      "created": "2023-06-30T00:00:00.000Z",
+      "modified": "2023-06-30T00:00:00.000Z",
+      "name": "000002006f7aa4f941f29f93f730b54a099c1440",
+      "pattern": "[file:hashes.'SHA-1' = '000002006f7aa4f941f29f93f730b54a099c1440']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d4359c1-5671-5256-92c0-963e13219082",
+      "created": "2023-06-30T00:00:00.000Z",
+      "modified": "2023-06-30T00:00:00.000Z",
+      "name": "250c4300e3a140d9020b474181e848fb",
+      "pattern": "[file:hashes.MD5 = '250c4300e3a140d9020b474181e848fb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32966fdf-5256-589b-aa42-d69f86a67be6",
+      "created": "2023-06-30T00:00:00.000Z",
+      "modified": "2023-06-30T00:00:00.000Z",
+      "name": "deadbeefdeadbeef0000000400000000",
+      "pattern": "[file:hashes.MD5 = 'deadbeefdeadbeef0000000400000000']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-30T00:00:00.000Z"
     }
   ]
 }

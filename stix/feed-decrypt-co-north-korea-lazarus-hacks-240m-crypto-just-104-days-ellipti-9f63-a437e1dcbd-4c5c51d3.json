@@ -12,8 +12,20 @@
       "published": "2023-09-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--8ac51837-1b86-5b76-a201-8c1a19bf23d0",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ac51837-1b86-5b76-a201-8c1a19bf23d0",
+      "created": "2023-09-15T00:00:00.000Z",
+      "modified": "2023-09-15T00:00:00.000Z",
+      "name": "0x75497999432b8701330fb68058bd21918c02ac59",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x75497999432b8701330fb68058bd21918c02ac59']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-15T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

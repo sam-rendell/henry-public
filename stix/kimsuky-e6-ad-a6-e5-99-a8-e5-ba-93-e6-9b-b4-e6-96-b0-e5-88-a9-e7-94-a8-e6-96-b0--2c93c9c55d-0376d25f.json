@@ -13,9 +13,13 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--2b19467a-fc1d-55bb-bf11-9a2b0fe9b1e0",
+        "indicator--30a436d7-8bb3-5542-87ea-8b845ddfd991",
         "indicator--6f71ab14-4021-53bc-b8ea-fdefa79db04e",
         "indicator--1ce90ea4-5939-5a3f-b368-15dfbbe2f58a",
+        "indicator--fec33702-bcfe-5b5a-adf4-6c0f48bbe232",
+        "indicator--39770698-4b13-5b55-82cb-8047eee45adc",
         "indicator--178e22f7-0aa4-526b-a370-5a2099fcf0ee",
+        "indicator--9271e418-2cf2-5f1d-a123-e414e97c08a5",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -27,6 +31,17 @@
       "modified": "2021-10-12T00:00:00.000Z",
       "name": "216.189.149.78",
       "pattern": "[ipv4-addr:value = '216.189.149.78']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30a436d7-8bb3-5542-87ea-8b845ddfd991",
+      "created": "2021-10-12T00:00:00.000Z",
+      "modified": "2021-10-12T00:00:00.000Z",
+      "name": "2c7f26d99229d7166692c8f311fc5abfb915789ba4bfefb217fc01415fafc69c",
+      "pattern": "[file:hashes.'SHA-256' = '2c7f26d99229d7166692c8f311fc5abfb915789ba4bfefb217fc01415fafc69c']",
       "pattern_type": "stix",
       "valid_from": "2021-10-12T00:00:00.000Z"
     },
@@ -55,11 +70,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--fec33702-bcfe-5b5a-adf4-6c0f48bbe232",
+      "created": "2021-10-12T00:00:00.000Z",
+      "modified": "2021-10-12T00:00:00.000Z",
+      "name": "Icon.PIF",
+      "pattern": "[file:name = 'Icon.PIF']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39770698-4b13-5b55-82cb-8047eee45adc",
+      "created": "2021-10-12T00:00:00.000Z",
+      "modified": "2021-10-12T00:00:00.000Z",
+      "name": "e33a34fa0e0696f6eae4feba11873f56",
+      "pattern": "[file:hashes.MD5 = 'e33a34fa0e0696f6eae4feba11873f56']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--178e22f7-0aa4-526b-a370-5a2099fcf0ee",
       "created": "2021-10-12T00:00:00.000Z",
       "modified": "2021-10-12T00:00:00.000Z",
       "name": "movie.youtoboo.kro.kr",
       "pattern": "[domain-name:value = 'movie.youtoboo.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9271e418-2cf2-5f1d-a123-e414e97c08a5",
+      "created": "2021-10-12T00:00:00.000Z",
+      "modified": "2021-10-12T00:00:00.000Z",
+      "name": "smss.exe",
+      "pattern": "[file:name = 'smss.exe']",
       "pattern_type": "stix",
       "valid_from": "2021-10-12T00:00:00.000Z"
     },

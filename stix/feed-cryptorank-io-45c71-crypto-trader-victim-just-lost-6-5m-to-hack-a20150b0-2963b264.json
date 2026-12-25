@@ -11,7 +11,44 @@
       "name": "Veteran crypto trader takes $6.5 million hit in wallet drainer attack",
       "published": "2025-09-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9a623c27-349b-52b5-90e9-39738363c8b1" ]
+      "object_refs": [
+        "indicator--0917cfa7-fb42-50f8-b1a5-bdbbf9254bcb",
+        "indicator--d0f61321-2e8c-5c48-9363-b5c7de80c28f",
+        "indicator--0e22db7c-ba05-5532-9108-2780c2392afc"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0917cfa7-fb42-50f8-b1a5-bdbbf9254bcb",
+      "created": "2025-09-19T00:00:00.000Z",
+      "modified": "2025-09-19T00:00:00.000Z",
+      "name": "0x1623915e35ed39bfa381010ce224f89734889ac9",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1623915e35ed39bfa381010ce224f89734889ac9']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0f61321-2e8c-5c48-9363-b5c7de80c28f",
+      "created": "2025-09-19T00:00:00.000Z",
+      "modified": "2025-09-19T00:00:00.000Z",
+      "name": "0x5e91bfcfbddc1868770f17a4cb4f65043d17a64b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x5e91bfcfbddc1868770f17a4cb4f65043d17a64b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e22db7c-ba05-5532-9108-2780c2392afc",
+      "created": "2025-09-19T00:00:00.000Z",
+      "modified": "2025-09-19T00:00:00.000Z",
+      "name": "TEuR8RSWJMHTCvYL77wmY17XXPzJfwD98f",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TEuR8RSWJMHTCvYL77wmY17XXPzJfwD98f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-19T00:00:00.000Z"
     }
   ]
 }

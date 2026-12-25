@@ -12,7 +12,10 @@
       "published": "2020-11-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--3025cb82-250e-5956-8ecf-e96eb85cf377",
         "indicator--a995d5de-73a8-5540-a3e0-670293a9f50a",
+        "indicator--a51e7332-4d34-528f-b063-f9af6b8812ac",
+        "indicator--75c4157c-a7c5-542e-822a-44ce740215e0",
         "indicator--522f0722-a519-54f9-9c0e-37e74f699611",
         "indicator--2f9ab970-faba-52eb-beaa-5e0fc29dd0f4",
         "indicator--c63ec92a-405e-575a-b901-bee7ff1f94ce",
@@ -84,6 +87,7 @@
         "indicator--361200a3-ab36-5a7b-ae97-d785de7ed4b5",
         "indicator--7b157c0d-728d-5cfd-8efb-df8b9a8d00ee",
         "indicator--36638081-2d30-5608-b80b-a3b1533ea113",
+        "indicator--20c4cd0f-52c1-5094-acba-fcce8542a7da",
         "indicator--c604db21-430f-5d42-bc5f-896f026aeb0c",
         "indicator--dd1b74cd-4d1a-5b5f-ae43-fb414121d75a",
         "indicator--8620e014-b4e2-5cbb-98b3-810fd74216d0",
@@ -94,11 +98,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3025cb82-250e-5956-8ecf-e96eb85cf377",
+      "created": "2020-11-12T00:00:00.000Z",
+      "modified": "2020-11-12T00:00:00.000Z",
+      "name": "143.248.155.65",
+      "pattern": "[ipv4-addr:value = '143.248.155.65']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a995d5de-73a8-5540-a3e0-670293a9f50a",
       "created": "2020-11-12T00:00:00.000Z",
       "modified": "2020-11-12T00:00:00.000Z",
       "name": "185.224.137.164",
       "pattern": "[ipv4-addr:value = '185.224.137.164']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a51e7332-4d34-528f-b063-f9af6b8812ac",
+      "created": "2020-11-12T00:00:00.000Z",
+      "modified": "2020-11-12T00:00:00.000Z",
+      "name": "185.224.138.29",
+      "pattern": "[ipv4-addr:value = '185.224.138.29']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--75c4157c-a7c5-542e-822a-44ce740215e0",
+      "created": "2020-11-12T00:00:00.000Z",
+      "modified": "2020-11-12T00:00:00.000Z",
+      "name": "216.189.159.36",
+      "pattern": "[ipv4-addr:value = '216.189.159.36']",
       "pattern_type": "stix",
       "valid_from": "2020-11-12T00:00:00.000Z"
     },
@@ -880,6 +917,17 @@
       "modified": "2020-11-12T00:00:00.000Z",
       "name": "who.miniodaum.ml",
       "pattern": "[domain-name:value = 'who.miniodaum.ml']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20c4cd0f-52c1-5094-acba-fcce8542a7da",
+      "created": "2020-11-12T00:00:00.000Z",
+      "modified": "2020-11-12T00:00:00.000Z",
+      "name": "www.kaist-ac.xyz",
+      "pattern": "[domain-name:value = 'www.kaist-ac.xyz']",
       "pattern_type": "stix",
       "valid_from": "2020-11-12T00:00:00.000Z"
     },

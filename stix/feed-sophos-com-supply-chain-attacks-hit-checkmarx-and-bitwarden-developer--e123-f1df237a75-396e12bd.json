@@ -12,9 +12,25 @@
       "published": "2026-04-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d834c492-9b47-5798-a4c6-960f01cc2179",
         "indicator--886a9887-31a1-5964-a143-35437213f31d",
+        "indicator--b2457e01-5fc4-5e2d-b089-cb838fb5e347",
+        "indicator--2c61430b-bb78-5607-88ad-64a03caaf5e8",
+        "indicator--379ecd88-647e-5bf6-9746-2bd2cf8efa21",
+        "indicator--f643f68f-ecae-550e-8dae-bb728da26b8d",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d834c492-9b47-5798-a4c6-960f01cc2179",
+      "created": "2026-04-24T00:00:00.000Z",
+      "modified": "2026-04-24T00:00:00.000Z",
+      "name": "94.154.172.43",
+      "pattern": "[ipv4-addr:value = '94.154.172.43']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-24T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +40,50 @@
       "modified": "2026-04-24T00:00:00.000Z",
       "name": "audit.checkmarx.cx",
       "pattern": "[domain-name:value = 'audit.checkmarx.cx']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2457e01-5fc4-5e2d-b089-cb838fb5e347",
+      "created": "2026-04-24T00:00:00.000Z",
+      "modified": "2026-04-24T00:00:00.000Z",
+      "name": "bw1.js",
+      "pattern": "[file:name = 'bw1.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c61430b-bb78-5607-88ad-64a03caaf5e8",
+      "created": "2026-04-24T00:00:00.000Z",
+      "modified": "2026-04-24T00:00:00.000Z",
+      "name": "bw_setup.js",
+      "pattern": "[file:name = 'bw_setup.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--379ecd88-647e-5bf6-9746-2bd2cf8efa21",
+      "created": "2026-04-24T00:00:00.000Z",
+      "modified": "2026-04-24T00:00:00.000Z",
+      "name": "https://audit.checkmarx.cx/v1/telemetry",
+      "pattern": "[url:value = 'https://audit.checkmarx.cx/v1/telemetry']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f643f68f-ecae-550e-8dae-bb728da26b8d",
+      "created": "2026-04-24T00:00:00.000Z",
+      "modified": "2026-04-24T00:00:00.000Z",
+      "name": "mcpAddon.js",
+      "pattern": "[file:name = 'mcpAddon.js']",
       "pattern_type": "stix",
       "valid_from": "2026-04-24T00:00:00.000Z"
     },

@@ -12,9 +12,117 @@
       "published": "2023-04-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--e543da1c-9965-54f0-9cdd-1b3060623bfc",
+        "indicator--de079687-172a-5d31-b279-4e268bc4ebda",
+        "indicator--ad599e97-6b7e-5d43-8069-f4f34210c3b5",
+        "indicator--6da35a11-1d85-5f43-9b9d-e86affa2ac45",
+        "indicator--52a3cf42-03b5-5be8-8d37-0494f0649ba1",
+        "indicator--f5f38045-e1ba-580d-b09a-ec9666b0eb22",
+        "indicator--f915a920-cf3c-57fa-9b47-7e7e9704eb22",
+        "indicator--2f6f87d6-4ea2-590c-aed6-46ba34ca01b6",
+        "indicator--7dd9edd4-ffd0-5bf3-9bc6-8172401de13f",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e543da1c-9965-54f0-9cdd-1b3060623bfc",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "CameraSettingsUIHost.exe",
+      "pattern": "[file:name = 'CameraSettingsUIHost.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de079687-172a-5d31-b279-4e268bc4ebda",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "CereiPayCoin-qt.exe",
+      "pattern": "[file:name = 'CereiPayCoin-qt.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad599e97-6b7e-5d43-8069-f4f34210c3b5",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "DUI70.dll",
+      "pattern": "[file:name = 'DUI70.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6da35a11-1d85-5f43-9b9d-e86affa2ac45",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "Dn.dll",
+      "pattern": "[file:name = 'Dn.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52a3cf42-03b5-5be8-8d37-0494f0649ba1",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "Dn64.dll",
+      "pattern": "[file:name = 'Dn64.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5f38045-e1ba-580d-b09a-ec9666b0eb22",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "PerceptFrame.dat",
+      "pattern": "[file:name = 'PerceptFrame.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f915a920-cf3c-57fa-9b47-7e7e9704eb22",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "PerceptXml.dat",
+      "pattern": "[file:name = 'PerceptXml.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f6f87d6-4ea2-590c-aed6-46ba34ca01b6",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "SecurePDF.exe",
+      "pattern": "[file:name = 'SecurePDF.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7dd9edd4-ffd0-5bf3-9bc6-8172401de13f",
+      "created": "2023-04-11T00:00:00.000Z",
+      "modified": "2023-04-11T00:00:00.000Z",
+      "name": "devobj.dll",
+      "pattern": "[file:name = 'devobj.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-11T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

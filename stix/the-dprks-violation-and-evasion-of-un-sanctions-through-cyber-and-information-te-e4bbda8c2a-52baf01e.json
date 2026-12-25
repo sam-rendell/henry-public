@@ -12,6 +12,10 @@
       "published": "2025-11-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--25f3fb6e-8c00-58d8-bd75-97b676af0f30",
+        "indicator--e9217cbc-b1f6-59b9-8542-d0bb8de78f0e",
+        "indicator--cc3592b6-499c-5c59-addf-bb4cd64ccbd8",
+        "indicator--f61a339f-464d-53d3-971f-13044a8d120a",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
@@ -22,6 +26,50 @@
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25f3fb6e-8c00-58d8-bd75-97b676af0f30",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "Update.vbs",
+      "pattern": "[file:name = 'Update.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9217cbc-b1f6-59b9-8542-d0bb8de78f0e",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "coremedia.sh",
+      "pattern": "[file:name = 'coremedia.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc3592b6-499c-5c59-addf-bb4cd64ccbd8",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "nvidiadrivers.zip",
+      "pattern": "[domain-name:value = 'nvidiadrivers.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f61a339f-464d-53d3-971f-13044a8d120a",
+      "created": "2025-11-25T00:00:00.000Z",
+      "modified": "2025-11-25T00:00:00.000Z",
+      "name": "thispersondoesntexist.com",
+      "pattern": "[domain-name:value = 'thispersondoesntexist.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-25T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -13,6 +13,8 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--57c72706-6b7c-5a07-b141-3dd62f0d1d54",
+        "indicator--4bd7a3e2-0e64-590c-a342-572601e4a3eb",
+        "indicator--79307216-9e39-577c-90a8-1e9a5809f7f8",
         "indicator--12124b96-2a17-54c1-841e-cf6160f64045",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
@@ -25,6 +27,28 @@
       "modified": "2018-01-31T00:00:00.000Z",
       "name": "210.122.7.129",
       "pattern": "[ipv4-addr:value = '210.122.7.129']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4bd7a3e2-0e64-590c-a342-572601e4a3eb",
+      "created": "2018-01-31T00:00:00.000Z",
+      "modified": "2018-01-31T00:00:00.000Z",
+      "name": "core.dll",
+      "pattern": "[file:name = 'core.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79307216-9e39-577c-90a8-1e9a5809f7f8",
+      "created": "2018-01-31T00:00:00.000Z",
+      "modified": "2018-01-31T00:00:00.000Z",
+      "name": "lsm.exe",
+      "pattern": "[file:name = 'lsm.exe']",
       "pattern_type": "stix",
       "valid_from": "2018-01-31T00:00:00.000Z"
     },

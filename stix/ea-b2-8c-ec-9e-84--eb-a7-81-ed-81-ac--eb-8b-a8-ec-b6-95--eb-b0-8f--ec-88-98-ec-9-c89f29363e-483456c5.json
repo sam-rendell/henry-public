@@ -15,7 +15,12 @@
         "indicator--18531ab8-f87f-532a-adae-36db1e2839aa",
         "indicator--5f8bcb12-ca63-521f-a6dc-9067a816bd07",
         "indicator--6cca983a-99d3-5085-9743-dd332712be7b",
-        "indicator--438eb464-9ce6-5832-8664-13152903855a",
+        "indicator--9d452aac-fd8a-5130-b66f-6925cfc37667",
+        "indicator--6f00faff-ec8a-56da-aef9-298c07425a2d",
+        "indicator--ddc3937f-768b-5d19-8001-a3df48d2427f",
+        "indicator--e5c79d85-b81b-54a2-8d44-b8d5cde9f3b6",
+        "indicator--4e3dfef6-eec3-5589-947a-6e4c31d57a3b",
+        "indicator--bdf03a69-124e-5cec-a803-6bcdf6ccf124",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -55,11 +60,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--438eb464-9ce6-5832-8664-13152903855a",
+      "id": "indicator--9d452aac-fd8a-5130-b66f-6925cfc37667",
       "created": "2024-09-13T00:00:00.000Z",
       "modified": "2024-09-13T00:00:00.000Z",
-      "name": "https://oshi.at/ptgx/jiml.txt",
-      "pattern": "[url:value = 'https://oshi.at/ptgx/jiml.txt']",
+      "name": "RfQK.exe",
+      "pattern": "[file:name = 'RfQK.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f00faff-ec8a-56da-aef9-298c07425a2d",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "conhost.exe",
+      "pattern": "[file:name = 'conhost.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddc3937f-768b-5d19-8001-a3df48d2427f",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "https://oshi.at/PTgX/jIML.txt",
+      "pattern": "[url:value = 'https://oshi.at/PTgX/jIML.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5c79d85-b81b-54a2-8d44-b8d5cde9f3b6",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "oshi.at",
+      "pattern": "[domain-name:value = 'oshi.at']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e3dfef6-eec3-5589-947a-6e4c31d57a3b",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "rfqk.mp3",
+      "pattern": "[file:name = 'rfqk.mp3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bdf03a69-124e-5cec-a803-6bcdf6ccf124",
+      "created": "2024-09-13T00:00:00.000Z",
+      "modified": "2024-09-13T00:00:00.000Z",
+      "name": "winword.exe",
+      "pattern": "[file:name = 'winword.exe']",
       "pattern_type": "stix",
       "valid_from": "2024-09-13T00:00:00.000Z"
     },

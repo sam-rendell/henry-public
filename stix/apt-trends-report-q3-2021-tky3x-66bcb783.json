@@ -12,11 +12,23 @@
       "published": "2021-10-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d1ffe5da-f3ad-5f92-a3d2-c24519357ac2",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1ffe5da-f3ad-5f92-a3d2-c24519357ac2",
+      "created": "2021-10-26T00:00:00.000Z",
+      "modified": "2021-10-26T00:00:00.000Z",
+      "name": "quicktech.com",
+      "pattern": "[domain-name:value = 'quicktech.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-26T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

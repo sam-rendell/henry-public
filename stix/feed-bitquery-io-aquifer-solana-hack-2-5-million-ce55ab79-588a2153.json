@@ -11,7 +11,44 @@
       "name": "Aquifer Hack: $2.5M Drained From a Solana DEX in 40 Minutes",
       "published": "2026-09-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0944691e-bae5-5feb-a37a-0ad77ea9fd15" ]
+      "object_refs": [
+        "indicator--2a3653f9-2392-507b-ad0e-7dec691f5bc4",
+        "indicator--193414f4-8ad6-57de-a5b9-074666e7d375",
+        "indicator--3bb24a91-4c89-5c0f-b2f2-68323c7bd3ce"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a3653f9-2392-507b-ad0e-7dec691f5bc4",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "0x2dfe9e969796e2797278b02761dd9ad6ae922746",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x2dfe9e969796e2797278b02761dd9ad6ae922746']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--193414f4-8ad6-57de-a5b9-074666e7d375",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "7fTe9pvrwXJRBHq9MaSyVPR4PgEuhqLiA93Dxf4gRk7J",
+      "pattern": "[x-cryptocurrency-wallet:address = '7fTe9pvrwXJRBHq9MaSyVPR4PgEuhqLiA93Dxf4gRk7J']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3bb24a91-4c89-5c0f-b2f2-68323c7bd3ce",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "AQU1FRd7papthgdrwPTTq5JacJh8YtwEXaBfKU3bTz45",
+      "pattern": "[x-cryptocurrency-wallet:address = 'AQU1FRd7papthgdrwPTTq5JacJh8YtwEXaBfKU3bTz45']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
     }
   ]
 }

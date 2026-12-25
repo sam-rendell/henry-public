@@ -11,7 +11,80 @@
       "name": "Inside BambooToken’s Linux implant: shell and file control over MQTT",
       "published": "2026-09-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--811c667b-172a-59d2-8ff9-a833f3a7f3ce" ]
+      "object_refs": [
+        "indicator--2fbf5620-522a-5a56-9d71-134cb1cbec1e",
+        "indicator--3bf48c92-0961-55f4-b1b1-60da23d20cb8",
+        "indicator--890d9732-700d-57ae-affd-2127bc1ca201",
+        "indicator--21c40b3d-cd7b-5c61-87fa-5b692074b4bd",
+        "indicator--d01c3408-1be0-5124-9bdd-cb5309b59a90",
+        "indicator--bf6806a8-e5aa-5300-b741-a16b6147e1ed"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2fbf5620-522a-5a56-9d71-134cb1cbec1e",
+      "created": "2026-09-21T00:00:00.000Z",
+      "modified": "2026-09-21T00:00:00.000Z",
+      "name": "202.144.192.149",
+      "pattern": "[ipv4-addr:value = '202.144.192.149']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3bf48c92-0961-55f4-b1b1-60da23d20cb8",
+      "created": "2026-09-21T00:00:00.000Z",
+      "modified": "2026-09-21T00:00:00.000Z",
+      "name": "65dae98336d48a1926031c3b90d6995c25da6cab",
+      "pattern": "[file:hashes.'SHA-1' = '65dae98336d48a1926031c3b90d6995c25da6cab']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--890d9732-700d-57ae-affd-2127bc1ca201",
+      "created": "2026-09-21T00:00:00.000Z",
+      "modified": "2026-09-21T00:00:00.000Z",
+      "name": "b4cff5f5c6088d54df434d628d2e8e57",
+      "pattern": "[file:hashes.MD5 = 'b4cff5f5c6088d54df434d628d2e8e57']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21c40b3d-cd7b-5c61-87fa-5b692074b4bd",
+      "created": "2026-09-21T00:00:00.000Z",
+      "modified": "2026-09-21T00:00:00.000Z",
+      "name": "bed2b7acb36e01bf82e8a82e3e163e5cce9b395a",
+      "pattern": "[file:hashes.'SHA-1' = 'bed2b7acb36e01bf82e8a82e3e163e5cce9b395a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d01c3408-1be0-5124-9bdd-cb5309b59a90",
+      "created": "2026-09-21T00:00:00.000Z",
+      "modified": "2026-09-21T00:00:00.000Z",
+      "name": "bf0681e43f51e98fe7ec24bf73a43facc66b0feb325a3a835f8f01b2861b926e",
+      "pattern": "[file:hashes.'SHA-256' = 'bf0681e43f51e98fe7ec24bf73a43facc66b0feb325a3a835f8f01b2861b926e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf6806a8-e5aa-5300-b741-a16b6147e1ed",
+      "created": "2026-09-21T00:00:00.000Z",
+      "modified": "2026-09-21T00:00:00.000Z",
+      "name": "live-hk.c2iznja.com",
+      "pattern": "[domain-name:value = 'live-hk.c2iznja.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-21T00:00:00.000Z"
     }
   ]
 }

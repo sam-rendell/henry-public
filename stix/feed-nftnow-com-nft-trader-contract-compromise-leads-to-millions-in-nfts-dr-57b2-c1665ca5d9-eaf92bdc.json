@@ -11,7 +11,44 @@
       "name": "NFT Trader Contract Compromise Leads to Millions in NFTs Drained",
       "published": "2023-12-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ba73bfef-9cd1-5c7f-b861-97085bfa5114" ]
+      "object_refs": [
+        "indicator--9fcb1910-f701-502a-a3f3-6d3d821d41ec",
+        "indicator--13ce6525-ad0e-5650-acf3-1d9a8538cf3b",
+        "indicator--ce1c2dca-9369-59ca-9f70-0e4162a7a0d9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9fcb1910-f701-502a-a3f3-6d3d821d41ec",
+      "created": "2023-12-16T00:00:00.000Z",
+      "modified": "2023-12-16T00:00:00.000Z",
+      "name": "0x13d8faf4a690f5ae52e2d2c52938d1167057b9af",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x13d8faf4a690f5ae52e2d2c52938d1167057b9af']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13ce6525-ad0e-5650-acf3-1d9a8538cf3b",
+      "created": "2023-12-16T00:00:00.000Z",
+      "modified": "2023-12-16T00:00:00.000Z",
+      "name": "0xc2f91dbab46531732908a317290e18297670d0bb02bb66f94aa883ec448d9391",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xc2f91dbab46531732908a317290e18297670d0bb02bb66f94aa883ec448d9391']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce1c2dca-9369-59ca-9f70-0e4162a7a0d9",
+      "created": "2023-12-16T00:00:00.000Z",
+      "modified": "2023-12-16T00:00:00.000Z",
+      "name": "0xc310e760778ecbca4c65b6c559874757a4c4ece0",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc310e760778ecbca4c65b6c559874757a4c4ece0']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-16T00:00:00.000Z"
     }
   ]
 }

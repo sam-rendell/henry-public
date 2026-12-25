@@ -12,14 +12,35 @@
       "published": "2025-01-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--70919e86-45a0-5e1e-976d-db32fe6807b9",
         "indicator--8ff45530-5959-5f17-831a-1b2b4c4ad54c",
         "indicator--890a7c1e-7236-5698-9530-dc9d33a67eef",
+        "indicator--7b1499a5-ba58-5c41-91e2-395061e896d7",
+        "indicator--0eaeb241-0f3c-5daf-a4b8-55479cc6c87c",
+        "indicator--c28fed9a-470b-5c1e-9c34-ea49a21cd979",
         "indicator--e030a262-15f0-57b4-9f85-31a91e191fff",
+        "indicator--46eb8a88-8d98-5d23-bed9-a960a5a76fee",
         "indicator--dcf7873e-c72d-5895-acbb-d86aaec96684",
         "indicator--61ce78ec-b810-59c4-ade0-220fbb4900b2",
+        "indicator--6d215408-6742-5b0e-9d5a-df2d7b573286",
         "indicator--db11548e-90c9-58db-af1e-a734e3a9b853",
+        "indicator--4effebf3-1a8f-5c04-85a8-58841a37521c",
+        "indicator--d4b0a599-e3fc-5347-9da6-bda50eaa8947",
+        "indicator--ec99ecfa-6a6f-54a5-b134-ee3f4405535f",
+        "indicator--3184f300-fcae-5385-b361-84befa6bf044",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--70919e86-45a0-5e1e-976d-db32fe6807b9",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "118.193.68.90",
+      "pattern": "[ipv4-addr:value = '118.193.68.90']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -46,11 +67,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7b1499a5-ba58-5c41-91e2-395061e896d7",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "??????@naver.com",
+      "pattern": "[email-addr:value = '??????@naver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0eaeb241-0f3c-5daf-a4b8-55479cc6c87c",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "?????@naver.com",
+      "pattern": "[email-addr:value = '?????@naver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c28fed9a-470b-5c1e-9c34-ea49a21cd979",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "To:?????@naver.com",
+      "pattern": "[email-addr:value = 'To:?????@naver.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--e030a262-15f0-57b4-9f85-31a91e191fff",
       "created": "2025-01-30T00:00:00.000Z",
       "modified": "2025-01-30T00:00:00.000Z",
       "name": "authurize.niduser.info.dns.cloud.check-info.o-r.kr",
       "pattern": "[domain-name:value = 'authurize.niduser.info.dns.cloud.check-info.o-r.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--46eb8a88-8d98-5d23-bed9-a960a5a76fee",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "header.i=@internet.ru",
+      "pattern": "[email-addr:value = 'header.i=@internet.ru']",
       "pattern_type": "stix",
       "valid_from": "2025-01-30T00:00:00.000Z"
     },
@@ -79,11 +144,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--6d215408-6742-5b0e-9d5a-df2d7b573286",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "https://github.com/PHPMailer/PHPMailer",
+      "pattern": "[url:value = 'https://github.com/PHPMailer/PHPMailer']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--db11548e-90c9-58db-af1e-a734e3a9b853",
       "created": "2025-01-30T00:00:00.000Z",
       "modified": "2025-01-30T00:00:00.000Z",
       "name": "internet.ru",
       "pattern": "[domain-name:value = 'internet.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4effebf3-1a8f-5c04-85a8-58841a37521c",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "smtp.auth=health-info@internet.ru",
+      "pattern": "[email-addr:value = 'smtp.auth=health-info@internet.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4b0a599-e3fc-5347-9da6-bda50eaa8947",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "smtp.mailfrom=health-info@internet.ru",
+      "pattern": "[email-addr:value = 'smtp.mailfrom=health-info@internet.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec99ecfa-6a6f-54a5-b134-ee3f4405535f",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "사람):health-info@internet.ru",
+      "pattern": "[email-addr:value = '사람):health-info@internet.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3184f300-fcae-5385-b361-84befa6bf044",
+      "created": "2025-01-30T00:00:00.000Z",
+      "modified": "2025-01-30T00:00:00.000Z",
+      "name": "수신:?????@naver.com",
+      "pattern": "[email-addr:value = '수신:?????@naver.com']",
       "pattern_type": "stix",
       "valid_from": "2025-01-30T00:00:00.000Z"
     },

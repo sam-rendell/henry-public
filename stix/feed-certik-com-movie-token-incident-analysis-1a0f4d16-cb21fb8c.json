@@ -11,7 +11,32 @@
       "name": "Movie Token Incident Analysis",
       "published": "2026-03-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--cc3ab565-4303-5e5c-8002-3c9b2d2a244e" ]
+      "object_refs": [
+        "indicator--141bf760-d3fb-51ac-8cad-5024c05beae9",
+        "indicator--58105d4e-ee57-5a0b-b732-83bd7fa3218b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--141bf760-d3fb-51ac-8cad-5024c05beae9",
+      "created": "2026-03-19T00:00:00.000Z",
+      "modified": "2026-03-19T00:00:00.000Z",
+      "name": "0xdb0901a3254f47c0ce57fffce2c730bc33a1c0e1",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdb0901a3254f47c0ce57fffce2c730bc33a1c0e1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58105d4e-ee57-5a0b-b732-83bd7fa3218b",
+      "created": "2026-03-19T00:00:00.000Z",
+      "modified": "2026-03-19T00:00:00.000Z",
+      "name": "0xdf7ed22d1fa65eac11a0806b7bb5f35d4a1e957d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdf7ed22d1fa65eac11a0806b7bb5f35d4a1e957d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-19T00:00:00.000Z"
     }
   ]
 }

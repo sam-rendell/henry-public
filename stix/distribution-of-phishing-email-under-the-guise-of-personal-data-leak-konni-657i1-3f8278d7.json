@@ -12,15 +12,33 @@
       "published": "2023-12-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b27c98f7-7dc3-5156-9e63-09c795c6ee4f",
         "indicator--8756de0f-be2b-5633-bf88-72267749acd2",
         "indicator--b27576a1-e380-581b-84c0-bfd76af2379c",
+        "indicator--0ae21a68-a104-5b3a-ad74-f7827727ab61",
+        "indicator--75819b4d-b987-5ea1-99b0-6e576dfd6ddb",
+        "indicator--9bd053f5-4740-5f71-863a-69a7ee1014f1",
+        "indicator--f8da30e6-b246-593e-a2c5-aaef7b6c5f4e",
         "indicator--1a160b6b-2b3d-5740-bad9-f2dd911023b7",
         "indicator--6585a991-957f-5fcc-b563-8b41d15009c0",
         "indicator--48a52218-dfcc-57c8-a71a-a941ed2a3e88",
         "indicator--d3c1e933-6a1c-5348-ba68-58b161a87167",
         "indicator--91f691c8-066b-5b41-bd82-299f43b093bd",
+        "indicator--c7166e76-413c-5c9e-98bf-988acf4da2a3",
+        "indicator--b9ea4752-ebe7-5e51-940d-783af13034ea",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b27c98f7-7dc3-5156-9e63-09c795c6ee4f",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "20231126_9680259278.doc",
+      "pattern": "[file:name = '20231126_9680259278.doc']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -41,6 +59,50 @@
       "modified": "2023-12-11T00:00:00.000Z",
       "name": "78ea811850e01544ca961f181030b584",
       "pattern": "[file:hashes.MD5 = '78ea811850e01544ca961f181030b584']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ae21a68-a104-5b3a-ad74-f7827727ab61",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "Lomd02.png",
+      "pattern": "[file:name = 'Lomd02.png']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--75819b4d-b987-5ea1-99b0-6e576dfd6ddb",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "Operator.jse",
+      "pattern": "[file:name = 'Operator.jse']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bd053f5-4740-5f71-863a-69a7ee1014f1",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "WindowsHotfixUpdate.jse",
+      "pattern": "[file:name = 'WindowsHotfixUpdate.jse']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8da30e6-b246-593e-a2c5-aaef7b6c5f4e",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "WindowsHotfixUpdate.ps1",
+      "pattern": "[file:name = 'WindowsHotfixUpdate.ps1']",
       "pattern_type": "stix",
       "valid_from": "2023-12-11T00:00:00.000Z"
     },
@@ -96,6 +158,28 @@
       "modified": "2023-12-11T00:00:00.000Z",
       "name": "gjdow.atwebpages.com",
       "pattern": "[domain-name:value = 'gjdow.atwebpages.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7166e76-413c-5c9e-98bf-988acf4da2a3",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "http://gjdow.atwebpages.com/dn.php?name=[Computer",
+      "pattern": "[url:value = 'http://gjdow.atwebpages.com/dn.php?name=[Computer']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9ea4752-ebe7-5e51-940d-783af13034ea",
+      "created": "2023-12-11T00:00:00.000Z",
+      "modified": "2023-12-11T00:00:00.000Z",
+      "name": "the.data",
+      "pattern": "[domain-name:value = 'the.data']",
       "pattern_type": "stix",
       "valid_from": "2023-12-11T00:00:00.000Z"
     },

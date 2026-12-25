@@ -11,7 +11,44 @@
       "name": "FortiWeb Pre-Auth RCE (CVE-2025-25257)",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--49530b93-b2a3-5ffc-8d6c-f82c388894b3" ]
+      "object_refs": [
+        "indicator--ca0e02ba-0105-5a5f-817a-561bd6db7648",
+        "indicator--b8c611ef-8eb6-5792-8b20-a10e2a5490ba",
+        "indicator--6a799a6d-d053-534c-b149-073865344a21"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca0e02ba-0105-5a5f-817a-561bd6db7648",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "8157d42995395ba0c0cfccce37b934ebb63d3d5740ba43eda7fa853f389bca2a",
+      "pattern": "[file:hashes.'SHA-256' = '8157d42995395ba0c0cfccce37b934ebb63d3d5740ba43eda7fa853f389bca2a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8c611ef-8eb6-5792-8b20-a10e2a5490ba",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "8fc4ca6426ae50c7673326eacb6644a8b361ad1051138d04cbd9da8b807a0973",
+      "pattern": "[file:hashes.'SHA-256' = '8fc4ca6426ae50c7673326eacb6644a8b361ad1051138d04cbd9da8b807a0973']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a799a6d-d053-534c-b149-073865344a21",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ml-draw.py",
+      "pattern": "[file:name = 'ml-draw.py']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

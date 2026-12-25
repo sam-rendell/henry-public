@@ -11,7 +11,56 @@
       "name": "Euler Finance Incident Post-Mortem - Omniscia - Medium",
       "published": "2023-03-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--82b0d887-8661-575c-9378-60b5a501d526" ]
+      "object_refs": [
+        "indicator--fbb3ee56-4795-56d3-87fc-3d9507c809a2",
+        "indicator--efff95da-bc57-5579-bd56-656a7abff327",
+        "indicator--0915d18f-ee21-57a3-83c2-ff8052ed75f4",
+        "indicator--245c3e1a-35b8-5dbf-bae2-40b58affb4ab"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbb3ee56-4795-56d3-87fc-3d9507c809a2",
+      "created": "2023-03-13T00:00:00.000Z",
+      "modified": "2023-03-13T00:00:00.000Z",
+      "name": "0x583c21631c48d442b5c0e605d624f54a0b366c72",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x583c21631c48d442b5c0e605d624f54a0b366c72']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--efff95da-bc57-5579-bd56-656a7abff327",
+      "created": "2023-03-13T00:00:00.000Z",
+      "modified": "2023-03-13T00:00:00.000Z",
+      "name": "0xa0b3ee897f233f385e5d61086c32685257d4f12b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa0b3ee897f233f385e5d61086c32685257d4f12b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0915d18f-ee21-57a3-83c2-ff8052ed75f4",
+      "created": "2023-03-13T00:00:00.000Z",
+      "modified": "2023-03-13T00:00:00.000Z",
+      "name": "0xc310a0affe2169d1f6feec1c63dbc7f7c62a887fa48795d327d4d2da2d6b111d",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xc310a0affe2169d1f6feec1c63dbc7f7c62a887fa48795d327d4d2da2d6b111d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--245c3e1a-35b8-5dbf-bae2-40b58affb4ab",
+      "created": "2023-03-13T00:00:00.000Z",
+      "modified": "2023-03-13T00:00:00.000Z",
+      "name": "0xebc29199c817dc47ba12e3f86102564d640cbf99",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xebc29199c817dc47ba12e3f86102564d640cbf99']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-13T00:00:00.000Z"
     }
   ]
 }

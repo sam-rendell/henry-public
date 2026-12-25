@@ -11,7 +11,44 @@
       "name": "How the U.S.",
       "published": "2026-05-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--5a6400d3-7678-5da3-b261-c09954584236" ]
+      "object_refs": [
+        "indicator--084cb9ba-8369-5a25-9a18-1275b24420df",
+        "indicator--cb2be75e-45a6-5818-afcb-59a98843561b",
+        "indicator--57bf6068-e07d-5a38-b425-8fdb3ee92632"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--084cb9ba-8369-5a25-9a18-1275b24420df",
+      "created": "2026-05-21T00:00:00.000Z",
+      "modified": "2026-05-21T00:00:00.000Z",
+      "name": "AWS-Workspace-Firefox-Passwords.csv",
+      "pattern": "[file:name = 'AWS-Workspace-Firefox-Passwords.csv']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb2be75e-45a6-5818-afcb-59a98843561b",
+      "created": "2026-05-21T00:00:00.000Z",
+      "modified": "2026-05-21T00:00:00.000Z",
+      "name": "Kube-Config.txt",
+      "pattern": "[file:name = 'Kube-Config.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57bf6068-e07d-5a38-b425-8fdb3ee92632",
+      "created": "2026-05-21T00:00:00.000Z",
+      "modified": "2026-05-21T00:00:00.000Z",
+      "name": "external-secret-repo-creds.yaml",
+      "pattern": "[file:name = 'external-secret-repo-creds.yaml']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-21T00:00:00.000Z"
     }
   ]
 }

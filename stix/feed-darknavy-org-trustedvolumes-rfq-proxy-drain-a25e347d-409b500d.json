@@ -11,7 +11,56 @@
       "name": "TrustedVolumes RFQ Proxy Drain",
       "published": "2026-05-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--200317f7-dd07-5993-ba56-53cd669e514c" ]
+      "object_refs": [
+        "indicator--3879bd2a-efbf-5abb-96a3-c322e41184ab",
+        "indicator--939a613e-de36-5666-be28-9049ef18fd83",
+        "indicator--5257bfa7-29b2-56e4-a749-5a27f6ccb742",
+        "indicator--79aec6a1-6941-59e0-a7c7-4b2bcaa615b8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3879bd2a-efbf-5abb-96a3-c322e41184ab",
+      "created": "2026-05-07T00:00:00.000Z",
+      "modified": "2026-05-07T00:00:00.000Z",
+      "name": "0x88eb28009351fb414a5746f5d8ca91cdc02760d8",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x88eb28009351fb414a5746f5d8ca91cdc02760d8']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--939a613e-de36-5666-be28-9049ef18fd83",
+      "created": "2026-05-07T00:00:00.000Z",
+      "modified": "2026-05-07T00:00:00.000Z",
+      "name": "0x9ba0cf1588e1dfa905ec948f7fe5104dd40eda31",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9ba0cf1588e1dfa905ec948f7fe5104dd40eda31']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5257bfa7-29b2-56e4-a749-5a27f6ccb742",
+      "created": "2026-05-07T00:00:00.000Z",
+      "modified": "2026-05-07T00:00:00.000Z",
+      "name": "0xd4d5db5ec65272b26f756712247281515f211e95",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xd4d5db5ec65272b26f756712247281515f211e95']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79aec6a1-6941-59e0-a7c7-4b2bcaa615b8",
+      "created": "2026-05-07T00:00:00.000Z",
+      "modified": "2026-05-07T00:00:00.000Z",
+      "name": "0xeeeeee53033f7227d488ae83a27bc9a9d5051756",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xeeeeee53033f7227d488ae83a27bc9a9d5051756']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-07T00:00:00.000Z"
     }
   ]
 }

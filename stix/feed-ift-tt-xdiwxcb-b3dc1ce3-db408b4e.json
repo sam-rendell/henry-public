@@ -11,7 +11,32 @@
       "name": "CVE-2026-34621 Revisited: The 136-Day Detection Lie",
       "published": "2026-04-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b10c56d2-9508-5954-b1f3-a9ec1cf9c125" ]
+      "object_refs": [
+        "indicator--3e3f8b59-25f2-54e9-8813-3ea37816f95e",
+        "indicator--d71c93ce-0339-5622-a6f1-00299817e7e2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e3f8b59-25f2-54e9-8813-3ea37816f95e",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "169.40.2.68",
+      "pattern": "[ipv4-addr:value = '169.40.2.68']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d71c93ce-0339-5622-a6f1-00299817e7e2",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "Invoice540.pdf",
+      "pattern": "[file:name = 'Invoice540.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
     }
   ]
 }

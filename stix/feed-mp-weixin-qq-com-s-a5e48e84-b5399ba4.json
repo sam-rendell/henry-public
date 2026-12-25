@@ -31,15 +31,20 @@
         "indicator--dc8b4568-4ab5-5d4d-8678-6a75052d891b",
         "indicator--b99a4de2-83dd-590a-9bac-5d9d79312117",
         "indicator--dc4371ec-6951-535b-95eb-c1241f30b8ba",
+        "indicator--7947e411-42b4-55a1-a390-2851752c40fb",
+        "indicator--be221d25-bc62-562a-a881-f008076a14d7",
         "indicator--975505b9-d680-523d-9d25-4d8150d2aaff",
         "indicator--cdcea335-c097-5cc3-b668-960d0747f1b5",
         "indicator--2c2bba19-5662-5068-95e0-da1c775a0ee6",
+        "indicator--b2356c96-689f-52b5-809a-54c2b3979c43",
         "indicator--5a42a056-d69a-55b6-b078-12309b311d25",
         "indicator--47cd2b35-4674-5611-9fa0-841406279d2c",
         "indicator--6d962047-5057-52b3-be63-0b6641642332",
         "indicator--8af235d8-9afc-575d-a807-cbeb1270aade",
         "indicator--62a3d30d-2849-5275-8099-2c63394dc2c5",
         "indicator--30ac8f95-4918-59d4-b248-559511fb2ed7",
+        "indicator--08c4f6e8-53c7-5082-8f0b-c47291dbf44e",
+        "indicator--e99d484e-96d4-5d72-a81a-2e24019ff84c",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
@@ -256,6 +261,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7947e411-42b4-55a1-a390-2851752c40fb",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "FCCCall.dmg",
+      "pattern": "[file:name = 'FCCCall.dmg']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be221d25-bc62-562a-a881-f008076a14d7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "TokenHash.js",
+      "pattern": "[file:name = 'TokenHash.js']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--975505b9-d680-523d-9d25-4d8150d2aaff",
       "created": "1970-01-01T00:00:00.000Z",
       "modified": "1970-01-01T00:00:00.000Z",
@@ -283,6 +310,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "eac8edaf5a4637fd964d7a3d87f8189a",
       "pattern": "[file:hashes.MD5 = 'eac8edaf5a4637fd964d7a3d87f8189a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2356c96-689f-52b5-809a-54c2b3979c43",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "fcccall.msi",
+      "pattern": "[file:name = 'fcccall.msi']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },
@@ -349,6 +387,28 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "http://86.104.74.51:1224/uploads",
       "pattern": "[url:value = 'http://86.104.74.51:1224/uploads']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08c4f6e8-53c7-5082-8f0b-c47291dbf44e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "profits.js",
+      "pattern": "[file:name = 'profits.js']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e99d484e-96d4-5d72-a81a-2e24019ff84c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "uniswap-sniper-bot-with-guiSetup1.0.0.exe",
+      "pattern": "[file:name = 'uniswap-sniper-bot-with-guiSetup1.0.0.exe']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },

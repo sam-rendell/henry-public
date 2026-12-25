@@ -12,9 +12,33 @@
       "published": "2016-07-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b24a8e1a-14e5-564e-8d8f-a048dcc36591",
+        "indicator--aee1f5a1-9744-52c4-ab00-bca6bf4baa4d",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b24a8e1a-14e5-564e-8d8f-a048dcc36591",
+      "created": "2016-07-01T00:00:00.000Z",
+      "modified": "2016-07-01T00:00:00.000Z",
+      "name": "svchsot.exe",
+      "pattern": "[file:name = 'svchsot.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2016-07-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aee1f5a1-9744-52c4-ab00-bca6bf4baa4d",
+      "created": "2016-07-01T00:00:00.000Z",
+      "modified": "2016-07-01T00:00:00.000Z",
+      "name": "zegost.exe",
+      "pattern": "[file:name = 'zegost.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2016-07-01T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

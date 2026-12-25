@@ -12,11 +12,35 @@
       "published": "2024-06-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--2b19939d-65d9-5774-b190-03026c749091",
+        "indicator--b87ccaea-9da8-5252-808b-2fbe60deb6b3",
         "indicator--66827c1d-a74e-501c-bf88-0d8880472f40",
         "indicator--c5a21094-0464-552f-8604-ef0767c87501",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b19939d-65d9-5774-b190-03026c749091",
+      "created": "2024-06-28T00:00:00.000Z",
+      "modified": "2024-06-28T00:00:00.000Z",
+      "name": "123.docx",
+      "pattern": "[file:name = '123.docx']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b87ccaea-9da8-5252-808b-2fbe60deb6b3",
+      "created": "2024-06-28T00:00:00.000Z",
+      "modified": "2024-06-28T00:00:00.000Z",
+      "name": "3065b8e4bb91b4229d1cea671e8959da8be2e7482067e1dd03519c882738045e",
+      "pattern": "[file:hashes.'SHA-256' = '3065b8e4bb91b4229d1cea671e8959da8be2e7482067e1dd03519c882738045e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-28T00:00:00.000Z"
     },
     {
       "type": "indicator",

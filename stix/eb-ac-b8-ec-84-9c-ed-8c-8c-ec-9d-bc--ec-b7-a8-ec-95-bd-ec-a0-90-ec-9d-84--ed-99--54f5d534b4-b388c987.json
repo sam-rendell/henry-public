@@ -13,6 +13,13 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--4f10b1b2-287e-511e-aa47-bd0a7cdaad8a",
+        "indicator--0d094bd7-d539-57c2-9c18-29d83d39eb26",
+        "indicator--cab76391-9efe-5390-bd19-648a168cea69",
+        "indicator--9ee2b037-c586-5b04-8c71-c36a2371a899",
+        "indicator--1db24eca-dc4e-5cb3-9c54-2e826f5e854a",
+        "indicator--86fb8571-8973-596f-943a-ea475052d587",
+        "indicator--898e259e-ba46-55e5-b991-86304e92044d",
+        "indicator--f4dfda5c-4772-5b7c-aa82-e829c5a3fa5f",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -24,6 +31,83 @@
       "modified": "2018-01-04T00:00:00.000Z",
       "name": "60chicken.co.kr",
       "pattern": "[domain-name:value = '60chicken.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d094bd7-d539-57c2-9c18-29d83d39eb26",
+      "created": "2018-01-04T00:00:00.000Z",
+      "modified": "2018-01-04T00:00:00.000Z",
+      "name": "ADI.bin",
+      "pattern": "[file:name = 'ADI.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cab76391-9efe-5390-bd19-648a168cea69",
+      "created": "2018-01-04T00:00:00.000Z",
+      "modified": "2018-01-04T00:00:00.000Z",
+      "name": "ADX.enc",
+      "pattern": "[file:name = 'ADX.enc']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ee2b037-c586-5b04-8c71-c36a2371a899",
+      "created": "2018-01-04T00:00:00.000Z",
+      "modified": "2018-01-04T00:00:00.000Z",
+      "name": "BIN0004.eps",
+      "pattern": "[file:name = 'BIN0004.eps']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1db24eca-dc4e-5cb3-9c54-2e826f5e854a",
+      "created": "2018-01-04T00:00:00.000Z",
+      "modified": "2018-01-04T00:00:00.000Z",
+      "name": "DDI.bin",
+      "pattern": "[file:name = 'DDI.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86fb8571-8973-596f-943a-ea475052d587",
+      "created": "2018-01-04T00:00:00.000Z",
+      "modified": "2018-01-04T00:00:00.000Z",
+      "name": "DDX.enc",
+      "pattern": "[file:name = 'DDX.enc']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--898e259e-ba46-55e5-b991-86304e92044d",
+      "created": "2018-01-04T00:00:00.000Z",
+      "modified": "2018-01-04T00:00:00.000Z",
+      "name": "ERSP.enc",
+      "pattern": "[file:name = 'ERSP.enc']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f4dfda5c-4772-5b7c-aa82-e829c5a3fa5f",
+      "created": "2018-01-04T00:00:00.000Z",
+      "modified": "2018-01-04T00:00:00.000Z",
+      "name": "http://60chicken.co.kr/wysiwyg/PEG_temp/logo1.png",
+      "pattern": "[url:value = 'http://60chicken.co.kr/wysiwyg/PEG_temp/logo1.png']",
       "pattern_type": "stix",
       "valid_from": "2018-01-04T00:00:00.000Z"
     },

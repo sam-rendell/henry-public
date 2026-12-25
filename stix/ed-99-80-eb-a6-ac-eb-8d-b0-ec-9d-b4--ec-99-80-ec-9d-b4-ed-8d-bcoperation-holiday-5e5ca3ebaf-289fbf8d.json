@@ -12,8 +12,68 @@
       "published": "2019-01-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--543c3355-17a7-532f-9d4f-973a9a3f852c",
+        "indicator--80697deb-439e-5d15-a32b-2642e9fba530",
+        "indicator--311a8c17-c203-500f-86e0-91ae8ccec2e1",
+        "indicator--0dbcaa31-3958-5d3e-a02d-ac79d7008a62",
+        "indicator--0348e81d-681f-5794-96db-23db9a7e243a",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--543c3355-17a7-532f-9d4f-973a9a3f852c",
+      "created": "2019-01-23T00:00:00.000Z",
+      "modified": "2019-01-23T00:00:00.000Z",
+      "name": "aqq.exe",
+      "pattern": "[file:name = 'aqq.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80697deb-439e-5d15-a32b-2642e9fba530",
+      "created": "2019-01-23T00:00:00.000Z",
+      "modified": "2019-01-23T00:00:00.000Z",
+      "name": "http://wooridz.com/editor/sorak/U.conf",
+      "pattern": "[url:value = 'http://wooridz.com/editor/sorak/U.conf']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--311a8c17-c203-500f-86e0-91ae8ccec2e1",
+      "created": "2019-01-23T00:00:00.000Z",
+      "modified": "2019-01-23T00:00:00.000Z",
+      "name": "http://wooridz.com/editor/sorak/U3.conf",
+      "pattern": "[url:value = 'http://wooridz.com/editor/sorak/U3.conf']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0dbcaa31-3958-5d3e-a02d-ac79d7008a62",
+      "created": "2019-01-23T00:00:00.000Z",
+      "modified": "2019-01-23T00:00:00.000Z",
+      "name": "http://wooridz.com/editor/sorak/U4.conf",
+      "pattern": "[url:value = 'http://wooridz.com/editor/sorak/U4.conf']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0348e81d-681f-5794-96db-23db9a7e243a",
+      "created": "2019-01-23T00:00:00.000Z",
+      "modified": "2019-01-23T00:00:00.000Z",
+      "name": "http://wooridz.com/editor/sorak/defaults.conf",
+      "pattern": "[url:value = 'http://wooridz.com/editor/sorak/defaults.conf']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-23T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

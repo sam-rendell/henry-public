@@ -12,8 +12,116 @@
       "published": "2026-06-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0e99e63b-0906-5d81-a5ef-bf974f16157e",
+        "indicator--d3e752ca-feab-5afe-81a4-c323a1dc6c1d",
+        "indicator--aa4a1ad1-63c9-5708-aa12-abd712a397a8",
+        "indicator--18f5269e-ce1a-542a-9936-d0599060ee4d",
+        "indicator--67bb2aa0-5f39-5ca0-b52e-e8556ff93e17",
+        "indicator--38c0c23b-b92b-5f9b-8ff5-c97a5483cfc5",
+        "indicator--6b87273f-1284-5a71-9dd2-ce6484b29058",
+        "indicator--73494699-a699-539d-9cae-522a5ea2cb5b",
+        "indicator--572f22ce-2cda-5d48-b855-9c249237de04",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e99e63b-0906-5d81-a5ef-bf974f16157e",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "0x6aa22cb8420e94fc2119364b4c7885710ae753bb",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x6aa22cb8420e94fc2119364b4c7885710ae753bb']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3e752ca-feab-5afe-81a4-c323a1dc6c1d",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "0xd1ea823d421e0c829ee11f772af487fd352678ea",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xd1ea823d421e0c829ee11f772af487fd352678ea']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa4a1ad1-63c9-5708-aa12-abd712a397a8",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "0xd73cd1117646625ffe23a55860035ac62fa8720d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xd73cd1117646625ffe23a55860035ac62fa8720d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--18f5269e-ce1a-542a-9936-d0599060ee4d",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "0xe943dbd064ec283bdc95c39faee6184e9d26d026",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe943dbd064ec283bdc95c39faee6184e9d26d026']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--67bb2aa0-5f39-5ca0-b52e-e8556ff93e17",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "SETALLBROWSERINFO_260209.EXE",
+      "pattern": "[file:name = 'SETALLBROWSERINFO_260209.EXE']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38c0c23b-b92b-5f9b-8ff5-c97a5483cfc5",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "celuweb.com",
+      "pattern": "[domain-name:value = 'celuweb.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b87273f-1284-5a71-9dd2-ce6484b29058",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "hncagent.exe",
+      "pattern": "[file:name = 'hncagent.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73494699-a699-539d-9cae-522a5ea2cb5b",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "nissrvs.exe",
+      "pattern": "[file:name = 'nissrvs.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--572f22ce-2cda-5d48-b855-9c249237de04",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "nissrvsu.exe",
+      "pattern": "[file:name = 'nissrvsu.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

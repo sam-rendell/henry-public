@@ -12,9 +12,36 @@
       "published": "2013-09-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--4bd7a3e2-0e64-590c-a342-572601e4a3eb",
+        "indicator--e4381bf8-2a81-5cd7-8f70-c9531eea7513",
         "indicator--c74055fb-b57d-5f86-8580-f8216e4589da",
+        "indicator--be6e549a-fef0-5481-83da-28e4651bec0c",
+        "indicator--96e3d133-09ee-56ef-b063-c20559145ec6",
+        "indicator--9a1f2dfd-9574-599d-afff-5b5eb85c51c1",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4bd7a3e2-0e64-590c-a342-572601e4a3eb",
+      "created": "2013-09-12T00:00:00.000Z",
+      "modified": "2013-09-12T00:00:00.000Z",
+      "name": "core.dll",
+      "pattern": "[file:name = 'core.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2013-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e4381bf8-2a81-5cd7-8f70-c9531eea7513",
+      "created": "2013-09-12T00:00:00.000Z",
+      "modified": "2013-09-12T00:00:00.000Z",
+      "name": "kkc.txt",
+      "pattern": "[file:name = 'kkc.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2013-09-12T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +51,39 @@
       "modified": "2013-09-12T00:00:00.000Z",
       "name": "mail.bg",
       "pattern": "[domain-name:value = 'mail.bg']",
+      "pattern_type": "stix",
+      "valid_from": "2013-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be6e549a-fef0-5481-83da-28e4651bec0c",
+      "created": "2013-09-12T00:00:00.000Z",
+      "modified": "2013-09-12T00:00:00.000Z",
+      "name": "olethk64.dll",
+      "pattern": "[file:name = 'olethk64.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2013-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96e3d133-09ee-56ef-b063-c20559145ec6",
+      "created": "2013-09-12T00:00:00.000Z",
+      "modified": "2013-09-12T00:00:00.000Z",
+      "name": "spondge.dll",
+      "pattern": "[file:name = 'spondge.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2013-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a1f2dfd-9574-599d-afff-5b5eb85c51c1",
+      "created": "2013-09-12T00:00:00.000Z",
+      "modified": "2013-09-12T00:00:00.000Z",
+      "name": "zipfd.icc",
+      "pattern": "[file:name = 'zipfd.icc']",
       "pattern_type": "stix",
       "valid_from": "2013-09-12T00:00:00.000Z"
     },

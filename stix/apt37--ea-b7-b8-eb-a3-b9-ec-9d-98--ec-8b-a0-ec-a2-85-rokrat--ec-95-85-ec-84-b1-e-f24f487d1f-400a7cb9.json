@@ -14,7 +14,11 @@
       "object_refs": [
         "indicator--40efdce6-a714-5cba-b216-af597c1081d0",
         "indicator--fbc1d075-ee24-59c4-8f7b-28c01417c5ca",
+        "indicator--ff0a8089-6049-55db-a0b1-8d71e94a91f0",
+        "indicator--29dd471f-7065-5a0e-9606-1b988bacc2cf",
         "indicator--8e0e254c-03a4-5450-88b8-4cac3449faaa",
+        "indicator--61f1a8ea-011c-5352-af6d-da02c1ce0f13",
+        "indicator--fa827bdd-48ca-56b6-a17e-2f3c2cc93b6e",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -43,11 +47,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ff0a8089-6049-55db-a0b1-8d71e94a91f0",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "acer.dat",
+      "pattern": "[file:name = 'acer.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--29dd471f-7065-5a0e-9606-1b988bacc2cf",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "asus.bat",
+      "pattern": "[file:name = 'asus.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8e0e254c-03a4-5450-88b8-4cac3449faaa",
       "created": "2025-01-07T00:00:00.000Z",
       "modified": "2025-01-07T00:00:00.000Z",
       "name": "bb83597cdf057db754def79d3f94b6cf8837b358178e10e4cc792da56a7523b3",
       "pattern": "[file:hashes.'SHA-256' = 'bb83597cdf057db754def79d3f94b6cf8837b358178e10e4cc792da56a7523b3']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61f1a8ea-011c-5352-af6d-da02c1ce0f13",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "dell.bat",
+      "pattern": "[file:name = 'dell.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa827bdd-48ca-56b6-a17e-2f3c2cc93b6e",
+      "created": "2025-01-07T00:00:00.000Z",
+      "modified": "2025-01-07T00:00:00.000Z",
+      "name": "dell.dat",
+      "pattern": "[file:name = 'dell.dat']",
       "pattern_type": "stix",
       "valid_from": "2025-01-07T00:00:00.000Z"
     },

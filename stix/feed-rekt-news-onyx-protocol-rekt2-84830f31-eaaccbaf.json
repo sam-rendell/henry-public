@@ -11,7 +11,44 @@
       "name": "Rekt - Onyx Protocol - Rekt II",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f76e9b78-736a-51a8-8c5f-05132dbf07df" ]
+      "object_refs": [
+        "indicator--f96a60d2-d9d5-51d1-8429-3e2701301f80",
+        "indicator--9e0760b8-c480-57b7-aa48-0a645f3ee2ca",
+        "indicator--08ce22ec-54f9-5902-b814-11636d87e7e1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f96a60d2-d9d5-51d1-8429-3e2701301f80",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x46567c731c4f4f7e27c4ce591f0aebdeb2d9ae1038237a0134de7b13e63d8729",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x46567c731c4f4f7e27c4ce591f0aebdeb2d9ae1038237a0134de7b13e63d8729']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e0760b8-c480-57b7-aa48-0a645f3ee2ca",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x680910cf5fc9969a25fd57e7896a14ff1e55f36b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x680910cf5fc9969a25fd57e7896a14ff1e55f36b']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08ce22ec-54f9-5902-b814-11636d87e7e1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xae7d68b140ed075e382e0a01d6c67ac675afa223",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xae7d68b140ed075e382e0a01d6c67ac675afa223']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

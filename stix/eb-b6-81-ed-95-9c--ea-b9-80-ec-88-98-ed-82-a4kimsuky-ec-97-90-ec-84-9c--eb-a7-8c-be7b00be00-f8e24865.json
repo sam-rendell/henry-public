@@ -16,11 +16,14 @@
         "indicator--3ee9a2c8-45c2-5699-aa4c-072b802f8488",
         "indicator--248617ba-5106-5210-b9d6-abd87180ca5e",
         "indicator--875d3bc9-0596-5d11-90bc-01f6d404c43e",
+        "indicator--34a9a0e2-42e8-5e06-9d65-f23cc54b18c6",
+        "indicator--50a27e0b-a164-5d29-987b-51cbf6be6793",
         "indicator--04d5d043-fc1b-5077-97dd-7fb8195d0808",
         "indicator--a41e921b-cde6-5c6e-b7ad-f111f1f9742a",
         "indicator--1ef45d35-5856-5a08-94b1-8056aee61afb",
         "indicator--14236749-792f-55df-8315-f03549d1191c",
         "indicator--e3ab67b5-7141-5cc1-8e29-06d1d67c4f40",
+        "indicator--792f6287-1714-5e22-a68e-13e27abac92c",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -66,6 +69,28 @@
       "modified": "2023-04-14T00:00:00.000Z",
       "name": "145.14.145.245",
       "pattern": "[ipv4-addr:value = '145.14.145.245']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--34a9a0e2-42e8-5e06-9d65-f23cc54b18c6",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "91d0b01a6a4a0b8edadf1df6a8e68d20",
+      "pattern": "[file:hashes.MD5 = '91d0b01a6a4a0b8edadf1df6a8e68d20']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50a27e0b-a164-5d29-987b-51cbf6be6793",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "ae4e5fdee05faf1480b7d00801a41ced77f809286df85f294976c4a0a9311f45b02fa268b7eb4c0a2aeaa4ab4f6ac250c03c5fc38662e6059914d4c16b0f5277",
+      "pattern": "[file:hashes.'SHA-512' = 'ae4e5fdee05faf1480b7d00801a41ced77f809286df85f294976c4a0a9311f45b02fa268b7eb4c0a2aeaa4ab4f6ac250c03c5fc38662e6059914d4c16b0f5277']",
       "pattern_type": "stix",
       "valid_from": "2023-04-14T00:00:00.000Z"
     },
@@ -121,6 +146,17 @@
       "modified": "2023-04-14T00:00:00.000Z",
       "name": "mvix.xn--oi2b61z32a.xn--3e0b707e",
       "pattern": "[domain-name:value = 'mvix.xn--oi2b61z32a.xn--3e0b707e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--792f6287-1714-5e22-a68e-13e27abac92c",
+      "created": "2023-04-14T00:00:00.000Z",
+      "modified": "2023-04-14T00:00:00.000Z",
+      "name": "powershell.exe",
+      "pattern": "[file:name = 'powershell.exe']",
       "pattern_type": "stix",
       "valid_from": "2023-04-14T00:00:00.000Z"
     },

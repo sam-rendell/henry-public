@@ -12,10 +12,17 @@
       "published": "2023-03-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ba2d8e61-7f29-5b3e-bbe4-d5279191a99d",
+        "indicator--ee80f4f2-ce6f-5866-a6d2-29685809cc2e",
+        "indicator--b716c10c-e458-5a60-b952-ffd64b610a43",
+        "indicator--0fd2915b-2072-5e2e-a1d8-2f5b029330bd",
+        "indicator--73df3684-eb88-5088-ae3e-6595a86449a1",
+        "indicator--ac363ccc-dccb-5f0a-918a-3a436f909d26",
         "indicator--daa59f48-1323-5e38-b2c9-9715b164e732",
         "indicator--407e75ba-7dbd-5c35-98a9-c5ae61284461",
         "indicator--108b76fc-d956-5ad8-8043-143c3a174336",
         "indicator--b3ef0afa-83b9-543e-8e2a-e97d9f4d85e2",
+        "indicator--0f571221-7eab-52fb-a21c-db35a45ce517",
         "indicator--5537b0cd-c5ec-5967-a4e0-2e0cb66aa874",
         "indicator--eede465e-e83e-5b2e-a741-d1b20bf15ae8",
         "indicator--8a252b49-9831-5701-a2bf-dad9c90cb95f",
@@ -28,8 +35,10 @@
         "indicator--56c8655b-45e9-51d1-b313-7001f5b665e1",
         "indicator--4cca095a-97cb-5ae1-8756-2a96ec24c72d",
         "indicator--1df0ad44-fa2f-55e1-8b53-5f543fc0d82a",
+        "indicator--571a50f0-c848-5400-a7d1-d92e5cd70b2e",
         "indicator--4b95b6c2-f05d-5b57-aff1-b0b53d673d09",
         "indicator--8fd2904e-730f-5939-aede-38f9f5ab4773",
+        "indicator--e7670e4d-3196-5c66-921a-1adc97ee67fb",
         "indicator--2a67067a-509f-5eeb-b1c0-3c9472f2d388",
         "indicator--971e37cf-78fd-5524-9491-69682757dcfa",
         "indicator--1b649219-ed41-5188-81a1-f0dae30659fe",
@@ -45,6 +54,72 @@
         "indicator--069fef25-a297-5eed-83f8-a8dc13ea20b8",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba2d8e61-7f29-5b3e-bbe4-d5279191a99d",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": ".main_storage",
+      "pattern": "[file:name = '.main_storage']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee80f4f2-ce6f-5866-a6d2-29685809cc2e",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": ".session-lock",
+      "pattern": "[file:name = '.session-lock']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b716c10c-e458-5a60-b952-ffd64b610a43",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "3CXDesktopApp-18.11.1213.dmg",
+      "pattern": "[file:name = '3CXDesktopApp-18.11.1213.dmg']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0fd2915b-2072-5e2e-a1d8-2f5b029330bd",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "3cxdesktopapp-18.12.407.msi",
+      "pattern": "[file:name = '3cxdesktopapp-18.12.407.msi']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73df3684-eb88-5088-ae3e-6595a86449a1",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "3cxdesktopapp-18.12.416.msi",
+      "pattern": "[file:name = '3cxdesktopapp-18.12.416.msi']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac363ccc-dccb-5f0a-918a-3a436f909d26",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "3cxdesktopapp-latest.dmg",
+      "pattern": "[file:name = '3cxdesktopapp-latest.dmg']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -87,6 +162,17 @@
       "modified": "2023-03-30T00:00:00.000Z",
       "name": "92005051ae314d61074ed94a52e76b1c3e21e7f0e8c1d1fdd497a006ce45fa61",
       "pattern": "[file:hashes.'SHA-256' = '92005051ae314d61074ed94a52e76b1c3e21e7f0e8c1d1fdd497a006ce45fa61']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f571221-7eab-52fb-a21c-db35a45ce517",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "UpdateAgent",
+      "pattern": "[file:name = 'UpdateAgent']",
       "pattern_type": "stix",
       "valid_from": "2023-03-30T00:00:00.000Z"
     },
@@ -225,6 +311,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--571a50f0-c848-5400-a7d1-d92e5cd70b2e",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "ffmpeg.dll",
+      "pattern": "[file:name = 'ffmpeg.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--4b95b6c2-f05d-5b57-aff1-b0b53d673d09",
       "created": "2023-03-30T00:00:00.000Z",
       "modified": "2023-03-30T00:00:00.000Z",
@@ -241,6 +338,17 @@
       "modified": "2023-03-30T00:00:00.000Z",
       "name": "journalide.org",
       "pattern": "[domain-name:value = 'journalide.org']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7670e4d-3196-5c66-921a-1adc97ee67fb",
+      "created": "2023-03-30T00:00:00.000Z",
+      "modified": "2023-03-30T00:00:00.000Z",
+      "name": "manifest",
+      "pattern": "[file:name = 'manifest']",
       "pattern_type": "stix",
       "valid_from": "2023-03-30T00:00:00.000Z"
     },

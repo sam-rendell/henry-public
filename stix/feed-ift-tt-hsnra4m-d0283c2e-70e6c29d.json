@@ -11,7 +11,128 @@
       "name": "A Deep Dive Into the APT28’s stealer called CredoMap - SecurityScorecard",
       "published": "2024-01-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--420d37cc-4671-51f4-ae74-8c37e8a25b55" ]
+      "object_refs": [
+        "indicator--5bba7690-e610-574e-862b-2db350e37b84",
+        "indicator--de5ae975-a869-588d-9dd0-6caa49f89276",
+        "indicator--e5d27c7f-088f-554e-8d1d-9d0038701819",
+        "indicator--c260aa78-b884-5a37-8b1f-5db7639763b7",
+        "indicator--3a512e13-140c-50e4-bcfa-ae35c1bb6a87",
+        "indicator--6e4f667e-0772-5f3d-b3a9-b1987f02de7c",
+        "indicator--17aa04b5-ec9c-5c48-8741-7fde22e42861",
+        "indicator--f535accc-fdf5-5d28-95f4-c4e956ffcf83",
+        "indicator--bc5697a0-70d0-59ba-b1c6-1c2938a4b7f2",
+        "indicator--2aacdb01-80bd-5f42-bb68-a7997f05d848"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5bba7690-e610-574e-862b-2db350e37b84",
+      "created": "2024-01-05T00:00:00.000Z",
+      "modified": "2024-01-05T00:00:00.000Z",
+      "name": "162.241.216.236",
+      "pattern": "[ipv4-addr:value = '162.241.216.236']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de5ae975-a869-588d-9dd0-6caa49f89276",
+      "created": "2024-01-05T00:00:00.000Z",
+      "modified": "2024-01-05T00:00:00.000Z",
+      "name": "2318ae5d7c23bf186b88abecf892e23ce199381b22c8eb216ad1616ee8877933",
+      "pattern": "[file:hashes.'SHA-256' = '2318ae5d7c23bf186b88abecf892e23ce199381b22c8eb216ad1616ee8877933']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5d27c7f-088f-554e-8d1d-9d0038701819",
+      "created": "2024-01-05T00:00:00.000Z",
+      "modified": "2024-01-05T00:00:00.000Z",
+      "name": "SQLite.Interop.dll",
+      "pattern": "[file:name = 'SQLite.Interop.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c260aa78-b884-5a37-8b1f-5db7639763b7",
+      "created": "2024-01-05T00:00:00.000Z",
+      "modified": "2024-01-05T00:00:00.000Z",
+      "name": "cc",
+      "pattern": "[file:name = 'cc']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a512e13-140c-50e4-bcfa-ae35c1bb6a87",
+      "created": "2024-01-05T00:00:00.000Z",
+      "modified": "2024-01-05T00:00:00.000Z",
+      "name": "cookies.sqlite",
+      "pattern": "[file:name = 'cookies.sqlite']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e4f667e-0772-5f3d-b3a9-b1987f02de7c",
+      "created": "2024-01-05T00:00:00.000Z",
+      "modified": "2024-01-05T00:00:00.000Z",
+      "name": "cp",
+      "pattern": "[file:name = 'cp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17aa04b5-ec9c-5c48-8741-7fde22e42861",
+      "created": "2024-01-05T00:00:00.000Z",
+      "modified": "2024-01-05T00:00:00.000Z",
+      "name": "ec",
+      "pattern": "[file:name = 'ec']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f535accc-fdf5-5d28-95f4-c4e956ffcf83",
+      "created": "2024-01-05T00:00:00.000Z",
+      "modified": "2024-01-05T00:00:00.000Z",
+      "name": "ep",
+      "pattern": "[file:name = 'ep']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc5697a0-70d0-59ba-b1c6-1c2938a4b7f2",
+      "created": "2024-01-05T00:00:00.000Z",
+      "modified": "2024-01-05T00:00:00.000Z",
+      "name": "fc",
+      "pattern": "[file:name = 'fc']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2aacdb01-80bd-5f42-bb68-a7997f05d848",
+      "created": "2024-01-05T00:00:00.000Z",
+      "modified": "2024-01-05T00:00:00.000Z",
+      "name": "logins.json",
+      "pattern": "[file:name = 'logins.json']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-05T00:00:00.000Z"
     }
   ]
 }

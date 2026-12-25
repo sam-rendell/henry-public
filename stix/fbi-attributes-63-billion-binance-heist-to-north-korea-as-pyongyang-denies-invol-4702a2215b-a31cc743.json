@@ -17,8 +17,14 @@
         "indicator--6c6656b0-dd98-575a-8092-8a92e8e4cb45",
         "indicator--7afc6010-3ce8-56f7-b183-32362a1a93b5",
         "indicator--aa15eca8-dd33-5b93-a53c-268334994b8b",
+        "indicator--5e650f22-5d64-51d0-9d9c-96ca05f94beb",
+        "indicator--48d1e363-e016-5cbd-aa74-9326f1836054",
+        "indicator--14eaf543-e324-5f3b-a840-9f33a91854c5",
+        "indicator--90e9d3dd-b86d-5d61-8379-555386573508",
+        "indicator--f8063bf7-5469-594b-be22-48b4b49bf8d5",
         "indicator--9912e353-fa7a-5bb6-9eb0-259f56b8919a",
         "indicator--fc773829-5497-5b3d-8635-f42153628ca3",
+        "indicator--9a98e647-529b-506f-8a24-5cbb6bff7905",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
@@ -81,6 +87,61 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--5e650f22-5d64-51d0-9d9c-96ca05f94beb",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "AlticGO.exe",
+      "pattern": "[file:name = 'AlticGO.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48d1e363-e016-5cbd-aa74-9326f1836054",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "AlticGO_R.exe",
+      "pattern": "[file:name = 'AlticGO_R.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14eaf543-e324-5f3b-a840-9f33a91854c5",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "Esilet-tmpg7lpp",
+      "pattern": "[file:name = 'Esilet-tmpg7lpp']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90e9d3dd-b86d-5d61-8379-555386573508",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "Esilet.dmg",
+      "pattern": "[file:name = 'Esilet.dmg']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8063bf7-5469-594b-be22-48b4b49bf8d5",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "darwin64.bin",
+      "pattern": "[file:name = 'darwin64.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9912e353-fa7a-5bb6-9eb0-259f56b8919a",
       "created": "2026-11-04T00:00:00.000Z",
       "modified": "2026-11-04T00:00:00.000Z",
@@ -97,6 +158,17 @@
       "modified": "2026-11-04T00:00:00.000Z",
       "name": "e3d98cc4539068ce335f1240deb1d72a0b57b9ca5803254616ea4999b66703ad",
       "pattern": "[file:hashes.'SHA-256' = 'e3d98cc4539068ce335f1240deb1d72a0b57b9ca5803254616ea4999b66703ad']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a98e647-529b-506f-8a24-5cbb6bff7905",
+      "created": "2026-11-04T00:00:00.000Z",
+      "modified": "2026-11-04T00:00:00.000Z",
+      "name": "win32.bin",
+      "pattern": "[file:name = 'win32.bin']",
       "pattern_type": "stix",
       "valid_from": "2026-11-04T00:00:00.000Z"
     },

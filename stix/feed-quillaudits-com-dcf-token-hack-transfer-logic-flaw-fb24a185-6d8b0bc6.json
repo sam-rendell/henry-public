@@ -11,7 +11,32 @@
       "name": "How Wrong Transfer Logic Led to DCF Token Hack",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7407b5af-edb7-56c8-befb-9361326aa596" ]
+      "object_refs": [
+        "indicator--fbe330f7-3d41-51be-8a78-73f564b5cf4a",
+        "indicator--606ba7f4-661f-5bac-84bf-6c62227c3eda"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbe330f7-3d41-51be-8a78-73f564b5cf4a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x00c58434f247dfdca49b9ee82f3013bac96f60ff",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x00c58434f247dfdca49b9ee82f3013bac96f60ff']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--606ba7f4-661f-5bac-84bf-6c62227c3eda",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xb375932951c271606360b6bf4287d080c5601f4f59452b0484ea6c856defd6fd",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xb375932951c271606360b6bf4287d080c5601f4f59452b0484ea6c856defd6fd']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

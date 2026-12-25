@@ -11,7 +11,56 @@
       "name": "Windows Defender antivirus bypass in 2025 - part 1",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6865446f-e049-52ec-9593-c418f7173571" ]
+      "object_refs": [
+        "indicator--f489d4be-1bf8-5bdc-9f98-0a3a6b42cf25",
+        "indicator--9a939942-b58a-5bca-ae6b-3e1a7a59ed30",
+        "indicator--a5bf0b46-ac65-56f0-84c9-5b51077a1f9b",
+        "indicator--5e0324e3-c8e3-5208-8005-802cffdfe574"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f489d4be-1bf8-5bdc-9f98-0a3a6b42cf25",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "hackmosphere.fr",
+      "pattern": "[domain-name:value = 'hackmosphere.fr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a939942-b58a-5bca-ae6b-3e1a7a59ed30",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://github.com/hackmosphere/DefenderBypass",
+      "pattern": "[url:value = 'https://github.com/hackmosphere/DefenderBypass']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5bf0b46-ac65-56f0-84c9-5b51077a1f9b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://www.hackmosphere.fr/bypass-windows-defender-antivirus-2025-part-2/",
+      "pattern": "[url:value = 'https://www.hackmosphere.fr/bypass-windows-defender-antivirus-2025-part-2/']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e0324e3-c8e3-5208-8005-802cffdfe574",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "reverse64-192168242128-443.bin",
+      "pattern": "[file:name = 'reverse64-192168242128-443.bin']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

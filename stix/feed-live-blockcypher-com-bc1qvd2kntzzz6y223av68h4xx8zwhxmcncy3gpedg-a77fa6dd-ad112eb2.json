@@ -11,7 +11,44 @@
       "name": "BTC Address bc1qvd2kntzzz6y223av68h4xx8zwhxmcncy3gpedg | BlockCypher",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d289d2e7-598a-512d-8f34-b97225dd7fac" ]
+      "object_refs": [
+        "indicator--2276ceee-ab63-598b-a76a-bf74ab36bf81",
+        "indicator--7a55075b-9b3a-5610-ac69-bb4d0f131afa",
+        "indicator--eac301e1-7b3e-5a49-9da7-e0081084268c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2276ceee-ab63-598b-a76a-bf74ab36bf81",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "102f5c8c18ee34c3d1ee5fc78796bd5b952aed6723c063b3bd6635ff60291294",
+      "pattern": "[file:hashes.'SHA-256' = '102f5c8c18ee34c3d1ee5fc78796bd5b952aed6723c063b3bd6635ff60291294']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a55075b-9b3a-5610-ac69-bb4d0f131afa",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "539c7362cdfe0da35f842d8749f21e5be83c5ede9cc6633c4803a23db5eeb2c0",
+      "pattern": "[file:hashes.'SHA-256' = '539c7362cdfe0da35f842d8749f21e5be83c5ede9cc6633c4803a23db5eeb2c0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eac301e1-7b3e-5a49-9da7-e0081084268c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bc1qvd2kntzzz6y223av68h4xx8zwhxmcncy3gpedg",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1qvd2kntzzz6y223av68h4xx8zwhxmcncy3gpedg']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

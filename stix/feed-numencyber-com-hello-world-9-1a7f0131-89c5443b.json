@@ -11,7 +11,32 @@
       "name": "The Private Key of QANplatform was Cracked by Hackers, Causing $1.9 Million Losses!",
       "published": "2022-11-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--16e769c8-d8de-5e71-9dcf-8024dd305117" ]
+      "object_refs": [
+        "indicator--b8caa722-d3b2-554e-8301-6d48ed9e869f",
+        "indicator--3c24a9bb-6a06-542b-b2c7-5a0b198dd7a5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8caa722-d3b2-554e-8301-6d48ed9e869f",
+      "created": "2022-11-07T00:00:00.000Z",
+      "modified": "2022-11-07T00:00:00.000Z",
+      "name": "0x68e8198d5b3b3639372358542b92eb997c5c314a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x68e8198d5b3b3639372358542b92eb997c5c314a']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c24a9bb-6a06-542b-b2c7-5a0b198dd7a5",
+      "created": "2022-11-07T00:00:00.000Z",
+      "modified": "2022-11-07T00:00:00.000Z",
+      "name": "0xf163a6cab228085935fa6c088f9fc242afd4fb11",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf163a6cab228085935fa6c088f9fc242afd4fb11']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-07T00:00:00.000Z"
     }
   ]
 }

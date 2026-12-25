@@ -11,7 +11,44 @@
       "name": "A malicious actor gained unauthorized access to Drift Protocol",
       "published": "2026-04-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c368510b-d243-589c-93c3-66fe83641e5e" ]
+      "object_refs": [
+        "indicator--004ee918-de16-5913-a6de-3e7e0f94765b",
+        "indicator--cf25237c-6d58-56d6-9bd0-40ec1ee0555b",
+        "indicator--24eec96a-5205-57ef-ab9e-b70d0a0161cc"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--004ee918-de16-5913-a6de-3e7e0f94765b",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "48cV6Mw5Y5afT8ofukvtFaMtrsCohHhsv8MfbdW8agh3",
+      "pattern": "[x-cryptocurrency-wallet:address = '48cV6Mw5Y5afT8ofukvtFaMtrsCohHhsv8MfbdW8agh3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf25237c-6d58-56d6-9bd0-40ec1ee0555b",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "CZRBcHAvXU6TzzjGuG4rT98UuTR7PBUeSGPZRDW5mfYW",
+      "pattern": "[x-cryptocurrency-wallet:address = 'CZRBcHAvXU6TzzjGuG4rT98UuTR7PBUeSGPZRDW5mfYW']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24eec96a-5205-57ef-ab9e-b70d0a0161cc",
+      "created": "2026-04-02T00:00:00.000Z",
+      "modified": "2026-04-02T00:00:00.000Z",
+      "name": "download.zip",
+      "pattern": "[domain-name:value = 'download.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-02T00:00:00.000Z"
     }
   ]
 }

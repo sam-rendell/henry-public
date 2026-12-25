@@ -11,7 +11,44 @@
       "name": "feed-raw-githubusercontent-com-yapeswap-exp-38f47805",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f073394d-c0a3-5794-bf9e-3e66a91f8481" ]
+      "object_refs": [
+        "indicator--e26d6a94-78a8-5400-a45b-0680e65e3c23",
+        "indicator--6e2020d1-41a7-50c2-b1d4-2548c428c355",
+        "indicator--24968f1f-54f1-5e89-98b7-0fbd4aa2fd80"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e26d6a94-78a8-5400-a45b-0680e65e3c23",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x327bf6dfc38a79393f78866c705193c39b04be01",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x327bf6dfc38a79393f78866c705193c39b04be01']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e2020d1-41a7-50c2-b1d4-2548c428c355",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x6e523866424220b3cb2cab88ba2195cfa5636b12",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x6e523866424220b3cb2cab88ba2195cfa5636b12']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24968f1f-54f1-5e89-98b7-0fbd4aa2fd80",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc620ca5b2a63cdb792d462898010d2be4421b5a7",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc620ca5b2a63cdb792d462898010d2be4421b5a7']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

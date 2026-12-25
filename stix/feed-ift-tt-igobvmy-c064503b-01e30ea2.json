@@ -11,7 +11,44 @@
       "name": "External Exposure Management as a Service | Patrowl - Patrowl",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--fd0b865e-d789-5f06-93be-34d8deab9c46" ]
+      "object_refs": [
+        "indicator--d1768424-de41-5a49-a498-00d076885083",
+        "indicator--d7e95af8-65ad-5fec-aa91-807d0712f9b1",
+        "indicator--20527460-906d-5a7e-afdd-465b4b89cfb9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1768424-de41-5a49-a498-00d076885083",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "exploiter_A.svg",
+      "pattern": "[file:name = 'exploiter_A.svg']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7e95af8-65ad-5fec-aa91-807d0712f9b1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "malicious_file.webp",
+      "pattern": "[file:name = 'malicious_file.webp']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20527460-906d-5a7e-afdd-465b4b89cfb9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "virus.webp",
+      "pattern": "[file:name = 'virus.webp']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

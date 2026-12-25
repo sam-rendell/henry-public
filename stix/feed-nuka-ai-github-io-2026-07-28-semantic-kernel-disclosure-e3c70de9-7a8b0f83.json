@@ -11,7 +11,80 @@
       "name": "Architectural Vulnerabilities in AI Orchestration: A Semantic Kernel Case Study - Nuka-AI Research Series",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a2db3600-03cf-5bb3-acea-a326ff97ce3e" ]
+      "object_refs": [
+        "indicator--b8c98f30-4757-5a47-b997-6812d93f2e73",
+        "indicator--243834b4-711b-5776-aa84-514a483f2ebc",
+        "indicator--f7714d5c-86e7-584f-8edb-055a032154f3",
+        "indicator--9532b570-fc30-5ef9-b6ea-7785d198f1e7",
+        "indicator--926fbcf9-b3d4-512e-b04c-fb26849b6861",
+        "indicator--a36ac1b0-d7fe-53c5-b68e-b7ba33439fee"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8c98f30-4757-5a47-b997-6812d93f2e73",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "JDP_Security_Series_NukaAI_v1.47-CVE-2026-25592-BYPASS-2.cast",
+      "pattern": "[file:name = 'JDP_Security_Series_NukaAI_v1.47-CVE-2026-25592-BYPASS-2.cast']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--243834b4-711b-5776-aa84-514a483f2ebc",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "JDP_Security_Series_NukaAI_v1.48-BREAKING_CHANGE.cast",
+      "pattern": "[file:name = 'JDP_Security_Series_NukaAI_v1.48-BREAKING_CHANGE.cast']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7714d5c-86e7-584f-8edb-055a032154f3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "JDP_Security_Series_NukaAI_v1.48-ZERO_DAY_PROOF.cast",
+      "pattern": "[file:name = 'JDP_Security_Series_NukaAI_v1.48-ZERO_DAY_PROOF.cast']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9532b570-fc30-5ef9-b6ea-7785d198f1e7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Microsoft_SK_1.47_Hardened_Bypass.cast",
+      "pattern": "[file:name = 'Microsoft_SK_1.47_Hardened_Bypass.cast']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--926fbcf9-b3d4-512e-b04c-fb26849b6861",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Microsoft_SK_1.74_Nuke_Proof.cast",
+      "pattern": "[file:name = 'Microsoft_SK_1.74_Nuke_Proof.cast']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a36ac1b0-d7fe-53c5-b68e-b7ba33439fee",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Program.cs",
+      "pattern": "[file:name = 'Program.cs']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

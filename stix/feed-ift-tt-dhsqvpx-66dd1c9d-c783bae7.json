@@ -11,7 +11,32 @@
       "name": "Weaponized Google OAuth Triggers Malicious WebSocket",
       "published": "2025-06-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--40139b88-21a7-50a6-9762-4a21bd1d3130" ]
+      "object_refs": [
+        "indicator--9e68da49-d035-5459-8eb5-c716a5bb57e9",
+        "indicator--becf96a2-5781-525b-ac8b-4ee06155824e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e68da49-d035-5459-8eb5-c716a5bb57e9",
+      "created": "2025-06-10T00:00:00.000Z",
+      "modified": "2025-06-10T00:00:00.000Z",
+      "name": "livechatinc.network",
+      "pattern": "[domain-name:value = 'livechatinc.network']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--becf96a2-5781-525b-ac8b-4ee06155824e",
+      "created": "2025-06-10T00:00:00.000Z",
+      "modified": "2025-06-10T00:00:00.000Z",
+      "name": "parts.expert",
+      "pattern": "[domain-name:value = 'parts.expert']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-10T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,44 @@
       "name": "ZTE Smarthome TakeOver",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ea103c5f-77e0-520b-95d4-772f80c21e49" ]
+      "object_refs": [
+        "indicator--b7fa44b1-9d19-5ca1-85c6-3cded402734d",
+        "indicator--93ad7a81-de10-52ba-9ccf-6caa0ac9f403",
+        "indicator--3430313b-c3c5-5437-8c83-7575305715d5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7fa44b1-9d19-5ca1-85c6-3cded402734d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "096760a7a99d99d12de9fecbfca568c0",
+      "pattern": "[file:hashes.MD5 = '096760a7a99d99d12de9fecbfca568c0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93ad7a81-de10-52ba-9ccf-6caa0ac9f403",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "b2cfe28732612cfd81de7a22ace2034317a47eb94683a016a85cc0883597c625",
+      "pattern": "[file:hashes.'SHA-256' = 'b2cfe28732612cfd81de7a22ace2034317a47eb94683a016a85cc0883597c625']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3430313b-c3c5-5437-8c83-7575305715d5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://ossx-smart.ztehome.com.cn:5443/api/getUacSignInfo",
+      "pattern": "[url:value = 'https://ossx-smart.ztehome.com.cn:5443/api/getUacSignInfo']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

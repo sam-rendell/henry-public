@@ -14,6 +14,7 @@
       "object_refs": [
         "indicator--680cae2b-7402-59ac-8e8d-6b704ea5e251",
         "indicator--ae62b7cd-7da8-508c-9adc-c7c40c62952b",
+        "indicator--d4910b95-095f-5514-8beb-5f6c6bcc2956",
         "indicator--b4a37816-3478-5bb3-9944-57fb286803c1",
         "indicator--45178697-0120-572c-a1f2-f5e733e19034",
         "indicator--8cb5c151-7b9d-5163-80c5-850929ba934e",
@@ -28,6 +29,7 @@
         "indicator--874bada5-84c0-520a-8bde-5fadb515395c",
         "indicator--ac5a4bec-7e01-5a4e-9bd9-a274978ff863",
         "indicator--fb2bfe01-dfee-5005-b1a8-41815afcd252",
+        "indicator--db157c3d-3087-52f4-8a2e-4efa8d7235c4",
         "indicator--2b990868-88a7-598b-b647-8341bf5dee7f",
         "indicator--2ec4bf32-ed27-56cb-ba73-a4ff3a388ae3",
         "indicator--0e684dec-ea7d-5df3-a239-c7fb6ce4cf83",
@@ -50,9 +52,14 @@
         "indicator--a6745b79-fa3d-515b-bf7a-5aac5ec64e47",
         "indicator--da6d7ec8-1e3f-51ee-96e7-7720bfb969cf",
         "indicator--ca3c5533-3228-58e7-92e1-1349f7363853",
+        "indicator--ebf37cb8-279c-54bf-8270-1c01aaf05a8f",
+        "indicator--76c80351-6348-5a4c-a467-6cb2c5a8d7e8",
         "indicator--a7e89177-f723-5b96-8661-79c986563e45",
         "indicator--3bfe1b13-6491-5a7d-a356-6c8ed27b8251",
+        "indicator--a6d455d4-53c8-5f6b-9a8f-bd463f53adf9",
+        "indicator--1eb6e114-a2ae-56c2-886f-0ca37023ca14",
         "indicator--f2b41465-f813-5b06-9aca-1c6c01068d5a",
+        "indicator--3a217a8e-b9db-525f-92b3-e000af190f58",
         "indicator--2c4cdffa-de0e-5aa6-b004-d94044dcfb48",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -76,6 +83,17 @@
       "modified": "2024-01-30T00:00:00.000Z",
       "name": "0a5151c9878b592a202c07e7c02ed46bbd4135341b3d416600a03da529976b54",
       "pattern": "[file:hashes.'SHA-256' = '0a5151c9878b592a202c07e7c02ed46bbd4135341b3d416600a03da529976b54']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4910b95-095f-5514-8beb-5f6c6bcc2956",
+      "created": "2024-01-30T00:00:00.000Z",
+      "modified": "2024-01-30T00:00:00.000Z",
+      "name": "11c.hwpx.lnk",
+      "pattern": "[file:name = '11c.hwpx.lnk']",
       "pattern_type": "stix",
       "valid_from": "2024-01-30T00:00:00.000Z"
     },
@@ -230,6 +248,17 @@
       "modified": "2024-01-30T00:00:00.000Z",
       "name": "befa4094eb7ceb31be76ec98b11353b296b57476fe1b69db916e02bc8efce7d7",
       "pattern": "[file:hashes.'SHA-256' = 'befa4094eb7ceb31be76ec98b11353b296b57476fe1b69db916e02bc8efce7d7']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db157c3d-3087-52f4-8a2e-4efa8d7235c4",
+      "created": "2024-01-30T00:00:00.000Z",
+      "modified": "2024-01-30T00:00:00.000Z",
+      "name": "clientx64.bin",
+      "pattern": "[file:name = 'clientx64.bin']",
       "pattern_type": "stix",
       "valid_from": "2024-01-30T00:00:00.000Z"
     },
@@ -478,6 +507,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ebf37cb8-279c-54bf-8270-1c01aaf05a8f",
+      "created": "2024-01-30T00:00:00.000Z",
+      "modified": "2024-01-30T00:00:00.000Z",
+      "name": "info_ps.bin",
+      "pattern": "[file:name = 'info_ps.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76c80351-6348-5a4c-a467-6cb2c5a8d7e8",
+      "created": "2024-01-30T00:00:00.000Z",
+      "modified": "2024-01-30T00:00:00.000Z",
+      "name": "info_sc.txt",
+      "pattern": "[file:name = 'info_sc.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a7e89177-f723-5b96-8661-79c986563e45",
       "created": "2024-01-30T00:00:00.000Z",
       "modified": "2024-01-30T00:00:00.000Z",
@@ -500,11 +551,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--a6d455d4-53c8-5f6b-9a8f-bd463f53adf9",
+      "created": "2024-01-30T00:00:00.000Z",
+      "modified": "2024-01-30T00:00:00.000Z",
+      "name": "ps.bin",
+      "pattern": "[file:name = 'ps.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1eb6e114-a2ae-56c2-886f-0ca37023ca14",
+      "created": "2024-01-30T00:00:00.000Z",
+      "modified": "2024-01-30T00:00:00.000Z",
+      "name": "r_enc.bin",
+      "pattern": "[file:name = 'r_enc.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--f2b41465-f813-5b06-9aca-1c6c01068d5a",
       "created": "2024-01-30T00:00:00.000Z",
       "modified": "2024-01-30T00:00:00.000Z",
       "name": "siloamclinic.com",
       "pattern": "[domain-name:value = 'siloamclinic.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a217a8e-b9db-525f-92b3-e000af190f58",
+      "created": "2024-01-30T00:00:00.000Z",
+      "modified": "2024-01-30T00:00:00.000Z",
+      "name": "version103.vbs",
+      "pattern": "[file:name = 'version103.vbs']",
       "pattern_type": "stix",
       "valid_from": "2024-01-30T00:00:00.000Z"
     },

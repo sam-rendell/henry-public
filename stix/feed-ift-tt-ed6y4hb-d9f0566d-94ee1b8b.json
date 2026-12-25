@@ -11,7 +11,80 @@
       "name": "Disrupting a PyPI Software Supply Chain Threat Actor",
       "published": "2022-11-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7254d63e-9291-522b-9d2f-e2307b238f57" ]
+      "object_refs": [
+        "indicator--492aad9f-8008-519b-9478-f7faf371f95a",
+        "indicator--cc55249c-bc32-5a35-ba57-f94f1a4f36e5",
+        "indicator--d5c1f844-7523-5fc0-910b-acb9a95a04ab",
+        "indicator--354dea6d-57d9-5ce9-bf1e-4b0f17294dae",
+        "indicator--3b48ba9a-d1f0-5417-8cc3-77eb261b637c",
+        "indicator--66a9d26b-2fd5-5e1f-9ec5-6a1a66c3cbfe"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--492aad9f-8008-519b-9478-f7faf371f95a",
+      "created": "2022-11-22T00:00:00.000Z",
+      "modified": "2022-11-22T00:00:00.000Z",
+      "name": "cronjob.out",
+      "pattern": "[file:name = 'cronjob.out']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc55249c-bc32-5a35-ba57-f94f1a4f36e5",
+      "created": "2022-11-22T00:00:00.000Z",
+      "modified": "2022-11-22T00:00:00.000Z",
+      "name": "hellwound.bounceme.net",
+      "pattern": "[domain-name:value = 'hellwound.bounceme.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5c1f844-7523-5fc0-910b-acb9a95a04ab",
+      "created": "2022-11-22T00:00:00.000Z",
+      "modified": "2022-11-22T00:00:00.000Z",
+      "name": "https://github.com/gobiwound/ab32",
+      "pattern": "[url:value = 'https://github.com/gobiwound/ab32']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--354dea6d-57d9-5ce9-bf1e-4b0f17294dae",
+      "created": "2022-11-22T00:00:00.000Z",
+      "modified": "2022-11-22T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/gobiwound/ab32/main/naopcEaovaeAvocpa.sh",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/gobiwound/ab32/main/naopcEaovaeAvocpa.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b48ba9a-d1f0-5417-8cc3-77eb261b637c",
+      "created": "2022-11-22T00:00:00.000Z",
+      "modified": "2022-11-22T00:00:00.000Z",
+      "name": "msfdb.sh",
+      "pattern": "[file:name = 'msfdb.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66a9d26b-2fd5-5e1f-9ec5-6a1a66c3cbfe",
+      "created": "2022-11-22T00:00:00.000Z",
+      "modified": "2022-11-22T00:00:00.000Z",
+      "name": "naopcEaovaeAvocpa.sh",
+      "pattern": "[file:name = 'naopcEaovaeAvocpa.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-22T00:00:00.000Z"
     }
   ]
 }

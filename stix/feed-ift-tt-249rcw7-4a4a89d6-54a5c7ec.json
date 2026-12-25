@@ -11,7 +11,68 @@
       "name": "When You Pay the Ransom - Taking Apart an Interlock ESXi Decryptor",
       "published": "2026-07-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b1230110-c061-51d4-8398-09216c128e8e" ]
+      "object_refs": [
+        "indicator--3aad58e3-8ccf-55fe-b274-97fafeeac4d8",
+        "indicator--b7a6862b-167c-5e30-b5ef-d25c951bfa3c",
+        "indicator--36859171-aa42-5284-ae6e-a71b88a26c20",
+        "indicator--47f03948-fd66-548a-86b2-e8b3a661d5af",
+        "indicator--5ff1619e-31e6-5a83-9b0d-58d49b03ba7d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3aad58e3-8ccf-55fe-b274-97fafeeac4d8",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": ".1nt3rlock",
+      "pattern": "[file:name = '.1nt3rlock']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7a6862b-167c-5e30-b5ef-d25c951bfa3c",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "__WHY_ORDER_MATTERS__.txt",
+      "pattern": "[file:name = '__WHY_ORDER_MATTERS__.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36859171-aa42-5284-ae6e-a71b88a26c20",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "boot.cfg",
+      "pattern": "[file:name = 'boot.cfg']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47f03948-fd66-548a-86b2-e8b3a661d5af",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "esxi",
+      "pattern": "[file:name = 'esxi']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ff1619e-31e6-5a83-9b0d-58d49b03ba7d",
+      "created": "2026-07-28T00:00:00.000Z",
+      "modified": "2026-07-28T00:00:00.000Z",
+      "name": "in.data",
+      "pattern": "[domain-name:value = 'in.data']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-28T00:00:00.000Z"
     }
   ]
 }

@@ -13,8 +13,13 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--e3f25ac3-7bde-55bd-95ed-350be5fac781",
+        "indicator--d4677cb3-c3d0-5f70-ba47-dc8edb849ace",
+        "indicator--31970ea2-1fb6-58eb-960c-6c3f85ff04d6",
         "indicator--0ab681ff-0120-5454-bcef-147606a0aef8",
+        "indicator--617918cb-a84e-5d8d-a571-68990ae16084",
+        "indicator--03de0bc3-9760-556b-8247-78507674557d",
         "indicator--12124b96-2a17-54c1-841e-cf6160f64045",
+        "indicator--bf7c5da3-e99d-5b1b-a7a2-2eedc7540cbc",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
@@ -35,6 +40,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d4677cb3-c3d0-5f70-ba47-dc8edb849ace",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "mscorsw.exe",
+      "pattern": "[file:name = 'mscorsw.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31970ea2-1fb6-58eb-960c-6c3f85ff04d6",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "nvc.exe",
+      "pattern": "[file:name = 'nvc.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--0ab681ff-0120-5454-bcef-147606a0aef8",
       "created": "2025-10-18T00:00:00.000Z",
       "modified": "2025-10-18T00:00:00.000Z",
@@ -46,11 +73,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--617918cb-a84e-5d8d-a571-68990ae16084",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "win_fw.dll",
+      "pattern": "[file:name = 'win_fw.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03de0bc3-9760-556b-8247-78507674557d",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "wmvcore.dll",
+      "pattern": "[file:name = 'wmvcore.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--12124b96-2a17-54c1-841e-cf6160f64045",
       "created": "2025-10-18T00:00:00.000Z",
       "modified": "2025-10-18T00:00:00.000Z",
       "name": "worker.co.kr",
       "pattern": "[domain-name:value = 'worker.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf7c5da3-e99d-5b1b-a7a2-2eedc7540cbc",
+      "created": "2025-10-18T00:00:00.000Z",
+      "modified": "2025-10-18T00:00:00.000Z",
+      "name": "www.celasllc.com",
+      "pattern": "[domain-name:value = 'www.celasllc.com']",
       "pattern_type": "stix",
       "valid_from": "2025-10-18T00:00:00.000Z"
     },

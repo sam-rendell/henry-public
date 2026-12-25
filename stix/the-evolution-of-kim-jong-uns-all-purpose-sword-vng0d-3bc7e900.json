@@ -13,6 +13,9 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--97749e2c-7542-570f-990d-7385dbefd8f2",
+        "indicator--c9d99d14-468e-5ea5-b608-e8cb5d086e16",
+        "indicator--97b64529-65fd-53f7-bb92-c2e143d63d53",
+        "indicator--e43b18fd-d510-5620-8526-7532817ef088",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -25,6 +28,39 @@
       "modified": "2022-10-28T00:00:00.000Z",
       "name": "ccdcoe.org",
       "pattern": "[domain-name:value = 'ccdcoe.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9d99d14-468e-5ea5-b608-e8cb5d086e16",
+      "created": "2022-10-28T00:00:00.000Z",
+      "modified": "2022-10-28T00:00:00.000Z",
+      "name": "https://cybersolarium.org/march-2020-csc-report/march-2020-csc-report",
+      "pattern": "[url:value = 'https://cybersolarium.org/march-2020-csc-report/march-2020-csc-report']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97b64529-65fd-53f7-bb92-c2e143d63d53",
+      "created": "2022-10-28T00:00:00.000Z",
+      "modified": "2022-10-28T00:00:00.000Z",
+      "name": "https://www.c4isrnet.com/opinion/2021/04/05/america-and-its-military-need-a-blockchain-strategy",
+      "pattern": "[url:value = 'https://www.c4isrnet.com/opinion/2021/04/05/america-and-its-military-need-a-blockchain-strategy']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e43b18fd-d510-5620-8526-7532817ef088",
+      "created": "2022-10-28T00:00:00.000Z",
+      "modified": "2022-10-28T00:00:00.000Z",
+      "name": "https://www.fifthdomain.com/thought-leadership/2020/02/26/north-korea-is-relying-on-the-internet-more-creating-an-opening-for-the-us",
+      "pattern": "[url:value = 'https://www.fifthdomain.com/thought-leadership/2020/02/26/north-korea-is-relying-on-the-internet-more-creating-an-opening-for-the-us']",
       "pattern_type": "stix",
       "valid_from": "2022-10-28T00:00:00.000Z"
     },

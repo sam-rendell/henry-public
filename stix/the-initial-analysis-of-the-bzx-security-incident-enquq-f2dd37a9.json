@@ -11,7 +11,32 @@
       "name": "The Initial Analysis of the bZx Security Incident",
       "published": "2021-11-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3a3be955-1f16-541a-ba97-b0e7d6e9fb18" ]
+      "object_refs": [
+        "indicator--2a9e2a4f-5867-53b2-aa6f-eeb40a4858e6",
+        "indicator--cd444d77-e8d3-56eb-98c5-f1a000758163"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a9e2a4f-5867-53b2-aa6f-eeb40a4858e6",
+      "created": "2021-11-06T00:00:00.000Z",
+      "modified": "2021-11-06T00:00:00.000Z",
+      "name": "0x0acc0e5faa09cb1976237c3a9af3d3d4b2f35fa5",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0acc0e5faa09cb1976237c3a9af3d3d4b2f35fa5']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd444d77-e8d3-56eb-98c5-f1a000758163",
+      "created": "2021-11-06T00:00:00.000Z",
+      "modified": "2021-11-06T00:00:00.000Z",
+      "name": "0xb7f72028d9b502dc871c444363a7ac5a52546608",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb7f72028d9b502dc871c444363a7ac5a52546608']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-06T00:00:00.000Z"
     }
   ]
 }

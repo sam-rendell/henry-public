@@ -11,7 +11,32 @@
       "name": "Security Incident Post-Mortem Report — and The Road Ahead",
       "published": "2023-11-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--af581f2b-f2af-58d6-815a-30f341e5c8b8" ]
+      "object_refs": [
+        "indicator--933465d0-1f3a-5f1a-884c-501517c4bea1",
+        "indicator--0af8481e-3a1e-5e97-91ab-e38442df9fcb"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--933465d0-1f3a-5f1a-884c-501517c4bea1",
+      "created": "2023-11-18T00:00:00.000Z",
+      "modified": "2023-11-18T00:00:00.000Z",
+      "name": "0x9ada20b835aa178813a8c174f1f93b1dc1bfa775",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9ada20b835aa178813a8c174f1f93b1dc1bfa775']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0af8481e-3a1e-5e97-91ab-e38442df9fcb",
+      "created": "2023-11-18T00:00:00.000Z",
+      "modified": "2023-11-18T00:00:00.000Z",
+      "name": "0xb782425e27a88921189a05be7199748ddbdb71bf",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb782425e27a88921189a05be7199748ddbdb71bf']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-18T00:00:00.000Z"
     }
   ]
 }

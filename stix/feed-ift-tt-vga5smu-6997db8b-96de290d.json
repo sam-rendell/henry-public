@@ -11,7 +11,80 @@
       "name": "oss-security - backdoor in upstream xz/liblzma leading to ssh server compromise",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--212b6e97-99a1-5336-a424-46e2439e3207" ]
+      "object_refs": [
+        "indicator--4fe4d2df-9eaa-5c37-841c-31e742638883",
+        "indicator--ac81e6e3-419c-501a-a1ed-9fe66ef0115d",
+        "indicator--9a57a477-4148-5798-9fe9-85a513881d82",
+        "indicator--84737e76-3ed7-5a76-899a-58fbbea7d479",
+        "indicator--8ecbfec4-3204-5a35-af8a-b00a76164ce0",
+        "indicator--eca21f5a-8900-59ba-8f77-93d5a872ae46"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fe4d2df-9eaa-5c37-841c-31e742638883",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bad-3-corrupt_lzma2.xz",
+      "pattern": "[file:name = 'bad-3-corrupt_lzma2.xz']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac81e6e3-419c-501a-a1ed-9fe66ef0115d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "detect.sh",
+      "pattern": "[file:name = 'detect.sh']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a57a477-4148-5798-9fe9-85a513881d82",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "good-large_compressed.lzma",
+      "pattern": "[file:name = 'good-large_compressed.lzma']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84737e76-3ed7-5a76-899a-58fbbea7d479",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "injected.txt",
+      "pattern": "[file:name = 'injected.txt']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ecbfec4-3204-5a35-af8a-b00a76164ce0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "liblzma_la-crc64-fast.o",
+      "pattern": "[file:name = 'liblzma_la-crc64-fast.o']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eca21f5a-8900-59ba-8f77-93d5a872ae46",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "liblzma_la-crc64-fast.o.gz",
+      "pattern": "[file:name = 'liblzma_la-crc64-fast.o.gz']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,18 @@
       "name": "CVE-2024-55963: Unauthenticated RCE in Default-Install of Appsmith",
       "published": "2025-03-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2555aa5e-efaa-53ee-b8fe-2dd7f7eeee5c" ]
+      "object_refs": [ "indicator--324d4c68-d60c-595e-abd7-ddb70dbd6213" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--324d4c68-d60c-595e-abd7-ddb70dbd6213",
+      "created": "2025-03-25T00:00:00.000Z",
+      "modified": "2025-03-25T00:00:00.000Z",
+      "name": "pg_hba.conf",
+      "pattern": "[file:name = 'pg_hba.conf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-25T00:00:00.000Z"
     }
   ]
 }

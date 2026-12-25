@@ -11,7 +11,100 @@
       "name": "Threat Intelligence | Analysis of a GitHub Poisoning Attack Disguised as Recruitment",
       "published": "2026-07-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--59f28eed-012f-55f6-86b0-2c705f4deed7" ]
+      "object_refs": [
+        "indicator--bc3dc30d-5efd-5a89-9978-886f1ec03fc7",
+        "indicator--a92c1662-3190-53f4-b331-32a8b1b3fa1c",
+        "indicator--467e54b0-141f-53f5-82e6-b12c7896072d",
+        "indicator--26499896-ce8a-5e59-a523-28227ea9453a",
+        "indicator--c21e60be-20e6-5c90-bf40-d2e821814fb2",
+        "indicator--3aace1ac-303a-5058-ad4b-fc67acdd9137",
+        "indicator--5882b856-f8e9-56e3-8e3d-694d639fad3d",
+        "indicator--59f28eed-012f-55f6-86b0-2c705f4deed7",
+        "indicator--afeb1941-257e-5175-bbcd-237bd9fca43f",
+        "indicator--da6b35ad-fec1-515f-b9c6-17b8f2566971",
+        "indicator--330d5748-b983-5e44-a123-f2c0596d77a3",
+        "indicator--9e6c8385-6fdf-5875-8fdc-39d0535048d6",
+        "indicator--66a3467c-1cba-5501-8fbc-611119183f3a",
+        "indicator--3b60524d-e74a-5d32-8034-481e061de449",
+        "indicator--9e2610c5-5930-5e28-bf59-4b95471898b4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc3dc30d-5efd-5a89-9978-886f1ec03fc7",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "172.86.126.76",
+      "pattern": "[ipv4-addr:value = '172.86.126.76']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a92c1662-3190-53f4-b331-32a8b1b3fa1c",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "78315f36bfe3ac62ec1a69a281be64c0db3614250a7851708813b0739a07842f",
+      "pattern": "[file:hashes.'SHA-256' = '78315f36bfe3ac62ec1a69a281be64c0db3614250a7851708813b0739a07842f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--467e54b0-141f-53f5-82e6-b12c7896072d",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "http://172.86.126.76:8085/api/upload-file",
+      "pattern": "[url:value = 'http://172.86.126.76:8085/api/upload-file']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26499896-ce8a-5e59-a523-28227ea9453a",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "http://172.86.126.76:8085/upload",
+      "pattern": "[url:value = 'http://172.86.126.76:8085/upload']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c21e60be-20e6-5c90-bf40-d2e821814fb2",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "http://172.86.126.76:8086/upload",
+      "pattern": "[url:value = 'http://172.86.126.76:8086/upload']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3aace1ac-303a-5058-ad4b-fc67acdd9137",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "http://172.86.126.76:8087/api/log",
+      "pattern": "[url:value = 'http://172.86.126.76:8087/api/log']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5882b856-f8e9-56e3-8e3d-694d639fad3d",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "http://172.86.126.76:8087/api/notify",
+      "pattern": "[url:value = 'http://172.86.126.76:8087/api/notify']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -21,6 +114,83 @@
       "modified": "2026-07-18T00:00:00.000Z",
       "name": "https://github.com/borismelnik1982-netizen/governance-staking-build",
       "pattern": "[url:value = 'https://github.com/borismelnik1982-netizen/governance-staking-build']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--afeb1941-257e-5175-bbcd-237bd9fca43f",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "payload-1.js",
+      "pattern": "[file:name = 'payload-1.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da6b35ad-fec1-515f-b9c6-17b8f2566971",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "payload-2.js",
+      "pattern": "[file:name = 'payload-2.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--330d5748-b983-5e44-a123-f2c0596d77a3",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "payload-3.js",
+      "pattern": "[file:name = 'payload-3.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e6c8385-6fdf-5875-8fdc-39d0535048d6",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "pid.1.1.lock",
+      "pattern": "[file:name = 'pid.1.1.lock']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66a3467c-1cba-5501-8fbc-611119183f3a",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "pid.1.2.lock",
+      "pattern": "[file:name = 'pid.1.2.lock']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b60524d-e74a-5d32-8034-481e061de449",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "pid.1.3.lock",
+      "pattern": "[file:name = 'pid.1.3.lock']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e2610c5-5930-5e28-bf59-4b95471898b4",
+      "created": "2026-07-18T00:00:00.000Z",
+      "modified": "2026-07-18T00:00:00.000Z",
+      "name": "ws://172.86.126.76:8087",
+      "pattern": "[url:value = 'ws://172.86.126.76:8087']",
       "pattern_type": "stix",
       "valid_from": "2026-07-18T00:00:00.000Z"
     }

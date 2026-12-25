@@ -11,7 +11,56 @@
       "name": "SecretMyth · Read the Bits, Not the Integer: msPKI-Certificate-Name-Flag and the ESC4⤍ESC1 Chain",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--eed316de-352e-50f4-b1eb-c6c44bb87045" ]
+      "object_refs": [
+        "indicator--ddb0a87c-deda-5044-9ea1-9f78430795e5",
+        "indicator--a1835d82-1a31-57e1-b679-64f31b1cb68d",
+        "indicator--889014da-ff3f-5744-89a2-195157655534",
+        "indicator--bcefa865-6951-5db8-b297-d596eb4d2b13"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddb0a87c-deda-5044-9ea1-9f78430795e5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "administrator.ccache",
+      "pattern": "[file:name = 'administrator.ccache']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1835d82-1a31-57e1-b679-64f31b1cb68d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "administrator.pfx",
+      "pattern": "[file:name = 'administrator.pfx']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--889014da-ff3f-5744-89a2-195157655534",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "c.roberts.ccache",
+      "pattern": "[file:name = 'c.roberts.ccache']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bcefa865-6951-5db8-b297-d596eb4d2b13",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "r.martinelli.ccache",
+      "pattern": "[file:name = 'r.martinelli.ccache']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

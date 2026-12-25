@@ -25,6 +25,8 @@
         "indicator--51d9b8c1-1d24-5307-b747-1482d911180b",
         "indicator--5d25101e-7385-5863-a8a9-3beb7b064be0",
         "indicator--644b6154-8fc9-58b8-8f5a-d11044f2e588",
+        "indicator--42408bb1-c439-5425-bc7b-2c4f09973076",
+        "indicator--84a4e12e-1fa6-5c8b-ab71-757ac1b21df7",
         "indicator--70c41644-be5c-5ab0-8f77-44d141e91575",
         "indicator--3bd17e73-6475-5f41-b87a-6fc0c45e860f",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
@@ -171,6 +173,28 @@
       "modified": "2024-09-18T00:00:00.000Z",
       "name": "jdkgradle.com",
       "pattern": "[domain-name:value = 'jdkgradle.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42408bb1-c439-5425-bc7b-2c4f09973076",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "kupayupdate_stage2",
+      "pattern": "[file:name = 'kupayupdate_stage2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84a4e12e-1fa6-5c8b-ab71-757ac1b21df7",
+      "created": "2024-09-18T00:00:00.000Z",
+      "modified": "2024-09-18T00:00:00.000Z",
+      "name": "os_helper",
+      "pattern": "[file:name = 'os_helper']",
       "pattern_type": "stix",
       "valid_from": "2024-09-18T00:00:00.000Z"
     },

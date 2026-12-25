@@ -13,6 +13,10 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--f7f80923-d9bb-509d-b4c0-d992befbf18f",
+        "indicator--fda510cd-8be7-5215-a008-c42183fde0a0",
+        "indicator--550f6313-cd13-5a22-8740-3758565c79de",
+        "indicator--2686c9c7-348e-5011-998a-2a696d2a48bc",
+        "indicator--1efc47f0-f6fe-5d7d-940d-cad8abd68c0b",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -24,6 +28,50 @@
       "modified": "2021-03-26T00:00:00.000Z",
       "name": "ftcpark59.getenjoyment.net",
       "pattern": "[domain-name:value = 'ftcpark59.getenjoyment.net']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fda510cd-8be7-5215-a008-c42183fde0a0",
+      "created": "2021-03-26T00:00:00.000Z",
+      "modified": "2021-03-26T00:00:00.000Z",
+      "name": "http://ftcpark59.getenjoyment.net/1703/blank.php?v=sakim",
+      "pattern": "[url:value = 'http://ftcpark59.getenjoyment.net/1703/blank.php?v=sakim']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--550f6313-cd13-5a22-8740-3758565c79de",
+      "created": "2021-03-26T00:00:00.000Z",
+      "modified": "2021-03-26T00:00:00.000Z",
+      "name": "http://ftcpark59.getenjoyment.net/1703/v.php?w=sakim&v=",
+      "pattern": "[url:value = 'http://ftcpark59.getenjoyment.net/1703/v.php?w=sakim&v=']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2686c9c7-348e-5011-998a-2a696d2a48bc",
+      "created": "2021-03-26T00:00:00.000Z",
+      "modified": "2021-03-26T00:00:00.000Z",
+      "name": "http://ftcpark59.getenjoyment.net/1703/v.php?w=sakim&v=aelookupsvc",
+      "pattern": "[url:value = 'http://ftcpark59.getenjoyment.net/1703/v.php?w=sakim&v=aelookupsvc']",
+      "pattern_type": "stix",
+      "valid_from": "2021-03-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1efc47f0-f6fe-5d7d-940d-cad8abd68c0b",
+      "created": "2021-03-26T00:00:00.000Z",
+      "modified": "2021-03-26T00:00:00.000Z",
+      "name": "settings.yml",
+      "pattern": "[file:name = 'settings.yml']",
       "pattern_type": "stix",
       "valid_from": "2021-03-26T00:00:00.000Z"
     },

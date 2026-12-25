@@ -11,7 +11,32 @@
       "name": "$200 M Venus Protocol hack analysis",
       "published": "2021-07-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--868975e2-a8b9-53db-bde8-072f2a9812fe" ]
+      "object_refs": [
+        "indicator--8f7b77c1-d038-5e05-9a13-046d54b17f47",
+        "indicator--912382e4-c310-51fd-95ae-dc649bd6bb9d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f7b77c1-d038-5e05-9a13-046d54b17f47",
+      "created": "2021-07-03T00:00:00.000Z",
+      "modified": "2021-07-03T00:00:00.000Z",
+      "name": "0x164a03a5190357a998378da7ec7e882c090ad029",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x164a03a5190357a998378da7ec7e882c090ad029']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--912382e4-c310-51fd-95ae-dc649bd6bb9d",
+      "created": "2021-07-03T00:00:00.000Z",
+      "modified": "2021-07-03T00:00:00.000Z",
+      "name": "0xef044206db68e40520bfa82d45419d498b4bc7bf",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xef044206db68e40520bfa82d45419d498b4bc7bf']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-03T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,32 @@
       "name": "‘Ice phishing’ on the blockchain",
       "published": "2022-02-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--50766891-c3f0-5416-b77e-df99042ae2ef" ]
+      "object_refs": [
+        "indicator--08922b58-418d-57a0-adeb-7e0765017667",
+        "indicator--08c37b10-2646-513c-b583-bd56c67d17e2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08922b58-418d-57a0-adeb-7e0765017667",
+      "created": "2022-02-16T00:00:00.000Z",
+      "modified": "2022-02-16T00:00:00.000Z",
+      "name": "0x1fcdb04d0c5364fbd92c73ca8af9baa72c269107",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1fcdb04d0c5364fbd92c73ca8af9baa72c269107']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08c37b10-2646-513c-b583-bd56c67d17e2",
+      "created": "2022-02-16T00:00:00.000Z",
+      "modified": "2022-02-16T00:00:00.000Z",
+      "name": "0x91d65d67fc573605bcb0b5e39f9ef6e18afa1586",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x91d65d67fc573605bcb0b5e39f9ef6e18afa1586']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-16T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,18 @@
       "name": "Vulnerabilities of Realtek SD card reader driver, part 1",
       "published": "2024-10-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--fcb9ee4e-173a-57a5-a101-e63c6071b149" ]
+      "object_refs": [ "indicator--0f1ea76f-266e-5e90-aea4-46b0581c04d6" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f1ea76f-266e-5e90-aea4-46b0581c04d6",
+      "created": "2024-10-14T00:00:00.000Z",
+      "modified": "2024-10-14T00:00:00.000Z",
+      "name": "RtsPer.sys",
+      "pattern": "[file:name = 'RtsPer.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-14T00:00:00.000Z"
     }
   ]
 }

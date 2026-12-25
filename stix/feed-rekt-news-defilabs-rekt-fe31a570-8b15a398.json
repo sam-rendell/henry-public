@@ -11,7 +11,44 @@
       "name": "Rekt - DeFiLabs - REKT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--45d28fc7-6a9c-50b3-9fec-ea01843ebf6e" ]
+      "object_refs": [
+        "indicator--03c69253-e266-5de1-ab12-08c0b6be9c15",
+        "indicator--2b0c3005-9a6e-59d9-9b28-079217162c84",
+        "indicator--4e448445-48ce-55bd-a58a-da81b10c38f7"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03c69253-e266-5de1-ab12-08c0b6be9c15",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x53ccfbc90a3fcdafe9a2a50f798bee7ccb5461b6",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x53ccfbc90a3fcdafe9a2a50f798bee7ccb5461b6']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b0c3005-9a6e-59d9-9b28-079217162c84",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xdedbd1804569f369e33e453ee311f0f97dcd0bde",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdedbd1804569f369e33e453ee311f0f97dcd0bde']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e448445-48ce-55bd-a58a-da81b10c38f7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xee08d6c3a983eb22d7137022f0e9f5e7d4cf0be2",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xee08d6c3a983eb22d7137022f0e9f5e7d4cf0be2']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

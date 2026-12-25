@@ -13,8 +13,11 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--db677a39-b0bc-5971-95d1-8c86837acda2",
-        "indicator--3ff450e1-1fbd-5054-a2ec-63b54b62c142",
+        "indicator--7cee86f8-168a-5837-b6af-7d090d80153c",
+        "indicator--ccdf1ea6-263e-5aa2-b330-2754ddd0eebf",
         "indicator--fff6c44f-3129-5f55-bf21-3773336fc852",
+        "indicator--bbab9454-34c5-5851-9263-209a0d5df1d1",
+        "indicator--0a0ac660-fb93-55d8-8720-19053f476c3c",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -33,11 +36,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3ff450e1-1fbd-5054-a2ec-63b54b62c142",
+      "id": "indicator--7cee86f8-168a-5837-b6af-7d090d80153c",
       "created": "2026-04-14T00:00:00.000Z",
       "modified": "2026-04-14T00:00:00.000Z",
-      "name": "https://qugesr.online/m/bdw",
-      "pattern": "[url:value = 'https://qugesr.online/m/bdw']",
+      "name": "https://qugesr.online/m/bDw",
+      "pattern": "[url:value = 'https://qugesr.online/m/bDw']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ccdf1ea6-263e-5aa2-b330-2754ddd0eebf",
+      "created": "2026-04-14T00:00:00.000Z",
+      "modified": "2026-04-14T00:00:00.000Z",
+      "name": "norton.db",
+      "pattern": "[file:name = 'norton.db']",
       "pattern_type": "stix",
       "valid_from": "2026-04-14T00:00:00.000Z"
     },
@@ -49,6 +63,28 @@
       "modified": "2026-04-14T00:00:00.000Z",
       "name": "qugesr.online",
       "pattern": "[domain-name:value = 'qugesr.online']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbab9454-34c5-5851-9263-209a0d5df1d1",
+      "created": "2026-04-14T00:00:00.000Z",
+      "modified": "2026-04-14T00:00:00.000Z",
+      "name": "sch.db",
+      "pattern": "[file:name = 'sch.db']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a0ac660-fb93-55d8-8720-19053f476c3c",
+      "created": "2026-04-14T00:00:00.000Z",
+      "modified": "2026-04-14T00:00:00.000Z",
+      "name": "zzz09_test.db_sent",
+      "pattern": "[file:name = 'zzz09_test.db_sent']",
       "pattern_type": "stix",
       "valid_from": "2026-04-14T00:00:00.000Z"
     },

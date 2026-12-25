@@ -13,13 +13,21 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--dc617c49-9a2c-58b1-b262-4bc89d6c4d7c",
+        "indicator--b9289717-b5cb-585e-be27-c190d27a7a18",
+        "indicator--c9803feb-ef9a-5090-89df-9ed6c9ec792d",
         "indicator--67e58b61-6ad0-58e4-ac1c-55637eb53f85",
         "indicator--413079d7-9d58-5e2b-972c-cc42b79ecdc2",
         "indicator--eb5442c2-91f4-5b87-85f7-09c519816081",
         "indicator--46cc6206-2cd3-5025-9364-7754dcefe188",
+        "indicator--4f470116-0b8b-5808-b8f8-6384d142482e",
+        "indicator--5835db7f-93c8-52f7-a73f-dfbd08a98103",
         "indicator--caafe72b-fc0f-5b7a-a074-03e43135c237",
+        "indicator--d8250105-3b26-5b05-8730-e8bcaab8435b",
         "indicator--de2f9ade-cfb2-5a16-9e3f-05a4eeb6dba4",
         "indicator--07c1462b-d925-5f36-91db-6fb51c4a648e",
+        "indicator--6cb765cc-777c-55a1-a19c-f4df6e4cf5d3",
+        "indicator--28cce9eb-60d9-5278-8efd-71247b641100",
+        "indicator--6f5c4dfd-b7d2-55d8-9bd4-a1a65c63b9db",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -32,6 +40,28 @@
       "modified": "2024-08-26T00:00:00.000Z",
       "name": "09b1213c8a336541a4849d65b937293f",
       "pattern": "[file:hashes.MD5 = '09b1213c8a336541a4849d65b937293f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9289717-b5cb-585e-be27-c190d27a7a18",
+      "created": "2024-08-26T00:00:00.000Z",
+      "modified": "2024-08-26T00:00:00.000Z",
+      "name": "1.zip",
+      "pattern": "[file:name = '1.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9803feb-ef9a-5090-89df-9ed6c9ec792d",
+      "created": "2024-08-26T00:00:00.000Z",
+      "modified": "2024-08-26T00:00:00.000Z",
+      "name": "20240608.bmp",
+      "pattern": "[file:name = '20240608.bmp']",
       "pattern_type": "stix",
       "valid_from": "2024-08-26T00:00:00.000Z"
     },
@@ -82,11 +112,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--4f470116-0b8b-5808-b8f8-6384d142482e",
+      "created": "2024-08-26T00:00:00.000Z",
+      "modified": "2024-08-26T00:00:00.000Z",
+      "name": "chrome.ps",
+      "pattern": "[domain-name:value = 'chrome.ps']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5835db7f-93c8-52f7-a73f-dfbd08a98103",
+      "created": "2024-08-26T00:00:00.000Z",
+      "modified": "2024-08-26T00:00:00.000Z",
+      "name": "chrome.ps1",
+      "pattern": "[file:name = 'chrome.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--caafe72b-fc0f-5b7a-a074-03e43135c237",
       "created": "2024-08-26T00:00:00.000Z",
       "modified": "2024-08-26T00:00:00.000Z",
       "name": "d83f47dfe20c38ccec3b9869f644fd4c128a94d0",
       "pattern": "[file:hashes.'SHA-1' = 'd83f47dfe20c38ccec3b9869f644fd4c128a94d0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8250105-3b26-5b05-8730-e8bcaab8435b",
+      "created": "2024-08-26T00:00:00.000Z",
+      "modified": "2024-08-26T00:00:00.000Z",
+      "name": "https://dl.dropboxusercontent.co",
+      "pattern": "[url:value = 'https://dl.dropboxusercontent.co']",
       "pattern_type": "stix",
       "valid_from": "2024-08-26T00:00:00.000Z"
     },
@@ -109,6 +172,39 @@
       "modified": "2024-08-26T00:00:00.000Z",
       "name": "https://dl.dropboxusercontent.com/scl/fi/s",
       "pattern": "[url:value = 'https://dl.dropboxusercontent.com/scl/fi/s']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6cb765cc-777c-55a1-a19c-f4df6e4cf5d3",
+      "created": "2024-08-26T00:00:00.000Z",
+      "modified": "2024-08-26T00:00:00.000Z",
+      "name": "owershell.exe",
+      "pattern": "[file:name = 'owershell.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28cce9eb-60d9-5278-8efd-71247b641100",
+      "created": "2024-08-26T00:00:00.000Z",
+      "modified": "2024-08-26T00:00:00.000Z",
+      "name": "system_first.ps1",
+      "pattern": "[file:name = 'system_first.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f5c4dfd-b7d2-55d8-9bd4-a1a65c63b9db",
+      "created": "2024-08-26T00:00:00.000Z",
+      "modified": "2024-08-26T00:00:00.000Z",
+      "name": "temp.ps1",
+      "pattern": "[file:name = 'temp.ps1']",
       "pattern_type": "stix",
       "valid_from": "2024-08-26T00:00:00.000Z"
     },

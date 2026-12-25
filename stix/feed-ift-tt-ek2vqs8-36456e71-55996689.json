@@ -11,7 +11,44 @@
       "name": "How Storm-2949 turned a compromised identity into a cloud-wide breach",
       "published": "2026-05-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7e0e00b1-d74a-5eae-9172-5c96f5e34d66" ]
+      "object_refs": [
+        "indicator--422b0034-aeeb-5f59-95b1-03fb12fb2aad",
+        "indicator--b63a6e3b-4b06-5058-b47e-0bd74af73d96",
+        "indicator--b1d47572-dce2-56f6-84ec-16ac6d7297cd"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--422b0034-aeeb-5f59-95b1-03fb12fb2aad",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "176.123.4.44",
+      "pattern": "[ipv4-addr:value = '176.123.4.44']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b63a6e3b-4b06-5058-b47e-0bd74af73d96",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "185.241.208.243",
+      "pattern": "[ipv4-addr:value = '185.241.208.243']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1d47572-dce2-56f6-84ec-16ac6d7297cd",
+      "created": "2026-05-18T00:00:00.000Z",
+      "modified": "2026-05-18T00:00:00.000Z",
+      "name": "91.208.197.87",
+      "pattern": "[ipv4-addr:value = '91.208.197.87']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-18T00:00:00.000Z"
     }
   ]
 }

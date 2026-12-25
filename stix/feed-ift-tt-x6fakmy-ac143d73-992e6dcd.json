@@ -11,7 +11,68 @@
       "name": "A technical analysis of the BackMyData ransomware used to attack hospitals in Romania – CYBER GEEKS",
       "published": "2024-02-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--21edd9ec-089d-5dd6-8e62-2ec8df28d622" ]
+      "object_refs": [
+        "indicator--81811ede-b738-53b7-bb8d-fe887fca1e7b",
+        "indicator--0e9ab807-3f69-5685-9460-6c0eb272129d",
+        "indicator--9c5c3f17-6929-541b-a8f7-b7d34a85bc03",
+        "indicator--e9cd319a-243e-5d9e-9e1a-779f6892ec40",
+        "indicator--5a4be88c-fbd2-569e-8e65-3b284ab439c3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81811ede-b738-53b7-bb8d-fe887fca1e7b",
+      "created": "2024-02-19T00:00:00.000Z",
+      "modified": "2024-02-19T00:00:00.000Z",
+      "name": ".backmydata",
+      "pattern": "[file:name = '.backmydata']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e9ab807-3f69-5685-9460-6c0eb272129d",
+      "created": "2024-02-19T00:00:00.000Z",
+      "modified": "2024-02-19T00:00:00.000Z",
+      "name": "396a2f2dd09c936e93d250e8467ac7a9c0a923ea7f9a395e63c375b877a399a6",
+      "pattern": "[file:hashes.'SHA-256' = '396a2f2dd09c936e93d250e8467ac7a9c0a923ea7f9a395e63c375b877a399a6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c5c3f17-6929-541b-a8f7-b7d34a85bc03",
+      "created": "2024-02-19T00:00:00.000Z",
+      "modified": "2024-02-19T00:00:00.000Z",
+      "name": "backm",
+      "pattern": "[file:name = 'backm']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9cd319a-243e-5d9e-9e1a-779f6892ec40",
+      "created": "2024-02-19T00:00:00.000Z",
+      "modified": "2024-02-19T00:00:00.000Z",
+      "name": "info.hta",
+      "pattern": "[file:name = 'info.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a4be88c-fbd2-569e-8e65-3b284ab439c3",
+      "created": "2024-02-19T00:00:00.000Z",
+      "modified": "2024-02-19T00:00:00.000Z",
+      "name": "info.txt",
+      "pattern": "[file:name = 'info.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-19T00:00:00.000Z"
     }
   ]
 }

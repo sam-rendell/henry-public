@@ -11,7 +11,32 @@
       "name": "https:-pastebin.com-g0ad5ut6-faab8b5e1b",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--acaee872-b7e8-53d2-9332-bc9fa15d7849" ]
+      "object_refs": [
+        "indicator--3c59a4d8-140f-5d3f-86e6-a05924e6b283",
+        "indicator--4770de12-f953-542d-9f64-ff4ae3e4a277"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c59a4d8-140f-5d3f-86e6-a05924e6b283",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "178.128.253.67",
+      "pattern": "[ipv4-addr:value = '178.128.253.67']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4770de12-f953-542d-9f64-ff4ae3e4a277",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "50485352685667545769556665514970",
+      "pattern": "[file:hashes.MD5 = '50485352685667545769556665514970']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

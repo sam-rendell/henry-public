@@ -11,7 +11,32 @@
       "name": "Windows Wi-Fi Driver RCE Vulnerability &#8211; CVE-2024-30078",
       "published": "2024-08-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--41e4090a-8493-552b-93e8-afb70e1ff020" ]
+      "object_refs": [
+        "indicator--43a1d1de-aed0-553c-9054-1c5ccc06529d",
+        "indicator--78dfc37b-a529-551d-8eed-ab3af012db94"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43a1d1de-aed0-553c-9054-1c5ccc06529d",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "788e6fd6d60f3cd5a6fac5c14883a4a3ef53a355",
+      "pattern": "[file:hashes.'SHA-1' = '788e6fd6d60f3cd5a6fac5c14883a4a3ef53a355']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--78dfc37b-a529-551d-8eed-ab3af012db94",
+      "created": "2024-08-01T00:00:00.000Z",
+      "modified": "2024-08-01T00:00:00.000Z",
+      "name": "bf5871100143804b77185314bd4dd433afac816b",
+      "pattern": "[file:hashes.'SHA-1' = 'bf5871100143804b77185314bd4dd433afac816b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-01T00:00:00.000Z"
     }
   ]
 }

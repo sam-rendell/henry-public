@@ -12,10 +12,30 @@
       "published": "2018-05-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--dbb152e8-95d7-5f9c-b20a-c8a10acb6cc3",
         "indicator--8aa1313f-fa18-5ebc-ae2a-3e54c71ff079",
+        "indicator--6dbb2588-6723-5ebc-8a0d-42412233f8ea",
+        "indicator--8e48259d-15c5-5fa0-9eee-e1764de4c27c",
+        "indicator--061595a7-1799-51a8-b398-ea247a0e33ba",
+        "indicator--b0a83182-f5b5-5cef-83c0-7735e3a465ab",
+        "indicator--eb247508-0fee-584a-a6bc-01dfc292e57d",
+        "indicator--eaa2a956-3f36-55e2-9b9f-6aa7124c4c64",
+        "indicator--3bdaf6e7-ec3e-5568-b172-78bb1528f5b0",
+        "indicator--cf31ef77-4215-562f-be5b-7963aa3dc545",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbb152e8-95d7-5f9c-b20a-c8a10acb6cc3",
+      "created": "2018-05-23T00:00:00.000Z",
+      "modified": "2018-05-23T00:00:00.000Z",
+      "name": "2.3.0.4",
+      "pattern": "[ipv4-addr:value = '2.3.0.4']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-23T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -25,6 +45,94 @@
       "modified": "2018-05-23T00:00:00.000Z",
       "name": "alphap1.com",
       "pattern": "[domain-name:value = 'alphap1.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6dbb2588-6723-5ebc-8a0d-42412233f8ea",
+      "created": "2018-05-23T00:00:00.000Z",
+      "modified": "2018-05-23T00:00:00.000Z",
+      "name": "http://www.nkeconomy.com/news/articleView.html?idxno=135",
+      "pattern": "[url:value = 'http://www.nkeconomy.com/news/articleView.html?idxno=135']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e48259d-15c5-5fa0-9eee-e1764de4c27c",
+      "created": "2018-05-23T00:00:00.000Z",
+      "modified": "2018-05-23T00:00:00.000Z",
+      "name": "http://www.sejong.org",
+      "pattern": "[url:value = 'http://www.sejong.org']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--061595a7-1799-51a8-b398-ea247a0e33ba",
+      "created": "2018-05-23T00:00:00.000Z",
+      "modified": "2018-05-23T00:00:00.000Z",
+      "name": "http://www.sejong.org/_lib/conf/config.php",
+      "pattern": "[url:value = 'http://www.sejong.org/_lib/conf/config.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0a83182-f5b5-5cef-83c0-7735e3a465ab",
+      "created": "2018-05-23T00:00:00.000Z",
+      "modified": "2018-05-23T00:00:00.000Z",
+      "name": "http://www.sejong.org/js/menu.js",
+      "pattern": "[url:value = 'http://www.sejong.org/js/menu.js']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb247508-0fee-584a-a6bc-01dfc292e57d",
+      "created": "2018-05-23T00:00:00.000Z",
+      "modified": "2018-05-23T00:00:00.000Z",
+      "name": "http://www.sejong.org/pub/inc/config.php",
+      "pattern": "[url:value = 'http://www.sejong.org/pub/inc/config.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eaa2a956-3f36-55e2-9b9f-6aa7124c4c64",
+      "created": "2018-05-23T00:00:00.000Z",
+      "modified": "2018-05-23T00:00:00.000Z",
+      "name": "https://www.srider.net/www/custom.asp?id=sj",
+      "pattern": "[url:value = 'https://www.srider.net/www/custom.asp?id=sj']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3bdaf6e7-ec3e-5568-b172-78bb1528f5b0",
+      "created": "2018-05-23T00:00:00.000Z",
+      "modified": "2018-05-23T00:00:00.000Z",
+      "name": "jquery-1.5.3.min.json",
+      "pattern": "[file:name = 'jquery-1.5.3.min.json']",
+      "pattern_type": "stix",
+      "valid_from": "2018-05-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf31ef77-4215-562f-be5b-7963aa3dc545",
+      "created": "2018-05-23T00:00:00.000Z",
+      "modified": "2018-05-23T00:00:00.000Z",
+      "name": "temp.vbs",
+      "pattern": "[file:name = 'temp.vbs']",
       "pattern_type": "stix",
       "valid_from": "2018-05-23T00:00:00.000Z"
     },

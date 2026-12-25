@@ -11,7 +11,32 @@
       "name": "20,000 $ETH (27,820,670 USD) transferred from unknown wallet to #Ftx",
       "published": "2022-06-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f2e71b20-1be6-54d4-809f-7320df8300c3" ]
+      "object_refs": [
+        "indicator--0002bc8e-0037-55fd-a17a-038cc1640a0f",
+        "indicator--6982cb11-b5b3-5439-a821-eaf9dd8e8e47"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0002bc8e-0037-55fd-a17a-038cc1640a0f",
+      "created": "2022-06-13T00:00:00.000Z",
+      "modified": "2022-06-13T00:00:00.000Z",
+      "name": "0xc098b2a3aa256d2140208c3de6543aaef5cd3a94",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc098b2a3aa256d2140208c3de6543aaef5cd3a94']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6982cb11-b5b3-5439-a821-eaf9dd8e8e47",
+      "created": "2022-06-13T00:00:00.000Z",
+      "modified": "2022-06-13T00:00:00.000Z",
+      "name": "0xfdc8eb4815e58152c956c367323b5e08d29f0438",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xfdc8eb4815e58152c956c367323b5e08d29f0438']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-13T00:00:00.000Z"
     }
   ]
 }

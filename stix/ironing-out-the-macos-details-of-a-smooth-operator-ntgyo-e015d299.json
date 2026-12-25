@@ -12,8 +12,12 @@
       "published": "2023-03-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ba2d8e61-7f29-5b3e-bbe4-d5279191a99d",
+        "indicator--53b6f097-3e93-5afe-a469-987f62de9613",
+        "indicator--b288963f-95d8-5050-ac0e-9eda014b5131",
         "indicator--443bc2af-9939-560b-9d2a-fb7239e518ef",
         "indicator--e352a931-d1e9-5550-81a4-4ce87d631910",
+        "indicator--0f571221-7eab-52fb-a21c-db35a45ce517",
         "indicator--36483f40-fe2b-5504-989f-be71fc27d111",
         "indicator--41c420a8-6f22-5cc9-93d0-54df33a99e77",
         "indicator--8a252b49-9831-5701-a2bf-dad9c90cb95f",
@@ -31,10 +35,12 @@
         "indicator--71457744-00ea-59bc-89cd-e078b56a2cc0",
         "indicator--bd352584-6af6-50f2-b4ae-d3052f06a768",
         "indicator--60575faa-cc24-535b-bbe5-d0877adf0ed3",
+        "indicator--dd0df11c-3938-5642-862a-edba4732b94f",
         "indicator--dfddb332-f954-5a88-badd-42cfbe4e7ce4",
         "indicator--f1e89a24-aa4e-5c38-97c2-f1f835a0c36c",
         "indicator--baf59650-fb6b-5b47-b894-6e8d4a18a894",
         "indicator--0966a7b6-4420-54da-a466-7e2262fb14bc",
+        "indicator--7defc69f-3295-579b-becd-d2af755beb91",
         "indicator--2a67067a-509f-5eeb-b1c0-3c9472f2d388",
         "indicator--1b649219-ed41-5188-81a1-f0dae30659fe",
         "indicator--3469a6e5-8a98-58cf-959b-8056f44f0d9d",
@@ -48,6 +54,39 @@
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba2d8e61-7f29-5b3e-bbe4-d5279191a99d",
+      "created": "2023-03-29T00:00:00.000Z",
+      "modified": "2023-03-29T00:00:00.000Z",
+      "name": ".main_storage",
+      "pattern": "[file:name = '.main_storage']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53b6f097-3e93-5afe-a469-987f62de9613",
+      "created": "2023-03-29T00:00:00.000Z",
+      "modified": "2023-03-29T00:00:00.000Z",
+      "name": "000000104a43574d481b1957494f4c4e4b19434e",
+      "pattern": "[file:hashes.'SHA-1' = '000000104a43574d481b1957494f4c4e4b19434e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b288963f-95d8-5050-ac0e-9eda014b5131",
+      "created": "2023-03-29T00:00:00.000Z",
+      "modified": "2023-03-29T00:00:00.000Z",
+      "name": "00000020194b191c7a7a7a7a7a7a7a7a7a7a7a7a",
+      "pattern": "[file:hashes.'SHA-1' = '00000020194b191c7a7a7a7a7a7a7a7a7a7a7a7a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-29T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -68,6 +107,17 @@
       "modified": "2023-03-29T00:00:00.000Z",
       "name": "769383fc65d1386dd141c960c9970114547da0c2",
       "pattern": "[file:hashes.'SHA-1' = '769383fc65d1386dd141c960c9970114547da0c2']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f571221-7eab-52fb-a21c-db35a45ce517",
+      "created": "2023-03-29T00:00:00.000Z",
+      "modified": "2023-03-29T00:00:00.000Z",
+      "name": "UpdateAgent",
+      "pattern": "[file:name = 'UpdateAgent']",
       "pattern_type": "stix",
       "valid_from": "2023-03-29T00:00:00.000Z"
     },
@@ -261,6 +311,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--dd0df11c-3938-5642-862a-edba4732b94f",
+      "created": "2023-03-29T00:00:00.000Z",
+      "modified": "2023-03-29T00:00:00.000Z",
+      "name": "http://pbxsources.com/queue",
+      "pattern": "[url:value = 'http://pbxsources.com/queue']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--dfddb332-f954-5a88-badd-42cfbe4e7ce4",
       "created": "2023-03-29T00:00:00.000Z",
       "modified": "2023-03-29T00:00:00.000Z",
@@ -299,6 +360,17 @@
       "modified": "2023-03-29T00:00:00.000Z",
       "name": "https://pbxsources.com/queue",
       "pattern": "[url:value = 'https://pbxsources.com/queue']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7defc69f-3295-579b-becd-d2af755beb91",
+      "created": "2023-03-29T00:00:00.000Z",
+      "modified": "2023-03-29T00:00:00.000Z",
+      "name": "libffmpeg.dylib",
+      "pattern": "[file:name = 'libffmpeg.dylib']",
       "pattern_type": "stix",
       "valid_from": "2023-03-29T00:00:00.000Z"
     },

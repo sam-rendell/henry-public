@@ -12,8 +12,68 @@
       "published": "2011-08-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--2248e8f1-c793-54f5-bb78-35963553e1ac",
+        "indicator--28466e85-f78a-5109-b3fd-b512af688d7f",
+        "indicator--7233a6ff-2c34-5e40-8778-53ecd0e15b3d",
+        "indicator--30accc4a-d35c-512e-ba38-e6310896e9d3",
+        "indicator--9dc7e553-d471-5803-ba8b-51527e18081c",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2248e8f1-c793-54f5-bb78-35963553e1ac",
+      "created": "2011-08-04T00:00:00.000Z",
+      "modified": "2011-08-04T00:00:00.000Z",
+      "name": "461884f1d41e9e0709b40ab2ce5afca7",
+      "pattern": "[file:hashes.MD5 = '461884f1d41e9e0709b40ab2ce5afca7']",
+      "pattern_type": "stix",
+      "valid_from": "2011-08-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28466e85-f78a-5109-b3fd-b512af688d7f",
+      "created": "2011-08-04T00:00:00.000Z",
+      "modified": "2011-08-04T00:00:00.000Z",
+      "name": "727c5a2c3db079351a79367a1d9eada072a8e19bce0a02eb680088e8eae9bd67",
+      "pattern": "[file:hashes.'SHA-256' = '727c5a2c3db079351a79367a1d9eada072a8e19bce0a02eb680088e8eae9bd67']",
+      "pattern_type": "stix",
+      "valid_from": "2011-08-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7233a6ff-2c34-5e40-8778-53ecd0e15b3d",
+      "created": "2011-08-04T00:00:00.000Z",
+      "modified": "2011-08-04T00:00:00.000Z",
+      "name": "74455d5e8f99272aec64bce106b1e8ff39a122a7d27d362a274af31ab5a4fb1e",
+      "pattern": "[file:hashes.'SHA-256' = '74455d5e8f99272aec64bce106b1e8ff39a122a7d27d362a274af31ab5a4fb1e']",
+      "pattern_type": "stix",
+      "valid_from": "2011-08-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30accc4a-d35c-512e-ba38-e6310896e9d3",
+      "created": "2011-08-04T00:00:00.000Z",
+      "modified": "2011-08-04T00:00:00.000Z",
+      "name": "e3d8ce21bff2dd1882da2775e88a9935",
+      "pattern": "[file:hashes.MD5 = 'e3d8ce21bff2dd1882da2775e88a9935']",
+      "pattern_type": "stix",
+      "valid_from": "2011-08-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9dc7e553-d471-5803-ba8b-51527e18081c",
+      "created": "2011-08-04T00:00:00.000Z",
+      "modified": "2011-08-04T00:00:00.000Z",
+      "name": "nateon.duamlive.com",
+      "pattern": "[domain-name:value = 'nateon.duamlive.com']",
+      "pattern_type": "stix",
+      "valid_from": "2011-08-04T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

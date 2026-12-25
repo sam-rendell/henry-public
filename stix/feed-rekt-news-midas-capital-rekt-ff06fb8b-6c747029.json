@@ -11,7 +11,32 @@
       "name": "Rekt - Midas Capital - REKT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--764e93dc-6a07-54ef-acf3-e4c1f19548ad" ]
+      "object_refs": [
+        "indicator--68515bb7-0681-5ea4-afc8-e0d2e3a3bfa5",
+        "indicator--1781a6d9-7e2a-5f68-92d2-1f7222948ab4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68515bb7-0681-5ea4-afc8-e0d2e3a3bfa5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x1863b74778cf5e1c9c482a1cdc2351362bd08611",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1863b74778cf5e1c9c482a1cdc2351362bd08611']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1781a6d9-7e2a-5f68-92d2-1f7222948ab4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x5bca7ddf1bcccb2ee8e46c56bfc9d3cdc77262bc",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x5bca7ddf1bcccb2ee8e46c56bfc9d3cdc77262bc']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

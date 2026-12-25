@@ -13,7 +13,10 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--8fb25449-41ab-5d2e-9879-899679aee368",
+        "indicator--ee5ade24-641f-5fc8-8333-47a94cf7e7b2",
         "indicator--7dcf8528-dfc9-5c02-935c-90cc75dbf8c6",
+        "indicator--6498e17b-1000-5cbe-90fc-46c31c079f44",
+        "indicator--06760408-f898-5312-b961-d8adb3ea4614",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
@@ -32,11 +35,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ee5ade24-641f-5fc8-8333-47a94cf7e7b2",
+      "created": "2019-12-06T00:00:00.000Z",
+      "modified": "2019-12-06T00:00:00.000Z",
+      "name": "UnionCryptoTrader.dmg",
+      "pattern": "[file:name = 'UnionCryptoTrader.dmg']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--7dcf8528-dfc9-5c02-935c-90cc75dbf8c6",
       "created": "2019-12-06T00:00:00.000Z",
       "modified": "2019-12-06T00:00:00.000Z",
       "name": "unioncrypto.vip",
       "pattern": "[domain-name:value = 'unioncrypto.vip']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6498e17b-1000-5cbe-90fc-46c31c079f44",
+      "created": "2019-12-06T00:00:00.000Z",
+      "modified": "2019-12-06T00:00:00.000Z",
+      "name": "unioncryptoupdater",
+      "pattern": "[file:name = 'unioncryptoupdater']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06760408-f898-5312-b961-d8adb3ea4614",
+      "created": "2019-12-06T00:00:00.000Z",
+      "modified": "2019-12-06T00:00:00.000Z",
+      "name": "vip.unioncrypto.plist",
+      "pattern": "[file:name = 'vip.unioncrypto.plist']",
       "pattern_type": "stix",
       "valid_from": "2019-12-06T00:00:00.000Z"
     },

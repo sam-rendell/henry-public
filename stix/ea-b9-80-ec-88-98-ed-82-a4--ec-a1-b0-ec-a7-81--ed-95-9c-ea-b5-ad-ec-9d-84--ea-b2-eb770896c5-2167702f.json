@@ -13,6 +13,9 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--e3c9c467-0e0c-5526-b09d-1445c7e23b6d",
+        "indicator--54e2b7a1-e885-5db5-b0e6-b9e6ce368c31",
+        "indicator--04d59b3b-71a3-5165-9757-255cdc6f9682",
+        "indicator--14be7829-4898-52fd-abb2-562683888796",
         "indicator--3be34aae-5547-5614-940c-8c052e78bedc",
         "indicator--8ae9e883-0217-5c5a-8c87-bbf409e5e2af",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
@@ -26,6 +29,39 @@
       "modified": "2019-05-20T00:00:00.000Z",
       "name": "75892ed0a26593b90246c0856501a74e",
       "pattern": "[file:hashes.MD5 = '75892ed0a26593b90246c0856501a74e']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54e2b7a1-e885-5db5-b0e6-b9e6ce368c31",
+      "created": "2019-05-20T00:00:00.000Z",
+      "modified": "2019-05-20T00:00:00.000Z",
+      "name": "BIN0001.eps",
+      "pattern": "[file:name = 'BIN0001.eps']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04d59b3b-71a3-5165-9757-255cdc6f9682",
+      "created": "2019-05-20T00:00:00.000Z",
+      "modified": "2019-05-20T00:00:00.000Z",
+      "name": "GHOST419.down",
+      "pattern": "[file:name = 'GHOST419.down']",
+      "pattern_type": "stix",
+      "valid_from": "2019-05-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14be7829-4898-52fd-abb2-562683888796",
+      "created": "2019-05-20T00:00:00.000Z",
+      "modified": "2019-05-20T00:00:00.000Z",
+      "name": "SendMail.exe",
+      "pattern": "[file:name = 'SendMail.exe']",
       "pattern_type": "stix",
       "valid_from": "2019-05-20T00:00:00.000Z"
     },

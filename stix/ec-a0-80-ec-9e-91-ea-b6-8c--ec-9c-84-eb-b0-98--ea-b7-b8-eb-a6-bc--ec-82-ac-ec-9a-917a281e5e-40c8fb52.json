@@ -12,9 +12,22 @@
       "published": "2018-01-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0015a486-d1c7-533a-b3d2-3f5ad03486eb",
         "indicator--89dce585-69ac-56f7-bbc9-586416f4ba8c",
+        "indicator--8a9e6419-106b-5281-8033-d32ac8b5a60b",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0015a486-d1c7-533a-b3d2-3f5ad03486eb",
+      "created": "2018-01-18T00:00:00.000Z",
+      "modified": "2018-01-18T00:00:00.000Z",
+      "name": "laptop.exe",
+      "pattern": "[file:name = 'laptop.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-18T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +37,17 @@
       "modified": "2018-01-18T00:00:00.000Z",
       "name": "sd002@protonmail.com",
       "pattern": "[email-addr:value = 'sd002@protonmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a9e6419-106b-5281-8033-d32ac8b5a60b",
+      "created": "2018-01-18T00:00:00.000Z",
+      "modified": "2018-01-18T00:00:00.000Z",
+      "name": "xmr.pool.minergate.com",
+      "pattern": "[domain-name:value = 'xmr.pool.minergate.com']",
       "pattern_type": "stix",
       "valid_from": "2018-01-18T00:00:00.000Z"
     },

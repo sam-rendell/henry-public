@@ -11,7 +11,80 @@
       "name": "Looking for CVE-2023-43261 in the Real World | Blog | VulnCheck",
       "published": "2023-10-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9198dc15-0f7c-53a9-9717-c0974b72dec1" ]
+      "object_refs": [
+        "indicator--dd023bd3-0a6f-57e0-8bf0-a52fd3fb9c58",
+        "indicator--4349a3eb-63d2-55e7-8868-c675a510cbf2",
+        "indicator--3f755293-75ff-5d8a-9ea4-85cd2e68d22a",
+        "indicator--42dd3019-6605-5f59-9db0-ef0b1d598c46",
+        "indicator--89f6a1d3-aea7-5fdd-9dce-a6d51a558bf5",
+        "indicator--cbc11f0d-4b92-56a2-8760-6318a9252abe"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd023bd3-0a6f-57e0-8bf0-a52fd3fb9c58",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "103.83.144.161",
+      "pattern": "[ipv4-addr:value = '103.83.144.161']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4349a3eb-63d2-55e7-8868-c675a510cbf2",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "194.180.48.100",
+      "pattern": "[ipv4-addr:value = '194.180.48.100']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f755293-75ff-5d8a-9ea4-85cd2e68d22a",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "200.73.18.40",
+      "pattern": "[ipv4-addr:value = '200.73.18.40']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42dd3019-6605-5f59-9db0-ef0b1d598c46",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "5.61.39.232",
+      "pattern": "[ipv4-addr:value = '5.61.39.232']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89f6a1d3-aea7-5fdd-9dce-a6d51a558bf5",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "http://194.180.48.100/l.sh",
+      "pattern": "[url:value = 'http://194.180.48.100/l.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbc11f0d-4b92-56a2-8760-6318a9252abe",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "l.sh",
+      "pattern": "[file:name = 'l.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
     }
   ]
 }

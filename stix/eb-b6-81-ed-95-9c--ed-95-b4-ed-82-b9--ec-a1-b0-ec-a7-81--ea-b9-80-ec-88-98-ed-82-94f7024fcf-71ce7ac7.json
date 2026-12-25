@@ -12,7 +12,10 @@
       "published": "2021-09-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--76bcb7f1-4035-592e-87f8-ce3e753920d8",
+        "indicator--eb7c76e9-1e74-5588-9dee-3a312071e3a1",
         "indicator--123ecfae-883a-5dc8-b373-8f87438e03ab",
+        "indicator--c33aaa8e-8fa3-5019-adbe-8381e008ac86",
         "indicator--f8e29d9a-83f4-5137-9b5c-fe1987311938",
         "indicator--a0c81d36-3632-5f32-9edf-c09847bf568f",
         "indicator--736d30aa-c4ad-5646-9106-70e7368c360c",
@@ -27,11 +30,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--76bcb7f1-4035-592e-87f8-ce3e753920d8",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "104.128.239.70",
+      "pattern": "[ipv4-addr:value = '104.128.239.70']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb7c76e9-1e74-5588-9dee-3a312071e3a1",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "16b3487022b674040227afc8979ffedd2f70b67e",
+      "pattern": "[file:hashes.'SHA-1' = '16b3487022b674040227afc8979ffedd2f70b67e']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--123ecfae-883a-5dc8-b373-8f87438e03ab",
       "created": "2021-09-12T00:00:00.000Z",
       "modified": "2021-09-12T00:00:00.000Z",
       "name": "49.1.1.11",
       "pattern": "[ipv4-addr:value = '49.1.1.11']",
+      "pattern_type": "stix",
+      "valid_from": "2021-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c33aaa8e-8fa3-5019-adbe-8381e008ac86",
+      "created": "2021-09-12T00:00:00.000Z",
+      "modified": "2021-09-12T00:00:00.000Z",
+      "name": "4bcf16f3cf0dd24b88d4cae20d997343638e166d3758b4b39fdb00c1f5ca36675899aa32ef6cf346895e334f0d810a8649382a6581fa7f7cde01450272a763ba",
+      "pattern": "[file:hashes.'SHA-512' = '4bcf16f3cf0dd24b88d4cae20d997343638e166d3758b4b39fdb00c1f5ca36675899aa32ef6cf346895e334f0d810a8649382a6581fa7f7cde01450272a763ba']",
       "pattern_type": "stix",
       "valid_from": "2021-09-12T00:00:00.000Z"
     },

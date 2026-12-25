@@ -11,7 +11,128 @@
       "name": "Uniswap Has Lost The Plot | Micah Zoltu —",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d7ccb3d1-21c2-5ed2-82a8-96ded4eeab96" ]
+      "object_refs": [
+        "indicator--111b7e46-617c-598f-9d78-64fb66d199a6",
+        "indicator--fe3e0d87-d77f-56fb-861e-4b6aa7c7ad58",
+        "indicator--407ccfc7-e469-54ed-bc04-17cf2e55d77e",
+        "indicator--8ee41ab6-39e1-545c-836c-9c209609bcc9",
+        "indicator--8c5ae2b3-3da5-501f-8a9f-50df822e3c01",
+        "indicator--928ecce3-d6b7-5506-8270-0bc6b1c0a4e2",
+        "indicator--1400673e-4d25-535a-a10d-d05438b23b47",
+        "indicator--296ea718-2649-5278-a5e8-17046a748a04",
+        "indicator--a3fdeaf3-0f94-51c4-8af5-737ca006dd1d",
+        "indicator--f84e3cdf-3b45-5630-86bf-750172e41148"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--111b7e46-617c-598f-9d78-64fb66d199a6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "1-104-0.uniswap-uncensored.eth.limo",
+      "pattern": "[domain-name:value = '1-104-0.uniswap-uncensored.eth.limo']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe3e0d87-d77f-56fb-861e-4b6aa7c7ad58",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "1-104-1.uniswap-uncensored.eth.limo",
+      "pattern": "[domain-name:value = '1-104-1.uniswap-uncensored.eth.limo']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--407ccfc7-e469-54ed-bc04-17cf2e55d77e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "4-11-1.uniswap-uncensored.eth.limo",
+      "pattern": "[domain-name:value = '4-11-1.uniswap-uncensored.eth.limo']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ee41ab6-39e1-545c-836c-9c209609bcc9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "add.limo",
+      "pattern": "[domain-name:value = 'add.limo']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c5ae2b3-3da5-501f-8a9f-50df822e3c01",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://1-104-0.uniswap-uncensored.eth.limo/#/swap",
+      "pattern": "[url:value = 'https://1-104-0.uniswap-uncensored.eth.limo/#/swap']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--928ecce3-d6b7-5506-8270-0bc6b1c0a4e2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://1-104-0.uniswap-uncensored.eth.limo/#/swap?chain=mainnet",
+      "pattern": "[url:value = 'https://1-104-0.uniswap-uncensored.eth.limo/#/swap?chain=mainnet']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1400673e-4d25-535a-a10d-d05438b23b47",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://1-104-1.uniswap-uncensored.eth.limo",
+      "pattern": "[url:value = 'https://1-104-1.uniswap-uncensored.eth.limo']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--296ea718-2649-5278-a5e8-17046a748a04",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://1-104-1.uniswap-uncensored.eth.limo/#/swap?chain=mainnet",
+      "pattern": "[url:value = 'https://1-104-1.uniswap-uncensored.eth.limo/#/swap?chain=mainnet']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3fdeaf3-0f94-51c4-8af5-737ca006dd1d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://1.horswap.eth.limo",
+      "pattern": "[url:value = 'https://1.horswap.eth.limo']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f84e3cdf-3b45-5630-86bf-750172e41148",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://4-11-1.uniswap-uncensored.eth.limo/#/swap",
+      "pattern": "[url:value = 'https://4-11-1.uniswap-uncensored.eth.limo/#/swap']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

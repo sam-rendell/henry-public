@@ -11,7 +11,32 @@
       "name": "That's a lot of Single Points of Failure",
       "published": "2025-01-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9924309f-ae86-5e9f-88d9-ea95fd9b38d2" ]
+      "object_refs": [
+        "indicator--a9eef9db-7e44-5524-a5e3-c191e5ec8aad",
+        "indicator--3e5b5bf4-afd6-5361-a1d1-4cd8b8546845"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9eef9db-7e44-5524-a5e3-c191e5ec8aad",
+      "created": "2025-01-08T00:00:00.000Z",
+      "modified": "2025-01-08T00:00:00.000Z",
+      "name": "http://hyperliquid.xyz",
+      "pattern": "[url:value = 'http://hyperliquid.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e5b5bf4-afd6-5361-a1d1-4cd8b8546845",
+      "created": "2025-01-08T00:00:00.000Z",
+      "modified": "2025-01-08T00:00:00.000Z",
+      "name": "hyperliquid.xyz",
+      "pattern": "[domain-name:value = 'hyperliquid.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-08T00:00:00.000Z"
     }
   ]
 }

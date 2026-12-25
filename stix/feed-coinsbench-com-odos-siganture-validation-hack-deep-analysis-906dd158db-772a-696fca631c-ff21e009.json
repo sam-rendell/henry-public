@@ -11,7 +11,44 @@
       "name": "ODOS Signature Validation Hack Deep Analysis - CoinsBench",
       "published": "2025-03-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b3e3118c-93f5-5929-bb53-2d59499ab11a" ]
+      "object_refs": [
+        "indicator--846d0105-2b79-59c2-8ce1-93ca1a8366d7",
+        "indicator--c9fe6208-a312-5f2d-8f42-73827c1c32c8",
+        "indicator--04fbad0c-1d1c-560c-be7c-859b89721726"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--846d0105-2b79-59c2-8ce1-93ca1a8366d7",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "0x22a7da241a39f189a8aec269a6f11a238b6086fc",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x22a7da241a39f189a8aec269a6f11a238b6086fc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9fe6208-a312-5f2d-8f42-73827c1c32c8",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "0x4015d786e33c1842c3e4d27792098e4a3612fc0e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4015d786e33c1842c3e4d27792098e4a3612fc0e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04fbad0c-1d1c-560c-be7c-859b89721726",
+      "created": "2025-03-28T00:00:00.000Z",
+      "modified": "2025-03-28T00:00:00.000Z",
+      "name": "0xd10faa5b33ddb501b1dc6430896c966048271f2510ff9ed681dd6d510c5df9f6",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xd10faa5b33ddb501b1dc6430896c966048271f2510ff9ed681dd6d510c5df9f6']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-28T00:00:00.000Z"
     }
   ]
 }

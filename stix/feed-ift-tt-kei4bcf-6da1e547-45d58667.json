@@ -11,7 +11,44 @@
       "name": "RecordBreaker Stealer Distributed via Hacked YouTube Accounts",
       "published": "2023-04-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--538324d6-6161-5015-8507-69fb004dece6" ]
+      "object_refs": [
+        "indicator--81e96df8-a4b5-5f1c-9430-08093f70be77",
+        "indicator--8f6ef6af-b469-5412-bd39-b011993865ee",
+        "indicator--e720df31-c57b-5dbe-a6a1-2d0406966e84"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81e96df8-a4b5-5f1c-9430-08093f70be77",
+      "created": "2023-04-26T00:00:00.000Z",
+      "modified": "2023-04-26T00:00:00.000Z",
+      "name": "GUI_Modernista.exe",
+      "pattern": "[file:name = 'GUI_Modernista.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f6ef6af-b469-5412-bd39-b011993865ee",
+      "created": "2023-04-26T00:00:00.000Z",
+      "modified": "2023-04-26T00:00:00.000Z",
+      "name": "Launcher_S0FT-2O23.exe",
+      "pattern": "[file:name = 'Launcher_S0FT-2O23.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e720df31-c57b-5dbe-a6a1-2d0406966e84",
+      "created": "2023-04-26T00:00:00.000Z",
+      "modified": "2023-04-26T00:00:00.000Z",
+      "name": "vdcs.exe",
+      "pattern": "[file:name = 'vdcs.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-26T00:00:00.000Z"
     }
   ]
 }

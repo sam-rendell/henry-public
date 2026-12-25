@@ -11,7 +11,32 @@
       "name": "A stealthy threat uncovered: TeaBot on Google Play Store",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--129d59d2-476d-577a-bc07-ee4dd644f98d" ]
+      "object_refs": [
+        "indicator--f172fa81-6d8c-504a-a560-b3567037481b",
+        "indicator--76420636-5275-5b8f-a3d9-657a5419e62f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f172fa81-6d8c-504a-a560-b3567037481b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "1.apk",
+      "pattern": "[file:name = '1.apk']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76420636-5275-5b8f-a3d9-657a5419e62f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "rvkcc1.on",
+      "pattern": "[file:name = 'rvkcc1.on']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

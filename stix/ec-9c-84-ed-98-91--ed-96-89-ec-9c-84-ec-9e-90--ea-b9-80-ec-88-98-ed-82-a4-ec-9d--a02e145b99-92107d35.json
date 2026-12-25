@@ -14,6 +14,7 @@
       "object_refs": [
         "indicator--24200fa9-4a57-5472-8253-df1cd13ee56c",
         "indicator--14675d63-13b1-5ab1-a980-063c72fe2793",
+        "indicator--709580cb-4787-536a-a459-f2c77e06e42b",
         "indicator--ef13101e-4a44-5fbf-afa7-a51f856a1d16",
         "indicator--e4a28f40-4b65-537b-a456-a31171153c30",
         "indicator--95d0f06b-8d6e-5df4-9043-a5115db4dda5",
@@ -31,6 +32,8 @@
         "indicator--1814e53d-24c8-5206-99bf-2c6ceac7dc97",
         "indicator--93de75c8-6557-5796-898e-9fe2591dc08d",
         "indicator--d8cca7f3-0fa1-5a5d-a5aa-423a119faae8",
+        "indicator--4f97e1df-abb1-5d21-9331-aa206fe258cd",
+        "indicator--86188d48-2662-5348-b4cb-69433cd4f519",
         "indicator--8bc4675f-c626-50ec-9f49-7457656e16dc",
         "indicator--838bc78a-2cd4-514e-9845-4496b2bcea9f",
         "indicator--ae41bedc-1bab-5ef7-a8c1-689d2b7226c2",
@@ -46,7 +49,7 @@
         "indicator--976fe83c-aafb-5edd-b6a8-89d9a6f83bb2",
         "indicator--1b3becf9-ca05-51aa-aca0-87945a3bc876",
         "indicator--5cb0ef1a-f17b-5323-a762-96e84138931b",
-        "indicator--72fcee8f-fb71-5f8a-8090-7147a5ca8128",
+        "indicator--00a04ea5-1290-5f53-b06b-742ba32f76ce",
         "indicator--f5e8a767-e397-5492-8256-88c69ef26e67",
         "indicator--db11548e-90c9-58db-af1e-a734e3a9b853",
         "indicator--75828001-268f-5201-ae8a-af889a503be8",
@@ -84,6 +87,17 @@
       "modified": "2024-12-02T00:00:00.000Z",
       "name": "0def51118a28987a929ba26c7413da29",
       "pattern": "[file:hashes.MD5 = '0def51118a28987a929ba26c7413da29']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--709580cb-4787-536a-a459-f2c77e06e42b",
+      "created": "2024-12-02T00:00:00.000Z",
+      "modified": "2024-12-02T00:00:00.000Z",
+      "name": "1.doc",
+      "pattern": "[file:name = '1.doc']",
       "pattern_type": "stix",
       "valid_from": "2024-12-02T00:00:00.000Z"
     },
@@ -277,6 +291,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--4f97e1df-abb1-5d21-9331-aa206fe258cd",
+      "created": "2024-12-02T00:00:00.000Z",
+      "modified": "2024-12-02T00:00:00.000Z",
+      "name": "9c6f6db86b5ccdda884369c9c52dd8568733e126e6fe9c2350707bb6d59744a1",
+      "pattern": "[file:hashes.'SHA-256' = '9c6f6db86b5ccdda884369c9c52dd8568733e126e6fe9c2350707bb6d59744a1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86188d48-2662-5348-b4cb-69433cd4f519",
+      "created": "2024-12-02T00:00:00.000Z",
+      "modified": "2024-12-02T00:00:00.000Z",
+      "name": "Rjboi0.hta",
+      "pattern": "[file:name = 'Rjboi0.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8bc4675f-c626-50ec-9f49-7457656e16dc",
       "created": "2024-12-02T00:00:00.000Z",
       "modified": "2024-12-02T00:00:00.000Z",
@@ -442,11 +478,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--72fcee8f-fb71-5f8a-8090-7147a5ca8128",
+      "id": "indicator--00a04ea5-1290-5f53-b06b-742ba32f76ce",
       "created": "2024-12-02T00:00:00.000Z",
       "modified": "2024-12-02T00:00:00.000Z",
-      "name": "https://evangelia.edu/image/bin/rjboi0.hta",
-      "pattern": "[url:value = 'https://evangelia.edu/image/bin/rjboi0.hta']",
+      "name": "https://evangelia.edu/image/bin/Rjboi0.hta",
+      "pattern": "[url:value = 'https://evangelia.edu/image/bin/Rjboi0.hta']",
       "pattern_type": "stix",
       "valid_from": "2024-12-02T00:00:00.000Z"
     },

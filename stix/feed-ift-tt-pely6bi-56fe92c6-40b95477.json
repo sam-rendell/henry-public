@@ -11,7 +11,44 @@
       "name": "CRLF-Powered Desync Attacks: Beheading HTTP Streams",
       "published": "2026-08-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ec8a15a8-2e3f-54a6-9f78-54f9a1e89157" ]
+      "object_refs": [
+        "indicator--bbbe006d-0942-58bf-b171-dd5a1d3a6424",
+        "indicator--831cb5c2-0e4a-55a3-b46c-1cec4425bb1d",
+        "indicator--7af51c4f-5f02-5100-a22e-fe4737001ef3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bbbe006d-0942-58bf-b171-dd5a1d3a6424",
+      "created": "2026-08-05T00:00:00.000Z",
+      "modified": "2026-08-05T00:00:00.000Z",
+      "name": "atk.cc",
+      "pattern": "[domain-name:value = 'atk.cc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--831cb5c2-0e4a-55a3-b46c-1cec4425bb1d",
+      "created": "2026-08-05T00:00:00.000Z",
+      "modified": "2026-08-05T00:00:00.000Z",
+      "name": "https://attacker.com/xss.js?nocache",
+      "pattern": "[url:value = 'https://attacker.com/xss.js?nocache']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7af51c4f-5f02-5100-a22e-fe4737001ef3",
+      "created": "2026-08-05T00:00:00.000Z",
+      "modified": "2026-08-05T00:00:00.000Z",
+      "name": "t0x@atk.cc",
+      "pattern": "[email-addr:value = 't0x@atk.cc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-05T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,68 @@
       "name": "Cursed tapes: Exploiting the EvilVideo vulnerability on Telegram for Android",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--5a4eaa15-8698-50fc-b25a-f0afcf99f4a4" ]
+      "object_refs": [
+        "indicator--cd782c93-16ee-54a0-a4b8-fa5c38032e4b",
+        "indicator--1eae223f-4286-56f0-a64c-87504054fb51",
+        "indicator--0b9810e8-a99d-5535-8d20-1bb3a60cf6ae",
+        "indicator--d1278999-642c-53c1-9083-d52013a0a69f",
+        "indicator--0cca992c-91db-527f-8e85-9780fad62ec2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd782c93-16ee-54a0-a4b8-fa5c38032e4b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "183.83.172.232",
+      "pattern": "[ipv4-addr:value = '183.83.172.232']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1eae223f-4286-56f0-a64c-87504054fb51",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Teating.apk",
+      "pattern": "[file:name = 'Teating.apk']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b9810e8-a99d-5535-8d20-1bb3a60cf6ae",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Teating.apk.mp4",
+      "pattern": "[file:name = 'Teating.apk.mp4']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1278999-642c-53c1-9083-d52013a0a69f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Teating.mp4",
+      "pattern": "[file:name = 'Teating.mp4']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0cca992c-91db-527f-8e85-9780fad62ec2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "f159886dcf9021f41eaa2b0641a758c4f0c4033d",
+      "pattern": "[file:hashes.'SHA-1' = 'f159886dcf9021f41eaa2b0641a758c4f0c4033d']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

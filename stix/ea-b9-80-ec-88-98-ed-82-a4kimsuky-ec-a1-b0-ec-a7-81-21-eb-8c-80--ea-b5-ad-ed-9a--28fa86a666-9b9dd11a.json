@@ -12,18 +12,31 @@
       "published": "2020-04-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--59806083-df5e-5421-9953-8818bf68920d",
         "indicator--35f39225-ebbc-5866-8f35-04e037f3917e",
         "indicator--82bbf28c-2c7f-5d62-9d98-110a68676f52",
         "indicator--03c72e78-2598-534e-9fc5-3e2cbf33b11c",
         "indicator--b31ad30b-701f-5fdc-93e5-134c4fd1b022",
+        "indicator--25353929-d992-5e23-be43-a0ab73567125",
         "indicator--535743cf-d8f3-50d4-9641-b814f996f874",
         "indicator--4c043313-e1dd-50f5-bbed-00b5cda6102a",
         "indicator--833d866f-d8f9-5314-a672-38568e1b5077",
         "indicator--44516b52-44ed-52f7-beb1-66f5b8909957",
-        "indicator--e29a6413-7e79-57ed-9b9b-e6d2097e77d2",
+        "indicator--1913591a-a33b-5a97-9d80-35c96242a23b",
         "indicator--414daf0e-eb2a-5207-8982-1eaada2ae763",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--59806083-df5e-5421-9953-8818bf68920d",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": ".NETFramework4.xml",
+      "pattern": "[file:name = '.NETFramework4.xml']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -66,6 +79,17 @@
       "modified": "2020-04-10T00:00:00.000Z",
       "name": "http://saemaeul.mireene.com/skin/board/basic/bin/report.php",
       "pattern": "[url:value = 'http://saemaeul.mireene.com/skin/board/basic/bin/report.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25353929-d992-5e23-be43-a0ab73567125",
+      "created": "2020-04-10T00:00:00.000Z",
+      "modified": "2020-04-10T00:00:00.000Z",
+      "name": "http://saemaeul.mireene.com/skin/visit",
+      "pattern": "[url:value = 'http://saemaeul.mireene.com/skin/visit']",
       "pattern_type": "stix",
       "valid_from": "2020-04-10T00:00:00.000Z"
     },
@@ -116,11 +140,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e29a6413-7e79-57ed-9b9b-e6d2097e77d2",
+      "id": "indicator--1913591a-a33b-5a97-9d80-35c96242a23b",
       "created": "2020-04-10T00:00:00.000Z",
       "modified": "2020-04-10T00:00:00.000Z",
-      "name": "http://schemas.openxmlformats.org/officedocument/2006/relationships/attachedtemplate",
-      "pattern": "[url:value = 'http://schemas.openxmlformats.org/officedocument/2006/relationships/attachedtemplate']",
+      "name": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/attachedTemplate",
+      "pattern": "[url:value = 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/attachedTemplate']",
       "pattern_type": "stix",
       "valid_from": "2020-04-10T00:00:00.000Z"
     },

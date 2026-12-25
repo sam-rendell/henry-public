@@ -11,7 +11,56 @@
       "name": "MayaScan — Maya Protocol Block Explorer",
       "published": "2026-08-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--fd07f926-e616-5ea6-8c1a-35fb18d07a95" ]
+      "object_refs": [
+        "indicator--7e2888a2-a354-5313-bca7-217163eaae5f",
+        "indicator--bfa9ed3c-3a6c-516d-84f3-d45f26f4adc0",
+        "indicator--d747e790-a92d-52fe-9542-d14f4bb5f167",
+        "indicator--13efe508-31cf-5be1-95b1-5ff8b695a025"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e2888a2-a354-5313-bca7-217163eaae5f",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "0x6c71dcc5ad12ddce2ad8562037c2fdb72bef2d9c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x6c71dcc5ad12ddce2ad8562037c2fdb72bef2d9c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bfa9ed3c-3a6c-516d-84f3-d45f26f4adc0",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "0xa2f246f82995cbcca8ed0d9f251383881a5e423e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa2f246f82995cbcca8ed0d9f251383881a5e423e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d747e790-a92d-52fe-9542-d14f4bb5f167",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "0xffddad2ff7022680f4b94556417f9cb18d41d7f2",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xffddad2ff7022680f4b94556417f9cb18d41d7f2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13efe508-31cf-5be1-95b1-5ff8b695a025",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "516ba14d6976ec7b8a3087e1c52b195433ef0f9d85f4b9520675bc4feb99e9b7",
+      "pattern": "[file:hashes.'SHA-256' = '516ba14d6976ec7b8a3087e1c52b195433ef0f9d85f4b9520675bc4feb99e9b7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
     }
   ]
 }

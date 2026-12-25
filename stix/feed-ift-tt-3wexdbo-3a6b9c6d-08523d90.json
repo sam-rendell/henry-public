@@ -11,7 +11,200 @@
       "name": "Phylum Discovers Aggressive Attack on PyPI Attempting to Deliver Rust Executable",
       "published": "2023-02-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--825ed869-4cce-5374-bfc7-480a3fd9e4d6" ]
+      "object_refs": [
+        "indicator--7537f471-a8f5-5983-91e7-e73701e85f56",
+        "indicator--94febf4a-61f3-553c-8861-3e1169b5155a",
+        "indicator--3d5dc6d5-6940-5433-bfcd-0de4da87aec6",
+        "indicator--73921188-e70e-5ab8-8662-17fe563d296d",
+        "indicator--c67d468d-5ed4-5b44-907b-e70661c0c365",
+        "indicator--38fd669c-eaf4-5ac2-8ffc-552a90eac2b1",
+        "indicator--d0add7ca-725d-5ef7-9028-70b98faf794f",
+        "indicator--6cd21433-6d51-5b5c-b60b-33d0a5947a71",
+        "indicator--25f3fb6e-8c00-58d8-bd75-97b676af0f30",
+        "indicator--eba6a5e9-3c9f-5322-8db5-47a05c637f4c",
+        "indicator--3e490c21-9439-548f-9a1d-33de728e4a38",
+        "indicator--481e73df-15c6-5cd0-9a03-4f7352ae8ad8",
+        "indicator--e8b00007-cda6-571a-b3dd-5d89dfaa48db",
+        "indicator--c5e1c6e0-a3e0-569c-959f-b39fc1de3005",
+        "indicator--ae5c2e08-e899-5c82-9372-a6b37f739909",
+        "indicator--02e090cd-868b-5196-84d8-9c202c83285c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7537f471-a8f5-5983-91e7-e73701e85f56",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "4448.exe",
+      "pattern": "[file:name = '4448.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94febf4a-61f3-553c-8861-3e1169b5155a",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "8713178131b9c12b07a5c702b6119be4d314bc216aed574ac4a8cd6d7b7fe063",
+      "pattern": "[file:hashes.'SHA-256' = '8713178131b9c12b07a5c702b6119be4d314bc216aed574ac4a8cd6d7b7fe063']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d5dc6d5-6940-5433-bfcd-0de4da87aec6",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "8ab8ddfa3f61334cf9386b62aea3a761852b3d785d9f21b8a638cc42b0af7afd",
+      "pattern": "[file:hashes.'SHA-256' = '8ab8ddfa3f61334cf9386b62aea3a761852b3d785d9f21b8a638cc42b0af7afd']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73921188-e70e-5ab8-8662-17fe563d296d",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "9738bc959696164a4a55e5ebf185de7d8e1cf37f1cd982cbe95d8f2a6662d3c8",
+      "pattern": "[file:hashes.'SHA-256' = '9738bc959696164a4a55e5ebf185de7d8e1cf37f1cd982cbe95d8f2a6662d3c8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c67d468d-5ed4-5b44-907b-e70661c0c365",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "9787.exe",
+      "pattern": "[file:name = '9787.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38fd669c-eaf4-5ac2-8ffc-552a90eac2b1",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "Esquele.exe",
+      "pattern": "[file:name = 'Esquele.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0add7ca-725d-5ef7-9028-70b98faf794f",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "NvidiaLTD.exe",
+      "pattern": "[file:name = 'NvidiaLTD.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6cd21433-6d51-5b5c-b60b-33d0a5947a71",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "Oxzy.exe",
+      "pattern": "[file:name = 'Oxzy.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25f3fb6e-8c00-58d8-bd75-97b676af0f30",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "Update.vbs",
+      "pattern": "[file:name = 'Update.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eba6a5e9-3c9f-5322-8db5-47a05c637f4c",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "WindowsCache.exe",
+      "pattern": "[file:name = 'WindowsCache.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e490c21-9439-548f-9a1d-33de728e4a38",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "bdef8d97c8590d4b655fa350e3a0a6f07f34dcd153ed60c0d2edf864a97012d3",
+      "pattern": "[file:hashes.'SHA-256' = 'bdef8d97c8590d4b655fa350e3a0a6f07f34dcd153ed60c0d2edf864a97012d3']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--481e73df-15c6-5cd0-9a03-4f7352ae8ad8",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "e63facb4fc6afd61d4fe681481c4528424930f46bd53ba2555c498943e569063",
+      "pattern": "[file:hashes.'SHA-256' = 'e63facb4fc6afd61d4fe681481c4528424930f46bd53ba2555c498943e569063']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8b00007-cda6-571a-b3dd-5d89dfaa48db",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "https://dl.dropbox.com/s/mkd3enun97s8zag/Oxzy.exe",
+      "pattern": "[url:value = 'https://dl.dropbox.com/s/mkd3enun97s8zag/Oxzy.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5e1c6e0-a3e0-569c-959f-b39fc1de3005",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "https://dl.dropbox.com/s/safqez76opk5ass/EsqueleStealer.exe",
+      "pattern": "[url:value = 'https://dl.dropbox.com/s/safqez76opk5ass/EsqueleStealer.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae5c2e08-e899-5c82-9372-a6b37f739909",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "https://dl.dropbox.com/s/szgnyt9zbub0qmv/Esquele.exe",
+      "pattern": "[url:value = 'https://dl.dropbox.com/s/szgnyt9zbub0qmv/Esquele.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02e090cd-868b-5196-84d8-9c202c83285c",
+      "created": "2023-02-24T00:00:00.000Z",
+      "modified": "2023-02-24T00:00:00.000Z",
+      "name": "tahg",
+      "pattern": "[file:name = 'tahg']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-24T00:00:00.000Z"
     }
   ]
 }

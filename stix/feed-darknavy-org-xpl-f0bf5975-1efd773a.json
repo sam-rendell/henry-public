@@ -11,7 +11,32 @@
       "name": "XPL",
       "published": "2026-01-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c7534abc-cf03-53c1-8131-0eb06902e25d" ]
+      "object_refs": [
+        "indicator--ad8ba56e-a3b5-59b2-b099-481145d6d745",
+        "indicator--e6c2a738-2c80-5b7d-a781-ea6a07110a6e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad8ba56e-a3b5-59b2-b099-481145d6d745",
+      "created": "2026-01-28T00:00:00.000Z",
+      "modified": "2026-01-28T00:00:00.000Z",
+      "name": "0x80bd723dc38a07952db40c1c2a45084714399bd9",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x80bd723dc38a07952db40c1c2a45084714399bd9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e6c2a738-2c80-5b7d-a781-ea6a07110a6e",
+      "created": "2026-01-28T00:00:00.000Z",
+      "modified": "2026-01-28T00:00:00.000Z",
+      "name": "0x9df9a1d108ee9c667070514b9a238b724a86094f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9df9a1d108ee9c667070514b9a238b724a86094f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-28T00:00:00.000Z"
     }
   ]
 }

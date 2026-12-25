@@ -12,9 +12,93 @@
       "published": "2016-08-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ef89fadb-a120-579d-b502-925708443255",
+        "indicator--5546d126-dfff-5875-9c46-70aea43aecc5",
+        "indicator--e81327d1-359d-58b6-bd51-c3fcc05c26f3",
+        "indicator--ae67a723-743f-5dff-9e66-5afcfc46b5d7",
+        "indicator--cc169667-16ba-50cc-b26a-5f755379b17c",
+        "indicator--5d61dc13-b7f0-5cc1-8594-ee5beb95d43a",
+        "indicator--11c76345-1712-550c-b2c7-258110d96381",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef89fadb-a120-579d-b502-925708443255",
+      "created": "2016-08-25T00:00:00.000Z",
+      "modified": "2016-08-25T00:00:00.000Z",
+      "name": "196.202.103.174",
+      "pattern": "[ipv4-addr:value = '196.202.103.174']",
+      "pattern_type": "stix",
+      "valid_from": "2016-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5546d126-dfff-5875-9c46-70aea43aecc5",
+      "created": "2016-08-25T00:00:00.000Z",
+      "modified": "2016-08-25T00:00:00.000Z",
+      "name": "evtdiag.exe",
+      "pattern": "[file:name = 'evtdiag.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2016-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e81327d1-359d-58b6-bd51-c3fcc05c26f3",
+      "created": "2016-08-25T00:00:00.000Z",
+      "modified": "2016-08-25T00:00:00.000Z",
+      "name": "evtsys.exe",
+      "pattern": "[file:name = 'evtsys.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2016-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae67a723-743f-5dff-9e66-5afcfc46b5d7",
+      "created": "2016-08-25T00:00:00.000Z",
+      "modified": "2016-08-25T00:00:00.000Z",
+      "name": "gpca.dat",
+      "pattern": "[file:name = 'gpca.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2016-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc169667-16ba-50cc-b26a-5f755379b17c",
+      "created": "2016-08-25T00:00:00.000Z",
+      "modified": "2016-08-25T00:00:00.000Z",
+      "name": "liboradb.dll",
+      "pattern": "[file:name = 'liboradb.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2016-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d61dc13-b7f0-5cc1-8594-ee5beb95d43a",
+      "created": "2016-08-25T00:00:00.000Z",
+      "modified": "2016-08-25T00:00:00.000Z",
+      "name": "nroff.exe",
+      "pattern": "[file:name = 'nroff.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2016-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11c76345-1712-550c-b2c7-258110d96381",
+      "created": "2016-08-25T00:00:00.000Z",
+      "modified": "2016-08-25T00:00:00.000Z",
+      "name": "rnoff.exe",
+      "pattern": "[file:name = 'rnoff.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2016-08-25T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

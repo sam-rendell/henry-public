@@ -12,8 +12,44 @@
       "published": "2022-07-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ae14d984-ae51-57f9-8eb4-706212764a5b",
+        "indicator--36335795-64fe-5d99-aa09-bd298f545c03",
+        "indicator--74ea22a9-73be-51d3-8eb3-a6a568f418d1",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae14d984-ae51-57f9-8eb4-706212764a5b",
+      "created": "2022-07-14T00:00:00.000Z",
+      "modified": "2022-07-14T00:00:00.000Z",
+      "name": "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0d043128146654c7683fbf30ac98d7b2285ded00']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36335795-64fe-5d99-aa09-bd298f545c03",
+      "created": "2022-07-14T00:00:00.000Z",
+      "modified": "2022-07-14T00:00:00.000Z",
+      "name": "0xa4eda32985503e91dd02c31222a5e53a6a40f55129ec86c716d6446a7186b426",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xa4eda32985503e91dd02c31222a5e53a6a40f55129ec86c716d6446a7186b426']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74ea22a9-73be-51d3-8eb3-a6a568f418d1",
+      "created": "2022-07-14T00:00:00.000Z",
+      "modified": "2022-07-14T00:00:00.000Z",
+      "name": "0xd6ddd996b2d5b7db22306654fd548ba2a58693ac",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xd6ddd996b2d5b7db22306654fd548ba2a58693ac']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-14T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

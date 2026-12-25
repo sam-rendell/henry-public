@@ -14,10 +14,14 @@
       "object_refs": [
         "indicator--c37522e4-2586-5110-9ca8-513510c19bea",
         "indicator--797351c3-c914-51d2-b805-ed90923f44d3",
+        "indicator--deb55481-35f2-588f-a4e8-3f339a405136",
         "indicator--94b52e73-fe3d-56a5-904b-e9e065984a83",
         "indicator--5136fd1c-b06c-5166-a228-cc18478ef62a",
         "indicator--3f081fd0-3963-51bb-bf5c-71b3d52dbe83",
+        "indicator--efa7ad14-1562-5a1d-8132-05415a601a01",
         "indicator--3d983c34-e6f2-5dde-9cbc-a4b65f08534a",
+        "indicator--1994adeb-5511-59f4-99ba-c652a23a88b2",
+        "indicator--14a853ae-f5fc-540d-b414-ab540eac2b42",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -40,6 +44,17 @@
       "modified": "2022-07-08T00:00:00.000Z",
       "name": "9ac572bdca96a833a40edcaa91e04c2b",
       "pattern": "[file:hashes.MD5 = '9ac572bdca96a833a40edcaa91e04c2b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--deb55481-35f2-588f-a4e8-3f339a405136",
+      "created": "2022-07-08T00:00:00.000Z",
+      "modified": "2022-07-08T00:00:00.000Z",
+      "name": "AutoUpdate.dll",
+      "pattern": "[file:name = 'AutoUpdate.dll']",
       "pattern_type": "stix",
       "valid_from": "2022-07-08T00:00:00.000Z"
     },
@@ -79,11 +94,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--efa7ad14-1562-5a1d-8132-05415a601a01",
+      "created": "2022-07-08T00:00:00.000Z",
+      "modified": "2022-07-08T00:00:00.000Z",
+      "name": "http://fedra.p-e.kr",
+      "pattern": "[url:value = 'http://fedra.p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--3d983c34-e6f2-5dde-9cbc-a4b65f08534a",
       "created": "2022-07-08T00:00:00.000Z",
       "modified": "2022-07-08T00:00:00.000Z",
       "name": "leomin.dothome.co.kr",
       "pattern": "[domain-name:value = 'leomin.dothome.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1994adeb-5511-59f4-99ba-c652a23a88b2",
+      "created": "2022-07-08T00:00:00.000Z",
+      "modified": "2022-07-08T00:00:00.000Z",
+      "name": "wmi-ui-de59072f.db",
+      "pattern": "[file:name = 'wmi-ui-de59072f.db']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14a853ae-f5fc-540d-b414-ab540eac2b42",
+      "created": "2022-07-08T00:00:00.000Z",
+      "modified": "2022-07-08T00:00:00.000Z",
+      "name": "wmi-ui-e101ad46.db",
+      "pattern": "[file:name = 'wmi-ui-e101ad46.db']",
       "pattern_type": "stix",
       "valid_from": "2022-07-08T00:00:00.000Z"
     },

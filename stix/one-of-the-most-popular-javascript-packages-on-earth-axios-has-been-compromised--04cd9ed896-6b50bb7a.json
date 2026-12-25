@@ -13,10 +13,14 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--88374b0c-2e81-5af4-acfd-2aa3a0e87e03",
+        "indicator--77275657-bd6f-59a1-b959-693e0a4e24f0",
         "indicator--695dcfce-8d6c-5759-bc23-f1e10ae81e2c",
         "indicator--0db5a78d-87bf-5695-9184-f909810d4159",
         "indicator--66666eb1-f97b-5aa4-994e-b8991866ad5d",
+        "indicator--712e9e62-5af0-5824-86bf-22c32cc141c7",
         "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
+        "indicator--1890bd3b-5e42-56a4-b1da-852a29e971b3",
+        "indicator--2d5cabdf-c328-53f9-8d5f-2fefb5828cb8",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
       ]
     },
@@ -28,6 +32,17 @@
       "modified": "2026-03-31T00:00:00.000Z",
       "name": "142.11.206.73",
       "pattern": "[ipv4-addr:value = '142.11.206.73']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77275657-bd6f-59a1-b959-693e0a4e24f0",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "http://packages.npm.org/product",
+      "pattern": "[url:value = 'http://packages.npm.org/product']",
       "pattern_type": "stix",
       "valid_from": "2026-03-31T00:00:00.000Z"
     },
@@ -67,11 +82,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--712e9e62-5af0-5824-86bf-22c32cc141c7",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "package.md",
+      "pattern": "[file:name = 'package.md']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--41f24d15-0526-542c-aa2e-8aae186397c9",
       "created": "2026-03-31T00:00:00.000Z",
       "modified": "2026-03-31T00:00:00.000Z",
       "name": "sfrclak.com",
       "pattern": "[domain-name:value = 'sfrclak.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1890bd3b-5e42-56a4-b1da-852a29e971b3",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "stage2-product0-macos.bin",
+      "pattern": "[file:name = 'stage2-product0-macos.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d5cabdf-c328-53f9-8d5f-2fefb5828cb8",
+      "created": "2026-03-31T00:00:00.000Z",
+      "modified": "2026-03-31T00:00:00.000Z",
+      "name": "system.bat",
+      "pattern": "[file:name = 'system.bat']",
       "pattern_type": "stix",
       "valid_from": "2026-03-31T00:00:00.000Z"
     },

@@ -11,7 +11,92 @@
       "name": "Trust Wallet's Fomo3D Summer: Fresh Discovery of Low Entropy Flaw From 2018",
       "published": "2024-01-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--09413325-b9df-5bd0-8768-ce005a7f5b1e" ]
+      "object_refs": [
+        "indicator--48e67ca9-b30d-5307-bb72-b6e60677161b",
+        "indicator--48a9e33c-82c5-5981-82f0-14869817a6eb",
+        "indicator--64630ba9-a858-5f94-a36e-6a89bd1cb5aa",
+        "indicator--82bf3fc9-765e-5566-87cb-d0d36b826214",
+        "indicator--7e916af1-d7dc-5f34-8758-dc81e8c377f8",
+        "indicator--3804e834-cdae-55ca-bb85-89b9e1a145cc",
+        "indicator--675f2404-c9de-5555-8703-eba77abfc28c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48e67ca9-b30d-5307-bb72-b6e60677161b",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "0c716fdc4b04a91e4cdb274c96aef45952f7e354",
+      "pattern": "[file:hashes.'SHA-1' = '0c716fdc4b04a91e4cdb274c96aef45952f7e354']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48a9e33c-82c5-5981-82f0-14869817a6eb",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "0xaa8b55e21ef3df5f15adf4d0f49d3bfa854e9125",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xaa8b55e21ef3df5f15adf4d0f49d3bfa854e9125']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--64630ba9-a858-5f94-a36e-6a89bd1cb5aa",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "11ef918a089e25580fd8fa0c14a7b62a338cb2db",
+      "pattern": "[file:hashes.'SHA-1' = '11ef918a089e25580fd8fa0c14a7b62a338cb2db']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82bf3fc9-765e-5566-87cb-d0d36b826214",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "3cd6e8f647fbba8b5d8844fcd144365a086b629f",
+      "pattern": "[file:hashes.'SHA-1' = '3cd6e8f647fbba8b5d8844fcd144365a086b629f']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e916af1-d7dc-5f34-8758-dc81e8c377f8",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "b23e468d462a9556006552b1d610f6bfb300c52a",
+      "pattern": "[file:hashes.'SHA-1' = 'b23e468d462a9556006552b1d610f6bfb300c52a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3804e834-cdae-55ca-bb85-89b9e1a145cc",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "e8686eb9dd993dfe5f96236edad847362c21fc5c",
+      "pattern": "[file:hashes.'SHA-1' = 'e8686eb9dd993dfe5f96236edad847362c21fc5c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--675f2404-c9de-5555-8703-eba77abfc28c",
+      "created": "2024-01-19T00:00:00.000Z",
+      "modified": "2024-01-19T00:00:00.000Z",
+      "name": "eb94ba0bf728bfc8012729b99f5fc36e51256206",
+      "pattern": "[file:hashes.'SHA-1' = 'eb94ba0bf728bfc8012729b99f5fc36e51256206']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-19T00:00:00.000Z"
     }
   ]
 }

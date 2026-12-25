@@ -14,6 +14,9 @@
       "object_refs": [
         "indicator--d358ae9f-e27a-5994-8f50-b529b495dff3",
         "indicator--a1d1552c-9045-53e8-a4f1-5140922af7d1",
+        "indicator--ccd355a8-984c-5759-922c-aba8d1aad2a5",
+        "indicator--cfa6ac55-28ac-5667-a5fd-8326d3e382a4",
+        "indicator--e729acbd-9cfb-5516-b9eb-3864c1cc4f98",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -37,6 +40,39 @@
       "modified": "2025-05-08T00:00:00.000Z",
       "name": "815eabbaecd9b763d6c63f6a94c25ac0",
       "pattern": "[file:hashes.MD5 = '815eabbaecd9b763d6c63f6a94c25ac0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ccd355a8-984c-5759-922c-aba8d1aad2a5",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "advconf.dll",
+      "pattern": "[file:name = 'advconf.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfa6ac55-28ac-5667-a5fd-8326d3e382a4",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "e6c8eece308c5198bddb65a1f3527b3930c8b7c77d02bb58f6ffbfdbbfa8fdb2",
+      "pattern": "[file:hashes.'SHA-256' = 'e6c8eece308c5198bddb65a1f3527b3930c8b7c77d02bb58f6ffbfdbbfa8fdb2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e729acbd-9cfb-5516-b9eb-3864c1cc4f98",
+      "created": "2025-05-08T00:00:00.000Z",
+      "modified": "2025-05-08T00:00:00.000Z",
+      "name": "payload.bin",
+      "pattern": "[file:name = 'payload.bin']",
       "pattern_type": "stix",
       "valid_from": "2025-05-08T00:00:00.000Z"
     },

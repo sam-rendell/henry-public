@@ -11,7 +11,56 @@
       "name": "Actively exploited open redirect in Google Web Light",
       "published": "2024-02-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d1e0cc78-6aef-5f88-8ef4-ce5bf8b47f0c" ]
+      "object_refs": [
+        "indicator--a18e71e9-f00a-5a69-a1b7-9195d302631a",
+        "indicator--fa2d203a-254f-58b8-9bbb-15949b6e8350",
+        "indicator--05e9e0bf-d1dd-51d0-bd24-f0527f0958ee",
+        "indicator--8c1e1543-a119-5df5-b2e4-32cfcc137e15"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a18e71e9-f00a-5a69-a1b7-9195d302631a",
+      "created": "2024-02-26T00:00:00.000Z",
+      "modified": "2024-02-26T00:00:00.000Z",
+      "name": "googleweblight.com",
+      "pattern": "[domain-name:value = 'googleweblight.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa2d203a-254f-58b8-9bbb-15949b6e8350",
+      "created": "2024-02-26T00:00:00.000Z",
+      "modified": "2024-02-26T00:00:00.000Z",
+      "name": "http://googleweblight.com/i?u=hxxps://bafybeicrejl4lniju4uumll6zph6fbntlgnarnd22kyijwfqmcltj2icba.ipfs.cf-ipfs.com/webmail.html#[e-mail",
+      "pattern": "[url:value = 'http://googleweblight.com/i?u=hxxps://bafybeicrejl4lniju4uumll6zph6fbntlgnarnd22kyijwfqmcltj2icba.ipfs.cf-ipfs.com/webmail.html#[e-mail']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05e9e0bf-d1dd-51d0-bd24-f0527f0958ee",
+      "created": "2024-02-26T00:00:00.000Z",
+      "modified": "2024-02-26T00:00:00.000Z",
+      "name": "https://googleweblight.com/i?u=hxxps://cloudflare-ipfs.com/ipfs/bafybeifrl56eni6oixqpdknl6n2fcatl23jvefr4knsrbaut7opquzcyry/#[e-mail",
+      "pattern": "[url:value = 'https://googleweblight.com/i?u=hxxps://cloudflare-ipfs.com/ipfs/bafybeifrl56eni6oixqpdknl6n2fcatl23jvefr4knsrbaut7opquzcyry/#[e-mail']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c1e1543-a119-5df5-b2e4-32cfcc137e15",
+      "created": "2024-02-26T00:00:00.000Z",
+      "modified": "2024-02-26T00:00:00.000Z",
+      "name": "webmail.html",
+      "pattern": "[file:name = 'webmail.html']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-26T00:00:00.000Z"
     }
   ]
 }

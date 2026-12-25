@@ -17,19 +17,24 @@
         "indicator--103c66d5-f5f5-553b-adcb-0ffb510088fd",
         "indicator--5c589e41-2a7c-5f2e-8008-d656165075ea",
         "indicator--2d21b2a5-2442-5962-a310-1f4499b69477",
+        "indicator--6196f522-04ee-5c98-a5a5-ec35689e6bc6",
         "indicator--5fa92487-0f9b-5073-98e0-acba216086a7",
         "indicator--69334836-b3db-5d97-872e-132e07695a10",
+        "indicator--2a897ed2-a8fc-5694-8b6a-7a3d6084fda2",
+        "indicator--b14224f3-037f-5cfc-861e-a147644fd6e3",
         "indicator--50c572a7-5749-56a0-b61f-ffe6e528df32",
         "indicator--82c294ad-8e13-5043-afe7-570bab301f3a",
         "indicator--8452a938-8dec-58fb-bae8-360e1bfd7ffd",
         "indicator--887b3816-610e-5f9d-a02d-66bf5517a816",
         "indicator--0e98a624-f25b-576a-b4ef-9b432ad83716",
         "indicator--6a20580d-8277-5cbb-983a-0813bce55fa6",
+        "indicator--780cf6dc-452e-5daf-87e8-7f0685c353f6",
         "indicator--767c75b1-5d56-5f44-ac61-0c2822695c81",
         "indicator--2c6f87e0-3a74-578d-8137-58828c96993e",
         "indicator--b8ad485a-a5e5-5fda-a803-627f09517d9d",
         "indicator--905fa04f-0fbb-50a3-8b3e-faaa32b846c5",
         "indicator--375b996b-f910-567e-8417-c1899e3e1fee",
+        "indicator--7d39bff2-8e86-5acf-9410-71a8068c5ca1",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -91,6 +96,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--6196f522-04ee-5c98-a5a5-ec35689e6bc6",
+      "created": "2022-05-18T00:00:00.000Z",
+      "modified": "2022-05-18T00:00:00.000Z",
+      "name": "Roamingtemp",
+      "pattern": "[file:name = 'Roamingtemp']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5fa92487-0f9b-5073-98e0-acba216086a7",
       "created": "2022-05-18T00:00:00.000Z",
       "modified": "2022-05-18T00:00:00.000Z",
@@ -107,6 +123,28 @@
       "modified": "2022-05-18T00:00:00.000Z",
       "name": "d6730f10a839d128e94b5aa05d9fb1ec",
       "pattern": "[file:hashes.MD5 = 'd6730f10a839d128e94b5aa05d9fb1ec']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a897ed2-a8fc-5694-8b6a-7a3d6084fda2",
+      "created": "2022-05-18T00:00:00.000Z",
+      "modified": "2022-05-18T00:00:00.000Z",
+      "name": "e653d73e45833b6c",
+      "pattern": "[file:name = 'e653d73e45833b6c']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b14224f3-037f-5cfc-861e-a147644fd6e3",
+      "created": "2022-05-18T00:00:00.000Z",
+      "modified": "2022-05-18T00:00:00.000Z",
+      "name": "fc039584c78442fc827f5ef40ab725d7180431569a49b8d367bf0543242164e8",
+      "pattern": "[file:hashes.'SHA-256' = 'fc039584c78442fc827f5ef40ab725d7180431569a49b8d367bf0543242164e8']",
       "pattern_type": "stix",
       "valid_from": "2022-05-18T00:00:00.000Z"
     },
@@ -179,6 +217,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--780cf6dc-452e-5daf-87e8-7f0685c353f6",
+      "created": "2022-05-18T00:00:00.000Z",
+      "modified": "2022-05-18T00:00:00.000Z",
+      "name": "http://mc.pzs.kr/themes/mobile/images/about/temp/attach/http://mc.pzs.kr/themes/mobile/images/about/temp/upload",
+      "pattern": "[url:value = 'http://mc.pzs.kr/themes/mobile/images/about/temp/attach/http://mc.pzs.kr/themes/mobile/images/about/temp/upload']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--767c75b1-5d56-5f44-ac61-0c2822695c81",
       "created": "2022-05-18T00:00:00.000Z",
       "modified": "2022-05-18T00:00:00.000Z",
@@ -228,6 +277,17 @@
       "modified": "2022-05-18T00:00:00.000Z",
       "name": "http://mc.pzs.kr/themes/mobile/images/about/temp/upload/list.php?query=6",
       "pattern": "[url:value = 'http://mc.pzs.kr/themes/mobile/images/about/temp/upload/list.php?query=6']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d39bff2-8e86-5acf-9410-71a8068c5ca1",
+      "created": "2022-05-18T00:00:00.000Z",
+      "modified": "2022-05-18T00:00:00.000Z",
+      "name": "mc.pzs.kr",
+      "pattern": "[domain-name:value = 'mc.pzs.kr']",
       "pattern_type": "stix",
       "valid_from": "2022-05-18T00:00:00.000Z"
     },

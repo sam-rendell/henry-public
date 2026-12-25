@@ -12,10 +12,74 @@
       "published": "2019-09-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d15cd147-7f8a-5229-9202-7b1b426930c7",
+        "indicator--32be4e7d-8c9e-5a9b-aa46-674988a35174",
+        "indicator--2f42f8ff-2b9f-514d-ac49-9669b0095d81",
+        "indicator--fcd478b2-8c14-5521-89b4-4ebbe442da38",
+        "indicator--8a1c215d-3353-5363-bfef-ae63c06bbc1a",
         "indicator--300beea4-1263-5abd-91fb-bd913d4a021a",
+        "indicator--62781160-eb9c-539b-b017-cb6b6d1532eb",
+        "indicator--2ce418a9-ce44-5db6-870f-afc40af7625f",
+        "indicator--fb6910de-6818-5a11-8375-7ab1cdde5761",
         "indicator--5b89d39a-a6a0-58b0-9f87-8ea0003c7129",
-        "indicator--ec4b2d80-7946-5b92-9ca3-eef67f1e2e1c"
+        "indicator--ec4b2d80-7946-5b92-9ca3-eef67f1e2e1c",
+        "indicator--363d0f62-90ac-525f-a1b2-b81a6d68add2"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d15cd147-7f8a-5229-9202-7b1b426930c7",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "217.112.130.43",
+      "pattern": "[ipv4-addr:value = '217.112.130.43']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32be4e7d-8c9e-5a9b-aa46-674988a35174",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "89.34.237.113",
+      "pattern": "[ipv4-addr:value = '89.34.237.113']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f42f8ff-2b9f-514d-ac49-9669b0095d81",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "96.50.122.135",
+      "pattern": "[ipv4-addr:value = '96.50.122.135']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fcd478b2-8c14-5521-89b4-4ebbe442da38",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "972ac8e65721ea44af4612954803a5e803318365",
+      "pattern": "[file:hashes.'SHA-1' = '972ac8e65721ea44af4612954803a5e803318365']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a1c215d-3353-5363-bfef-ae63c06bbc1a",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "anonymousemail.me",
+      "pattern": "[domain-name:value = 'anonymousemail.me']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-30T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -25,6 +89,39 @@
       "modified": "2019-09-30T00:00:00.000Z",
       "name": "coinbroker.linkpc.net",
       "pattern": "[domain-name:value = 'coinbroker.linkpc.net']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--62781160-eb9c-539b-b017-cb6b6d1532eb",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "http://macintosh.linkpc.net:8080/mainls.cs\\",
+      "pattern": "[url:value = 'http://macintosh.linkpc.net:8080/mainls.cs\\\\']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ce418a9-ce44-5db6-870f-afc40af7625f",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "http://moneymaker.publicvm.com:8080/mainls.cs",
+      "pattern": "[url:value = 'http://moneymaker.publicvm.com:8080/mainls.cs']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb6910de-6818-5a11-8375-7ab1cdde5761",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "http://www.qingpingshan.com/pc/aq/366709.html",
+      "pattern": "[url:value = 'http://www.qingpingshan.com/pc/aq/366709.html']",
       "pattern_type": "stix",
       "valid_from": "2019-09-30T00:00:00.000Z"
     },
@@ -47,6 +144,17 @@
       "modified": "2019-09-30T00:00:00.000Z",
       "name": "moneymaker.publicvm.com",
       "pattern": "[domain-name:value = 'moneymaker.publicvm.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--363d0f62-90ac-525f-a1b2-b81a6d68add2",
+      "created": "2019-09-30T00:00:00.000Z",
+      "modified": "2019-09-30T00:00:00.000Z",
+      "name": "rnalimpact.info",
+      "pattern": "[domain-name:value = 'rnalimpact.info']",
       "pattern_type": "stix",
       "valid_from": "2019-09-30T00:00:00.000Z"
     }

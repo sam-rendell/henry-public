@@ -12,8 +12,20 @@
       "published": "2016-03-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--669b32f2-5ba0-5504-b079-bccb311e4082",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--669b32f2-5ba0-5504-b079-bccb311e4082",
+      "created": "2016-03-15T00:00:00.000Z",
+      "modified": "2016-03-15T00:00:00.000Z",
+      "name": "inquery.net",
+      "pattern": "[domain-name:value = 'inquery.net']",
+      "pattern_type": "stix",
+      "valid_from": "2016-03-15T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

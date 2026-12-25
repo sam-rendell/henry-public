@@ -14,9 +14,17 @@
       "object_refs": [
         "indicator--558d69d3-6ff4-5184-86ae-5bef6d4121ec",
         "indicator--f2c9bf2b-0c41-5d14-b704-6ee6f85ae6cd",
+        "indicator--9b119c11-fa11-56b3-b69e-1c7e5e2860d0",
+        "indicator--f1b83004-af39-5de9-be7c-3c3fec3643b1",
+        "indicator--b389a18f-e1c4-5c49-b6f5-a5df4c5a545d",
+        "indicator--f12bd92c-d51c-50ec-b714-3f412d5cdba0",
+        "indicator--af08119d-97f5-5592-ab27-5de80dcf1897",
+        "indicator--6bc572d9-899a-5a1c-ae88-ea6b39474915",
         "indicator--dd40c85d-721c-530f-bb7c-ee6c81d8c945",
         "indicator--86222806-a8e5-5e6d-8b0a-eb12dff7e09e",
+        "indicator--c1e949c6-f2f0-5e73-89fe-f49ee18b1a36",
         "indicator--0eed76ef-9f7d-5558-a1af-8e90b69e7440",
+        "indicator--aab5050c-095d-5120-a046-c9b536a544a0",
         "indicator--5a2025a6-e514-5f90-8082-3d899ffecaaf"
       ]
     },
@@ -45,6 +53,72 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--9b119c11-fa11-56b3-b69e-1c7e5e2860d0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ac-2501.amazonaws1.info",
+      "pattern": "[domain-name:value = 'ac-2501.amazonaws1.info']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f1b83004-af39-5de9-be7c-3c3fec3643b1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "auth.secureshares.online",
+      "pattern": "[domain-name:value = 'auth.secureshares.online']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b389a18f-e1c4-5c49-b6f5-a5df4c5a545d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "drivelnk.liveonedrvshare.xyz",
+      "pattern": "[domain-name:value = 'drivelnk.liveonedrvshare.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f12bd92c-d51c-50ec-b714-3f412d5cdba0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "drives.googleupload.info",
+      "pattern": "[domain-name:value = 'drives.googleupload.info']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af08119d-97f5-5592-ab27-5de80dcf1897",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://ac-2501.amazonaws1.info:8080/edit?id=+Ez5uVZGMrxUYrlBXm3JSG3aYhUjxT7lVJ+Xgy1REwbyAQCgnSvj5VgENUfP05sEjCpXZgw3AbwjXurN2Zfwlw==",
+      "pattern": "[url:value = 'http://ac-2501.amazonaws1.info:8080/edit?id=+Ez5uVZGMrxUYrlBXm3JSG3aYhUjxT7lVJ+Xgy1REwbyAQCgnSvj5VgENUfP05sEjCpXZgw3AbwjXurN2Zfwlw==']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6bc572d9-899a-5a1c-ae88-ea6b39474915",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://mail.googleupload.info:8080/edit?id=Pp7Qr3iOzRDVCyA7HZvuSMp0J4GVD4ZMoYlMdhVru%2BTA4u8ZHEh8Gv3PEDjcxFbtB3eUyfZ4on9eYCf2%2B4BLPg%3D%3D",
+      "pattern": "[url:value = 'http://mail.googleupload.info:8080/edit?id=Pp7Qr3iOzRDVCyA7HZvuSMp0J4GVD4ZMoYlMdhVru%2BTA4u8ZHEh8Gv3PEDjcxFbtB3eUyfZ4on9eYCf2%2B4BLPg%3D%3D']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--dd40c85d-721c-530f-bb7c-ee6c81d8c945",
       "created": "1970-01-01T00:00:00.000Z",
       "modified": "1970-01-01T00:00:00.000Z",
@@ -67,11 +141,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--c1e949c6-f2f0-5e73-89fe-f49ee18b1a36",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "mail.googledriver.info",
+      "pattern": "[domain-name:value = 'mail.googledriver.info']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--0eed76ef-9f7d-5558-a1af-8e90b69e7440",
       "created": "1970-01-01T00:00:00.000Z",
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "mail.googleupload.info",
       "pattern": "[domain-name:value = 'mail.googleupload.info']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aab5050c-095d-5120-a046-c9b536a544a0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "onedrive.liveonedrvshare.xyz",
+      "pattern": "[domain-name:value = 'onedrive.liveonedrvshare.xyz']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },

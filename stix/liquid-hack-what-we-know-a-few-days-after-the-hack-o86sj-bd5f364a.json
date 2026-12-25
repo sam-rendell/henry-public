@@ -11,7 +11,32 @@
       "name": "Liquid Hack: What We Know a Few Days After the Hack",
       "published": "2021-08-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f8c9c537-1800-55c8-b65a-684d75e721f6" ]
+      "object_refs": [
+        "indicator--8d97c89d-2902-5058-8835-cdae9d416692",
+        "indicator--c574694e-bd61-5a26-866a-91a716a40645"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d97c89d-2902-5058-8835-cdae9d416692",
+      "created": "2021-08-24T00:00:00.000Z",
+      "modified": "2021-08-24T00:00:00.000Z",
+      "name": "0x5578840aae68682a9779623fa9e8714802b59946",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x5578840aae68682a9779623fa9e8714802b59946']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c574694e-bd61-5a26-866a-91a716a40645",
+      "created": "2021-08-24T00:00:00.000Z",
+      "modified": "2021-08-24T00:00:00.000Z",
+      "name": "0xff0f573bdf4c23e41ea3ecd82efa66828706b711",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xff0f573bdf4c23e41ea3ecd82efa66828706b711']",
+      "pattern_type": "stix",
+      "valid_from": "2021-08-24T00:00:00.000Z"
     }
   ]
 }

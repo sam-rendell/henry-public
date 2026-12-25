@@ -11,7 +11,152 @@
       "name": "Typosquat Campaign Targeting Puppeteer Users",
       "published": "2024-10-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a21412a4-528b-5cd6-9dd5-5e3ac79cf620" ]
+      "object_refs": [
+        "indicator--a148e7ed-7464-5d74-89bc-762aac0b43ec",
+        "indicator--42efbe32-e3e6-5b13-9a49-b37f785ac96e",
+        "indicator--d5231bdc-2a4f-5083-b9bb-39b1c1fbeace",
+        "indicator--573e1873-912d-5db6-8cc1-817e876dd24d",
+        "indicator--37bddcb5-58f8-59a0-b400-a38bdac1c535",
+        "indicator--f06bd8b3-fc09-5b64-baaa-7fbe54750710",
+        "indicator--71fca44a-59d2-557f-b0a6-7268be6405a9",
+        "indicator--add931bb-7da4-5690-bfe8-45636cd9aacc",
+        "indicator--99b7b867-14ac-5be9-9e1b-0fb8ca486a7b",
+        "indicator--abed7f8c-a8d3-5032-bcf0-5e39179dbbce",
+        "indicator--65ca74f6-54a6-56b5-8e46-0cfb846a4b9f",
+        "indicator--3f4b7d51-346b-5c7f-a3c0-8274655ff0fe"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a148e7ed-7464-5d74-89bc-762aac0b43ec",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "0xa1b40044ebc2794f207d45143bd82a1b86156c6b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa1b40044ebc2794f207d45143bd82a1b86156c6b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42efbe32-e3e6-5b13-9a49-b37f785ac96e",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "193.233.201.21",
+      "pattern": "[ipv4-addr:value = '193.233.201.21']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5231bdc-2a4f-5083-b9bb-39b1c1fbeace",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "194.53.54.188",
+      "pattern": "[ipv4-addr:value = '194.53.54.188']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--573e1873-912d-5db6-8cc1-817e876dd24d",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "2addf6ef678f9f663b00e13e3bb2fa0a37299dd0",
+      "pattern": "[file:hashes.'SHA-1' = '2addf6ef678f9f663b00e13e3bb2fa0a37299dd0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37bddcb5-58f8-59a0-b400-a38bdac1c535",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "45.125.67.172",
+      "pattern": "[ipv4-addr:value = '45.125.67.172']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f06bd8b3-fc09-5b64-baaa-7fbe54750710",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "5ded160d97657902a14ecca95acfb01c7bf957d1",
+      "pattern": "[file:hashes.'SHA-1' = '5ded160d97657902a14ecca95acfb01c7bf957d1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71fca44a-59d2-557f-b0a6-7268be6405a9",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "7ac12ba9822df1f6652fd3dd67f61e026719a76a",
+      "pattern": "[file:hashes.'SHA-1' = '7ac12ba9822df1f6652fd3dd67f61e026719a76a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--add931bb-7da4-5690-bfe8-45636cd9aacc",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "clzypp8j.js",
+      "pattern": "[file:name = 'clzypp8j.js']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99b7b867-14ac-5be9-9e1b-0fb8ca486a7b",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "http://193.233.201.21:3001",
+      "pattern": "[url:value = 'http://193.233.201.21:3001']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abed7f8c-a8d3-5032-bcf0-5e39179dbbce",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "node-linux",
+      "pattern": "[file:name = 'node-linux']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65ca74f6-54a6-56b5-8e46-0cfb846a4b9f",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "node-macos",
+      "pattern": "[file:name = 'node-macos']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3f4b7d51-346b-5c7f-a3c0-8274655ff0fe",
+      "created": "2024-10-31T00:00:00.000Z",
+      "modified": "2024-10-31T00:00:00.000Z",
+      "name": "node-win.exe",
+      "pattern": "[file:name = 'node-win.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-31T00:00:00.000Z"
     }
   ]
 }

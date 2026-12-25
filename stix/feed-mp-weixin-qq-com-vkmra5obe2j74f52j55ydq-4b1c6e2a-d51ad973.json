@@ -11,7 +11,44 @@
       "name": "被推倒的多米诺骨牌 —— VTF 代币被黑分析",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--57ff63d4-aacc-58a9-9115-3f2c60f7397b" ]
+      "object_refs": [
+        "indicator--2b19db02-619c-572f-9d74-0d6300281bf7",
+        "indicator--cafd716f-be47-5af6-8a41-c07b452ab19a",
+        "indicator--abdd6026-1c0e-50fb-927c-90e9eba3be59"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b19db02-619c-572f-9d74-0d6300281bf7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x450595e4a42cc08c14091b08dbab654a68b0a877",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x450595e4a42cc08c14091b08dbab654a68b0a877']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cafd716f-be47-5af6-8a41-c07b452ab19a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x57c112cf4f1e4e381158735b12aaf8384b60e1ce",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x57c112cf4f1e4e381158735b12aaf8384b60e1ce']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--abdd6026-1c0e-50fb-927c-90e9eba3be59",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc6548caf18e20f88cc437a52b6d388b0d54d830d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc6548caf18e20f88cc437a52b6d388b0d54d830d']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

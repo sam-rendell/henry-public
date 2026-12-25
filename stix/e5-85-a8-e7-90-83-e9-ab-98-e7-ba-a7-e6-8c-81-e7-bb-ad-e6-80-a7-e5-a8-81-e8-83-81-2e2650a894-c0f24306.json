@@ -12,10 +12,58 @@
       "published": "2020-03-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--588c2799-5c12-5b41-aadf-900e28d8c36a",
+        "indicator--819341de-1bbd-5e70-bc16-f6ca334281af",
+        "indicator--2c088f14-9133-5446-a54e-7080a836e265",
+        "indicator--37ac45e7-4177-5964-8378-11dbe6569c9c",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--588c2799-5c12-5b41-aadf-900e28d8c36a",
+      "created": "2020-03-05T00:00:00.000Z",
+      "modified": "2020-03-05T00:00:00.000Z",
+      "name": "http://pc1.gtimg.com/softmgr/files/apt_report_2019.pdf",
+      "pattern": "[url:value = 'http://pc1.gtimg.com/softmgr/files/apt_report_2019.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--819341de-1bbd-5e70-bc16-f6ca334281af",
+      "created": "2020-03-05T00:00:00.000Z",
+      "modified": "2020-03-05T00:00:00.000Z",
+      "name": "https://www.altran.com/as-content/uploads/sites/7/2019/01/pr-altran-28-january-en.pdf",
+      "pattern": "[url:value = 'https://www.altran.com/as-content/uploads/sites/7/2019/01/pr-altran-28-january-en.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c088f14-9133-5446-a54e-7080a836e265",
+      "created": "2020-03-05T00:00:00.000Z",
+      "modified": "2020-03-05T00:00:00.000Z",
+      "name": "pc1.gtimg.com",
+      "pattern": "[domain-name:value = 'pc1.gtimg.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37ac45e7-4177-5964-8378-11dbe6569c9c",
+      "created": "2020-03-05T00:00:00.000Z",
+      "modified": "2020-03-05T00:00:00.000Z",
+      "name": "themoviehometheather.com",
+      "pattern": "[domain-name:value = 'themoviehometheather.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-05T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

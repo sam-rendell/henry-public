@@ -11,7 +11,176 @@
       "name": "New Chaes campaign uses Windows Management Instrumentation Command-Line Utility - SideChannel - Tempest",
       "published": "2022-12-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--329bfb1d-8676-526d-b0a8-cdf0215ca794" ]
+      "object_refs": [
+        "indicator--a88a58fb-1053-5587-a229-a6f8b166ec8e",
+        "indicator--8e473c90-8d48-56d0-b18b-b3deea3afbda",
+        "indicator--cbb4c047-ce5f-565f-b84c-c63b323bc1b3",
+        "indicator--fb470f40-d5c7-509f-a216-f1a0e8a6c673",
+        "indicator--1b19698f-6abe-51c9-b482-27768c4ed017",
+        "indicator--d3ec8f96-c3bd-5a78-9351-e9e5fef61fd3",
+        "indicator--620b8159-b582-5e66-b3d4-0bd89cfe8eea",
+        "indicator--e9b98403-5dbf-5f17-814b-a918baad630d",
+        "indicator--def1f76b-1bed-5b85-bfae-8fe9112d3c57",
+        "indicator--c0bc62c8-8587-5dc5-a6fc-411e23473276",
+        "indicator--91046238-4a21-5882-b887-f4e2d4bb46b3",
+        "indicator--5b14e0a9-d1fb-55e6-a626-0eccec04df4a",
+        "indicator--c70ecbb7-0379-51a2-8e8f-3def2835ffc3",
+        "indicator--1aec558a-d399-54dc-ba5a-f8f88e28f07c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a88a58fb-1053-5587-a229-a6f8b166ec8e",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "07184e073d56f318bce8367e8fad5a36fda34e96",
+      "pattern": "[file:hashes.'SHA-1' = '07184e073d56f318bce8367e8fad5a36fda34e96']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e473c90-8d48-56d0-b18b-b3deea3afbda",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "18.230.122.127",
+      "pattern": "[ipv4-addr:value = '18.230.122.127']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbb4c047-ce5f-565f-b84c-c63b323bc1b3",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "18.231.166.119",
+      "pattern": "[ipv4-addr:value = '18.231.166.119']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb470f40-d5c7-509f-a216-f1a0e8a6c673",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "27f13731c5f5994238ee60be5f055b3265b343fcdc78ae8add2176f8fcc93a3c",
+      "pattern": "[file:hashes.'SHA-256' = '27f13731c5f5994238ee60be5f055b3265b343fcdc78ae8add2176f8fcc93a3c']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b19698f-6abe-51c9-b482-27768c4ed017",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "46ddc8f357f45998f6f12ad7d7551689",
+      "pattern": "[file:hashes.MD5 = '46ddc8f357f45998f6f12ad7d7551689']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3ec8f96-c3bd-5a78-9351-e9e5fef61fd3",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "54.207.61.146",
+      "pattern": "[ipv4-addr:value = '54.207.61.146']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--620b8159-b582-5e66-b3d4-0bd89cfe8eea",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "69efd76deec6c071cd692716fe81c2bef9292efcd522a2aacd5f21eac3ab2301",
+      "pattern": "[file:hashes.'SHA-256' = '69efd76deec6c071cd692716fe81c2bef9292efcd522a2aacd5f21eac3ab2301']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9b98403-5dbf-5f17-814b-a918baad630d",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "__main__.py",
+      "pattern": "[file:name = '__main__.py']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--def1f76b-1bed-5b85-bfae-8fe9112d3c57",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "de2f8ff77f14baae5892b94a4822aee53a1a28c4",
+      "pattern": "[file:hashes.'SHA-1' = 'de2f8ff77f14baae5892b94a4822aee53a1a28c4']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c0bc62c8-8587-5dc5-a6fc-411e23473276",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "dev-chaes3.blogspot.com",
+      "pattern": "[domain-name:value = 'dev-chaes3.blogspot.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91046238-4a21-5882-b887-f4e2d4bb46b3",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "envolved_1.msi",
+      "pattern": "[file:name = 'envolved_1.msi']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b14e0a9-d1fb-55e6-a626-0eccec04df4a",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "f0abf9c199995e671ded652155d31000",
+      "pattern": "[file:hashes.MD5 = 'f0abf9c199995e671ded652155d31000']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c70ecbb7-0379-51a2-8e8f-3def2835ffc3",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "https://dev-chaes3.blogspot.com/",
+      "pattern": "[url:value = 'https://dev-chaes3.blogspot.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1aec558a-d399-54dc-ba5a-f8f88e28f07c",
+      "created": "2022-12-20T00:00:00.000Z",
+      "modified": "2022-12-20T00:00:00.000Z",
+      "name": "main.py",
+      "pattern": "[file:name = 'main.py']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-20T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,200 @@
       "name": "Operation PCPcat: Hunting a Next.js Credential Stealer That's Already Compromised 59K Servers | AI-native active defense",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--af16b33e-43fa-5baa-a332-5afe393c016c" ]
+      "object_refs": [
+        "indicator--33c3a690-5107-5142-9bbd-ec60883d7d7f",
+        "indicator--03409c6f-59cb-5c90-be50-9e2b255466bc",
+        "indicator--6eb15cf2-80a6-52b6-b7ef-6250c227c034",
+        "indicator--97b3b30b-8fae-5e67-b00d-5fc91fa06651",
+        "indicator--93eab133-40fb-5595-af83-5f6ea2b69d99",
+        "indicator--6f406a4a-85a6-5b32-9161-674101436c44",
+        "indicator--ee3c69c8-4386-58db-8756-275361acb5cd",
+        "indicator--d0ac2a96-693a-5abe-a7cb-c199d63878ac",
+        "indicator--80aa1ead-997e-5258-b81b-b04933c67c92",
+        "indicator--24128d69-7b1e-5247-8cb0-e740300fbfa3",
+        "indicator--67caf562-080f-5cf5-804a-ca7496ef578e",
+        "indicator--7e1ff2c6-544a-5815-b64f-b1e35b9384cb",
+        "indicator--25d98d7f-5825-54df-98b5-130bc65f0109",
+        "indicator--40b285f8-8cc7-5a9a-b821-0b5f5b275920",
+        "indicator--cb71847b-8ca5-55ca-a8cf-01e7f85a98bb",
+        "indicator--3c3eddfb-b818-5500-bbf0-2994c934d25f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33c3a690-5107-5142-9bbd-ec60883d7d7f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "128.199.143.161",
+      "pattern": "[ipv4-addr:value = '128.199.143.161']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03409c6f-59cb-5c90-be50-9e2b255466bc",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "203.45.67.89",
+      "pattern": "[ipv4-addr:value = '203.45.67.89']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6eb15cf2-80a6-52b6-b7ef-6250c227c034",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "67.217.57.240",
+      "pattern": "[ipv4-addr:value = '67.217.57.240']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97b3b30b-8fae-5e67-b00d-5fc91fa06651",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://67.217.57.240:5656/domains",
+      "pattern": "[url:value = 'http://67.217.57.240:5656/domains']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93eab133-40fb-5595-af83-5f6ea2b69d99",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://67.217.57.240:5656/health",
+      "pattern": "[url:value = 'http://67.217.57.240:5656/health']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f406a4a-85a6-5b32-9161-674101436c44",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://67.217.57.240:5656/result",
+      "pattern": "[url:value = 'http://67.217.57.240:5656/result']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee3c69c8-4386-58db-8756-275361acb5cd",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://67.217.57.240:5656/stats",
+      "pattern": "[url:value = 'http://67.217.57.240:5656/stats']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0ac2a96-693a-5abe-a7cb-c199d63878ac",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://67.217.57.240:666/files/proxy.sh",
+      "pattern": "[url:value = 'http://67.217.57.240:666/files/proxy.sh']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80aa1ead-997e-5258-b81b-b04933c67c92",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://67.217.57.240:666/files/react.py",
+      "pattern": "[url:value = 'http://67.217.57.240:666/files/react.py']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24128d69-7b1e-5247-8cb0-e740300fbfa3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://t.me/Persy_PCP",
+      "pattern": "[url:value = 'https://t.me/Persy_PCP']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--67caf562-080f-5cf5-804a-ca7496ef578e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://t.me/teampcp",
+      "pattern": "[url:value = 'https://t.me/teampcp']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e1ff2c6-544a-5815-b64f-b1e35b9384cb",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "pcpcat-frp.service",
+      "pattern": "[file:name = 'pcpcat-frp.service']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25d98d7f-5825-54df-98b5-130bc65f0109",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "pcpcat-gost.service",
+      "pattern": "[file:name = 'pcpcat-gost.service']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40b285f8-8cc7-5a9a-b821-0b5f5b275920",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "proxy.sh",
+      "pattern": "[file:name = 'proxy.sh']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb71847b-8ca5-55ca-a8cf-01e7f85a98bb",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "react.py",
+      "pattern": "[file:name = 'react.py']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c3eddfb-b818-5500-bbf0-2994c934d25f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "scanner.py",
+      "pattern": "[file:name = 'scanner.py']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -12,9 +12,23 @@
       "published": "2022-08-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0ce286d8-7e2f-527b-ac28-5a0c471388c7",
         "indicator--c7475860-7a4d-527a-8a8e-d764bcb1bde6",
+        "indicator--f014d4a6-e75e-5ecc-a8bb-ad1919a0b5b3",
+        "indicator--891ba066-6c9a-5e2b-9d80-6472a853701f",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ce286d8-7e2f-527b-ac28-5a0c471388c7",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "89958dbdb557286ad4d6cbf433b720535130237773e5184fb6091ed47047e5cd",
+      "pattern": "[file:hashes.'SHA-256' = '89958dbdb557286ad4d6cbf433b720535130237773e5184fb6091ed47047e5cd']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +38,28 @@
       "modified": "2022-08-24T00:00:00.000Z",
       "name": "95237d0c6e6b1822cecca34994c0d273",
       "pattern": "[file:hashes.MD5 = '95237d0c6e6b1822cecca34994c0d273']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f014d4a6-e75e-5ecc-a8bb-ad1919a0b5b3",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "f1bdb5151f24b175d4778052d072061dfc865ac8",
+      "pattern": "[file:hashes.'SHA-1' = 'f1bdb5151f24b175d4778052d072061dfc865ac8']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--891ba066-6c9a-5e2b-9d80-6472a853701f",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "x86_nix",
+      "pattern": "[file:name = 'x86_nix']",
       "pattern_type": "stix",
       "valid_from": "2022-08-24T00:00:00.000Z"
     },

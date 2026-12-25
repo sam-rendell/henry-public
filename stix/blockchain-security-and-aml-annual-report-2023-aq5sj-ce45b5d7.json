@@ -13,7 +13,12 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--1808a9b8-5fd5-57dd-bd44-73126b0a6711",
+        "indicator--43a8afa9-5694-57c0-b6e0-ceca2d7c6640",
+        "indicator--06f7c8ba-0906-58cf-86a6-bebfca8cd331",
+        "indicator--bd637c4a-72f5-51f3-bf61-fad78bc371b3",
         "indicator--5dcb658e-ee3c-5ce5-8316-fcd28b2aa45e",
+        "indicator--7f4d967a-766b-5919-a243-7747681ef7d4",
+        "indicator--a6e9eca6-3c03-5f12-a78b-7fa7af85368f",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
       ]
     },
@@ -31,11 +36,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--43a8afa9-5694-57c0-b6e0-ceca2d7c6640",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "0x4071b1fbe9d83acef3fc9c780122e6c0e611133c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4071b1fbe9d83acef3fc9c780122e6c0e611133c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06f7c8ba-0906-58cf-86a6-bebfca8cd331",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "0x8d07f605926837ea0f9e1e24dba0fb348cb3e97d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8d07f605926837ea0f9e1e24dba0fb348cb3e97d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd637c4a-72f5-51f3-bf61-fad78bc371b3",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "0xa72ad701807e5902f458e1844d560128f3f57750",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa72ad701807e5902f458e1844d560128f3f57750']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5dcb658e-ee3c-5ce5-8316-fcd28b2aa45e",
       "created": "2024-01-04T00:00:00.000Z",
       "modified": "2024-01-04T00:00:00.000Z",
       "name": "2929e9d0055a431e1879b996d0d6f70aa607bb123d12bfad42e1f507d1d200a5",
       "pattern": "[file:hashes.'SHA-256' = '2929e9d0055a431e1879b996d0d6f70aa607bb123d12bfad42e1f507d1d200a5']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f4d967a-766b-5919-a243-7747681ef7d4",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "https://oxt.me/transaction/2929e9d0055a431e1879b996d0d6f70aa607bb123d12bfad42e1f507d1d200a5",
+      "pattern": "[url:value = 'https://oxt.me/transaction/2929e9d0055a431e1879b996d0d6f70aa607bb123d12bfad42e1f507d1d200a5']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6e9eca6-3c03-5f12-a78b-7fa7af85368f",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "oxt.me",
+      "pattern": "[domain-name:value = 'oxt.me']",
       "pattern_type": "stix",
       "valid_from": "2024-01-04T00:00:00.000Z"
     },

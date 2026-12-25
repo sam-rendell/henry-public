@@ -12,9 +12,107 @@
       "published": "2021-02-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--1c4e12f7-7960-5c1c-be2e-d33691235f2e",
+        "indicator--3de964b4-a5ba-5e62-b7c9-cacdd73f008f",
+        "indicator--5dda69d8-c368-5613-a2e8-4aa149d7101e",
+        "indicator--acb50cca-eb16-56b8-838c-63e0804e514b",
+        "indicator--ba95b904-6148-50e3-a33c-3924b707aca9",
+        "indicator--63a243d0-1b77-58c1-b7d9-337a1c1cf5bb",
+        "indicator--2a42be30-177b-54ff-94d8-1c747c6c869b",
+        "indicator--27c52463-032e-5ca3-936c-338f35347709",
         "indicator--a8d616e3-477f-5a4f-b500-b8c9660c1986",
+        "indicator--01559447-2a1a-5fa7-a6a7-272774158e13",
+        "indicator--20c8829b-a787-557c-90ad-1a45dd63930d",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c4e12f7-7960-5c1c-be2e-d33691235f2e",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "BIN0001.png",
+      "pattern": "[file:name = 'BIN0001.png']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3de964b4-a5ba-5e62-b7c9-cacdd73f008f",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "BIN0002.png",
+      "pattern": "[file:name = 'BIN0002.png']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5dda69d8-c368-5613-a2e8-4aa149d7101e",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "Resources.pri",
+      "pattern": "[file:name = 'Resources.pri']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acb50cca-eb16-56b8-838c-63e0804e514b",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "XmlLite.dll.bat",
+      "pattern": "[file:name = 'XmlLite.dll.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba95b904-6148-50e3-a33c-3924b707aca9",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "api.patch",
+      "pattern": "[file:name = 'api.patch']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63a243d0-1b77-58c1-b7d9-337a1c1cf5bb",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "apisecurity.bat",
+      "pattern": "[file:name = 'apisecurity.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a42be30-177b-54ff-94d8-1c747c6c869b",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "apisecurity.key",
+      "pattern": "[file:name = 'apisecurity.key']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27c52463-032e-5ca3-936c-338f35347709",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "apisecurity.vbs",
+      "pattern": "[file:name = 'apisecurity.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +122,28 @@
       "modified": "2021-02-17T00:00:00.000Z",
       "name": "b.smtper.co",
       "pattern": "[domain-name:value = 'b.smtper.co']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01559447-2a1a-5fa7-a6a7-272774158e13",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "ftp://b.smtper.co/beta/usoprive",
+      "pattern": "[url:value = 'ftp://b.smtper.co/beta/usoprive']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20c8829b-a787-557c-90ad-1a45dd63930d",
+      "created": "2021-02-17T00:00:00.000Z",
+      "modified": "2021-02-17T00:00:00.000Z",
+      "name": "xmllite.dll",
+      "pattern": "[file:name = 'xmllite.dll']",
       "pattern_type": "stix",
       "valid_from": "2021-02-17T00:00:00.000Z"
     },

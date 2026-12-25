@@ -12,8 +12,68 @@
       "published": "2026-07-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--6fc3f5b2-f88e-5148-b0fd-65a8841b905b",
+        "indicator--979166c8-d14f-5cd7-ab4c-209cfa196c4f",
+        "indicator--e806eeb9-ad8a-593d-a210-67f287c0e42a",
+        "indicator--5b2c438b-17c7-5321-87eb-8083d45ea8d0",
+        "indicator--c814ee11-560e-5dae-9acb-14712ff7362f",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fc3f5b2-f88e-5148-b0fd-65a8841b905b",
+      "created": "2026-07-22T00:00:00.000Z",
+      "modified": "2026-07-22T00:00:00.000Z",
+      "name": "hancom_service.bat",
+      "pattern": "[file:name = 'hancom_service.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--979166c8-d14f-5cd7-ab4c-209cfa196c4f",
+      "created": "2026-07-22T00:00:00.000Z",
+      "modified": "2026-07-22T00:00:00.000Z",
+      "name": "hc_service.exe",
+      "pattern": "[file:name = 'hc_service.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e806eeb9-ad8a-593d-a210-67f287c0e42a",
+      "created": "2026-07-22T00:00:00.000Z",
+      "modified": "2026-07-22T00:00:00.000Z",
+      "name": "hc_update.exe",
+      "pattern": "[file:name = 'hc_update.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b2c438b-17c7-5321-87eb-8083d45ea8d0",
+      "created": "2026-07-22T00:00:00.000Z",
+      "modified": "2026-07-22T00:00:00.000Z",
+      "name": "plasrv.exe",
+      "pattern": "[file:name = 'plasrv.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c814ee11-560e-5dae-9acb-14712ff7362f",
+      "created": "2026-07-22T00:00:00.000Z",
+      "modified": "2026-07-22T00:00:00.000Z",
+      "name": "popup.vbs",
+      "pattern": "[file:name = 'popup.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-22T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

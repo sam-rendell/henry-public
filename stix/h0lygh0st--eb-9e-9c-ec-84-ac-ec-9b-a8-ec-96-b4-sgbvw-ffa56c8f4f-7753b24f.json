@@ -12,12 +12,32 @@
       "published": "2022-08-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--86eb734e-9f9c-5280-9563-0d545b41be70",
         "indicator--15ba2028-8751-52a4-9b49-e003ffde3987",
+        "indicator--c58c2ae8-6ae9-5fd7-bafe-a98233de6561",
         "indicator--74506c74-4738-5363-8fb4-ce87f9f94c16",
         "indicator--ee8de56b-a004-5df6-b169-17c620e0ebd3",
+        "indicator--ebaea31c-e9ab-5ecd-96f2-c8196d59de97",
         "indicator--5535471b-56ca-5812-aa8a-76589fd9774a",
+        "indicator--3c507f9b-85cd-5a3c-bd37-49f380c1a44e",
+        "indicator--be9445c9-58ea-5600-a5f8-533a116df8fb",
+        "indicator--be1470c6-bb4a-59a5-bfd5-79e5f446b4b2",
+        "indicator--33aa9361-b76b-583e-a76c-886559888f4e",
+        "indicator--07eff88b-cf06-5bfb-87e3-d818f6def5e1",
+        "indicator--b6aca9e7-7f1d-50e9-885a-86198fea2162",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86eb734e-9f9c-5280-9563-0d545b41be70",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": ".h0lyenc",
+      "pattern": "[file:name = '.h0lyenc']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -27,6 +47,17 @@
       "modified": "2022-08-05T00:00:00.000Z",
       "name": "99fc54786a72f32fd44c7391c2171ca31e72ca52725c68e2dde94d04c286fccd",
       "pattern": "[file:hashes.'SHA-256' = '99fc54786a72f32fd44c7391c2171ca31e72ca52725c68e2dde94d04c286fccd']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c58c2ae8-6ae9-5fd7-bafe-a98233de6561",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "FOR_DECRYPT.html",
+      "pattern": "[file:name = 'FOR_DECRYPT.html']",
       "pattern_type": "stix",
       "valid_from": "2022-08-05T00:00:00.000Z"
     },
@@ -55,11 +86,88 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ebaea31c-e9ab-5ecd-96f2-c8196d59de97",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "gcrtutk2fjcut4lmllvkg5dojbwgu4yvw5rqxmpd2xjeqlogrdeyxoad.onion",
+      "pattern": "[domain-name:value = 'gcrtutk2fjcut4lmllvkg5dojbwgu4yvw5rqxmpd2xjeqlogrdeyxoad.onion']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5535471b-56ca-5812-aa8a-76589fd9774a",
       "created": "2022-08-05T00:00:00.000Z",
       "modified": "2022-08-05T00:00:00.000Z",
       "name": "holyghost0228@outlook.com",
       "pattern": "[email-addr:value = 'holyghost0228@outlook.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c507f9b-85cd-5a3c-bd37-49f380c1a44e",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "hrk.tmp",
+      "pattern": "[file:name = 'hrk.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be9445c9-58ea-5600-a5f8-533a116df8fb",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "http://gcrtutk2fjcut4lmllvkg5dojbwgu4yvw5rqxmpd2xjeqlogrdeyxoad.onion",
+      "pattern": "[url:value = 'http://gcrtutk2fjcut4lmllvkg5dojbwgu4yvw5rqxmpd2xjeqlogrdeyxoad.onion']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be1470c6-bb4a-59a5-bfd5-79e5f446b4b2",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "https://usaupload.com/6qsy/Pictures.7z",
+      "pattern": "[url:value = 'https://usaupload.com/6qsy/Pictures.7z']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33aa9361-b76b-583e-a76c-886559888f4e",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "https://usaupload.com/cache/plugins/filepreviewer/374400/e13cb2db41809",
+      "pattern": "[url:value = 'https://usaupload.com/cache/plugins/filepreviewer/374400/e13cb2db41809']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07eff88b-cf06-5bfb-87e3-d818f6def5e1",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "public.pem",
+      "pattern": "[file:name = 'public.pem']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6aca9e7-7f1d-50e9-885a-86198fea2162",
+      "created": "2022-08-05T00:00:00.000Z",
+      "modified": "2022-08-05T00:00:00.000Z",
+      "name": "usaupload.com",
+      "pattern": "[domain-name:value = 'usaupload.com']",
       "pattern_type": "stix",
       "valid_from": "2022-08-05T00:00:00.000Z"
     },

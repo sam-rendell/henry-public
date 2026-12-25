@@ -11,7 +11,188 @@
       "name": "someone is filing your GST return, and it is not your CA",
       "published": "2026-08-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ad1ad357-e40b-5746-9981-c8c68b1d14e7" ]
+      "object_refs": [
+        "indicator--8193d2a1-beba-5872-98e4-4c43012a8651",
+        "indicator--b8c5d1c2-8743-53ab-b5ac-3afcb69d8c07",
+        "indicator--e3f3ad4b-6a03-504f-9432-88d6de5604d7",
+        "indicator--733b789a-5afb-5a1b-b563-18a2339cbbe1",
+        "indicator--750f563e-96a3-53cd-b726-efe5ae8cdd61",
+        "indicator--e9b387bb-424c-5026-820f-fc4cabc2985d",
+        "indicator--66c0737e-d647-552c-bb52-eaab70e0546e",
+        "indicator--2e765c04-343a-546e-81e4-6243eb6d156c",
+        "indicator--bb2b946c-8636-5ab7-84ff-7b300444ced7",
+        "indicator--b628aa45-8da9-5c10-b91c-3ff5e6e12f4b",
+        "indicator--8946cd10-84f8-5db8-b5b6-df7f3efe1656",
+        "indicator--efd695d2-a552-58b3-9e3f-80f9d2670fee",
+        "indicator--26932a1f-924e-5ffe-9447-832b4d03e1d4",
+        "indicator--918eb916-b46c-5680-bb63-5b23aaa738ae",
+        "indicator--e5a180f8-4b34-5862-808f-7086fbd86a33"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8193d2a1-beba-5872-98e4-4c43012a8651",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "103.23.172.118",
+      "pattern": "[ipv4-addr:value = '103.23.172.118']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8c5d1c2-8743-53ab-b5ac-3afcb69d8c07",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "103.97.128.141",
+      "pattern": "[ipv4-addr:value = '103.97.128.141']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3f3ad4b-6a03-504f-9432-88d6de5604d7",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "103.97.131.179",
+      "pattern": "[ipv4-addr:value = '103.97.131.179']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--733b789a-5afb-5a1b-b563-18a2339cbbe1",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "15.eu.cc",
+      "pattern": "[domain-name:value = '15.eu.cc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--750f563e-96a3-53cd-b726-efe5ae8cdd61",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "9fa3609cbea11930bb76dbfd6253a397c10a833ce9dac19ce55e18501b2f5d10",
+      "pattern": "[file:hashes.'SHA-256' = '9fa3609cbea11930bb76dbfd6253a397c10a833ce9dac19ce55e18501b2f5d10']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9b387bb-424c-5026-820f-fc4cabc2985d",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "GST_Filing_Overdue_GSTR-3B_GSTIN27ABCDE1234F1Z5_Due_20082026.zip",
+      "pattern": "[file:name = 'GST_Filing_Overdue_GSTR-3B_GSTIN27ABCDE1234F1Z5_Due_20082026.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66c0737e-d647-552c-bb52-eaab70e0546e",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "RuntimeBroker.exe",
+      "pattern": "[file:name = 'RuntimeBroker.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e765c04-343a-546e-81e4-6243eb6d156c",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "SystemSettings.dll",
+      "pattern": "[file:name = 'SystemSettings.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb2b946c-8636-5ab7-84ff-7b300444ced7",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "Tax-Number.zip",
+      "pattern": "[file:name = 'Tax-Number.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b628aa45-8da9-5c10-b91c-3ff5e6e12f4b",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "Tax-Number852690.zip",
+      "pattern": "[file:name = 'Tax-Number852690.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8946cd10-84f8-5db8-b5b6-df7f3efe1656",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "bdgsewa.eu.cc",
+      "pattern": "[domain-name:value = 'bdgsewa.eu.cc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--efd695d2-a552-58b3-9e3f-80f9d2670fee",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "d3a50d173af5b0fdd44cbfd7bf7c7471a3b8998eb45c9b49aa2f1c98c9d54ca9",
+      "pattern": "[file:hashes.'SHA-256' = 'd3a50d173af5b0fdd44cbfd7bf7c7471a3b8998eb45c9b49aa2f1c98c9d54ca9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26932a1f-924e-5ffe-9447-832b4d03e1d4",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "fe22479ccb81aec2bc069765484641e5",
+      "pattern": "[file:hashes.MD5 = 'fe22479ccb81aec2bc069765484641e5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--918eb916-b46c-5680-bb63-5b23aaa738ae",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "iysdzxc.eu.cc",
+      "pattern": "[domain-name:value = 'iysdzxc.eu.cc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5a180f8-4b34-5862-808f-7086fbd86a33",
+      "created": "2026-08-18T00:00:00.000Z",
+      "modified": "2026-08-18T00:00:00.000Z",
+      "name": "randomized.eu.cc",
+      "pattern": "[domain-name:value = 'randomized.eu.cc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-18T00:00:00.000Z"
     }
   ]
 }

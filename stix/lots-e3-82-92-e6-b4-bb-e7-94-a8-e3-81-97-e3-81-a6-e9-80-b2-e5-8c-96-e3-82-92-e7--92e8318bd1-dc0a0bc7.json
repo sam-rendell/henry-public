@@ -22,7 +22,12 @@
         "indicator--b228464e-a894-5cf5-99f8-3f9b2384aa8b",
         "indicator--637ce74c-1246-5427-b81d-7dc04a6dc488",
         "indicator--2383178e-e1c6-53ed-93b5-5804fdfca533",
+        "indicator--630ba907-7e8e-57fe-992c-355d05a2cd39",
         "indicator--a1e43941-8181-5336-bd3e-375a0067d2c4",
+        "indicator--ba2d1118-cc0a-5d91-a4ec-38af7007b3bc",
+        "indicator--b92153fd-6848-5161-a1c2-6c33f67b4f00",
+        "indicator--920a9eeb-4380-59ed-abbf-4e4e35704111",
+        "indicator--ab69f7fc-5275-55d7-a6a6-db2b0cde6f2c",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -139,11 +144,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--630ba907-7e8e-57fe-992c-355d05a2cd39",
+      "created": "2026-06-25T00:00:00.000Z",
+      "modified": "2026-06-25T00:00:00.000Z",
+      "name": "pipe.zip",
+      "pattern": "[file:name = 'pipe.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a1e43941-8181-5336-bd3e-375a0067d2c4",
       "created": "2026-06-25T00:00:00.000Z",
       "modified": "2026-06-25T00:00:00.000Z",
       "name": "pxqtkc.corpsecs.com",
       "pattern": "[domain-name:value = 'pxqtkc.corpsecs.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba2d1118-cc0a-5d91-a4ec-38af7007b3bc",
+      "created": "2026-06-25T00:00:00.000Z",
+      "modified": "2026-06-25T00:00:00.000Z",
+      "name": "sys.dll",
+      "pattern": "[file:name = 'sys.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b92153fd-6848-5161-a1c2-6c33f67b4f00",
+      "created": "2026-06-25T00:00:00.000Z",
+      "modified": "2026-06-25T00:00:00.000Z",
+      "name": "taskmgr.exe",
+      "pattern": "[file:name = 'taskmgr.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--920a9eeb-4380-59ed-abbf-4e4e35704111",
+      "created": "2026-06-25T00:00:00.000Z",
+      "modified": "2026-06-25T00:00:00.000Z",
+      "name": "tax_edoc.zip",
+      "pattern": "[file:name = 'tax_edoc.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab69f7fc-5275-55d7-a6a6-db2b0cde6f2c",
+      "created": "2026-06-25T00:00:00.000Z",
+      "modified": "2026-06-25T00:00:00.000Z",
+      "name": "wss://googleoba.servequake.com:8443/agent.ashx",
+      "pattern": "[url:value = 'wss://googleoba.servequake.com:8443/agent.ashx']",
       "pattern_type": "stix",
       "valid_from": "2026-06-25T00:00:00.000Z"
     },

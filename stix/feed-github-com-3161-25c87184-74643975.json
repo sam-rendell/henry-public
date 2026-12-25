@@ -13,9 +13,22 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--eb71cfee-9803-5f68-b4ca-ef1bc803aa09",
+        "indicator--3b4db083-a2f0-5ff8-af43-878c812274fd",
+        "indicator--fbb1924d-cf07-580c-b098-45b8ff29b33a",
         "indicator--eb290241-0e1a-5268-a9a9-7a7cb444d70e",
+        "indicator--b5801ada-180a-5a78-8ae4-79377421469e",
+        "indicator--9e026821-56a0-51fe-a047-18f1f03436fa",
+        "indicator--99b4f6d5-e184-5274-ac63-20a68403b8d8",
+        "indicator--6499fed6-9be9-5dd2-ad37-85466b707477",
+        "indicator--a406dfd5-ea85-5e8a-9d0f-986c49046e8e",
+        "indicator--11e7ee8b-4cc7-52d2-9fe8-5e0fba188c3f",
+        "indicator--e33e2969-652a-5927-a3f5-bdaff900ce86",
         "indicator--00143d99-c3c7-5fa7-a0e4-3befc3f78efa",
-        "indicator--ee6ba787-5fb5-5efa-992b-078abbc784fb"
+        "indicator--ee6ba787-5fb5-5efa-992b-078abbc784fb",
+        "indicator--3b704d2a-37cd-5dcd-a7a4-67fbab230a77",
+        "indicator--9ff33605-f519-534a-a889-8e1b2a500bf4",
+        "indicator--15f5fe43-9db9-5fc6-81ba-f6fda25cf690",
+        "indicator--930c0c4b-9bb2-5944-a69f-acf44b315240"
       ]
     },
     {
@@ -32,11 +45,110 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3b4db083-a2f0-5ff8-af43-878c812274fd",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "25ad700976873c76af785cb99b33c48db7df8b81f21d1e9e06b3676b9a9373ae",
+      "pattern": "[file:hashes.'SHA-256' = '25ad700976873c76af785cb99b33c48db7df8b81f21d1e9e06b3676b9a9373ae']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbb1924d-cf07-580c-b098-45b8ff29b33a",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "408ef22050ffc5a67e005802809026b29f297a8019f8fda91a2afa8e877ba434",
+      "pattern": "[file:hashes.'SHA-256' = '408ef22050ffc5a67e005802809026b29f297a8019f8fda91a2afa8e877ba434']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--eb290241-0e1a-5268-a9a9-7a7cb444d70e",
       "created": "2026-08-20T00:00:00.000Z",
       "modified": "2026-08-20T00:00:00.000Z",
       "name": "61198155da51b838772eecf5bfaac6cbc4dcc388dccc56658fc28a8e831b34d4",
       "pattern": "[file:hashes.'SHA-256' = '61198155da51b838772eecf5bfaac6cbc4dcc388dccc56658fc28a8e831b34d4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5801ada-180a-5a78-8ae4-79377421469e",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "b5c1b5b0763a8809a644a8f92224653f0aca623a98eecc714d27f74b80fbe436",
+      "pattern": "[file:hashes.'SHA-256' = 'b5c1b5b0763a8809a644a8f92224653f0aca623a98eecc714d27f74b80fbe436']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e026821-56a0-51fe-a047-18f1f03436fa",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "c0e75cc13246370d339c478aa0732e51",
+      "pattern": "[file:hashes.MD5 = 'c0e75cc13246370d339c478aa0732e51']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99b4f6d5-e184-5274-ac63-20a68403b8d8",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "embedded-c2-rsa-key.pem",
+      "pattern": "[file:name = 'embedded-c2-rsa-key.pem']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6499fed6-9be9-5dd2-ad37-85466b707477",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "fa24a522ab153ae7091fc23ad2a765e988d9800101944dab66f2ca0ac296421f",
+      "pattern": "[file:hashes.'SHA-256' = 'fa24a522ab153ae7091fc23ad2a765e988d9800101944dab66f2ca0ac296421f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a406dfd5-ea85-5e8a-9d0f-986c49046e8e",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "fe8c7ddf8ff45a0357b8f4fe681cedb8c4bb69bf",
+      "pattern": "[file:hashes.'SHA-1' = 'fe8c7ddf8ff45a0357b8f4fe681cedb8c4bb69bf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11e7ee8b-4cc7-52d2-9fe8-5e0fba188c3f",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "https://23.254.165.112:9089/rust-crate_0.1.0",
+      "pattern": "[url:value = 'https://23.254.165.112:9089/rust-crate_0.1.0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e33e2969-652a-5927-a3f5-bdaff900ce86",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "https://github.com/dtolnay/proc-macro1",
+      "pattern": "[url:value = 'https://github.com/dtolnay/proc-macro1']",
       "pattern_type": "stix",
       "valid_from": "2026-08-20T00:00:00.000Z"
     },
@@ -59,6 +171,50 @@
       "modified": "2026-08-20T00:00:00.000Z",
       "name": "rchaitm@gmail.com",
       "pattern": "[email-addr:value = 'rchaitm@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b704d2a-37cd-5dcd-a7a4-67fbab230a77",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "rust-crate_0.1.0",
+      "pattern": "[file:name = 'rust-crate_0.1.0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ff33605-f519-534a-a889-8e1b2a500bf4",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "rust-crate_0.2.0",
+      "pattern": "[file:name = 'rust-crate_0.2.0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15f5fe43-9db9-5fc6-81ba-f6fda25cf690",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "rust-crate_0.3.0",
+      "pattern": "[file:name = 'rust-crate_0.3.0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--930c0c4b-9bb2-5944-a69f-acf44b315240",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "rust-crate_0.4.0",
+      "pattern": "[file:name = 'rust-crate_0.4.0']",
       "pattern_type": "stix",
       "valid_from": "2026-08-20T00:00:00.000Z"
     }

@@ -14,10 +14,12 @@
       "object_refs": [
         "indicator--f033319f-bb6c-55b4-84ae-00f43935ecc2",
         "indicator--b0d7706a-41ef-5fa9-99aa-c44a09684e93",
+        "indicator--d51a2eb5-6403-5470-8583-78d21e373cb8",
         "indicator--7e57a2ca-1476-5f8f-ba17-1b2155ae55dc",
         "indicator--8f1dc9df-8e9c-5806-97c6-74c772baec7f",
         "indicator--823e5b6f-3306-5ef4-9704-5a5493a956be",
-        "indicator--690ccc77-1c07-5824-8c67-307441913d14",
+        "indicator--5a9ed4b3-daaf-5738-b1cb-ab77205911b6",
+        "indicator--b407026b-374f-5c34-9419-8ef6037795c2",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -41,6 +43,17 @@
       "modified": "2023-03-17T00:00:00.000Z",
       "name": "00002109f10090400000000000f01fec",
       "pattern": "[file:hashes.MD5 = '00002109f10090400000000000f01fec']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d51a2eb5-6403-5470-8583-78d21e373cb8",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "21c90cf1850a8882f1dda5991ddd33d9bf66140aaf96d133755e7eb0967f5e8c686a6a7b0cbd4cb9532d74734a1a4b113b99468c471d22d2eb845d5981f0809b",
+      "pattern": "[file:hashes.'SHA-512' = '21c90cf1850a8882f1dda5991ddd33d9bf66140aaf96d133755e7eb0967f5e8c686a6a7b0cbd4cb9532d74734a1a4b113b99468c471d22d2eb845d5981f0809b']",
       "pattern_type": "stix",
       "valid_from": "2023-03-17T00:00:00.000Z"
     },
@@ -80,11 +93,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--690ccc77-1c07-5824-8c67-307441913d14",
+      "id": "indicator--5a9ed4b3-daaf-5738-b1cb-ab77205911b6",
       "created": "2023-03-17T00:00:00.000Z",
       "modified": "2023-03-17T00:00:00.000Z",
-      "name": "https://drive.google.com/uc?export=download&id=1sodzdxjed9t-ypcpxxi1hwkypwgq7-00&confirm=t",
-      "pattern": "[url:value = 'https://drive.google.com/uc?export=download&id=1sodzdxjed9t-ypcpxxi1hwkypwgq7-00&confirm=t']",
+      "name": "https://drive.google.com/uc?export=download&id=1SoDzDxjeD9T-yPcpXXI1hWkYpwGq7-00&confirm=t",
+      "pattern": "[url:value = 'https://drive.google.com/uc?export=download&id=1SoDzDxjeD9T-yPcpXXI1hWkYpwGq7-00&confirm=t']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b407026b-374f-5c34-9419-8ef6037795c2",
+      "created": "2023-03-17T00:00:00.000Z",
+      "modified": "2023-03-17T00:00:00.000Z",
+      "name": "wscript.exe",
+      "pattern": "[file:name = 'wscript.exe']",
       "pattern_type": "stix",
       "valid_from": "2023-03-17T00:00:00.000Z"
     },

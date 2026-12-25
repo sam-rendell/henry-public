@@ -12,6 +12,11 @@
       "published": "2026-09-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--c73cf1f3-b69a-592c-a1dc-4d6f3cefbac3",
+        "indicator--0aa69305-8c90-55be-a955-ff809a080ade",
+        "indicator--d46c5bcc-45c8-5a45-81ff-0c6cbf941aa9",
+        "indicator--76b2fa4e-7b8d-59ed-a640-2a10fb413aaf",
+        "indicator--9c8b78ee-0d1d-53ee-8003-85701f15c167",
         "indicator--cbe97aa0-1d3f-521e-9c2b-a6336a11d8c6",
         "indicator--bd4e474c-79e4-5ac8-a496-5689d1e4a3d0",
         "indicator--a44c3a70-dbfb-5c85-a1a6-87765c57a803",
@@ -19,9 +24,66 @@
         "indicator--88dc021b-1cbf-5d39-87ab-2290b2e7a7b8",
         "indicator--cfdcb1ad-f8c5-5a95-887a-10d6e94d082b",
         "indicator--485008c7-459f-5007-92cc-46ba0aad9418",
+        "indicator--7760233d-adfa-5831-9773-05e38b903d49",
+        "indicator--90dcfa4e-e55b-5fa0-8e0f-b0329b578596",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c73cf1f3-b69a-592c-a1dc-4d6f3cefbac3",
+      "created": "2026-09-17T00:00:00.000Z",
+      "modified": "2026-09-17T00:00:00.000Z",
+      "name": ".pid",
+      "pattern": "[file:name = '.pid']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0aa69305-8c90-55be-a955-ff809a080ade",
+      "created": "2026-09-17T00:00:00.000Z",
+      "modified": "2026-09-17T00:00:00.000Z",
+      "name": "103.170.217.184",
+      "pattern": "[ipv4-addr:value = '103.170.217.184']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d46c5bcc-45c8-5a45-81ff-0c6cbf941aa9",
+      "created": "2026-09-17T00:00:00.000Z",
+      "modified": "2026-09-17T00:00:00.000Z",
+      "name": "7b15605f23b131b3eeea57e031ae7cb32fc4b78c7bbb2025aa7a561ea5ae5159",
+      "pattern": "[file:hashes.'SHA-256' = '7b15605f23b131b3eeea57e031ae7cb32fc4b78c7bbb2025aa7a561ea5ae5159']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76b2fa4e-7b8d-59ed-a640-2a10fb413aaf",
+      "created": "2026-09-17T00:00:00.000Z",
+      "modified": "2026-09-17T00:00:00.000Z",
+      "name": "for.pid",
+      "pattern": "[domain-name:value = 'for.pid']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c8b78ee-0d1d-53ee-8003-85701f15c167",
+      "created": "2026-09-17T00:00:00.000Z",
+      "modified": "2026-09-17T00:00:00.000Z",
+      "name": "http://103.170.217.184:8787",
+      "pattern": "[url:value = 'http://103.170.217.184:8787']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-17T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -97,6 +159,28 @@
       "modified": "2026-09-17T00:00:00.000Z",
       "name": "https://api.npoint.io/ddae72efbb6714fae922",
       "pattern": "[url:value = 'https://api.npoint.io/ddae72efbb6714fae922']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7760233d-adfa-5831-9773-05e38b903d49",
+      "created": "2026-09-17T00:00:00.000Z",
+      "modified": "2026-09-17T00:00:00.000Z",
+      "name": "init.js",
+      "pattern": "[file:name = 'init.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90dcfa4e-e55b-5fa0-8e0f-b0329b578596",
+      "created": "2026-09-17T00:00:00.000Z",
+      "modified": "2026-09-17T00:00:00.000Z",
+      "name": "loader.js",
+      "pattern": "[file:name = 'loader.js']",
       "pattern_type": "stix",
       "valid_from": "2026-09-17T00:00:00.000Z"
     },

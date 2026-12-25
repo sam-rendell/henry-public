@@ -19,6 +19,7 @@
         "indicator--d4e7b93a-4d84-5634-af90-0c6fa033fa74",
         "indicator--a1792df8-accf-566d-8d81-af78ace02920",
         "indicator--4f46e523-f006-5aa2-9508-4fa766f5ffe7",
+        "indicator--7e0983e4-be52-5291-8ef2-25a5eedae6ae",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -96,6 +97,17 @@
       "modified": "2025-02-04T00:00:00.000Z",
       "name": "74.50.94.175",
       "pattern": "[ipv4-addr:value = '74.50.94.175']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e0983e4-be52-5291-8ef2-25a5eedae6ae",
+      "created": "2025-02-04T00:00:00.000Z",
+      "modified": "2025-02-04T00:00:00.000Z",
+      "name": "Invoke-ReflectivePEInjection.ps1",
+      "pattern": "[file:name = 'Invoke-ReflectivePEInjection.ps1']",
       "pattern_type": "stix",
       "valid_from": "2025-02-04T00:00:00.000Z"
     },

@@ -12,12 +12,36 @@
       "published": "2020-03-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a5b355d4-d562-5a4c-aab4-ab6e0e1bc222",
+        "indicator--9e6e09cd-f2db-53f0-9bf6-5e368eb85578",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5b355d4-d562-5a4c-aab4-ab6e0e1bc222",
+      "created": "2020-03-03T00:00:00.000Z",
+      "modified": "2020-03-03T00:00:00.000Z",
+      "name": "PAEC_Security_Advisory.doc",
+      "pattern": "[file:name = 'PAEC_Security_Advisory.doc']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e6e09cd-f2db-53f0-9bf6-5e368eb85578",
+      "created": "2020-03-03T00:00:00.000Z",
+      "modified": "2020-03-03T00:00:00.000Z",
+      "name": "and.co.uk",
+      "pattern": "[domain-name:value = 'and.co.uk']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-03T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

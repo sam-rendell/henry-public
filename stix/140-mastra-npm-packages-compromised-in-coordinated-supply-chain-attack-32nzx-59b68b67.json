@@ -15,8 +15,14 @@
         "indicator--c2c459e4-d36a-5d77-a233-08a0cb8e8c9a",
         "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
         "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+        "indicator--e251409c-c512-5966-9b81-c1edb4d856fe",
         "indicator--644725eb-bd79-54a3-819f-463e29c00622",
-        "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788"
+        "indicator--893f6657-3b40-52a6-ba86-97ea5bd22e24",
+        "indicator--568515da-b53d-584a-8f5b-11ac2ef9e3cd",
+        "indicator--29a9e24c-fbcb-57de-a426-5f0780871ae1",
+        "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
+        "indicator--b0db846a-01af-53f6-ac22-a2bc9ba5bbd7",
+        "indicator--136f298e-c67e-58d8-bab9-6e3783d1c7ff"
       ]
     },
     {
@@ -55,6 +61,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--e251409c-c512-5966-9b81-c1edb4d856fe",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "9570f77a5e1511869f4e554e7166df9fde081f2583e293c2569621792ed7d9c9",
+      "pattern": "[file:hashes.'SHA-256' = '9570f77a5e1511869f4e554e7166df9fde081f2583e293c2569621792ed7d9c9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--644725eb-bd79-54a3-819f-463e29c00622",
       "created": "2026-06-17T00:00:00.000Z",
       "modified": "2026-06-17T00:00:00.000Z",
@@ -66,11 +83,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--893f6657-3b40-52a6-ba86-97ea5bd22e24",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "c38954e85bf5433e61e7c8f4230336695624ae88b6953afabf7bf817aa91b638",
+      "pattern": "[file:hashes.'SHA-256' = 'c38954e85bf5433e61e7c8f4230336695624ae88b6953afabf7bf817aa91b638']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--568515da-b53d-584a-8f5b-11ac2ef9e3cd",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "cdec8b20338beb708b5be8d3d7a3041a35a8b0fb92f9186262f312d55ff82066",
+      "pattern": "[file:hashes.'SHA-256' = 'cdec8b20338beb708b5be8d3d7a3041a35a8b0fb92f9186262f312d55ff82066']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--29a9e24c-fbcb-57de-a426-5f0780871ae1",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "https://23.254.164.123/49890878",
+      "pattern": "[url:value = 'https://23.254.164.123/49890878']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
       "created": "2026-06-17T00:00:00.000Z",
       "modified": "2026-06-17T00:00:00.000Z",
       "name": "https://23.254.164.92:8000/update/49890878",
       "pattern": "[url:value = 'https://23.254.164.92:8000/update/49890878']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0db846a-01af-53f6-ac22-a2bc9ba5bbd7",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "hwsrv-1327785.hostwindsdns.com",
+      "pattern": "[domain-name:value = 'hwsrv-1327785.hostwindsdns.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--136f298e-c67e-58d8-bab9-6e3783d1c7ff",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "hwsrv-1327786.hostwindsdns.com",
+      "pattern": "[domain-name:value = 'hwsrv-1327786.hostwindsdns.com']",
       "pattern_type": "stix",
       "valid_from": "2026-06-17T00:00:00.000Z"
     }

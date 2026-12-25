@@ -11,7 +11,32 @@
       "name": "Inside the Impermax V3 Hack",
       "published": "2025-08-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--1154e17f-0ab7-58fe-b5a8-a5bb0c031b5b" ]
+      "object_refs": [
+        "indicator--a65734de-65a4-56e1-9afb-de30eeeacfd0",
+        "indicator--7ed9c67d-4df1-56cf-8deb-ea0367087afa"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a65734de-65a4-56e1-9afb-de30eeeacfd0",
+      "created": "2025-08-27T00:00:00.000Z",
+      "modified": "2025-08-27T00:00:00.000Z",
+      "name": "0x98e938899902217465f17cf0b76d12b3dca8ce1b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x98e938899902217465f17cf0b76d12b3dca8ce1b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ed9c67d-4df1-56cf-8deb-ea0367087afa",
+      "created": "2025-08-27T00:00:00.000Z",
+      "modified": "2025-08-27T00:00:00.000Z",
+      "name": "0xe3223f7e3343c2c8079f261d59ee1e513086c7c3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe3223f7e3343c2c8079f261d59ee1e513086c7c3']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-27T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,44 @@
       "name": "Apple, Explained",
       "published": "2026-06-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--20427b8c-b852-5214-b574-97288f6611da" ]
+      "object_refs": [
+        "indicator--7ab58ba2-dd05-5d07-8793-5f6b2f152546",
+        "indicator--9639f130-c10d-527a-8730-91c3af49ec7b",
+        "indicator--dbc99d0a-c6ff-5043-b272-4058ad7f5b0a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ab58ba2-dd05-5d07-8793-5f6b2f152546",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "app.rwa.xyz",
+      "pattern": "[domain-name:value = 'app.rwa.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9639f130-c10d-527a-8730-91c3af49ec7b",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "dev.moonpay.com",
+      "pattern": "[domain-name:value = 'dev.moonpay.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbc99d0a-c6ff-5043-b272-4058ad7f5b0a",
+      "created": "2026-06-22T00:00:00.000Z",
+      "modified": "2026-06-22T00:00:00.000Z",
+      "name": "genfinity.io",
+      "pattern": "[domain-name:value = 'genfinity.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-22T00:00:00.000Z"
     }
   ]
 }

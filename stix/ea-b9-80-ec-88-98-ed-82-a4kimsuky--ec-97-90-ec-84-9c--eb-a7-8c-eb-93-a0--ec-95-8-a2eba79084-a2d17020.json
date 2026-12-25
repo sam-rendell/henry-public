@@ -12,9 +12,14 @@
       "published": "2024-08-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--e100b349-f22a-5d88-8ced-d2e1c1991f0c",
+        "indicator--35fe132b-b421-5a4c-93fe-7afe824980db",
+        "indicator--cae96903-9976-5809-8107-77ca169b14fd",
         "indicator--fd07389a-f9e5-5378-ae68-f2ced8efc385",
+        "indicator--7a749e5e-38ec-577c-b8b7-5800d8749585",
         "indicator--de186857-00a1-5f2c-a266-c09a11eecd77",
         "indicator--2cad3fb4-b7c2-59b3-a47b-d8427bda136e",
+        "indicator--8652fdda-42f7-5a6d-98fa-0e4330593e78",
         "indicator--b62935f5-53b5-5011-9fa5-a293cef671a4",
         "indicator--1bbefbb3-43cc-5b92-8e67-35a372943450",
         "indicator--fb680277-3e9a-5497-bcdc-b01c3e42a10d",
@@ -25,11 +30,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--e100b349-f22a-5d88-8ced-d2e1c1991f0c",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "06e2ab3fe5afc927642244644dfddb0f920ff1ab11c5e5631e26dbd62ed6978a",
+      "pattern": "[file:hashes.'SHA-256' = '06e2ab3fe5afc927642244644dfddb0f920ff1ab11c5e5631e26dbd62ed6978a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35fe132b-b421-5a4c-93fe-7afe824980db",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "123123.exe",
+      "pattern": "[file:name = '123123.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cae96903-9976-5809-8107-77ca169b14fd",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "3.certutil.exe",
+      "pattern": "[file:name = '3.certutil.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--fd07389a-f9e5-5378-ae68-f2ced8efc385",
       "created": "2024-08-07T00:00:00.000Z",
       "modified": "2024-08-07T00:00:00.000Z",
       "name": "4df86f74f192202ee6ac82095804d681086c5a2009807f6f4e1def15915671c2",
       "pattern": "[file:hashes.'SHA-256' = '4df86f74f192202ee6ac82095804d681086c5a2009807f6f4e1def15915671c2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a749e5e-38ec-577c-b8b7-5800d8749585",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "5440699e3ad3443e1cec835f09715c63033e5c75b7a1cfd7e351602bdfecb434",
+      "pattern": "[file:hashes.'SHA-256' = '5440699e3ad3443e1cec835f09715c63033e5c75b7a1cfd7e351602bdfecb434']",
       "pattern_type": "stix",
       "valid_from": "2024-08-07T00:00:00.000Z"
     },
@@ -52,6 +101,17 @@
       "modified": "2024-08-07T00:00:00.000Z",
       "name": "97d91cd399b5c4c6f2edd32e1a4211aba9b77f9d",
       "pattern": "[file:hashes.'SHA-1' = '97d91cd399b5c4c6f2edd32e1a4211aba9b77f9d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8652fdda-42f7-5a6d-98fa-0e4330593e78",
+      "created": "2024-08-07T00:00:00.000Z",
+      "modified": "2024-08-07T00:00:00.000Z",
+      "name": "bgn9jPn.g6Ky",
+      "pattern": "[file:name = 'bgn9jPn.g6Ky']",
       "pattern_type": "stix",
       "valid_from": "2024-08-07T00:00:00.000Z"
     },

@@ -12,15 +12,70 @@
       "published": "2017-02-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a2ab5ac2-5df8-5022-9179-af3f79e4dbea",
+        "indicator--8c859829-e166-51ec-80b6-fe5611483131",
+        "indicator--0b8a7b26-d622-5c1d-be84-c989f520846a",
+        "indicator--0c50ac63-ab3c-56ba-8745-80004e85c398",
         "indicator--96c60435-5bd8-5e94-a6f3-f677925bfc06",
         "indicator--d2cbabb0-09e9-5a13-907f-47826f478e3a",
         "indicator--660c7cd8-d110-5f76-8c82-e2badf45e288",
+        "indicator--fc583781-285f-5de1-b060-0bff1102d916",
+        "indicator--eab80150-dbaf-542a-92c5-e27f0048f57e",
         "indicator--faac1754-2964-5b89-bfd7-49a01091dcca",
+        "indicator--dcdca03a-f64c-547a-af45-340d4acda233",
+        "indicator--b4df8922-be21-5d2c-9487-0a6b53c1c0af",
+        "indicator--fb53d78e-b6d8-5083-999e-dba58b54c236",
         "indicator--49ae2609-2ea2-53e6-9d33-a86cfc197d17",
+        "indicator--f870e14f-5204-5eba-afa1-e1b5cd152dc8",
         "indicator--b5a19702-e196-5647-86a5-54a878f3cb7e",
         "indicator--6d7b3e81-c540-51f7-a4f7-16418e61475d",
+        "indicator--cd40c214-817d-5d65-bccc-26c2dfdcaf9e",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2ab5ac2-5df8-5022-9179-af3f79e4dbea",
+      "created": "2017-02-03T00:00:00.000Z",
+      "modified": "2017-02-03T00:00:00.000Z",
+      "name": "125.214.195.17",
+      "pattern": "[ipv4-addr:value = '125.214.195.17']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c859829-e166-51ec-80b6-fe5611483131",
+      "created": "2017-02-03T00:00:00.000Z",
+      "modified": "2017-02-03T00:00:00.000Z",
+      "name": "196.29.166.218",
+      "pattern": "[ipv4-addr:value = '196.29.166.218']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b8a7b26-d622-5c1d-be84-c989f520846a",
+      "created": "2017-02-03T00:00:00.000Z",
+      "modified": "2017-02-03T00:00:00.000Z",
+      "name": "1bfbc0c9e0d9ceb5c3f4f6ced6bcfeae",
+      "pattern": "[file:hashes.MD5 = '1bfbc0c9e0d9ceb5c3f4f6ced6bcfeae']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c50ac63-ab3c-56ba-8745-80004e85c398",
+      "created": "2017-02-03T00:00:00.000Z",
+      "modified": "2017-02-03T00:00:00.000Z",
+      "name": "496207db444203a6a9c02a32aff28d563999736c",
+      "pattern": "[file:hashes.'SHA-1' = '496207db444203a6a9c02a32aff28d563999736c']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-03T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -58,6 +113,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--fc583781-285f-5de1-b060-0bff1102d916",
+      "created": "2017-02-03T00:00:00.000Z",
+      "modified": "2017-02-03T00:00:00.000Z",
+      "name": "c1364bbf63b3617b25b58209e4529d8c",
+      "pattern": "[file:hashes.MD5 = 'c1364bbf63b3617b25b58209e4529d8c']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eab80150-dbaf-542a-92c5-e27f0048f57e",
+      "created": "2017-02-03T00:00:00.000Z",
+      "modified": "2017-02-03T00:00:00.000Z",
+      "name": "cc6a731e9daff84bae4214603e1c3bad8d6735b0cbb2a0ec1635b36e6a38cb3a",
+      "pattern": "[file:hashes.'SHA-256' = 'cc6a731e9daff84bae4214603e1c3bad8d6735b0cbb2a0ec1635b36e6a38cb3a']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--faac1754-2964-5b89-bfd7-49a01091dcca",
       "created": "2017-02-03T00:00:00.000Z",
       "modified": "2017-02-03T00:00:00.000Z",
@@ -69,11 +146,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--dcdca03a-f64c-547a-af45-340d4acda233",
+      "created": "2017-02-03T00:00:00.000Z",
+      "modified": "2017-02-03T00:00:00.000Z",
+      "name": "fc8607c155617e09d540c5030eabad9a9512f656f16b38682fd50b2007583e9b",
+      "pattern": "[file:hashes.'SHA-256' = 'fc8607c155617e09d540c5030eabad9a9512f656f16b38682fd50b2007583e9b']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4df8922-be21-5d2c-9487-0a6b53c1c0af",
+      "created": "2017-02-03T00:00:00.000Z",
+      "modified": "2017-02-03T00:00:00.000Z",
+      "name": "http://sap.misapor.ch/vishop/view.jsp?pagenum=1",
+      "pattern": "[url:value = 'http://sap.misapor.ch/vishop/view.jsp?pagenum=1']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb53d78e-b6d8-5083-999e-dba58b54c236",
+      "created": "2017-02-03T00:00:00.000Z",
+      "modified": "2017-02-03T00:00:00.000Z",
+      "name": "http://www.knf.gov.pl/DefaultDesign/Layouts/KNF2013/resources/accordian-src.js?ver=11",
+      "pattern": "[url:value = 'http://www.knf.gov.pl/DefaultDesign/Layouts/KNF2013/resources/accordian-src.js?ver=11']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--49ae2609-2ea2-53e6-9d33-a86cfc197d17",
       "created": "2017-02-03T00:00:00.000Z",
       "modified": "2017-02-03T00:00:00.000Z",
       "name": "https://sap.misapor.ch/vishop/view.jsp?pagenum=1",
       "pattern": "[url:value = 'https://sap.misapor.ch/vishop/view.jsp?pagenum=1']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f870e14f-5204-5eba-afa1-e1b5cd152dc8",
+      "created": "2017-02-03T00:00:00.000Z",
+      "modified": "2017-02-03T00:00:00.000Z",
+      "name": "https://www.eye-watch.in/design/fancybox/Pnf.action",
+      "pattern": "[url:value = 'https://www.eye-watch.in/design/fancybox/Pnf.action']",
       "pattern_type": "stix",
       "valid_from": "2017-02-03T00:00:00.000Z"
     },
@@ -96,6 +217,17 @@
       "modified": "2017-02-03T00:00:00.000Z",
       "name": "sap.misapor.ch",
       "pattern": "[domain-name:value = 'sap.misapor.ch']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd40c214-817d-5d65-bccc-26c2dfdcaf9e",
+      "created": "2017-02-03T00:00:00.000Z",
+      "modified": "2017-02-03T00:00:00.000Z",
+      "name": "www.eye-watch.in",
+      "pattern": "[domain-name:value = 'www.eye-watch.in']",
       "pattern_type": "stix",
       "valid_from": "2017-02-03T00:00:00.000Z"
     },

@@ -11,7 +11,116 @@
       "name": "TeamPCP strikes again - telnyx popular PyPI library compromised - JFrog Security Research",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e6b53af2-b06e-583f-b023-42b44dd682fe" ]
+      "object_refs": [
+        "indicator--b6b0a28b-c1b4-5240-ab6e-d8ea75cc520e",
+        "indicator--cf634327-1672-5ffd-9ff7-ce5a02b40d58",
+        "indicator--8cedc1e5-3e03-54eb-bf97-483b041fa84c",
+        "indicator--a1c965b1-6b89-5d55-912f-a5027f24c4c8",
+        "indicator--2fd4b1a8-5477-5db2-84df-795328920c65",
+        "indicator--e51cda9f-ec84-5f1a-b050-b5dfdb0b5921",
+        "indicator--cd382530-283b-5099-8992-4e41790c1939",
+        "indicator--e5113fae-a861-5786-af34-73c11673b562",
+        "indicator--9a89e917-2809-5251-8ee5-5ac5c5f0e81a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6b0a28b-c1b4-5240-ab6e-d8ea75cc520e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "83.142.209.203",
+      "pattern": "[ipv4-addr:value = '83.142.209.203']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf634327-1672-5ffd-9ff7-ce5a02b40d58",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "audiomon.service",
+      "pattern": "[file:name = 'audiomon.service']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8cedc1e5-3e03-54eb-bf97-483b041fa84c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "hangup.wav",
+      "pattern": "[file:name = 'hangup.wav']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1c965b1-6b89-5d55-912f-a5027f24c4c8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://83.142.209.203:8080",
+      "pattern": "[url:value = 'http://83.142.209.203:8080']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2fd4b1a8-5477-5db2-84df-795328920c65",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://83.142.209.203:8080/",
+      "pattern": "[url:value = 'http://83.142.209.203:8080/']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e51cda9f-ec84-5f1a-b050-b5dfdb0b5921",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://83.142.209.203:8080/hangup.wav",
+      "pattern": "[url:value = 'http://83.142.209.203:8080/hangup.wav']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd382530-283b-5099-8992-4e41790c1939",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://83.142.209.203:8080/ringtone.wav",
+      "pattern": "[url:value = 'http://83.142.209.203:8080/ringtone.wav']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5113fae-a861-5786-af34-73c11673b562",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ringtone.wav",
+      "pattern": "[file:name = 'ringtone.wav']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a89e917-2809-5251-8ee5-5ac5c5f0e81a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "tpcp.tar.gz",
+      "pattern": "[file:name = 'tpcp.tar.gz']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -12,9 +12,33 @@
       "published": "2023-11-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b2bb13f9-37c6-5b45-8a6c-d6642ac5520e",
+        "indicator--6329e635-52d5-59ae-a884-961d81da0ce5",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2bb13f9-37c6-5b45-8a6c-d6642ac5520e",
+      "created": "2023-11-30T00:00:00.000Z",
+      "modified": "2023-11-30T00:00:00.000Z",
+      "name": "bobo.ps1",
+      "pattern": "[file:name = 'bobo.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6329e635-52d5-59ae-a884-961d81da0ce5",
+      "created": "2023-11-30T00:00:00.000Z",
+      "modified": "2023-11-30T00:00:00.000Z",
+      "name": "flower01.ps1",
+      "pattern": "[file:name = 'flower01.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-30T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -11,7 +11,56 @@
       "name": "Exclusive: Austrian Programmer And Ex Crypto CEO Likely Stole $11 Billion Of Ether",
       "published": "2022-02-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ddb13a25-09d6-5ead-91f4-f5c46c77ed0b" ]
+      "object_refs": [
+        "indicator--b8681039-0e7a-5979-be16-3601f37883f4",
+        "indicator--b3ab92a6-582c-5514-bd14-613cc8cd3ebe",
+        "indicator--732664b3-baec-5678-a451-c4b4cf642ee6",
+        "indicator--8b8380fa-5e92-5a21-ab17-322986c0757d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8681039-0e7a-5979-be16-3601f37883f4",
+      "created": "2022-02-22T00:00:00.000Z",
+      "modified": "2022-02-22T00:00:00.000Z",
+      "name": "grin.toby.ai",
+      "pattern": "[domain-name:value = 'grin.toby.ai']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3ab92a6-582c-5514-bd14-613cc8cd3ebe",
+      "created": "2022-02-22T00:00:00.000Z",
+      "modified": "2022-02-22T00:00:00.000Z",
+      "name": "ln.toby.ai",
+      "pattern": "[domain-name:value = 'ln.toby.ai']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--732664b3-baec-5678-a451-c4b4cf642ee6",
+      "created": "2022-02-22T00:00:00.000Z",
+      "modified": "2022-02-22T00:00:00.000Z",
+      "name": "lnd.ln.toby.ai",
+      "pattern": "[domain-name:value = 'lnd.ln.toby.ai']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b8380fa-5e92-5a21-ab17-322986c0757d",
+      "created": "2022-02-22T00:00:00.000Z",
+      "modified": "2022-02-22T00:00:00.000Z",
+      "name": "toby.ai",
+      "pattern": "[domain-name:value = 'toby.ai']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-22T00:00:00.000Z"
     }
   ]
 }

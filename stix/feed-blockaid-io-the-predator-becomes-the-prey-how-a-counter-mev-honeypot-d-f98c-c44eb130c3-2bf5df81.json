@@ -11,7 +11,44 @@
       "name": "The Predator Becomes the Prey: How a Counter-MEV Honeypot Drained $7.5M from JaredFromSubway",
       "published": "2026-06-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--29d8e827-5e97-5e5e-85b6-67301fe088b0" ]
+      "object_refs": [
+        "indicator--06c23988-2726-5207-b61f-0615c0053387",
+        "indicator--3b890e21-25c6-54c0-bbe9-e4756224ec71",
+        "indicator--cda5a59e-c617-51f4-b420-580339cf2579"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06c23988-2726-5207-b61f-0615c0053387",
+      "created": "2026-06-23T00:00:00.000Z",
+      "modified": "2026-06-23T00:00:00.000Z",
+      "name": "0x3e37f4a10d771ba9de44b6d301410b1bedea65d0",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3e37f4a10d771ba9de44b6d301410b1bedea65d0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b890e21-25c6-54c0-bbe9-e4756224ec71",
+      "created": "2026-06-23T00:00:00.000Z",
+      "modified": "2026-06-23T00:00:00.000Z",
+      "name": "0x5af38735b215b00aa7c9f93fed7ee415cecb36e1",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x5af38735b215b00aa7c9f93fed7ee415cecb36e1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cda5a59e-c617-51f4-b420-580339cf2579",
+      "created": "2026-06-23T00:00:00.000Z",
+      "modified": "2026-06-23T00:00:00.000Z",
+      "name": "0xb84db016324e8f2bfdd8dd9c260338aee0a8df52",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb84db016324e8f2bfdd8dd9c260338aee0a8df52']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-23T00:00:00.000Z"
     }
   ]
 }

@@ -13,13 +13,18 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--7122b0d1-2208-5ec4-9345-987cca6a8d6f",
+        "indicator--47eb80ba-01ee-5d7a-815e-33a173a162b7",
         "indicator--58adc7c3-bf43-56c5-a8ef-e0f866e21757",
         "indicator--7c4ea777-e271-5dbf-afbe-d05068aeeafc",
         "indicator--9df2e50e-b33f-5136-b928-1a9324e12ef9",
         "indicator--f5ca417c-262a-525d-934b-f6b3b14a3a3d",
+        "indicator--f5fb7439-e54c-51f1-9e56-d4bbac60bd4e",
+        "indicator--fb27ee71-dc37-596a-9bde-3d64cec3aaa8",
         "indicator--c413fcf7-d43d-5e0f-ac7a-5b88d5b0eb9f",
         "indicator--611441a6-7ba8-52dd-992c-64887a669d83",
         "indicator--d32dd51f-592e-54de-9a6b-f3b459e9bc8b",
+        "indicator--29ca6c5c-0b0a-5918-b925-c1259425ad1a",
+        "indicator--d097e0c8-e6c3-5057-9c31-ee5991ea966e",
         "indicator--9cc8200d-3fac-5c30-aeac-d411acf10708",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -32,6 +37,17 @@
       "modified": "2023-09-01T00:00:00.000Z",
       "name": "282e926eb90960a8a807dd0b9e8668e39b38e6961b0023b09f8b56d287ae11cb",
       "pattern": "[file:hashes.'SHA-256' = '282e926eb90960a8a807dd0b9e8668e39b38e6961b0023b09f8b56d287ae11cb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47eb80ba-01ee-5d7a-815e-33a173a162b7",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "4000.explorer.exe",
+      "pattern": "[file:name = '4000.explorer.exe']",
       "pattern_type": "stix",
       "valid_from": "2023-09-01T00:00:00.000Z"
     },
@@ -82,6 +98,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--f5fb7439-e54c-51f1-9e56-d4bbac60bd4e",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "Autoit3.exe",
+      "pattern": "[file:name = 'Autoit3.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb27ee71-dc37-596a-9bde-3d64cec3aaa8",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "MTdYFp.au3",
+      "pattern": "[file:name = 'MTdYFp.au3']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--c413fcf7-d43d-5e0f-ac7a-5b88d5b0eb9f",
       "created": "2023-09-01T00:00:00.000Z",
       "modified": "2023-09-01T00:00:00.000Z",
@@ -109,6 +147,28 @@
       "modified": "2023-09-01T00:00:00.000Z",
       "name": "https://syra.forumcommunity.net/?t=55181142",
       "pattern": "[url:value = 'https://syra.forumcommunity.net/?t=55181142']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--29ca6c5c-0b0a-5918-b925-c1259425ad1a",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "solmir.pdb",
+      "pattern": "[file:name = 'solmir.pdb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d097e0c8-e6c3-5057-9c31-ee5991ea966e",
+      "created": "2023-09-01T00:00:00.000Z",
+      "modified": "2023-09-01T00:00:00.000Z",
+      "name": "solmir_1.pdb",
+      "pattern": "[file:name = 'solmir_1.pdb']",
       "pattern_type": "stix",
       "valid_from": "2023-09-01T00:00:00.000Z"
     },

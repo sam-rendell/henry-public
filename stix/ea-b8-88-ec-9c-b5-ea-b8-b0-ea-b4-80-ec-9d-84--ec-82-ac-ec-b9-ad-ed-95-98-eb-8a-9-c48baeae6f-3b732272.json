@@ -12,10 +12,34 @@
       "published": "2023-08-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0e33af27-fbd9-5b7b-91de-0bff588e2907",
+        "indicator--25e9da39-08b1-5c36-b7f5-fe5fe19d7d19",
         "indicator--07213aee-531f-580f-8ebd-8751854fe5f1",
         "indicator--311fb674-7f69-5bbf-b609-0a66060fbf47",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e33af27-fbd9-5b7b-91de-0bff588e2907",
+      "created": "2023-08-01T00:00:00.000Z",
+      "modified": "2023-08-01T00:00:00.000Z",
+      "name": "Docs.jse",
+      "pattern": "[file:name = 'Docs.jse']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25e9da39-08b1-5c36-b7f5-fe5fe19d7d19",
+      "created": "2023-08-01T00:00:00.000Z",
+      "modified": "2023-08-01T00:00:00.000Z",
+      "name": "alg.exe",
+      "pattern": "[file:name = 'alg.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-01T00:00:00.000Z"
     },
     {
       "type": "indicator",

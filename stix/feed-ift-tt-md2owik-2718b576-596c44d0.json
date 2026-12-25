@@ -11,7 +11,44 @@
       "name": "Molding lies into reality || Exploiting CVE-2024-4358",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--203eb1dc-087a-5b9e-bae5-62d7227478ef" ]
+      "object_refs": [
+        "indicator--7594ac36-4ede-5019-9cfd-bf44e70b6a23",
+        "indicator--6391139f-736c-5afe-a6d2-1046aa37b080",
+        "indicator--9da8f597-4fe4-5d32-92bb-392b48cbf367"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7594ac36-4ede-5019-9cfd-bf44e70b6a23",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "correct.net",
+      "pattern": "[domain-name:value = 'correct.net']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6391139f-736c-5afe-a6d2-1046aa37b080",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "credentials.txt",
+      "pattern": "[file:name = 'credentials.txt']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9da8f597-4fe4-5d32-92bb-392b48cbf367",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "exploit.trdp",
+      "pattern": "[file:name = 'exploit.trdp']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

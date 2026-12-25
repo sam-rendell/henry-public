@@ -11,7 +11,32 @@
       "name": "GCP — Domain Wide Delegation Abuses",
       "published": "2023-10-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--1f81ab4c-3103-5dac-9ee4-94d1e2e40555" ]
+      "object_refs": [
+        "indicator--99406e0b-fce8-561e-9e2e-a75f5ee3f6fc",
+        "indicator--63884555-0ef2-51c5-918c-b43c08ca4671"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--99406e0b-fce8-561e-9e2e-a75f5ee3f6fc",
+      "created": "2023-10-18T00:00:00.000Z",
+      "modified": "2023-10-18T00:00:00.000Z",
+      "name": "691578440296-compute@developer.gserviceaccount.com",
+      "pattern": "[email-addr:value = '691578440296-compute@developer.gserviceaccount.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63884555-0ef2-51c5-918c-b43c08ca4671",
+      "created": "2023-10-18T00:00:00.000Z",
+      "modified": "2023-10-18T00:00:00.000Z",
+      "name": "targeted.delegated@mackinsoncloud.com",
+      "pattern": "[email-addr:value = 'targeted.delegated@mackinsoncloud.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-18T00:00:00.000Z"
     }
   ]
 }

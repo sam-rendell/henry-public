@@ -12,10 +12,70 @@
       "published": "2019-01-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--daae5ab8-5a6f-5464-b745-e02245d9810a",
+        "indicator--7145524a-c750-5ec8-9e95-4473a71f0d11",
+        "indicator--21e80dd7-977e-5c23-acfb-be5501eafd2e",
+        "indicator--9bc90598-93fa-5da1-96eb-31de08c538b6",
+        "indicator--e5bc91fc-4c9d-55a0-8633-eb12d633a408",
         "indicator--c809853d-73e2-58d1-8222-33cf45a7898b",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--daae5ab8-5a6f-5464-b745-e02245d9810a",
+      "created": "2019-01-20T00:00:00.000Z",
+      "modified": "2019-01-20T00:00:00.000Z",
+      "name": "AlyacEst",
+      "pattern": "[file:name = 'AlyacEst']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7145524a-c750-5ec8-9e95-4473a71f0d11",
+      "created": "2019-01-20T00:00:00.000Z",
+      "modified": "2019-01-20T00:00:00.000Z",
+      "name": "AlyacMonitor.db",
+      "pattern": "[file:name = 'AlyacMonitor.db']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21e80dd7-977e-5c23-acfb-be5501eafd2e",
+      "created": "2019-01-20T00:00:00.000Z",
+      "modified": "2019-01-20T00:00:00.000Z",
+      "name": "AlyacMonitor.db_ini",
+      "pattern": "[file:name = 'AlyacMonitor.db_ini']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bc90598-93fa-5da1-96eb-31de08c538b6",
+      "created": "2019-01-20T00:00:00.000Z",
+      "modified": "2019-01-20T00:00:00.000Z",
+      "name": "AlyacMonitor.dll",
+      "pattern": "[file:name = 'AlyacMonitor.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5bc91fc-4c9d-55a0-8633-eb12d633a408",
+      "created": "2019-01-20T00:00:00.000Z",
+      "modified": "2019-01-20T00:00:00.000Z",
+      "name": "rns.bat",
+      "pattern": "[file:name = 'rns.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-20T00:00:00.000Z"
     },
     {
       "type": "indicator",

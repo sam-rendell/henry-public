@@ -78,6 +78,7 @@
         "indicator--dc4371ec-6951-535b-95eb-c1241f30b8ba",
         "indicator--3e214157-3cda-54ac-96d5-95adaf9b058d",
         "indicator--f22fedbe-56e1-5949-9675-6ce4c41da93d",
+        "indicator--02a275d7-955c-5b24-9199-f5b440cf0dd8",
         "indicator--8a174af9-c75e-5090-9972-14d690b89de4",
         "indicator--63f93137-e56b-58f1-9896-17abfba5fbf5",
         "indicator--2b3474ca-8746-5108-a3e7-23c6bec75353",
@@ -87,6 +88,7 @@
         "indicator--a2357a3b-7b05-59ab-9fe2-3c4810d62ed3",
         "indicator--b936fc98-0d6c-5f85-aaa0-b1492ad66e15",
         "indicator--685df6c2-a15f-50f5-b88b-9ad80259d0f5",
+        "indicator--b2356c96-689f-52b5-809a-54c2b3979c43",
         "indicator--10528e9b-d97f-5469-93be-e7a0fc34c4e5",
         "indicator--4bf24cc4-5ce6-5f97-bfc7-350065eb05b7",
         "indicator--4fe6deb8-c62f-54dd-bedd-51ce744f4bd3",
@@ -97,6 +99,7 @@
         "indicator--85e8d737-547d-5a49-a1f7-be854c275dbb",
         "indicator--ad274239-cbb3-5626-81a0-444825023ab5",
         "indicator--d54e81a8-739b-5500-bb35-b4916efdd9aa",
+        "indicator--ab98debc-2f25-513d-a1ec-6951a2a027d2",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
@@ -830,6 +833,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--02a275d7-955c-5b24-9199-f5b440cf0dd8",
+      "created": "2024-10-23T00:00:00.000Z",
+      "modified": "2024-10-23T00:00:00.000Z",
+      "name": "FCCCall.exe",
+      "pattern": "[file:name = 'FCCCall.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8a174af9-c75e-5090-9972-14d690b89de4",
       "created": "2024-10-23T00:00:00.000Z",
       "modified": "2024-10-23T00:00:00.000Z",
@@ -923,6 +937,17 @@
       "modified": "2024-10-23T00:00:00.000Z",
       "name": "fca6351f0a913e3ca9df5cb0e0d5c0a05bcf580bcc57c4e858ee5378969430cd",
       "pattern": "[file:hashes.'SHA-256' = 'fca6351f0a913e3ca9df5cb0e0d5c0a05bcf580bcc57c4e858ee5378969430cd']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2356c96-689f-52b5-809a-54c2b3979c43",
+      "created": "2024-10-23T00:00:00.000Z",
+      "modified": "2024-10-23T00:00:00.000Z",
+      "name": "fcccall.msi",
+      "pattern": "[file:name = 'fcccall.msi']",
       "pattern_type": "stix",
       "valid_from": "2024-10-23T00:00:00.000Z"
     },
@@ -1033,6 +1058,17 @@
       "modified": "2024-10-23T00:00:00.000Z",
       "name": "ipcheck.cloud",
       "pattern": "[domain-name:value = 'ipcheck.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab98debc-2f25-513d-a1ec-6951a2a027d2",
+      "created": "2024-10-23T00:00:00.000Z",
+      "modified": "2024-10-23T00:00:00.000Z",
+      "name": "main99.py",
+      "pattern": "[file:name = 'main99.py']",
       "pattern_type": "stix",
       "valid_from": "2024-10-23T00:00:00.000Z"
     },

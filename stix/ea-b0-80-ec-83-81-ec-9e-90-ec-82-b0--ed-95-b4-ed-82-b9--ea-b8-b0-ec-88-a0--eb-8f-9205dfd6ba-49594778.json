@@ -13,7 +13,10 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--ec2df2ec-8286-5f0d-afcb-1d51e54f0ad6",
-        "indicator--6f8f5438-4815-5103-b883-09826e039071"
+        "indicator--e4ba94c7-2f4a-56e5-a5fd-318422fa0c1b",
+        "indicator--6f8f5438-4815-5103-b883-09826e039071",
+        "indicator--8e8f0ba1-0d3a-5e31-89e3-790800967c77",
+        "indicator--0e565c9c-da97-524e-965b-5395e7b2a807"
       ]
     },
     {
@@ -30,11 +33,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--e4ba94c7-2f4a-56e5-a5fd-318422fa0c1b",
+      "created": "2023-03-23T00:00:00.000Z",
+      "modified": "2023-03-23T00:00:00.000Z",
+      "name": "hitbtc.com",
+      "pattern": "[domain-name:value = 'hitbtc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--6f8f5438-4815-5103-b883-09826e039071",
       "created": "2023-03-23T00:00:00.000Z",
       "modified": "2023-03-23T00:00:00.000Z",
       "name": "liquid.com",
       "pattern": "[domain-name:value = 'liquid.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e8f0ba1-0d3a-5e31-89e3-790800967c77",
+      "created": "2023-03-23T00:00:00.000Z",
+      "modified": "2023-03-23T00:00:00.000Z",
+      "name": "simpleswap.io",
+      "pattern": "[domain-name:value = 'simpleswap.io']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e565c9c-da97-524e-965b-5395e7b2a807",
+      "created": "2023-03-23T00:00:00.000Z",
+      "modified": "2023-03-23T00:00:00.000Z",
+      "name": "virtualsim.net",
+      "pattern": "[domain-name:value = 'virtualsim.net']",
       "pattern_type": "stix",
       "valid_from": "2023-03-23T00:00:00.000Z"
     }

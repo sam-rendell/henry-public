@@ -14,6 +14,9 @@
       "object_refs": [
         "indicator--5e512e44-5ca5-5600-b7cc-835472dfe1dd",
         "indicator--b2804e65-f7dd-5e0d-9723-01985a24046f",
+        "indicator--ffb12e36-a0fd-5d0f-86af-66b425e82118",
+        "indicator--bce8f5a5-6fe1-5212-ac5d-ed5e9ff882e4",
+        "indicator--2d943744-6b61-56ac-a9db-fab91d54d2bf",
         "indicator--81e6419d-1672-542a-b0cb-61aa00a522c7",
         "indicator--a5d4614a-1ad7-503f-bfc7-dce3fdf3e3fa",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
@@ -39,6 +42,39 @@
       "modified": "2025-02-19T00:00:00.000Z",
       "name": "8df4d196cea4b10fe5b3e3086a9b0e3cbfb522ee6c9ddb3777b621d942ed9e2f",
       "pattern": "[file:hashes.'SHA-256' = '8df4d196cea4b10fe5b3e3086a9b0e3cbfb522ee6c9ddb3777b621d942ed9e2f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ffb12e36-a0fd-5d0f-86af-66b425e82118",
+      "created": "2025-02-19T00:00:00.000Z",
+      "modified": "2025-02-19T00:00:00.000Z",
+      "name": "DriverEasy.app",
+      "pattern": "[file:name = 'DriverEasy.app']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bce8f5a5-6fe1-5212-ac5d-ed5e9ff882e4",
+      "created": "2025-02-19T00:00:00.000Z",
+      "modified": "2025-02-19T00:00:00.000Z",
+      "name": "DriverEasy.app.zip",
+      "pattern": "[file:name = 'DriverEasy.app.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d943744-6b61-56ac-a9db-fab91d54d2bf",
+      "created": "2025-02-19T00:00:00.000Z",
+      "modified": "2025-02-19T00:00:00.000Z",
+      "name": "Password.txt",
+      "pattern": "[file:name = 'Password.txt']",
       "pattern_type": "stix",
       "valid_from": "2025-02-19T00:00:00.000Z"
     },

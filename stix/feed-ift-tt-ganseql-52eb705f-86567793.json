@@ -11,7 +11,32 @@
       "name": "17 Iranians Indicted for $3.4 Billion Academic Hack Targeting 22 Countries, Including Poland",
       "published": "2026-08-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3159f929-20f1-5d30-b6fd-36ab251f98cb" ]
+      "object_refs": [
+        "indicator--ba492f8c-fbc0-54d3-a961-b65c7b68906e",
+        "indicator--cb1b7fb1-54d2-55d2-8846-1679b514e0f4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba492f8c-fbc0-54d3-a961-b65c7b68906e",
+      "created": "2026-08-19T00:00:00.000Z",
+      "modified": "2026-08-19T00:00:00.000Z",
+      "name": "gigapaper.ir",
+      "pattern": "[domain-name:value = 'gigapaper.ir']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb1b7fb1-54d2-55d2-8846-1679b514e0f4",
+      "created": "2026-08-19T00:00:00.000Z",
+      "modified": "2026-08-19T00:00:00.000Z",
+      "name": "megapaper.ir",
+      "pattern": "[domain-name:value = 'megapaper.ir']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-19T00:00:00.000Z"
     }
   ]
 }

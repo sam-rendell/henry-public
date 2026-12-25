@@ -12,9 +12,81 @@
       "published": "2025-02-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--5cfc40db-07b2-5b7f-8f9e-a04161dbe3b7",
+        "indicator--94bcc7ab-56dc-5956-a9de-a8dea5a5800d",
+        "indicator--0690d7d5-e179-56fa-9f44-def1a79441f4",
+        "indicator--5959f7c0-df12-55cd-af0c-48f37b9dbff3",
+        "indicator--da16ef8c-0b9e-5b41-bb40-8dbd3bd50839",
+        "indicator--4d3bed1c-8cf0-5dd8-9e8d-bb08cf2953f9",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5cfc40db-07b2-5b7f-8f9e-a04161dbe3b7",
+      "created": "2025-02-23T00:00:00.000Z",
+      "modified": "2025-02-23T00:00:00.000Z",
+      "name": "0x0fa09c3a328792253f8dee7116848723b72a6d2e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0fa09c3a328792253f8dee7116848723b72a6d2e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94bcc7ab-56dc-5956-a9de-a8dea5a5800d",
+      "created": "2025-02-23T00:00:00.000Z",
+      "modified": "2025-02-23T00:00:00.000Z",
+      "name": "0x1db92e2eebc8e0c075a02bea49a2935bcd2dfcf4",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1db92e2eebc8e0c075a02bea49a2935bcd2dfcf4']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0690d7d5-e179-56fa-9f44-def1a79441f4",
+      "created": "2025-02-23T00:00:00.000Z",
+      "modified": "2025-02-23T00:00:00.000Z",
+      "name": "0x46deef0f52e3a983b67abf4714448a41dd7ffd6d32d32da69d62081c68ad7882",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x46deef0f52e3a983b67abf4714448a41dd7ffd6d32d32da69d62081c68ad7882']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5959f7c0-df12-55cd-af0c-48f37b9dbff3",
+      "created": "2025-02-23T00:00:00.000Z",
+      "modified": "2025-02-23T00:00:00.000Z",
+      "name": "0x96221423681a6d52e184d440a8efcebb105c7242",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x96221423681a6d52e184d440a8efcebb105c7242']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da16ef8c-0b9e-5b41-bb40-8dbd3bd50839",
+      "created": "2025-02-23T00:00:00.000Z",
+      "modified": "2025-02-23T00:00:00.000Z",
+      "name": "0xb61413c495fdad6114a7aa863a00b2e3c28945979a10885b12b30316ea9f072c",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xb61413c495fdad6114a7aa863a00b2e3c28945979a10885b12b30316ea9f072c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d3bed1c-8cf0-5dd8-9e8d-bb08cf2953f9",
+      "created": "2025-02-23T00:00:00.000Z",
+      "modified": "2025-02-23T00:00:00.000Z",
+      "name": "0xbdd077f651ebe7f7b3ce16fe5f2b025be2969516",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xbdd077f651ebe7f7b3ce16fe5f2b025be2969516']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-23T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

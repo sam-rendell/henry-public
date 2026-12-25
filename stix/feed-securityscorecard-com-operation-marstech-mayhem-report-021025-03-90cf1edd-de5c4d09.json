@@ -15,9 +15,11 @@
         "indicator--af13b9ab-44e0-5e96-86ac-7be93feb5646",
         "indicator--cf09629a-21be-5f9d-9b52-3ecf73f9786a",
         "indicator--cc78014c-8c37-53d6-8228-26cbc15c2064",
+        "indicator--d1bddf52-7f5d-5974-9cb9-c8774217a8f2",
         "indicator--8c9e41e5-9133-5024-96a6-93ccecb44379",
         "indicator--c77228d5-44b7-5e20-b64d-683ae9cf418f",
         "indicator--f1d268a8-5c6c-5c95-9164-8639a599ac68",
+        "indicator--acf14f72-c175-5011-895f-f948d760ad66",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
@@ -58,6 +60,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d1bddf52-7f5d-5974-9cb9-c8774217a8f2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://74.119.194.129:3000/j/",
+      "pattern": "[url:value = 'http://74.119.194.129:3000/j/']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8c9e41e5-9133-5024-96a6-93ccecb44379",
       "created": "1970-01-01T00:00:00.000Z",
       "modified": "1970-01-01T00:00:00.000Z",
@@ -85,6 +98,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "http://95.164.45.239:3001/uploads",
       "pattern": "[url:value = 'http://95.164.45.239:3001/uploads']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acf14f72-c175-5011-895f-f948d760ad66",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "mc_cur.py",
+      "pattern": "[file:name = 'mc_cur.py']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },

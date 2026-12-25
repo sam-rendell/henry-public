@@ -11,7 +11,68 @@
       "name": "How I Reverse Engineered a Rust Botnet and Built a C2 Honeypot to Monitor Its Targets | AI-native active defense",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e07f53ca-e354-5681-a0ae-6c54f1123b6e" ]
+      "object_refs": [
+        "indicator--0682f74c-2589-50f5-8a3d-2e7bdd5e131d",
+        "indicator--5a2a66cc-8035-50fb-b333-a796b244d79f",
+        "indicator--7de7730a-20de-5d35-b116-2dc5e72bba9e",
+        "indicator--9216b2bb-958b-5af2-9b52-efcb47870786",
+        "indicator--0d2a7f8f-9697-557c-aca4-9f34d22c2a3b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0682f74c-2589-50f5-8a3d-2e7bdd5e131d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "196.251.100.116",
+      "pattern": "[ipv4-addr:value = '196.251.100.116']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a2a66cc-8035-50fb-b333-a796b244d79f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "8ccfdbf089d6b2fed30174454048508a",
+      "pattern": "[file:hashes.MD5 = '8ccfdbf089d6b2fed30174454048508a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7de7730a-20de-5d35-b116-2dc5e72bba9e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "clientx86_64",
+      "pattern": "[file:name = 'clientx86_64']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9216b2bb-958b-5af2-9b52-efcb47870786",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "fd6ec293c37abd2d832659697d42c781727b0d32ba6bba3f0387b0dedaabe74e",
+      "pattern": "[file:hashes.'SHA-256' = 'fd6ec293c37abd2d832659697d42c781727b0d32ba6bba3f0387b0dedaabe74e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d2a7f8f-9697-557c-aca4-9f34d22c2a3b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://196.251.100.116/clientx86_64",
+      "pattern": "[url:value = 'http://196.251.100.116/clientx86_64']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

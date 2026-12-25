@@ -11,7 +11,56 @@
       "name": "GitHub - ThrillQuks/Pitraix: Modern Self-Modifying Cross-Platform Peer-to-Peer Botnet over TOR",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--71a850b4-57b0-56e8-b211-50eedc46527d" ]
+      "object_refs": [
+        "indicator--4d780c0a-425e-585d-8e1d-b6eaae5fc2e1",
+        "indicator--0b971116-e369-5af7-a022-1dd2906e9970",
+        "indicator--dbd9a07b-b1d3-5d9f-8462-75d9ed37a563",
+        "indicator--327ff5ae-6b50-5e44-8984-5d54f60af1a5"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d780c0a-425e-585d-8e1d-b6eaae5fc2e1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "85HjZpxZngajAEy2123NuXgu1PnNyq2DLSkkr93cyT8QQVae1GruhL4hHAtnaFqeCF7Vo9eW2P11Sig8DDqzVzCSE95NaW6",
+      "pattern": "[x-cryptocurrency-wallet:address = '85HjZpxZngajAEy2123NuXgu1PnNyq2DLSkkr93cyT8QQVae1GruhL4hHAtnaFqeCF7Vo9eW2P11Sig8DDqzVzCSE95NaW6']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b971116-e369-5af7-a022-1dd2906e9970",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "OPER.go",
+      "pattern": "[file:name = 'OPER.go']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbd9a07b-b1d3-5d9f-8462-75d9ed37a563",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bc1q2dqk9u06vv2j5p6yptj9ex7epfv77sxjygnrnw",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1q2dqk9u06vv2j5p6yptj9ex7epfv77sxjygnrnw']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--327ff5ae-6b50-5e44-8984-5d54f60af1a5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "lyst_windows.go",
+      "pattern": "[file:name = 'lyst_windows.go']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

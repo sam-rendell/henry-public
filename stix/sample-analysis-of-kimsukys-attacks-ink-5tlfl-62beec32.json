@@ -12,9 +12,45 @@
       "published": "2024-11-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--664625d1-773f-519c-a366-fa04c1379e80",
+        "indicator--74c6c3ee-47d2-5289-bae2-435019b9161b",
+        "indicator--ce7d4b9e-ea12-506d-a781-00c7cb841833",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--664625d1-773f-519c-a366-fa04c1379e80",
+      "created": "2024-11-26T00:00:00.000Z",
+      "modified": "2024-11-26T00:00:00.000Z",
+      "name": "R7424.vbs",
+      "pattern": "[file:name = 'R7424.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74c6c3ee-47d2-5289-bae2-435019b9161b",
+      "created": "2024-11-26T00:00:00.000Z",
+      "modified": "2024-11-26T00:00:00.000Z",
+      "name": "p.ps1",
+      "pattern": "[file:name = 'p.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce7d4b9e-ea12-506d-a781-00c7cb841833",
+      "created": "2024-11-26T00:00:00.000Z",
+      "modified": "2024-11-26T00:00:00.000Z",
+      "name": "xM040.tmp",
+      "pattern": "[file:name = 'xM040.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-26T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

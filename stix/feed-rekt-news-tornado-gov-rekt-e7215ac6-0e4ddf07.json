@@ -11,7 +11,32 @@
       "name": "Rekt - Tornado Cash Governance - REKT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0edd80e5-ff22-5a12-90b0-b3f65f0b62bb" ]
+      "object_refs": [
+        "indicator--df54b81d-ebd4-5927-a73f-18e54675dc70",
+        "indicator--278ff944-824b-59f6-9b0c-4694bb5349f0"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df54b81d-ebd4-5927-a73f-18e54675dc70",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x092123663804f8801b9b086b03b98d706f77bd59",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x092123663804f8801b9b086b03b98d706f77bd59']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--278ff944-824b-59f6-9b0c-4694bb5349f0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x592340957ebc9e4afb0e9af221d06fdddf789de9",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x592340957ebc9e4afb0e9af221d06fdddf789de9']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

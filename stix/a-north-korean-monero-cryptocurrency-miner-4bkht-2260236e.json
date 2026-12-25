@@ -16,11 +16,14 @@
         "indicator--f47771cf-f616-5718-a296-cd8d761ca1bf",
         "indicator--d4db790d-20ee-551a-9e85-6051c75a3408",
         "indicator--d16d1323-5e56-505a-9cbf-55eed37967e7",
+        "indicator--ae114a74-5f5e-5e36-8755-8bfa5bef0649",
         "indicator--0a941496-36de-5325-b0c5-6c638b8c11d3",
         "indicator--dbff94b3-ce4b-5707-9f0a-e877c51e8fd9",
         "indicator--c57a61f1-dd9e-5025-b453-b58f8ea79f28",
         "indicator--958e801e-54f7-5cf2-9832-cb976f74b19c",
-        "indicator--37f23c77-d7e8-5681-b7af-5093605bbe4d"
+        "indicator--37f23c77-d7e8-5681-b7af-5093605bbe4d",
+        "indicator--6701dc3c-e45a-5c5e-8b1a-7f07be9d39ba",
+        "indicator--63d6c474-5cf1-52f7-938f-d9f65cbb99c5"
       ]
     },
     {
@@ -64,6 +67,17 @@
       "modified": "2018-01-08T00:00:00.000Z",
       "name": "42344bb45f351757e8638656e12a0135",
       "pattern": "[file:hashes.MD5 = '42344bb45f351757e8638656e12a0135']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae114a74-5f5e-5e36-8755-8bfa5bef0649",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "4JUdGzvrMFDWrUUwY3toJATSeNwjn54LkCnKBPRzDuhzi5vSepHfUckJNxRL2gjkNrSqtCoRUrEDAgRwsQvVCjZbRy5YeFCqgoUMnzumvS",
+      "pattern": "[x-cryptocurrency-wallet:address = '4JUdGzvrMFDWrUUwY3toJATSeNwjn54LkCnKBPRzDuhzi5vSepHfUckJNxRL2gjkNrSqtCoRUrEDAgRwsQvVCjZbRy5YeFCqgoUMnzumvS']",
       "pattern_type": "stix",
       "valid_from": "2018-01-08T00:00:00.000Z"
     },
@@ -119,6 +133,28 @@
       "modified": "2018-01-08T00:00:00.000Z",
       "name": "c599f3ca3417169e4a620b8231f8a97ccc63e291b9e09c888e6807dd90f1f17c",
       "pattern": "[file:hashes.'SHA-256' = 'c599f3ca3417169e4a620b8231f8a97ccc63e291b9e09c888e6807dd90f1f17c']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6701dc3c-e45a-5c5e-8b1a-7f07be9d39ba",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "intelservice.exe",
+      "pattern": "[file:name = 'intelservice.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63d6c474-5cf1-52f7-938f-d9f65cbb99c5",
+      "created": "2018-01-08T00:00:00.000Z",
+      "modified": "2018-01-08T00:00:00.000Z",
+      "name": "ryongnamsan.edu",
+      "pattern": "[domain-name:value = 'ryongnamsan.edu']",
       "pattern_type": "stix",
       "valid_from": "2018-01-08T00:00:00.000Z"
     }

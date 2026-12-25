@@ -11,7 +11,32 @@
       "name": "CVE-2022-41343 - RCE via Phar Deserialisation",
       "published": "2022-10-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--821aefc6-397e-5381-9ed6-627d17ad6b2d" ]
+      "object_refs": [
+        "indicator--6e906a9f-f811-5ab3-8c5d-f9cf278d04a2",
+        "indicator--65b9e27e-2865-5942-baa0-14b215f6a519"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e906a9f-f811-5ab3-8c5d-f9cf278d04a2",
+      "created": "2022-10-06T00:00:00.000Z",
+      "modified": "2022-10-06T00:00:00.000Z",
+      "name": "font-polyglot.phar",
+      "pattern": "[file:name = 'font-polyglot.phar']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65b9e27e-2865-5942-baa0-14b215f6a519",
+      "created": "2022-10-06T00:00:00.000Z",
+      "modified": "2022-10-06T00:00:00.000Z",
+      "name": "shell.php",
+      "pattern": "[file:name = 'shell.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-10-06T00:00:00.000Z"
     }
   ]
 }

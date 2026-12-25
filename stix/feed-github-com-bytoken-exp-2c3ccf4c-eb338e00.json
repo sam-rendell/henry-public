@@ -11,7 +11,32 @@
       "name": "DeFiHackLabs/src/test/2026-06/BYToken_exp.sol at main · SunWeb3Sec/DeFiHackLabs",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--88cd01e7-6809-5ad7-96bb-6450bd830ac4" ]
+      "object_refs": [
+        "indicator--71f259e4-648b-5c4d-b5af-0d04cf747c0e",
+        "indicator--ef984862-7991-509f-8562-f0b3db1ef53d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71f259e4-648b-5c4d-b5af-0d04cf747c0e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x047547a4fa4a67c1032d249b49ec1a79c0460bad",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x047547a4fa4a67c1032d249b49ec1a79c0460bad']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef984862-7991-509f-8562-f0b3db1ef53d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc08106a36bfa9cfad264f0d64fc45b93543485ec",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc08106a36bfa9cfad264f0d64fc45b93543485ec']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

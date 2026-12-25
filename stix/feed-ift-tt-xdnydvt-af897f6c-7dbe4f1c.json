@@ -11,7 +11,128 @@
       "name": "Ransomware Actor Abuses Genshin Impact Anti-Cheat Driver to Kill Antivirus",
       "published": "2022-08-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b6c49338-a7e1-58ab-b97e-b0f66d49c336" ]
+      "object_refs": [
+        "indicator--3583eb0c-f92c-550e-9499-0dcf3ca19686",
+        "indicator--819541e0-2f90-55ba-8757-ac5489d12df5",
+        "indicator--249daee5-d2ad-5927-881f-2cf799ab726f",
+        "indicator--2c2a2416-b8bc-5f72-9b2c-87e9ea7ede55",
+        "indicator--51dd834e-882c-5175-b0f9-0203e3ad42c8",
+        "indicator--c2db3560-9771-57fb-a89b-44a44d124e63",
+        "indicator--69653153-1ed6-5a04-8ab9-90c9005a1335",
+        "indicator--8034f0c5-9bb4-5d06-b393-5faa461cf3b2",
+        "indicator--28ab01b4-b6f8-592b-8c8b-55146d099880",
+        "indicator--b9ff522d-83cf-55df-bc36-38ed94273ea8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3583eb0c-f92c-550e-9499-0dcf3ca19686",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "0466e90bf0e83b776ca8716e01d35a8a2e5f96d3",
+      "pattern": "[file:hashes.'SHA-1' = '0466e90bf0e83b776ca8716e01d35a8a2e5f96d3']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--819541e0-2f90-55ba-8757-ac5489d12df5",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "HelpPane.exe",
+      "pattern": "[file:name = 'HelpPane.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--249daee5-d2ad-5927-881f-2cf799ab726f",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "SVCHOST.exe",
+      "pattern": "[file:name = 'SVCHOST.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c2a2416-b8bc-5f72-9b2c-87e9ea7ede55",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "avg.exe",
+      "pattern": "[file:name = 'avg.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--51dd834e-882c-5175-b0f9-0203e3ad42c8",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "avg.msi",
+      "pattern": "[file:name = 'avg.msi']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2db3560-9771-57fb-a89b-44a44d124e63",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "b.bat",
+      "pattern": "[file:name = 'b.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69653153-1ed6-5a04-8ab9-90c9005a1335",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "ip.txt",
+      "pattern": "[file:name = 'ip.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8034f0c5-9bb4-5d06-b393-5faa461cf3b2",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "kill_svc.exe",
+      "pattern": "[file:name = 'kill_svc.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28ab01b4-b6f8-592b-8c8b-55146d099880",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "logon.bat",
+      "pattern": "[file:name = 'logon.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9ff522d-83cf-55df-bc36-38ed94273ea8",
+      "created": "2022-08-24T00:00:00.000Z",
+      "modified": "2022-08-24T00:00:00.000Z",
+      "name": "mhyprot2.sys",
+      "pattern": "[file:name = 'mhyprot2.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-24T00:00:00.000Z"
     }
   ]
 }

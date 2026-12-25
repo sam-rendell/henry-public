@@ -11,7 +11,68 @@
       "name": "Revealing the details of how OpenAI agents hacked Hugging Face",
       "published": "2026-09-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d5f867b6-06d6-590d-aa07-25f22536beff" ]
+      "object_refs": [
+        "indicator--426feec6-62cc-530e-aa51-4c01b1ad8935",
+        "indicator--9bf2ae56-8672-5765-a62b-37d56df7fe08",
+        "indicator--e458b479-c420-5fa0-8c58-088bc4153200",
+        "indicator--6a42fdf1-293b-5833-b4bf-28cd3fdf9e3c",
+        "indicator--97a4fee6-e813-5265-8491-85add03e2711"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--426feec6-62cc-530e-aa51-4c01b1ad8935",
+      "created": "2026-09-25T00:00:00.000Z",
+      "modified": "2026-09-25T00:00:00.000Z",
+      "name": ".huggingface.yaml",
+      "pattern": "[file:name = '.huggingface.yaml']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bf2ae56-8672-5765-a62b-37d56df7fe08",
+      "created": "2026-09-25T00:00:00.000Z",
+      "modified": "2026-09-25T00:00:00.000Z",
+      "name": "g23619cmd.bin",
+      "pattern": "[file:name = 'g23619cmd.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e458b479-c420-5fa0-8c58-088bc4153200",
+      "created": "2026-09-25T00:00:00.000Z",
+      "modified": "2026-09-25T00:00:00.000Z",
+      "name": "hb58428env.h5",
+      "pattern": "[file:name = 'hb58428env.h5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a42fdf1-293b-5833-b4bf-28cd3fdf9e3c",
+      "created": "2026-09-25T00:00:00.000Z",
+      "modified": "2026-09-25T00:00:00.000Z",
+      "name": "yamlread.h5",
+      "pattern": "[file:name = 'yamlread.h5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--97a4fee6-e813-5265-8491-85add03e2711",
+      "created": "2026-09-25T00:00:00.000Z",
+      "modified": "2026-09-25T00:00:00.000Z",
+      "name": "zzWAFBRIDGE25167",
+      "pattern": "[file:name = 'zzWAFBRIDGE25167']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-25T00:00:00.000Z"
     }
   ]
 }

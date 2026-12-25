@@ -12,8 +12,44 @@
       "published": "2018-11-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b6dd890d-8295-510d-8dfa-8e5ad943bdd4",
+        "indicator--a758c302-f6bc-5eec-8f4b-96f948a6d7d5",
+        "indicator--1a64dd98-7a78-5a73-b120-141ffb690532",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6dd890d-8295-510d-8dfa-8e5ad943bdd4",
+      "created": "2018-11-06T00:00:00.000Z",
+      "modified": "2018-11-06T00:00:00.000Z",
+      "name": "1JrFLmGVk1ho1UcMPq1WYirHptcCYr2jad",
+      "pattern": "[x-cryptocurrency-wallet:address = '1JrFLmGVk1ho1UcMPq1WYirHptcCYr2jad']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a758c302-f6bc-5eec-8f4b-96f948a6d7d5",
+      "created": "2018-11-06T00:00:00.000Z",
+      "modified": "2018-11-06T00:00:00.000Z",
+      "name": "https://www.statconuter.com/c.php",
+      "pattern": "[url:value = 'https://www.statconuter.com/c.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a64dd98-7a78-5a73-b120-141ffb690532",
+      "created": "2018-11-06T00:00:00.000Z",
+      "modified": "2018-11-06T00:00:00.000Z",
+      "name": "statconuter.com",
+      "pattern": "[domain-name:value = 'statconuter.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-06T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -11,7 +11,44 @@
       "name": "There are no Secrets || Exploiting Veeam CVE-2024-29855",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d1382f8a-258b-5a84-ad5c-0d623aedbe3d" ]
+      "object_refs": [
+        "indicator--d8997987-3f7a-578d-a8a3-1e17292614d4",
+        "indicator--2d396482-1157-5963-87e5-4e41607adc1e",
+        "indicator--55eab372-c52b-5864-a93e-353af3c65721"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8997987-3f7a-578d-a8a3-1e17292614d4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "about.net",
+      "pattern": "[domain-name:value = 'about.net']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d396482-1157-5963-87e5-4e41607adc1e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "appsettings.json",
+      "pattern": "[file:name = 'appsettings.json']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55eab372-c52b-5864-a93e-353af3c65721",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "this.net",
+      "pattern": "[domain-name:value = 'this.net']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,92 @@
       "name": "Hacking Google with A.I. for $500,000",
       "published": "2026-06-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7fedfd8c-7e50-503d-a7ef-1b333fc7898c" ]
+      "object_refs": [
+        "indicator--db89b75d-4357-5397-a0ce-6994af419575",
+        "indicator--14cf0bf8-b1bf-54ee-9904-e22868b0625a",
+        "indicator--14b8c4a7-2b16-533b-8791-f54eb31a2a31",
+        "indicator--7ca13a22-02ea-597f-b6c5-a769552e982d",
+        "indicator--cfec355e-88a9-5577-b7ea-de17c6d419c3",
+        "indicator--0701a1fd-a671-54b7-8059-5d232f50a339",
+        "indicator--027181fe-78c5-5fe3-8d21-1e880085b9ed"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db89b75d-4357-5397-a0ce-6994af419575",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "24bb24c05e47e0aefa68a58a766179d9b613a600",
+      "pattern": "[file:hashes.'SHA-1' = '24bb24c05e47e0aefa68a58a766179d9b613a600']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14cf0bf8-b1bf-54ee-9904-e22868b0625a",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "292cf4683a43802ad6dfd699f4ca9a5d",
+      "pattern": "[file:hashes.MD5 = '292cf4683a43802ad6dfd699f4ca9a5d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14b8c4a7-2b16-533b-8791-f54eb31a2a31",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "dd5fe97609b3615afaa64c0fb41427db07151066",
+      "pattern": "[file:hashes.'SHA-1' = 'dd5fe97609b3615afaa64c0fb41427db07151066']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ca13a22-02ea-597f-b6c5-a769552e982d",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "dd7be18702bd535ed20e7db546aa3830c9bc2e51305b6f8d79d15aca87fb834e",
+      "pattern": "[file:hashes.'SHA-256' = 'dd7be18702bd535ed20e7db546aa3830c9bc2e51305b6f8d79d15aca87fb834e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfec355e-88a9-5577-b7ea-de17c6d419c3",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "████████@google.com",
+      "pattern": "[email-addr:value = '████████@google.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0701a1fd-a671-54b7-8059-5d232f50a339",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "█████████@google.com",
+      "pattern": "[email-addr:value = '█████████@google.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--027181fe-78c5-5fe3-8d21-1e880085b9ed",
+      "created": "2026-06-11T00:00:00.000Z",
+      "modified": "2026-06-11T00:00:00.000Z",
+      "name": "██████████@google.com",
+      "pattern": "[email-addr:value = '██████████@google.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-11T00:00:00.000Z"
     }
   ]
 }

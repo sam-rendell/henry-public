@@ -12,6 +12,7 @@
       "published": "2025-10-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--336d600f-e6a6-5c29-a45f-57836f37d55e",
         "indicator--0d2e6c5d-2e95-5625-bcba-803986d1d8c1",
         "indicator--95c07053-7ff2-5e6b-8811-856730e52400",
         "indicator--df9ba598-85f0-53d3-ab6f-b24529e6642c",
@@ -21,16 +22,16 @@
         "indicator--529d109f-713e-5e90-83ee-6e21962ba723",
         "indicator--5862c422-a91e-5856-b6a5-3a411e7ff2ea",
         "indicator--430096ab-237d-5a76-919b-0d5d6476805e",
-        "indicator--69748b1a-94ac-5705-96e8-f64d82db3ed4",
+        "indicator--96358d0f-db2e-5f97-bfcc-b0d22b9c2bd3",
         "indicator--efa24c52-8e11-548d-9fac-e473ca0fe891",
-        "indicator--c3c08a03-7cdc-5565-8a30-4e512118d38b",
+        "indicator--2d934235-4f16-5961-96eb-f86901b76143",
         "indicator--0fb1af81-d380-5ace-af6e-7f7275216320",
         "indicator--d2d33817-a061-5da9-a70b-38b128a1efd0",
         "indicator--ea5d7beb-7138-59d8-bab4-67e1b4feb4a8",
         "indicator--94e2da60-4880-5523-a9eb-639f564025a2",
         "indicator--3b87b497-7ac9-5cbd-b8e5-918586b6c789",
         "indicator--bb099c76-df6a-5019-ab0c-a1fdd8b566a7",
-        "indicator--48761e4a-187b-5faf-b763-b9cab2cb8342",
+        "indicator--080b09f1-55a3-5246-a53f-ecc5fee0261e",
         "indicator--9830c316-560e-5249-adc0-61fc0d4f13a6",
         "indicator--f4a2cb84-ee20-5cb6-b121-1e95d3823cac",
         "indicator--bb19719b-2ce2-5cad-9e62-d750797030b7",
@@ -52,6 +53,17 @@
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--336d600f-e6a6-5c29-a45f-57836f37d55e",
+      "created": "2025-10-01T00:00:00.000Z",
+      "modified": "2025-10-01T00:00:00.000Z",
+      "name": "0x7a87c66718255c5be3c0607e134592d9a8bdb32c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x7a87c66718255c5be3c0607e134592d9a8bdb32c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-01T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -155,11 +167,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--69748b1a-94ac-5705-96e8-f64d82db3ed4",
+      "id": "indicator--96358d0f-db2e-5f97-bfcc-b0d22b9c2bd3",
       "created": "2025-10-01T00:00:00.000Z",
       "modified": "2025-10-01T00:00:00.000Z",
-      "name": "https://github.com/0xmooncity",
-      "pattern": "[url:value = 'https://github.com/0xmooncity']",
+      "name": "https://github.com/0xMooncity",
+      "pattern": "[url:value = 'https://github.com/0xMooncity']",
       "pattern_type": "stix",
       "valid_from": "2025-10-01T00:00:00.000Z"
     },
@@ -177,11 +189,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c3c08a03-7cdc-5565-8a30-4e512118d38b",
+      "id": "indicator--2d934235-4f16-5961-96eb-f86901b76143",
       "created": "2025-10-01T00:00:00.000Z",
       "modified": "2025-10-01T00:00:00.000Z",
-      "name": "https://github.com/anotherrusty",
-      "pattern": "[url:value = 'https://github.com/anotherrusty']",
+      "name": "https://github.com/AnotherRusty",
+      "pattern": "[url:value = 'https://github.com/AnotherRusty']",
       "pattern_type": "stix",
       "valid_from": "2025-10-01T00:00:00.000Z"
     },
@@ -254,11 +266,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--48761e4a-187b-5faf-b763-b9cab2cb8342",
+      "id": "indicator--080b09f1-55a3-5246-a53f-ecc5fee0261e",
       "created": "2025-10-01T00:00:00.000Z",
       "modified": "2025-10-01T00:00:00.000Z",
-      "name": "https://t.me/idiorusty",
-      "pattern": "[url:value = 'https://t.me/idiorusty']",
+      "name": "https://t.me/idioRusty",
+      "pattern": "[url:value = 'https://t.me/idioRusty']",
       "pattern_type": "stix",
       "valid_from": "2025-10-01T00:00:00.000Z"
     },

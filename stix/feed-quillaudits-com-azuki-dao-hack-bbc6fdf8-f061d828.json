@@ -11,7 +11,44 @@
       "name": "Decoding Azuki DAO Hack",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--12350538-6bfe-54c9-9ac5-6c5aceb14923" ]
+      "object_refs": [
+        "indicator--f194414d-984c-54b5-8abe-bf6070f3b3e0",
+        "indicator--e98b85fc-9a18-5787-a73a-bea7cdedcf11",
+        "indicator--8e772250-a450-5add-9038-09b900a8f91e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f194414d-984c-54b5-8abe-bf6070f3b3e0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x8189afbe7b0e81dae735ef027cd31371b3974feb",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8189afbe7b0e81dae735ef027cd31371b3974feb']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e98b85fc-9a18-5787-a73a-bea7cdedcf11",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x85d231c204b82915c909a05847cca8557164c75e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x85d231c204b82915c909a05847cca8557164c75e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e772250-a450-5add-9038-09b900a8f91e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x8eadc7cc0a77594e3fa999e80e1ccb7f4e1c04e0",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8eadc7cc0a77594e3fa999e80e1ccb7f4e1c04e0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

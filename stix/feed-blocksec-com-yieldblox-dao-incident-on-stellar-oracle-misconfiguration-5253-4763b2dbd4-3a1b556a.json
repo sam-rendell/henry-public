@@ -11,7 +11,188 @@
       "name": "YieldBlox DAO Incident on Stellar: Oracle Misconfiguration Enabled a $10M+ Drain",
       "published": "2026-02-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--88dabc48-1b5b-56a1-bb50-41949ccda6f6" ]
+      "object_refs": [
+        "indicator--bc96d43b-c813-5b84-a14c-55023e1f7228",
+        "indicator--30de890a-dcd7-503a-a884-9d95a8c6fd93",
+        "indicator--5112f802-174f-5103-994c-1fcda007b0c5",
+        "indicator--d4af283f-1a26-5ec5-8862-2082e625baa3",
+        "indicator--a26917df-f97a-573c-9f28-9de0bed497f6",
+        "indicator--3cf48f7c-fda8-5834-a689-18f0bed9ee14",
+        "indicator--206156c4-91ea-582a-9ac2-948fadcbc1e3",
+        "indicator--1c48231e-e10a-591f-9aff-d17bb6c68bb4",
+        "indicator--2aad4f51-6bb6-560d-8939-387dc87b08f5",
+        "indicator--c93d9500-d8f4-5f01-8f65-40238dee17cc",
+        "indicator--16db1d6c-fe92-5b75-8b39-b8d8174d07e7",
+        "indicator--c6f2515f-fd52-5d57-b025-233a8ad32111",
+        "indicator--d3455095-941f-54a3-9131-342ea3f2e036",
+        "indicator--daa9ab42-20ee-5330-916c-4c581cd0f1cc",
+        "indicator--95e3221d-a079-5392-b148-071c5d834fe9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc96d43b-c813-5b84-a14c-55023e1f7228",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "09e1a9d1197c9bf0af4e87da328c4f2d5eb49b487630aa61991fb5c1c4637cdb",
+      "pattern": "[file:hashes.'SHA-256' = '09e1a9d1197c9bf0af4e87da328c4f2d5eb49b487630aa61991fb5c1c4637cdb']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30de890a-dcd7-503a-a884-9d95a8c6fd93",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "0x0b2b16e1a9e2e9b15027ae46fa5ec547f5ef3ec6",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0b2b16e1a9e2e9b15027ae46fa5ec547f5ef3ec6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5112f802-174f-5103-994c-1fcda007b0c5",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "0x2d1ce29b4af15fb6e76ba9995bbe1421e8546482",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x2d1ce29b4af15fb6e76ba9995bbe1421e8546482']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4af283f-1a26-5ec5-8862-2082e625baa3",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "0xe69f6d77db6ff493fdd15d8a0b390c36e18e5b21",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe69f6d77db6ff493fdd15d8a0b390c36e18e5b21']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a26917df-f97a-573c-9f28-9de0bed497f6",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "1210ccb583c174e0ecb3cdc56adbc59a06d73b7ebcb07b7e9a1c0c371b9f00e3",
+      "pattern": "[file:hashes.'SHA-256' = '1210ccb583c174e0ecb3cdc56adbc59a06d73b7ebcb07b7e9a1c0c371b9f00e3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3cf48f7c-fda8-5834-a689-18f0bed9ee14",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "3e81a3f7b6e17cc22d0a1f33e9dcf90e5664b125b9e61f108b8d2f082f2d4657",
+      "pattern": "[file:hashes.'SHA-256' = '3e81a3f7b6e17cc22d0a1f33e9dcf90e5664b125b9e61f108b8d2f082f2d4657']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--206156c4-91ea-582a-9ac2-948fadcbc1e3",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "3fba5c384763349b74c7bfece148eb12600b161faf3382ba9c1f5f0fe76d52f5",
+      "pattern": "[file:hashes.'SHA-256' = '3fba5c384763349b74c7bfece148eb12600b161faf3382ba9c1f5f0fe76d52f5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c48231e-e10a-591f-9aff-d17bb6c68bb4",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "4012e2d140ea493de8d8abe5cc2ddd9e7d7f6661594d53fef5d0cfc26e1c7f0b",
+      "pattern": "[file:hashes.'SHA-256' = '4012e2d140ea493de8d8abe5cc2ddd9e7d7f6661594d53fef5d0cfc26e1c7f0b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2aad4f51-6bb6-560d-8939-387dc87b08f5",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "56466ad66cd5c49a251b9f1c7c0cf6b1b2f62d121b58ff856e2b43673b22be51",
+      "pattern": "[file:hashes.'SHA-256' = '56466ad66cd5c49a251b9f1c7c0cf6b1b2f62d121b58ff856e2b43673b22be51']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c93d9500-d8f4-5f01-8f65-40238dee17cc",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "60fe039e96e88402d175c8de68e80651874ab125880dd384a1636914ba95bef1",
+      "pattern": "[file:hashes.'SHA-256' = '60fe039e96e88402d175c8de68e80651874ab125880dd384a1636914ba95bef1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16db1d6c-fe92-5b75-8b39-b8d8174d07e7",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "81f304ae627ba294df0f9c0708a58a2fe770b39d65f8cd0efe1d7d6d6cc885a6",
+      "pattern": "[file:hashes.'SHA-256' = '81f304ae627ba294df0f9c0708a58a2fe770b39d65f8cd0efe1d7d6d6cc885a6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6f2515f-fd52-5d57-b025-233a8ad32111",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "ae721cacee382bdecac8d2c47286ecd42cb4711f658bb2aec7cba60dc64a31ff",
+      "pattern": "[file:hashes.'SHA-256' = 'ae721cacee382bdecac8d2c47286ecd42cb4711f658bb2aec7cba60dc64a31ff']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d3455095-941f-54a3-9131-342ea3f2e036",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "b810ba4a8d7547bb024f17b58c32cc644533176206d0f8178d4ba0a545cb7597",
+      "pattern": "[file:hashes.'SHA-256' = 'b810ba4a8d7547bb024f17b58c32cc644533176206d0f8178d4ba0a545cb7597']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--daa9ab42-20ee-5330-916c-4c581cd0f1cc",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "df6129cce16edc7800a4199edb9d2ef2f3e6bfc9d3f44d6e29b3ab20c8dc1714",
+      "pattern": "[file:hashes.'SHA-256' = 'df6129cce16edc7800a4199edb9d2ef2f3e6bfc9d3f44d6e29b3ab20c8dc1714']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95e3221d-a079-5392-b148-071c5d834fe9",
+      "created": "2026-02-26T00:00:00.000Z",
+      "modified": "2026-02-26T00:00:00.000Z",
+      "name": "f383fedb28dae42a6d8d8aab77de81d0645c67e57d3f6bc10683f659d229cce6",
+      "pattern": "[file:hashes.'SHA-256' = 'f383fedb28dae42a6d8d8aab77de81d0645c67e57d3f6bc10683f659d229cce6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-26T00:00:00.000Z"
     }
   ]
 }

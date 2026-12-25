@@ -11,7 +11,188 @@
       "name": "How we got hit by Shai-Hulud: A complete post-mortem",
       "published": "2025-11-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--70f7958e-19d0-5da3-b84a-db5a3962c84b" ]
+      "object_refs": [
+        "indicator--ed53a967-784e-55f4-94c8-8321ea238060",
+        "indicator--e647acc5-ca53-555f-bb60-d673a5db87f6",
+        "indicator--4ddd9908-44ea-5f6b-bddf-f13ac6f599ff",
+        "indicator--7512df20-a968-58a6-a393-118a2d4ab3ce",
+        "indicator--96b1fa99-80ac-51f5-8b0c-9831b5ad3a74",
+        "indicator--eb5fcdf4-12e2-500e-b063-4d0e636d7b98",
+        "indicator--39ed81f9-bfa3-5f75-8a8a-4ac171dad310",
+        "indicator--8b2c9a62-ff11-5749-8db2-b1f62f86d409",
+        "indicator--b5e4f7e5-359e-5147-8017-48d46a9eb1f8",
+        "indicator--47861952-7e90-5242-bfdf-da67aaa22a10",
+        "indicator--c194b154-a136-52b9-8701-9a4073664fea",
+        "indicator--de39f714-d01d-5221-9452-168adbe4eb7f",
+        "indicator--35f1ff02-2af4-55fa-b825-a21b1d64fca2",
+        "indicator--a3bdaa45-8fb8-53a4-9a3a-a14682dbef1f",
+        "indicator--db55275f-0036-5fca-a568-ba66b5619822"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed53a967-784e-55f4-94c8-8321ea238060",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": ".trufflehog-cache",
+      "pattern": "[file:name = '.trufflehog-cache']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e647acc5-ca53-555f-bb60-d673a5db87f6",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "3d7570d14d34b0ba137d502f042b27b0f37a59fa",
+      "pattern": "[file:hashes.'SHA-1' = '3d7570d14d34b0ba137d502f042b27b0f37a59fa']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ddd9908-44ea-5f6b-bddf-f13ac6f599ff",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "actionsSecrets.json",
+      "pattern": "[file:name = 'actionsSecrets.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7512df20-a968-58a6-a393-118a2d4ab3ce",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "bun_environment.js",
+      "pattern": "[file:name = 'bun_environment.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96b1fa99-80ac-51f5-8b0c-9831b5ad3a74",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "cloud.json",
+      "pattern": "[file:name = 'cloud.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb5fcdf4-12e2-500e-b063-4d0e636d7b98",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "contents.json",
+      "pattern": "[file:name = 'contents.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39ed81f9-bfa3-5f75-8a8a-4ac171dad310",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "d1829b4708126dcc7bea7437c04d1f10eacd4a16",
+      "pattern": "[file:hashes.'SHA-1' = 'd1829b4708126dcc7bea7437c04d1f10eacd4a16']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b2c9a62-ff11-5749-8db2-b1f62f86d409",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "d60ec97eea19fffb4809bc35b91033b52490ca11",
+      "pattern": "[file:hashes.'SHA-1' = 'd60ec97eea19fffb4809bc35b91033b52490ca11']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5e4f7e5-359e-5147-8017-48d46a9eb1f8",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "environment.json",
+      "pattern": "[file:name = 'environment.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47861952-7e90-5242-bfdf-da67aaa22a10",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "http://github.com/[username]/ls4uzkvwnt0qckjq27",
+      "pattern": "[url:value = 'http://github.com/[username]/ls4uzkvwnt0qckjq27']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c194b154-a136-52b9-8701-9a4073664fea",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "http://github.com/[username]/uxa7vo9og0rzts362c",
+      "pattern": "[url:value = 'http://github.com/[username]/uxa7vo9og0rzts362c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de39f714-d01d-5221-9452-168adbe4eb7f",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "http://github.com/[username]/xfjqb74uysxcni5ztn",
+      "pattern": "[url:value = 'http://github.com/[username]/xfjqb74uysxcni5ztn']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35f1ff02-2af4-55fa-b825-a21b1d64fca2",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "setup_bun.js",
+      "pattern": "[file:name = 'setup_bun.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3bdaa45-8fb8-53a4-9a3a-a14682dbef1f",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "trufflehog_3.91.1_darwin_amd64.tar.gz",
+      "pattern": "[file:name = 'trufflehog_3.91.1_darwin_amd64.tar.gz']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db55275f-0036-5fca-a568-ba66b5619822",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "trufflesecrets.json",
+      "pattern": "[file:name = 'trufflesecrets.json']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
     }
   ]
 }

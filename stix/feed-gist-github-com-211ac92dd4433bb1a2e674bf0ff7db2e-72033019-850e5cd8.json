@@ -11,7 +11,92 @@
       "name": "kimi_report_liquid_hack.md",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8a483541-7491-52fd-94e3-716eabb02343" ]
+      "object_refs": [
+        "indicator--c5184239-ffd6-51d0-a0a8-1dc944bf079c",
+        "indicator--a4d992ca-9e4e-59ac-8429-ee550e8e5327",
+        "indicator--825bc2f3-a0ed-5a4d-9ef1-62178adcf268",
+        "indicator--24ea06e6-87ff-5d5f-9140-aaf7bbc968ca",
+        "indicator--17a23cba-8d33-54ab-ae46-618fae158d20",
+        "indicator--bf7cf53e-3b66-547e-9dba-f619ea400a22",
+        "indicator--06d6038b-369b-51bf-905a-2de706b259b1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5184239-ffd6-51d0-a0a8-1dc944bf079c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0a488de4899d0ae757f6cf8368663184d164106111ed9eaecf510e35282ddc6d",
+      "pattern": "[file:hashes.'SHA-256' = '0a488de4899d0ae757f6cf8368663184d164106111ed9eaecf510e35282ddc6d']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4d992ca-9e4e-59ac-8429-ee550e8e5327",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "8db751a650ae2f12006b7e8c69a75e4df360e8afd6b9e05ae0b9fa6458a7b140",
+      "pattern": "[file:hashes.'SHA-256' = '8db751a650ae2f12006b7e8c69a75e4df360e8afd6b9e05ae0b9fa6458a7b140']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--825bc2f3-a0ed-5a4d-9ef1-62178adcf268",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "a1669379f6204f066320974effeefcad2d758fa8ee408c35ae07bc8580c4abe9",
+      "pattern": "[file:hashes.'SHA-256' = 'a1669379f6204f066320974effeefcad2d758fa8ee408c35ae07bc8580c4abe9']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24ea06e6-87ff-5d5f-9140-aaf7bbc968ca",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bc1qgslsydz56d0ed6827hdemfmk5w2f6ldyc6wt7p",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1qgslsydz56d0ed6827hdemfmk5w2f6ldyc6wt7p']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17a23cba-8d33-54ab-ae46-618fae158d20",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bc1qkxwva32eh7mgezq5kladncd3n5wtcjmslh98my",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1qkxwva32eh7mgezq5kladncd3n5wtcjmslh98my']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf7cf53e-3b66-547e-9dba-f619ea400a22",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ce4caece413cd9d444ce7ed9f54e5b328b3da5e4af301aff59a3571f76e988f2",
+      "pattern": "[file:hashes.'SHA-256' = 'ce4caece413cd9d444ce7ed9f54e5b328b3da5e4af301aff59a3571f76e988f2']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06d6038b-369b-51bf-905a-2de706b259b1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "f24a4b179b5cc7e88b25a763911f7cbdf2bf45d1d1b5ab611e94461cef0a183f",
+      "pattern": "[file:hashes.'SHA-256' = 'f24a4b179b5cc7e88b25a763911f7cbdf2bf45d1d1b5ab611e94461cef0a183f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

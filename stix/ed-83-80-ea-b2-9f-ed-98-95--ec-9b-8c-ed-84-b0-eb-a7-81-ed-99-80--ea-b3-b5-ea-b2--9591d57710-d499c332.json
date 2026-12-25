@@ -12,8 +12,20 @@
       "published": "2022-02-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--042cf7b1-f8d4-5924-bb10-c35b5990145b",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--042cf7b1-f8d4-5924-bb10-c35b5990145b",
+      "created": "2022-02-21T00:00:00.000Z",
+      "modified": "2022-02-21T00:00:00.000Z",
+      "name": "ASDCli.exe",
+      "pattern": "[file:name = 'ASDCli.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-21T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

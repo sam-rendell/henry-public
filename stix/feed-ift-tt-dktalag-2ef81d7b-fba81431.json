@@ -11,7 +11,44 @@
       "name": "WhatsUp Gold Pre-Auth RCE WriteDataFile Primitive",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--708d43da-f0fb-5c71-b410-93b6f909c986" ]
+      "object_refs": [
+        "indicator--d9bb69b9-945c-517f-bfa0-61c7233c9c0c",
+        "indicator--d8997987-3f7a-578d-a8a3-1e17292614d4",
+        "indicator--32089e69-6946-5d68-bcff-eb885fe7d6ba"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d9bb69b9-945c-517f-bfa0-61c7233c9c0c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "NmApi.exe",
+      "pattern": "[file:name = 'NmApi.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8997987-3f7a-578d-a8a3-1e17292614d4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "about.net",
+      "pattern": "[domain-name:value = 'about.net']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32089e69-6946-5d68-bcff-eb885fe7d6ba",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "hax.aspx",
+      "pattern": "[file:name = 'hax.aspx']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

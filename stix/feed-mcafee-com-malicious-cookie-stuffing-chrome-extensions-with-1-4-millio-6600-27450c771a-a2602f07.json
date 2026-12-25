@@ -11,7 +11,32 @@
       "name": "Malicious Cookie Stuffing Chrome Extensions with 1.4 Million Users",
       "published": "2022-08-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a833da10-dfe3-50ca-8101-744b1ee79071" ]
+      "object_refs": [
+        "indicator--526f42e7-a0e9-543f-9d27-5336fb4bdab1",
+        "indicator--f2cd1590-a533-5e9d-a3f9-93b1cc3caf25"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--526f42e7-a0e9-543f-9d27-5336fb4bdab1",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "d.langhort.com",
+      "pattern": "[domain-name:value = 'd.langhort.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2cd1590-a533-5e9d-a3f9-93b1cc3caf25",
+      "created": "2022-08-29T00:00:00.000Z",
+      "modified": "2022-08-29T00:00:00.000Z",
+      "name": "langhort.com",
+      "pattern": "[domain-name:value = 'langhort.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-29T00:00:00.000Z"
     }
   ]
 }

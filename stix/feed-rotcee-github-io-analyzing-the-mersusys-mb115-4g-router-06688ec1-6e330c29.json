@@ -11,7 +11,32 @@
       "name": "Hardware Hacking: From zero to a Pre-Auth Stack Buffer Overflow on Amazon’s best-selling router",
       "published": "2026-02-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d3f6a7c3-f968-5b18-b81c-f9bf79c6bf71" ]
+      "object_refs": [
+        "indicator--1ca7650f-0887-5a41-a383-9c3d131eaf38",
+        "indicator--5ef7a765-4e48-5dce-a61a-dedbb1f65c62"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ca7650f-0887-5a41-a383-9c3d131eaf38",
+      "created": "2026-02-17T00:00:00.000Z",
+      "modified": "2026-02-17T00:00:00.000Z",
+      "name": "3275a62e1b371060748e579e1e09539d",
+      "pattern": "[file:hashes.MD5 = '3275a62e1b371060748e579e1e09539d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ef7a765-4e48-5dce-a61a-dedbb1f65c62",
+      "created": "2026-02-17T00:00:00.000Z",
+      "modified": "2026-02-17T00:00:00.000Z",
+      "name": "7589198845cd709e020614f027144c46",
+      "pattern": "[file:hashes.MD5 = '7589198845cd709e020614f027144c46']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-17T00:00:00.000Z"
     }
   ]
 }

@@ -12,18 +12,34 @@
       "published": "2025-01-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--8f05ee23-bfd3-5e30-9c2d-39e539eca2d3",
         "indicator--e6ee022d-9bd2-5f71-8eac-d2dc87a0f7e0",
         "indicator--8b4b4502-a572-58a6-b561-ebe6b28a24bf",
+        "indicator--ff9041e4-1215-5bd9-9a41-ec8d287b9f1c",
         "indicator--be919d55-2f3f-5b17-a5d4-48e7feb0f201",
-        "indicator--3446ae30-ea3f-5631-a409-2cf992513c68",
-        "indicator--097c6854-ba36-5600-ae10-34a7aa0921b2",
+        "indicator--87e99280-fe3e-51de-aca3-65d4c8f10c27",
+        "indicator--2453c513-6d82-55e3-a16d-46c182fc5ff2",
+        "indicator--81501c09-9039-578a-9109-059f409ca8c2",
         "indicator--dad7dc77-3419-5db8-8b47-79808f4cd2dc",
         "indicator--0510eb53-003e-5ba9-b63a-5c75e956cc50",
+        "indicator--14411344-76bf-5d30-924b-437e9b6628b3",
         "indicator--49431780-56af-5b7f-b6f8-51ff33424041",
         "indicator--27703682-9b4c-55ee-92bc-081444bd3dd4",
+        "indicator--973d89d9-2f90-57b3-9f02-360fdc150ca0",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f05ee23-bfd3-5e30-9c2d-39e539eca2d3",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "28807392.bat",
+      "pattern": "[file:name = '28807392.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -50,6 +66,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ff9041e4-1215-5bd9-9a41-ec8d287b9f1c",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "70135704.bat",
+      "pattern": "[file:name = '70135704.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--be919d55-2f3f-5b17-a5d4-48e7feb0f201",
       "created": "2025-01-24T00:00:00.000Z",
       "modified": "2025-01-24T00:00:00.000Z",
@@ -61,22 +88,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3446ae30-ea3f-5631-a409-2cf992513c68",
+      "id": "indicator--87e99280-fe3e-51de-aca3-65d4c8f10c27",
       "created": "2025-01-24T00:00:00.000Z",
       "modified": "2025-01-24T00:00:00.000Z",
-      "name": "http://subscheme.info/list.php?63871788694(0)284577=mzdh60(g)kqsrlx3ijeq7xnnorntv",
-      "pattern": "[url:value = 'http://subscheme.info/list.php?63871788694(0)284577=mzdh60(g)kqsrlx3ijeq7xnnorntv']",
+      "name": "elsewhere.cab",
+      "pattern": "[file:name = 'elsewhere.cab']",
       "pattern_type": "stix",
       "valid_from": "2025-01-24T00:00:00.000Z"
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--097c6854-ba36-5600-ae10-34a7aa0921b2",
+      "id": "indicator--2453c513-6d82-55e3-a16d-46c182fc5ff2",
       "created": "2025-01-24T00:00:00.000Z",
       "modified": "2025-01-24T00:00:00.000Z",
-      "name": "http://subscheme.info/list.php?638717886947(7)85015=her(m)buwadgarkmxbj3od/yrkmn3r",
-      "pattern": "[url:value = 'http://subscheme.info/list.php?638717886947(7)85015=her(m)buwadgarkmxbj3od/yrkmn3r']",
+      "name": "http://subscheme.info/list.php?63871788694(0)284577=MZdH60(g)kqSrlx3ijeQ7xnNORNtV",
+      "pattern": "[url:value = 'http://subscheme.info/list.php?63871788694(0)284577=MZdH60(g)kqSrlx3ijeQ7xnNORNtV']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81501c09-9039-578a-9109-059f409ca8c2",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "http://subscheme.info/list.php?638717886947(7)85015=HEr(m)bUWADGaRkmxbj3oD/yRkmN3R",
+      "pattern": "[url:value = 'http://subscheme.info/list.php?638717886947(7)85015=HEr(m)bUWADGaRkmxbj3oD/yRkmN3R']",
       "pattern_type": "stix",
       "valid_from": "2025-01-24T00:00:00.000Z"
     },
@@ -105,6 +143,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--14411344-76bf-5d30-924b-437e9b6628b3",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "rshell.exe",
+      "pattern": "[file:name = 'rshell.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--49431780-56af-5b7f-b6f8-51ff33424041",
       "created": "2025-01-24T00:00:00.000Z",
       "modified": "2025-01-24T00:00:00.000Z",
@@ -121,6 +170,17 @@
       "modified": "2025-01-24T00:00:00.000Z",
       "name": "subscheme.info",
       "pattern": "[domain-name:value = 'subscheme.info']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--973d89d9-2f90-57b3-9f02-360fdc150ca0",
+      "created": "2025-01-24T00:00:00.000Z",
+      "modified": "2025-01-24T00:00:00.000Z",
+      "name": "upok.txt",
+      "pattern": "[file:name = 'upok.txt']",
       "pattern_type": "stix",
       "valid_from": "2025-01-24T00:00:00.000Z"
     },

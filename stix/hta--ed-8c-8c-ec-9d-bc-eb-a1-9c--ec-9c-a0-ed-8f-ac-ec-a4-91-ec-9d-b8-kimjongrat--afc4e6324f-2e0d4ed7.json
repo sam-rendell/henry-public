@@ -12,10 +12,26 @@
       "published": "2025-11-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--4e27ead8-569b-530c-b262-7d8dcd953848",
         "indicator--fc90ffc9-dfcf-50cc-8570-4bc7b66b35a9",
         "indicator--9a9307c3-dbe4-5afe-a3d7-d52d667ecb59",
+        "indicator--b8febe82-f980-5823-af9f-4831480a8da7",
+        "indicator--3c2f622e-598b-5294-a2f8-d3c6a8e4dcec",
+        "indicator--a7f1e9ea-20ea-519f-adc2-914f4924e88a",
+        "indicator--f920837a-1193-5812-8380-17e511e509c6",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e27ead8-569b-530c-b262-7d8dcd953848",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "1.log",
+      "pattern": "[file:name = '1.log']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -36,6 +52,50 @@
       "modified": "2025-11-28T00:00:00.000Z",
       "name": "4eb884f8f4fb8f1c675a734418917435",
       "pattern": "[file:hashes.MD5 = '4eb884f8f4fb8f1c675a734418917435']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8febe82-f980-5823-af9f-4831480a8da7",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "net64.log",
+      "pattern": "[file:name = 'net64.log']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c2f622e-598b-5294-a2f8-d3c6a8e4dcec",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "pipe.log",
+      "pattern": "[file:name = 'pipe.log']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7f1e9ea-20ea-519f-adc2-914f4924e88a",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "tax.hta",
+      "pattern": "[file:name = 'tax.hta']",
+      "pattern_type": "stix",
+      "valid_from": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f920837a-1193-5812-8380-17e511e509c6",
+      "created": "2025-11-28T00:00:00.000Z",
+      "modified": "2025-11-28T00:00:00.000Z",
+      "name": "v3.log",
+      "pattern": "[file:name = 'v3.log']",
       "pattern_type": "stix",
       "valid_from": "2025-11-28T00:00:00.000Z"
     },

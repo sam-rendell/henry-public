@@ -12,8 +12,44 @@
       "published": "2022-01-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a888785c-e647-543b-89d5-76abe4eb0453",
+        "indicator--540ba432-3187-5cd1-ada5-506d24e8057c",
+        "indicator--3dd4f78f-02f7-509a-ac6d-1f8a569fd949",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a888785c-e647-543b-89d5-76abe4eb0453",
+      "created": "2022-01-28T00:00:00.000Z",
+      "modified": "2022-01-28T00:00:00.000Z",
+      "name": "invoice.naver.cn.com",
+      "pattern": "[domain-name:value = 'invoice.naver.cn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--540ba432-3187-5cd1-ada5-506d24e8057c",
+      "created": "2022-01-28T00:00:00.000Z",
+      "modified": "2022-01-28T00:00:00.000Z",
+      "name": "naver.cn.com",
+      "pattern": "[domain-name:value = 'naver.cn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3dd4f78f-02f7-509a-ac6d-1f8a569fd949",
+      "created": "2022-01-28T00:00:00.000Z",
+      "modified": "2022-01-28T00:00:00.000Z",
+      "name": "nid.naver.cn.com",
+      "pattern": "[domain-name:value = 'nid.naver.cn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-28T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

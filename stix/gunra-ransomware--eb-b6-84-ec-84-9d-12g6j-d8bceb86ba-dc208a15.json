@@ -12,8 +12,32 @@
       "published": "2025-08-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--30d358b2-d139-5896-b2be-52a4e45dc93c",
+        "indicator--ce127484-a935-5794-9f86-df6bb38390e3",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30d358b2-d139-5896-b2be-52a4e45dc93c",
+      "created": "2025-08-25T00:00:00.000Z",
+      "modified": "2025-08-25T00:00:00.000Z",
+      "name": ".ENCRT",
+      "pattern": "[file:name = '.ENCRT']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce127484-a935-5794-9f86-df6bb38390e3",
+      "created": "2025-08-25T00:00:00.000Z",
+      "modified": "2025-08-25T00:00:00.000Z",
+      "name": "R3adm3.txt",
+      "pattern": "[file:name = 'R3adm3.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-25T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

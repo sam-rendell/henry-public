@@ -12,13 +12,30 @@
       "published": "2026-08-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--79cdbebb-f61e-5d74-a545-50a6445f17d0",
         "indicator--eb71cfee-9803-5f68-b4ca-ef1bc803aa09",
         "indicator--dd107ad8-66b6-5e80-bfb3-7e33c9bd95bb",
         "indicator--255dc344-26b6-5f8e-88e7-995f2941372f",
+        "indicator--d15aac0a-1181-58b6-a919-227195b0ec47",
+        "indicator--0e179266-a806-5f1f-842a-0ba4bc04b5c8",
         "indicator--9469ccd1-a46d-5880-80fe-ac214dce207e",
         "indicator--00143d99-c3c7-5fa7-a0e4-3befc3f78efa",
+        "indicator--3b704d2a-37cd-5dcd-a7a4-67fbab230a77",
+        "indicator--af66a308-4e6f-5997-a7ec-3c83a0f2a584",
+        "indicator--18cb4f51-389d-5aef-a81b-ff5b6a1d3fef",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79cdbebb-f61e-5d74-a545-50a6445f17d0",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "23.254.164.0/23",
+      "pattern": "[ipv4-addr:value = '23.254.164.0/23']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -56,6 +73,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d15aac0a-1181-58b6-a919-227195b0ec47",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "MonoService",
+      "pattern": "[file:name = 'MonoService']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e179266-a806-5f1f-842a-0ba4bc04b5c8",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "MonoXpc",
+      "pattern": "[file:name = 'MonoXpc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9469ccd1-a46d-5880-80fe-ac214dce207e",
       "created": "2026-08-20T00:00:00.000Z",
       "modified": "2026-08-20T00:00:00.000Z",
@@ -72,6 +111,39 @@
       "modified": "2026-08-20T00:00:00.000Z",
       "name": "hwsrv-798836.hostwindsdns.com",
       "pattern": "[domain-name:value = 'hwsrv-798836.hostwindsdns.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b704d2a-37cd-5dcd-a7a4-67fbab230a77",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "rust-crate_0.1.0",
+      "pattern": "[file:name = 'rust-crate_0.1.0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af66a308-4e6f-5997-a7ec-3c83a0f2a584",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "rust-setup-launch.vbs",
+      "pattern": "[file:name = 'rust-setup-launch.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--18cb4f51-389d-5aef-a81b-ff5b6a1d3fef",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "rust-setup.ps1",
+      "pattern": "[file:name = 'rust-setup.ps1']",
       "pattern_type": "stix",
       "valid_from": "2026-08-20T00:00:00.000Z"
     },

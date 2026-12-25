@@ -11,7 +11,32 @@
       "name": "Apache Superset Part II: RCE, Credential Harvesting and More",
       "published": "2023-09-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0929b1c0-640f-5d93-935e-b80bfae745ef" ]
+      "object_refs": [
+        "indicator--8f43f818-c574-5692-81f1-b67f8c6d7662",
+        "indicator--dae49450-46dd-5507-bb8e-03f0278c18f4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f43f818-c574-5692-81f1-b67f8c6d7662",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "config.py",
+      "pattern": "[file:name = 'config.py']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dae49450-46dd-5507-bb8e-03f0278c18f4",
+      "created": "2023-09-06T00:00:00.000Z",
+      "modified": "2023-09-06T00:00:00.000Z",
+      "name": "superset_config.py",
+      "pattern": "[file:name = 'superset_config.py']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-06T00:00:00.000Z"
     }
   ]
 }

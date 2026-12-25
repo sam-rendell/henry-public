@@ -11,7 +11,188 @@
       "name": "Pause off my cluster: DERO cryptojacking takes a new shape",
       "published": "2024-06-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a31757c1-2569-57b2-a26e-d80cfc7d3640" ]
+      "object_refs": [
+        "indicator--7882b571-a091-5352-bb16-961243652f50",
+        "indicator--9561b05a-9f7d-59c9-bc25-2676a07f72ee",
+        "indicator--756d4f7e-5df6-59d2-9e4c-d825f331826e",
+        "indicator--9e8970f8-ff0f-508a-9d95-9fe3d7041532",
+        "indicator--b24ea47f-1bdc-52bd-9769-79af0f88903d",
+        "indicator--29f4cfdf-99df-58e7-aae1-c584f8afb0be",
+        "indicator--838d55f1-1008-50a5-b958-4accbc9a8a04",
+        "indicator--ac6fb223-d086-55d5-9cfc-91731c95e121",
+        "indicator--4410aa1c-6f6a-5586-9f30-87d38b6825cb",
+        "indicator--17bd10d3-22a4-5e7f-a857-9a80fa802a7a",
+        "indicator--c7a2d04c-ca29-5311-bc45-970a996618fa",
+        "indicator--b67c1871-3538-5218-b948-e066fe96ab5e",
+        "indicator--74178129-b09f-53af-837e-130a1b949657",
+        "indicator--0fff7b50-0861-5b64-82d7-6cc249dff3a5",
+        "indicator--dbcf5b6a-c4b9-537d-a521-de5647e956b1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7882b571-a091-5352-bb16-961243652f50",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "209.141.32.182",
+      "pattern": "[ipv4-addr:value = '209.141.32.182']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9561b05a-9f7d-59c9-bc25-2676a07f72ee",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "22de8e4b08be5c2b1cc5eb2012739786",
+      "pattern": "[file:hashes.MD5 = '22de8e4b08be5c2b1cc5eb2012739786']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--756d4f7e-5df6-59d2-9e4c-d825f331826e",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "42e82a37cc6b44f7bc58c6ef6bf3e9e2",
+      "pattern": "[file:hashes.MD5 = '42e82a37cc6b44f7bc58c6ef6bf3e9e2']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e8970f8-ff0f-508a-9d95-9fe3d7041532",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "cc47cb1bbef442d2f6aa7bc0b0843c88",
+      "pattern": "[file:hashes.MD5 = 'cc47cb1bbef442d2f6aa7bc0b0843c88']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b24ea47f-1bdc-52bd-9769-79af0f88903d",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "cloud",
+      "pattern": "[file:name = 'cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--29f4cfdf-99df-58e7-aae1-c584f8afb0be",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "community-pools.mysrv.cloud",
+      "pattern": "[domain-name:value = 'community-pools.mysrv.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--838d55f1-1008-50a5-b958-4accbc9a8a04",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "d.windowsupdatesupport.link",
+      "pattern": "[domain-name:value = 'd.windowsupdatesupport.link']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac6fb223-d086-55d5-9cfc-91731c95e121",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "ddns.sh",
+      "pattern": "[file:name = 'ddns.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4410aa1c-6f6a-5586-9f30-87d38b6825cb",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "entrypoint.sh",
+      "pattern": "[file:name = 'entrypoint.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17bd10d3-22a4-5e7f-a857-9a80fa802a7a",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "h.windowsupdatesupport.link",
+      "pattern": "[domain-name:value = 'h.windowsupdatesupport.link']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7a2d04c-ca29-5311-bc45-970a996618fa",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "name.windowsupdatesupport.link",
+      "pattern": "[domain-name:value = 'name.windowsupdatesupport.link']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b67c1871-3538-5218-b948-e066fe96ab5e",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "pause",
+      "pattern": "[file:name = 'pause']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74178129-b09f-53af-837e-130a1b949657",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "python3.6",
+      "pattern": "[file:name = 'python3.6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0fff7b50-0861-5b64-82d7-6cc249dff3a5",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "python3.6.3",
+      "pattern": "[file:name = 'python3.6.3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbcf5b6a-c4b9-537d-a521-de5647e956b1",
+      "created": "2024-06-07T00:00:00.000Z",
+      "modified": "2024-06-07T00:00:00.000Z",
+      "name": "windowsupdatesupport.link",
+      "pattern": "[domain-name:value = 'windowsupdatesupport.link']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-07T00:00:00.000Z"
     }
   ]
 }

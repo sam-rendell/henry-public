@@ -13,11 +13,14 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--4a6de8b8-9358-5b11-9f24-2bca5508f0a1",
+        "indicator--2f2af549-f8c6-5e12-ac91-3580e3b3c6a3",
         "indicator--4b6a4415-1988-5747-87c3-bc68d64e5fce",
         "indicator--13ba9a9a-38c0-5c09-8d59-d4b3291797e7",
         "indicator--d9eec33d-7c2e-549d-b55a-c8e3e0b47d4d",
         "indicator--a38ec186-ef21-56e2-a626-aa1dd7412e2f",
         "indicator--cadf452b-df30-5293-9cad-d420e703f327",
+        "indicator--83da2fa0-1b81-5364-ba1e-188e29522011",
+        "indicator--e2e76e24-391c-51a4-858f-61053f2dcbab",
         "indicator--591866a0-de4d-595b-9382-873393f0c358",
         "indicator--b7a8d242-b2bf-510f-9714-75bc43a9736d",
         "indicator--1200322d-764b-5f7d-a594-055459a89b55",
@@ -34,6 +37,17 @@
       "modified": "2026-09-27T00:00:00.000Z",
       "name": "0xa322e5f3d311d3080e6f0121063e9adc2490ef1a",
       "pattern": "[x-cryptocurrency-wallet:address = '0xa322e5f3d311d3080e6f0121063e9adc2490ef1a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f2af549-f8c6-5e12-ac91-3580e3b3c6a3",
+      "created": "2026-09-27T00:00:00.000Z",
+      "modified": "2026-09-27T00:00:00.000Z",
+      "name": "0xa658864ba658864b68656c6c6f6970626f742121",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa658864ba658864b68656c6c6f6970626f742121']",
       "pattern_type": "stix",
       "valid_from": "2026-09-27T00:00:00.000Z"
     },
@@ -89,6 +103,28 @@
       "modified": "2026-09-27T00:00:00.000Z",
       "name": "23.27.13.135",
       "pattern": "[ipv4-addr:value = '23.27.13.135']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--83da2fa0-1b81-5364-ba1e-188e29522011",
+      "created": "2026-09-27T00:00:00.000Z",
+      "modified": "2026-09-27T00:00:00.000Z",
+      "name": "42bc574e2f28da8cd61807cf21bba14ab9030f9cf0c1a30410b3f0492fa96026",
+      "pattern": "[file:hashes.'SHA-256' = '42bc574e2f28da8cd61807cf21bba14ab9030f9cf0c1a30410b3f0492fa96026']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2e76e24-391c-51a4-858f-61053f2dcbab",
+      "created": "2026-09-27T00:00:00.000Z",
+      "modified": "2026-09-27T00:00:00.000Z",
+      "name": "a658864ba658864b68656c6c6f6970626f742121",
+      "pattern": "[file:hashes.'SHA-1' = 'a658864ba658864b68656c6c6f6970626f742121']",
       "pattern_type": "stix",
       "valid_from": "2026-09-27T00:00:00.000Z"
     },

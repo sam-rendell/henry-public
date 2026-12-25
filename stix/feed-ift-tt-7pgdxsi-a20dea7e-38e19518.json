@@ -11,7 +11,32 @@
       "name": "TensorFlow Supply Chain Compromise via Self-Hosted Runner Attack",
       "published": "2024-01-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8a80c5e8-d9bb-57a3-882a-ebd291143fce" ]
+      "object_refs": [
+        "indicator--9014b21f-0c08-5c44-a905-fbb2f953bc90",
+        "indicator--e997396a-9726-5c27-b64f-44dbd29baf0b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9014b21f-0c08-5c44-a905-fbb2f953bc90",
+      "created": "2024-01-15T00:00:00.000Z",
+      "modified": "2024-01-15T00:00:00.000Z",
+      "name": "arm-cd.yml",
+      "pattern": "[file:name = 'arm-cd.yml']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e997396a-9726-5c27-b64f-44dbd29baf0b",
+      "created": "2024-01-15T00:00:00.000Z",
+      "modified": "2024-01-15T00:00:00.000Z",
+      "name": "release-branch-cherrypick.yml",
+      "pattern": "[file:name = 'release-branch-cherrypick.yml']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-15T00:00:00.000Z"
     }
   ]
 }

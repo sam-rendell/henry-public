@@ -11,7 +11,32 @@
       "name": "x86matthew - Exploiting a Seagate service to create a SYSTEM shell (CVE-2022-40286)",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b23c8291-4d3a-5fc7-b6b1-d2c2a13c5e1b" ]
+      "object_refs": [
+        "indicator--2433c4cd-efc8-591f-b9fb-e2a52065d6f5",
+        "indicator--8978e4b1-2d89-5f44-842d-c250b8b9de0b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2433c4cd-efc8-591f-b9fb-e2a52065d6f5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "MediaAggreService.exe",
+      "pattern": "[file:name = 'MediaAggreService.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8978e4b1-2d89-5f44-842d-c250b8b9de0b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "stxmediamanager.exe",
+      "pattern": "[file:name = 'stxmediamanager.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

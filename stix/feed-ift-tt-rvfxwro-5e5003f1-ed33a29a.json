@@ -11,7 +11,56 @@
       "name": "When the Supply-Chain Attack Has No CVE: Inside the Coder Registry Hijack",
       "published": "2026-09-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4b90a670-9917-5c16-96d1-09d7ec398849" ]
+      "object_refs": [
+        "indicator--222909aa-cc57-502d-9844-9a9ce769f61b",
+        "indicator--f0c0c94a-2b12-5f8d-bb8e-2d73d8c9505b",
+        "indicator--27750628-d77e-5b9d-b7ef-09011f6ca69d",
+        "indicator--f64bc699-1a50-5a3a-88b0-70345a012b55"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--222909aa-cc57-502d-9844-9a9ce769f61b",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "199.91.220.205",
+      "pattern": "[ipv4-addr:value = '199.91.220.205']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0c0c94a-2b12-5f8d-bb8e-2d73d8c9505b",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "coder-infra.com",
+      "pattern": "[domain-name:value = 'coder-infra.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27750628-d77e-5b9d-b7ef-09011f6ca69d",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "dlp-docker.sh",
+      "pattern": "[file:name = 'dlp-docker.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f64bc699-1a50-5a3a-88b0-70345a012b55",
+      "created": "2026-09-01T00:00:00.000Z",
+      "modified": "2026-09-01T00:00:00.000Z",
+      "name": "dlp.sh",
+      "pattern": "[file:name = 'dlp.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-01T00:00:00.000Z"
     }
   ]
 }

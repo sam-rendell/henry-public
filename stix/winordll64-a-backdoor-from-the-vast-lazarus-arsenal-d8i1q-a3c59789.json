@@ -15,8 +15,12 @@
         "indicator--d627aa28-88b5-598a-afa3-e95baf917d64",
         "indicator--01f86cf7-1b90-54a3-88ad-f973597a85b9",
         "indicator--57f1d84d-9cc7-561b-89e8-7c8fb006efe9",
+        "indicator--d508ad75-723a-57f2-ad67-db7170f8d60c",
         "indicator--7f613b3d-d570-570a-82f8-98ca28725a82",
         "indicator--1b74c68f-a02f-5874-ba42-67df703a6f47",
+        "indicator--c24d9f47-7a71-54b1-ab56-ede35df3c0db",
+        "indicator--95b7c04b-3a35-552d-b793-be3c171e368b",
+        "indicator--ef3dd5d1-b985-5d16-a177-f3f63d88b15a",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -57,6 +61,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d508ad75-723a-57f2-ad67-db7170f8d60c",
+      "created": "2023-02-23T00:00:00.000Z",
+      "modified": "2023-02-23T00:00:00.000Z",
+      "name": "45e68dce0f75353c448865b9abafbef5d4ed6492cd7058f65bf6aac182a9176a",
+      "pattern": "[file:hashes.'SHA-256' = '45e68dce0f75353c448865b9abafbef5d4ed6492cd7058f65bf6aac182a9176a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--7f613b3d-d570-570a-82f8-98ca28725a82",
       "created": "2023-02-23T00:00:00.000Z",
       "modified": "2023-02-23T00:00:00.000Z",
@@ -73,6 +88,39 @@
       "modified": "2023-02-23T00:00:00.000Z",
       "name": "8ec9219303953396e1cb7105cdb18ed6c568e962",
       "pattern": "[file:hashes.'SHA-1' = '8ec9219303953396e1cb7105cdb18ed6c568e962']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c24d9f47-7a71-54b1-ab56-ede35df3c0db",
+      "created": "2023-02-23T00:00:00.000Z",
+      "modified": "2023-02-23T00:00:00.000Z",
+      "name": "WinorDLL64.dll",
+      "pattern": "[file:name = 'WinorDLL64.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95b7c04b-3a35-552d-b793-be3c171e368b",
+      "created": "2023-02-23T00:00:00.000Z",
+      "modified": "2023-02-23T00:00:00.000Z",
+      "name": "WinorLoaderDLL64.dll",
+      "pattern": "[file:name = 'WinorLoaderDLL64.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef3dd5d1-b985-5d16-a177-f3f63d88b15a",
+      "created": "2023-02-23T00:00:00.000Z",
+      "modified": "2023-02-23T00:00:00.000Z",
+      "name": "fe887fcab66d7d7f79f05e0266c0649f0114ba7c",
+      "pattern": "[file:hashes.'SHA-1' = 'fe887fcab66d7d7f79f05e0266c0649f0114ba7c']",
       "pattern_type": "stix",
       "valid_from": "2023-02-23T00:00:00.000Z"
     },

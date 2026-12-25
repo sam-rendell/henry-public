@@ -16,7 +16,9 @@
         "indicator--554a5201-7215-5681-b524-4527ec8c957a",
         "indicator--bc404e75-b800-5080-a83b-75e363ab6c94",
         "indicator--79de8f18-9658-54c1-b853-3c865c4a483e",
-        "indicator--4d58e641-789f-554d-9bb7-72bdca6e822e",
+        "indicator--260d7f4a-d51e-51a5-9332-335d470232e1",
+        "indicator--83e969d5-bd51-5489-80dc-2f05feaa974e",
+        "indicator--04e6301f-755f-5ed5-8c93-a1e879b577fc",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -68,11 +70,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4d58e641-789f-554d-9bb7-72bdca6e822e",
+      "id": "indicator--260d7f4a-d51e-51a5-9332-335d470232e1",
       "created": "2024-09-10T00:00:00.000Z",
       "modified": "2024-09-10T00:00:00.000Z",
-      "name": "https://0x0.st/xyl7.txt",
-      "pattern": "[url:value = 'https://0x0.st/xyl7.txt']",
+      "name": "https://0x0.st/Xyl7.txt",
+      "pattern": "[url:value = 'https://0x0.st/Xyl7.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--83e969d5-bd51-5489-80dc-2f05feaa974e",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "vBqz.exe",
+      "pattern": "[file:name = 'vBqz.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04e6301f-755f-5ed5-8c93-a1e879b577fc",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "vBqz.mp3",
+      "pattern": "[file:name = 'vBqz.mp3']",
       "pattern_type": "stix",
       "valid_from": "2024-09-10T00:00:00.000Z"
     },

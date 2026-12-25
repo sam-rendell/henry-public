@@ -11,7 +11,56 @@
       "name": "Zokyo: Read-Only Reentrancy Attacks: Understanding the Threat to your Smart Contracts",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ffb527e1-9a3c-5a10-ba9e-2006d22045d7" ]
+      "object_refs": [
+        "indicator--759f023f-f67c-5e85-9b27-17b00d00c6e9",
+        "indicator--912ab2d1-b796-5fc0-a0bf-dfd42b3d383f",
+        "indicator--0293260e-8451-5f3e-a3d5-dee64ea3a0d3",
+        "indicator--c7b5e515-7348-50e0-b36c-023a626ff09b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--759f023f-f67c-5e85-9b27-17b00d00c6e9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x0ddb1ea478f8ef0e22c7706d2903a41e94b1299b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0ddb1ea478f8ef0e22c7706d2903a41e94b1299b']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--912ab2d1-b796-5fc0-a0bf-dfd42b3d383f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x9f626f5941fafe0a5b839907d77fbbd5d0dea9d0",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9f626f5941fafe0a5b839907d77fbbd5d0dea9d0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0293260e-8451-5f3e-a3d5-dee64ea3a0d3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xa9ff2b587e2741575daf893864710a5cbb44bb64ccdc487a100fa20741e0f74d",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xa9ff2b587e2741575daf893864710a5cbb44bb64ccdc487a100fa20741e0f74d']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7b5e515-7348-50e0-b36c-023a626ff09b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xdd0cdb4c3b887bc533957bc32463977e432e49c3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdd0cdb4c3b887bc533957bc32463977e432e49c3']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

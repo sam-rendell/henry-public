@@ -11,7 +11,44 @@
       "name": "Rekt - The Eco-Friendly Rug Pull",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6ca4d3e9-3b0d-54ff-b908-1cfb8eb1fb60" ]
+      "object_refs": [
+        "indicator--875d6cad-ac04-5fed-b959-6c7b73c6dd89",
+        "indicator--9a2d881f-b544-5032-a1c7-f5c575088e5e",
+        "indicator--a0f87745-e936-5767-9de7-e9979664a611"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--875d6cad-ac04-5fed-b959-6c7b73c6dd89",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x3d3f6cede89a048cfc3f6ecebacca97684202317",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3d3f6cede89a048cfc3f6ecebacca97684202317']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a2d881f-b544-5032-a1c7-f5c575088e5e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xf55d021088c9bfa078248be8fad2fae2a0837263288c34cf49c565f0ba8d8392",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xf55d021088c9bfa078248be8fad2fae2a0837263288c34cf49c565f0ba8d8392']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0f87745-e936-5767-9de7-e9979664a611",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "3.19.248.157",
+      "pattern": "[ipv4-addr:value = '3.19.248.157']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

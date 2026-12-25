@@ -11,7 +11,80 @@
       "name": "Hijacking S3 Buckets: New Attack Technique",
       "published": "2023-06-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e453c5fd-4882-50b0-8518-7fa465132b67" ]
+      "object_refs": [
+        "indicator--05ce742d-5f63-57b2-91de-d67f685277f3",
+        "indicator--a3936c99-f0c9-5d88-82f3-c2880ee1137c",
+        "indicator--eb95f9ed-ad4e-5e26-a143-0379bcc3299d",
+        "indicator--b76dd5cb-3bfd-5166-8dcf-bc561a124d1b",
+        "indicator--a030e888-d24c-50f8-a24d-961d0fcb8006",
+        "indicator--754c2b04-d74a-5cd9-900c-a61c604a5468"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05ce742d-5f63-57b2-91de-d67f685277f3",
+      "created": "2023-06-15T00:00:00.000Z",
+      "modified": "2023-06-15T00:00:00.000Z",
+      "name": "1e7e2e4225a0543e7926f8f9244b1aab",
+      "pattern": "[file:hashes.MD5 = '1e7e2e4225a0543e7926f8f9244b1aab']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a3936c99-f0c9-5d88-82f3-c2880ee1137c",
+      "created": "2023-06-15T00:00:00.000Z",
+      "modified": "2023-06-15T00:00:00.000Z",
+      "name": "3ba3fd7e7a747598502c7afbe074aa0463a7def55d4d0dec6f061cd3165b5dd1",
+      "pattern": "[file:hashes.'SHA-256' = '3ba3fd7e7a747598502c7afbe074aa0463a7def55d4d0dec6f061cd3165b5dd1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb95f9ed-ad4e-5e26-a143-0379bcc3299d",
+      "created": "2023-06-15T00:00:00.000Z",
+      "modified": "2023-06-15T00:00:00.000Z",
+      "name": "3c6793de04bfc8407392704b3a6cef650425e42ebc95455f3c680264c70043a7",
+      "pattern": "[file:hashes.'SHA-256' = '3c6793de04bfc8407392704b3a6cef650425e42ebc95455f3c680264c70043a7']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b76dd5cb-3bfd-5166-8dcf-bc561a124d1b",
+      "created": "2023-06-15T00:00:00.000Z",
+      "modified": "2023-06-15T00:00:00.000Z",
+      "name": "ab97d5c64e8f74fcb49ef4cb3a57ad093bfa14a7",
+      "pattern": "[file:hashes.'SHA-1' = 'ab97d5c64e8f74fcb49ef4cb3a57ad093bfa14a7']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a030e888-d24c-50f8-a24d-961d0fcb8006",
+      "created": "2023-06-15T00:00:00.000Z",
+      "modified": "2023-06-15T00:00:00.000Z",
+      "name": "b2e1bffff25059eb38c58441e103e8589ab48ad3",
+      "pattern": "[file:hashes.'SHA-1' = 'b2e1bffff25059eb38c58441e103e8589ab48ad3']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--754c2b04-d74a-5cd9-900c-a61c604a5468",
+      "created": "2023-06-15T00:00:00.000Z",
+      "modified": "2023-06-15T00:00:00.000Z",
+      "name": "f671a326b56c8986de1ba2be12fae2f9",
+      "pattern": "[file:hashes.MD5 = 'f671a326b56c8986de1ba2be12fae2f9']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-15T00:00:00.000Z"
     }
   ]
 }

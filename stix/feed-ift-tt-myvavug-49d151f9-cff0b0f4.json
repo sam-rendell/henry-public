@@ -11,7 +11,32 @@
       "name": "Researching Xiaomi’s TEE to get to Chinese money",
       "published": "2022-08-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--efc7409c-5e32-514a-98ff-55b64a736b6d" ]
+      "object_refs": [
+        "indicator--321882f3-43ba-5afa-8ce1-64d9ba068116",
+        "indicator--00754a53-1818-5c9f-acb7-cca18154668a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--321882f3-43ba-5afa-8ce1-64d9ba068116",
+      "created": "2022-08-12T00:00:00.000Z",
+      "modified": "2022-08-12T00:00:00.000Z",
+      "name": "0102030405060708090a0b0c0d0e0f10.ta",
+      "pattern": "[file:name = '0102030405060708090a0b0c0d0e0f10.ta']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00754a53-1818-5c9f-acb7-cca18154668a",
+      "created": "2022-08-12T00:00:00.000Z",
+      "modified": "2022-08-12T00:00:00.000Z",
+      "name": "d78d338b1ac349e09f65f4efe179739d.ta",
+      "pattern": "[file:name = 'd78d338b1ac349e09f65f4efe179739d.ta']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-12T00:00:00.000Z"
     }
   ]
 }

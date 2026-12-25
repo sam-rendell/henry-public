@@ -11,7 +11,164 @@
       "name": "X (Twitter) Phishing Account Takeovers",
       "published": "2025-10-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a0ea985e-cab2-5718-a4d6-b407153e1841" ]
+      "object_refs": [
+        "indicator--472b8dfb-ecc9-5ef7-8695-51a44b07f7dc",
+        "indicator--14bb0ee0-9b9f-5b17-b7f0-a4ef75a712d4",
+        "indicator--6edc5191-59c2-558e-95a8-3fc6726071c8",
+        "indicator--aebdfca7-adbd-5364-932d-91aa2380d2a6",
+        "indicator--2fe5adc6-285f-5e52-adb0-9bed41e025d9",
+        "indicator--cfc937cc-cc57-5a65-a87e-446c92a9114d",
+        "indicator--89867115-c395-5ea1-8b31-da92d9f4ecde",
+        "indicator--84ac5614-beee-58ca-9a32-79caa8a32de9",
+        "indicator--2af62f5b-154e-5e13-a4b1-19f315b9ed61",
+        "indicator--95f062e5-640b-52c0-a1dc-23c5c5d758a0",
+        "indicator--69a5f761-ea43-5657-a4e3-e0b8db0686f6",
+        "indicator--39376cbd-1d72-5dd8-a855-04458a7f52de",
+        "indicator--335ad1b6-4fea-51ea-8fe8-4e71bbcf6468"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--472b8dfb-ecc9-5ef7-8695-51a44b07f7dc",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "account-updates-x.com",
+      "pattern": "[domain-name:value = 'account-updates-x.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14bb0ee0-9b9f-5b17-b7f0-a4ef75a712d4",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "book-format.de",
+      "pattern": "[domain-name:value = 'book-format.de']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6edc5191-59c2-558e-95a8-3fc6726071c8",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "helpcenter-x.com",
+      "pattern": "[domain-name:value = 'helpcenter-x.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aebdfca7-adbd-5364-932d-91aa2380d2a6",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "https://book-format.de/secure",
+      "pattern": "[url:value = 'https://book-format.de/secure']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2fe5adc6-285f-5e52-adb0-9bed41e025d9",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "https://helpcenter-x.com/",
+      "pattern": "[url:value = 'https://helpcenter-x.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfc937cc-cc57-5a65-a87e-446c92a9114d",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "https://helpcenter-x.com/oauth?identifier=1abe3aa5-c4cf",
+      "pattern": "[url:value = 'https://helpcenter-x.com/oauth?identifier=1abe3aa5-c4cf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89867115-c395-5ea1-8b31-da92d9f4ecde",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "https://infodeskhelp.com/",
+      "pattern": "[url:value = 'https://infodeskhelp.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84ac5614-beee-58ca-9a32-79caa8a32de9",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "https://solution.developer.kinesis.ro/authorize.php",
+      "pattern": "[url:value = 'https://solution.developer.kinesis.ro/authorize.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2af62f5b-154e-5e13-a4b1-19f315b9ed61",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "https://solution.developer.kinesis.ro/oauth_start.php",
+      "pattern": "[url:value = 'https://solution.developer.kinesis.ro/oauth_start.php']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95f062e5-640b-52c0-a1dc-23c5c5d758a0",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "infodeskhelp.com",
+      "pattern": "[domain-name:value = 'infodeskhelp.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69a5f761-ea43-5657-a4e3-e0b8db0686f6",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "solution.developer.kinesis.ro",
+      "pattern": "[domain-name:value = 'solution.developer.kinesis.ro']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39376cbd-1d72-5dd8-a855-04458a7f52de",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "x-arrivals.com",
+      "pattern": "[domain-name:value = 'x-arrivals.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--335ad1b6-4fea-51ea-8fe8-4e71bbcf6468",
+      "created": "2025-10-20T00:00:00.000Z",
+      "modified": "2025-10-20T00:00:00.000Z",
+      "name": "x.copyright.us.com",
+      "pattern": "[domain-name:value = 'x.copyright.us.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-20T00:00:00.000Z"
     }
   ]
 }

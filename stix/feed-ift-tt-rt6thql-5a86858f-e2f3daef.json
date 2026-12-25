@@ -11,7 +11,32 @@
       "name": "Check Point - Wrong Check Point (CVE-2024-24919)",
       "published": "2024-05-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4e5868f4-f1d4-56c5-b32d-6449e6620516" ]
+      "object_refs": [
+        "indicator--5e38caf1-a73f-5173-bfc5-c938dca8bafc",
+        "indicator--48e80995-8076-57a2-b65b-8211fcf4c61b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e38caf1-a73f-5173-bfc5-c938dca8bafc",
+      "created": "2024-05-30T00:00:00.000Z",
+      "modified": "2024-05-30T00:00:00.000Z",
+      "name": "9484c3b95be69aa112042766793877d466fe9626",
+      "pattern": "[file:hashes.'SHA-1' = '9484c3b95be69aa112042766793877d466fe9626']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48e80995-8076-57a2-b65b-8211fcf4c61b",
+      "created": "2024-05-30T00:00:00.000Z",
+      "modified": "2024-05-30T00:00:00.000Z",
+      "name": "sslvpn.full",
+      "pattern": "[file:name = 'sslvpn.full']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-30T00:00:00.000Z"
     }
   ]
 }

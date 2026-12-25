@@ -13,7 +13,11 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--a770f4e2-99b6-5dea-b361-e180bc4e3159",
+        "indicator--7757c058-725d-5018-a498-c9c12ceef668",
+        "indicator--1f684ce8-6966-5b59-9f15-b0482ef9cf8b",
         "indicator--eaed5c41-b900-5514-822a-747e1b1e7f69",
+        "indicator--a815dc15-da74-5d03-9097-4208e4e34c1b",
+        "indicator--87f25080-3c11-5ed9-9b24-75637ac032f4",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -32,11 +36,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7757c058-725d-5018-a498-c9c12ceef668",
+      "created": "2024-01-17T00:00:00.000Z",
+      "modified": "2024-01-17T00:00:00.000Z",
+      "name": "Wbemcomn.dll",
+      "pattern": "[file:name = 'Wbemcomn.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f684ce8-6966-5b59-9f15-b0482ef9cf8b",
+      "created": "2024-01-17T00:00:00.000Z",
+      "modified": "2024-01-17T00:00:00.000Z",
+      "name": "db846642c1c1872c6713a4194c4dcc8a8d272ff1bf0bcacc1ca1bdc3da6bc42b",
+      "pattern": "[file:hashes.'SHA-256' = 'db846642c1c1872c6713a4194c4dcc8a8d272ff1bf0bcacc1ca1bdc3da6bc42b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--eaed5c41-b900-5514-822a-747e1b1e7f69",
       "created": "2024-01-17T00:00:00.000Z",
       "modified": "2024-01-17T00:00:00.000Z",
       "name": "edca71eda8650a2c591c37c780b6a0c5",
       "pattern": "[file:hashes.MD5 = 'edca71eda8650a2c591c37c780b6a0c5']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a815dc15-da74-5d03-9097-4208e4e34c1b",
+      "created": "2024-01-17T00:00:00.000Z",
+      "modified": "2024-01-17T00:00:00.000Z",
+      "name": "netutils.dll",
+      "pattern": "[file:name = 'netutils.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87f25080-3c11-5ed9-9b24-75637ac032f4",
+      "created": "2024-01-17T00:00:00.000Z",
+      "modified": "2024-01-17T00:00:00.000Z",
+      "name": "wmiapsrv.exe",
+      "pattern": "[file:name = 'wmiapsrv.exe']",
       "pattern_type": "stix",
       "valid_from": "2024-01-17T00:00:00.000Z"
     },

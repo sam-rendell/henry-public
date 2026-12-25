@@ -11,7 +11,44 @@
       "name": "No Extensions? You Forgot One: Writing Shared Objects to RCE via SQLite's dbpage",
       "published": "2026-09-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--53b77cdf-5e79-564d-b734-078e1eab9243" ]
+      "object_refs": [
+        "indicator--b7d0baca-1ca8-5be1-bba0-e0896c9aee3b",
+        "indicator--0effbf62-8855-568f-be71-9631f382e1a2",
+        "indicator--6929b93a-d7c5-5608-9cb1-ded5058dbe70"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7d0baca-1ca8-5be1-bba0-e0896c9aee3b",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "69.db",
+      "pattern": "[file:name = '69.db']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0effbf62-8855-568f-be71-9631f382e1a2",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "config.so",
+      "pattern": "[file:name = 'config.so']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6929b93a-d7c5-5608-9cb1-ded5058dbe70",
+      "created": "2026-09-10T00:00:00.000Z",
+      "modified": "2026-09-10T00:00:00.000Z",
+      "name": "fill.db",
+      "pattern": "[file:name = 'fill.db']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-10T00:00:00.000Z"
     }
   ]
 }

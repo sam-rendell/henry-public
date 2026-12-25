@@ -11,7 +11,200 @@
       "name": "RedTail Cryptominer: First Evidence of Docker API Targeting | AI-native active defense",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--14e8bb15-f345-5f0b-85eb-27a71e023666" ]
+      "object_refs": [
+        "indicator--b0a8205b-5cbd-5295-b761-88b2f8fc8439",
+        "indicator--cb46191b-9e3e-59b4-a4a8-2cadc997c5ef",
+        "indicator--328e23dd-4e75-52d2-9bd7-5c0c59d98c09",
+        "indicator--1f1be598-4941-531a-a690-05739b493105",
+        "indicator--f6470a22-fb0c-5e23-9660-ffaa548d4416",
+        "indicator--b45b26ce-487d-5b74-9dca-80eddc45d75f",
+        "indicator--1df556ba-e612-50eb-9ffc-dc2e69bda6f8",
+        "indicator--7d22539a-d734-5738-8bc4-8587ec1fc1df",
+        "indicator--6c16677f-9970-57a4-bbb9-f037c4a2515d",
+        "indicator--dcd970cf-f2f9-5fed-ad49-768a90677eb0",
+        "indicator--80e5a9d3-9cc1-5514-8c14-44cd58af1894",
+        "indicator--1c00dc7f-3b47-55d4-9fef-51d0a06b55e7",
+        "indicator--06ee4f17-3cd0-56a1-969c-b31d49337ca9",
+        "indicator--30b644cd-8cab-509d-97ca-6478a8a509a1",
+        "indicator--e1be813a-e1f2-5a9d-bc2e-4db4c3a40a6d",
+        "indicator--d82b329a-366a-561c-af46-537e801799c9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0a8205b-5cbd-5295-b761-88b2f8fc8439",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": ".redtail",
+      "pattern": "[file:name = '.redtail']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb46191b-9e3e-59b4-a4a8-2cadc997c5ef",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "141.98.11.82",
+      "pattern": "[ipv4-addr:value = '141.98.11.82']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--328e23dd-4e75-52d2-9bd7-5c0c59d98c09",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "178.16.55.224",
+      "pattern": "[ipv4-addr:value = '178.16.55.224']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f1be598-4941-531a-a690-05739b493105",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "193.222.96.163",
+      "pattern": "[ipv4-addr:value = '193.222.96.163']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6470a22-fb0c-5e23-9660-ffaa548d4416",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "2c602147c727621c5e98525466b8ea78832abe2c3de10f0b33ce9a4adea205eb",
+      "pattern": "[file:hashes.'SHA-256' = '2c602147c727621c5e98525466b8ea78832abe2c3de10f0b33ce9a4adea205eb']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b45b26ce-487d-5b74-9dca-80eddc45d75f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "36.140.33.10",
+      "pattern": "[ipv4-addr:value = '36.140.33.10']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1df556ba-e612-50eb-9ffc-dc2e69bda6f8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "45.128.232.200",
+      "pattern": "[ipv4-addr:value = '45.128.232.200']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d22539a-d734-5738-8bc4-8587ec1fc1df",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "45.95.147.236",
+      "pattern": "[ipv4-addr:value = '45.95.147.236']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c16677f-9970-57a4-bbb9-f037c4a2515d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "5.182.211.148",
+      "pattern": "[ipv4-addr:value = '5.182.211.148']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcd970cf-f2f9-5fed-ad49-768a90677eb0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "62.84.181.157",
+      "pattern": "[ipv4-addr:value = '62.84.181.157']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80e5a9d3-9cc1-5514-8c14-44cd58af1894",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "87.120.113.231",
+      "pattern": "[ipv4-addr:value = '87.120.113.231']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c00dc7f-3b47-55d4-9fef-51d0a06b55e7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "94.103.125.37",
+      "pattern": "[ipv4-addr:value = '94.103.125.37']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06ee4f17-3cd0-56a1-969c-b31d49337ca9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "9ffad174474bb65e574baa567b23ffc1e13359fe2749b02fc8fc7846caceff7a",
+      "pattern": "[file:hashes.'SHA-256' = '9ffad174474bb65e574baa567b23ffc1e13359fe2749b02fc8fc7846caceff7a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30b644cd-8cab-509d-97ca-6478a8a509a1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ab897157fdef11b267e986ef286fd44a699e3699a458d90994e020619653d2cd",
+      "pattern": "[file:hashes.'SHA-256' = 'ab897157fdef11b267e986ef286fd44a699e3699a458d90994e020619653d2cd']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1be813a-e1f2-5a9d-bc2e-4db4c3a40a6d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://178.16.55.224/sh",
+      "pattern": "[url:value = 'http://178.16.55.224/sh']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d82b329a-366a-561c-af46-537e801799c9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "redtail.sh",
+      "pattern": "[file:name = 'redtail.sh']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

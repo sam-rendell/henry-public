@@ -11,7 +11,32 @@
       "name": "I tried to hire a North Korean scammer",
       "published": "2025-06-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--64ce2ec7-901b-51db-8039-79a9cb0b73a7" ]
+      "object_refs": [
+        "indicator--fe33facc-0906-5a1b-80af-384b56ca184f",
+        "indicator--f5678535-81ac-5949-8034-803cb815f0e6"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe33facc-0906-5a1b-80af-384b56ca184f",
+      "created": "2025-06-25T00:00:00.000Z",
+      "modified": "2025-06-25T00:00:00.000Z",
+      "name": "https://saily.com/tunnelvision",
+      "pattern": "[url:value = 'https://saily.com/tunnelvision']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5678535-81ac-5949-8034-803cb815f0e6",
+      "created": "2025-06-25T00:00:00.000Z",
+      "modified": "2025-06-25T00:00:00.000Z",
+      "name": "saily.com",
+      "pattern": "[domain-name:value = 'saily.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-25T00:00:00.000Z"
     }
   ]
 }

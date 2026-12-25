@@ -11,7 +11,44 @@
       "name": "feed-twitlonger-com-n-1ss24a6-b83fa6ee",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b9e32096-281a-5e8c-a63b-fd4ce588ebde" ]
+      "object_refs": [
+        "indicator--9135f8ae-1224-59a0-913a-28f46e9b032f",
+        "indicator--f79f765f-0337-5fe8-981c-2f5670faa596",
+        "indicator--32832cce-ef18-5c83-8307-c9aee7c8b478"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9135f8ae-1224-59a0-913a-28f46e9b032f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xdc56bcccf3fa51687f339e2425e9bc1a2acb42ee",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdc56bcccf3fa51687f339e2425e9bc1a2acb42ee']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f79f765f-0337-5fe8-981c-2f5670faa596",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "CTGHistory",
+      "pattern": "[file:name = 'CTGHistory']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32832cce-ef18-5c83-8307-c9aee7c8b478",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "e135846e2594f4ddb45abee1e27c8521329e440b9af77891a29ae54f8cd71bbc",
+      "pattern": "[file:hashes.'SHA-256' = 'e135846e2594f4ddb45abee1e27c8521329e440b9af77891a29ae54f8cd71bbc']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

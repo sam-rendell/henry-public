@@ -12,9 +12,61 @@
       "published": "2020-07-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d4e14c1a-0cb3-5fc6-b7e8-a8070efb2167",
+        "indicator--e708ce9d-8ae7-5600-97c5-350f14432048",
+        "indicator--58103a02-e29f-5905-99b4-812f07af42d4",
+        "indicator--af89a104-ca51-569b-8c78-43eae428432a",
         "indicator--9d5756d6-5bc5-5b38-8e50-15c6e115639a",
+        "indicator--17cedcd8-ee9a-5254-8cc6-78d04bb89832",
+        "indicator--73860b53-7f30-5a20-813a-c7caf10661a7",
+        "indicator--1c3df01b-3169-5a0b-95a5-a79f0b0675c0",
+        "indicator--b0bd094f-eb7e-548c-b60c-69fc412203e0",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4e14c1a-0cb3-5fc6-b7e8-a8070efb2167",
+      "created": "2020-07-24T00:00:00.000Z",
+      "modified": "2020-07-24T00:00:00.000Z",
+      "name": "6f40a7391301d9201ce3ea48ec2a4df3",
+      "pattern": "[file:hashes.MD5 = '6f40a7391301d9201ce3ea48ec2a4df3']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e708ce9d-8ae7-5600-97c5-350f14432048",
+      "created": "2020-07-24T00:00:00.000Z",
+      "modified": "2020-07-24T00:00:00.000Z",
+      "name": "ASDSvc.exe",
+      "pattern": "[file:name = 'ASDSvc.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58103a02-e29f-5905-99b4-812f07af42d4",
+      "created": "2020-07-24T00:00:00.000Z",
+      "modified": "2020-07-24T00:00:00.000Z",
+      "name": "d50859c80c5da10cc6c262f41b33508f",
+      "pattern": "[file:hashes.MD5 = 'd50859c80c5da10cc6c262f41b33508f']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af89a104-ca51-569b-8c78-43eae428432a",
+      "created": "2020-07-24T00:00:00.000Z",
+      "modified": "2020-07-24T00:00:00.000Z",
+      "name": "gsb47A.tmp",
+      "pattern": "[file:name = 'gsb47A.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-24T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +76,50 @@
       "modified": "2020-07-24T00:00:00.000Z",
       "name": "http://nextlevelliving.pro/wp-content/uploads/js_composer/images/8c206b81-f5b1-4242-84d3-237ce728ff35.php",
       "pattern": "[url:value = 'http://nextlevelliving.pro/wp-content/uploads/js_composer/images/8c206b81-f5b1-4242-84d3-237ce728ff35.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17cedcd8-ee9a-5254-8cc6-78d04bb89832",
+      "created": "2020-07-24T00:00:00.000Z",
+      "modified": "2020-07-24T00:00:00.000Z",
+      "name": "http://nextlevelliving.pro/wp-includes/ID3/sample.jpg",
+      "pattern": "[url:value = 'http://nextlevelliving.pro/wp-includes/ID3/sample.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73860b53-7f30-5a20-813a-c7caf10661a7",
+      "created": "2020-07-24T00:00:00.000Z",
+      "modified": "2020-07-24T00:00:00.000Z",
+      "name": "http://www.trebat.co/wp-content/uploads/2018/03/new-blue-container.jpg",
+      "pattern": "[url:value = 'http://www.trebat.co/wp-content/uploads/2018/03/new-blue-container.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c3df01b-3169-5a0b-95a5-a79f0b0675c0",
+      "created": "2020-07-24T00:00:00.000Z",
+      "modified": "2020-07-24T00:00:00.000Z",
+      "name": "nextlevelliving.pro",
+      "pattern": "[domain-name:value = 'nextlevelliving.pro']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0bd094f-eb7e-548c-b60c-69fc412203e0",
+      "created": "2020-07-24T00:00:00.000Z",
+      "modified": "2020-07-24T00:00:00.000Z",
+      "name": "www.trebat.co",
+      "pattern": "[domain-name:value = 'www.trebat.co']",
       "pattern_type": "stix",
       "valid_from": "2020-07-24T00:00:00.000Z"
     },

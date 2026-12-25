@@ -11,7 +11,44 @@
       "name": "A case of missing bytes: bruteforcing your way through Jenkins’ CVE-2024-23897",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--340c3bf8-9f55-52b6-8bcc-6e63e81d2ca2" ]
+      "object_refs": [
+        "indicator--5a83ad98-4a81-5500-802b-3689277e07a0",
+        "indicator--712476c4-1fc1-5142-9b9b-fc669e03716f",
+        "indicator--fa08f5f2-bef5-529c-a9e7-ec6cbc61e3a1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a83ad98-4a81-5500-802b-3689277e07a0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "8f0136976b3a4c31bcf638133c23a90b",
+      "pattern": "[file:hashes.MD5 = '8f0136976b3a4c31bcf638133c23a90b']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--712476c4-1fc1-5142-9b9b-fc669e03716f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "hudson.util.Secret",
+      "pattern": "[file:name = 'hudson.util.Secret']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa08f5f2-bef5-529c-a9e7-ec6cbc61e3a1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "master.key",
+      "pattern": "[file:name = 'master.key']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

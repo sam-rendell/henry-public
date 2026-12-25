@@ -12,8 +12,80 @@
       "published": "2013-03-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--cf5d1faf-5db5-5e52-94d8-331fcf0054be",
+        "indicator--cf945c99-7d9f-554c-a525-1f9c9ec719b1",
+        "indicator--ff94da17-8ff5-5b8b-bd51-8f71b093db8c",
+        "indicator--21b690c6-9274-57e9-a280-2b1fb46a806f",
+        "indicator--b51c98ac-8dc4-513e-b076-3bcf6a7b53a6",
+        "indicator--905c3ee5-80bb-52ff-877e-58af8030da9e",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf5d1faf-5db5-5e52-94d8-331fcf0054be",
+      "created": "2013-03-23T00:00:00.000Z",
+      "modified": "2013-03-23T00:00:00.000Z",
+      "name": "bluekoreadot.com",
+      "pattern": "[domain-name:value = 'bluekoreadot.com']",
+      "pattern_type": "stix",
+      "valid_from": "2013-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf945c99-7d9f-554c-a525-1f9c9ec719b1",
+      "created": "2013-03-23T00:00:00.000Z",
+      "modified": "2013-03-23T00:00:00.000Z",
+      "name": "busan.com",
+      "pattern": "[domain-name:value = 'busan.com']",
+      "pattern_type": "stix",
+      "valid_from": "2013-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff94da17-8ff5-5b8b-bd51-8f71b093db8c",
+      "created": "2013-03-23T00:00:00.000Z",
+      "modified": "2013-03-23T00:00:00.000Z",
+      "name": "imbc.exe",
+      "pattern": "[file:name = 'imbc.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2013-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21b690c6-9274-57e9-a280-2b1fb46a806f",
+      "created": "2013-03-23T00:00:00.000Z",
+      "modified": "2013-03-23T00:00:00.000Z",
+      "name": "kado.net",
+      "pattern": "[domain-name:value = 'kado.net']",
+      "pattern_type": "stix",
+      "valid_from": "2013-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b51c98ac-8dc4-513e-b076-3bcf6a7b53a6",
+      "created": "2013-03-23T00:00:00.000Z",
+      "modified": "2013-03-23T00:00:00.000Z",
+      "name": "kbs.exe",
+      "pattern": "[file:name = 'kbs.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2013-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--905c3ee5-80bb-52ff-877e-58af8030da9e",
+      "created": "2013-03-23T00:00:00.000Z",
+      "modified": "2013-03-23T00:00:00.000Z",
+      "name": "sbs.exe",
+      "pattern": "[file:name = 'sbs.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2013-03-23T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

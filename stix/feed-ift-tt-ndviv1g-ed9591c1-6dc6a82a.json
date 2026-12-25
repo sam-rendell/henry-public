@@ -11,7 +11,44 @@
       "name": "Rhysida Ransomware",
       "published": "2023-12-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--40b5eebf-0bf8-554e-a9d0-d947faccc2da" ]
+      "object_refs": [
+        "indicator--8ed505bd-323e-5ee0-9877-b28aaaa22765",
+        "indicator--9dd334c1-fd00-584b-9e3b-985d720057cf",
+        "indicator--4f3d1c08-de34-50b5-a979-8826d0ba9618"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ed505bd-323e-5ee0-9877-b28aaaa22765",
+      "created": "2023-12-13T00:00:00.000Z",
+      "modified": "2023-12-13T00:00:00.000Z",
+      "name": "CriticalBreachDetected.pdf",
+      "pattern": "[file:name = 'CriticalBreachDetected.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9dd334c1-fd00-584b-9e3b-985d720057cf",
+      "created": "2023-12-13T00:00:00.000Z",
+      "modified": "2023-12-13T00:00:00.000Z",
+      "name": "b55ecbddcbed916481ad537807cd3e33cb71814be6ce8e03eb63b629ccb8c692",
+      "pattern": "[file:hashes.'SHA-256' = 'b55ecbddcbed916481ad537807cd3e33cb71814be6ce8e03eb63b629ccb8c692']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f3d1c08-de34-50b5-a979-8826d0ba9618",
+      "created": "2023-12-13T00:00:00.000Z",
+      "modified": "2023-12-13T00:00:00.000Z",
+      "name": "high.data",
+      "pattern": "[domain-name:value = 'high.data']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-13T00:00:00.000Z"
     }
   ]
 }

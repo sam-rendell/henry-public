@@ -12,14 +12,30 @@
       "published": "2025-03-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--e2dfe6b0-2536-54cb-8686-0010ef4e08c0",
         "indicator--8bc1eb2d-eb79-5772-a226-502422ad4553",
         "indicator--50f15214-1bd0-599a-be18-e35711f5b87c",
         "indicator--9ae07be9-3b9e-591f-aa97-d52e8305af0a",
         "indicator--530dae78-26c0-523e-b258-c940d90cf7aa",
+        "indicator--b8320cea-4a3d-5eb4-a9e0-e2fa15e01b7f",
         "indicator--3c5f5148-a292-52d2-bd6d-2f31a27272b7",
+        "indicator--f952fc74-547b-5162-9204-82d18d20f909",
+        "indicator--0cbe01bf-6030-52aa-a6d2-bd36bf2af581",
+        "indicator--21854294-7ac5-5cbf-b96a-c361c8ccdd6d",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2dfe6b0-2536-54cb-8686-0010ef4e08c0",
+      "created": "2025-03-25T00:00:00.000Z",
+      "modified": "2025-03-25T00:00:00.000Z",
+      "name": "13468.tmp",
+      "pattern": "[file:name = '13468.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-25T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -68,11 +84,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--b8320cea-4a3d-5eb4-a9e0-e2fa15e01b7f",
+      "created": "2025-03-25T00:00:00.000Z",
+      "modified": "2025-03-25T00:00:00.000Z",
+      "name": "68013.tmp",
+      "pattern": "[file:name = '68013.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--3c5f5148-a292-52d2-bd6d-2f31a27272b7",
       "created": "2025-03-25T00:00:00.000Z",
       "modified": "2025-03-25T00:00:00.000Z",
       "name": "755e3c5c62ac683bbea831255c4ee3bcb639232efab95a42bfa77b5322b3fd9c",
       "pattern": "[file:hashes.'SHA-256' = '755e3c5c62ac683bbea831255c4ee3bcb639232efab95a42bfa77b5322b3fd9c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f952fc74-547b-5162-9204-82d18d20f909",
+      "created": "2025-03-25T00:00:00.000Z",
+      "modified": "2025-03-25T00:00:00.000Z",
+      "name": "e7e73a5133cd61c077f85c44e9efeb8c24af9f1bfc140be4a2a59fdf33693d0d",
+      "pattern": "[file:hashes.'SHA-256' = 'e7e73a5133cd61c077f85c44e9efeb8c24af9f1bfc140be4a2a59fdf33693d0d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0cbe01bf-6030-52aa-a6d2-bd36bf2af581",
+      "created": "2025-03-25T00:00:00.000Z",
+      "modified": "2025-03-25T00:00:00.000Z",
+      "name": "invoice-docs-file.site",
+      "pattern": "[domain-name:value = 'invoice-docs-file.site']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21854294-7ac5-5cbf-b96a-c361c8ccdd6d",
+      "created": "2025-03-25T00:00:00.000Z",
+      "modified": "2025-03-25T00:00:00.000Z",
+      "name": "ready.pif",
+      "pattern": "[file:name = 'ready.pif']",
       "pattern_type": "stix",
       "valid_from": "2025-03-25T00:00:00.000Z"
     },

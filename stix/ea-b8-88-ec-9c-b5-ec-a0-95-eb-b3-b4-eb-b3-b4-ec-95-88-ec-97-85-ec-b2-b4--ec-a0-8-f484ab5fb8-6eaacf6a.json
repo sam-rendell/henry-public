@@ -12,9 +12,21 @@
       "published": "2016-05-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d8ffb296-99bb-5767-8a93-4868938d74bf",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8ffb296-99bb-5767-8a93-4868938d74bf",
+      "created": "2016-05-31T00:00:00.000Z",
+      "modified": "2016-05-31T00:00:00.000Z",
+      "name": "dprk.hdskip.com",
+      "pattern": "[domain-name:value = 'dprk.hdskip.com']",
+      "pattern_type": "stix",
+      "valid_from": "2016-05-31T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -11,7 +11,92 @@
       "name": "Document1 (1).docx",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c5145dc7-4ed8-5e5e-8bb5-45d0c58de226" ]
+      "object_refs": [
+        "indicator--992507ad-632c-59fa-96f9-a4a9ed477733",
+        "indicator--40ae0328-a111-534f-8c6b-4441371382ce",
+        "indicator--2ec62a93-a7cf-59b0-86b1-f50ea1481329",
+        "indicator--49556e7b-ceb9-5b2b-bab3-59366cf0e439",
+        "indicator--659d46fd-88ec-5439-b954-f309b2ca9d6b",
+        "indicator--590d44e8-864b-54f4-b0d4-29238175af79",
+        "indicator--a2c11f6b-940d-5cd4-8d52-4b0a9dddf0f1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--992507ad-632c-59fa-96f9-a4a9ed477733",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x1b36966cfe5fb2dacc424875351da08e62ef1e5f17bf2a6930e770b1d066cde5",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x1b36966cfe5fb2dacc424875351da08e62ef1e5f17bf2a6930e770b1d066cde5']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40ae0328-a111-534f-8c6b-4441371382ce",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x3f8cd3cc58391e704a2a0fab2482b8116cb9d670",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3f8cd3cc58391e704a2a0fab2482b8116cb9d670']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ec62a93-a7cf-59b0-86b1-f50ea1481329",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x9998de6a33ba91c0b1e44f7d59b01614d7b32a28edba100649baae06e8da8559",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x9998de6a33ba91c0b1e44f7d59b01614d7b32a28edba100649baae06e8da8559']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49556e7b-ceb9-5b2b-bab3-59366cf0e439",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cnkworld.io",
+      "pattern": "[domain-name:value = 'cnkworld.io']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--659d46fd-88ec-5439-b954-f309b2ca9d6b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://poocoin.app/tokens/0xc3ea844a150d8d40fc2411973a4a23d010c7ab0b",
+      "pattern": "[url:value = 'https://poocoin.app/tokens/0xc3ea844a150d8d40fc2411973a4a23d010c7ab0b']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--590d44e8-864b-54f4-b0d4-29238175af79",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "netzcommerce.com",
+      "pattern": "[domain-name:value = 'netzcommerce.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2c11f6b-940d-5cd4-8d52-4b0a9dddf0f1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "netztrades.com",
+      "pattern": "[domain-name:value = 'netztrades.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -16,6 +16,9 @@
         "indicator--2a9e3974-cad2-5150-8049-49f0f078ef67",
         "indicator--0cb25c1b-0fc8-5c1f-acd7-c8351f587843",
         "indicator--b9e19ef8-6146-588d-b60a-238d928a974f",
+        "indicator--b28807c7-b21d-5187-80c9-d6ecd92b055e",
+        "indicator--b3f8c094-a2a3-5cb5-bc8f-b33764febd2d",
+        "indicator--bc8770a3-fdd2-50a2-a746-af968a976f63",
         "indicator--413cfaf0-d2d3-5d9e-8ea4-36bec84d54f2",
         "indicator--d480c0cd-e21d-5638-9cf2-c8158965f0e2",
         "indicator--4813e307-55d7-5bbe-bdb1-82639e5eac14",
@@ -25,7 +28,11 @@
         "indicator--2ba166a7-8563-5859-a9ed-d4c51e20db09",
         "indicator--54455ded-9156-5d43-bf2d-e88334569730",
         "indicator--10cf9151-0e25-51c9-89f4-413de0925794",
+        "indicator--634892b5-0a51-5d54-9741-e8f44bb224ee",
         "indicator--a6ff1b5a-d5a0-533a-90dd-a5f38e88e7da",
+        "indicator--68e84bca-5490-5591-b0bd-57083d2ac3f3",
+        "indicator--9897c295-ff6d-55f7-a297-b9211ed41175",
+        "indicator--b074839a-cfa0-5485-a344-263d5325339d",
         "indicator--1fac359a-7ce5-54d5-96e2-e58cd5eef61e",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -71,6 +78,39 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "920f408fdc80c5697739cda9cf9a4ca7",
       "pattern": "[file:hashes.MD5 = '920f408fdc80c5697739cda9cf9a4ca7']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b28807c7-b21d-5187-80c9-d6ecd92b055e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "BMSGTray.exe",
+      "pattern": "[file:name = 'BMSGTray.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3f8c094-a2a3-5cb5-bc8f-b33764febd2d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "BizboxAMessenger.exe",
+      "pattern": "[file:name = 'BizboxAMessenger.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc8770a3-fdd2-50a2-a746-af968a976f63",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "IconCache.mdf",
+      "pattern": "[file:name = 'IconCache.mdf']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },
@@ -176,11 +216,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--634892b5-0a51-5d54-9741-e8f44bb224ee",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "msbuild.bat",
+      "pattern": "[file:name = 'msbuild.bat']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a6ff1b5a-d5a0-533a-90dd-a5f38e88e7da",
       "created": "1970-01-01T00:00:00.000Z",
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "secure.navdomain.n-e.kr",
       "pattern": "[domain-name:value = 'secure.navdomain.n-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68e84bca-5490-5591-b0bd-57083d2ac3f3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ssh_config.dat",
+      "pattern": "[file:name = 'ssh_config.dat']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9897c295-ff6d-55f7-a297-b9211ed41175",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "sshd_conf.dat",
+      "pattern": "[file:name = 'sshd_conf.dat']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b074839a-cfa0-5485-a344-263d5325339d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "sshdc.exe",
+      "pattern": "[file:name = 'sshdc.exe']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },

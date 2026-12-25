@@ -11,7 +11,32 @@
       "name": "The Anatomy of an ALPHA SPIDER Ransomware Attack",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--a9577341-c8b9-525d-8477-a9c29c2725b6" ]
+      "object_refs": [
+        "indicator--e40bf0df-5f30-5d31-870a-22d9eab4282b",
+        "indicator--2fcf2209-2f72-5749-81a2-08d1273fbeab"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e40bf0df-5f30-5d31-870a-22d9eab4282b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Veeam-Get-Creds.ps1",
+      "pattern": "[file:name = 'Veeam-Get-Creds.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2fcf2209-2f72-5749-81a2-08d1273fbeab",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "Veeam.Backup.Common.dll",
+      "pattern": "[file:name = 'Veeam.Backup.Common.dll']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

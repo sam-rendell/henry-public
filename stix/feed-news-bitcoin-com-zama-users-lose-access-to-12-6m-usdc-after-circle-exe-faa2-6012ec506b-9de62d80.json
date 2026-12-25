@@ -11,7 +11,32 @@
       "name": "Zama Users Lose Access to $12.6M USDC After Circle Executes Court-Ordered Blacklist",
       "published": "2026-05-30T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ab625b85-c3c4-547c-b1d6-dde3f7394163" ]
+      "object_refs": [
+        "indicator--150effb7-c733-50bd-841d-0dcc389302ec",
+        "indicator--9c0a6695-fb8f-5a3e-b379-1aacd1813594"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--150effb7-c733-50bd-841d-0dcc389302ec",
+      "created": "2026-05-30T00:00:00.000Z",
+      "modified": "2026-05-30T00:00:00.000Z",
+      "name": "0xe978f22157048e5db8e5d07971376e86671672b2",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe978f22157048e5db8e5d07971376e86671672b2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c0a6695-fb8f-5a3e-b379-1aacd1813594",
+      "created": "2026-05-30T00:00:00.000Z",
+      "modified": "2026-05-30T00:00:00.000Z",
+      "name": "0xf7fcc767de537953b3519d4b3097a24a6dfe1c84",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf7fcc767de537953b3519d4b3097a24a6dfe1c84']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-30T00:00:00.000Z"
     }
   ]
 }

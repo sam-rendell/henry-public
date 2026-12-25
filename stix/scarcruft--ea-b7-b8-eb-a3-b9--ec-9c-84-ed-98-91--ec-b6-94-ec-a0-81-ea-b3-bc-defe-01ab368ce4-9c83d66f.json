@@ -12,8 +12,56 @@
       "published": "2023-02-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--f802fcff-52b5-5cd0-84c7-d517bc8723d0",
+        "indicator--1566491f-4871-5e4c-aa40-96523396a16d",
+        "indicator--ab3addd7-e21c-5e96-b619-08c6bbea94c4",
+        "indicator--690ff078-0594-51c4-aead-1f5c9b64dc20",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f802fcff-52b5-5cd0-84c7-d517bc8723d0",
+      "created": "2023-02-08T00:00:00.000Z",
+      "modified": "2023-02-08T00:00:00.000Z",
+      "name": "a.ini",
+      "pattern": "[file:name = 'a.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1566491f-4871-5e4c-aa40-96523396a16d",
+      "created": "2023-02-08T00:00:00.000Z",
+      "modified": "2023-02-08T00:00:00.000Z",
+      "name": "b.ini",
+      "pattern": "[file:name = 'b.ini']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab3addd7-e21c-5e96-b619-08c6bbea94c4",
+      "created": "2023-02-08T00:00:00.000Z",
+      "modified": "2023-02-08T00:00:00.000Z",
+      "name": "evc.dll",
+      "pattern": "[file:name = 'evc.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--690ff078-0594-51c4-aead-1f5c9b64dc20",
+      "created": "2023-02-08T00:00:00.000Z",
+      "modified": "2023-02-08T00:00:00.000Z",
+      "name": "mfc42u.dll",
+      "pattern": "[file:name = 'mfc42u.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-08T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

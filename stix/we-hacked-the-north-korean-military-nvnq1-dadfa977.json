@@ -12,8 +12,44 @@
       "published": "2026-01-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--92eaa98f-2ef7-5289-9b40-afc768fe8a93",
+        "indicator--6f337669-5751-5a98-a6c1-f487694c1c9c",
+        "indicator--8157cefa-9efd-5bb5-a95c-571ee4c9b442",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92eaa98f-2ef7-5289-9b40-afc768fe8a93",
+      "created": "2026-01-05T00:00:00.000Z",
+      "modified": "2026-01-05T00:00:00.000Z",
+      "name": "deeveeaar.com",
+      "pattern": "[domain-name:value = 'deeveeaar.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f337669-5751-5a98-a6c1-f487694c1c9c",
+      "created": "2026-01-05T00:00:00.000Z",
+      "modified": "2026-01-05T00:00:00.000Z",
+      "name": "http://deeveeaar.com",
+      "pattern": "[url:value = 'http://deeveeaar.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8157cefa-9efd-5bb5-a95c-571ee4c9b442",
+      "created": "2026-01-05T00:00:00.000Z",
+      "modified": "2026-01-05T00:00:00.000Z",
+      "name": "https://teespring.com/stores/deeveeaar",
+      "pattern": "[url:value = 'https://teespring.com/stores/deeveeaar']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-05T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

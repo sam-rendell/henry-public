@@ -11,7 +11,68 @@
       "name": "Rekt - Beanstalk - REKT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--fc5b619b-69e9-5f4f-94ac-8f5c15e2e3d3" ]
+      "object_refs": [
+        "indicator--c9cc5565-3ddb-55fc-a159-642a63d32180",
+        "indicator--b3744d0c-04a2-5c70-9ecb-08180fbd4cff",
+        "indicator--44142352-3240-5d00-88bd-18f7b0785bb2",
+        "indicator--546606c6-47bd-5b85-82bd-0d12f0d8c1e2",
+        "indicator--c2b0ec99-0f9c-51c2-8f6d-8ecc7fc50798"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9cc5565-3ddb-55fc-a159-642a63d32180",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x1c5dcdd006ea78a7e4783f9e6021c32935a10fb4",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1c5dcdd006ea78a7e4783f9e6021c32935a10fb4']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3744d0c-04a2-5c70-9ecb-08180fbd4cff",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x68cdec0ac76454c3b0f7af0b8a3895db00adf6daaf3b50a99716858c4fa54c6f",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x68cdec0ac76454c3b0f7af0b8a3895db00adf6daaf3b50a99716858c4fa54c6f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44142352-3240-5d00-88bd-18f7b0785bb2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x79224bc0bf70ec34f0ef56ed8251619499a59def",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x79224bc0bf70ec34f0ef56ed8251619499a59def']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--546606c6-47bd-5b85-82bd-0d12f0d8c1e2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xcd314668aaa9bbfebaf1a0bd2b6553d01dd58899c508d4729fa7311dc5d33ad7",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xcd314668aaa9bbfebaf1a0bd2b6553d01dd58899c508d4729fa7311dc5d33ad7']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2b0ec99-0f9c-51c2-8f6d-8ecc7fc50798",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xe5ecf73603d98a0128f05ed30506ac7a663dbb69",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe5ecf73603d98a0128f05ed30506ac7a663dbb69']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

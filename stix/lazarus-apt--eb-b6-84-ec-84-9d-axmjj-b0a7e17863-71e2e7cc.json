@@ -14,8 +14,14 @@
       "object_refs": [
         "indicator--bebc97d3-9384-5105-9cf0-99f4440e515b",
         "indicator--f324d81e-e5bf-5db2-b6a3-4fa58d98658c",
+        "indicator--d9f7249b-7977-5b00-b513-ba4ec5401c24",
+        "indicator--684da7f3-f7a5-550b-a16a-0177e29c305c",
         "indicator--43929e67-61f6-57b7-a2c7-db2329bbd909",
         "indicator--5fa9ad4f-3537-5848-95d8-a77a00e8cf00",
+        "indicator--bc8be7c6-7d3d-59bf-9278-75cca373e1f2",
+        "indicator--4b9a8791-cddb-5414-bdd1-1278d2fcb121",
+        "indicator--ad511e8f-d6e9-52b7-aa96-7679c2f05cce",
+        "indicator--0a3cc5ab-b44a-5503-93f8-b7518ebb02ef",
         "indicator--a5e2529a-0aa8-5c13-9bd8-cb72152723c2",
         "indicator--e2df9dfd-d95c-5e7e-8a17-21610b7221e9",
         "indicator--fbd4f0df-9d2b-56a7-85e3-4788fe44e417",
@@ -26,6 +32,8 @@
         "indicator--4007d32d-37e2-53bc-a49b-dae6fb285149",
         "indicator--c2eb9259-f4a0-5a09-a1a6-470b69494e12",
         "indicator--6f1cbdf1-a7e0-57f2-8f71-1eee084179de",
+        "indicator--da20334f-95eb-5f66-b157-2df25a3dde95",
+        "indicator--a9d9f491-c85f-59d3-9e2d-6eb2f4b6efc7",
         "indicator--67c2714d-6ecf-52d5-b60a-5b3a387a839f",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
@@ -56,6 +64,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d9f7249b-7977-5b00-b513-ba4ec5401c24",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "akism1.pgi",
+      "pattern": "[file:name = 'akism1.pgi']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--684da7f3-f7a5-550b-a16a-0177e29c305c",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "akism2.pgi",
+      "pattern": "[file:name = 'akism2.pgi']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--43929e67-61f6-57b7-a2c7-db2329bbd909",
       "created": "2018-11-01T00:00:00.000Z",
       "modified": "2018-11-01T00:00:00.000Z",
@@ -72,6 +102,50 @@
       "modified": "2018-11-01T00:00:00.000Z",
       "name": "b2dd7f9bb24428b0e2ed30b9373fe033d981a29415576b4c654c0d999dd109e5",
       "pattern": "[file:hashes.'SHA-256' = 'b2dd7f9bb24428b0e2ed30b9373fe033d981a29415576b4c654c0d999dd109e5']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc8be7c6-7d3d-59bf-9278-75cca373e1f2",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "battle32.avi",
+      "pattern": "[file:name = 'battle32.avi']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b9a8791-cddb-5414-bdd1-1278d2fcb121",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "battle32.dll",
+      "pattern": "[file:name = 'battle32.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad511e8f-d6e9-52b7-aa96-7679c2f05cce",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "battle64.avi",
+      "pattern": "[file:name = 'battle64.avi']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a3cc5ab-b44a-5503-93f8-b7518ebb02ef",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "battle64.dll",
+      "pattern": "[file:name = 'battle64.dll']",
       "pattern_type": "stix",
       "valid_from": "2018-11-01T00:00:00.000Z"
     },
@@ -182,6 +256,28 @@
       "modified": "2018-11-01T00:00:00.000Z",
       "name": "https://theinspectionconsultant.com/wp-content/plugins/akismet/index1.php",
       "pattern": "[url:value = 'https://theinspectionconsultant.com/wp-content/plugins/akismet/index1.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da20334f-95eb-5f66-b157-2df25a3dde95",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "star3.avi",
+      "pattern": "[file:name = 'star3.avi']",
+      "pattern_type": "stix",
+      "valid_from": "2018-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9d9f491-c85f-59d3-9e2d-6eb2f4b6efc7",
+      "created": "2018-11-01T00:00:00.000Z",
+      "modified": "2018-11-01T00:00:00.000Z",
+      "name": "star6.avi",
+      "pattern": "[file:name = 'star6.avi']",
       "pattern_type": "stix",
       "valid_from": "2018-11-01T00:00:00.000Z"
     },

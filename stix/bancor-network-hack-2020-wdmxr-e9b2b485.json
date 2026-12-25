@@ -11,7 +11,212 @@
       "name": "Bancor Network Hack 2020",
       "published": "2020-06-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b2f4a193-e845-530c-87ea-4e58d471cab4" ]
+      "object_refs": [
+        "indicator--21084a0d-849a-5bdc-bdf2-1287ccd9a3f0",
+        "indicator--984fdfd7-51f7-5195-a522-9430fb563543",
+        "indicator--72ba591e-a875-5fc9-884a-45901622a307",
+        "indicator--3dcc30af-28ba-5605-a2fb-e6b044f31c0b",
+        "indicator--eb83844b-8e11-53df-a5b2-53a7ee72b656",
+        "indicator--b312ca41-4d8c-53e2-9be7-e9168fe9c489",
+        "indicator--644b5e67-c50e-5e05-ad96-4fb904c33db4",
+        "indicator--c1d7d597-bb9c-526a-8387-a08fda3b10fe",
+        "indicator--448b46c0-6141-55fc-a14a-e52fffacbe90",
+        "indicator--a0d4261a-25e5-5675-b730-2a0bf50cfc94",
+        "indicator--8eb53624-1a2d-5989-8664-5025b4423630",
+        "indicator--0ffa4eda-819e-55c5-ad45-b47ff80b3a4c",
+        "indicator--d2d29e45-13bb-54c3-a83a-4ce216b45bde",
+        "indicator--6e605053-9879-544d-ac29-0b9fa054453c",
+        "indicator--1030fe3e-3a5e-52fb-81f4-e3dd127250d2",
+        "indicator--0a97642d-f3a6-5179-9f79-c94ca6d58698",
+        "indicator--0b747e53-5846-5d9f-9b27-3964b6df1aaa"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21084a0d-849a-5bdc-bdf2-1287ccd9a3f0",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0x03dbfdc1c043afbc24537bb12a9ead5779b242da26e9acdf00e7cc967e3b9d81",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x03dbfdc1c043afbc24537bb12a9ead5779b242da26e9acdf00e7cc967e3b9d81']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--984fdfd7-51f7-5195-a522-9430fb563543",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0x052ede4c2a04670be329db369c4563283391a3ea",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x052ede4c2a04670be329db369c4563283391a3ea']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72ba591e-a875-5fc9-884a-45901622a307",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0x14fa61fd261ab950b9ce07685180a9555ab5d665",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x14fa61fd261ab950b9ce07685180a9555ab5d665']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3dcc30af-28ba-5605-a2fb-e6b044f31c0b",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0x1ad1099487b11879e6116ca1ceee486d1efa7b00",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1ad1099487b11879e6116ca1ceee486d1efa7b00']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb83844b-8e11-53df-a5b2-53a7ee72b656",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0x29142513a7926a326ee726f167cb611a8c2f579255dd9d0d8fc598a369836347",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x29142513a7926a326ee726f167cb611a8c2f579255dd9d0d8fc598a369836347']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b312ca41-4d8c-53e2-9be7-e9168fe9c489",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0x5f58058c0ec971492166763c8c22632b583f667f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x5f58058c0ec971492166763c8c22632b583f667f']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--644b5e67-c50e-5e05-ad96-4fb904c33db4",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0x854b21385544c44121f912aedf4419335004f8ec",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x854b21385544c44121f912aedf4419335004f8ec']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1d7d597-bb9c-526a-8387-a08fda3b10fe",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0x8dfeb86c7c962577ded19ab2050ac78654fea9f7",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8dfeb86c7c962577ded19ab2050ac78654fea9f7']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--448b46c0-6141-55fc-a14a-e52fffacbe90",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0x923cab01e6a4639664aa64b76396eec0ea7d3a5f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x923cab01e6a4639664aa64b76396eec0ea7d3a5f']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0d4261a-25e5-5675-b730-2a0bf50cfc94",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0x9799b475dec92bd99bbdd943013325c36157f383@riseup.net",
+      "pattern": "[email-addr:value = '0x9799b475dec92bd99bbdd943013325c36157f383@riseup.net']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8eb53624-1a2d-5989-8664-5025b4423630",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0xc07cfb0ad175bdb0c23b53e4fe8c8a61924d45760d0214c976dd84c656d7774b",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xc07cfb0ad175bdb0c23b53e4fe8c8a61924d45760d0214c976dd84c656d7774b']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ffa4eda-819e-55c5-ad45-b47ff80b3a4c",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0xdba03739b4a29594fd3c89881caffa1862ce4bd630ed5f849b9f22707332e59e",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xdba03739b4a29594fd3c89881caffa1862ce4bd630ed5f849b9f22707332e59e']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d2d29e45-13bb-54c3-a83a-4ce216b45bde",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0xe1c94a9af2d5685a1bee89b40d3e7f8e047b9d6a6ef8fc1075e956afd793ef45",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xe1c94a9af2d5685a1bee89b40d3e7f8e047b9d6a6ef8fc1075e956afd793ef45']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e605053-9879-544d-ac29-0b9fa054453c",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "0xf17e0025cfa680a1bd3e5c41ef44bf8d716724e0b626ba658b111451bf0e0815",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xf17e0025cfa680a1bd3e5c41ef44bf8d716724e0b626ba658b111451bf0e0815']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1030fe3e-3a5e-52fb-81f4-e3dd127250d2",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "approved.zone",
+      "pattern": "[domain-name:value = 'approved.zone']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a97642d-f3a6-5179-9f79-c94ca6d58698",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "arden43y@gmail.com",
+      "pattern": "[email-addr:value = 'arden43y@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b747e53-5846-5d9f-9b27-3964b6df1aaa",
+      "created": "2020-06-18T00:00:00.000Z",
+      "modified": "2020-06-18T00:00:00.000Z",
+      "name": "https://approved.zone",
+      "pattern": "[url:value = 'https://approved.zone']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-18T00:00:00.000Z"
     }
   ]
 }

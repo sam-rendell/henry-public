@@ -13,6 +13,7 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--e1bf3f39-24a5-59be-a3e9-6a637e14df7c",
+        "indicator--82f32fe8-88f2-5724-a6a0-0e6e37be1d73",
         "indicator--c7d73c34-fdf1-525c-bd59-497dad654d99",
         "indicator--a7c185d1-a526-566e-aaf3-c43a0d443c5a",
         "indicator--abacfbe8-e1ef-5ded-aca7-d10119380c96",
@@ -34,6 +35,17 @@
       "modified": "2023-08-02T00:00:00.000Z",
       "name": "bi2price.com",
       "pattern": "[domain-name:value = 'bi2price.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82f32fe8-88f2-5724-a6a0-0e6e37be1d73",
+      "created": "2023-08-02T00:00:00.000Z",
+      "modified": "2023-08-02T00:00:00.000Z",
+      "name": "checksvn.js",
+      "pattern": "[file:name = 'checksvn.js']",
       "pattern_type": "stix",
       "valid_from": "2023-08-02T00:00:00.000Z"
     },

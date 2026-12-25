@@ -14,8 +14,15 @@
       "object_refs": [
         "indicator--46e873d8-8274-52ff-8a21-92c6420b2e05",
         "indicator--e9c69f60-1011-5e5e-b0e6-63bea2976810",
+        "indicator--7624da94-4735-5d54-8cb3-1aa8cbbbbaa2",
         "indicator--8a11b358-46ea-5dcc-a3a6-d0a915712880",
+        "indicator--ead3caea-20b3-5b47-9d91-6b48292894aa",
+        "indicator--e7b8095d-9ca5-5bc1-a71a-04309f9b10e0",
         "indicator--d324a6cd-efa7-54a4-be9f-75cc3caffcd2",
+        "indicator--5c83c267-495e-54fd-ae12-08a6ef76212b",
+        "indicator--838e2324-5550-5ba9-bfc7-a8e1408cb068",
+        "indicator--758b271b-eb10-5ed9-99cf-05740597e58d",
+        "indicator--4dc41715-6ef6-55f0-8445-3bf677678124",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -44,6 +51,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7624da94-4735-5d54-8cb3-1aa8cbbbbaa2",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "5673019b36eca2cb5ce27f206f49b594",
+      "pattern": "[file:hashes.MD5 = '5673019b36eca2cb5ce27f206f49b594']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8a11b358-46ea-5dcc-a3a6-d0a915712880",
       "created": "2025-03-27T00:00:00.000Z",
       "modified": "2025-03-27T00:00:00.000Z",
@@ -55,11 +73,77 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ead3caea-20b3-5b47-9d91-6b48292894aa",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "92ab3a9040f5e620bc4b76295239c5240130d968c6cbeaa7dc555d2cf19bfae1",
+      "pattern": "[file:hashes.'SHA-256' = '92ab3a9040f5e620bc4b76295239c5240130d968c6cbeaa7dc555d2cf19bfae1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7b8095d-9ca5-5bc1-a71a-04309f9b10e0",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "9b8218774c3abc0a449cfc490f12e81155af00ec90c2e1d630a61c29f70a98cb",
+      "pattern": "[file:hashes.'SHA-256' = '9b8218774c3abc0a449cfc490f12e81155af00ec90c2e1d630a61c29f70a98cb']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--d324a6cd-efa7-54a4-be9f-75cc3caffcd2",
       "created": "2025-03-27T00:00:00.000Z",
       "modified": "2025-03-27T00:00:00.000Z",
       "name": "d182834a984c9f5b44ea0aca5786223a78138ff23d33362ab699c76bf6987261",
       "pattern": "[file:hashes.'SHA-256' = 'd182834a984c9f5b44ea0aca5786223a78138ff23d33362ab699c76bf6987261']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c83c267-495e-54fd-ae12-08a6ef76212b",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "dddea9676818804c266cce208350af59907578564066e57d9f34965696073f35",
+      "pattern": "[file:hashes.'SHA-256' = 'dddea9676818804c266cce208350af59907578564066e57d9f34965696073f35']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--838e2324-5550-5ba9-bfc7-a8e1408cb068",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "toy01.dat",
+      "pattern": "[file:name = 'toy01.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--758b271b-eb10-5ed9-99cf-05740597e58d",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "toy02.dat",
+      "pattern": "[file:name = 'toy02.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4dc41715-6ef6-55f0-8445-3bf677678124",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "toy03.bat",
+      "pattern": "[file:name = 'toy03.bat']",
       "pattern_type": "stix",
       "valid_from": "2025-03-27T00:00:00.000Z"
     },

@@ -11,7 +11,32 @@
       "name": "How Renouncing Ownership Opened a $98K Backdoor on ONTR Token",
       "published": "2026-06-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9a82f9de-1dc6-5efe-b110-c7236d9c65e9" ]
+      "object_refs": [
+        "indicator--73fcfe45-c6ba-5560-8e2e-1df442d14afa",
+        "indicator--067fc33e-5eac-5216-b4db-7a474e928e62"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73fcfe45-c6ba-5560-8e2e-1df442d14afa",
+      "created": "2026-06-02T00:00:00.000Z",
+      "modified": "2026-06-02T00:00:00.000Z",
+      "name": "0x98f80eff0ce609606bb73cef3edfbb4c1d415ffc7676fec16f4d980c54903621",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x98f80eff0ce609606bb73cef3edfbb4c1d415ffc7676fec16f4d980c54903621']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--067fc33e-5eac-5216-b4db-7a474e928e62",
+      "created": "2026-06-02T00:00:00.000Z",
+      "modified": "2026-06-02T00:00:00.000Z",
+      "name": "0xf074865358b0dd039beee075831f8a2ae6b1f3f3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf074865358b0dd039beee075831f8a2ae6b1f3f3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-02T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,44 @@
       "name": "WhatsUp Gold Pre-Auth RCE GetFileWithoutZip Primitive",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d581b334-dcec-50c2-9ae1-6ac27cc2345f" ]
+      "object_refs": [
+        "indicator--d56b6dbe-2555-5827-acea-017dc1692ca9",
+        "indicator--d8997987-3f7a-578d-a8a3-1e17292614d4",
+        "indicator--32089e69-6946-5d68-bcff-eb885fe7d6ba"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d56b6dbe-2555-5827-acea-017dc1692ca9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "a70d6fde3f82e3b9_2024-07-06_23-31-33.aspx",
+      "pattern": "[file:name = 'a70d6fde3f82e3b9_2024-07-06_23-31-33.aspx']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8997987-3f7a-578d-a8a3-1e17292614d4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "about.net",
+      "pattern": "[domain-name:value = 'about.net']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32089e69-6946-5d68-bcff-eb885fe7d6ba",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "hax.aspx",
+      "pattern": "[file:name = 'hax.aspx']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

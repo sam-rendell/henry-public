@@ -14,6 +14,7 @@
       "object_refs": [
         "indicator--d85e2797-999e-51bf-8390-23d8d63b1f9f",
         "indicator--0ca68e16-b456-54e8-81a4-77dc6cf40f10",
+        "indicator--feba1ba0-7b74-506d-986b-6a91648a87de",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -36,6 +37,17 @@
       "modified": "2021-01-03T00:00:00.000Z",
       "name": "search.greenulz.com",
       "pattern": "[domain-name:value = 'search.greenulz.com']",
+      "pattern_type": "stix",
+      "valid_from": "2021-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--feba1ba0-7b74-506d-986b-6a91648a87de",
+      "created": "2021-01-03T00:00:00.000Z",
+      "modified": "2021-01-03T00:00:00.000Z",
+      "name": "usopub.vbs",
+      "pattern": "[file:name = 'usopub.vbs']",
       "pattern_type": "stix",
       "valid_from": "2021-01-03T00:00:00.000Z"
     },

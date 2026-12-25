@@ -11,7 +11,44 @@
       "name": "gist: Binance 14 delegated sweeper — bytecode-matching Solidity reconstruction",
       "published": "2026-10-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--541ef2dd-97ad-5a4e-bd5b-00d3cf17bf3f" ]
+      "object_refs": [
+        "indicator--aa008909-e824-5d8d-9443-ad3962f96139",
+        "indicator--4e9d377b-d5d7-53f9-921e-8aaa82f76520",
+        "indicator--b3b2ea98-f8c2-5556-9214-ec86e202646c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa008909-e824-5d8d-9443-ad3962f96139",
+      "created": "2026-10-29T00:00:00.000Z",
+      "modified": "2026-10-29T00:00:00.000Z",
+      "name": "0x63e842b054bd624a465454d533c33f573e9c6fae",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x63e842b054bd624a465454d533c33f573e9c6fae']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e9d377b-d5d7-53f9-921e-8aaa82f76520",
+      "created": "2026-10-29T00:00:00.000Z",
+      "modified": "2026-10-29T00:00:00.000Z",
+      "name": "0x7c8601d4645b93cea45f71e118a729332e6b5ca0",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x7c8601d4645b93cea45f71e118a729332e6b5ca0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3b2ea98-f8c2-5556-9214-ec86e202646c",
+      "created": "2026-10-29T00:00:00.000Z",
+      "modified": "2026-10-29T00:00:00.000Z",
+      "name": "0x9694e17b9d658f7b85c87335fee4326b80f5223b7754581dcb7a7e6b01ae9416",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x9694e17b9d658f7b85c87335fee4326b80f5223b7754581dcb7a7e6b01ae9416']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-29T00:00:00.000Z"
     }
   ]
 }

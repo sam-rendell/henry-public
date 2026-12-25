@@ -13,9 +13,18 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--311f3699-9900-5285-a7cf-f6b48e57eece",
+        "indicator--9b1bb423-2a36-56f1-9a46-617a1e23bb23",
+        "indicator--249daee5-d2ad-5927-881f-2cf799ab726f",
+        "indicator--5641b903-039d-549c-be79-70782bd22f94",
         "indicator--c5ea3d03-51d1-5b14-9989-c5b76d2da4f6",
+        "indicator--6796037e-85e7-5762-b7a1-9f1ba6d4b9d7",
+        "indicator--15d51d58-0695-5b1f-921d-c7ba83126cba",
         "indicator--111ddec9-6f49-5e6a-ada9-0703ffc97f59",
         "indicator--2e771b6d-3018-54e2-b03a-7174eb2ebfd0",
+        "indicator--d9d49e07-df32-5731-aed3-7be47c3aebb5",
+        "indicator--1a63eb71-db74-5a83-932d-7143e3579d3b",
+        "indicator--b8141ebd-a5ba-52e3-ab57-66de427045b3",
+        "indicator--b7a9898c-1b5e-50b7-95c3-e0a6421b6cf3",
         "indicator--bb76df4b-1923-5217-ae30-b89b4ffbef48",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
@@ -34,11 +43,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--9b1bb423-2a36-56f1-9a46-617a1e23bb23",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "67a52dbb1067cc4546bb738cc5a77a4bc9ed4e4f5d0febdc4fc0b5427b5d35f9",
+      "pattern": "[file:hashes.'SHA-256' = '67a52dbb1067cc4546bb738cc5a77a4bc9ed4e4f5d0febdc4fc0b5427b5d35f9']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--249daee5-d2ad-5927-881f-2cf799ab726f",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "SVCHOST.exe",
+      "pattern": "[file:name = 'SVCHOST.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5641b903-039d-549c-be79-70782bd22f94",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "cbedf01fa62a94219e70dae13d3dc984",
+      "pattern": "[file:hashes.MD5 = 'cbedf01fa62a94219e70dae13d3dc984']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--c5ea3d03-51d1-5b14-9989-c5b76d2da4f6",
       "created": "2020-04-28T00:00:00.000Z",
       "modified": "2020-04-28T00:00:00.000Z",
       "name": "eae3dc403d36b115aa4f7db64cb1a64fa50dbff2b6ce3d118eeb1f745d1ecd14",
       "pattern": "[file:hashes.'SHA-256' = 'eae3dc403d36b115aa4f7db64cb1a64fa50dbff2b6ce3d118eeb1f745d1ecd14']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6796037e-85e7-5762-b7a1-9f1ba6d4b9d7",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "f90770d4a320bf15e51fdd770845dce5",
+      "pattern": "[file:hashes.MD5 = 'f90770d4a320bf15e51fdd770845dce5']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15d51d58-0695-5b1f-921d-c7ba83126cba",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "http://matteoragazzini.it/wp-content/uploads/2017/06/category.php?uid=1&udx=cbedf01fa62a94219e70dae13d3dc984",
+      "pattern": "[url:value = 'http://matteoragazzini.it/wp-content/uploads/2017/06/category.php?uid=1&udx=cbedf01fa62a94219e70dae13d3dc984']",
       "pattern_type": "stix",
       "valid_from": "2020-04-28T00:00:00.000Z"
     },
@@ -61,6 +125,50 @@
       "modified": "2020-04-28T00:00:00.000Z",
       "name": "http://teslacontrols.ir/wp-includes/images/detail32.jpg",
       "pattern": "[url:value = 'http://teslacontrols.ir/wp-includes/images/detail32.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d9d49e07-df32-5731-aed3-7be47c3aebb5",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "https://matteoragazzini.it/wp-content/uploads/2017/06/category.php?uid=1&udx=cbedf01fa62a94219e70dae13d3dc984",
+      "pattern": "[url:value = 'https://matteoragazzini.it/wp-content/uploads/2017/06/category.php?uid=1&udx=cbedf01fa62a94219e70dae13d3dc984']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a63eb71-db74-5a83-932d-7143e3579d3b",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "matteoragazzini.it",
+      "pattern": "[domain-name:value = 'matteoragazzini.it']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8141ebd-a5ba-52e3-ab57-66de427045b3",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "photo.jpg",
+      "pattern": "[file:name = 'photo.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2020-04-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7a9898c-1b5e-50b7-95c3-e0a6421b6cf3",
+      "created": "2020-04-28T00:00:00.000Z",
+      "modified": "2020-04-28T00:00:00.000Z",
+      "name": "skype.jpg",
+      "pattern": "[file:name = 'skype.jpg']",
       "pattern_type": "stix",
       "valid_from": "2020-04-28T00:00:00.000Z"
     },

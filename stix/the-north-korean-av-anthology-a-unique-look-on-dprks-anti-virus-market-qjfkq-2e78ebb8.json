@@ -12,8 +12,128 @@
       "published": "2023-06-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--6cd1af7d-8c37-5a05-9709-46ee692a77ee",
+        "indicator--f125601c-a45f-5e6d-8dee-b44917c42fd0",
+        "indicator--92807da3-21db-50c9-b4e0-82ab9cab910a",
+        "indicator--7d902dce-7ff6-5acc-ac56-ca3eb5d75ded",
+        "indicator--52715aa1-e735-5d5e-bed4-8e2d97763f0a",
+        "indicator--62d32bdd-7f9c-5e31-af7b-84c8a0b1becb",
+        "indicator--79163ac1-ca5a-5385-859d-8ba219da19d4",
+        "indicator--514ca424-a17b-5b06-8e3f-284370107f9c",
+        "indicator--7d44004d-9d7f-5aee-b598-94c23128a5c2",
+        "indicator--f189ad2b-93de-5b76-a6af-6902fe0d9ba8",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6cd1af7d-8c37-5a05-9709-46ee692a77ee",
+      "created": "2023-06-06T00:00:00.000Z",
+      "modified": "2023-06-06T00:00:00.000Z",
+      "name": "Klcore.dll",
+      "pattern": "[file:name = 'Klcore.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f125601c-a45f-5e6d-8dee-b44917c42fd0",
+      "created": "2023-06-06T00:00:00.000Z",
+      "modified": "2023-06-06T00:00:00.000Z",
+      "name": "Klhook.exe",
+      "pattern": "[file:name = 'Klhook.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92807da3-21db-50c9-b4e0-82ab9cab910a",
+      "created": "2023-06-06T00:00:00.000Z",
+      "modified": "2023-06-06T00:00:00.000Z",
+      "name": "SVCharge.dll",
+      "pattern": "[file:name = 'SVCharge.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d902dce-7ff6-5acc-ac56-ca3eb5d75ded",
+      "created": "2023-06-06T00:00:00.000Z",
+      "modified": "2023-06-06T00:00:00.000Z",
+      "name": "drweb32.dll",
+      "pattern": "[file:name = 'drweb32.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52715aa1-e735-5d5e-bed4-8e2d97763f0a",
+      "created": "2023-06-06T00:00:00.000Z",
+      "modified": "2023-06-06T00:00:00.000Z",
+      "name": "spidercpl.exe",
+      "pattern": "[file:name = 'spidercpl.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--62d32bdd-7f9c-5e31-af7b-84c8a0b1becb",
+      "created": "2023-06-06T00:00:00.000Z",
+      "modified": "2023-06-06T00:00:00.000Z",
+      "name": "ssav32.exe",
+      "pattern": "[file:name = 'ssav32.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79163ac1-ca5a-5385-859d-8ba219da19d4",
+      "created": "2023-06-06T00:00:00.000Z",
+      "modified": "2023-06-06T00:00:00.000Z",
+      "name": "ssav_d.dat",
+      "pattern": "[file:name = 'ssav_d.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--514ca424-a17b-5b06-8e3f-284370107f9c",
+      "created": "2023-06-06T00:00:00.000Z",
+      "modified": "2023-06-06T00:00:00.000Z",
+      "name": "ssav_i.dat",
+      "pattern": "[file:name = 'ssav_i.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d44004d-9d7f-5aee-b598-94c23128a5c2",
+      "created": "2023-06-06T00:00:00.000Z",
+      "modified": "2023-06-06T00:00:00.000Z",
+      "name": "ssavtask.dll",
+      "pattern": "[file:name = 'ssavtask.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f189ad2b-93de-5b76-a6af-6902fe0d9ba8",
+      "created": "2023-06-06T00:00:00.000Z",
+      "modified": "2023-06-06T00:00:00.000Z",
+      "name": "ssutil.dll",
+      "pattern": "[file:name = 'ssutil.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-06T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

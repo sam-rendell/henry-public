@@ -12,8 +12,68 @@
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--df0f6855-20f4-5d5c-950a-9c078a071ad8",
+        "indicator--54d8fba0-83c4-5894-b3de-0124d87e248d",
+        "indicator--a7875cb9-47ef-50cd-ab21-346518508c23",
+        "indicator--ffeb2e53-3fbd-5ce3-bbc9-ff9d28c24080",
+        "indicator--b8c1ed09-e3e4-5fb6-ae9d-7a533c009580",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--df0f6855-20f4-5d5c-950a-9c078a071ad8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bitacid.net",
+      "pattern": "[domain-name:value = 'bitacid.net']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54d8fba0-83c4-5894-b3de-0124d87e248d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "getfile.php",
+      "pattern": "[file:name = 'getfile.php']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7875cb9-47ef-50cd-ab21-346518508c23",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://bitacid.net/payload/callback.ps1",
+      "pattern": "[url:value = 'https://bitacid.net/payload/callback.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ffeb2e53-3fbd-5ce3-bbc9-ff9d28c24080",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "notify.php",
+      "pattern": "[file:name = 'notify.php']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8c1ed09-e3e4-5fb6-ae9d-7a533c009580",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "setup.dll",
+      "pattern": "[file:name = 'setup.dll']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

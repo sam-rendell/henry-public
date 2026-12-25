@@ -11,7 +11,32 @@
       "name": "Audius Governance Takeover Post-Mortem 7/23/22 | Audius Blog",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--38adaec7-10ce-5b5e-8a4b-8c0deaf857a8" ]
+      "object_refs": [
+        "indicator--2236494c-645c-58fc-bf23-94bc4700fa5b",
+        "indicator--4feacebe-6948-54d4-84ee-f2d7bf397ab3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2236494c-645c-58fc-bf23-94bc4700fa5b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xa62c3ced6906b188a4d4a3c981b79f2aabf2107f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa62c3ced6906b188a4d4a3c981b79f2aabf2107f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4feacebe-6948-54d4-84ee-f2d7bf397ab3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xbdbb5945f252bc3466a319cdcc3ee8056bf2e569",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xbdbb5945f252bc3466a319cdcc3ee8056bf2e569']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

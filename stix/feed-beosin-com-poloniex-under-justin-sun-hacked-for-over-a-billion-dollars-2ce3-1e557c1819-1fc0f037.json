@@ -11,7 +11,56 @@
       "name": "Poloniex under Justin Sun Hacked for Over a Billion Dollars, Raft Project Loses $3.4 Million-Beosin",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--622020b8-dd20-527a-82bc-23efe61573bc" ]
+      "object_refs": [
+        "indicator--69a4d7ab-51f0-581c-ae79-e794b6b50ba2",
+        "indicator--e0d92e2d-5c69-56c2-be7a-9db0aa224ad8",
+        "indicator--979d7b1a-7e54-5a50-b1e5-b02dcffa10ad",
+        "indicator--c7b4002c-1dff-5f01-a1f7-d2e0123d16fe"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69a4d7ab-51f0-581c-ae79-e794b6b50ba2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x0a3340129816a86b62b7eafd61427f743c315ef8",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0a3340129816a86b62b7eafd61427f743c315ef8']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0d92e2d-5c69-56c2-be7a-9db0aa224ad8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x9ab6b21cdf116f611110b048987e58894786c244",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9ab6b21cdf116f611110b048987e58894786c244']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--979d7b1a-7e54-5a50-b1e5-b02dcffa10ad",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc1f2b71a502b551a65eee9c96318afdd5fd439fa",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc1f2b71a502b551a65eee9c96318afdd5fd439fa']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7b4002c-1dff-5f01-a1f7-d2e0123d16fe",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xfeedbf51b4e2338e38171f6e19501327294ab1907ab44cfd2d7e7336c975ace7",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xfeedbf51b4e2338e38171f6e19501327294ab1907ab44cfd2d7e7336c975ace7']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

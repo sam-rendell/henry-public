@@ -11,7 +11,32 @@
       "name": "Popular Rust Crate liblzma-sys Compromised with XZ Utils Backdoor Files",
       "published": "2024-04-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e4ee7b94-c14a-5006-9e4b-2a9f8e25cbc6" ]
+      "object_refs": [
+        "indicator--8a308189-7445-5aec-9a1e-26f18903fa85",
+        "indicator--6ccf55a6-19c5-5b18-9cc9-95c24b4a4006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a308189-7445-5aec-9a1e-26f18903fa85",
+      "created": "2024-04-12T00:00:00.000Z",
+      "modified": "2024-04-12T00:00:00.000Z",
+      "name": "build-to-host.m4",
+      "pattern": "[file:name = 'build-to-host.m4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ccf55a6-19c5-5b18-9cc9-95c24b4a4006",
+      "created": "2024-04-12T00:00:00.000Z",
+      "modified": "2024-04-12T00:00:00.000Z",
+      "name": "liblzma-sys_0.3.2.crate",
+      "pattern": "[file:name = 'liblzma-sys_0.3.2.crate']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-12T00:00:00.000Z"
     }
   ]
 }

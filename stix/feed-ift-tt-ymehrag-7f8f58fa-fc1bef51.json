@@ -11,7 +11,104 @@
       "name": "The Sequels Are Never As Good, But We're Still In Pain (Citrix NetScaler CVE-2026-3055 Memory Overread)",
       "published": "2026-03-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--aa23cc7a-9b76-54d7-a974-d4bcdcc1c09f" ]
+      "object_refs": [
+        "indicator--f9bd85b3-b36a-59cd-8469-ffe7c90bacc1",
+        "indicator--31733f5b-5e71-53da-addf-81ea6aa7734f",
+        "indicator--3203c999-3352-53c8-8843-db77231d47da",
+        "indicator--5e64f298-fcf5-5ff3-a420-f05e386db142",
+        "indicator--32b9a994-db2b-5659-a695-4d2bcad2ca1f",
+        "indicator--89248e60-7422-5b50-8c11-a3070a496096",
+        "indicator--ae8b2c4f-f453-5536-8623-4b0ebc69b7fa",
+        "indicator--d18e2370-e897-53bc-a590-ff22fc0c5e3b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9bd85b3-b36a-59cd-8469-ffe7c90bacc1",
+      "created": "2026-03-28T00:00:00.000Z",
+      "modified": "2026-03-28T00:00:00.000Z",
+      "name": "00000000617364660049443d2662696e643d706f",
+      "pattern": "[file:hashes.'SHA-1' = '00000000617364660049443d2662696e643d706f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31733f5b-5e71-53da-addf-81ea6aa7734f",
+      "created": "2026-03-28T00:00:00.000Z",
+      "modified": "2026-03-28T00:00:00.000Z",
+      "name": "00000000617364660049443d5f31313131313131",
+      "pattern": "[file:hashes.'SHA-1' = '00000000617364660049443d5f31313131313131']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3203c999-3352-53c8-8843-db77231d47da",
+      "created": "2026-03-28T00:00:00.000Z",
+      "modified": "2026-03-28T00:00:00.000Z",
+      "name": "0000001031313131313131313131313131313131",
+      "pattern": "[file:hashes.'SHA-1' = '0000001031313131313131313131313131313131']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e64f298-fcf5-5ff3-a420-f05e386db142",
+      "created": "2026-03-28T00:00:00.000Z",
+      "modified": "2026-03-28T00:00:00.000Z",
+      "name": "0000001073742641435355524c3d687474703a2f",
+      "pattern": "[file:hashes.'SHA-1' = '0000001073742641435355524c3d687474703a2f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32b9a994-db2b-5659-a695-4d2bcad2ca1f",
+      "created": "2026-03-28T00:00:00.000Z",
+      "modified": "2026-03-28T00:00:00.000Z",
+      "name": "000000202f7761746368746f77722f73616d6c2e",
+      "pattern": "[file:hashes.'SHA-1' = '000000202f7761746368746f77722f73616d6c2e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89248e60-7422-5b50-8c11-a3070a496096",
+      "created": "2026-03-28T00:00:00.000Z",
+      "modified": "2026-03-28T00:00:00.000Z",
+      "name": "0000002031313131313131313131313131266269",
+      "pattern": "[file:hashes.'SHA-1' = '0000002031313131313131313131313131266269']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae8b2c4f-f453-5536-8623-4b0ebc69b7fa",
+      "created": "2026-03-28T00:00:00.000Z",
+      "modified": "2026-03-28T00:00:00.000Z",
+      "name": "000000306e643d706f73742641435355524c3d69",
+      "pattern": "[file:hashes.'SHA-1' = '000000306e643d706f73742641435355524c3d69']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d18e2370-e897-53bc-a590-ff22fc0c5e3b",
+      "created": "2026-03-28T00:00:00.000Z",
+      "modified": "2026-03-28T00:00:00.000Z",
+      "name": "00000040643d41414141414141efbeaddeeda70c",
+      "pattern": "[file:hashes.'SHA-1' = '00000040643d41414141414141efbeaddeeda70c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-28T00:00:00.000Z"
     }
   ]
 }

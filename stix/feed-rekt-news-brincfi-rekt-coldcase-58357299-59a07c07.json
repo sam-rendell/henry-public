@@ -11,7 +11,56 @@
       "name": "Rekt - BrincFi - Rekt Cold Case",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2ea7baf9-0223-5f34-90d4-3dd50cfeec05" ]
+      "object_refs": [
+        "indicator--e286baea-a7b5-5ca5-a36b-eb3a7be3ff6d",
+        "indicator--49419bb4-17a1-5dba-8e54-376ebd0343c0",
+        "indicator--3194992a-a55b-54e8-b449-0a33006d4534",
+        "indicator--aba8efaf-4837-5373-8e35-e55c85570564"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e286baea-a7b5-5ca5-a36b-eb3a7be3ff6d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x09ae252d00122864070461e78810a3b91c4fb64076f72eb6dba775a80ca00df4",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x09ae252d00122864070461e78810a3b91c4fb64076f72eb6dba775a80ca00df4']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49419bb4-17a1-5dba-8e54-376ebd0343c0",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x43e0acd5314d0b8bcf34d45fc9f5b8ea2dd403b9",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x43e0acd5314d0b8bcf34d45fc9f5b8ea2dd403b9']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3194992a-a55b-54e8-b449-0a33006d4534",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x6b0b61323f6d77ef8a1a35d11fa877631d8f67bb",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x6b0b61323f6d77ef8a1a35d11fa877631d8f67bb']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aba8efaf-4837-5373-8e35-e55c85570564",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc95e14ea17062bc04bd824fff995a110e07f67ea25c14b2c298768c6bb0c4944",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xc95e14ea17062bc04bd824fff995a110e07f67ea25c14b2c298768c6bb0c4944']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

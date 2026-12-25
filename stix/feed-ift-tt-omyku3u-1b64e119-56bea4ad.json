@@ -11,7 +11,32 @@
       "name": "From XSS to RCE (dompdf 0day) | Positive Security",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0f71f6be-12d4-5338-9231-448c4d17b84d" ]
+      "object_refs": [
+        "indicator--5b97176b-dc1e-50d0-b40f-71197111df3a",
+        "indicator--0f1dcecf-aa10-5606-b4df-c4521570fc17"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b97176b-dc1e-50d0-b40f-71197111df3a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "dompdf_font_family_cache.php",
+      "pattern": "[file:name = 'dompdf_font_family_cache.php']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f1dcecf-aa10-5606-b4df-c4521570fc17",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "testfont_normal_d249c21fbbb1302ab53282354d462d9e.ttf",
+      "pattern": "[file:name = 'testfont_normal_d249c21fbbb1302ab53282354d462d9e.ttf']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

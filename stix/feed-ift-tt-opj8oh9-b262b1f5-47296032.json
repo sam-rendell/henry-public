@@ -11,7 +11,164 @@
       "name": "The OffiDocs Campaign",
       "published": "2026-10-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ebb48c08-41c0-5a6c-b804-891b71394980" ]
+      "object_refs": [
+        "indicator--0c07211b-6539-5c8b-bbe9-83ac3c8d3f85",
+        "indicator--703d7f5b-66be-5d4a-a0f7-3af3c75efc41",
+        "indicator--a6be2a6e-ac8a-5336-b7fe-a9d65b323610",
+        "indicator--4b7716fd-9b6a-55eb-8667-ef488f89a41f",
+        "indicator--6e1a2a73-e288-5d97-8836-f93351262c77",
+        "indicator--d5124a2c-93d4-5cb5-a4db-3541b7dd5d22",
+        "indicator--c1e4f71c-39d4-5422-8403-ae350e85b911",
+        "indicator--7ba1df31-205a-5872-9d00-8ff9dcd92b9d",
+        "indicator--42aa709c-44c5-58dc-9c36-2ad348e9f2f9",
+        "indicator--acd3ebe3-4f93-55c1-9bc4-d76dc7b01fce",
+        "indicator--558e7a9d-37e1-56bd-9103-37cebc2dc209",
+        "indicator--bf95b531-8a19-5e92-90f1-b4bdb9f7a319",
+        "indicator--2aff99a4-ca16-51f4-90e1-cc4bd7990376"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c07211b-6539-5c8b-bbe9-83ac3c8d3f85",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "bg-loader.js",
+      "pattern": "[file:name = 'bg-loader.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--703d7f5b-66be-5d4a-a0f7-3af3c75efc41",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "https://www.offidocs.com/media/system/app/checkdownloadgimp_h_z_2_nav.php",
+      "pattern": "[url:value = 'https://www.offidocs.com/media/system/app/checkdownloadgimp_h_z_2_nav.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6be2a6e-ac8a-5336-b7fe-a9d65b323610",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "https://www.onworks.net/media/system/app/runos/alert-vpn.php",
+      "pattern": "[url:value = 'https://www.onworks.net/media/system/app/runos/alert-vpn.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b7716fd-9b6a-55eb-8667-ef488f89a41f",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "https://www.onworks.net/media/system/app/runos/c-vpn3-v3x.php",
+      "pattern": "[url:value = 'https://www.onworks.net/media/system/app/runos/c-vpn3-v3x.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e1a2a73-e288-5d97-8836-f93351262c77",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "https://www.runapps.org/app/dock-imagedownloader.php",
+      "pattern": "[url:value = 'https://www.runapps.org/app/dock-imagedownloader.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5124a2c-93d4-5cb5-a4db-3541b7dd5d22",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "https://www.runapps.org/app/view-lowriter.php",
+      "pattern": "[url:value = 'https://www.runapps.org/app/view-lowriter.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1e4f71c-39d4-5422-8403-ae350e85b911",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "mx.offilive.com",
+      "pattern": "[domain-name:value = 'mx.offilive.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ba1df31-205a-5872-9d00-8ff9dcd92b9d",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "offidocs.com",
+      "pattern": "[domain-name:value = 'offidocs.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42aa709c-44c5-58dc-9c36-2ad348e9f2f9",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "onworks.net",
+      "pattern": "[domain-name:value = 'onworks.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acd3ebe3-4f93-55c1-9bc4-d76dc7b01fce",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "redcoolmedia.net",
+      "pattern": "[domain-name:value = 'redcoolmedia.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--558e7a9d-37e1-56bd-9103-37cebc2dc209",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "runapps.js",
+      "pattern": "[file:name = 'runapps.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf95b531-8a19-5e92-90f1-b4bdb9f7a319",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "runapps.org",
+      "pattern": "[domain-name:value = 'runapps.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2aff99a4-ca16-51f4-90e1-cc4bd7990376",
+      "created": "2026-10-20T00:00:00.000Z",
+      "modified": "2026-10-20T00:00:00.000Z",
+      "name": "websecure.js",
+      "pattern": "[file:name = 'websecure.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-20T00:00:00.000Z"
     }
   ]
 }

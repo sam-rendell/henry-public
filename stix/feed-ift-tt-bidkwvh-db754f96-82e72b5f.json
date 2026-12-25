@@ -12,10 +12,73 @@
       "published": "2024-04-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d408291e-4fc0-5c83-ad1e-8b0a8b8b7d30",
+        "indicator--18b17e22-4db4-5b0b-846f-ecc3851113c8",
+        "indicator--dd6e09f1-f95a-5539-9c7e-e909c3e05a0b",
+        "indicator--d86bb5e0-ff75-5feb-a897-b55d53e7c931",
+        "indicator--45e37d17-4133-53bf-8fc0-c5a32c624e84",
         "indicator--6a46dae6-e5b0-512c-9a6b-f91e1ae06fab",
+        "indicator--5e6769a8-4171-5af1-88f0-00c3ace13702",
+        "indicator--90c889c0-2863-5aee-b85f-dfd0e86f50a3",
+        "indicator--bfa06da2-e79d-564f-8878-0670906fa4ea",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d408291e-4fc0-5c83-ad1e-8b0a8b8b7d30",
+      "created": "2024-04-24T00:00:00.000Z",
+      "modified": "2024-04-24T00:00:00.000Z",
+      "name": "UpdateProvider",
+      "pattern": "[file:name = 'UpdateProvider']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--18b17e22-4db4-5b0b-846f-ecc3851113c8",
+      "created": "2024-04-24T00:00:00.000Z",
+      "modified": "2024-04-24T00:00:00.000Z",
+      "name": "data.bat",
+      "pattern": "[file:name = 'data.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd6e09f1-f95a-5539-9c7e-e909c3e05a0b",
+      "created": "2024-04-24T00:00:00.000Z",
+      "modified": "2024-04-24T00:00:00.000Z",
+      "name": "data.tmp",
+      "pattern": "[file:name = 'data.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d86bb5e0-ff75-5feb-a897-b55d53e7c931",
+      "created": "2024-04-24T00:00:00.000Z",
+      "modified": "2024-04-24T00:00:00.000Z",
+      "name": "deference.js",
+      "pattern": "[file:name = 'deference.js']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45e37d17-4133-53bf-8fc0-c5a32c624e84",
+      "created": "2024-04-24T00:00:00.000Z",
+      "modified": "2024-04-24T00:00:00.000Z",
+      "name": "https://matrixane.com/download/download.asp?id=8931",
+      "pattern": "[url:value = 'https://matrixane.com/download/download.asp?id=8931']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-24T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -25,6 +88,39 @@
       "modified": "2024-04-24T00:00:00.000Z",
       "name": "matrixane.com",
       "pattern": "[domain-name:value = 'matrixane.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e6769a8-4171-5af1-88f0-00c3ace13702",
+      "created": "2024-04-24T00:00:00.000Z",
+      "modified": "2024-04-24T00:00:00.000Z",
+      "name": "pk.json",
+      "pattern": "[file:name = 'pk.json']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90c889c0-2863-5aee-b85f-dfd0e86f50a3",
+      "created": "2024-04-24T00:00:00.000Z",
+      "modified": "2024-04-24T00:00:00.000Z",
+      "name": "test-config.ts",
+      "pattern": "[file:name = 'test-config.ts']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bfa06da2-e79d-564f-8878-0670906fa4ea",
+      "created": "2024-04-24T00:00:00.000Z",
+      "modified": "2024-04-24T00:00:00.000Z",
+      "name": "updateMacOs",
+      "pattern": "[file:name = 'updateMacOs']",
       "pattern_type": "stix",
       "valid_from": "2024-04-24T00:00:00.000Z"
     },

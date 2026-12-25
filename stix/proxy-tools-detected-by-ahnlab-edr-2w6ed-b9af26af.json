@@ -12,9 +12,33 @@
       "published": "2024-11-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--96a41bc8-813b-54a0-b3fc-6a5fd75879ba",
+        "indicator--dc7841df-5bb4-5d13-b73c-46f33ece265d",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96a41bc8-813b-54a0-b3fc-6a5fd75879ba",
+      "created": "2024-11-26T00:00:00.000Z",
+      "modified": "2024-11-26T00:00:00.000Z",
+      "name": "172.93.181.238",
+      "pattern": "[ipv4-addr:value = '172.93.181.238']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dc7841df-5bb4-5d13-b73c-46f33ece265d",
+      "created": "2024-11-26T00:00:00.000Z",
+      "modified": "2024-11-26T00:00:00.000Z",
+      "name": "p64.exe",
+      "pattern": "[file:name = 'p64.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-26T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -41,6 +41,7 @@
         "indicator--5cbf28a8-7068-5d39-a097-2d522ca03383",
         "indicator--6c86ea0c-09c3-595f-99c9-8e9343440baa",
         "indicator--0012ffa8-00c7-59f7-8990-e67834674afd",
+        "indicator--a99aa3b7-d89c-52a3-a744-dc25cfc387fd",
         "indicator--b02f3a25-a519-5d40-9c19-53eeeedad45d",
         "indicator--69527bb2-e28a-5031-863b-de6de7d8b17d",
         "indicator--e95609af-a927-5fff-ba5b-57366799fd09",
@@ -191,6 +192,8 @@
         "indicator--d1fc7f46-ffd0-5dc1-b1ab-44f2c0cc379d",
         "indicator--b73ef60f-398b-59a7-8260-281dfe866edb",
         "indicator--31e267f1-d04f-569c-815f-01ffd9224e4c",
+        "indicator--ad0950dd-c451-52f0-a012-3e65e2ef7651",
+        "indicator--5e9f77e4-092a-5efe-b5c2-413835ea051b",
         "indicator--3d4df774-59ec-5daa-a2ef-2426d242e343",
         "indicator--f306d8ce-1217-5e19-9861-e80f4164bd14",
         "indicator--955355f7-b1d4-5c09-ba19-a3e0ed7bd9db",
@@ -209,6 +212,7 @@
         "indicator--1ed91dc0-9399-5b5b-ba77-3c574430a522",
         "indicator--2bebbb3c-f9de-5a3f-8b47-c99aadcf108c",
         "indicator--36592863-3fe4-5a06-96df-c3f9440c7532",
+        "indicator--ab3addd7-e21c-5e96-b619-08c6bbea94c4",
         "indicator--27c077d9-872f-5d83-aa8a-0dbbbfa9a201",
         "indicator--66a192bc-fc4e-5624-b540-de21e32e3d41",
         "indicator--a7ba9914-1fc3-5a2e-8965-3eb14ca425d5",
@@ -236,6 +240,7 @@
         "indicator--69ad1da7-d377-5a15-bbda-5504cc12a4b2",
         "indicator--88f3289a-504d-5d29-8b96-79a576365c6b",
         "indicator--0a608c59-5c25-5a7a-b1ff-24e854a04112",
+        "indicator--0ce2b65b-58c8-561d-98d8-e7c64a114530",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -555,6 +560,17 @@
       "modified": "2023-03-16T00:00:00.000Z",
       "name": "1fcf8bfcd70b97c6d3c9ac93602db4ee41a5d09f0a4b92fa67b76668fb33811d",
       "pattern": "[file:hashes.'SHA-256' = '1fcf8bfcd70b97c6d3c9ac93602db4ee41a5d09f0a4b92fa67b76668fb33811d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a99aa3b7-d89c-52a3-a744-dc25cfc387fd",
+      "created": "2023-03-16T00:00:00.000Z",
+      "modified": "2023-03-16T00:00:00.000Z",
+      "name": "2.2.2.2",
+      "pattern": "[ipv4-addr:value = '2.2.2.2']",
       "pattern_type": "stix",
       "valid_from": "2023-03-16T00:00:00.000Z"
     },
@@ -2211,6 +2227,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ad0950dd-c451-52f0-a012-3e65e2ef7651",
+      "created": "2023-03-16T00:00:00.000Z",
+      "modified": "2023-03-16T00:00:00.000Z",
+      "name": "data-withoutzip.dll",
+      "pattern": "[file:name = 'data-withoutzip.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e9f77e4-092a-5efe-b5c2-413835ea051b",
+      "created": "2023-03-16T00:00:00.000Z",
+      "modified": "2023-03-16T00:00:00.000Z",
+      "name": "data.dll",
+      "pattern": "[file:name = 'data.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--3d4df774-59ec-5daa-a2ef-2426d242e343",
       "created": "2023-03-16T00:00:00.000Z",
       "modified": "2023-03-16T00:00:00.000Z",
@@ -2403,6 +2441,17 @@
       "modified": "2023-03-16T00:00:00.000Z",
       "name": "ee8d94ccb72f028e8f0c2db6a33faac4aea437b5acafb8f6e7749278ca15054a",
       "pattern": "[file:hashes.'SHA-256' = 'ee8d94ccb72f028e8f0c2db6a33faac4aea437b5acafb8f6e7749278ca15054a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab3addd7-e21c-5e96-b619-08c6bbea94c4",
+      "created": "2023-03-16T00:00:00.000Z",
+      "modified": "2023-03-16T00:00:00.000Z",
+      "name": "evc.dll",
+      "pattern": "[file:name = 'evc.dll']",
       "pattern_type": "stix",
       "valid_from": "2023-03-16T00:00:00.000Z"
     },
@@ -2700,6 +2749,17 @@
       "modified": "2023-03-16T00:00:00.000Z",
       "name": "ri-guard.com",
       "pattern": "[domain-name:value = 'ri-guard.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ce2b65b-58c8-561d-98d8-e7c64a114530",
+      "created": "2023-03-16T00:00:00.000Z",
+      "modified": "2023-03-16T00:00:00.000Z",
+      "name": "zdirpath.txt",
+      "pattern": "[file:name = 'zdirpath.txt']",
       "pattern_type": "stix",
       "valid_from": "2023-03-16T00:00:00.000Z"
     },

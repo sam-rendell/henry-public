@@ -12,10 +12,23 @@
       "published": "2023-07-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--8168df12-4b8e-5dee-b9c5-110fbabeecd8",
         "indicator--cca8c286-ab11-5ce1-93a6-e0d5d4526bdf",
+        "indicator--f34d52a0-48c4-54b3-8962-0b1467f99039",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8168df12-4b8e-5dee-b9c5-110fbabeecd8",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "7c19882426312936758851572460052088757052",
+      "pattern": "[file:hashes.'SHA-1' = '7c19882426312936758851572460052088757052']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -25,6 +38,17 @@
       "modified": "2023-07-21T00:00:00.000Z",
       "name": "korean-air.org",
       "pattern": "[domain-name:value = 'korean-air.org']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f34d52a0-48c4-54b3-8962-0b1467f99039",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "www.korean-air.org",
+      "pattern": "[domain-name:value = 'www.korean-air.org']",
       "pattern_type": "stix",
       "valid_from": "2023-07-21T00:00:00.000Z"
     },

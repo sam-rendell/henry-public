@@ -14,8 +14,13 @@
       "object_refs": [
         "indicator--29c66de5-269c-54dc-921c-943aeab2c7b7",
         "indicator--e6cda8eb-1dd2-5505-9026-57c58965c867",
+        "indicator--9ed6e292-74d3-56ae-946c-235e18d10e63",
         "indicator--603595d1-9f7a-5ced-9479-7397ed745324",
+        "indicator--6cc5ea95-b729-50ab-ad11-66e42493dd7f",
+        "indicator--3d54c1d3-f924-5688-aa2d-5786fa92584a",
+        "indicator--7ccbf52c-ff4c-5d09-84c2-960f695f6d00",
         "indicator--b3683469-ae22-5c9f-83fb-cbf712fc6d3e",
+        "indicator--7fc45979-c205-5930-a3f8-e630cab37530",
         "indicator--82e5eff2-f0b2-5eee-9ddb-789eeb10f1c8",
         "indicator--29fca216-81c4-503a-86ae-b5de7b75aef0",
         "indicator--479465c2-88d9-5589-a4e8-3cd16b5a9ee1",
@@ -32,12 +37,16 @@
         "indicator--7156e699-edb7-56dd-b29d-2cb2cea5a7f9",
         "indicator--7e56ea82-cb3f-55d4-a7d8-47b0c87f1f07",
         "indicator--2c34d903-007f-57f6-bd84-8b0ecc68bc7a",
+        "indicator--3305c90e-c7f6-5f11-9846-26f07f803938",
         "indicator--032ebdd1-bfd9-56ba-8327-d60d275917d3",
         "indicator--bb8df616-0045-5355-ae2d-2b94139a49cc",
         "indicator--61428b4e-dfff-591f-aba5-b1eb10e8b6b2",
         "indicator--1990cc26-dc9b-50d6-8e2d-f00fac50ae4b",
         "indicator--3d3077f0-7b0c-5b9e-95f7-e660cd5139d2",
         "indicator--72378169-9f52-5bcf-a3a0-f91739499433",
+        "indicator--9f668bb7-ebb4-5478-93a3-27e0d25ecfdb",
+        "indicator--000fc832-923e-58a3-acce-db4335c5abef",
+        "indicator--8c4ae505-6e0c-5ddf-86a7-bd4a1cd99703",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
@@ -67,6 +76,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--9ed6e292-74d3-56ae-946c-235e18d10e63",
+      "created": "2025-02-18T00:00:00.000Z",
+      "modified": "2025-02-18T00:00:00.000Z",
+      "name": "Database.kdbx",
+      "pattern": "[file:name = 'Database.kdbx']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--603595d1-9f7a-5ced-9479-7397ed745324",
       "created": "2025-02-18T00:00:00.000Z",
       "modified": "2025-02-18T00:00:00.000Z",
@@ -78,11 +98,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--6cc5ea95-b729-50ab-ad11-66e42493dd7f",
+      "created": "2025-02-18T00:00:00.000Z",
+      "modified": "2025-02-18T00:00:00.000Z",
+      "name": "backup.rar",
+      "pattern": "[file:name = 'backup.rar']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d54c1d3-f924-5688-aa2d-5786fa92584a",
+      "created": "2025-02-18T00:00:00.000Z",
+      "modified": "2025-02-18T00:00:00.000Z",
+      "name": "bee8d506fc58834d4dc4ea2bc1f176953fde136a1245b0fa39f9aa7bc78c3c57",
+      "pattern": "[file:hashes.'SHA-256' = 'bee8d506fc58834d4dc4ea2bc1f176953fde136a1245b0fa39f9aa7bc78c3c57']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ccbf52c-ff4c-5d09-84c2-960f695f6d00",
+      "created": "2025-02-18T00:00:00.000Z",
+      "modified": "2025-02-18T00:00:00.000Z",
+      "name": "bids",
+      "pattern": "[file:name = 'bids']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--b3683469-ae22-5c9f-83fb-cbf712fc6d3e",
       "created": "2025-02-18T00:00:00.000Z",
       "modified": "2025-02-18T00:00:00.000Z",
       "name": "cvbuilder.standout-cv.com",
       "pattern": "[domain-name:value = 'cvbuilder.standout-cv.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7fc45979-c205-5930-a3f8-e630cab37530",
+      "created": "2025-02-18T00:00:00.000Z",
+      "modified": "2025-02-18T00:00:00.000Z",
+      "name": "d70dbd8ac2a2274f554bcc9618aa26593b4409a05fa8b5e51c5555e68b2b4e0a",
+      "pattern": "[file:hashes.'SHA-256' = 'd70dbd8ac2a2274f554bcc9618aa26593b4409a05fa8b5e51c5555e68b2b4e0a']",
       "pattern_type": "stix",
       "valid_from": "2025-02-18T00:00:00.000Z"
     },
@@ -265,6 +329,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3305c90e-c7f6-5f11-9846-26f07f803938",
+      "created": "2025-02-18T00:00:00.000Z",
+      "modified": "2025-02-18T00:00:00.000Z",
+      "name": "income.xlsx",
+      "pattern": "[file:name = 'income.xlsx']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--032ebdd1-bfd9-56ba-8327-d60d275917d3",
       "created": "2025-02-18T00:00:00.000Z",
       "modified": "2025-02-18T00:00:00.000Z",
@@ -325,6 +400,39 @@
       "modified": "2025-02-18T00:00:00.000Z",
       "name": "smspva.com",
       "pattern": "[domain-name:value = 'smspva.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f668bb7-ebb4-5478-93a3-27e0d25ecfdb",
+      "created": "2025-02-18T00:00:00.000Z",
+      "modified": "2025-02-18T00:00:00.000Z",
+      "name": "task.xlsx",
+      "pattern": "[file:name = 'task.xlsx']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--000fc832-923e-58a3-acce-db4335c5abef",
+      "created": "2025-02-18T00:00:00.000Z",
+      "modified": "2025-02-18T00:00:00.000Z",
+      "name": "tasks.xlsx",
+      "pattern": "[file:name = 'tasks.xlsx']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c4ae505-6e0c-5ddf-86a7-bd4a1cd99703",
+      "created": "2025-02-18T00:00:00.000Z",
+      "modified": "2025-02-18T00:00:00.000Z",
+      "name": "todolist.xlsx",
+      "pattern": "[file:name = 'todolist.xlsx']",
       "pattern_type": "stix",
       "valid_from": "2025-02-18T00:00:00.000Z"
     },

@@ -11,7 +11,56 @@
       "name": "Chaining file upload bypass and stored XSS to create admin accounts",
       "published": "2026-03-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--481221d9-b143-598a-83f5-82a8d77cc7d3" ]
+      "object_refs": [
+        "indicator--1e969458-1a0b-5e43-9f38-5e1fb1b8b3c3",
+        "indicator--c52f26f6-454c-578e-ad55-ec220752547f",
+        "indicator--be7483f6-aceb-53c7-aeb7-efeb1adad16c",
+        "indicator--6c4f0cf2-e2e7-509b-98c4-9cf766237a31"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e969458-1a0b-5e43-9f38-5e1fb1b8b3c3",
+      "created": "2026-03-28T00:00:00.000Z",
+      "modified": "2026-03-28T00:00:00.000Z",
+      "name": "attacker@evil.com",
+      "pattern": "[email-addr:value = 'attacker@evil.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c52f26f6-454c-578e-ad55-ec220752547f",
+      "created": "2026-03-28T00:00:00.000Z",
+      "modified": "2026-03-28T00:00:00.000Z",
+      "name": "evil.com",
+      "pattern": "[domain-name:value = 'evil.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be7483f6-aceb-53c7-aeb7-efeb1adad16c",
+      "created": "2026-03-28T00:00:00.000Z",
+      "modified": "2026-03-28T00:00:00.000Z",
+      "name": "https://evil.com/payload.js",
+      "pattern": "[url:value = 'https://evil.com/payload.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c4f0cf2-e2e7-509b-98c4-9cf766237a31",
+      "created": "2026-03-28T00:00:00.000Z",
+      "modified": "2026-03-28T00:00:00.000Z",
+      "name": "payload.js",
+      "pattern": "[file:name = 'payload.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-28T00:00:00.000Z"
     }
   ]
 }

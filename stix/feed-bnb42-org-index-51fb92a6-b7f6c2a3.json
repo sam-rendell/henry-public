@@ -11,7 +11,56 @@
       "name": "BNB42 Refund",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6b1f6bfe-7dbd-5bf5-8b92-58d11a03c8bb" ]
+      "object_refs": [
+        "indicator--30d784be-e0ff-5fab-975c-ff1585ac098a",
+        "indicator--8e338d87-c9c9-580f-9d37-631b4a1d934e",
+        "indicator--053ba5ba-a7db-5ea4-9aa4-fa3e0e2da2cb",
+        "indicator--581204f3-35c8-59a9-a204-f6ed9ffda132"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30d784be-e0ff-5fab-975c-ff1585ac098a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x1e766cbe783d737f63c511f07f88294bb899a394",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1e766cbe783d737f63c511f07f88294bb899a394']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e338d87-c9c9-580f-9d37-631b4a1d934e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bnb42.info",
+      "pattern": "[domain-name:value = 'bnb42.info']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--053ba5ba-a7db-5ea4-9aa4-fa3e0e2da2cb",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bnb42.org",
+      "pattern": "[domain-name:value = 'bnb42.org']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--581204f3-35c8-59a9-a204-f6ed9ffda132",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "the.org",
+      "pattern": "[domain-name:value = 'the.org']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

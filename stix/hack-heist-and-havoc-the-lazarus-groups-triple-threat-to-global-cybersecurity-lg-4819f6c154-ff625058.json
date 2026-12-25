@@ -11,7 +11,68 @@
       "name": "Hack, heist, and havoc: The Lazarus Group’s triple threat to global cybersecurity",
       "published": "2024-12-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e789395e-de06-5ddc-80cc-97d26fce76d6" ]
+      "object_refs": [
+        "indicator--263830de-3c13-55a5-8ca6-8bde4dd521f5",
+        "indicator--ef9ae94e-afc7-55ad-bb98-bb0c9ddd4e5b",
+        "indicator--d1dd422b-11a9-5289-a187-77e10aa9150c",
+        "indicator--2c935b81-369b-550a-82a5-97008711e34c",
+        "indicator--88864ebd-9779-5407-81f9-faa09ded6518"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--263830de-3c13-55a5-8ca6-8bde4dd521f5",
+      "created": "2024-12-04T00:00:00.000Z",
+      "modified": "2024-12-04T00:00:00.000Z",
+      "name": "blockchainmedia.id",
+      "pattern": "[domain-name:value = 'blockchainmedia.id']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef9ae94e-afc7-55ad-bb98-bb0c9ddd4e5b",
+      "created": "2024-12-04T00:00:00.000Z",
+      "modified": "2024-12-04T00:00:00.000Z",
+      "name": "https://katadata.co.id/digital/fintech/66f4ec8950399/kronologi-platform-kripto-indodax-diretas-hacker-pakai-modus-dream-job",
+      "pattern": "[url:value = 'https://katadata.co.id/digital/fintech/66f4ec8950399/kronologi-platform-kripto-indodax-diretas-hacker-pakai-modus-dream-job']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1dd422b-11a9-5289-a187-77e10aa9150c",
+      "created": "2024-12-04T00:00:00.000Z",
+      "modified": "2024-12-04T00:00:00.000Z",
+      "name": "https://www.infinite-machines.com/classifying-threat-actors.pdf",
+      "pattern": "[url:value = 'https://www.infinite-machines.com/classifying-threat-actors.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c935b81-369b-550a-82a5-97008711e34c",
+      "created": "2024-12-04T00:00:00.000Z",
+      "modified": "2024-12-04T00:00:00.000Z",
+      "name": "katadata.co.id",
+      "pattern": "[domain-name:value = 'katadata.co.id']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--88864ebd-9779-5407-81f9-faa09ded6518",
+      "created": "2024-12-04T00:00:00.000Z",
+      "modified": "2024-12-04T00:00:00.000Z",
+      "name": "web-assets.esetstatic.com",
+      "pattern": "[domain-name:value = 'web-assets.esetstatic.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-04T00:00:00.000Z"
     }
   ]
 }

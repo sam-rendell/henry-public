@@ -11,7 +11,68 @@
       "name": "Multiple cross-site leaks disclosing Facebook users in third-party websites",
       "published": "2026-01-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b7d272e6-1090-5e1c-b474-29e73a4c033d" ]
+      "object_refs": [
+        "indicator--f85b937b-69c4-5f35-b89d-c98ac623eb6e",
+        "indicator--2df3b1e5-548b-56df-82fc-8e09646bd24c",
+        "indicator--4ddaabc9-ede4-573b-9e5a-f6c9127367fd",
+        "indicator--3eba6fa6-7131-5c1b-86eb-15b09a861d6a",
+        "indicator--6fb6672d-f4ec-5002-8bdd-9bf98d2ece2f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f85b937b-69c4-5f35-b89d-c98ac623eb6e",
+      "created": "2026-01-15T00:00:00.000Z",
+      "modified": "2026-01-15T00:00:00.000Z",
+      "name": "https://work-api.facebook.com/zoom/callback/",
+      "pattern": "[url:value = 'https://work-api.facebook.com/zoom/callback/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2df3b1e5-548b-56df-82fc-8e09646bd24c",
+      "created": "2026-01-15T00:00:00.000Z",
+      "modified": "2026-01-15T00:00:00.000Z",
+      "name": "https://work-api.workplace.com/zoom/callback/",
+      "pattern": "[url:value = 'https://work-api.workplace.com/zoom/callback/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ddaabc9-ede4-573b-9e5a-f6c9127367fd",
+      "created": "2026-01-15T00:00:00.000Z",
+      "modified": "2026-01-15T00:00:00.000Z",
+      "name": "https://www.facebook.com/signals/iwl.js?pixel_id=PIXEL_ID",
+      "pattern": "[url:value = 'https://www.facebook.com/signals/iwl.js?pixel_id=PIXEL_ID']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3eba6fa6-7131-5c1b-86eb-15b09a861d6a",
+      "created": "2026-01-15T00:00:00.000Z",
+      "modified": "2026-01-15T00:00:00.000Z",
+      "name": "my-od.internalfb.com",
+      "pattern": "[domain-name:value = 'my-od.internalfb.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fb6672d-f4ec-5002-8bdd-9bf98d2ece2f",
+      "created": "2026-01-15T00:00:00.000Z",
+      "modified": "2026-01-15T00:00:00.000Z",
+      "name": "sb.internalfb.com",
+      "pattern": "[domain-name:value = 'sb.internalfb.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-15T00:00:00.000Z"
     }
   ]
 }

@@ -12,8 +12,56 @@
       "published": "2018-09-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--4d3b95e4-1cb5-5a03-b932-2d9e2f8346b0",
+        "indicator--96efe825-2ee0-58c0-8321-1e7570f18957",
+        "indicator--1daef7bf-d0cb-591c-9dc8-e8c364b68e03",
+        "indicator--79e7f490-c00f-5794-a70b-e6cb6f379b8b",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d3b95e4-1cb5-5a03-b932-2d9e2f8346b0",
+      "created": "2018-09-20T00:00:00.000Z",
+      "modified": "2018-09-20T00:00:00.000Z",
+      "name": "http://www.fisco.co.jp/uploads/20180920_fisco_pr.pdf",
+      "pattern": "[url:value = 'http://www.fisco.co.jp/uploads/20180920_fisco_pr.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96efe825-2ee0-58c0-8321-1e7570f18957",
+      "created": "2018-09-20T00:00:00.000Z",
+      "modified": "2018-09-20T00:00:00.000Z",
+      "name": "https://www.caica.jp/wp-content/uploads/pdf/2018/20180920_1_oshirase.pdf",
+      "pattern": "[url:value = 'https://www.caica.jp/wp-content/uploads/pdf/2018/20180920_1_oshirase.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1daef7bf-d0cb-591c-9dc8-e8c364b68e03",
+      "created": "2018-09-20T00:00:00.000Z",
+      "modified": "2018-09-20T00:00:00.000Z",
+      "name": "pr@techbureau.jp",
+      "pattern": "[email-addr:value = 'pr@techbureau.jp']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--79e7f490-c00f-5794-a70b-e6cb6f379b8b",
+      "created": "2018-09-20T00:00:00.000Z",
+      "modified": "2018-09-20T00:00:00.000Z",
+      "name": "techbureau.jp",
+      "pattern": "[domain-name:value = 'techbureau.jp']",
+      "pattern_type": "stix",
+      "valid_from": "2018-09-20T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

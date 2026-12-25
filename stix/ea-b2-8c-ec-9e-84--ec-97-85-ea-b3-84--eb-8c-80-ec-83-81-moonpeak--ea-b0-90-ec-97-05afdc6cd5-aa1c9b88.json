@@ -14,6 +14,12 @@
       "object_refs": [
         "indicator--7226ff75-f67b-54c7-931f-af310e8e12f3",
         "indicator--93977f21-4ab8-55e9-920f-e84ec46540c6",
+        "indicator--08c4387a-a38f-52f4-9e50-e8c525f38aa1",
+        "indicator--ab1f792a-7195-5a24-b35f-6b81c9ac3e38",
+        "indicator--4c39553c-ec1f-5d07-87fc-7cffc1440572",
+        "indicator--10eb7371-1228-5c66-8b85-972d799d96e1",
+        "indicator--0c2ae4db-35ec-5c6a-8ec4-e2abcf74da0e",
+        "indicator--39c72c11-c46a-5595-88f7-9a0751c9f0b2",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
     },
@@ -36,6 +42,72 @@
       "modified": "2026-07-21T00:00:00.000Z",
       "name": "38.180.204.13",
       "pattern": "[ipv4-addr:value = '38.180.204.13']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08c4387a-a38f-52f4-9e50-e8c525f38aa1",
+      "created": "2026-07-21T00:00:00.000Z",
+      "modified": "2026-07-21T00:00:00.000Z",
+      "name": "8680e930bf18c78bcdb967ff7a8b0145",
+      "pattern": "[file:hashes.MD5 = '8680e930bf18c78bcdb967ff7a8b0145']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab1f792a-7195-5a24-b35f-6b81c9ac3e38",
+      "created": "2026-07-21T00:00:00.000Z",
+      "modified": "2026-07-21T00:00:00.000Z",
+      "name": "a430f2132ed78ff72663823171332bed",
+      "pattern": "[file:hashes.MD5 = 'a430f2132ed78ff72663823171332bed']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4c39553c-ec1f-5d07-87fc-7cffc1440572",
+      "created": "2026-07-21T00:00:00.000Z",
+      "modified": "2026-07-21T00:00:00.000Z",
+      "name": "aes.js",
+      "pattern": "[file:name = 'aes.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10eb7371-1228-5c66-8b85-972d799d96e1",
+      "created": "2026-07-21T00:00:00.000Z",
+      "modified": "2026-07-21T00:00:00.000Z",
+      "name": "bc088a408c39cfec5eaed5c5a05d12d7a45ce59b8af682314edd514908e04a7e",
+      "pattern": "[file:hashes.'SHA-256' = 'bc088a408c39cfec5eaed5c5a05d12d7a45ce59b8af682314edd514908e04a7e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c2ae4db-35ec-5c6a-8ec4-e2abcf74da0e",
+      "created": "2026-07-21T00:00:00.000Z",
+      "modified": "2026-07-21T00:00:00.000Z",
+      "name": "d957f2f932f379fbe30d06158d804005",
+      "pattern": "[file:hashes.MD5 = 'd957f2f932f379fbe30d06158d804005']",
+      "pattern_type": "stix",
+      "valid_from": "2026-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39c72c11-c46a-5595-88f7-9a0751c9f0b2",
+      "created": "2026-07-21T00:00:00.000Z",
+      "modified": "2026-07-21T00:00:00.000Z",
+      "name": "un3i.freepage.cc",
+      "pattern": "[domain-name:value = 'un3i.freepage.cc']",
       "pattern_type": "stix",
       "valid_from": "2026-07-21T00:00:00.000Z"
     },

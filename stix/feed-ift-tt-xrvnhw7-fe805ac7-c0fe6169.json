@@ -11,7 +11,56 @@
       "name": "GitHub - exploits-forsale/collateral-damage: Kernel exploit for Xbox SystemOS using CVE-2024-30088",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--14be8628-cdf3-597e-924c-920be95c1fbb" ]
+      "object_refs": [
+        "indicator--279b94ef-3277-57d0-b53a-0d2ae58c7e39",
+        "indicator--8b591c07-5708-50b6-9522-b4cc82caf017",
+        "indicator--ef8ad3f2-e577-5f01-9400-37042275381a",
+        "indicator--81c075fd-daf0-5288-aa27-2e65fd16ebaf"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--279b94ef-3277-57d0-b53a-0d2ae58c7e39",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "gamescript_autosave_network.txt",
+      "pattern": "[file:name = 'gamescript_autosave_network.txt']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b591c07-5708-50b6-9522-b4cc82caf017",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "post_exploit.c",
+      "pattern": "[file:name = 'post_exploit.c']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef8ad3f2-e577-5f01-9400-37042275381a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "run.exe",
+      "pattern": "[file:name = 'run.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81c075fd-daf0-5288-aa27-2e65fd16ebaf",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "stage2.bin",
+      "pattern": "[file:name = 'stage2.bin']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

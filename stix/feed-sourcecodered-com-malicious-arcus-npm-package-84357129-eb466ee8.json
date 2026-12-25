@@ -11,7 +11,12 @@
       "name": "Malicious NPM package infects developers with new infostealer malware",
       "published": "2025-01-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--9e667800-e05c-51dd-98e5-f88758b42736" ]
+      "object_refs": [
+        "indicator--9e667800-e05c-51dd-98e5-f88758b42736",
+        "indicator--3a1acf09-7ced-5cd5-afa9-0cb43d6a5447",
+        "indicator--e2783e69-36a6-5c53-bb1e-0e2c0b67e5f0",
+        "indicator--9d736e3b-9a32-5fdb-b7b0-1b3972edeeb2"
+      ]
     },
     {
       "type": "indicator",
@@ -21,6 +26,39 @@
       "modified": "2025-01-25T00:00:00.000Z",
       "name": "195.250.29.94",
       "pattern": "[ipv4-addr:value = '195.250.29.94']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a1acf09-7ced-5cd5-afa9-0cb43d6a5447",
+      "created": "2025-01-25T00:00:00.000Z",
+      "modified": "2025-01-25T00:00:00.000Z",
+      "name": "2cc2c009340d8c77f3e645ccbffa9194961637e1a11ec75af0557d4a3eb7aaa5",
+      "pattern": "[file:hashes.'SHA-256' = '2cc2c009340d8c77f3e645ccbffa9194961637e1a11ec75af0557d4a3eb7aaa5']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2783e69-36a6-5c53-bb1e-0e2c0b67e5f0",
+      "created": "2025-01-25T00:00:00.000Z",
+      "modified": "2025-01-25T00:00:00.000Z",
+      "name": "Iy0xqmfv6DsNdAB.exe",
+      "pattern": "[file:name = 'Iy0xqmfv6DsNdAB.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d736e3b-9a32-5fdb-b7b0-1b3972edeeb2",
+      "created": "2025-01-25T00:00:00.000Z",
+      "modified": "2025-01-25T00:00:00.000Z",
+      "name": "zyrathnetwork@gmail.com",
+      "pattern": "[email-addr:value = 'zyrathnetwork@gmail.com']",
       "pattern_type": "stix",
       "valid_from": "2025-01-25T00:00:00.000Z"
     }

@@ -15,10 +15,15 @@
         "indicator--13b3c628-824b-5070-9877-d6d4b07435a3",
         "indicator--36290231-9867-5ca1-b12b-5cc6b8cdb798",
         "indicator--f9e09630-a312-5492-9ff7-0f19828d6d4c",
-        "indicator--02b89d4d-26e0-5bcc-8769-6847bb1973c4",
+        "indicator--50f05024-cc27-505f-8765-f02b4d83e2fb",
         "indicator--3fb3be99-925e-53ed-944e-f30226a3c94c",
         "indicator--98e44b4f-60d9-5bd5-a835-7bac95063df6",
+        "indicator--1d13ed09-4659-52fd-8833-e107a0e722af",
+        "indicator--d863e33d-0386-59ca-9ae9-0f87e376707b",
         "indicator--1d4c962b-e1c4-5bb2-ba6a-35d78d14ea74",
+        "indicator--71b9e4b8-87ad-5403-b9cd-143282b9b99f",
+        "indicator--8b000120-1fc8-588a-8bd3-e8cf46429c4a",
+        "indicator--87d55433-9b75-5bb9-a0fc-1ba955b73489",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
@@ -59,11 +64,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--02b89d4d-26e0-5bcc-8769-6847bb1973c4",
+      "id": "indicator--50f05024-cc27-505f-8765-f02b4d83e2fb",
       "created": "2019-07-12T00:00:00.000Z",
       "modified": "2019-07-12T00:00:00.000Z",
-      "name": "https://www.adhyatmikpunarjagran.org/wp-includes/text/about.php",
-      "pattern": "[url:value = 'https://www.adhyatmikpunarjagran.org/wp-includes/text/about.php']",
+      "name": "https://www.adhyatmikpunarjagran.org/wp-includes/Text/about.php",
+      "pattern": "[url:value = 'https://www.adhyatmikpunarjagran.org/wp-includes/Text/about.php']",
       "pattern_type": "stix",
       "valid_from": "2019-07-12T00:00:00.000Z"
     },
@@ -92,11 +97,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--1d13ed09-4659-52fd-8833-e107a0e722af",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "movie32.dll",
+      "pattern": "[file:name = 'movie32.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d863e33d-0386-59ca-9ae9-0f87e376707b",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "movie64.dll",
+      "pattern": "[file:name = 'movie64.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--1d4c962b-e1c4-5bb2-ba6a-35d78d14ea74",
       "created": "2019-07-12T00:00:00.000Z",
       "modified": "2019-07-12T00:00:00.000Z",
       "name": "technokain.com",
       "pattern": "[domain-name:value = 'technokain.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--71b9e4b8-87ad-5403-b9cd-143282b9b99f",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "www.adhyatmikpunarjagran.org",
+      "pattern": "[domain-name:value = 'www.adhyatmikpunarjagran.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b000120-1fc8-588a-8bd3-e8cf46429c4a",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "www.payngrab.com",
+      "pattern": "[domain-name:value = 'www.payngrab.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-07-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87d55433-9b75-5bb9-a0fc-1ba955b73489",
+      "created": "2019-07-12T00:00:00.000Z",
+      "modified": "2019-07-12T00:00:00.000Z",
+      "name": "www.weeklyexperts.com",
+      "pattern": "[domain-name:value = 'www.weeklyexperts.com']",
       "pattern_type": "stix",
       "valid_from": "2019-07-12T00:00:00.000Z"
     },

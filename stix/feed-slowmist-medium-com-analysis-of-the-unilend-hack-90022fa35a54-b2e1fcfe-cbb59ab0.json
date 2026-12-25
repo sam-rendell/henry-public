@@ -11,7 +11,44 @@
       "name": "Analysis of the UniLend Hack",
       "published": "2025-01-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6a3945e4-92d6-537e-8f5e-5d3e1ce8f2ff" ]
+      "object_refs": [
+        "indicator--c18e73be-b55c-52ef-81db-525a8cb3555b",
+        "indicator--f859f70c-a0f3-5910-b198-c3470fb2a8a3",
+        "indicator--f50b1a56-897f-500e-b628-b0b14bcd93fd"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c18e73be-b55c-52ef-81db-525a8cb3555b",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "0x44037ffc0993327176975e08789b71c1058318f48ddeff25890a577d6555b6ba",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x44037ffc0993327176975e08789b71c1058318f48ddeff25890a577d6555b6ba']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f859f70c-a0f3-5910-b198-c3470fb2a8a3",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "0x55f5f8058816d5376df310770ca3a2e294089c33",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x55f5f8058816d5376df310770ca3a2e294089c33']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f50b1a56-897f-500e-b628-b0b14bcd93fd",
+      "created": "2025-01-16T00:00:00.000Z",
+      "modified": "2025-01-16T00:00:00.000Z",
+      "name": "0xdaf42127499f878b62fc5ba2103135de1c36e1646487cee309c077296814f5ff",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xdaf42127499f878b62fc5ba2103135de1c36e1646487cee309c077296814f5ff']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-16T00:00:00.000Z"
     }
   ]
 }

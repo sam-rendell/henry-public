@@ -12,10 +12,26 @@
       "published": "2022-03-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--9ef9695f-5782-54b0-ae15-f5709ed2a9c6",
         "indicator--238406a3-e9dd-5866-9674-c2d58416d585",
+        "indicator--c742a2bb-b404-5e68-bc89-84990ea46d22",
+        "indicator--f096b019-4494-5c19-bdd7-34f5bade8601",
+        "indicator--4217bbf9-1d86-593f-89cc-449d47b8f5c1",
+        "indicator--f68d63cc-96bb-5a27-9d18-eb79cef94872",
         "indicator--1d62c139-c94b-59c4-85c2-ee5523f9bd3f",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ef9695f-5782-54b0-ae15-f5709ed2a9c6",
+      "created": "2022-03-23T00:00:00.000Z",
+      "modified": "2022-03-23T00:00:00.000Z",
+      "name": "3ea9b50289aecccc7ffd04fa814c1a5c",
+      "pattern": "[file:hashes.MD5 = '3ea9b50289aecccc7ffd04fa814c1a5c']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-23T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -25,6 +41,50 @@
       "modified": "2022-03-23T00:00:00.000Z",
       "name": "64cbd6f435538175dc06ea4b84cba46d",
       "pattern": "[file:hashes.MD5 = '64cbd6f435538175dc06ea4b84cba46d']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c742a2bb-b404-5e68-bc89-84990ea46d22",
+      "created": "2022-03-23T00:00:00.000Z",
+      "modified": "2022-03-23T00:00:00.000Z",
+      "name": "856072827cec7b74ead3ce40e55bd8d1",
+      "pattern": "[file:hashes.MD5 = '856072827cec7b74ead3ce40e55bd8d1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f096b019-4494-5c19-bdd7-34f5bade8601",
+      "created": "2022-03-23T00:00:00.000Z",
+      "modified": "2022-03-23T00:00:00.000Z",
+      "name": "b3c7df17420d48f61bbfcf2bac3ae4a3",
+      "pattern": "[file:hashes.MD5 = 'b3c7df17420d48f61bbfcf2bac3ae4a3']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4217bbf9-1d86-593f-89cc-449d47b8f5c1",
+      "created": "2022-03-23T00:00:00.000Z",
+      "modified": "2022-03-23T00:00:00.000Z",
+      "name": "https://regular.winupdate.kro.kr/index.php",
+      "pattern": "[url:value = 'https://regular.winupdate.kro.kr/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f68d63cc-96bb-5a27-9d18-eb79cef94872",
+      "created": "2022-03-23T00:00:00.000Z",
+      "modified": "2022-03-23T00:00:00.000Z",
+      "name": "kro.kr",
+      "pattern": "[domain-name:value = 'kro.kr']",
       "pattern_type": "stix",
       "valid_from": "2022-03-23T00:00:00.000Z"
     },

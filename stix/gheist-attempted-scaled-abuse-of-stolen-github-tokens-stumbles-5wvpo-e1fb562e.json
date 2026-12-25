@@ -11,7 +11,49 @@
       "name": "Gheist: Attempted Scaled Abuse of Stolen GitHub Tokens Stumbles",
       "published": "2026-10-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--989e49a5-b1fc-544a-af62-a663a5cee1bb" ]
+      "object_refs": [
+        "indicator--2de03078-a694-528e-af5e-6460c6d3b65a",
+        "indicator--23bf8ee5-e88a-5c28-993e-e381337b2ab8",
+        "indicator--b3b64745-933d-5e15-95fd-616bcb89a33a",
+        "indicator--989e49a5-b1fc-544a-af62-a663a5cee1bb",
+        "indicator--5faee171-e47c-5c44-8b32-4c09d898da7e",
+        "indicator--33f5f4d7-05f2-5894-955f-c69a2d3bd572",
+        "indicator--f3e7846b-6f80-5af3-a914-b5eb67a564ab",
+        "indicator--4bcdbd1e-1ee0-5779-9339-0913de9cb353"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2de03078-a694-528e-af5e-6460c6d3b65a",
+      "created": "2026-10-25T00:00:00.000Z",
+      "modified": "2026-10-25T00:00:00.000Z",
+      "name": ".gdmp_pat",
+      "pattern": "[file:name = '.gdmp_pat']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--23bf8ee5-e88a-5c28-993e-e381337b2ab8",
+      "created": "2026-10-25T00:00:00.000Z",
+      "modified": "2026-10-25T00:00:00.000Z",
+      "name": ".gdmp_patg",
+      "pattern": "[file:name = '.gdmp_patg']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3b64745-933d-5e15-95fd-616bcb89a33a",
+      "created": "2026-10-25T00:00:00.000Z",
+      "modified": "2026-10-25T00:00:00.000Z",
+      "name": ".gdmp_sweep",
+      "pattern": "[file:name = '.gdmp_sweep']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-25T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -21,6 +63,50 @@
       "modified": "2026-10-25T00:00:00.000Z",
       "name": "193.32.204.199",
       "pattern": "[ipv4-addr:value = '193.32.204.199']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5faee171-e47c-5c44-8b32-4c09d898da7e",
+      "created": "2026-10-25T00:00:00.000Z",
+      "modified": "2026-10-25T00:00:00.000Z",
+      "name": "1dc5af9cce950aad1eb1546ecce8565b117540c4",
+      "pattern": "[file:hashes.'SHA-1' = '1dc5af9cce950aad1eb1546ecce8565b117540c4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33f5f4d7-05f2-5894-955f-c69a2d3bd572",
+      "created": "2026-10-25T00:00:00.000Z",
+      "modified": "2026-10-25T00:00:00.000Z",
+      "name": "c665b778b2d822453293003e7ca0bbb2cb08e39d",
+      "pattern": "[file:hashes.'SHA-1' = 'c665b778b2d822453293003e7ca0bbb2cb08e39d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3e7846b-6f80-5af3-a914-b5eb67a564ab",
+      "created": "2026-10-25T00:00:00.000Z",
+      "modified": "2026-10-25T00:00:00.000Z",
+      "name": "d09535857a741bbb976bdc084a9a021713133291",
+      "pattern": "[file:hashes.'SHA-1' = 'd09535857a741bbb976bdc084a9a021713133291']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4bcdbd1e-1ee0-5779-9339-0913de9cb353",
+      "created": "2026-10-25T00:00:00.000Z",
+      "modified": "2026-10-25T00:00:00.000Z",
+      "name": "f3da2b8b357dcda02fd455d314be2a95007516a6",
+      "pattern": "[file:hashes.'SHA-1' = 'f3da2b8b357dcda02fd455d314be2a95007516a6']",
       "pattern_type": "stix",
       "valid_from": "2026-10-25T00:00:00.000Z"
     }

@@ -14,9 +14,13 @@
       "object_refs": [
         "indicator--ac91bf6e-2ccb-58ad-a5c7-78bdeac25c4b",
         "indicator--19b352a2-90d4-5b7d-b6fa-5a87f486677b",
+        "indicator--63cdb359-5764-5cd1-bcca-fe784e6b44b7",
         "indicator--362c015a-1c23-5942-b9ef-c67369812a23",
+        "indicator--301b5a62-77f3-5310-9bfc-eb33831399d1",
         "indicator--7551d151-ddcd-5a62-97b0-a8afc543a9ea",
         "indicator--fd87acff-00fe-567a-b8b0-53e8db18b8d0",
+        "indicator--7678312b-25da-5e49-95b8-3f7bdfb64b2e",
+        "indicator--3d2a2898-d62c-5c8d-8566-87575447bf4b",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -45,11 +49,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--63cdb359-5764-5cd1-bcca-fe784e6b44b7",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "aa756b20170aa0869d6f5d5b5f1b7c37",
+      "pattern": "[file:hashes.MD5 = 'aa756b20170aa0869d6f5d5b5f1b7c37']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--362c015a-1c23-5942-b9ef-c67369812a23",
       "created": "2023-03-20T00:00:00.000Z",
       "modified": "2023-03-20T00:00:00.000Z",
       "name": "delps.scienceontheweb.net",
       "pattern": "[domain-name:value = 'delps.scienceontheweb.net']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--301b5a62-77f3-5310-9bfc-eb33831399d1",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "f2a0e92b80928830704a00c91df87644",
+      "pattern": "[file:hashes.MD5 = 'f2a0e92b80928830704a00c91df87644']",
       "pattern_type": "stix",
       "valid_from": "2023-03-20T00:00:00.000Z"
     },
@@ -72,6 +98,28 @@
       "modified": "2023-03-20T00:00:00.000Z",
       "name": "http://delps.scienceontheweb.net/ital/info/sample.hwp",
       "pattern": "[url:value = 'http://delps.scienceontheweb.net/ital/info/sample.hwp']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7678312b-25da-5e49-95b8-3f7bdfb64b2e",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "personal.hwp",
+      "pattern": "[file:name = 'personal.hwp']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d2a2898-d62c-5c8d-8566-87575447bf4b",
+      "created": "2023-03-20T00:00:00.000Z",
+      "modified": "2023-03-20T00:00:00.000Z",
+      "name": "personal.vbs",
+      "pattern": "[file:name = 'personal.vbs']",
       "pattern_type": "stix",
       "valid_from": "2023-03-20T00:00:00.000Z"
     },

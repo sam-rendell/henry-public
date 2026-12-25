@@ -12,6 +12,8 @@
       "published": "2023-09-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--1197ce82-01a0-5622-a2f6-10080708b259",
+        "indicator--b86256f4-2940-523e-8d30-2c2a99e318fa",
         "indicator--9e007aba-3ade-520c-961c-46545b481783",
         "indicator--27d101f8-cfa3-5153-834b-77dd030116d7",
         "indicator--fb0004d7-5957-5895-a4d9-12c275d03141",
@@ -19,13 +21,40 @@
         "indicator--e4290f31-f63e-5617-b6e1-a6ee1cf00678",
         "indicator--d3422fad-6721-548f-8dbb-f81ee1364638",
         "indicator--265eadac-8931-530e-a1cb-694c062b2fa6",
+        "indicator--bcbff477-787a-5788-88f9-2f57b7a232de",
         "indicator--e1fbeeda-f4b0-5238-befa-374a08e64997",
+        "indicator--5c03135d-df77-5aed-b1a9-df4bf9ca8ab5",
+        "indicator--5ef1ecf0-b7d6-57c0-a21e-63bd23455e47",
         "indicator--0c36b616-1047-502d-b51a-835a9d6aaa4e",
+        "indicator--843a118b-7c2c-5f6e-bd59-9bc90ae852b8",
         "indicator--0ebab691-e3d1-547b-b62f-ba6cd0187659",
+        "indicator--e167fa58-aad5-5187-ad63-6ba75f3fb8ad",
         "indicator--56c6a06a-5940-57da-bb27-1dc8a1dbf20d",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1197ce82-01a0-5622-a2f6-10080708b259",
+      "created": "2023-09-12T00:00:00.000Z",
+      "modified": "2023-09-12T00:00:00.000Z",
+      "name": "22e184b0de989255acadad08c9175d9908d9fe00d774791624f379bc0effd09e",
+      "pattern": "[file:hashes.'SHA-256' = '22e184b0de989255acadad08c9175d9908d9fe00d774791624f379bc0effd09e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b86256f4-2940-523e-8d30-2c2a99e318fa",
+      "created": "2023-09-12T00:00:00.000Z",
+      "modified": "2023-09-12T00:00:00.000Z",
+      "name": "303bc0f4742c61166d05f7a14a25b3c118fa3ba04298b8370071b4ed19f1a987",
+      "pattern": "[file:hashes.'SHA-256' = '303bc0f4742c61166d05f7a14a25b3c118fa3ba04298b8370071b4ed19f1a987']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-12T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -107,11 +136,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--bcbff477-787a-5788-88f9-2f57b7a232de",
+      "created": "2023-09-12T00:00:00.000Z",
+      "modified": "2023-09-12T00:00:00.000Z",
+      "name": "83388741cb6e6ee7341ae00cb9ab92c8a0132d92307473a4c08e678153a27cef",
+      "pattern": "[file:hashes.'SHA-256' = '83388741cb6e6ee7341ae00cb9ab92c8a0132d92307473a4c08e678153a27cef']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--e1fbeeda-f4b0-5238-befa-374a08e64997",
       "created": "2023-09-12T00:00:00.000Z",
       "modified": "2023-09-12T00:00:00.000Z",
       "name": "9a5504dcfb7e664259bfa58c46cfd33e554225daf1cedea2ec2a9d83bbbfe238",
       "pattern": "[file:hashes.'SHA-256' = '9a5504dcfb7e664259bfa58c46cfd33e554225daf1cedea2ec2a9d83bbbfe238']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c03135d-df77-5aed-b1a9-df4bf9ca8ab5",
+      "created": "2023-09-12T00:00:00.000Z",
+      "modified": "2023-09-12T00:00:00.000Z",
+      "name": "9b65da2aa008e2208406e5a87d2c976bab7fbc92f2cdc1982d052c868a84c95a",
+      "pattern": "[file:hashes.'SHA-256' = '9b65da2aa008e2208406e5a87d2c976bab7fbc92f2cdc1982d052c868a84c95a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ef1ecf0-b7d6-57c0-a21e-63bd23455e47",
+      "created": "2023-09-12T00:00:00.000Z",
+      "modified": "2023-09-12T00:00:00.000Z",
+      "name": "WHealthScanner.exe",
+      "pattern": "[file:name = 'WHealthScanner.exe']",
       "pattern_type": "stix",
       "valid_from": "2023-09-12T00:00:00.000Z"
     },
@@ -129,11 +191,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--843a118b-7c2c-5f6e-bd59-9bc90ae852b8",
+      "created": "2023-09-12T00:00:00.000Z",
+      "modified": "2023-09-12T00:00:00.000Z",
+      "name": "df0c7bb88e3c67d849d78d13cee30671b39b300e0cda5550280350775d5762d8",
+      "pattern": "[file:hashes.'SHA-256' = 'df0c7bb88e3c67d849d78d13cee30671b39b300e0cda5550280350775d5762d8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--0ebab691-e3d1-547b-b62f-ba6cd0187659",
       "created": "2023-09-12T00:00:00.000Z",
       "modified": "2023-09-12T00:00:00.000Z",
       "name": "e439f850aa8ead560c99a8d93e472225",
       "pattern": "[file:hashes.MD5 = 'e439f850aa8ead560c99a8d93e472225']",
+      "pattern_type": "stix",
+      "valid_from": "2023-09-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e167fa58-aad5-5187-ad63-6ba75f3fb8ad",
+      "created": "2023-09-12T00:00:00.000Z",
+      "modified": "2023-09-12T00:00:00.000Z",
+      "name": "faba4114ada285987d4f7c771f096e0a2bc4899c9244d182db032acd256c67aa",
+      "pattern": "[file:hashes.'SHA-256' = 'faba4114ada285987d4f7c771f096e0a2bc4899c9244d182db032acd256c67aa']",
       "pattern_type": "stix",
       "valid_from": "2023-09-12T00:00:00.000Z"
     },

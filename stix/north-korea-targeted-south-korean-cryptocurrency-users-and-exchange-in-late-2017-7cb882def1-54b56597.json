@@ -12,8 +12,32 @@
       "published": "2018-01-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ed1bbdb8-0663-5da3-9eeb-fdb4bf814a1a",
+        "indicator--67b75a72-2fe4-5e75-8a30-2bed56d35e8b",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed1bbdb8-0663-5da3-9eeb-fdb4bf814a1a",
+      "created": "2018-01-16T00:00:00.000Z",
+      "modified": "2018-01-16T00:00:00.000Z",
+      "name": "coinlink.co.kr",
+      "pattern": "[domain-name:value = 'coinlink.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--67b75a72-2fe4-5e75-8a30-2bed56d35e8b",
+      "created": "2018-01-16T00:00:00.000Z",
+      "modified": "2018-01-16T00:00:00.000Z",
+      "name": "malicious.hwp",
+      "pattern": "[file:name = 'malicious.hwp']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-16T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

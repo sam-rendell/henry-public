@@ -12,22 +12,43 @@
       "published": "2025-04-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--4a544ddd-d157-509e-899e-27310348f8f2",
         "indicator--132671b0-d4cd-5c6d-9e71-6aa0b7bad1f4",
+        "indicator--f30c7732-702d-540d-b345-4175f2849f75",
         "indicator--5f35cd4e-16c0-54e2-b2c9-a5cb6699d04f",
         "indicator--3bc48d26-9c09-5799-b89f-b645fc9738a7",
+        "indicator--5cb8b1a9-dd3c-5177-bb68-57bc4a3027e9",
         "indicator--a1dae636-e5bc-5fe9-b6ac-4cf626258dbc",
         "indicator--e806ca47-fefe-5e0c-9606-dbadd928a453",
         "indicator--d0cd7fd0-0cb3-5e82-baee-d18037876066",
+        "indicator--ee881cac-b077-57dd-8786-d1a2e1493b5b",
+        "indicator--9acdc429-6470-5321-a078-68590b6c2e4b",
         "indicator--0910bbca-05f4-5fd8-be81-69ae1fa66bf5",
         "indicator--265dd15c-dce2-59f2-9a6b-f24fd0562ce7",
         "indicator--72f7f50b-de54-5cf8-ae48-e674de571fed",
+        "indicator--4fdf1400-dc82-5553-828f-9200fcb98f8d",
         "indicator--4cba2323-c765-558a-8d0c-865d92046c7e",
+        "indicator--72dc08d8-7ea6-5e9b-93d3-727ece037f04",
         "indicator--c16c6adc-7311-5607-88fa-06043e4a73b0",
+        "indicator--ec0971d4-1d3a-5c3a-8112-b1591c0fea66",
         "indicator--ed2b43f2-fb0a-58c1-a7b9-3be718b99b1e",
         "indicator--0fc2643c-f337-5086-baf0-9a1152eeee9d",
+        "indicator--54f58cdd-a2c4-5ddb-b089-9fa56ca9ffc5",
         "indicator--1b2d92ec-b1c3-5ded-9c30-3f5d7074e32b",
+        "indicator--4b8384dd-61a0-5e8c-aa83-1b9bc6cfbe36",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a544ddd-d157-509e-899e-27310348f8f2",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": ".ses",
+      "pattern": "[file:name = '.ses']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-23T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -37,6 +58,17 @@
       "modified": "2025-04-23T00:00:00.000Z",
       "name": "104.168.151.116",
       "pattern": "[ipv4-addr:value = '104.168.151.116']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f30c7732-702d-540d-b345-4175f2849f75",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "142.11.241.62",
+      "pattern": "[ipv4-addr:value = '142.11.241.62']",
       "pattern_type": "stix",
       "valid_from": "2025-04-23T00:00:00.000Z"
     },
@@ -59,6 +91,17 @@
       "modified": "2025-04-23T00:00:00.000Z",
       "name": "192.236.146.22",
       "pattern": "[ipv4-addr:value = '192.236.146.22']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5cb8b1a9-dd3c-5177-bb68-57bc4a3027e9",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "192.236.198.31",
+      "pattern": "[ipv4-addr:value = '192.236.198.31']",
       "pattern_type": "stix",
       "valid_from": "2025-04-23T00:00:00.000Z"
     },
@@ -98,6 +141,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ee881cac-b077-57dd-8786-d1a2e1493b5b",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "5fe5b1d879251d1618e275099cc63636d699a7f9b45176abe66283201b8ee877",
+      "pattern": "[file:hashes.'SHA-256' = '5fe5b1d879251d1618e275099cc63636d699a7f9b45176abe66283201b8ee877']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9acdc429-6470-5321-a078-68590b6c2e4b",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "803d5db6296a5829b168ae45087356f49255579afbcb58fb43c4fb8c3819da28",
+      "pattern": "[file:hashes.'SHA-256' = '803d5db6296a5829b168ae45087356f49255579afbcb58fb43c4fb8c3819da28']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--0910bbca-05f4-5fd8-be81-69ae1fa66bf5",
       "created": "2025-04-23T00:00:00.000Z",
       "modified": "2025-04-23T00:00:00.000Z",
@@ -131,6 +196,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--4fdf1400-dc82-5553-828f-9200fcb98f8d",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "https://dataupload.store/",
+      "pattern": "[url:value = 'https://dataupload.store/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--4cba2323-c765-558a-8d0c-865d92046c7e",
       "created": "2025-04-23T00:00:00.000Z",
       "modified": "2025-04-23T00:00:00.000Z",
@@ -142,11 +218,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--72dc08d8-7ea6-5e9b-93d3-727ece037f04",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "https://support.us05web-zoom.pro/update/",
+      "pattern": "[url:value = 'https://support.us05web-zoom.pro/update/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--c16c6adc-7311-5607-88fa-06043e4a73b0",
       "created": "2025-04-23T00:00:00.000Z",
       "modified": "2025-04-23T00:00:00.000Z",
       "name": "https://writeup.live/test",
       "pattern": "[url:value = 'https://writeup.live/test']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec0971d4-1d3a-5c3a-8112-b1591c0fea66",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "installer",
+      "pattern": "[file:name = 'installer']",
       "pattern_type": "stix",
       "valid_from": "2025-04-23T00:00:00.000Z"
     },
@@ -175,11 +273,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--54f58cdd-a2c4-5ddb-b089-9fa56ca9ffc5",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "user_migaration.zip",
+      "pattern": "[file:name = 'user_migaration.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--1b2d92ec-b1c3-5ded-9c30-3f5d7074e32b",
       "created": "2025-04-23T00:00:00.000Z",
       "modified": "2025-04-23T00:00:00.000Z",
       "name": "writeup.live",
       "pattern": "[domain-name:value = 'writeup.live']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b8384dd-61a0-5e8c-aa83-1b9bc6cfbe36",
+      "created": "2025-04-23T00:00:00.000Z",
+      "modified": "2025-04-23T00:00:00.000Z",
+      "name": "zoom_sdk_support.scpt",
+      "pattern": "[file:name = 'zoom_sdk_support.scpt']",
       "pattern_type": "stix",
       "valid_from": "2025-04-23T00:00:00.000Z"
     },

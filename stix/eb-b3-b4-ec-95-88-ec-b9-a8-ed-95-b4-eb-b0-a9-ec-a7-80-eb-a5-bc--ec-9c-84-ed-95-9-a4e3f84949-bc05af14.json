@@ -12,8 +12,32 @@
       "published": "2018-01-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--881f9525-ef77-5d35-91a7-aa47b2be9f8d",
+        "indicator--f60d4e6b-b6f9-5798-881e-d55148a8e7dc",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--881f9525-ef77-5d35-91a7-aa47b2be9f8d",
+      "created": "2018-01-17T00:00:00.000Z",
+      "modified": "2018-01-17T00:00:00.000Z",
+      "name": "AngKor.exe",
+      "pattern": "[file:name = 'AngKor.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f60d4e6b-b6f9-5798-881e-d55148a8e7dc",
+      "created": "2018-01-17T00:00:00.000Z",
+      "modified": "2018-01-17T00:00:00.000Z",
+      "name": "ClientUpdater.exe",
+      "pattern": "[file:name = 'ClientUpdater.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2018-01-17T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

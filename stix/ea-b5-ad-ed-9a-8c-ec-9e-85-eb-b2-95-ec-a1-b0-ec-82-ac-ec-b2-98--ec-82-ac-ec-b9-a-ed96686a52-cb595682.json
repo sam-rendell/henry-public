@@ -13,6 +13,7 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--738ed392-1d17-5907-9e93-bdce957a705e",
+        "indicator--34b7102d-0a64-5532-a73b-46809782d03c",
         "indicator--750ee3d5-0e98-5d5b-9235-8b71fb5696fe",
         "indicator--3f879f49-91e9-5fa2-8287-79797f0cd067",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
@@ -26,6 +27,17 @@
       "modified": "2022-06-29T00:00:00.000Z",
       "name": "118.36.192.211",
       "pattern": "[ipv4-addr:value = '118.36.192.211']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--34b7102d-0a64-5532-a73b-46809782d03c",
+      "created": "2022-06-29T00:00:00.000Z",
+      "modified": "2022-06-29T00:00:00.000Z",
+      "name": "m.naverccrp.com",
+      "pattern": "[domain-name:value = 'm.naverccrp.com']",
       "pattern_type": "stix",
       "valid_from": "2022-06-29T00:00:00.000Z"
     },

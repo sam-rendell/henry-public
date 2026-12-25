@@ -12,8 +12,68 @@
       "published": "2020-06-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b2d2101f-8a38-5502-b3c0-d717632ebbe9",
+        "indicator--367f1acb-1e16-570f-9e30-12fe4486aed5",
+        "indicator--7255cf99-56dd-50ae-aff7-9abfd72ee808",
+        "indicator--c739c42c-7e3e-5770-bc8a-af3fb99223d5",
+        "indicator--b27ab306-4692-57de-b9b5-dcbdd70699e6",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2d2101f-8a38-5502-b3c0-d717632ebbe9",
+      "created": "2020-06-29T00:00:00.000Z",
+      "modified": "2020-06-29T00:00:00.000Z",
+      "name": "1c669d4b2bea6b56dd6e00adabc6319f",
+      "pattern": "[file:hashes.MD5 = '1c669d4b2bea6b56dd6e00adabc6319f']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--367f1acb-1e16-570f-9e30-12fe4486aed5",
+      "created": "2020-06-29T00:00:00.000Z",
+      "modified": "2020-06-29T00:00:00.000Z",
+      "name": "https://techimplement.com/wp-content/uploads/wp-logs/mailchimp.php",
+      "pattern": "[url:value = 'https://techimplement.com/wp-content/uploads/wp-logs/mailchimp.php']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7255cf99-56dd-50ae-aff7-9abfd72ee808",
+      "created": "2020-06-29T00:00:00.000Z",
+      "modified": "2020-06-29T00:00:00.000Z",
+      "name": "security.db",
+      "pattern": "[file:name = 'security.db']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c739c42c-7e3e-5770-bc8a-af3fb99223d5",
+      "created": "2020-06-29T00:00:00.000Z",
+      "modified": "2020-06-29T00:00:00.000Z",
+      "name": "security.vbs",
+      "pattern": "[file:name = 'security.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b27ab306-4692-57de-b9b5-dcbdd70699e6",
+      "created": "2020-06-29T00:00:00.000Z",
+      "modified": "2020-06-29T00:00:00.000Z",
+      "name": "techimplement.com",
+      "pattern": "[domain-name:value = 'techimplement.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-29T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

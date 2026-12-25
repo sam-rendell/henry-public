@@ -12,10 +12,82 @@
       "published": "2024-09-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--48603775-a72d-5e58-91f0-a4a1f3d04c46",
+        "indicator--425f684a-17bb-5c8a-9325-122b7fa94d11",
+        "indicator--44988c1a-00fd-5b83-b4f2-42e9847fdb55",
+        "indicator--14c86a83-456b-5114-a751-b7d789dafec6",
+        "indicator--6ede6c1e-e04e-5a8c-9bd4-9a4d62d3dcf1",
+        "indicator--8bcaf084-2385-59d7-8c37-811bc4376007",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48603775-a72d-5e58-91f0-a4a1f3d04c46",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "6a8b8bbd83ea4cfeaadaf397700f75681aaddbea",
+      "pattern": "[file:hashes.'SHA-1' = '6a8b8bbd83ea4cfeaadaf397700f75681aaddbea']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--425f684a-17bb-5c8a-9325-122b7fa94d11",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "Python_Skill_Assessment.zip",
+      "pattern": "[file:name = 'Python_Skill_Assessment.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--44988c1a-00fd-5b83-b4f2-42e9847fdb55",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "Python_Skill_Test",
+      "pattern": "[file:name = 'Python_Skill_Test']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14c86a83-456b-5114-a751-b7d789dafec6",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "Python_Skill_Test.zip",
+      "pattern": "[file:name = 'Python_Skill_Test.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ede6c1e-e04e-5a8c-9bd4-9a4d62d3dcf1",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "RookeryCapital_PythonTest.zip",
+      "pattern": "[file:name = 'RookeryCapital_PythonTest.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bcaf084-2385-59d7-8c37-811bc4376007",
+      "created": "2024-09-10T00:00:00.000Z",
+      "modified": "2024-09-10T00:00:00.000Z",
+      "name": "__init__.py",
+      "pattern": "[file:name = '__init__.py']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-10T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

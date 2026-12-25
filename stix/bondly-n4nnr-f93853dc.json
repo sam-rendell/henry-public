@@ -11,7 +11,32 @@
       "name": "Bondly",
       "published": "2021-07-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d761ae3b-5682-5596-934e-09539e5ec329" ]
+      "object_refs": [
+        "indicator--3e7b0e2a-1164-592b-8c93-1ff4420a9d78",
+        "indicator--9d6ab678-3fb0-54fc-9ba0-508f3170861c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e7b0e2a-1164-592b-8c93-1ff4420a9d78",
+      "created": "2021-07-15T00:00:00.000Z",
+      "modified": "2021-07-15T00:00:00.000Z",
+      "name": "0x58a058ca4b1b2b183077e830bc929b5eb0d3330c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x58a058ca4b1b2b183077e830bc929b5eb0d3330c']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d6ab678-3fb0-54fc-9ba0-508f3170861c",
+      "created": "2021-07-15T00:00:00.000Z",
+      "modified": "2021-07-15T00:00:00.000Z",
+      "name": "0xc433d50dd0614c81ee314289ec82aa63710d25e8",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc433d50dd0614c81ee314289ec82aa63710d25e8']",
+      "pattern_type": "stix",
+      "valid_from": "2021-07-15T00:00:00.000Z"
     }
   ]
 }

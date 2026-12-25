@@ -12,8 +12,128 @@
       "published": "2020-12-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--38fecaa8-bd42-50e7-be04-9d405d936a67",
+        "indicator--b269e5a1-0a21-583e-9e1b-7799e5801b27",
+        "indicator--75d12efc-64d2-5dac-9f6a-119eff4fc1f7",
+        "indicator--0e3f1ceb-6e60-5157-9300-31b7c297846c",
+        "indicator--93b6c05f-5d7c-542a-95dd-b5183df21277",
+        "indicator--573e3754-8110-58d6-a6e9-7fbe6e45845d",
+        "indicator--e2491871-e3d7-5e93-a914-e22d5a020d7a",
+        "indicator--f9c50434-e1ca-59f0-b79e-09bbd54b9ff6",
+        "indicator--cb832573-dea6-561c-88e8-8d4772909883",
+        "indicator--707eb0b5-c17f-5a06-acaf-5663e157c780",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38fecaa8-bd42-50e7-be04-9d405d936a67",
+      "created": "2020-12-15T00:00:00.000Z",
+      "modified": "2020-12-15T00:00:00.000Z",
+      "name": "blog.greenulz.com",
+      "pattern": "[domain-name:value = 'blog.greenulz.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b269e5a1-0a21-583e-9e1b-7799e5801b27",
+      "created": "2020-12-15T00:00:00.000Z",
+      "modified": "2020-12-15T00:00:00.000Z",
+      "name": "ftp://blog.greenulz.com/design/usoprive",
+      "pattern": "[url:value = 'ftp://blog.greenulz.com/design/usoprive']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--75d12efc-64d2-5dac-9f6a-119eff4fc1f7",
+      "created": "2020-12-15T00:00:00.000Z",
+      "modified": "2020-12-15T00:00:00.000Z",
+      "name": "ftp://green.smtper.cz/gate/usoprive",
+      "pattern": "[url:value = 'ftp://green.smtper.cz/gate/usoprive']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e3f1ceb-6e60-5157-9300-31b7c297846c",
+      "created": "2020-12-15T00:00:00.000Z",
+      "modified": "2020-12-15T00:00:00.000Z",
+      "name": "g.smtper.cz",
+      "pattern": "[domain-name:value = 'g.smtper.cz']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93b6c05f-5d7c-542a-95dd-b5183df21277",
+      "created": "2020-12-15T00:00:00.000Z",
+      "modified": "2020-12-15T00:00:00.000Z",
+      "name": "green.smtper.cz",
+      "pattern": "[domain-name:value = 'green.smtper.cz']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--573e3754-8110-58d6-a6e9-7fbe6e45845d",
+      "created": "2020-12-15T00:00:00.000Z",
+      "modified": "2020-12-15T00:00:00.000Z",
+      "name": "http://g.smtper.cz/log/d/s.png",
+      "pattern": "[url:value = 'http://g.smtper.cz/log/d/s.png']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2491871-e3d7-5e93-a914-e22d5a020d7a",
+      "created": "2020-12-15T00:00:00.000Z",
+      "modified": "2020-12-15T00:00:00.000Z",
+      "name": "http://otp.greenulz.com/assets/logo.png",
+      "pattern": "[url:value = 'http://otp.greenulz.com/assets/logo.png']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9c50434-e1ca-59f0-b79e-09bbd54b9ff6",
+      "created": "2020-12-15T00:00:00.000Z",
+      "modified": "2020-12-15T00:00:00.000Z",
+      "name": "mss.dat",
+      "pattern": "[file:name = 'mss.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cb832573-dea6-561c-88e8-8d4772909883",
+      "created": "2020-12-15T00:00:00.000Z",
+      "modified": "2020-12-15T00:00:00.000Z",
+      "name": "otp.greenulz.com",
+      "pattern": "[domain-name:value = 'otp.greenulz.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--707eb0b5-c17f-5a06-acaf-5663e157c780",
+      "created": "2020-12-15T00:00:00.000Z",
+      "modified": "2020-12-15T00:00:00.000Z",
+      "name": "wscapi.dll",
+      "pattern": "[file:name = 'wscapi.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2020-12-15T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

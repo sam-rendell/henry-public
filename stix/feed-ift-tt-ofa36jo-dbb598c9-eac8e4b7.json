@@ -11,7 +11,32 @@
       "name": "Only for the curious...",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3cd96c84-2e03-58e0-bda7-99e1976e7b96" ]
+      "object_refs": [
+        "indicator--ae6dbb73-83ec-5464-bc2d-aa315bcc9036",
+        "indicator--f1b79691-4e10-56bd-94e6-d3a2a5435c43"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae6dbb73-83ec-5464-bc2d-aa315bcc9036",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "74adf2c4eb82776553837d185bae165494288747b43437fd452021a6ff6a93f0",
+      "pattern": "[file:hashes.'SHA-256' = '74adf2c4eb82776553837d185bae165494288747b43437fd452021a6ff6a93f0']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f1b79691-4e10-56bd-94e6-d3a2a5435c43",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "php2shell-reup.zip",
+      "pattern": "[file:name = 'php2shell-reup.zip']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

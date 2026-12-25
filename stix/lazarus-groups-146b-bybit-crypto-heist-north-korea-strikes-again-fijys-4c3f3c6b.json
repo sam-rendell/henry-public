@@ -12,9 +12,21 @@
       "published": "2025-03-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ed5f9736-3a7d-5c98-8fdf-50c5abd83592",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed5f9736-3a7d-5c98-8fdf-50c5abd83592",
+      "created": "2025-03-10T00:00:00.000Z",
+      "modified": "2025-03-10T00:00:00.000Z",
+      "name": "0x47666fab8bd0ac7003bce3f5c3585383f09486e2",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x47666fab8bd0ac7003bce3f5c3585383f09486e2']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-10T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

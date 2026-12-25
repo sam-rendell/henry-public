@@ -11,7 +11,18 @@
       "name": "ServiceNow Insecure Access Control To Full Admin Takeover",
       "published": "2023-06-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--984d6a89-dd55-5e4e-8986-eea7800a69b0" ]
+      "object_refs": [ "indicator--7fabf26b-ab32-500a-80ee-369be9b821a5" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7fabf26b-ab32-500a-80ee-369be9b821a5",
+      "created": "2023-06-26T00:00:00.000Z",
+      "modified": "2023-06-26T00:00:00.000Z",
+      "name": "uses.do",
+      "pattern": "[domain-name:value = 'uses.do']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-26T00:00:00.000Z"
     }
   ]
 }

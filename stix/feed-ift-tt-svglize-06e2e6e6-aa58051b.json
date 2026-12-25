@@ -11,7 +11,80 @@
       "name": "$750K stolen: The Telegram Groups&#8217; Huge Scam (Investigation)",
       "published": "2024-03-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3b48ec32-5ba1-537d-ae88-9866e69298a3" ]
+      "object_refs": [
+        "indicator--9bb4e774-3d75-5936-8dc2-b53ffb1557b6",
+        "indicator--38f86473-8a91-5593-b18e-37b6c5416a80",
+        "indicator--53ed3617-c35d-5dac-9c6d-f1de071f3b95",
+        "indicator--a0346aad-003c-5e4c-bc85-1b7f874fc002",
+        "indicator--fd3cf0e6-6639-50e6-b00e-359e0f930a3c",
+        "indicator--f230f025-ab10-5dcc-91d2-970989c5d67b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bb4e774-3d75-5936-8dc2-b53ffb1557b6",
+      "created": "2024-03-13T00:00:00.000Z",
+      "modified": "2024-03-13T00:00:00.000Z",
+      "name": "0x6051206e5252c3821ca9b47145c6c31fe3359468",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x6051206e5252c3821ca9b47145c6c31fe3359468']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38f86473-8a91-5593-b18e-37b6c5416a80",
+      "created": "2024-03-13T00:00:00.000Z",
+      "modified": "2024-03-13T00:00:00.000Z",
+      "name": "0x8e387f62f9c5988c69888ee1d122b84f69864ee4",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8e387f62f9c5988c69888ee1d122b84f69864ee4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53ed3617-c35d-5dac-9c6d-f1de071f3b95",
+      "created": "2024-03-13T00:00:00.000Z",
+      "modified": "2024-03-13T00:00:00.000Z",
+      "name": "0xa17e4bbc99f92e8996bb594a4c41aa2ac25923c3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa17e4bbc99f92e8996bb594a4c41aa2ac25923c3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0346aad-003c-5e4c-bc85-1b7f874fc002",
+      "created": "2024-03-13T00:00:00.000Z",
+      "modified": "2024-03-13T00:00:00.000Z",
+      "name": "0xf70bffb646e040d2c8e6904dec7ef8eb067dc793",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf70bffb646e040d2c8e6904dec7ef8eb067dc793']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd3cf0e6-6639-50e6-b00e-359e0f930a3c",
+      "created": "2024-03-13T00:00:00.000Z",
+      "modified": "2024-03-13T00:00:00.000Z",
+      "name": "https://t.me/NoLiquids",
+      "pattern": "[url:value = 'https://t.me/NoLiquids']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f230f025-ab10-5dcc-91d2-970989c5d67b",
+      "created": "2024-03-13T00:00:00.000Z",
+      "modified": "2024-03-13T00:00:00.000Z",
+      "name": "https://telegra.ph/Instrukciya-po-pokupke-SQD-02-04-4",
+      "pattern": "[url:value = 'https://telegra.ph/Instrukciya-po-pokupke-SQD-02-04-4']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-13T00:00:00.000Z"
     }
   ]
 }

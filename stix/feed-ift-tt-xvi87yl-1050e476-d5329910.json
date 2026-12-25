@@ -11,7 +11,92 @@
       "name": "SharkBot: a “new” generation Android banking Trojan being distributed on Google Play Store",
       "published": "2022-03-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--621c1431-7dbf-582d-b71b-65d6042da54d" ]
+      "object_refs": [
+        "indicator--09257f02-3469-5140-821b-af1ce414709d",
+        "indicator--c55eab11-7e11-57ef-afbe-ae79836b5c73",
+        "indicator--12e79510-c629-5695-ae50-a468f6275c83",
+        "indicator--1338eef8-cba5-5a00-9ab0-925cdb1bbd66",
+        "indicator--e26546ce-c917-51db-be36-ee3c97ca5157",
+        "indicator--ca468493-a7e2-58a3-b366-38257113414c",
+        "indicator--7ccecce1-f3d3-5928-987a-c3ed7a3091e1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09257f02-3469-5140-821b-af1ce414709d",
+      "created": "2022-03-03T00:00:00.000Z",
+      "modified": "2022-03-03T00:00:00.000Z",
+      "name": "185.219.221.99",
+      "pattern": "[ipv4-addr:value = '185.219.221.99']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c55eab11-7e11-57ef-afbe-ae79836b5c73",
+      "created": "2022-03-03T00:00:00.000Z",
+      "modified": "2022-03-03T00:00:00.000Z",
+      "name": "9701bef2231ecd20d52f8fd2defa4374bffc35a721e4be4519bda8f5f353e27a",
+      "pattern": "[file:hashes.'SHA-256' = '9701bef2231ecd20d52f8fd2defa4374bffc35a721e4be4519bda8f5f353e27a']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12e79510-c629-5695-ae50-a468f6275c83",
+      "created": "2022-03-03T00:00:00.000Z",
+      "modified": "2022-03-03T00:00:00.000Z",
+      "name": "a56dacc093823dc1d266d68ddfba04b2265e613dcc4b69f350873b485b9e1f1c",
+      "pattern": "[file:hashes.'SHA-256' = 'a56dacc093823dc1d266d68ddfba04b2265e613dcc4b69f350873b485b9e1f1c']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1338eef8-cba5-5a00-9ab0-925cdb1bbd66",
+      "created": "2022-03-03T00:00:00.000Z",
+      "modified": "2022-03-03T00:00:00.000Z",
+      "name": "http://statscodicefiscale.xyz/stats/",
+      "pattern": "[url:value = 'http://statscodicefiscale.xyz/stats/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e26546ce-c917-51db-be36-ee3c97ca5157",
+      "created": "2022-03-03T00:00:00.000Z",
+      "modified": "2022-03-03T00:00:00.000Z",
+      "name": "https://bit.ly/34ArUxI",
+      "pattern": "[url:value = 'https://bit.ly/34ArUxI']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca468493-a7e2-58a3-b366-38257113414c",
+      "created": "2022-03-03T00:00:00.000Z",
+      "modified": "2022-03-03T00:00:00.000Z",
+      "name": "mjayoxbvakjjouxir0z.xyz",
+      "pattern": "[domain-name:value = 'mjayoxbvakjjouxir0z.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ccecce1-f3d3-5928-987a-c3ed7a3091e1",
+      "created": "2022-03-03T00:00:00.000Z",
+      "modified": "2022-03-03T00:00:00.000Z",
+      "name": "n3bvakjjouxir0zkzmd.xyz",
+      "pattern": "[domain-name:value = 'n3bvakjjouxir0zkzmd.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-03T00:00:00.000Z"
     }
   ]
 }

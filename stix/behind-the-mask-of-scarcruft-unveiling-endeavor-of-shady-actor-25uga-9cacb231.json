@@ -13,8 +13,12 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--c334b2c1-0bba-5753-9ffd-8d211ec6488e",
+        "indicator--0cdaa20e-ef43-52be-aa0c-97c147174ed3",
+        "indicator--dcde7758-efd6-5444-b95f-63a6d5ada3db",
         "indicator--5408e7d1-89b0-554a-b161-633a340a5fcb",
         "indicator--4a637054-9d81-53d6-978d-8cc5985abb01",
+        "indicator--1cdb5660-e7e4-5784-a0a2-1271d0cc3ea3",
+        "indicator--36251fdb-952e-538b-ba7b-415cf5121abb",
         "indicator--a8f047ee-abbb-5018-b77f-6852b391c38f",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
@@ -27,6 +31,28 @@
       "modified": "2019-10-28T00:00:00.000Z",
       "name": "34.13.42.35",
       "pattern": "[ipv4-addr:value = '34.13.42.35']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0cdaa20e-ef43-52be-aa0c-97c147174ed3",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "Detail.hwp",
+      "pattern": "[file:name = 'Detail.hwp']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcde7758-efd6-5444-b95f-63a6d5ada3db",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "http://update.drp.su/drpdump.exe",
+      "pattern": "[url:value = 'http://update.drp.su/drpdump.exe']",
       "pattern_type": "stix",
       "valid_from": "2019-10-28T00:00:00.000Z"
     },
@@ -49,6 +75,28 @@
       "modified": "2019-10-28T00:00:00.000Z",
       "name": "lotusprintgroup.com",
       "pattern": "[domain-name:value = 'lotusprintgroup.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1cdb5660-e7e4-5784-a0a2-1271d0cc3ea3",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "report.hwp",
+      "pattern": "[file:name = 'report.hwp']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36251fdb-952e-538b-ba7b-415cf5121abb",
+      "created": "2019-10-28T00:00:00.000Z",
+      "modified": "2019-10-28T00:00:00.000Z",
+      "name": "update.drp.su",
+      "pattern": "[domain-name:value = 'update.drp.su']",
       "pattern_type": "stix",
       "valid_from": "2019-10-28T00:00:00.000Z"
     },

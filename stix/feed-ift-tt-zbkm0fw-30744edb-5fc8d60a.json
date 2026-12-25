@@ -11,7 +11,18 @@
       "name": "Magento PolyShell: Unauthenticated File Upload to RCE (APSB25-94)",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2070f3b0-8f68-550d-b763-43fd12e7b0f9" ]
+      "object_refs": [ "indicator--536c03aa-1b8d-5722-b56a-6d73c3aee5d5" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--536c03aa-1b8d-5722-b56a-6d73c3aee5d5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "some_file.php",
+      "pattern": "[file:name = 'some_file.php']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

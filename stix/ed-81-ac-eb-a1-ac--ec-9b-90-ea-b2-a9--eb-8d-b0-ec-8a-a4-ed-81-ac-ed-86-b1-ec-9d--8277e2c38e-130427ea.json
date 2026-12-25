@@ -12,20 +12,39 @@
       "published": "2023-06-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a373a126-5b4a-579b-abbe-f684b374eede",
         "indicator--5e6c94c8-6e06-50ef-a433-a6e84767c6c1",
         "indicator--ba4423af-950d-5044-8866-96849e4b434b",
         "indicator--a605c409-be46-5c8c-94de-170c616cc14f",
+        "indicator--480ee155-5a30-5238-a3d0-cabe06c72f58",
         "indicator--404edebf-3c53-5d10-a7c2-298402ab8cfe",
         "indicator--5bc02bde-f355-5a36-9f66-3a772c318f1a",
         "indicator--ec81c698-dbfc-5238-b68b-f64f7d6377f3",
+        "indicator--e8ae8928-a86f-56de-9dda-6016ba4bd012",
         "indicator--d872226a-7e3b-5272-bd77-6748d9354ba1",
         "indicator--634a91ed-c9d0-50d7-8b55-69446078fc73",
+        "indicator--a31b160b-c532-5153-98c3-72d639dc6f9e",
+        "indicator--9a449c38-40f6-5ddb-b76f-6344b7da3e52",
+        "indicator--f5e565ee-3c39-5873-be13-a52247100588",
         "indicator--185b3443-03b3-5e2f-a2a6-8667aea9c961",
+        "indicator--5f666d17-68bb-5393-ab2a-ecffde93eb31",
         "indicator--45093cd9-a7af-55cc-8758-15c985814ac8",
+        "indicator--26c1e954-592a-59cf-b6e5-a44fb94bd7c9",
         "indicator--510528bb-0b28-5bde-aec8-8a0854951563",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a373a126-5b4a-579b-abbe-f684b374eede",
+      "created": "2023-06-28T00:00:00.000Z",
+      "modified": "2023-06-28T00:00:00.000Z",
+      "name": "23.bat",
+      "pattern": "[file:name = '23.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-28T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -57,6 +76,17 @@
       "modified": "2023-06-28T00:00:00.000Z",
       "name": "b6d11017e02e7d569cfe203eda25f3aa",
       "pattern": "[file:hashes.MD5 = 'b6d11017e02e7d569cfe203eda25f3aa']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--480ee155-5a30-5238-a3d0-cabe06c72f58",
+      "created": "2023-06-28T00:00:00.000Z",
+      "modified": "2023-06-28T00:00:00.000Z",
+      "name": "cm.msi",
+      "pattern": "[file:name = 'cm.msi']",
       "pattern_type": "stix",
       "valid_from": "2023-06-28T00:00:00.000Z"
     },
@@ -96,6 +126,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--e8ae8928-a86f-56de-9dda-6016ba4bd012",
+      "created": "2023-06-28T00:00:00.000Z",
+      "modified": "2023-06-28T00:00:00.000Z",
+      "name": "hp_aux_multirdp.dll",
+      "pattern": "[file:name = 'hp_aux_multirdp.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--d872226a-7e3b-5272-bd77-6748d9354ba1",
       "created": "2023-06-28T00:00:00.000Z",
       "modified": "2023-06-28T00:00:00.000Z",
@@ -118,6 +159,39 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--a31b160b-c532-5153-98c3-72d639dc6f9e",
+      "created": "2023-06-28T00:00:00.000Z",
+      "modified": "2023-06-28T00:00:00.000Z",
+      "name": "http://getara1.mygamesonline.org/http://okas.kr/gnuboard4/23.bat",
+      "pattern": "[url:value = 'http://getara1.mygamesonline.org/http://okas.kr/gnuboard4/23.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a449c38-40f6-5ddb-b76f-6344b7da3e52",
+      "created": "2023-06-28T00:00:00.000Z",
+      "modified": "2023-06-28T00:00:00.000Z",
+      "name": "http://okas.kr/gnuboard4/23.bat",
+      "pattern": "[url:value = 'http://okas.kr/gnuboard4/23.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5e565ee-3c39-5873-be13-a52247100588",
+      "created": "2023-06-28T00:00:00.000Z",
+      "modified": "2023-06-28T00:00:00.000Z",
+      "name": "http://okas.kr/gnuboard4/ngsvc.dat",
+      "pattern": "[url:value = 'http://okas.kr/gnuboard4/ngsvc.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--185b3443-03b3-5e2f-a2a6-8667aea9c961",
       "created": "2023-06-28T00:00:00.000Z",
       "modified": "2023-06-28T00:00:00.000Z",
@@ -129,11 +203,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--5f666d17-68bb-5393-ab2a-ecffde93eb31",
+      "created": "2023-06-28T00:00:00.000Z",
+      "modified": "2023-06-28T00:00:00.000Z",
+      "name": "http://pikaros2.r-e.kr/https://bigfile.mail.naver.com/download?fid=lekqm6cmwzu9hqujfovzfq2lfamjkogzkqgrkoewkoeqkabjkxmlkaulfqula3ydaxgrp63cm4u9mopvmqbmpxm/kzk0kzewkxbmfqvxp2==",
+      "pattern": "[url:value = 'http://pikaros2.r-e.kr/https://bigfile.mail.naver.com/download?fid=lekqm6cmwzu9hqujfovzfq2lfamjkogzkqgrkoewkoeqkabjkxmlkaulfqula3ydaxgrp63cm4u9mopvmqbmpxm/kzk0kzewkxbmfqvxp2==']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--45093cd9-a7af-55cc-8758-15c985814ac8",
       "created": "2023-06-28T00:00:00.000Z",
       "modified": "2023-06-28T00:00:00.000Z",
       "name": "https://bigfile.mail.naver.com/download?fid=lekqm6cmwzu9hqujfovzfq2lfamjkogzkqgrkoewkoeqkabjkxmlkaulfqula3ydaxgrp63cm4u9mopvmqbmpxm/kzk0kzewkxbmfqvxp2==",
       "pattern": "[url:value = 'https://bigfile.mail.naver.com/download?fid=lekqm6cmwzu9hqujfovzfq2lfamjkogzkqgrkoewkoeqkabjkxmlkaulfqula3ydaxgrp63cm4u9mopvmqbmpxm/kzk0kzewkxbmfqvxp2==']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26c1e954-592a-59cf-b6e5-a44fb94bd7c9",
+      "created": "2023-06-28T00:00:00.000Z",
+      "modified": "2023-06-28T00:00:00.000Z",
+      "name": "ngsvc.dat",
+      "pattern": "[file:name = 'ngsvc.dat']",
       "pattern_type": "stix",
       "valid_from": "2023-06-28T00:00:00.000Z"
     },

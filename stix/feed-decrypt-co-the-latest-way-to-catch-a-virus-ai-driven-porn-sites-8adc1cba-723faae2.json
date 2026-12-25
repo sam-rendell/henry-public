@@ -11,7 +11,44 @@
       "name": "The Latest Way to Catch a Virus: AI-Driven Porn Sites",
       "published": "2024-10-09T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0840103b-1690-5be0-ac2e-0b2551b47a10" ]
+      "object_refs": [
+        "indicator--2d63f015-c23d-5f2d-8487-ade6d0fd3b8b",
+        "indicator--f469e494-0fe5-5fed-872c-d592bc18daf4",
+        "indicator--ef0ec3c4-9451-55d7-8f51-7a02c8f82e22"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d63f015-c23d-5f2d-8487-ade6d0fd3b8b",
+      "created": "2024-10-09T00:00:00.000Z",
+      "modified": "2024-10-09T00:00:00.000Z",
+      "name": "ai-nude.cloud",
+      "pattern": "[domain-name:value = 'ai-nude.cloud']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f469e494-0fe5-5fed-872c-d592bc18daf4",
+      "created": "2024-10-09T00:00:00.000Z",
+      "modified": "2024-10-09T00:00:00.000Z",
+      "name": "easynude.website",
+      "pattern": "[domain-name:value = 'easynude.website']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef0ec3c4-9451-55d7-8f51-7a02c8f82e22",
+      "created": "2024-10-09T00:00:00.000Z",
+      "modified": "2024-10-09T00:00:00.000Z",
+      "name": "nude-ai.pro",
+      "pattern": "[domain-name:value = 'nude-ai.pro']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-09T00:00:00.000Z"
     }
   ]
 }

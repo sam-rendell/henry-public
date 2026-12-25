@@ -11,7 +11,56 @@
       "name": "SharkTeam: Analysis of the AzukiDAO Attack Incident",
       "published": "2023-07-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--36c5082b-61f9-5b55-a640-8097717bdb6d" ]
+      "object_refs": [
+        "indicator--64f2e11b-e476-5969-87a9-a787462c3ffe",
+        "indicator--f194414d-984c-54b5-8abe-bf6070f3b3e0",
+        "indicator--e98b85fc-9a18-5787-a73a-bea7cdedcf11",
+        "indicator--8e772250-a450-5add-9038-09b900a8f91e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--64f2e11b-e476-5969-87a9-a787462c3ffe",
+      "created": "2023-07-06T00:00:00.000Z",
+      "modified": "2023-07-06T00:00:00.000Z",
+      "name": "0x6233c9315dd3b6a6fcc7d653f4dca6c263e684a76b4ad3d93595e3b8e8714d34",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x6233c9315dd3b6a6fcc7d653f4dca6c263e684a76b4ad3d93595e3b8e8714d34']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f194414d-984c-54b5-8abe-bf6070f3b3e0",
+      "created": "2023-07-06T00:00:00.000Z",
+      "modified": "2023-07-06T00:00:00.000Z",
+      "name": "0x8189afbe7b0e81dae735ef027cd31371b3974feb",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8189afbe7b0e81dae735ef027cd31371b3974feb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e98b85fc-9a18-5787-a73a-bea7cdedcf11",
+      "created": "2023-07-06T00:00:00.000Z",
+      "modified": "2023-07-06T00:00:00.000Z",
+      "name": "0x85d231c204b82915c909a05847cca8557164c75e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x85d231c204b82915c909a05847cca8557164c75e']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8e772250-a450-5add-9038-09b900a8f91e",
+      "created": "2023-07-06T00:00:00.000Z",
+      "modified": "2023-07-06T00:00:00.000Z",
+      "name": "0x8eadc7cc0a77594e3fa999e80e1ccb7f4e1c04e0",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x8eadc7cc0a77594e3fa999e80e1ccb7f4e1c04e0']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-06T00:00:00.000Z"
     }
   ]
 }

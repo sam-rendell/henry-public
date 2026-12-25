@@ -20,6 +20,7 @@
         "indicator--19953649-790f-5c38-b93b-cfe4f706c42f",
         "indicator--0da2850f-444f-5e8a-86ad-debf96ee1c6d",
         "indicator--0f9fbe1c-3971-594d-8732-0f33c7699c05",
+        "indicator--bec7a020-ec16-5bf2-b307-f23289850d72",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -108,6 +109,17 @@
       "modified": "2023-06-14T00:00:00.000Z",
       "name": "miracle.designsoup.co.kr",
       "pattern": "[domain-name:value = 'miracle.designsoup.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bec7a020-ec16-5bf2-b307-f23289850d72",
+      "created": "2023-06-14T00:00:00.000Z",
+      "modified": "2023-06-14T00:00:00.000Z",
+      "name": "~WRD0000.tmp",
+      "pattern": "[file:name = '~WRD0000.tmp']",
       "pattern_type": "stix",
       "valid_from": "2023-06-14T00:00:00.000Z"
     },

@@ -11,7 +11,92 @@
       "name": "Inside Gunra RaaS: From Affiliate Recruitment on the Dark Web to Full Technical Dissection of their Locker",
       "published": "2026-02-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e1fecf51-5078-553f-b6cc-f6693890b9b5" ]
+      "object_refs": [
+        "indicator--30d358b2-d139-5896-b2be-52a4e45dc93c",
+        "indicator--53ba4146-e59c-5088-b284-c6b6e11cb662",
+        "indicator--2b2c37c9-110a-5383-9b55-20ea2ede67fd",
+        "indicator--4a7520fc-f99e-5383-8b6e-dd0165e88f40",
+        "indicator--ce127484-a935-5794-9f86-df6bb38390e3",
+        "indicator--f39ac419-c2d9-527b-a81c-2485d7e4054d",
+        "indicator--f8b5ad1d-5b33-52b4-b7b0-103f72858628"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30d358b2-d139-5896-b2be-52a4e45dc93c",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": ".ENCRT",
+      "pattern": "[file:name = '.ENCRT']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53ba4146-e59c-5088-b284-c6b6e11cb662",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": ".keystore",
+      "pattern": "[file:name = '.keystore']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b2c37c9-110a-5383-9b55-20ea2ede67fd",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "25c8cb27947042de89d634b3e260e614e5b1425a89494fa4e4295bcabfa8ee48",
+      "pattern": "[file:hashes.'SHA-256' = '25c8cb27947042de89d634b3e260e614e5b1425a89494fa4e4295bcabfa8ee48']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a7520fc-f99e-5383-8b6e-dd0165e88f40",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "75e5621756e9d19efeac2bcbb2ac4711fb85243c03b0a19c05b18e31a780691e",
+      "pattern": "[file:hashes.'SHA-256' = '75e5621756e9d19efeac2bcbb2ac4711fb85243c03b0a19c05b18e31a780691e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce127484-a935-5794-9f86-df6bb38390e3",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "R3adm3.txt",
+      "pattern": "[file:name = 'R3adm3.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f39ac419-c2d9-527b-a81c-2485d7e4054d",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "e57b130718373f6ba9b37f39ca1d7e3d",
+      "pattern": "[file:hashes.MD5 = 'e57b130718373f6ba9b37f39ca1d7e3d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8b5ad1d-5b33-52b4-b7b0-103f72858628",
+      "created": "2026-02-11T00:00:00.000Z",
+      "modified": "2026-02-11T00:00:00.000Z",
+      "name": "http://nsnhzysbntsqdwpys6mhml33muccsvterxewh5rkbmcab7bg2ttevjqd.onion",
+      "pattern": "[url:value = 'http://nsnhzysbntsqdwpys6mhml33muccsvterxewh5rkbmcab7bg2ttevjqd.onion']",
+      "pattern_type": "stix",
+      "valid_from": "2026-02-11T00:00:00.000Z"
     }
   ]
 }

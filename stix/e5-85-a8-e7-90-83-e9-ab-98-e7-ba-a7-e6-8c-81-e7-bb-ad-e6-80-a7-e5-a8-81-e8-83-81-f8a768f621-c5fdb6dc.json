@@ -12,11 +12,71 @@
       "published": "2019-01-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--49df07eb-894c-55f0-b62d-f80c8af9ce3f",
+        "indicator--bd4d9e9c-0997-5abc-8d09-591288039b13",
+        "indicator--3c2276cb-71c4-5ea3-a9a1-6a2a16f5444d",
+        "indicator--ab2bd38d-c28e-5341-a3e5-740ca39e5209",
+        "indicator--2bf3b21c-94c8-56eb-882a-3f1f27ea81ac",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49df07eb-894c-55f0-b62d-f80c8af9ce3f",
+      "created": "2019-01-02T00:00:00.000Z",
+      "modified": "2019-01-02T00:00:00.000Z",
+      "name": "Dbghelp.dll",
+      "pattern": "[file:name = 'Dbghelp.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd4d9e9c-0997-5abc-8d09-591288039b13",
+      "created": "2019-01-02T00:00:00.000Z",
+      "modified": "2019-01-02T00:00:00.000Z",
+      "name": "goopdate.dll",
+      "pattern": "[file:name = 'goopdate.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c2276cb-71c4-5ea3-a9a1-6a2a16f5444d",
+      "created": "2019-01-02T00:00:00.000Z",
+      "modified": "2019-01-02T00:00:00.000Z",
+      "name": "mcvsocfg.dll",
+      "pattern": "[file:name = 'mcvsocfg.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab2bd38d-c28e-5341-a3e5-740ca39e5209",
+      "created": "2019-01-02T00:00:00.000Z",
+      "modified": "2019-01-02T00:00:00.000Z",
+      "name": "uxtheme.dll",
+      "pattern": "[file:name = 'uxtheme.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2bf3b21c-94c8-56eb-882a-3f1f27ea81ac",
+      "created": "2019-01-02T00:00:00.000Z",
+      "modified": "2019-01-02T00:00:00.000Z",
+      "name": "wwlib.dll",
+      "pattern": "[file:name = 'wwlib.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-01-02T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

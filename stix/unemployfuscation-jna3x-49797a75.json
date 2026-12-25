@@ -12,8 +12,68 @@
       "published": "2025-07-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--5b265837-3afa-5f7e-a037-9915b9f431cc",
+        "indicator--959729d0-5756-518e-9fc9-f1bb7758c67d",
+        "indicator--5ff85022-67a4-531b-8e8b-84b1e73af7f6",
+        "indicator--4fead625-cd8b-5903-9fb0-a249e03f7893",
+        "indicator--cdd42bde-c606-57bd-ab0d-519cbd492d35",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b265837-3afa-5f7e-a037-9915b9f431cc",
+      "created": "2025-07-04T00:00:00.000Z",
+      "modified": "2025-07-04T00:00:00.000Z",
+      "name": "9ecffe5d6eb2255177e1d503abb374f314f384a3378121c81f41e3bf7bf3a343",
+      "pattern": "[file:hashes.'SHA-256' = '9ecffe5d6eb2255177e1d503abb374f314f384a3378121c81f41e3bf7bf3a343']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--959729d0-5756-518e-9fc9-f1bb7758c67d",
+      "created": "2025-07-04T00:00:00.000Z",
+      "modified": "2025-07-04T00:00:00.000Z",
+      "name": "b3bed53b9e5cefd52a5485d5acb89ce5a3909f1eb0065de0bd8ad5ecf7d33fbd",
+      "pattern": "[file:hashes.'SHA-256' = 'b3bed53b9e5cefd52a5485d5acb89ce5a3909f1eb0065de0bd8ad5ecf7d33fbd']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ff85022-67a4-531b-8e8b-84b1e73af7f6",
+      "created": "2025-07-04T00:00:00.000Z",
+      "modified": "2025-07-04T00:00:00.000Z",
+      "name": "blog.grumpygoose.io",
+      "pattern": "[domain-name:value = 'blog.grumpygoose.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fead625-cd8b-5903-9fb0-a249e03f7893",
+      "created": "2025-07-04T00:00:00.000Z",
+      "modified": "2025-07-04T00:00:00.000Z",
+      "name": "de66a33bfceaabf46ba4ddbebefb8beb",
+      "pattern": "[file:hashes.MD5 = 'de66a33bfceaabf46ba4ddbebefb8beb']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cdd42bde-c606-57bd-ab0d-519cbd492d35",
+      "created": "2025-07-04T00:00:00.000Z",
+      "modified": "2025-07-04T00:00:00.000Z",
+      "name": "https://blog.grumpygoose.io",
+      "pattern": "[url:value = 'https://blog.grumpygoose.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-04T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

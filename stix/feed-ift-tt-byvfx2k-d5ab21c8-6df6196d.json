@@ -11,7 +11,44 @@
       "name": "Fake Windows Update and BSOD Alerts Used in a Tech Support Scam",
       "published": "2026-01-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--24894efd-79e0-5b6a-80cf-9fd4e7e019ef" ]
+      "object_refs": [
+        "indicator--432b62ce-791a-5ccc-aebf-82487dce4092",
+        "indicator--96f9a33c-fd88-54f5-8594-d2b9695f7fc6",
+        "indicator--121baa59-4e04-57be-b206-3b038aa87770"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--432b62ce-791a-5ccc-aebf-82487dce4092",
+      "created": "2026-01-08T00:00:00.000Z",
+      "modified": "2026-01-08T00:00:00.000Z",
+      "name": "64.190.76.4",
+      "pattern": "[ipv4-addr:value = '64.190.76.4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96f9a33c-fd88-54f5-8594-d2b9695f7fc6",
+      "created": "2026-01-08T00:00:00.000Z",
+      "modified": "2026-01-08T00:00:00.000Z",
+      "name": "a.my.id",
+      "pattern": "[domain-name:value = 'a.my.id']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--121baa59-4e04-57be-b206-3b038aa87770",
+      "created": "2026-01-08T00:00:00.000Z",
+      "modified": "2026-01-08T00:00:00.000Z",
+      "name": "https://www.acrossthesea.it/?75k3n4",
+      "pattern": "[url:value = 'https://www.acrossthesea.it/?75k3n4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-01-08T00:00:00.000Z"
     }
   ]
 }

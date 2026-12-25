@@ -11,7 +11,18 @@
       "name": "CVE-2026-102489: Zammad Session Leak to RCE",
       "published": "2026-10-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--16d1047f-6247-5e89-8329-06ea213cc1a4" ]
+      "object_refs": [ "indicator--c911ab33-b038-5298-a2c3-f7f347b44285" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c911ab33-b038-5298-a2c3-f7f347b44285",
+      "created": "2026-10-07T00:00:00.000Z",
+      "modified": "2026-10-07T00:00:00.000Z",
+      "name": "when.run",
+      "pattern": "[domain-name:value = 'when.run']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-07T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,92 @@
       "name": "We Spent $20 To Achieve RCE And Accidentally Became The Admins Of .MOBI",
       "published": "2024-09-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--94609e35-e572-583f-aa75-c286afa595c1" ]
+      "object_refs": [
+        "indicator--888b15f9-79fc-553d-bd67-a996a82a6428",
+        "indicator--82c2f467-ef26-5341-ace7-d6efaa355f39",
+        "indicator--d755e53b-95c7-515b-bda3-46e79cb363b4",
+        "indicator--bde05fe4-9748-5404-89ea-3edcc7b443cf",
+        "indicator--f0cac890-dce4-5d52-84c2-5a971e375bb9",
+        "indicator--b2d55862-8f9f-56f4-b3e3-b3087de67b94",
+        "indicator--ddd9b1ff-f1c4-5b57-9a26-ccf7d8b7f64d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--888b15f9-79fc-553d-bd67-a996a82a6428",
+      "created": "2024-09-11T00:00:00.000Z",
+      "modified": "2024-09-11T00:00:00.000Z",
+      "name": "any.mobi",
+      "pattern": "[domain-name:value = 'any.mobi']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82c2f467-ef26-5341-ace7-d6efaa355f39",
+      "created": "2024-09-11T00:00:00.000Z",
+      "modified": "2024-09-11T00:00:00.000Z",
+      "name": "current.mobi",
+      "pattern": "[domain-name:value = 'current.mobi']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d755e53b-95c7-515b-bda3-46e79cb363b4",
+      "created": "2024-09-11T00:00:00.000Z",
+      "modified": "2024-09-11T00:00:00.000Z",
+      "name": "entire.mobi",
+      "pattern": "[domain-name:value = 'entire.mobi']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bde05fe4-9748-5404-89ea-3edcc7b443cf",
+      "created": "2024-09-11T00:00:00.000Z",
+      "modified": "2024-09-11T00:00:00.000Z",
+      "name": "for.mobi",
+      "pattern": "[domain-name:value = 'for.mobi']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0cac890-dce4-5d52-84c2-5a971e375bb9",
+      "created": "2024-09-11T00:00:00.000Z",
+      "modified": "2024-09-11T00:00:00.000Z",
+      "name": "new.mobi",
+      "pattern": "[domain-name:value = 'new.mobi']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2d55862-8f9f-56f4-b3e3-b3087de67b94",
+      "created": "2024-09-11T00:00:00.000Z",
+      "modified": "2024-09-11T00:00:00.000Z",
+      "name": "other.gov",
+      "pattern": "[domain-name:value = 'other.gov']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddd9b1ff-f1c4-5b57-9a26-ccf7d8b7f64d",
+      "created": "2024-09-11T00:00:00.000Z",
+      "modified": "2024-09-11T00:00:00.000Z",
+      "name": "with.gov",
+      "pattern": "[domain-name:value = 'with.gov']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-11T00:00:00.000Z"
     }
   ]
 }

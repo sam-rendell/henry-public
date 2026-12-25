@@ -11,7 +11,104 @@
       "name": "New .NET Malware “WhiteSnake” Targets Python Developers, Uses Tor for C&C Communication",
       "published": "2023-04-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--de4de83b-9177-5038-b314-f55e4b537c14" ]
+      "object_refs": [
+        "indicator--3a512e13-140c-50e4-bcfa-ae35c1bb6a87",
+        "indicator--d579c74d-041d-581a-88fc-5c9d2972b8bd",
+        "indicator--ca7e17ab-cb1f-50bd-a0b9-9735e7e36d7b",
+        "indicator--8cd3ffcf-3c24-585b-a21b-1284429ea939",
+        "indicator--c8d707f3-0fb7-5e55-a893-1fbf5b97171e",
+        "indicator--2aacdb01-80bd-5f42-bb68-a7997f05d848",
+        "indicator--1759e434-dc91-5a10-ad7d-01e67461f047",
+        "indicator--b0eafcbb-9a9a-583c-b08a-36167b1252c3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a512e13-140c-50e4-bcfa-ae35c1bb6a87",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "cookies.sqlite",
+      "pattern": "[file:name = 'cookies.sqlite']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d579c74d-041d-581a-88fc-5c9d2972b8bd",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "exodus.conf.json",
+      "pattern": "[file:name = 'exodus.conf.json']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ca7e17ab-cb1f-50bd-a0b9-9735e7e36d7b",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "https://api.telegram.org/bot6003786791:AAGBP7Kr5UNFj3_RBmspykT4E01xYv3Lk3Y/sendDocument?chat_id=615133582&caption=Default",
+      "pattern": "[url:value = 'https://api.telegram.org/bot6003786791:AAGBP7Kr5UNFj3_RBmspykT4E01xYv3Lk3Y/sendDocument?chat_id=615133582&caption=Default']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8cd3ffcf-3c24-585b-a21b-1284429ea939",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "https://api.telegram.org/bot6209822134:AAEHrtHFcGSwPxreBCCquU4vzJrpFtyg2kA/sendDocument?chat_id=-1001529292045&caption=Linux",
+      "pattern": "[url:value = 'https://api.telegram.org/bot6209822134:AAEHrtHFcGSwPxreBCCquU4vzJrpFtyg2kA/sendDocument?chat_id=-1001529292045&caption=Linux']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c8d707f3-0fb7-5e55-a893-1fbf5b97171e",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "keys4.db",
+      "pattern": "[file:name = 'keys4.db']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2aacdb01-80bd-5f42-bb68-a7997f05d848",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "logins.json",
+      "pattern": "[file:name = 'logins.json']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1759e434-dc91-5a10-ad7d-01e67461f047",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "prefs.js",
+      "pattern": "[file:name = 'prefs.js']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0eafcbb-9a9a-583c-b08a-36167b1252c3",
+      "created": "2023-04-24T00:00:00.000Z",
+      "modified": "2023-04-24T00:00:00.000Z",
+      "name": "system.json",
+      "pattern": "[file:name = 'system.json']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-24T00:00:00.000Z"
     }
   ]
 }

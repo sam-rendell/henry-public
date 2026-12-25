@@ -12,10 +12,53 @@
       "published": "2024-08-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--5239ca47-5255-5e87-8bb3-bba9cc0d75f6",
+        "indicator--a6db126a-3e3d-5bb0-b888-c7889e7358a2",
+        "indicator--bc66aeb9-adcf-52ec-80d1-fd5c041c3fe8",
         "indicator--9617095e-ce7c-5275-a6d3-108c53c61379",
         "indicator--24752377-a6a6-5635-a78a-8b96118f6c86",
+        "indicator--f6909748-a420-5dcd-8802-66ef77805fc7",
+        "indicator--6d58c872-6e19-51e8-8072-669e54f704dd",
+        "indicator--4f9e3db3-4b3e-58e7-a5cf-3ff1fe7dfc91",
+        "indicator--55cd6932-35e4-5a02-9aa9-5a4cf7c3afcc",
+        "indicator--70773fb5-0c3c-5a96-98fa-e3cf6462755b",
+        "indicator--a2187a0f-ab0e-5434-b7aa-b81c8946a051",
+        "indicator--2dd2fabb-bdd0-59d9-823b-f86fd9b67984",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5239ca47-5255-5e87-8bb3-bba9cc0d75f6",
+      "created": "2024-08-08T00:00:00.000Z",
+      "modified": "2024-08-08T00:00:00.000Z",
+      "name": "0808710ecfdb1fb2274209853a256b82",
+      "pattern": "[file:hashes.MD5 = '0808710ecfdb1fb2274209853a256b82']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6db126a-3e3d-5bb0-b888-c7889e7358a2",
+      "created": "2024-08-08T00:00:00.000Z",
+      "modified": "2024-08-08T00:00:00.000Z",
+      "name": "0aea7e23c016a2bb0b48c1779044b285",
+      "pattern": "[file:hashes.MD5 = '0aea7e23c016a2bb0b48c1779044b285']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc66aeb9-adcf-52ec-80d1-fd5c041c3fe8",
+      "created": "2024-08-08T00:00:00.000Z",
+      "modified": "2024-08-08T00:00:00.000Z",
+      "name": "0c8b71f04eadf4c6c6dcadb2ed47b63a",
+      "pattern": "[file:hashes.MD5 = '0c8b71f04eadf4c6c6dcadb2ed47b63a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-08T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -36,6 +79,83 @@
       "modified": "2024-08-08T00:00:00.000Z",
       "name": "1bb62f16635e0bcaf7b4ac2c27ceac71",
       "pattern": "[file:hashes.MD5 = '1bb62f16635e0bcaf7b4ac2c27ceac71']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6909748-a420-5dcd-8802-66ef77805fc7",
+      "created": "2024-08-08T00:00:00.000Z",
+      "modified": "2024-08-08T00:00:00.000Z",
+      "name": "amazing.cab",
+      "pattern": "[domain-name:value = 'amazing.cab']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d58c872-6e19-51e8-8072-669e54f704dd",
+      "created": "2024-08-08T00:00:00.000Z",
+      "modified": "2024-08-08T00:00:00.000Z",
+      "name": "http://159.100.13.216:5566/",
+      "pattern": "[url:value = 'http://159.100.13.216:5566/']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f9e3db3-4b3e-58e7-a5cf-3ff1fe7dfc91",
+      "created": "2024-08-08T00:00:00.000Z",
+      "modified": "2024-08-08T00:00:00.000Z",
+      "name": "http://159.100.13.216:5566/http://216.107.137.73:6516/http://27.255.80.162/bbs/leop/leon.php?id=0",
+      "pattern": "[url:value = 'http://159.100.13.216:5566/http://216.107.137.73:6516/http://27.255.80.162/bbs/leop/leon.php?id=0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55cd6932-35e4-5a02-9aa9-5a4cf7c3afcc",
+      "created": "2024-08-08T00:00:00.000Z",
+      "modified": "2024-08-08T00:00:00.000Z",
+      "name": "http://216.107.137.73:6516/",
+      "pattern": "[url:value = 'http://216.107.137.73:6516/']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--70773fb5-0c3c-5a96-98fa-e3cf6462755b",
+      "created": "2024-08-08T00:00:00.000Z",
+      "modified": "2024-08-08T00:00:00.000Z",
+      "name": "http://27.255.80.162/bbs/leop/leon.php?id=0",
+      "pattern": "[url:value = 'http://27.255.80.162/bbs/leop/leon.php?id=0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2187a0f-ab0e-5434-b7aa-b81c8946a051",
+      "created": "2024-08-08T00:00:00.000Z",
+      "modified": "2024-08-08T00:00:00.000Z",
+      "name": "http://27.255.80.162/bbs/leop/leon.php?id=1",
+      "pattern": "[url:value = 'http://27.255.80.162/bbs/leop/leon.php?id=1']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2dd2fabb-bdd0-59d9-823b-f86fd9b67984",
+      "created": "2024-08-08T00:00:00.000Z",
+      "modified": "2024-08-08T00:00:00.000Z",
+      "name": "http://79.133.56.173:6626/",
+      "pattern": "[url:value = 'http://79.133.56.173:6626/']",
       "pattern_type": "stix",
       "valid_from": "2024-08-08T00:00:00.000Z"
     },

@@ -12,8 +12,32 @@
       "published": "2025-03-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--2b37e9c4-917d-576d-a20d-b9a796661a01",
+        "indicator--9d07b37a-28eb-5e38-b297-049d93a4c3e7",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b37e9c4-917d-576d-a20d-b9a796661a01",
+      "created": "2025-03-06T00:00:00.000Z",
+      "modified": "2025-03-06T00:00:00.000Z",
+      "name": "https://msft.it/6019qHZqx",
+      "pattern": "[url:value = 'https://msft.it/6019qHZqx']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d07b37a-28eb-5e38-b297-049d93a4c3e7",
+      "created": "2025-03-06T00:00:00.000Z",
+      "modified": "2025-03-06T00:00:00.000Z",
+      "name": "msft.it",
+      "pattern": "[domain-name:value = 'msft.it']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-06T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -29,6 +29,7 @@
         "indicator--845ac760-c0ac-571d-aaba-c5314a35b839",
         "indicator--182776d1-7621-5970-9b2d-affca1f55803",
         "indicator--482024b1-a6af-5269-8c28-703d1d1555f3",
+        "indicator--0a397a4f-083e-5ffb-b753-71ce4ec7ede5",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -216,6 +217,17 @@
       "modified": "2021-12-30T00:00:00.000Z",
       "name": "e8bef41ed7d0704d9206880ee0f30b5ecf30f204",
       "pattern": "[file:hashes.'SHA-1' = 'e8bef41ed7d0704d9206880ee0f30b5ecf30f204']",
+      "pattern_type": "stix",
+      "valid_from": "2021-12-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a397a4f-083e-5ffb-b753-71ce4ec7ede5",
+      "created": "2021-12-30T00:00:00.000Z",
+      "modified": "2021-12-30T00:00:00.000Z",
+      "name": "iexplorer.exe",
+      "pattern": "[file:name = 'iexplorer.exe']",
       "pattern_type": "stix",
       "valid_from": "2021-12-30T00:00:00.000Z"
     },

@@ -15,8 +15,15 @@
         "indicator--764d0c55-dbf9-50af-8401-21e9b0b0053f",
         "indicator--c381d3ab-4161-5800-bd0d-5a6aced51520",
         "indicator--2eecb70b-1899-580a-94b8-07ffbd102573",
+        "indicator--0db0bfe6-3fdb-5de7-bb60-59816e076c65",
+        "indicator--10eefdd1-1204-5336-902d-b9a930b1bad3",
+        "indicator--76c9cf57-0f8f-583a-b122-15795a64bf87",
+        "indicator--37756fd4-0d4d-5910-bdb0-7ea48115d034",
+        "indicator--3c7e9674-7f19-527d-842b-2e9629ab31c3",
         "indicator--038f85c5-318a-5e22-82d2-d7ab6c815a47",
         "indicator--b4919c29-c678-59ac-8a38-22e589827be3",
+        "indicator--af4a000e-923a-515e-a42a-762f1bf8d731",
+        "indicator--0ce4fdfd-ec56-5ff3-817f-d53ba8b62969",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -57,6 +64,61 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--0db0bfe6-3fdb-5de7-bb60-59816e076c65",
+      "created": "2023-05-17T00:00:00.000Z",
+      "modified": "2023-05-17T00:00:00.000Z",
+      "name": "722949710663062c0ffa71036004cb9aebf1a52d0af917ec37ebf0b32f6bd5e1",
+      "pattern": "[file:hashes.'SHA-256' = '722949710663062c0ffa71036004cb9aebf1a52d0af917ec37ebf0b32f6bd5e1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10eefdd1-1204-5336-902d-b9a930b1bad3",
+      "created": "2023-05-17T00:00:00.000Z",
+      "modified": "2023-05-17T00:00:00.000Z",
+      "name": "8cb29166e4d644a5ec453a0fd01ade6761525f2a7e9a65b4b8785f883917321a",
+      "pattern": "[file:hashes.'SHA-256' = '8cb29166e4d644a5ec453a0fd01ade6761525f2a7e9a65b4b8785f883917321a']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76c9cf57-0f8f-583a-b122-15795a64bf87",
+      "created": "2023-05-17T00:00:00.000Z",
+      "modified": "2023-05-17T00:00:00.000Z",
+      "name": "Wordconv.exe",
+      "pattern": "[file:name = 'Wordconv.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37756fd4-0d4d-5910-bdb0-7ea48115d034",
+      "created": "2023-05-17T00:00:00.000Z",
+      "modified": "2023-05-17T00:00:00.000Z",
+      "name": "cylvc.dll",
+      "pattern": "[file:name = 'cylvc.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c7e9674-7f19-527d-842b-2e9629ab31c3",
+      "created": "2023-05-17T00:00:00.000Z",
+      "modified": "2023-05-17T00:00:00.000Z",
+      "name": "diagn.dll",
+      "pattern": "[file:name = 'diagn.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--038f85c5-318a-5e22-82d2-d7ab6c815a47",
       "created": "2023-05-17T00:00:00.000Z",
       "modified": "2023-05-17T00:00:00.000Z",
@@ -73,6 +135,28 @@
       "modified": "2023-05-17T00:00:00.000Z",
       "name": "https://www.samdb.or.kr/info/pinfo.aspx",
       "pattern": "[url:value = 'https://www.samdb.or.kr/info/pinfo.aspx']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af4a000e-923a-515e-a42a-762f1bf8d731",
+      "created": "2023-05-17T00:00:00.000Z",
+      "modified": "2023-05-17T00:00:00.000Z",
+      "name": "msvcr100.dat",
+      "pattern": "[file:name = 'msvcr100.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ce4fdfd-ec56-5ff3-817f-d53ba8b62969",
+      "created": "2023-05-17T00:00:00.000Z",
+      "modified": "2023-05-17T00:00:00.000Z",
+      "name": "msvcr100.dll",
+      "pattern": "[file:name = 'msvcr100.dll']",
       "pattern_type": "stix",
       "valid_from": "2023-05-17T00:00:00.000Z"
     },

@@ -13,12 +13,17 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--bde98369-30c1-5f84-a745-ef023ff1f4e8",
+        "indicator--64bb8d38-661f-505f-8c31-b388f88c3759",
+        "indicator--45e4ae10-3840-5e2b-bc5c-2907fc452cd5",
         "indicator--ee677fc1-8c3e-56c4-84e0-20a9f0c5d2fe",
+        "indicator--6fb3ad04-43c6-5146-8ce0-6f2eddc2813a",
         "indicator--1d6d3cf9-7f05-51c4-a8cc-216e38d5e20e",
         "indicator--ff5077ae-ee03-5f18-8518-937be6db9eaf",
-        "indicator--bce584b0-6d28-5405-80bc-20a7abcfe6d0",
-        "indicator--d7ad1aad-6936-510e-945e-a70137ad9cfe",
+        "indicator--2dead8ac-de2e-55bf-8942-bc7c29173f52",
+        "indicator--14f76158-3569-527e-88d4-d09e8b9c16bd",
+        "indicator--ad4e74f6-c154-5f55-8311-138aaf876cb3",
         "indicator--5d0a21cf-e4b4-5618-80c9-03172dc80263",
+        "indicator--aa93f8c3-2b2e-54b8-8df0-514d8d1e3fce",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -36,11 +41,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--64bb8d38-661f-505f-8c31-b388f88c3759",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "65993d1cb0d1d7ce218fb267ee36f7c1",
+      "pattern": "[file:hashes.MD5 = '65993d1cb0d1d7ce218fb267ee36f7c1']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45e4ae10-3840-5e2b-bc5c-2907fc452cd5",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "Flash32_28_0_0_137.ocx",
+      "pattern": "[file:name = 'Flash32_28_0_0_137.ocx']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--ee677fc1-8c3e-56c4-84e0-20a9f0c5d2fe",
       "created": "2020-11-25T00:00:00.000Z",
       "modified": "2020-11-25T00:00:00.000Z",
       "name": "haeundaejugong.com",
       "pattern": "[domain-name:value = 'haeundaejugong.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fb3ad04-43c6-5146-8ce0-6f2eddc2813a",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "hncupdate.exe",
+      "pattern": "[file:name = 'hncupdate.exe']",
       "pattern_type": "stix",
       "valid_from": "2020-11-25T00:00:00.000Z"
     },
@@ -69,22 +107,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--bce584b0-6d28-5405-80bc-20a7abcfe6d0",
+      "id": "indicator--2dead8ac-de2e-55bf-8942-bc7c29173f52",
       "created": "2020-11-25T00:00:00.000Z",
       "modified": "2020-11-25T00:00:00.000Z",
-      "name": "https://onedrive.live.com/download.aspx?cid=94428d8c32faece9&authkey=!amb33hdkdtxdlue&resid=94428d8c32faece9!420&ithint=.dat",
-      "pattern": "[url:value = 'https://onedrive.live.com/download.aspx?cid=94428d8c32faece9&authkey=!amb33hdkdtxdlue&resid=94428d8c32faece9!420&ithint=.dat']",
+      "name": "http://www.sjem.co.kr/admin/data/category/notice_en/view.php",
+      "pattern": "[url:value = 'http://www.sjem.co.kr/admin/data/category/notice_en/view.php']",
       "pattern_type": "stix",
       "valid_from": "2020-11-25T00:00:00.000Z"
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d7ad1aad-6936-510e-945e-a70137ad9cfe",
+      "id": "indicator--14f76158-3569-527e-88d4-d09e8b9c16bd",
       "created": "2020-11-25T00:00:00.000Z",
       "modified": "2020-11-25T00:00:00.000Z",
-      "name": "https://onedrive.live.com/download.aspx?cid=94428d8c32faece9&authkey=%21amb33hdkdtxdlue&resid=94428d8c32faece9%21420&ithint=%2edat",
-      "pattern": "[url:value = 'https://onedrive.live.com/download.aspx?cid=94428d8c32faece9&authkey=%21amb33hdkdtxdlue&resid=94428d8c32faece9%21420&ithint=%2edat']",
+      "name": "https://onedrive.live.com/download.aspx?cid=94428D8C32FAECE9&authKey=!AMB33HDKDTxDluE&resid=94428D8C32FAECE9!420&ithint=.dat",
+      "pattern": "[url:value = 'https://onedrive.live.com/download.aspx?cid=94428D8C32FAECE9&authKey=!AMB33HDKDTxDluE&resid=94428D8C32FAECE9!420&ithint=.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad4e74f6-c154-5f55-8311-138aaf876cb3",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "https://onedrive.live.com/download.aspx?cid=94428D8C32FAECE9&authKey=%21AMB33HDKDTxDluE&resid=94428D8C32FAECE9%21420&ithint=%2Edat",
+      "pattern": "[url:value = 'https://onedrive.live.com/download.aspx?cid=94428D8C32FAECE9&authKey=%21AMB33HDKDTxDluE&resid=94428D8C32FAECE9%21420&ithint=%2Edat']",
       "pattern_type": "stix",
       "valid_from": "2020-11-25T00:00:00.000Z"
     },
@@ -96,6 +145,17 @@
       "modified": "2020-11-25T00:00:00.000Z",
       "name": "kumdo.org",
       "pattern": "[domain-name:value = 'kumdo.org']",
+      "pattern_type": "stix",
+      "valid_from": "2020-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa93f8c3-2b2e-54b8-8df0-514d8d1e3fce",
+      "created": "2020-11-25T00:00:00.000Z",
+      "modified": "2020-11-25T00:00:00.000Z",
+      "name": "www.sjem.co.kr",
+      "pattern": "[domain-name:value = 'www.sjem.co.kr']",
       "pattern_type": "stix",
       "valid_from": "2020-11-25T00:00:00.000Z"
     },

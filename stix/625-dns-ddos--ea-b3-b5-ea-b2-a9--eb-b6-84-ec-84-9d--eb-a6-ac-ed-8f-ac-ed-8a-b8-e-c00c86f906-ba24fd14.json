@@ -11,7 +11,44 @@
       "name": "6.25 DNS DDoS attack analysis report",
       "published": "2013-06-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9e77cb71-5f2f-5990-870f-6f240fa78fd2" ]
+      "object_refs": [
+        "indicator--fce272cb-6047-5d13-8f18-b66b2341d588",
+        "indicator--c506e85c-ef50-5d1b-90ea-153a927e8f72",
+        "indicator--2b674350-a7cb-563f-9b7e-dddc308e70d1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fce272cb-6047-5d13-8f18-b66b2341d588",
+      "created": "2013-06-25T00:00:00.000Z",
+      "modified": "2013-06-25T00:00:00.000Z",
+      "name": "152.99.1.10",
+      "pattern": "[ipv4-addr:value = '152.99.1.10']",
+      "pattern_type": "stix",
+      "valid_from": "2013-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c506e85c-ef50-5d1b-90ea-153a927e8f72",
+      "created": "2013-06-25T00:00:00.000Z",
+      "modified": "2013-06-25T00:00:00.000Z",
+      "name": "152.99.200.6",
+      "pattern": "[ipv4-addr:value = '152.99.200.6']",
+      "pattern_type": "stix",
+      "valid_from": "2013-06-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b674350-a7cb-563f-9b7e-dddc308e70d1",
+      "created": "2013-06-25T00:00:00.000Z",
+      "modified": "2013-06-25T00:00:00.000Z",
+      "name": "simdisk.co.kr",
+      "pattern": "[domain-name:value = 'simdisk.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2013-06-25T00:00:00.000Z"
     }
   ]
 }

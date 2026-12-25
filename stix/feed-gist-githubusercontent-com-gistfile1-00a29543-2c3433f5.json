@@ -13,7 +13,19 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--fa0dc4ad-25f2-5006-b951-4c821130b053",
-        "indicator--e6619611-3fb3-5914-9536-eb61b17d2eb3"
+        "indicator--e6619611-3fb3-5914-9536-eb61b17d2eb3",
+        "indicator--b9c23942-f0de-505e-a805-74a39ceadb35",
+        "indicator--c652fca1-b3aa-5c2b-b0f6-17d532aa2bf4",
+        "indicator--594f0c78-ee14-508e-bd1d-f8a7e5c55835",
+        "indicator--2380bbc9-bdc7-514b-b710-cf5d14038148",
+        "indicator--158c61e7-a052-59a2-8451-03489ce51769",
+        "indicator--6f039417-1a79-5dd2-88a9-f4b03aae5eb5",
+        "indicator--73e165da-3430-509d-aa51-35faf12d92bd",
+        "indicator--4238f3ae-59af-5603-9de6-16998e663995",
+        "indicator--03d407bf-cf62-57d6-8261-494839fce7fe",
+        "indicator--335fa98a-753c-51b9-8e4f-63b638856d8b",
+        "indicator--04cef822-e4ac-5296-aa5a-a674f6a61344",
+        "indicator--c324ee25-8864-56fd-8152-e67f8a149c2d"
       ]
     },
     {
@@ -35,6 +47,138 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "216.126.224.220",
       "pattern": "[ipv4-addr:value = '216.126.224.220']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b9c23942-f0de-505e-a805-74a39ceadb35",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "510c0f46d2f7117c1d668d9f9a1bae6a",
+      "pattern": "[file:hashes.MD5 = '510c0f46d2f7117c1d668d9f9a1bae6a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c652fca1-b3aa-5c2b-b0f6-17d532aa2bf4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://195.201.104.53/api/service/makelog",
+      "pattern": "[url:value = 'http://195.201.104.53/api/service/makelog']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--594f0c78-ee14-508e-bd1d-f8a7e5c55835",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://195.201.104.53/api/service/process/510c0f46d2f7117c1d668d9f9a1bae6a",
+      "pattern": "[url:value = 'http://195.201.104.53/api/service/process/510c0f46d2f7117c1d668d9f9a1bae6a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2380bbc9-bdc7-514b-b710-cf5d14038148",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://195.201.104.53:6931",
+      "pattern": "[url:value = 'http://195.201.104.53:6931']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--158c61e7-a052-59a2-8451-03489ce51769",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://195.201.104.53:6936/upload",
+      "pattern": "[url:value = 'http://195.201.104.53:6936/upload']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f039417-1a79-5dd2-88a9-f4b03aae5eb5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://195.201.104.53:6939/cldbs",
+      "pattern": "[url:value = 'http://195.201.104.53:6939/cldbs']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73e165da-3430-509d-aa51-35faf12d92bd",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://195.201.104.53:6939/upload",
+      "pattern": "[url:value = 'http://195.201.104.53:6939/upload']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4238f3ae-59af-5603-9de6-16998e663995",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://216.126.224.220:5976/upload",
+      "pattern": "[url:value = 'http://216.126.224.220:5976/upload']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03d407bf-cf62-57d6-8261-494839fce7fe",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "npm-cache",
+      "pattern": "[file:name = 'npm-cache']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--335fa98a-753c-51b9-8e4f-63b638856d8b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "npm-compiler",
+      "pattern": "[file:name = 'npm-compiler']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04cef822-e4ac-5296-aa5a-a674f6a61344",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "npm-compiler.log",
+      "pattern": "[file:name = 'npm-compiler.log']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c324ee25-8864-56fd-8152-e67f8a149c2d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "vhost.ctl",
+      "pattern": "[file:name = 'vhost.ctl']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     }

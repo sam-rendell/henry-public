@@ -12,11 +12,59 @@
       "published": "2026-03-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b8e1c197-aa85-570e-bc9c-0f9b397a8c13",
+        "indicator--393b0d65-6ade-55ba-84d7-1341d64a4927",
+        "indicator--544665ab-7600-51d0-8667-c30d281609fc",
+        "indicator--43693985-dfb0-5db4-b02b-8f28fb7b8928",
         "indicator--036a7f1a-a7b9-54d9-bf25-1b711632622d",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8e1c197-aa85-570e-bc9c-0f9b397a8c13",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": ".aLTJwk",
+      "pattern": "[file:name = '.aLTJwk']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--393b0d65-6ade-55ba-84d7-1341d64a4927",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "com.apple.icloud.sync",
+      "pattern": "[file:name = 'com.apple.icloud.sync']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--544665ab-7600-51d0-8667-c30d281609fc",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "com.apple.sys.receipt",
+      "pattern": "[file:name = 'com.apple.sys.receipt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43693985-dfb0-5db4-b02b-8f28fb7b8928",
+      "created": "2026-03-11T00:00:00.000Z",
+      "modified": "2026-03-11T00:00:00.000Z",
+      "name": "login.keychain-db",
+      "pattern": "[file:name = 'login.keychain-db']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-11T00:00:00.000Z"
     },
     {
       "type": "indicator",

@@ -11,7 +11,44 @@
       "name": "F5 BIG-IP critical vulnerability exploited by attackers to gain unauthenticated RCE",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8ece4462-182c-5849-a7fc-1642e36fddde" ]
+      "object_refs": [
+        "indicator--f7b14c37-75fe-57fd-b5d2-522e5c035549",
+        "indicator--1f44694f-c4e3-5522-941a-afb676ad048e",
+        "indicator--8be2d1eb-d53b-5a4f-8754-37026cde68b4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7b14c37-75fe-57fd-b5d2-522e5c035549",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "14.1.4.6",
+      "pattern": "[ipv4-addr:value = '14.1.4.6']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f44694f-c4e3-5522-941a-afb676ad048e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "15.1.5.1",
+      "pattern": "[ipv4-addr:value = '15.1.5.1']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8be2d1eb-d53b-5a4f-8754-37026cde68b4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "16.1.2.2",
+      "pattern": "[ipv4-addr:value = '16.1.2.2']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

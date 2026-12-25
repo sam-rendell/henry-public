@@ -11,7 +11,44 @@
       "name": "A Mystery Phishing Attack Just Drained Hundreds of EVM Wallets Through a Fake MetaMask Mandatory Update",
       "published": "2026-06-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--aebc0bb9-fec0-5a7c-9989-843431e5fafb" ]
+      "object_refs": [
+        "indicator--04366703-001c-5a57-9e31-3ee487141306",
+        "indicator--1a9cddc6-1218-55bf-8dea-9bae74768dc0",
+        "indicator--028feff2-2182-59d2-b078-c3470fa19887"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04366703-001c-5a57-9e31-3ee487141306",
+      "created": "2026-06-01T00:00:00.000Z",
+      "modified": "2026-06-01T00:00:00.000Z",
+      "name": "metamask-validator.io",
+      "pattern": "[domain-name:value = 'metamask-validator.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a9cddc6-1218-55bf-8dea-9bae74768dc0",
+      "created": "2026-06-01T00:00:00.000Z",
+      "modified": "2026-06-01T00:00:00.000Z",
+      "name": "metamasks-update.com",
+      "pattern": "[domain-name:value = 'metamasks-update.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--028feff2-2182-59d2-b078-c3470fa19887",
+      "created": "2026-06-01T00:00:00.000Z",
+      "modified": "2026-06-01T00:00:00.000Z",
+      "name": "secure-metamask.app",
+      "pattern": "[domain-name:value = 'secure-metamask.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-01T00:00:00.000Z"
     }
   ]
 }

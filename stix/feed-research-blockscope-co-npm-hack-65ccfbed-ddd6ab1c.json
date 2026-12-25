@@ -11,7 +11,56 @@
       "name": "Billions at Risk, Pennies Stolen: Inside the npm Phish that Shook the Web | September 8 2025 - NPM Hack | Blockscope Research",
       "published": "2025-09-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--33488721-b0f6-5674-b3ec-19441f6509b2" ]
+      "object_refs": [
+        "indicator--91168d82-a975-5d82-9f67-f456ae713433",
+        "indicator--7d4afbe4-3b57-5f97-b35d-cc77ef1b41e9",
+        "indicator--b0cdd623-814a-50b2-9cef-2cecd6418429",
+        "indicator--74667dac-6ff6-5b85-a415-1d83d2ee5f40"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91168d82-a975-5d82-9f67-f456ae713433",
+      "created": "2025-09-10T00:00:00.000Z",
+      "modified": "2025-09-10T00:00:00.000Z",
+      "name": "0x93ff376b931b92af91241aaf257d708b62d62f4c",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x93ff376b931b92af91241aaf257d708b62d62f4c']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d4afbe4-3b57-5f97-b35d-cc77ef1b41e9",
+      "created": "2025-09-10T00:00:00.000Z",
+      "modified": "2025-09-10T00:00:00.000Z",
+      "name": "0xfc4a4858bafef54d1b1d7697bfb5c52f4c166976",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xfc4a4858bafef54d1b1d7697bfb5c52f4c166976']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0cdd623-814a-50b2-9cef-2cecd6418429",
+      "created": "2025-09-10T00:00:00.000Z",
+      "modified": "2025-09-10T00:00:00.000Z",
+      "name": "support@npmjs.help",
+      "pattern": "[email-addr:value = 'support@npmjs.help']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74667dac-6ff6-5b85-a415-1d83d2ee5f40",
+      "created": "2025-09-10T00:00:00.000Z",
+      "modified": "2025-09-10T00:00:00.000Z",
+      "name": "websocket-api2.publicvm.com",
+      "pattern": "[domain-name:value = 'websocket-api2.publicvm.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-10T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,44 @@
       "name": "Return of the 0ktapus?",
       "published": "2023-02-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0059f287-27a1-566e-bbc6-b44d7684a919" ]
+      "object_refs": [
+        "indicator--9e342a7c-f26c-5c95-a61c-16b98f80c1cc",
+        "indicator--f5936d9f-f0a9-5b47-bd25-630a5019eef5",
+        "indicator--1566ee11-7fa8-5a1c-a571-960d26e73975"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e342a7c-f26c-5c95-a61c-16b98f80c1cc",
+      "created": "2023-02-19T00:00:00.000Z",
+      "modified": "2023-02-19T00:00:00.000Z",
+      "name": "bandwidth.com",
+      "pattern": "[domain-name:value = 'bandwidth.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5936d9f-f0a9-5b47-bd25-630a5019eef5",
+      "created": "2023-02-19T00:00:00.000Z",
+      "modified": "2023-02-19T00:00:00.000Z",
+      "name": "islonline.com",
+      "pattern": "[domain-name:value = 'islonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1566ee11-7fa8-5a1c-a571-960d26e73975",
+      "created": "2023-02-19T00:00:00.000Z",
+      "modified": "2023-02-19T00:00:00.000Z",
+      "name": "sso-cb.com",
+      "pattern": "[domain-name:value = 'sso-cb.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-19T00:00:00.000Z"
     }
   ]
 }

@@ -12,8 +12,44 @@
       "published": "2025-08-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--706d6cf4-1347-5443-a7ca-1401d79781b7",
+        "indicator--307ef448-ccba-511a-bb10-3c847bd6580b",
+        "indicator--ce127484-a935-5794-9f86-df6bb38390e3",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--706d6cf4-1347-5443-a7ca-1401d79781b7",
+      "created": "2025-08-25T00:00:00.000Z",
+      "modified": "2025-08-25T00:00:00.000Z",
+      "name": "854e5f77f788bbbe6e224195e115c749172cd12302afca370d4f9e3d53d005fd",
+      "pattern": "[file:hashes.'SHA-256' = '854e5f77f788bbbe6e224195e115c749172cd12302afca370d4f9e3d53d005fd']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--307ef448-ccba-511a-bb10-3c847bd6580b",
+      "created": "2025-08-25T00:00:00.000Z",
+      "modified": "2025-08-25T00:00:00.000Z",
+      "name": "9a7c0adedc4c68760e49274700218507",
+      "pattern": "[file:hashes.MD5 = '9a7c0adedc4c68760e49274700218507']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce127484-a935-5794-9f86-df6bb38390e3",
+      "created": "2025-08-25T00:00:00.000Z",
+      "modified": "2025-08-25T00:00:00.000Z",
+      "name": "R3adm3.txt",
+      "pattern": "[file:name = 'R3adm3.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-25T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

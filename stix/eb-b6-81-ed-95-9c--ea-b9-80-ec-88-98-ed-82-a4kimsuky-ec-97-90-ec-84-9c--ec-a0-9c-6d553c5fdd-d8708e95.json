@@ -17,6 +17,8 @@
         "indicator--61c530ff-2df9-568e-8483-f3857b25d9a5",
         "indicator--04de23a8-4424-5a37-9e34-49f07f52493c",
         "indicator--a4bd12aa-7cd9-5277-b467-9417e7936b6c",
+        "indicator--2a4bea2b-b844-5253-8e34-295aa09f2495",
+        "indicator--f6990970-5c61-5aeb-919b-93fd217e0a9c",
         "indicator--34143d93-9b61-53a1-a871-24eed91c1a5a",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
@@ -74,6 +76,28 @@
       "modified": "2025-09-16T00:00:00.000Z",
       "name": "https://api.github.com/repos/landjhon/world/contents/tony/",
       "pattern": "[url:value = 'https://api.github.com/repos/landjhon/world/contents/tony/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2a4bea2b-b844-5253-8e34-295aa09f2495",
+      "created": "2025-09-16T00:00:00.000Z",
+      "modified": "2025-09-16T00:00:00.000Z",
+      "name": "ofx.txt",
+      "pattern": "[file:name = 'ofx.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f6990970-5c61-5aeb-919b-93fd217e0a9c",
+      "created": "2025-09-16T00:00:00.000Z",
+      "modified": "2025-09-16T00:00:00.000Z",
+      "name": "onf.txt",
+      "pattern": "[file:name = 'onf.txt']",
       "pattern_type": "stix",
       "valid_from": "2025-09-16T00:00:00.000Z"
     },

@@ -12,8 +12,44 @@
       "published": "2023-04-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--85853433-c58d-50e4-9f43-1c37b3a0c3b0",
+        "indicator--5e90a7a8-30b6-5273-bcd5-57ecaeb73a0f",
+        "indicator--571a50f0-c848-5400-a7d1-d92e5cd70b2e",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85853433-c58d-50e4-9f43-1c37b3a0c3b0",
+      "created": "2023-04-03T00:00:00.000Z",
+      "modified": "2023-04-03T00:00:00.000Z",
+      "name": "3CXDesktopApp.msi",
+      "pattern": "[file:name = '3CXDesktopApp.msi']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e90a7a8-30b6-5273-bcd5-57ecaeb73a0f",
+      "created": "2023-04-03T00:00:00.000Z",
+      "modified": "2023-04-03T00:00:00.000Z",
+      "name": "d3dcompiler_47.dll",
+      "pattern": "[file:name = 'd3dcompiler_47.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--571a50f0-c848-5400-a7d1-d92e5cd70b2e",
+      "created": "2023-04-03T00:00:00.000Z",
+      "modified": "2023-04-03T00:00:00.000Z",
+      "name": "ffmpeg.dll",
+      "pattern": "[file:name = 'ffmpeg.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-03T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

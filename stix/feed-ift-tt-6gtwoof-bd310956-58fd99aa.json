@@ -11,7 +11,44 @@
       "name": "UANIA OS: Authenticated Remote Code Execution",
       "published": "2026-09-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--553fc8f2-5909-5320-a5f3-62c8821eb360" ]
+      "object_refs": [
+        "indicator--d604461d-4208-5149-ba68-afdf738864d9",
+        "indicator--2c7abf06-9d8d-511e-bdf1-49c005d2e890",
+        "indicator--e9d35822-4167-58bb-9f58-a953a6e7147c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d604461d-4208-5149-ba68-afdf738864d9",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "2c4bdde0f2194e77cf02dc8d25048899",
+      "pattern": "[file:hashes.MD5 = '2c4bdde0f2194e77cf02dc8d25048899']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c7abf06-9d8d-511e-bdf1-49c005d2e890",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "66247a9114d60235ca3eb1563d000b50",
+      "pattern": "[file:hashes.MD5 = '66247a9114d60235ca3eb1563d000b50']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9d35822-4167-58bb-9f58-a953a6e7147c",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "directory.android",
+      "pattern": "[domain-name:value = 'directory.android']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-14T00:00:00.000Z"
     }
   ]
 }

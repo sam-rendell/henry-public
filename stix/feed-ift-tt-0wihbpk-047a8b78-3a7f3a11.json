@@ -11,7 +11,32 @@
       "name": "Encrypted npm Packages Found Targeting Major Financial Institution",
       "published": "2023-12-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--b32d3a9f-f2c3-56fc-93e5-fa3017fb3a01" ]
+      "object_refs": [
+        "indicator--9a7ce059-3543-5845-b9ce-5b8de4301b8c",
+        "indicator--72f003ac-d37d-5f0b-9ede-511854b98c8f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a7ce059-3543-5845-b9ce-5b8de4301b8c",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "324f0806-0bdc-d31b-6f3a-6eeea6f7d4a2",
+      "pattern": "[file:name = '324f0806-0bdc-d31b-6f3a-6eeea6f7d4a2']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72f003ac-d37d-5f0b-9ede-511854b98c8f",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "postinstall.js",
+      "pattern": "[file:name = 'postinstall.js']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
     }
   ]
 }

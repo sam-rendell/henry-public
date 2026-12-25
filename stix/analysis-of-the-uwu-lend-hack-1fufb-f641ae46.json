@@ -11,7 +11,80 @@
       "name": "Analysis of the UwU Lend Hack",
       "published": "2024-06-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--50e2ca76-9257-58a5-821e-15322764fa5c" ]
+      "object_refs": [
+        "indicator--5b276091-0178-50e0-a9e6-08ee94e5c259",
+        "indicator--10ef4720-e105-5af7-a409-d51fbbc4faaa",
+        "indicator--65cc0ada-bb2c-5502-b0a7-350056b473b9",
+        "indicator--70d172a1-dde8-521b-aecc-5dc513069148",
+        "indicator--cdb47178-c4b2-5768-b170-67cdb31f3acc",
+        "indicator--fe589155-b6c5-57f6-b571-88f8fae408be"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b276091-0178-50e0-a9e6-08ee94e5c259",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "0x050c7e9c62bf991841827f37745ddadb563feb70",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x050c7e9c62bf991841827f37745ddadb563feb70']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10ef4720-e105-5af7-a409-d51fbbc4faaa",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "0x242a0fb4fde9de0dc2fd42e8db743cbc197ffa2bf6a036ba0bba303df296408b",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x242a0fb4fde9de0dc2fd42e8db743cbc197ffa2bf6a036ba0bba303df296408b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65cc0ada-bb2c-5502-b0a7-350056b473b9",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "0x48d7c1dd4214b41eda3301bca434348f8d1c5eb6",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x48d7c1dd4214b41eda3301bca434348f8d1c5eb6']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--70d172a1-dde8-521b-aecc-5dc513069148",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "0x841ddf093f5188989fa1524e7b893de64b421f47",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x841ddf093f5188989fa1524e7b893de64b421f47']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cdb47178-c4b2-5768-b170-67cdb31f3acc",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "0xb3f067618ce54bc26a960b660cfc28f9ea0315e2e9a1a855ede1508eb4017376",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xb3f067618ce54bc26a960b660cfc28f9ea0315e2e9a1a855ede1508eb4017376']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe589155-b6c5-57f6-b571-88f8fae408be",
+      "created": "2024-06-11T00:00:00.000Z",
+      "modified": "2024-06-11T00:00:00.000Z",
+      "name": "0xca1bbf3b320662c89232006f1ec6624b56242850f07e0f1dadbe4f69ba0d6ac3",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xca1bbf3b320662c89232006f1ec6624b56242850f07e0f1dadbe4f69ba0d6ac3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-11T00:00:00.000Z"
     }
   ]
 }

@@ -12,20 +12,37 @@
       "published": "2019-12-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--596250bf-9fde-5940-b070-8cbbcd6baf8f",
         "indicator--e6764e09-5dc3-58a4-a20d-e4be4b0faf97",
         "indicator--311f4706-1bcc-53eb-9c8d-0dd876a9aae5",
+        "indicator--35a94a9a-2c46-5828-ad44-6179a7836307",
+        "indicator--5da9b50e-bfb8-5caf-bc83-7eba599fdab9",
         "indicator--578b3bfb-29a4-512c-8f00-2e0ca4ba8fd4",
         "indicator--352f28d9-c5b9-577c-b284-0bf01d49c388",
         "indicator--85aac768-4d72-56d3-a2ba-d03221feb369",
         "indicator--fe189576-853d-570d-9807-e69fba9561dc",
         "indicator--999a56da-bb40-59de-bb85-fb433a740e33",
-        "indicator--dd36640c-b1ea-54c2-a7da-e9d2ff529520",
+        "indicator--06835ae0-ee54-5f7e-9ba1-6138aef1bbea",
         "indicator--3436b472-77f6-54a8-84de-07f3b5f2655d",
-        "indicator--c58512a7-e58a-5d36-af3b-f985d91f4aa9",
+        "indicator--ab1853df-65db-5558-a1c1-2f491093f11c",
+        "indicator--fc4847aa-028f-5027-b929-ed962ad3e014",
         "indicator--a04ce5f9-679c-576d-b058-962483f79039",
         "indicator--3c996c5f-3f07-513a-a55b-f5201b3fd4fb",
+        "indicator--e5bc91fc-4c9d-55a0-8633-eb12d633a408",
+        "indicator--24a5573f-8246-500d-82fb-602e28d76b0c",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--596250bf-9fde-5940-b070-8cbbcd6baf8f",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "1.vbs",
+      "pattern": "[file:name = '1.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -46,6 +63,28 @@
       "modified": "2019-12-04T00:00:00.000Z",
       "name": "35d60d2723c649c97b414b3cb701df1c",
       "pattern": "[file:hashes.MD5 = '35d60d2723c649c97b414b3cb701df1c']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35a94a9a-2c46-5828-ad44-6179a7836307",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "F.php",
+      "pattern": "[file:name = 'F.php']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5da9b50e-bfb8-5caf-bc83-7eba599fdab9",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "NewAct.dat",
+      "pattern": "[file:name = 'NewAct.dat']",
       "pattern_type": "stix",
       "valid_from": "2019-12-04T00:00:00.000Z"
     },
@@ -107,11 +146,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--dd36640c-b1ea-54c2-a7da-e9d2ff529520",
+      "id": "indicator--06835ae0-ee54-5f7e-9ba1-6138aef1bbea",
       "created": "2019-12-04T00:00:00.000Z",
       "modified": "2019-12-04T00:00:00.000Z",
-      "name": "http://antichrist.or.kr/data/cheditor/dir1/F.php",
-      "pattern": "[url:value = 'http://antichrist.or.kr/data/cheditor/dir1/F.php']",
+      "name": "http://antichrist.or.kr/data/cheditor/dir1/f.php",
+      "pattern": "[url:value = 'http://antichrist.or.kr/data/cheditor/dir1/f.php']",
       "pattern_type": "stix",
       "valid_from": "2019-12-04T00:00:00.000Z"
     },
@@ -129,11 +168,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c58512a7-e58a-5d36-af3b-f985d91f4aa9",
+      "id": "indicator--ab1853df-65db-5558-a1c1-2f491093f11c",
       "created": "2019-12-04T00:00:00.000Z",
       "modified": "2019-12-04T00:00:00.000Z",
-      "name": "http://member-view-center.esy.es/myaccount/?m=viewchangepasswd&menu=security&token_help",
-      "pattern": "[url:value = 'http://member-view-center.esy.es/myaccount/?m=viewchangepasswd&menu=security&token_help']",
+      "name": "http://member-view-center.esy.es/MyAccount/?m=viewChangePasswd&menu=security&token_help",
+      "pattern": "[url:value = 'http://member-view-center.esy.es/MyAccount/?m=viewChangePasswd&menu=security&token_help']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc4847aa-028f-5027-b929-ed962ad3e014",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "makeHwp.pdb",
+      "pattern": "[file:name = 'makeHwp.pdb']",
       "pattern_type": "stix",
       "valid_from": "2019-12-04T00:00:00.000Z"
     },
@@ -156,6 +206,28 @@
       "modified": "2019-12-04T00:00:00.000Z",
       "name": "primary-help.esy.es",
       "pattern": "[domain-name:value = 'primary-help.esy.es']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5bc91fc-4c9d-55a0-8633-eb12d633a408",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "rns.bat",
+      "pattern": "[file:name = 'rns.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24a5573f-8246-500d-82fb-602e28d76b0c",
+      "created": "2019-12-04T00:00:00.000Z",
+      "modified": "2019-12-04T00:00:00.000Z",
+      "name": "svchow.dat",
+      "pattern": "[file:name = 'svchow.dat']",
       "pattern_type": "stix",
       "valid_from": "2019-12-04T00:00:00.000Z"
     },

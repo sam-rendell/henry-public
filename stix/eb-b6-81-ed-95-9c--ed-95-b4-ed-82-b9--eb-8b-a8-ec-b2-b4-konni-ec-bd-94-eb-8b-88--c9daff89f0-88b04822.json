@@ -16,13 +16,19 @@
         "indicator--b0f47ba0-b280-5ae5-94a1-49513cfbd605",
         "indicator--d911f438-549b-5863-97c8-f7e34efec735",
         "indicator--912d99ac-e185-581c-947f-ce205d8a6f1a",
+        "indicator--f5fb7439-e54c-51f1-9e56-d4bbac60bd4e",
+        "indicator--ab543ad0-2023-55ed-a9d9-2a52ead6cd49",
         "indicator--620599fb-6227-5253-9c61-d0db256943cf",
         "indicator--c60466cb-ea01-568b-b842-d3b0cfdb7bdc",
         "indicator--d4e4eeeb-21b3-59c6-9930-91cdad091118",
         "indicator--17e61449-9ec9-5b76-9192-294a89ee8806",
+        "indicator--bff6e854-a83c-5fc8-9a7c-a257f3b0f11d",
         "indicator--bea38f83-ecf3-5bf0-ab22-579bb18858d6",
         "indicator--2f907eb2-d97c-523f-9eb1-ad70a8d36213",
         "indicator--9618e0a1-ef9a-5658-a789-a453d887371e",
+        "indicator--39641720-3edb-5e74-9095-d8cd59eb2420",
+        "indicator--6df92567-b4be-5228-a7ab-dacd845fc55c",
+        "indicator--ef1e48bb-1dab-5afe-bc86-511f49951d36",
         "indicator--922de3d4-4427-52cd-b545-c92d2daf7206",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -74,6 +80,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--f5fb7439-e54c-51f1-9e56-d4bbac60bd4e",
+      "created": "2024-08-23T00:00:00.000Z",
+      "modified": "2024-08-23T00:00:00.000Z",
+      "name": "Autoit3.exe",
+      "pattern": "[file:name = 'Autoit3.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab543ad0-2023-55ed-a9d9-2a52ead6cd49",
+      "created": "2024-08-23T00:00:00.000Z",
+      "modified": "2024-08-23T00:00:00.000Z",
+      "name": "TMsjSIGWPN.au3",
+      "pattern": "[file:name = 'TMsjSIGWPN.au3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--620599fb-6227-5253-9c61-d0db256943cf",
       "created": "2024-08-23T00:00:00.000Z",
       "modified": "2024-08-23T00:00:00.000Z",
@@ -118,6 +146,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--bff6e854-a83c-5fc8-9a7c-a257f3b0f11d",
+      "created": "2024-08-23T00:00:00.000Z",
+      "modified": "2024-08-23T00:00:00.000Z",
+      "name": "http://2.58.56.124/API481f.zip",
+      "pattern": "[url:value = 'http://2.58.56.124/API481f.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--bea38f83-ecf3-5bf0-ab22-579bb18858d6",
       "created": "2024-08-23T00:00:00.000Z",
       "modified": "2024-08-23T00:00:00.000Z",
@@ -145,6 +184,39 @@
       "modified": "2024-08-23T00:00:00.000Z",
       "name": "https://www.cammirando.com/wp-admin/css/temp/movement/?ra=aaaaaa^&zw=default0",
       "pattern": "[url:value = 'https://www.cammirando.com/wp-admin/css/temp/movement/?ra=aaaaaa^&zw=default0']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39641720-3edb-5e74-9095-d8cd59eb2420",
+      "created": "2024-08-23T00:00:00.000Z",
+      "modified": "2024-08-23T00:00:00.000Z",
+      "name": "integration.pdf.lnk",
+      "pattern": "[file:name = 'integration.pdf.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6df92567-b4be-5228-a7ab-dacd845fc55c",
+      "created": "2024-08-23T00:00:00.000Z",
+      "modified": "2024-08-23T00:00:00.000Z",
+      "name": "lnjyqjhtie.exe",
+      "pattern": "[file:name = 'lnjyqjhtie.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef1e48bb-1dab-5afe-bc86-511f49951d36",
+      "created": "2024-08-23T00:00:00.000Z",
+      "modified": "2024-08-23T00:00:00.000Z",
+      "name": "script.a3x",
+      "pattern": "[file:name = 'script.a3x']",
       "pattern_type": "stix",
       "valid_from": "2024-08-23T00:00:00.000Z"
     },

@@ -11,7 +11,56 @@
       "name": "A JPEG, a Race, and a Ghost: Breaking Discourse&#39;s Image Pipeline",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--33ec1ca7-e0b6-543d-806d-e144b4d9b6fd" ]
+      "object_refs": [
+        "indicator--eb872c84-ef2f-51fa-af69-0bf85835fb31",
+        "indicator--749b96d6-c2fc-5b8d-a534-66cbc1bc9606",
+        "indicator--66e95d3a-3b93-5043-83ce-6cba2eb57b0a",
+        "indicator--8fb4307f-bf0a-5c75-ac4a-79670457e05c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eb872c84-ef2f-51fa-af69-0bf85835fb31",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bomb.jpg",
+      "pattern": "[file:name = 'bomb.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--749b96d6-c2fc-5b8d-a534-66cbc1bc9606",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "plant1533.jxl",
+      "pattern": "[file:name = 'plant1533.jxl']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66e95d3a-3b93-5043-83ce-6cba2eb57b0a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "poc.msvg.gz",
+      "pattern": "[file:name = 'poc.msvg.gz']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fb4307f-bf0a-5c75-ac4a-79670457e05c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "polyglot.pdf",
+      "pattern": "[file:name = 'polyglot.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

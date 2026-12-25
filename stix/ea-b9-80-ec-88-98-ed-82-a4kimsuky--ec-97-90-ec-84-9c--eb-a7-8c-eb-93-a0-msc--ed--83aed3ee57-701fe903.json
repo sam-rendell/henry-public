@@ -15,8 +15,12 @@
         "indicator--c28d740f-d549-53a8-8521-8ddf34a760b3",
         "indicator--a36354db-5ae8-545d-a32a-7c864feb9ea7",
         "indicator--b3ad11b8-9544-536a-9113-f8e70c20e322",
+        "indicator--6f00faff-ec8a-56da-aef9-298c07425a2d",
         "indicator--7a8fc28e-a228-5fab-b512-84db0ac95aaa",
-        "indicator--68638405-951d-545b-bb5e-52268b310bed",
+        "indicator--22770897-cca9-56e4-93e6-0d7b51d605bf",
+        "indicator--14bb65a4-8613-5a85-b97e-9f58176434e0",
+        "indicator--4103f87a-51f2-5998-b10f-917871eebf4d",
+        "indicator--1d1673e8-0078-5955-b6a8-fb9d6c62077b",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -56,6 +60,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--6f00faff-ec8a-56da-aef9-298c07425a2d",
+      "created": "2024-08-19T00:00:00.000Z",
+      "modified": "2024-08-19T00:00:00.000Z",
+      "name": "conhost.exe",
+      "pattern": "[file:name = 'conhost.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--7a8fc28e-a228-5fab-b512-84db0ac95aaa",
       "created": "2024-08-19T00:00:00.000Z",
       "modified": "2024-08-19T00:00:00.000Z",
@@ -67,11 +82,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--68638405-951d-545b-bb5e-52268b310bed",
+      "id": "indicator--22770897-cca9-56e4-93e6-0d7b51d605bf",
       "created": "2024-08-19T00:00:00.000Z",
       "modified": "2024-08-19T00:00:00.000Z",
-      "name": "https://0x0.st/xo5m.txt",
-      "pattern": "[url:value = 'https://0x0.st/xo5m.txt']",
+      "name": "https://0x0.st/XO5m.txt",
+      "pattern": "[url:value = 'https://0x0.st/XO5m.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14bb65a4-8613-5a85-b97e-9f58176434e0",
+      "created": "2024-08-19T00:00:00.000Z",
+      "modified": "2024-08-19T00:00:00.000Z",
+      "name": "khle.exe",
+      "pattern": "[file:name = 'khle.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4103f87a-51f2-5998-b10f-917871eebf4d",
+      "created": "2024-08-19T00:00:00.000Z",
+      "modified": "2024-08-19T00:00:00.000Z",
+      "name": "khle.mp3",
+      "pattern": "[file:name = 'khle.mp3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d1673e8-0078-5955-b6a8-fb9d6c62077b",
+      "created": "2024-08-19T00:00:00.000Z",
+      "modified": "2024-08-19T00:00:00.000Z",
+      "name": "master.docx",
+      "pattern": "[file:name = 'master.docx']",
       "pattern_type": "stix",
       "valid_from": "2024-08-19T00:00:00.000Z"
     },

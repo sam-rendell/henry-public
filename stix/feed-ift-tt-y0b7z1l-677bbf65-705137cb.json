@@ -11,7 +11,80 @@
       "name": "BrainDrain - SecondBrain's Prompt Optimizer Collects Your AI Chats - MalExt Sentry",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--bf255f25-b09a-5730-887e-824ebe758aff" ]
+      "object_refs": [
+        "indicator--f8cab2f9-5d8d-571f-912e-39a59a32400e",
+        "indicator--96a7658f-4901-5ff0-b42b-99fa33cd7356",
+        "indicator--932d9e67-189b-56d9-aaee-b7fcba538e98",
+        "indicator--d8cf5c2b-cabe-5cb2-a8cb-964c0645e386",
+        "indicator--83009a1e-73fb-511c-86ac-bcc88ba8e428",
+        "indicator--2e487dd6-852d-5966-8545-e97796e58d49"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8cab2f9-5d8d-571f-912e-39a59a32400e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "https://ingest.secondbrain.is/context",
+      "pattern": "[url:value = 'https://ingest.secondbrain.is/context']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96a7658f-4901-5ff0-b42b-99fa33cd7356",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ingest.secondbrain.is",
+      "pattern": "[domain-name:value = 'ingest.secondbrain.is']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--932d9e67-189b-56d9-aaee-b7fcba538e98",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "ldp-service.js",
+      "pattern": "[file:name = 'ldp-service.js']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8cf5c2b-cabe-5cb2-a8cb-964c0645e386",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "optimize.secondbrain.is",
+      "pattern": "[domain-name:value = 'optimize.secondbrain.is']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--83009a1e-73fb-511c-86ac-bcc88ba8e428",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "secondbrain.is",
+      "pattern": "[domain-name:value = 'secondbrain.is']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e487dd6-852d-5966-8545-e97796e58d49",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "staging.secondbrain.is",
+      "pattern": "[domain-name:value = 'staging.secondbrain.is']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

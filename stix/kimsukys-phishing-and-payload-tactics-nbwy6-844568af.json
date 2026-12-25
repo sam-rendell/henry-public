@@ -12,11 +12,24 @@
       "published": "2024-07-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--6bd80f8d-1a6a-5579-8217-bc8f3316bbe7",
         "indicator--b7beefc3-50b8-5d35-98e6-e11242fc43a8",
         "indicator--0d82ec62-3a78-50f0-a0b2-c651c3eb9941",
+        "indicator--37227780-8f59-525c-8661-b7e67bc2b833",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6bd80f8d-1a6a-5579-8217-bc8f3316bbe7",
+      "created": "2024-07-16T00:00:00.000Z",
+      "modified": "2024-07-16T00:00:00.000Z",
+      "name": "MailSending.exe",
+      "pattern": "[file:name = 'MailSending.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-16T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -37,6 +50,17 @@
       "modified": "2024-07-16T00:00:00.000Z",
       "name": "medium-com.translate.goog",
       "pattern": "[domain-name:value = 'medium-com.translate.goog']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--37227780-8f59-525c-8661-b7e67bc2b833",
+      "created": "2024-07-16T00:00:00.000Z",
+      "modified": "2024-07-16T00:00:00.000Z",
+      "name": "swolf-first.ps1",
+      "pattern": "[file:name = 'swolf-first.ps1']",
       "pattern_type": "stix",
       "valid_from": "2024-07-16T00:00:00.000Z"
     },

@@ -11,7 +11,44 @@
       "name": "Wintermute muted in crypto winter",
       "published": "2022-09-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--1c07b646-256a-5fe1-a1dc-bd3a639d0cc2" ]
+      "object_refs": [
+        "indicator--ed4eb3c2-7fc4-517e-aa6d-d202d237e4ca",
+        "indicator--7cda3f6e-cb28-5980-b249-6c0bf6ff5f2d",
+        "indicator--780bd09b-9fa4-5670-8418-fe7105ca48ec"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed4eb3c2-7fc4-517e-aa6d-d202d237e4ca",
+      "created": "2022-09-20T00:00:00.000Z",
+      "modified": "2022-09-20T00:00:00.000Z",
+      "name": "0x00000000ae347930bd1e7b0f35588b92280f9e75",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x00000000ae347930bd1e7b0f35588b92280f9e75']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7cda3f6e-cb28-5980-b249-6c0bf6ff5f2d",
+      "created": "2022-09-20T00:00:00.000Z",
+      "modified": "2022-09-20T00:00:00.000Z",
+      "name": "0x0000000fe6a514a32abdcdfcc076c85243de899b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0000000fe6a514a32abdcdfcc076c85243de899b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--780bd09b-9fa4-5670-8418-fe7105ca48ec",
+      "created": "2022-09-20T00:00:00.000Z",
+      "modified": "2022-09-20T00:00:00.000Z",
+      "name": "0x0248f752802b2cfb4373cc0c3bc3964429385c26",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0248f752802b2cfb4373cc0c3bc3964429385c26']",
+      "pattern_type": "stix",
+      "valid_from": "2022-09-20T00:00:00.000Z"
     }
   ]
 }

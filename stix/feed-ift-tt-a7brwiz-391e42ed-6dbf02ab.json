@@ -11,7 +11,32 @@
       "name": "Post auth RCE based in malicious LUA plugin script upload SCADA controllers located in Russia",
       "published": "2022-03-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--43910b0f-cb7d-5390-b05e-48f9ad743ad4" ]
+      "object_refs": [
+        "indicator--1e274a0b-00dc-528f-a157-500045a0b942",
+        "indicator--9aed381b-e7ee-5160-9d61-c1e2ff7db86d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e274a0b-00dc-528f-a157-500045a0b942",
+      "created": "2022-03-17T00:00:00.000Z",
+      "modified": "2022-03-17T00:00:00.000Z",
+      "name": "log.cgi",
+      "pattern": "[file:name = 'log.cgi']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9aed381b-e7ee-5160-9d61-c1e2ff7db86d",
+      "created": "2022-03-17T00:00:00.000Z",
+      "modified": "2022-03-17T00:00:00.000Z",
+      "name": "serkill.cgi",
+      "pattern": "[file:name = 'serkill.cgi']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-17T00:00:00.000Z"
     }
   ]
 }

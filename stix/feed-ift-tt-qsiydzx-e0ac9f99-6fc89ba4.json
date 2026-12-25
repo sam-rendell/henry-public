@@ -11,7 +11,32 @@
       "name": "Microsoft Configuration Manager - New attack paths using ConfigMgr WebService extension",
       "published": "2023-10-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c44a4238-6640-5aed-aa0a-ac2339e91a87" ]
+      "object_refs": [
+        "indicator--dae4a2d1-21a1-5526-8d7f-8ecb9f27e933",
+        "indicator--1910f2fb-3fa0-5517-ae79-598062ab8beb"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dae4a2d1-21a1-5526-8d7f-8ecb9f27e933",
+      "created": "2023-10-10T00:00:00.000Z",
+      "modified": "2023-10-10T00:00:00.000Z",
+      "name": "OSDFrontEnd.exe.config",
+      "pattern": "[file:name = 'OSDFrontEnd.exe.config']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1910f2fb-3fa0-5517-ae79-598062ab8beb",
+      "created": "2023-10-10T00:00:00.000Z",
+      "modified": "2023-10-10T00:00:00.000Z",
+      "name": "winpe_dotnet.XYZ00006.wim",
+      "pattern": "[file:name = 'winpe_dotnet.XYZ00006.wim']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-10T00:00:00.000Z"
     }
   ]
 }

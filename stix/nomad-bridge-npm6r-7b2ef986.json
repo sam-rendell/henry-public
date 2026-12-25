@@ -11,7 +11,44 @@
       "name": "Nomad Bridge",
       "published": "2022-08-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c5f66894-fbb2-5331-afaa-6135a4343ed9" ]
+      "object_refs": [
+        "indicator--cab767f5-7e4e-5dc3-a63c-e760bed75402",
+        "indicator--3dc3ab69-4b40-5260-8c27-d407f6b5a66e",
+        "indicator--d18211cd-4ad5-504f-b9e0-dc45b92dfd08"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cab767f5-7e4e-5dc3-a63c-e760bed75402",
+      "created": "2022-08-02T00:00:00.000Z",
+      "modified": "2022-08-02T00:00:00.000Z",
+      "name": "0x56d8b635a7c88fd1104d23d632af40c1c3aac4e3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x56d8b635a7c88fd1104d23d632af40c1c3aac4e3']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3dc3ab69-4b40-5260-8c27-d407f6b5a66e",
+      "created": "2022-08-02T00:00:00.000Z",
+      "modified": "2022-08-02T00:00:00.000Z",
+      "name": "0xb5c55f76f90cc528b2609109ca14d8d84593590e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb5c55f76f90cc528b2609109ca14d8d84593590e']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d18211cd-4ad5-504f-b9e0-dc45b92dfd08",
+      "created": "2022-08-02T00:00:00.000Z",
+      "modified": "2022-08-02T00:00:00.000Z",
+      "name": "0xbf293d5138a2a1ba407b43672643434c43827179",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xbf293d5138a2a1ba407b43672643434c43827179']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-02T00:00:00.000Z"
     }
   ]
 }

@@ -12,8 +12,80 @@
       "published": "2024-10-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--de87fdac-c95d-56af-9c21-636515b00f95",
+        "indicator--9f5465ea-4571-5a46-be95-28f6e293c07b",
+        "indicator--90930a56-71e2-5807-86f7-c709a9ca6d51",
+        "indicator--0b514b92-f6bf-5801-8804-a1cd8c4660cf",
+        "indicator--643c6fc3-a07c-5f9d-8e2b-3db09aa45313",
+        "indicator--8b990aea-e226-5dde-8bd8-b54c7a52dcd6",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de87fdac-c95d-56af-9c21-636515b00f95",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "289c3422c8980e7650dbde2c326d248a",
+      "pattern": "[file:hashes.MD5 = '289c3422c8980e7650dbde2c326d248a']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f5465ea-4571-5a46-be95-28f6e293c07b",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "7221909867dbb999de8adb23604e3c79",
+      "pattern": "[file:hashes.MD5 = '7221909867dbb999de8adb23604e3c79']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--90930a56-71e2-5807-86f7-c709a9ca6d51",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "c44735b9903e6f30e7e8d673ef4c77f3",
+      "pattern": "[file:hashes.MD5 = 'c44735b9903e6f30e7e8d673ef4c77f3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b514b92-f6bf-5801-8804-a1cd8c4660cf",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "carnegiemoscow.org",
+      "pattern": "[domain-name:value = 'carnegiemoscow.org']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--643c6fc3-a07c-5f9d-8e2b-3db09aa45313",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "f12dc454b04f7cbe671d2c401e31390c",
+      "pattern": "[file:hashes.MD5 = 'f12dc454b04f7cbe671d2c401e31390c']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b990aea-e226-5dde-8bd8-b54c7a52dcd6",
+      "created": "2024-10-08T00:00:00.000Z",
+      "modified": "2024-10-08T00:00:00.000Z",
+      "name": "https://www.prcleader.org/post/from-china-inc-to-ccp-inc-a-new-paradigm-for-chinese-state-capitalism",
+      "pattern": "[url:value = 'https://www.prcleader.org/post/from-china-inc-to-ccp-inc-a-new-paradigm-for-chinese-state-capitalism']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-08T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

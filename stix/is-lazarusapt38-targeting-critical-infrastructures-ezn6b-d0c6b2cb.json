@@ -18,6 +18,8 @@
         "indicator--8919b96c-66a5-5195-b0bc-a69d60186ebd",
         "indicator--991853d4-2714-5e96-acdc-799db5685fc4",
         "indicator--272f82ea-9126-577e-b7ed-26048e00f4b0",
+        "indicator--ad16bbdd-ab1c-50e8-8d9e-34ac1dfa7ee2",
+        "indicator--b36fb82a-440e-58eb-9411-48c296a5a416",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
     },
@@ -84,6 +86,28 @@
       "modified": "2019-11-04T00:00:00.000Z",
       "name": "c5c1ca4382f397481174914b1931e851a9c61f029e6b3eb8a65c9e92ddf7aa4c",
       "pattern": "[file:hashes.'SHA-256' = 'c5c1ca4382f397481174914b1931e851a9c61f029e6b3eb8a65c9e92ddf7aa4c']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad16bbdd-ab1c-50e8-8d9e-34ac1dfa7ee2",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": "moz_places",
+      "pattern": "[file:name = 'moz_places']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b36fb82a-440e-58eb-9411-48c296a5a416",
+      "created": "2019-11-04T00:00:00.000Z",
+      "modified": "2019-11-04T00:00:00.000Z",
+      "name": "~77FDD3EAMT.tmp",
+      "pattern": "[file:name = '~77FDD3EAMT.tmp']",
       "pattern_type": "stix",
       "valid_from": "2019-11-04T00:00:00.000Z"
     },

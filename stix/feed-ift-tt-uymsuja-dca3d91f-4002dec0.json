@@ -11,7 +11,32 @@
       "name": "90s Vulns In 90s Software (Exim) - Is the Sky Falling?",
       "published": "2023-10-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--754412b6-43d9-5c88-8d07-af8a87b18f20" ]
+      "object_refs": [
+        "indicator--d44c3bc1-84b4-5078-b44d-92edac48be09",
+        "indicator--830d27f8-e8b1-5513-aad9-e63b25f3e8d3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d44c3bc1-84b4-5078-b44d-92edac48be09",
+      "created": "2023-10-02T00:00:00.000Z",
+      "modified": "2023-10-02T00:00:00.000Z",
+      "name": "0000000061616161006161616100616161610061",
+      "pattern": "[file:hashes.'SHA-1' = '0000000061616161006161616100616161610061']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--830d27f8-e8b1-5513-aad9-e63b25f3e8d3",
+      "created": "2023-10-02T00:00:00.000Z",
+      "modified": "2023-10-02T00:00:00.000Z",
+      "name": "0000001061616100616161610061616161006161",
+      "pattern": "[file:hashes.'SHA-1' = '0000001061616100616161610061616161006161']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-02T00:00:00.000Z"
     }
   ]
 }

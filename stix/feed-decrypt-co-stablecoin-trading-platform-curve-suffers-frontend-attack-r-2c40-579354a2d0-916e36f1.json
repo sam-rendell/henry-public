@@ -11,7 +11,44 @@
       "name": "Ethereum DeFi Exchange Curve Suffers Frontend Hack",
       "published": "2022-08-09T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2260bbae-a78b-5046-a245-50c64f06578b" ]
+      "object_refs": [
+        "indicator--3fd8a943-ea03-5321-a6c6-99f143dcd6ae",
+        "indicator--c8e232c7-39da-5238-9214-e161276775e4",
+        "indicator--e7e4bc0f-eba5-5957-8357-555c4cd58a04"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3fd8a943-ea03-5321-a6c6-99f143dcd6ae",
+      "created": "2022-08-09T00:00:00.000Z",
+      "modified": "2022-08-09T00:00:00.000Z",
+      "name": "0x50f9202e0f1c1577822bd67193960b213cd2f331",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x50f9202e0f1c1577822bd67193960b213cd2f331']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c8e232c7-39da-5238-9214-e161276775e4",
+      "created": "2022-08-09T00:00:00.000Z",
+      "modified": "2022-08-09T00:00:00.000Z",
+      "name": "0x9eb5f8e83359bb5013f3d8eee60bdce5654e8881",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9eb5f8e83359bb5013f3d8eee60bdce5654e8881']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7e4bc0f-eba5-5957-8357-555c4cd58a04",
+      "created": "2022-08-09T00:00:00.000Z",
+      "modified": "2022-08-09T00:00:00.000Z",
+      "name": "info@fixedfloat.com",
+      "pattern": "[email-addr:value = 'info@fixedfloat.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-09T00:00:00.000Z"
     }
   ]
 }

@@ -12,12 +12,27 @@
       "published": "2024-01-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--c3652cf9-1e88-57df-b562-e10271da96c8",
         "indicator--57980403-21d7-5043-a5c3-445d2c3853e7",
         "indicator--88ebcd33-add9-5e05-b5e4-359790f51c4b",
+        "indicator--5e328cca-11ed-5a1c-8f0e-34a93f33c60c",
+        "indicator--7e624e29-8536-5a8d-bfdc-a09d68409c8d",
+        "indicator--46925ce7-04bc-5f09-9987-6571e085da4a",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3652cf9-1e88-57df-b562-e10271da96c8",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": ".macshare",
+      "pattern": "[file:name = '.macshare']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -38,6 +53,39 @@
       "modified": "2024-01-04T00:00:00.000Z",
       "name": "6f3e849ee0fe7a6453bd0408f0537fa894b17fc55bc9d1729ae035596f5c9220",
       "pattern": "[file:hashes.'SHA-256' = '6f3e849ee0fe7a6453bd0408f0537fa894b17fc55bc9d1729ae035596f5c9220']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e328cca-11ed-5a1c-8f0e-34a93f33c60c",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "SpectralBlur.zip",
+      "pattern": "[file:name = 'SpectralBlur.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e624e29-8536-5a8d-bfdc-a09d68409c8d",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "mac.jpg",
+      "pattern": "[file:name = 'mac.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--46925ce7-04bc-5f09-9987-6571e085da4a",
+      "created": "2024-01-04T00:00:00.000Z",
+      "modified": "2024-01-04T00:00:00.000Z",
+      "name": "macshare.d",
+      "pattern": "[file:name = 'macshare.d']",
       "pattern_type": "stix",
       "valid_from": "2024-01-04T00:00:00.000Z"
     },

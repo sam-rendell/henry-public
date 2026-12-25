@@ -11,7 +11,92 @@
       "name": "feed-ift-tt-otnw7gp-3f7bee76",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8417b8e4-ba9e-5213-ac8f-6c2ab7ab56a9" ]
+      "object_refs": [
+        "indicator--9bb59de3-4b1e-5625-8eb7-59726efe7be8",
+        "indicator--e7742ffd-0fe9-547d-83ac-da535dcef00d",
+        "indicator--ef56be30-6fe7-5e36-ad59-895ceb348635",
+        "indicator--eae84e11-0bea-52bb-bb27-806ed4d03e66",
+        "indicator--ce0fc008-e73e-5d6f-95c5-4df5441bc4f2",
+        "indicator--94b389e9-b63a-599d-a501-68a2f05ea883",
+        "indicator--a41c3c10-ef27-5027-9a61-a66562ed814a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bb59de3-4b1e-5625-8eb7-59726efe7be8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "1000000000000000.com",
+      "pattern": "[domain-name:value = '1000000000000000.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7742ffd-0fe9-547d-83ac-da535dcef00d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "178.236.247.7",
+      "pattern": "[ipv4-addr:value = '178.236.247.7']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef56be30-6fe7-5e36-ad59-895ceb348635",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "isp.exe",
+      "pattern": "[file:name = 'isp.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eae84e11-0bea-52bb-bb27-806ed4d03e66",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "pas.ps1",
+      "pattern": "[file:name = 'pas.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce0fc008-e73e-5d6f-95c5-4df5441bc4f2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "rushpapers.com",
+      "pattern": "[domain-name:value = 'rushpapers.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94b389e9-b63a-599d-a501-68a2f05ea883",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "snxhidlib.dll",
+      "pattern": "[file:name = 'snxhidlib.dll']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a41c3c10-ef27-5027-9a61-a66562ed814a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "web.log",
+      "pattern": "[file:name = 'web.log']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -14,10 +14,17 @@
       "object_refs": [
         "indicator--643647c3-f50b-55e3-b2c9-2d680ad6d4ff",
         "indicator--f4e9bbb4-b933-5359-ae45-04b838a8374e",
+        "indicator--dc6daf33-3913-5cb9-abe0-5967a013b996",
+        "indicator--5835db7f-93c8-52f7-a73f-dfbd08a98103",
         "indicator--acc637b1-c7c7-5496-8fa9-0cf86fa8d243",
         "indicator--081cf497-7b60-5c72-8d71-4eb42e008ec9",
+        "indicator--58cff90c-6c38-59a8-b39e-16eab60a784e",
         "indicator--63a26f39-fc48-544b-a02a-211a80174e52",
+        "indicator--2a4bea2b-b844-5253-8e34-295aa09f2495",
+        "indicator--792f6287-1714-5e22-a68e-13e27abac92c",
         "indicator--d99832ec-1fb1-515b-acaa-e90d5443a8cd",
+        "indicator--28cce9eb-60d9-5278-8efd-71247b641100",
+        "indicator--6f5c4dfd-b7d2-55d8-9bd4-a1a65c63b9db",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -47,6 +54,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--dc6daf33-3913-5cb9-abe0-5967a013b996",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "7hweuyd.ps1",
+      "pattern": "[file:name = '7hweuyd.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5835db7f-93c8-52f7-a73f-dfbd08a98103",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "chrome.ps1",
+      "pattern": "[file:name = 'chrome.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--acc637b1-c7c7-5496-8fa9-0cf86fa8d243",
       "created": "2025-09-17T00:00:00.000Z",
       "modified": "2025-09-17T00:00:00.000Z",
@@ -69,6 +98,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--58cff90c-6c38-59a8-b39e-16eab60a784e",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/entire73/leedohun/main/",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/entire73/leedohun/main/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--63a26f39-fc48-544b-a02a-211a80174e52",
       "created": "2025-09-17T00:00:00.000Z",
       "modified": "2025-09-17T00:00:00.000Z",
@@ -80,11 +120,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--2a4bea2b-b844-5253-8e34-295aa09f2495",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "ofx.txt",
+      "pattern": "[file:name = 'ofx.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--792f6287-1714-5e22-a68e-13e27abac92c",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "powershell.exe",
+      "pattern": "[file:name = 'powershell.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--d99832ec-1fb1-515b-acaa-e90d5443a8cd",
       "created": "2025-09-17T00:00:00.000Z",
       "modified": "2025-09-17T00:00:00.000Z",
       "name": "sercontent.com",
       "pattern": "[domain-name:value = 'sercontent.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28cce9eb-60d9-5278-8efd-71247b641100",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "system_first.ps1",
+      "pattern": "[file:name = 'system_first.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f5c4dfd-b7d2-55d8-9bd4-a1a65c63b9db",
+      "created": "2025-09-17T00:00:00.000Z",
+      "modified": "2025-09-17T00:00:00.000Z",
+      "name": "temp.ps1",
+      "pattern": "[file:name = 'temp.ps1']",
       "pattern_type": "stix",
       "valid_from": "2025-09-17T00:00:00.000Z"
     },

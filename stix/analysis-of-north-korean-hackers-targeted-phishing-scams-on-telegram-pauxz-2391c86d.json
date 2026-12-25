@@ -13,6 +13,7 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--42160f2e-df40-545d-b7dc-eec2c2ad9dc1",
+        "indicator--a2fa0b34-2af8-5836-8555-804bfd8d3cca",
         "indicator--9b733421-3ab0-5d1d-ae93-a8efc3598f0a",
         "indicator--ce8959c3-23ab-50f3-adf3-67010b2843de",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
@@ -27,6 +28,17 @@
       "modified": "2023-12-06T00:00:00.000Z",
       "name": "104.168.137.21",
       "pattern": "[ipv4-addr:value = '104.168.137.21']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2fa0b34-2af8-5836-8555-804bfd8d3cca",
+      "created": "2023-12-06T00:00:00.000Z",
+      "modified": "2023-12-06T00:00:00.000Z",
+      "name": "IP_Request.scpt",
+      "pattern": "[file:name = 'IP_Request.scpt']",
       "pattern_type": "stix",
       "valid_from": "2023-12-06T00:00:00.000Z"
     },

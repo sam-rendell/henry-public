@@ -11,7 +11,44 @@
       "name": "Rekt - Mantra of Misfortune",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3a24640a-9ee8-5882-bf4a-34d2ebda0a63" ]
+      "object_refs": [
+        "indicator--d11e73ae-5f11-5fe6-a948-84d37cf4cfc6",
+        "indicator--0f60bf1d-4942-50f9-961b-91c134f5706c",
+        "indicator--50bb5ff7-2a28-57e3-a082-0b82765efa9f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d11e73ae-5f11-5fe6-a948-84d37cf4cfc6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x84ee76aa90c9bacb96fcf8748a0ccc0c8ba9f248",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x84ee76aa90c9bacb96fcf8748a0ccc0c8ba9f248']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f60bf1d-4942-50f9-961b-91c134f5706c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x9a46e2dceb5bfaf90fe4d248d569d61cbfd01a28",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x9a46e2dceb5bfaf90fe4d248d569d61cbfd01a28']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50bb5ff7-2a28-57e3-a082-0b82765efa9f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xb37dbdec19737d52cdc8fd969b92baa9e044f26a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb37dbdec19737d52cdc8fd969b92baa9e044f26a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

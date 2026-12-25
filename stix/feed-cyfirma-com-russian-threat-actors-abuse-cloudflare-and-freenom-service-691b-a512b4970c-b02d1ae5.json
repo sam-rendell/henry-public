@@ -11,7 +11,116 @@
       "name": "Russian Threat Actors Abuse Cloudflare and Freenom Services to run DaaS Program - CYFIRMA",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8161acbe-cbc0-5129-b91d-c7d038466967" ]
+      "object_refs": [
+        "indicator--1f050b42-ebb8-5947-a38c-6d69130c0333",
+        "indicator--d43e945d-8483-5264-822e-5b5b9d7874ad",
+        "indicator--5cc5cf93-6ca7-5e58-ade8-c812fb6b4c37",
+        "indicator--d683e0a8-2c9f-5d97-a065-1763c9aaf832",
+        "indicator--a4a08dcd-142c-5c90-83f5-f36f2c577931",
+        "indicator--199aad94-0ee7-592a-82c4-2909e9385381",
+        "indicator--78fad8c4-4816-5622-a0fa-a4f05caecbf6",
+        "indicator--55ef57da-ea28-57b9-bdfa-b2baf065b3d5",
+        "indicator--acb24f8c-8549-5fc4-84c6-43872e600162"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f050b42-ebb8-5947-a38c-6d69130c0333",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x230d0b18617eb7cd98d74726c17f10af3276d586",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x230d0b18617eb7cd98d74726c17f10af3276d586']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d43e945d-8483-5264-822e-5b5b9d7874ad",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "bullsstored.com",
+      "pattern": "[domain-name:value = 'bullsstored.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5cc5cf93-6ca7-5e58-ade8-c812fb6b4c37",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cbrdackz.fun",
+      "pattern": "[domain-name:value = 'cbrdackz.fun']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d683e0a8-2c9f-5d97-a065-1763c9aaf832",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cbrzcommunity.fun",
+      "pattern": "[domain-name:value = 'cbrzcommunity.fun']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4a08dcd-142c-5c90-83f5-f36f2c577931",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "firstspconf.com",
+      "pattern": "[domain-name:value = 'firstspconf.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--199aad94-0ee7-592a-82c4-2909e9385381",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "skellion.pro",
+      "pattern": "[domain-name:value = 'skellion.pro']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--78fad8c4-4816-5622-a0fa-a4f05caecbf6",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "spaceskelliesstores.com",
+      "pattern": "[domain-name:value = 'spaceskelliesstores.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--55ef57da-ea28-57b9-bdfa-b2baf065b3d5",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "spskelonline.com",
+      "pattern": "[domain-name:value = 'spskelonline.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acb24f8c-8549-5fc4-84c6-43872e600162",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "zyberparty.tech",
+      "pattern": "[domain-name:value = 'zyberparty.tech']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

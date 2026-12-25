@@ -12,10 +12,118 @@
       "published": "2022-08-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--935a6a2d-5551-59f9-b0c4-6fca1f30dae3",
+        "indicator--29506e7e-e466-50f6-aafe-509667c58749",
+        "indicator--76fe3c08-5c07-5635-8b30-e7df3374fb4c",
+        "indicator--80f11595-48a0-5280-882c-3127d5f1ec1e",
+        "indicator--5546d126-dfff-5875-9c46-70aea43aecc5",
+        "indicator--e81327d1-359d-58b6-bd51-c3fcc05c26f3",
+        "indicator--dcde7758-efd6-5444-b95f-63a6d5ada3db",
+        "indicator--61112e8c-b5ee-5704-b2bf-6ea10068a16c",
+        "indicator--bf7c5da3-e99d-5b1b-a7a2-2eedc7540cbc",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--935a6a2d-5551-59f9-b0c4-6fca1f30dae3",
+      "created": "2022-08-12T00:00:00.000Z",
+      "modified": "2022-08-12T00:00:00.000Z",
+      "name": "U.S-Japan.zip",
+      "pattern": "[file:name = 'U.S-Japan.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--29506e7e-e466-50f6-aafe-509667c58749",
+      "created": "2022-08-12T00:00:00.000Z",
+      "modified": "2022-08-12T00:00:00.000Z",
+      "name": "celastradepro_win_installer_1.00.00.msi",
+      "pattern": "[file:name = 'celastradepro_win_installer_1.00.00.msi']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76fe3c08-5c07-5635-8b30-e7df3374fb4c",
+      "created": "2022-08-12T00:00:00.000Z",
+      "modified": "2022-08-12T00:00:00.000Z",
+      "name": "evtchk.bat",
+      "pattern": "[file:name = 'evtchk.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80f11595-48a0-5280-882c-3127d5f1ec1e",
+      "created": "2022-08-12T00:00:00.000Z",
+      "modified": "2022-08-12T00:00:00.000Z",
+      "name": "evtchk.txt",
+      "pattern": "[file:name = 'evtchk.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5546d126-dfff-5875-9c46-70aea43aecc5",
+      "created": "2022-08-12T00:00:00.000Z",
+      "modified": "2022-08-12T00:00:00.000Z",
+      "name": "evtdiag.exe",
+      "pattern": "[file:name = 'evtdiag.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e81327d1-359d-58b6-bd51-c3fcc05c26f3",
+      "created": "2022-08-12T00:00:00.000Z",
+      "modified": "2022-08-12T00:00:00.000Z",
+      "name": "evtsys.exe",
+      "pattern": "[file:name = 'evtsys.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dcde7758-efd6-5444-b95f-63a6d5ada3db",
+      "created": "2022-08-12T00:00:00.000Z",
+      "modified": "2022-08-12T00:00:00.000Z",
+      "name": "http://update.drp.su/drpdump.exe",
+      "pattern": "[url:value = 'http://update.drp.su/drpdump.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61112e8c-b5ee-5704-b2bf-6ea10068a16c",
+      "created": "2022-08-12T00:00:00.000Z",
+      "modified": "2022-08-12T00:00:00.000Z",
+      "name": "scarcroft.net",
+      "pattern": "[domain-name:value = 'scarcroft.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf7c5da3-e99d-5b1b-a7a2-2eedc7540cbc",
+      "created": "2022-08-12T00:00:00.000Z",
+      "modified": "2022-08-12T00:00:00.000Z",
+      "name": "www.celasllc.com",
+      "pattern": "[domain-name:value = 'www.celasllc.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-12T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

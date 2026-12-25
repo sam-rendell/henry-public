@@ -15,10 +15,13 @@
         "indicator--a0841275-80e2-5369-b572-f2096b39a775",
         "indicator--d72e4c87-2f6f-58da-9d98-67a970a06602",
         "indicator--ce83873a-d79b-5757-b9e9-0094fa4d1159",
+        "indicator--956de273-7a86-530e-8b77-728ad963ae7f",
+        "indicator--61961970-9dfd-5dee-b498-3edecf7c16cd",
         "indicator--f64ff89e-cd20-5689-8102-5f9701cfa323",
         "indicator--cd314eca-33d9-577b-824f-169ccc325722",
         "indicator--34702f74-6c65-59f5-a850-330ac9480c97",
         "indicator--a27b329c-b30c-5368-995c-34535df4d49f",
+        "indicator--82d2467d-15e6-5d7e-88ac-ad88177aad9a",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -53,6 +56,28 @@
       "modified": "2023-08-01T00:00:00.000Z",
       "name": "5fe80f1b1e90815886a0553f2c322cc7",
       "pattern": "[file:hashes.MD5 = '5fe80f1b1e90815886a0553f2c322cc7']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--956de273-7a86-530e-8b77-728ad963ae7f",
+      "created": "2023-08-01T00:00:00.000Z",
+      "modified": "2023-08-01T00:00:00.000Z",
+      "name": "NA_510898ad9082dfc559aa51184.ps1",
+      "pattern": "[file:name = 'NA_510898ad9082dfc559aa51184.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--61961970-9dfd-5dee-b498-3edecf7c16cd",
+      "created": "2023-08-01T00:00:00.000Z",
+      "modified": "2023-08-01T00:00:00.000Z",
+      "name": "demo.ps1",
+      "pattern": "[file:name = 'demo.ps1']",
       "pattern_type": "stix",
       "valid_from": "2023-08-01T00:00:00.000Z"
     },
@@ -97,6 +122,17 @@
       "modified": "2023-08-01T00:00:00.000Z",
       "name": "one.bandi.tokyo",
       "pattern": "[domain-name:value = 'one.bandi.tokyo']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82d2467d-15e6-5d7e-88ac-ad88177aad9a",
+      "created": "2023-08-01T00:00:00.000Z",
+      "modified": "2023-08-01T00:00:00.000Z",
+      "name": "via.chm",
+      "pattern": "[file:name = 'via.chm']",
       "pattern_type": "stix",
       "valid_from": "2023-08-01T00:00:00.000Z"
     },

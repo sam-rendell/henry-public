@@ -12,14 +12,31 @@
       "published": "2024-03-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--372734c1-a991-575c-8327-26d4b3d9d4d7",
         "indicator--00d20567-4253-54cc-9f2e-b38dcc5017c2",
         "indicator--480a99dc-8d7c-5878-856f-c36bf4dc8572",
         "indicator--05ca9e31-67e3-5da7-87b6-868cbbb41058",
         "indicator--5f766678-91e4-5e8e-8dba-2a3f09eec746",
+        "indicator--2f2ebe2e-6579-5b25-9950-6abc1bfa8b85",
+        "indicator--13719ae3-4231-5519-b5d3-2d33fd7a7c97",
         "indicator--5e77a9db-fe13-55ce-81f1-bf06ea6185fc",
         "indicator--f6f5f6c0-bcb5-5bbf-ada8-4ae6de6636d4",
+        "indicator--5abb5066-15a7-5834-a0a7-033efa4720f9",
+        "indicator--d732e0b1-a297-560f-be3b-81f7a35d5367",
+        "indicator--b800c033-29fa-5ddf-b9f0-e35e367142e0",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--372734c1-a991-575c-8327-26d4b3d9d4d7",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "12539ac37a81cc2e19338a67d237f833",
+      "pattern": "[file:hashes.MD5 = '12539ac37a81cc2e19338a67d237f833']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -68,6 +85,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--2f2ebe2e-6579-5b25-9950-6abc1bfa8b85",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "malicious_v2.0_beta.xlsm",
+      "pattern": "[file:name = 'malicious_v2.0_beta.xlsm']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--13719ae3-4231-5519-b5d3-2d33fd7a7c97",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "malicious_v2.0_beta.xlsm.b64",
+      "pattern": "[file:name = 'malicious_v2.0_beta.xlsm.b64']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5e77a9db-fe13-55ce-81f1-bf06ea6185fc",
       "created": "2024-03-12T00:00:00.000Z",
       "modified": "2024-03-12T00:00:00.000Z",
@@ -84,6 +123,39 @@
       "modified": "2024-03-12T00:00:00.000Z",
       "name": "tes.co",
       "pattern": "[domain-name:value = 'tes.co']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5abb5066-15a7-5834-a0a7-033efa4720f9",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "wg5Du.iWJ446",
+      "pattern": "[file:name = 'wg5Du.iWJ446']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d732e0b1-a297-560f-be3b-81f7a35d5367",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "wg5Du.iWJ446.b64",
+      "pattern": "[file:name = 'wg5Du.iWJ446.b64']",
+      "pattern_type": "stix",
+      "valid_from": "2024-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b800c033-29fa-5ddf-b9f0-e35e367142e0",
+      "created": "2024-03-12T00:00:00.000Z",
+      "modified": "2024-03-12T00:00:00.000Z",
+      "name": "wg5Du.iWJ446.bat",
+      "pattern": "[file:name = 'wg5Du.iWJ446.bat']",
       "pattern_type": "stix",
       "valid_from": "2024-03-12T00:00:00.000Z"
     },

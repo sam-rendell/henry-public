@@ -11,7 +11,32 @@
       "name": "Rekt - Yo Protocol's Slippage Bomb",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9b06398e-5bc2-5eb1-8275-ec18f57519d6" ]
+      "object_refs": [
+        "indicator--0f91c0b2-90fc-57a8-b0ad-fd534de73aea",
+        "indicator--aac34bc8-772c-5b53-bd6b-8397223be143"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f91c0b2-90fc-57a8-b0ad-fd534de73aea",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x6aff59e800dc219ff0d1614b3dc512e7a07159197b2a6a26969a9ca25c3e33b4",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x6aff59e800dc219ff0d1614b3dc512e7a07159197b2a6a26969a9ca25c3e33b4']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aac34bc8-772c-5b53-bd6b-8397223be143",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x816cc2d41c3e85c0951d4f2f940a95f820d69cdbcf800262b8991d4ea159e105",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x816cc2d41c3e85c0951d4f2f940a95f820d69cdbcf800262b8991d4ea159e105']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

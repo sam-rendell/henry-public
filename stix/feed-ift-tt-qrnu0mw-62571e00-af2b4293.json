@@ -11,7 +11,32 @@
       "name": "A Deep Dive into Brute Ratel C4 payloads – CYBER GEEKS",
       "published": "2023-08-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8bd911e9-8195-5ebc-9b34-ed1917596900" ]
+      "object_refs": [
+        "indicator--091ef12b-3104-5c99-89c3-4fdf9fd30d04",
+        "indicator--fa4c32c4-ab60-5639-8939-3d25733adab6"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--091ef12b-3104-5c99-89c3-4fdf9fd30d04",
+      "created": "2023-08-31T00:00:00.000Z",
+      "modified": "2023-08-31T00:00:00.000Z",
+      "name": "45.77.172.28",
+      "pattern": "[ipv4-addr:value = '45.77.172.28']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-31T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa4c32c4-ab60-5639-8939-3d25733adab6",
+      "created": "2023-08-31T00:00:00.000Z",
+      "modified": "2023-08-31T00:00:00.000Z",
+      "name": "d71dc7ba8523947e08c6eec43a726fe75aed248dfd3a7c4f6537224e9ed05f6f",
+      "pattern": "[file:hashes.'SHA-256' = 'd71dc7ba8523947e08c6eec43a726fe75aed248dfd3a7c4f6537224e9ed05f6f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-31T00:00:00.000Z"
     }
   ]
 }

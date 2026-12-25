@@ -13,9 +13,15 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--a72d2e78-076e-5c05-844c-67494210c42b",
+        "indicator--5031068f-66f5-554c-918e-5e8e1b46d5cd",
+        "indicator--51708548-f006-5fe8-92d6-ee1c6da62145",
+        "indicator--f773e640-9f25-563e-b456-f6b2cc7a534b",
+        "indicator--8b1e63c3-145b-5bad-a1ce-0b0b29f8722f",
         "indicator--81b09b82-b75a-5cc2-82c5-f9db9f10a69a",
+        "indicator--7f9f5f8f-72f3-53c0-8b3c-50760bdc032a",
         "indicator--f17c5bd1-6b75-54fb-b235-9db77678930a",
         "indicator--d6b1867e-1c5a-53d3-80c6-d3008fb3aec0",
+        "indicator--192a4bfe-b806-55db-9ad8-5983e94f5d9b",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -34,11 +40,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--5031068f-66f5-554c-918e-5e8e1b46d5cd",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "59.30.197.202",
+      "pattern": "[ipv4-addr:value = '59.30.197.202']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--51708548-f006-5fe8-92d6-ee1c6da62145",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "aaceae8fefcfe936e58c33215f0b3af1c3dd3f8624bddefe4d4ec01557b74214",
+      "pattern": "[file:hashes.'SHA-256' = 'aaceae8fefcfe936e58c33215f0b3af1c3dd3f8624bddefe4d4ec01557b74214']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f773e640-9f25-563e-b456-f6b2cc7a534b",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "alibabaconf.bat",
+      "pattern": "[file:name = 'alibabaconf.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b1e63c3-145b-5bad-a1ce-0b0b29f8722f",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "alibabaprotect.db",
+      "pattern": "[file:name = 'alibabaprotect.db']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--81b09b82-b75a-5cc2-82c5-f9db9f10a69a",
       "created": "2022-07-15T00:00:00.000Z",
       "modified": "2022-07-15T00:00:00.000Z",
       "name": "b25f1917d45fd0db2c82feb239b9e69e",
       "pattern": "[file:hashes.MD5 = 'b25f1917d45fd0db2c82feb239b9e69e']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f9f5f8f-72f3-53c0-8b3c-50760bdc032a",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "f96c39248a93e1248c623f991c5dd8aa",
+      "pattern": "[file:hashes.MD5 = 'f96c39248a93e1248c623f991c5dd8aa']",
       "pattern_type": "stix",
       "valid_from": "2022-07-15T00:00:00.000Z"
     },
@@ -61,6 +122,17 @@
       "modified": "2022-07-15T00:00:00.000Z",
       "name": "http://www.stracarrara.org/public/photos/image/image.asphttps://www.namchuncheon.co.kr/html/notice/list.asp",
       "pattern": "[url:value = 'http://www.stracarrara.org/public/photos/image/image.asphttps://www.namchuncheon.co.kr/html/notice/list.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--192a4bfe-b806-55db-9ad8-5983e94f5d9b",
+      "created": "2022-07-15T00:00:00.000Z",
+      "modified": "2022-07-15T00:00:00.000Z",
+      "name": "www.stracarrara.org",
+      "pattern": "[domain-name:value = 'www.stracarrara.org']",
       "pattern_type": "stix",
       "valid_from": "2022-07-15T00:00:00.000Z"
     },

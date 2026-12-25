@@ -11,7 +11,92 @@
       "name": "Gunra Ransomware Analysis Report",
       "published": "2025-07-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--37158215-8892-59c8-a3d1-9c207933d501" ]
+      "object_refs": [
+        "indicator--30d358b2-d139-5896-b2be-52a4e45dc93c",
+        "indicator--5af33c03-e019-5745-83ab-9d498eca5f18",
+        "indicator--522a564a-d353-5abf-8557-7496c51a0b7f",
+        "indicator--a710ba32-be5b-51ec-8b8c-2cfdd49ee60e",
+        "indicator--1459314b-64e3-537b-8848-2ba126b08f03",
+        "indicator--ee783750-dea4-5a0a-a3b8-d3bc4024e6e1",
+        "indicator--ce127484-a935-5794-9f86-df6bb38390e3"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30d358b2-d139-5896-b2be-52a4e45dc93c",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": ".ENCRT",
+      "pattern": "[file:name = '.ENCRT']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5af33c03-e019-5745-83ab-9d498eca5f18",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "22c47ec98718ab243f2f474170366a1780368e084d1bf6adcd60450a9289e4be",
+      "pattern": "[file:hashes.'SHA-256' = '22c47ec98718ab243f2f474170366a1780368e084d1bf6adcd60450a9289e4be']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--522a564a-d353-5abf-8557-7496c51a0b7f",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "844e3b0d066e7da30e704be770c26e5e",
+      "pattern": "[file:hashes.MD5 = '844e3b0d066e7da30e704be770c26e5e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a710ba32-be5b-51ec-8b8c-2cfdd49ee60e",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "91f8fc7a3290611e28a35a403fd815554d9d856006cc2ee91ccdb64057ae53b0",
+      "pattern": "[file:hashes.'SHA-256' = '91f8fc7a3290611e28a35a403fd815554d9d856006cc2ee91ccdb64057ae53b0']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1459314b-64e3-537b-8848-2ba126b08f03",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "94b68826818ffe8ceb88884d644ad4fc",
+      "pattern": "[file:hashes.MD5 = '94b68826818ffe8ceb88884d644ad4fc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee783750-dea4-5a0a-a3b8-d3bc4024e6e1",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "CONTI_LOG.txt",
+      "pattern": "[file:name = 'CONTI_LOG.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ce127484-a935-5794-9f86-df6bb38390e3",
+      "created": "2025-07-25T00:00:00.000Z",
+      "modified": "2025-07-25T00:00:00.000Z",
+      "name": "R3adm3.txt",
+      "pattern": "[file:name = 'R3adm3.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-25T00:00:00.000Z"
     }
   ]
 }

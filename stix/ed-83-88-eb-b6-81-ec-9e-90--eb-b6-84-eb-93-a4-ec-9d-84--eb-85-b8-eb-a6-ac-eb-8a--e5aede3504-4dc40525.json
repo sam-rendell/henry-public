@@ -14,7 +14,11 @@
       "object_refs": [
         "indicator--243de4c2-7cd0-5cb9-9e5f-5f748e9f8bcc",
         "indicator--816f4aab-2268-5ce3-8cca-32fca3edbb87",
+        "indicator--ac91c6f0-d7d4-5aab-978b-07cc6608450c",
         "indicator--08284ddb-62aa-5f5d-bb08-e76b8891c115",
+        "indicator--1103c27a-dfce-566b-9532-a59ce30fea3e",
+        "indicator--d1b1da36-cbb9-5a45-afae-c7b2961ec724",
+        "indicator--4adf2ed8-ad8b-5b58-b7f2-55e65df74f55",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
@@ -44,11 +48,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ac91c6f0-d7d4-5aab-978b-07cc6608450c",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "caption.dat",
+      "pattern": "[file:name = 'caption.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--08284ddb-62aa-5f5d-bb08-e76b8891c115",
       "created": "2025-06-27T00:00:00.000Z",
       "modified": "2025-06-27T00:00:00.000Z",
       "name": "e917166ed0096688994709acb94233ba3f3be39b",
       "pattern": "[file:hashes.'SHA-1' = 'e917166ed0096688994709acb94233ba3f3be39b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1103c27a-dfce-566b-9532-a59ce30fea3e",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "elephant.dat",
+      "pattern": "[file:name = 'elephant.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1b1da36-cbb9-5a45-afae-c7b2961ec724",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "kernel32.dll",
+      "pattern": "[file:name = 'kernel32.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4adf2ed8-ad8b-5b58-b7f2-55e65df74f55",
+      "created": "2025-06-27T00:00:00.000Z",
+      "modified": "2025-06-27T00:00:00.000Z",
+      "name": "sharke.bat",
+      "pattern": "[file:name = 'sharke.bat']",
       "pattern_type": "stix",
       "valid_from": "2025-06-27T00:00:00.000Z"
     },

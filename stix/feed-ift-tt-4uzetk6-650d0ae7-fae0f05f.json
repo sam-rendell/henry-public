@@ -11,7 +11,44 @@
       "name": "ToxicPanda: a new banking trojan from Asia hit Europe and LATAM",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0cb4738d-58e9-547d-8794-e279fe6768c5" ]
+      "object_refs": [
+        "indicator--06b6c314-879a-5dba-8e13-97253ed7946f",
+        "indicator--1d8da55b-14af-5f4d-b4d9-4419ef33fc09",
+        "indicator--49a22eed-b88a-5698-9484-54612b65842b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06b6c314-879a-5dba-8e13-97253ed7946f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "config.toml",
+      "pattern": "[file:name = 'config.toml']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d8da55b-14af-5f4d-b4d9-4419ef33fc09",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "dksu.top",
+      "pattern": "[domain-name:value = 'dksu.top']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49a22eed-b88a-5698-9484-54612b65842b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "langs.json",
+      "pattern": "[file:name = 'langs.json']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

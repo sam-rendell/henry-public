@@ -11,7 +11,32 @@
       "name": "402bridge loses over 17,000 USDC",
       "published": "2025-10-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7a5deb49-a366-58d6-b0c4-75213b054a84" ]
+      "object_refs": [
+        "indicator--14366cf8-609b-5c2b-b767-f0db328fe09b",
+        "indicator--c64ffb93-8915-5ba3-ace7-0be5e47552a6"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14366cf8-609b-5c2b-b767-f0db328fe09b",
+      "created": "2025-10-28T00:00:00.000Z",
+      "modified": "2025-10-28T00:00:00.000Z",
+      "name": "0x2b8f95560b5f1d1a439dd4d150b28fae2b6b361f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x2b8f95560b5f1d1a439dd4d150b28fae2b6b361f']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c64ffb93-8915-5ba3-ace7-0be5e47552a6",
+      "created": "2025-10-28T00:00:00.000Z",
+      "modified": "2025-10-28T00:00:00.000Z",
+      "name": "0xed1afc4dcfb39b9ab9d67f3f7f7d02803cea9fc5",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xed1afc4dcfb39b9ab9d67f3f7f7d02803cea9fc5']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-28T00:00:00.000Z"
     }
   ]
 }

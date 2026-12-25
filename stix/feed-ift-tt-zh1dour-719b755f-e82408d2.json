@@ -11,7 +11,32 @@
       "name": "The Citizen Lab Bad Connection: Uncovering Global Telecom Exploitation by Covert Surveillance Actors",
       "published": "2026-04-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--68dd6db2-54ff-5e9a-8b55-f862eb9792fc" ]
+      "object_refs": [
+        "indicator--0a3eef8a-379a-55fd-9b9e-00864e6dae86",
+        "indicator--dea41f66-418a-55fb-9cec-c0fc282002ae"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a3eef8a-379a-55fd-9b9e-00864e6dae86",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "185.24.204.0/29",
+      "pattern": "[ipv4-addr:value = '185.24.204.0/29']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dea41f66-418a-55fb-9cec-c0fc282002ae",
+      "created": "2026-04-23T00:00:00.000Z",
+      "modified": "2026-04-23T00:00:00.000Z",
+      "name": "185.24.204.8/29",
+      "pattern": "[ipv4-addr:value = '185.24.204.8/29']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-23T00:00:00.000Z"
     }
   ]
 }

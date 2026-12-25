@@ -16,10 +16,13 @@
         "indicator--46ecc898-0aa6-562b-bf4c-f0bd0c674ac1",
         "indicator--8441de79-57df-5ff3-b951-1036f418f2db",
         "indicator--1a1e1f78-1b99-5057-bfd5-f1754044b26a",
+        "indicator--ae1d5784-5b31-58dd-8f73-e9122e95d9d1",
         "indicator--505de0bf-89f7-5da9-a6fa-b2873a0c0539",
         "indicator--3e753b58-b612-5e09-a269-e1cd066c8f73",
         "indicator--982a683b-ea81-5435-8f3d-81b5ff86a8cb",
         "indicator--b0be9707-522e-5066-b571-8854143a85ce",
+        "indicator--e2ccb883-3766-557d-b402-2e8645c1e81e",
+        "indicator--17180536-e065-5740-a693-f59bfe71294b",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -71,6 +74,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ae1d5784-5b31-58dd-8f73-e9122e95d9d1",
+      "created": "2024-08-28T00:00:00.000Z",
+      "modified": "2024-08-28T00:00:00.000Z",
+      "name": "WerFault.lnk",
+      "pattern": "[file:name = 'WerFault.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--505de0bf-89f7-5da9-a6fa-b2873a0c0539",
       "created": "2024-08-28T00:00:00.000Z",
       "modified": "2024-08-28T00:00:00.000Z",
@@ -109,6 +123,28 @@
       "modified": "2024-08-28T00:00:00.000Z",
       "name": "e4b8e64ba6493120c7728bddc844e628",
       "pattern": "[file:hashes.MD5 = 'e4b8e64ba6493120c7728bddc844e628']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2ccb883-3766-557d-b402-2e8645c1e81e",
+      "created": "2024-08-28T00:00:00.000Z",
+      "modified": "2024-08-28T00:00:00.000Z",
+      "name": "faultrep.dll",
+      "pattern": "[file:name = 'faultrep.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2024-08-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17180536-e065-5740-a693-f59bfe71294b",
+      "created": "2024-08-28T00:00:00.000Z",
+      "modified": "2024-08-28T00:00:00.000Z",
+      "name": "werfault.exe",
+      "pattern": "[file:name = 'werfault.exe']",
       "pattern_type": "stix",
       "valid_from": "2024-08-28T00:00:00.000Z"
     },

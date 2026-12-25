@@ -11,7 +11,32 @@
       "name": "Mini Shai-Hulud Hits @antv Ecosystem, 639 Compromised npm Package Versions",
       "published": "2026-05-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--6c7f89bc-de6b-52c5-a47c-281b24fd34d0" ]
+      "object_refs": [
+        "indicator--6c844d73-ba18-5e76-8334-8617e8a2c83d",
+        "indicator--96e79415-5615-5181-b2a7-6233b2e06646"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c844d73-ba18-5e76-8334-8617e8a2c83d",
+      "created": "2026-05-19T00:00:00.000Z",
+      "modified": "2026-05-19T00:00:00.000Z",
+      "name": "https://t.m-kosche.com/api/public/otel/v1/traces",
+      "pattern": "[url:value = 'https://t.m-kosche.com/api/public/otel/v1/traces']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--96e79415-5615-5181-b2a7-6233b2e06646",
+      "created": "2026-05-19T00:00:00.000Z",
+      "modified": "2026-05-19T00:00:00.000Z",
+      "name": "t.m-kosche.com",
+      "pattern": "[domain-name:value = 't.m-kosche.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-19T00:00:00.000Z"
     }
   ]
 }

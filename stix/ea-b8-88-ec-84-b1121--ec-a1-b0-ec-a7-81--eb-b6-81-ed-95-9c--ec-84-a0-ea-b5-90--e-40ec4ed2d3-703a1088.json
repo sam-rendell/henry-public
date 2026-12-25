@@ -12,9 +12,57 @@
       "published": "2019-06-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--87dc999d-3eb1-5205-9e06-89b048685afa",
+        "indicator--700c916b-3f0c-55c4-8c6e-5819a14c8adb",
+        "indicator--631571e2-1abd-5db3-904a-35829d110076",
+        "indicator--84d43db1-9662-5baf-8367-bd46b28116cb",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87dc999d-3eb1-5205-9e06-89b048685afa",
+      "created": "2019-06-15T00:00:00.000Z",
+      "modified": "2019-06-15T00:00:00.000Z",
+      "name": "bin0002.ps",
+      "pattern": "[domain-name:value = 'bin0002.ps']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--700c916b-3f0c-55c4-8c6e-5819a14c8adb",
+      "created": "2019-06-15T00:00:00.000Z",
+      "modified": "2019-06-15T00:00:00.000Z",
+      "name": "eb4384dbdac5f5177533714551bf16e2",
+      "pattern": "[file:hashes.MD5 = 'eb4384dbdac5f5177533714551bf16e2']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--631571e2-1abd-5db3-904a-35829d110076",
+      "created": "2019-06-15T00:00:00.000Z",
+      "modified": "2019-06-15T00:00:00.000Z",
+      "name": "label.exe",
+      "pattern": "[file:name = 'label.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84d43db1-9662-5baf-8367-bd46b28116cb",
+      "created": "2019-06-15T00:00:00.000Z",
+      "modified": "2019-06-15T00:00:00.000Z",
+      "name": "sort.exe",
+      "pattern": "[file:name = 'sort.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-06-15T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

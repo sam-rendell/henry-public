@@ -11,7 +11,32 @@
       "name": "Web3 安全 | Compounder Finance 被攻击事件分析",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d79eb02a-b9a5-5815-8b4f-70a058685b9f" ]
+      "object_refs": [
+        "indicator--59423c2f-1b75-5055-aa0f-bd589b2090c1",
+        "indicator--455d2e7e-533f-5c78-8b15-ff07de45af36"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--59423c2f-1b75-5055-aa0f-bd589b2090c1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x0e816b0d0a66252c72af822d3e0773a2676f3278",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0e816b0d0a66252c72af822d3e0773a2676f3278']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--455d2e7e-533f-5c78-8b15-ff07de45af36",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x2d7973177d594237a9b347cd41082af4cbb40f2b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x2d7973177d594237a9b347cd41082af4cbb40f2b']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

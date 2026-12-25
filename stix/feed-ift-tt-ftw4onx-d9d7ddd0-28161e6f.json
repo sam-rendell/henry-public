@@ -11,7 +11,56 @@
       "name": "In-depth Analysis of the PyTorch Dependency Confusion Administered Malware",
       "published": "2023-01-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--5a47593d-1e85-5f28-be78-357b4ce8e769" ]
+      "object_refs": [
+        "indicator--8edfb2af-029e-5c72-a1af-fd383185b72b",
+        "indicator--9f6716d7-1bff-57ea-8cd1-ca172ff19935",
+        "indicator--aeb5e12d-5622-5003-adc9-12a22e928d0a",
+        "indicator--5276e022-97dd-5c5b-a0ab-bd5cce800b2c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8edfb2af-029e-5c72-a1af-fd383185b72b",
+      "created": "2023-01-04T00:00:00.000Z",
+      "modified": "2023-01-04T00:00:00.000Z",
+      "name": "908596ffe11c30d1669431f3f4cb54f2",
+      "pattern": "[file:hashes.MD5 = '908596ffe11c30d1669431f3f4cb54f2']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f6716d7-1bff-57ea-8cd1-ca172ff19935",
+      "created": "2023-01-04T00:00:00.000Z",
+      "modified": "2023-01-04T00:00:00.000Z",
+      "name": "h4ck.cfd",
+      "pattern": "[domain-name:value = 'h4ck.cfd']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aeb5e12d-5622-5003-adc9-12a22e928d0a",
+      "created": "2023-01-04T00:00:00.000Z",
+      "modified": "2023-01-04T00:00:00.000Z",
+      "name": "triton",
+      "pattern": "[file:name = 'triton']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5276e022-97dd-5c5b-a0ab-bd5cce800b2c",
+      "created": "2023-01-04T00:00:00.000Z",
+      "modified": "2023-01-04T00:00:00.000Z",
+      "name": "wheezy.io",
+      "pattern": "[domain-name:value = 'wheezy.io']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-04T00:00:00.000Z"
     }
   ]
 }

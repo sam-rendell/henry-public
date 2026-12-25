@@ -15,9 +15,12 @@
         "indicator--4e507b0b-3ba9-5ce4-844f-78438f4bdef7",
         "indicator--4effdc2e-989f-5f5c-8b5c-45d6608d81c1",
         "indicator--3984751c-b345-5a32-8287-4375c4da9941",
+        "indicator--a4cff116-cc6b-5983-88fe-a26afa9d862f",
         "indicator--a83de656-9d37-578b-bda0-d1c7feed986c",
+        "indicator--e04fb7b4-7adc-5487-bae2-4e491810181a",
         "indicator--49431780-56af-5b7f-b6f8-51ff33424041",
         "indicator--c3a9b5b6-ef02-5f41-826e-26f277fb89c4",
+        "indicator--5c571dad-b1ed-59d2-9238-a0bcdb015099",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -58,11 +61,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--a4cff116-cc6b-5983-88fe-a26afa9d862f",
+      "created": "2025-05-13T00:00:00.000Z",
+      "modified": "2025-05-13T00:00:00.000Z",
+      "name": "ECRM.M.hwp.lnk",
+      "pattern": "[file:name = 'ECRM.M.hwp.lnk']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a83de656-9d37-578b-bda0-d1c7feed986c",
       "created": "2025-05-13T00:00:00.000Z",
       "modified": "2025-05-13T00:00:00.000Z",
       "name": "cf9d55508350adeee30606ebb3c31ad66ae15992",
       "pattern": "[file:hashes.'SHA-1' = 'cf9d55508350adeee30606ebb3c31ad66ae15992']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e04fb7b4-7adc-5487-bae2-4e491810181a",
+      "created": "2025-05-13T00:00:00.000Z",
+      "modified": "2025-05-13T00:00:00.000Z",
+      "name": "k.ps1",
+      "pattern": "[file:name = 'k.ps1']",
       "pattern_type": "stix",
       "valid_from": "2025-05-13T00:00:00.000Z"
     },
@@ -85,6 +110,17 @@
       "modified": "2025-05-13T00:00:00.000Z",
       "name": "stem.net",
       "pattern": "[domain-name:value = 'stem.net']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c571dad-b1ed-59d2-9238-a0bcdb015099",
+      "created": "2025-05-13T00:00:00.000Z",
+      "modified": "2025-05-13T00:00:00.000Z",
+      "name": "wscript.shell",
+      "pattern": "[domain-name:value = 'wscript.shell']",
       "pattern_type": "stix",
       "valid_from": "2025-05-13T00:00:00.000Z"
     },

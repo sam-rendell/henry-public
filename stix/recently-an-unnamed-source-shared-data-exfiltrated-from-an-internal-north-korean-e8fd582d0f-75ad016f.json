@@ -12,10 +12,58 @@
       "published": "2026-04-09T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--620cbe69-0286-5d9d-8c6e-43dfe5d1a539",
+        "indicator--0cef6824-f402-53ed-9ded-051134295b3c",
+        "indicator--24eec96a-5205-57ef-ab9e-b70d0a0161cc",
+        "indicator--e3fa3681-413f-5403-8669-5548bf9f9d77",
         "indicator--591f2bd6-75ac-5a2a-9a18-d56a13e0ca4c",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--620cbe69-0286-5d9d-8c6e-43dfe5d1a539",
+      "created": "2026-04-09T00:00:00.000Z",
+      "modified": "2026-04-09T00:00:00.000Z",
+      "name": "0xb51da55047fd899ad08ab5ce349823664d311998",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb51da55047fd899ad08ab5ce349823664d311998']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0cef6824-f402-53ed-9ded-051134295b3c",
+      "created": "2026-04-09T00:00:00.000Z",
+      "modified": "2026-04-09T00:00:00.000Z",
+      "name": "TSxYS91qoXrJUoMhWaQfMz9p2b7FTw57L3",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TSxYS91qoXrJUoMhWaQfMz9p2b7FTw57L3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24eec96a-5205-57ef-ab9e-b70d0a0161cc",
+      "created": "2026-04-09T00:00:00.000Z",
+      "modified": "2026-04-09T00:00:00.000Z",
+      "name": "download.zip",
+      "pattern": "[domain-name:value = 'download.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3fa3681-413f-5403-8669-5548bf9f9d77",
+      "created": "2026-04-09T00:00:00.000Z",
+      "modified": "2026-04-09T00:00:00.000Z",
+      "name": "investigation.io",
+      "pattern": "[domain-name:value = 'investigation.io']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-09T00:00:00.000Z"
     },
     {
       "type": "indicator",

@@ -11,7 +11,32 @@
       "name": "SlowMist: 2025 Q2 MistTrack Stolen Funds Analysis",
       "published": "2025-07-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--953301d8-7778-5d13-a6dd-253fc19b5cf6" ]
+      "object_refs": [
+        "indicator--f03769a4-86c3-5589-b129-878fb0b44f72",
+        "indicator--9d0f6819-a29e-54dd-80dd-2bb2de7e6a4a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f03769a4-86c3-5589-b129-878fb0b44f72",
+      "created": "2025-07-02T00:00:00.000Z",
+      "modified": "2025-07-02T00:00:00.000Z",
+      "name": "0x63c0c19a282a1b52b07dd5a65b58948a07dae32b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x63c0c19a282a1b52b07dd5a65b58948a07dae32b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d0f6819-a29e-54dd-80dd-2bb2de7e6a4a",
+      "created": "2025-07-02T00:00:00.000Z",
+      "modified": "2025-07-02T00:00:00.000Z",
+      "name": "signature.land",
+      "pattern": "[domain-name:value = 'signature.land']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-02T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,32 @@
       "name": "CVE-2026-108097 Deep Dive: Turning a Drupal Field UI Callback Into RCE",
       "published": "2026-10-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ab8b8a61-43d8-58c5-a227-823c6248a20b" ]
+      "object_refs": [
+        "indicator--d408526f-33d8-55c6-a423-ef5fde22ad71",
+        "indicator--870ca61e-eead-57fa-8c76-729c48bf847e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d408526f-33d8-55c6-a423-ef5fde22ad71",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": ".php_.txt",
+      "pattern": "[file:name = '.php_.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--870ca61e-eead-57fa-8c76-729c48bf847e",
+      "created": "2026-10-18T00:00:00.000Z",
+      "modified": "2026-10-18T00:00:00.000Z",
+      "name": "settings.php",
+      "pattern": "[file:name = 'settings.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-18T00:00:00.000Z"
     }
   ]
 }

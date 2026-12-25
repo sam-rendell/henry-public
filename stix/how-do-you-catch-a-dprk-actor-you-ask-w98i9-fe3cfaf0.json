@@ -11,7 +11,32 @@
       "name": "How do you catch a DPRK actor you ask",
       "published": "2025-04-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f15d7935-cc09-56f1-91a0-f19e7e78170e" ]
+      "object_refs": [
+        "indicator--d4ac936d-ca29-5407-ad03-dc541cebed08",
+        "indicator--d1a6900f-e827-5cf7-b843-349384bfa510"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4ac936d-ca29-5407-ad03-dc541cebed08",
+      "created": "2025-04-19T00:00:00.000Z",
+      "modified": "2025-04-19T00:00:00.000Z",
+      "name": "http://luke.ford.dev",
+      "pattern": "[url:value = 'http://luke.ford.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1a6900f-e827-5cf7-b843-349384bfa510",
+      "created": "2025-04-19T00:00:00.000Z",
+      "modified": "2025-04-19T00:00:00.000Z",
+      "name": "luke.ford.dev",
+      "pattern": "[domain-name:value = 'luke.ford.dev']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-19T00:00:00.000Z"
     }
   ]
 }

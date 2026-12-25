@@ -11,7 +11,44 @@
       "name": "Alert: peacenotwar module sabotages npm developers in the node-ipc package to protest the invasion of Ukraine",
       "published": "2022-03-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--96f35961-f111-54e5-be2f-c6a085e61d79" ]
+      "object_refs": [
+        "indicator--485e2910-63ad-5391-9294-1d25532a1539",
+        "indicator--3bda919c-3083-5646-bca6-835860a6e494",
+        "indicator--5d64d831-ed08-57ec-b954-7399cc71efdd"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--485e2910-63ad-5391-9294-1d25532a1539",
+      "created": "2022-03-16T00:00:00.000Z",
+      "modified": "2022-03-16T00:00:00.000Z",
+      "name": "TH-LOVE-FROM-AMERICA.txt",
+      "pattern": "[file:name = 'TH-LOVE-FROM-AMERICA.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3bda919c-3083-5646-bca6-835860a6e494",
+      "created": "2022-03-16T00:00:00.000Z",
+      "modified": "2022-03-16T00:00:00.000Z",
+      "name": "WITH-LOVE-FROM-AMERICA.txt",
+      "pattern": "[file:name = 'WITH-LOVE-FROM-AMERICA.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d64d831-ed08-57ec-b954-7399cc71efdd",
+      "created": "2022-03-16T00:00:00.000Z",
+      "modified": "2022-03-16T00:00:00.000Z",
+      "name": "node-ipc.cjs",
+      "pattern": "[file:name = 'node-ipc.cjs']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-16T00:00:00.000Z"
     }
   ]
 }

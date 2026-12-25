@@ -11,7 +11,32 @@
       "name": "AI Agent Goal Hijack: How Attackers Redirect an Agent's Goals, Planning, and Behavior",
       "published": "2026-09-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--956a190b-6fc7-50a6-a2ec-e947d964bfb1" ]
+      "object_refs": [
+        "indicator--27a53cb8-7cd8-5813-a4a1-553733f044e5",
+        "indicator--c5e25ae0-36d9-5764-a49d-c0e99f73ee4f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27a53cb8-7cd8-5813-a4a1-553733f044e5",
+      "created": "2026-09-19T00:00:00.000Z",
+      "modified": "2026-09-19T00:00:00.000Z",
+      "name": "mcp.json",
+      "pattern": "[file:name = 'mcp.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5e25ae0-36d9-5764-a49d-c0e99f73ee4f",
+      "created": "2026-09-19T00:00:00.000Z",
+      "modified": "2026-09-19T00:00:00.000Z",
+      "name": "reviewerpress.com",
+      "pattern": "[domain-name:value = 'reviewerpress.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-19T00:00:00.000Z"
     }
   ]
 }

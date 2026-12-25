@@ -11,16 +11,90 @@
       "name": "Analysis of the UwU Lend Attack",
       "published": "2024-06-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--ed02fc3a-7b74-5d71-9e2e-72e035c7c77b" ]
+      "object_refs": [
+        "indicator--211761ef-69d3-566c-944f-c1a1d4b05029",
+        "indicator--10ef4720-e105-5af7-a409-d51fbbc4faaa",
+        "indicator--60ba33e7-d666-5548-b181-97f8bb042e9e",
+        "indicator--70d172a1-dde8-521b-aecc-5dc513069148",
+        "indicator--fe589155-b6c5-57f6-b571-88f8fae408be",
+        "indicator--7bae32d4-d308-58a7-83ed-8ed82aea9eae",
+        "indicator--894e3bb4-f3b4-5963-84c6-fdb35c6bd0b6"
+      ]
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ed02fc3a-7b74-5d71-9e2e-72e035c7c77b",
+      "id": "indicator--211761ef-69d3-566c-944f-c1a1d4b05029",
       "created": "2024-06-13T00:00:00.000Z",
       "modified": "2024-06-13T00:00:00.000Z",
-      "name": "https://discord.gg/jgh9xxcjdz",
-      "pattern": "[url:value = 'https://discord.gg/jgh9xxcjdz']",
+      "name": "0x21c58d8f816578b1193aef4683e8c64405a4312e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x21c58d8f816578b1193aef4683e8c64405a4312e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10ef4720-e105-5af7-a409-d51fbbc4faaa",
+      "created": "2024-06-13T00:00:00.000Z",
+      "modified": "2024-06-13T00:00:00.000Z",
+      "name": "0x242a0fb4fde9de0dc2fd42e8db743cbc197ffa2bf6a036ba0bba303df296408b",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x242a0fb4fde9de0dc2fd42e8db743cbc197ffa2bf6a036ba0bba303df296408b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--60ba33e7-d666-5548-b181-97f8bb042e9e",
+      "created": "2024-06-13T00:00:00.000Z",
+      "modified": "2024-06-13T00:00:00.000Z",
+      "name": "0x4fea76b66db8b548842349dc01c85278da3925da",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4fea76b66db8b548842349dc01c85278da3925da']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--70d172a1-dde8-521b-aecc-5dc513069148",
+      "created": "2024-06-13T00:00:00.000Z",
+      "modified": "2024-06-13T00:00:00.000Z",
+      "name": "0x841ddf093f5188989fa1524e7b893de64b421f47",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x841ddf093f5188989fa1524e7b893de64b421f47']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe589155-b6c5-57f6-b571-88f8fae408be",
+      "created": "2024-06-13T00:00:00.000Z",
+      "modified": "2024-06-13T00:00:00.000Z",
+      "name": "0xca1bbf3b320662c89232006f1ec6624b56242850f07e0f1dadbe4f69ba0d6ac3",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xca1bbf3b320662c89232006f1ec6624b56242850f07e0f1dadbe4f69ba0d6ac3']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7bae32d4-d308-58a7-83ed-8ed82aea9eae",
+      "created": "2024-06-13T00:00:00.000Z",
+      "modified": "2024-06-13T00:00:00.000Z",
+      "name": "0xf19d66e82ffe8e203b30df9e81359f8a201517ad",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf19d66e82ffe8e203b30df9e81359f8a201517ad']",
+      "pattern_type": "stix",
+      "valid_from": "2024-06-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--894e3bb4-f3b4-5963-84c6-fdb35c6bd0b6",
+      "created": "2024-06-13T00:00:00.000Z",
+      "modified": "2024-06-13T00:00:00.000Z",
+      "name": "https://discord.gg/jGH9xXCjDZ",
+      "pattern": "[url:value = 'https://discord.gg/jGH9xXCjDZ']",
       "pattern_type": "stix",
       "valid_from": "2024-06-13T00:00:00.000Z"
     }

@@ -11,7 +11,56 @@
       "name": "The GhostAction Campaign: 3,325 Secrets Stolen Through Compromised GitHub Workflows",
       "published": "2025-09-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d40761c6-e805-55ce-9cb8-07ebbe05170f" ]
+      "object_refs": [
+        "indicator--d66374d4-3b98-5699-b19b-34c411054353",
+        "indicator--72201d2f-07d6-5a40-92a9-348284e376b4",
+        "indicator--cab1be7d-0ea9-5304-8143-fda68227b0ab",
+        "indicator--615343ab-3dc8-517d-8d41-80439c4e750f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d66374d4-3b98-5699-b19b-34c411054353",
+      "created": "2025-09-05T00:00:00.000Z",
+      "modified": "2025-09-05T00:00:00.000Z",
+      "name": "45.139.104.115",
+      "pattern": "[ipv4-addr:value = '45.139.104.115']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72201d2f-07d6-5a40-92a9-348284e376b4",
+      "created": "2025-09-05T00:00:00.000Z",
+      "modified": "2025-09-05T00:00:00.000Z",
+      "name": "https://bold-dhawan.45-139-104-115.plesk.page",
+      "pattern": "[url:value = 'https://bold-dhawan.45-139-104-115.plesk.page']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cab1be7d-0ea9-5304-8143-fda68227b0ab",
+      "created": "2025-09-05T00:00:00.000Z",
+      "modified": "2025-09-05T00:00:00.000Z",
+      "name": "https://carte-avantage.com",
+      "pattern": "[url:value = 'https://carte-avantage.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--615343ab-3dc8-517d-8d41-80439c4e750f",
+      "created": "2025-09-05T00:00:00.000Z",
+      "modified": "2025-09-05T00:00:00.000Z",
+      "name": "https://objective-hopper.45-139-104-115.plesk.page",
+      "pattern": "[url:value = 'https://objective-hopper.45-139-104-115.plesk.page']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-05T00:00:00.000Z"
     }
   ]
 }

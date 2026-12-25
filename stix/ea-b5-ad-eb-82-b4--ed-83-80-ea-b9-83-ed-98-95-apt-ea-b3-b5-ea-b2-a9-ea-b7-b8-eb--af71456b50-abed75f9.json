@@ -12,8 +12,20 @@
       "published": "2020-03-31T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--e5bc91fc-4c9d-55a0-8633-eb12d633a408",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5bc91fc-4c9d-55a0-8633-eb12d633a408",
+      "created": "2020-03-31T00:00:00.000Z",
+      "modified": "2020-03-31T00:00:00.000Z",
+      "name": "rns.bat",
+      "pattern": "[file:name = 'rns.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-03-31T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -16,9 +16,12 @@
         "indicator--ad3273a5-1a43-5de2-a67a-8b0a65c949bc",
         "indicator--763adb8f-9c57-5f4d-af78-9f8b09fdd359",
         "indicator--1b7d1ce4-bbe9-5567-9373-3aea3f1591ad",
+        "indicator--3788ad3f-b2ab-537d-a2b0-67f3d3d563d3",
         "indicator--efe69e2c-e451-5b90-9a4b-db4bf3c593c6",
         "indicator--8f1dc9df-8e9c-5806-97c6-74c772baec7f",
         "indicator--823e5b6f-3306-5ef4-9704-5a5493a956be",
+        "indicator--b1d0882a-4301-5355-9425-22cf870416f2",
+        "indicator--ec42b847-9a00-5c0d-ab79-a4a5aff8b225",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -70,6 +73,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3788ad3f-b2ab-537d-a2b0-67f3d3d563d3",
+      "created": "2023-03-15T00:00:00.000Z",
+      "modified": "2023-03-15T00:00:00.000Z",
+      "name": "conf.ps1",
+      "pattern": "[file:name = 'conf.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--efe69e2c-e451-5b90-9a4b-db4bf3c593c6",
       "created": "2023-03-15T00:00:00.000Z",
       "modified": "2023-03-15T00:00:00.000Z",
@@ -97,6 +111,28 @@
       "modified": "2023-03-15T00:00:00.000Z",
       "name": "e8475fe3ac277d2eda466aaa4d42044d7230ac650b62dde38bf9727514c3ad69",
       "pattern": "[file:hashes.'SHA-256' = 'e8475fe3ac277d2eda466aaa4d42044d7230ac650b62dde38bf9727514c3ad69']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1d0882a-4301-5355-9425-22cf870416f2",
+      "created": "2023-03-15T00:00:00.000Z",
+      "modified": "2023-03-15T00:00:00.000Z",
+      "name": "runps.vbs",
+      "pattern": "[file:name = 'runps.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec42b847-9a00-5c0d-ab79-a4a5aff8b225",
+      "created": "2023-03-15T00:00:00.000Z",
+      "modified": "2023-03-15T00:00:00.000Z",
+      "name": "version.ini",
+      "pattern": "[file:name = 'version.ini']",
       "pattern_type": "stix",
       "valid_from": "2023-03-15T00:00:00.000Z"
     },

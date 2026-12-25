@@ -11,7 +11,68 @@
       "name": "Qihoo 360's AI Product Leaked the Platform's SSL Key, Issued by Its Own CA Banned for Fraud",
       "published": "2026-03-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e8d2e887-e620-59f8-b73f-b24463bc35b1" ]
+      "object_refs": [
+        "indicator--2fdbf746-17e4-590a-bb0f-dfb344b71eb5",
+        "indicator--4f0700c4-a077-5ba9-965c-a51ab709dba3",
+        "indicator--e26aa593-8889-503a-9b04-ca8b51f44e15",
+        "indicator--d5fa6336-9d3e-5fd6-af20-02ffac892ab3",
+        "indicator--8016ac30-2704-5394-b803-1703f4a17f69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2fdbf746-17e4-590a-bb0f-dfb344b71eb5",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": ".openclaw",
+      "pattern": "[file:name = '.openclaw']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f0700c4-a077-5ba9-965c-a51ab709dba3",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "446097b7674080186a469ecb0945f5af",
+      "pattern": "[file:hashes.MD5 = '446097b7674080186a469ecb0945f5af']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e26aa593-8889-503a-9b04-ca8b51f44e15",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "device.json",
+      "pattern": "[file:name = 'device.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5fa6336-9d3e-5fd6-af20-02ffac892ab3",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "openclaw.json",
+      "pattern": "[file:name = 'openclaw.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8016ac30-2704-5394-b803-1703f4a17f69",
+      "created": "2026-03-17T00:00:00.000Z",
+      "modified": "2026-03-17T00:00:00.000Z",
+      "name": "soul.md",
+      "pattern": "[file:name = 'soul.md']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-17T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,44 @@
       "name": "The Cookies Parasite - Amir Shaked - Medium",
       "published": "2022-01-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c724330f-87cd-52e2-8231-091c0c45d460" ]
+      "object_refs": [
+        "indicator--d1b230cf-54fd-50ce-8512-cbe5a30fb173",
+        "indicator--1783fc10-1658-5f06-869d-0b17ff4780f3",
+        "indicator--34466a22-8a21-50b8-af7c-7307cd449007"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1b230cf-54fd-50ce-8512-cbe5a30fb173",
+      "created": "2022-01-27T00:00:00.000Z",
+      "modified": "2022-01-27T00:00:00.000Z",
+      "name": "f0566304.xsph.ru",
+      "pattern": "[domain-name:value = 'f0566304.xsph.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1783fc10-1658-5f06-869d-0b17ff4780f3",
+      "created": "2022-01-27T00:00:00.000Z",
+      "modified": "2022-01-27T00:00:00.000Z",
+      "name": "http://plarius.space/collect.php",
+      "pattern": "[url:value = 'http://plarius.space/collect.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--34466a22-8a21-50b8-af7c-7307cd449007",
+      "created": "2022-01-27T00:00:00.000Z",
+      "modified": "2022-01-27T00:00:00.000Z",
+      "name": "plarius.space",
+      "pattern": "[domain-name:value = 'plarius.space']",
+      "pattern_type": "stix",
+      "valid_from": "2022-01-27T00:00:00.000Z"
     }
   ]
 }

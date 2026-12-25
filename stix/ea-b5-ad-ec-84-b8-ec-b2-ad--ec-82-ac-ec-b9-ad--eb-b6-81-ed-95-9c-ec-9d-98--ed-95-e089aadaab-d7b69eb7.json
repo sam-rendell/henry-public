@@ -13,9 +13,16 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--0bfc2a78-26c0-58b5-85cd-c2228f5e724c",
+        "indicator--7e9f0b69-1587-5409-929d-55eb2ce2305b",
+        "indicator--ab46a4ad-1ffc-5103-83b4-85ca3f9a4a8e",
+        "indicator--6f97cd66-8a09-559a-8fcc-96e63ecbeb03",
+        "indicator--b8f0b9c7-6a33-551d-ac21-c505c0ccd18e",
         "indicator--5bb1dbf3-1be2-5d20-8496-e53e1587521a",
+        "indicator--083dee8e-f115-5094-afec-b6f59851cb3d",
         "indicator--cae683e4-5df7-5aa2-96ba-99f5b44bcdce",
+        "indicator--49de8581-f0d9-5448-afbc-341e80639170",
         "indicator--96c2ff3a-4044-548a-bc5e-a09fec968ac0",
+        "indicator--f42dd193-bc3d-5b09-bcf5-ca78b3d7e0d2",
         "indicator--63bc1023-09e3-5882-8948-411bbdbf0bf2",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
@@ -35,11 +42,66 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7e9f0b69-1587-5409-929d-55eb2ce2305b",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "19569508.bat",
+      "pattern": "[file:name = '19569508.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab46a4ad-1ffc-5103-83b4-85ca3f9a4a8e",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "24175147.bat",
+      "pattern": "[file:name = '24175147.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f97cd66-8a09-559a-8fcc-96e63ecbeb03",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "38808439.bat",
+      "pattern": "[file:name = '38808439.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8f0b9c7-6a33-551d-ac21-c505c0ccd18e",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "61203333.bat",
+      "pattern": "[file:name = '61203333.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5bb1dbf3-1be2-5d20-8496-e53e1587521a",
       "created": "2024-07-04T00:00:00.000Z",
       "modified": "2024-07-04T00:00:00.000Z",
       "name": "6eee6fa92a270b1f32390eec50512eea",
       "pattern": "[file:hashes.MD5 = '6eee6fa92a270b1f32390eec50512eea']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--083dee8e-f115-5094-afec-b6f59851cb3d",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "94892591.bat",
+      "pattern": "[file:name = '94892591.bat']",
       "pattern_type": "stix",
       "valid_from": "2024-07-04T00:00:00.000Z"
     },
@@ -57,11 +119,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--49de8581-f0d9-5448-afbc-341e80639170",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "gRRXda.cab",
+      "pattern": "[file:name = 'gRRXda.cab']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--96c2ff3a-4044-548a-bc5e-a09fec968ac0",
       "created": "2024-07-04T00:00:00.000Z",
       "modified": "2024-07-04T00:00:00.000Z",
       "name": "http://stvse.com/upload.php",
       "pattern": "[url:value = 'http://stvse.com/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f42dd193-bc3d-5b09-bcf5-ca78b3d7e0d2",
+      "created": "2024-07-04T00:00:00.000Z",
+      "modified": "2024-07-04T00:00:00.000Z",
+      "name": "start.vbs",
+      "pattern": "[file:name = 'start.vbs']",
       "pattern_type": "stix",
       "valid_from": "2024-07-04T00:00:00.000Z"
     },

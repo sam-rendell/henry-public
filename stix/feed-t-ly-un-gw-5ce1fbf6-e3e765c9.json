@@ -12,17 +12,24 @@
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--8ddc3a22-b12b-5cf4-88bc-284223f4131a",
+        "indicator--f2234005-641d-5360-be3c-b1f35c2f5cda",
+        "indicator--e134f020-a823-58d7-883e-1617966d1790",
+        "indicator--439c7147-acc3-5795-b297-edd7eba24b3f",
         "indicator--cbf3dc3a-d802-5252-b3d0-8912b9f5adf6",
         "indicator--0a20c3d7-6ae4-55b4-b842-84eacd73a46e",
+        "indicator--00018d13-dc61-50a0-ab63-7be27f1b0356",
         "indicator--0cb7ab76-75b8-5d4e-858f-5279d62508cb",
         "indicator--401fb83d-881c-56be-b18e-0fc295ff8e91",
         "indicator--03e88217-b65e-50d5-b4d6-a8d1034d123c",
         "indicator--890b885b-4e7d-5df6-9005-ac280fbfeccc",
         "indicator--e61d3c02-f605-57b0-a8e2-1e315fe8149b",
+        "indicator--d7c1cc2c-d851-56ef-bf68-75b6f0250b34",
         "indicator--5e54a1a9-21cb-5e76-8cb2-1d9bb55bd4f6",
         "indicator--64aecc00-8852-519c-85ec-79006101ddba",
         "indicator--45dc1c5b-c4cc-5b5f-b039-283c46372a69",
         "indicator--52bfc349-3bd7-5dec-85a5-dc4a94191c30",
+        "indicator--470b5044-1bc1-51e4-9741-ff734cc19c0f",
         "indicator--2d7ecae8-c1b1-50a4-b4c8-738f5806443b",
         "indicator--aac01b71-f201-5288-9dca-a9072826a9d3",
         "indicator--80d8932b-138a-5705-a7b4-ad2f5127da70",
@@ -45,8 +52,54 @@
         "indicator--f4f8c650-a8ba-5d51-9435-9aa45ec96359",
         "indicator--1b4eba7f-b18f-58c6-ae10-22cc7f143883",
         "indicator--94b39f48-5cba-50e8-bbb5-dc343b037818",
+        "indicator--0807b1d7-7744-520a-8835-ca2485f8b55e",
+        "indicator--e2980846-d01a-51e2-a827-dcacf320fd59",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ddc3a22-b12b-5cf4-88bc-284223f4131a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "192.64.81.23",
+      "pattern": "[ipv4-addr:value = '192.64.81.23']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2234005-641d-5360-be3c-b1f35c2f5cda",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "206.72.198.157",
+      "pattern": "[ipv4-addr:value = '206.72.198.157']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e134f020-a823-58d7-883e-1617966d1790",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "20e2de2d794dfff774b71b6dd2294a96",
+      "pattern": "[file:hashes.MD5 = '20e2de2d794dfff774b71b6dd2294a96']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--439c7147-acc3-5795-b297-edd7eba24b3f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "66.45.230.24",
+      "pattern": "[ipv4-addr:value = '66.45.230.24']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -67,6 +120,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "67.217.62.219",
       "pattern": "[ipv4-addr:value = '67.217.62.219']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00018d13-dc61-50a0-ab63-7be27f1b0356",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "930d6b4b7f4b4bcc1a2c71e21a3fcbc0",
+      "pattern": "[file:hashes.MD5 = '930d6b4b7f4b4bcc1a2c71e21a3fcbc0']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },
@@ -128,6 +192,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d7c1cc2c-d851-56ef-bf68-75b6f0250b34",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cb881ae1953dd2367030be3352a1de5c",
+      "pattern": "[file:hashes.MD5 = 'cb881ae1953dd2367030be3352a1de5c']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5e54a1a9-21cb-5e76-8cb2-1d9bb55bd4f6",
       "created": "1970-01-01T00:00:00.000Z",
       "modified": "1970-01-01T00:00:00.000Z",
@@ -166,6 +241,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "gmx.networkguru.com",
       "pattern": "[domain-name:value = 'gmx.networkguru.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--470b5044-1bc1-51e4-9741-ff734cc19c0f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "http://image.ionexusa.com/view.php",
+      "pattern": "[url:value = 'http://image.ionexusa.com/view.php']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },
@@ -408,6 +494,28 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "veradom.p-e.kr",
       "pattern": "[domain-name:value = 'veradom.p-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0807b1d7-7744-520a-8835-ca2485f8b55e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "www.linkedin.r-e.kr",
+      "pattern": "[domain-name:value = 'www.linkedin.r-e.kr']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2980846-d01a-51e2-a827-dcacf320fd59",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "www.pkzz.org",
+      "pattern": "[domain-name:value = 'www.pkzz.org']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },

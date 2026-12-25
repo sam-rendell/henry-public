@@ -11,7 +11,44 @@
       "name": "Compromised PyTorch-nightly dependency chain between December 25th and December 30th, 2022. – PyTorch",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--bce4c6d3-7fe6-5c28-b1d6-9b305332cd4f" ]
+      "object_refs": [
+        "indicator--b4625712-accf-534c-92f7-5e8af28f211e",
+        "indicator--9f6716d7-1bff-57ea-8cd1-ca172ff19935",
+        "indicator--5276e022-97dd-5c5b-a0ab-bd5cce800b2c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4625712-accf-534c-92f7-5e8af28f211e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "2385b29489cd9e35f92c072780f903ae2e517ed422eae67246ae50a5cc738a0e",
+      "pattern": "[file:hashes.'SHA-256' = '2385b29489cd9e35f92c072780f903ae2e517ed422eae67246ae50a5cc738a0e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f6716d7-1bff-57ea-8cd1-ca172ff19935",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "h4ck.cfd",
+      "pattern": "[domain-name:value = 'h4ck.cfd']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5276e022-97dd-5c5b-a0ab-bd5cce800b2c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "wheezy.io",
+      "pattern": "[domain-name:value = 'wheezy.io']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

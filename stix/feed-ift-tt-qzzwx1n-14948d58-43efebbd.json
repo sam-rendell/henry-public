@@ -11,7 +11,32 @@
       "name": "Phylum Discovers Dozens More PyPI Packages Attempting to Deliver W4SP Stealer in Ongoing Supply-Chain Attack",
       "published": "2022-11-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--fa463f27-2c89-5f67-b5fd-7b5e2712c9f4" ]
+      "object_refs": [
+        "indicator--70c0e54d-d6b6-5dc4-b772-bffd01af3eaa",
+        "indicator--74e11451-c787-5519-a093-f80786720d68"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--70c0e54d-d6b6-5dc4-b772-bffd01af3eaa",
+      "created": "2022-11-01T00:00:00.000Z",
+      "modified": "2022-11-01T00:00:00.000Z",
+      "name": "http://wasp.plague.fun/inject/Fu643XzaSbmCcnGN",
+      "pattern": "[url:value = 'http://wasp.plague.fun/inject/Fu643XzaSbmCcnGN']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74e11451-c787-5519-a093-f80786720d68",
+      "created": "2022-11-01T00:00:00.000Z",
+      "modified": "2022-11-01T00:00:00.000Z",
+      "name": "wasp.plague.fun",
+      "pattern": "[domain-name:value = 'wasp.plague.fun']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-01T00:00:00.000Z"
     }
   ]
 }

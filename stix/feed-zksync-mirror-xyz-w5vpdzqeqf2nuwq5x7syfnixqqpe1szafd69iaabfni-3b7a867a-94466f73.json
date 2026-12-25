@@ -11,7 +11,68 @@
       "name": "feed-zksync-mirror-xyz-w5vpdzqeqf2nuwq5x7syfnixqqpe1szafd69iaabfni-3b7a867a",
       "published": "2025-04-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c6bab685-6366-5fb9-9005-b9864c8fb60d" ]
+      "object_refs": [
+        "indicator--b3e8fb8a-5d50-5c24-a802-4c718314e1bf",
+        "indicator--fce11055-b1fd-5d27-b35c-3af69576abdd",
+        "indicator--89231a68-66fd-571e-8980-c9ac7a7ac51a",
+        "indicator--d7485965-e324-5b50-bfae-21794394bf56",
+        "indicator--0e249307-f7ef-5567-8393-368b0af9785f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3e8fb8a-5d50-5c24-a802-4c718314e1bf",
+      "created": "2025-04-25T00:00:00.000Z",
+      "modified": "2025-04-25T00:00:00.000Z",
+      "name": "0x14b120ff26e8d678fdaa26eef81cf166cb8bc1a20e9bdef6a02fd2af2ee0071e",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x14b120ff26e8d678fdaa26eef81cf166cb8bc1a20e9bdef6a02fd2af2ee0071e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fce11055-b1fd-5d27-b35c-3af69576abdd",
+      "created": "2025-04-25T00:00:00.000Z",
+      "modified": "2025-04-25T00:00:00.000Z",
+      "name": "0x66fd4fc8fa52c9bec2aba368047a0b27e24ecfe4",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x66fd4fc8fa52c9bec2aba368047a0b27e24ecfe4']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--89231a68-66fd-571e-8980-c9ac7a7ac51a",
+      "created": "2025-04-25T00:00:00.000Z",
+      "modified": "2025-04-25T00:00:00.000Z",
+      "name": "0x842822c797049269a3c29464221995c56da5587d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x842822c797049269a3c29464221995c56da5587d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7485965-e324-5b50-bfae-21794394bf56",
+      "created": "2025-04-25T00:00:00.000Z",
+      "modified": "2025-04-25T00:00:00.000Z",
+      "name": "0xb294f411cb52c7c6b6c0b0b61dbdf398a8b0725d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb294f411cb52c7c6b6c0b0b61dbdf398a8b0725d']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e249307-f7ef-5567-8393-368b0af9785f",
+      "created": "2025-04-25T00:00:00.000Z",
+      "modified": "2025-04-25T00:00:00.000Z",
+      "name": "0xf29d698e74ef1904bcfdb20ed38f9f3ef0a89e5b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf29d698e74ef1904bcfdb20ed38f9f3ef0a89e5b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-04-25T00:00:00.000Z"
     }
   ]
 }

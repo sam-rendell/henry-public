@@ -12,8 +12,56 @@
       "published": "2016-02-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--ef21ee1d-ac29-5e1f-8135-8fbc46dee95d",
+        "indicator--5cd61c67-9e6d-5377-9382-50008c106b26",
+        "indicator--5fec8a4b-ec12-50a7-97c4-691a82cb609d",
+        "indicator--527ad922-5263-5035-a2d6-e73cfc4e1a46",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ef21ee1d-ac29-5e1f-8135-8fbc46dee95d",
+      "created": "2016-02-24T00:00:00.000Z",
+      "modified": "2016-02-24T00:00:00.000Z",
+      "name": "165.194.123.67",
+      "pattern": "[ipv4-addr:value = '165.194.123.67']",
+      "pattern_type": "stix",
+      "valid_from": "2016-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5cd61c67-9e6d-5377-9382-50008c106b26",
+      "created": "2016-02-24T00:00:00.000Z",
+      "modified": "2016-02-24T00:00:00.000Z",
+      "name": "192.99.223.115",
+      "pattern": "[ipv4-addr:value = '192.99.223.115']",
+      "pattern_type": "stix",
+      "valid_from": "2016-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5fec8a4b-ec12-50a7-97c4-691a82cb609d",
+      "created": "2016-02-24T00:00:00.000Z",
+      "modified": "2016-02-24T00:00:00.000Z",
+      "name": "guifx.exe",
+      "pattern": "[file:name = 'guifx.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2016-02-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--527ad922-5263-5035-a2d6-e73cfc4e1a46",
+      "created": "2016-02-24T00:00:00.000Z",
+      "modified": "2016-02-24T00:00:00.000Z",
+      "name": "sec.exe",
+      "pattern": "[file:name = 'sec.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2016-02-24T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

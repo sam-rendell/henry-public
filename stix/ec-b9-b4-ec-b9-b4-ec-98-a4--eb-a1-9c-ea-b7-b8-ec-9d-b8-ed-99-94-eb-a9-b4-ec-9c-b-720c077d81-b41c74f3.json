@@ -12,8 +12,92 @@
       "published": "2023-01-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--c9a84d54-786a-5bf3-b238-2993beef9b54",
+        "indicator--a111c390-fce5-5c77-9d58-713c22bfe8a8",
+        "indicator--43a20402-af34-51fd-bcbe-916125c8c75e",
+        "indicator--d2ca0c06-491f-5de7-9ba2-8c243ef5a17b",
+        "indicator--230f1d17-3c62-5245-bbea-c6ae2d75c1cd",
+        "indicator--4e8e31ad-9438-5d20-85e3-d2e959176c48",
+        "indicator--b122aebc-6236-5d35-8ddc-e4fc95ccad0b",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9a84d54-786a-5bf3-b238-2993beef9b54",
+      "created": "2023-01-03T00:00:00.000Z",
+      "modified": "2023-01-03T00:00:00.000Z",
+      "name": "accountskakao.koreawus.com",
+      "pattern": "[domain-name:value = 'accountskakao.koreawus.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a111c390-fce5-5c77-9d58-713c22bfe8a8",
+      "created": "2023-01-03T00:00:00.000Z",
+      "modified": "2023-01-03T00:00:00.000Z",
+      "name": "accountskakao.pnbbio.com",
+      "pattern": "[domain-name:value = 'accountskakao.pnbbio.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43a20402-af34-51fd-bcbe-916125c8c75e",
+      "created": "2023-01-03T00:00:00.000Z",
+      "modified": "2023-01-03T00:00:00.000Z",
+      "name": "http://accountskakao.koreawus.com",
+      "pattern": "[url:value = 'http://accountskakao.koreawus.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d2ca0c06-491f-5de7-9ba2-8c243ef5a17b",
+      "created": "2023-01-03T00:00:00.000Z",
+      "modified": "2023-01-03T00:00:00.000Z",
+      "name": "http://accountskakao.koreawus.com/",
+      "pattern": "[url:value = 'http://accountskakao.koreawus.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--230f1d17-3c62-5245-bbea-c6ae2d75c1cd",
+      "created": "2023-01-03T00:00:00.000Z",
+      "modified": "2023-01-03T00:00:00.000Z",
+      "name": "http://accountskakao.koreawus.com/http://accountskakao.pnbbio.com/",
+      "pattern": "[url:value = 'http://accountskakao.koreawus.com/http://accountskakao.pnbbio.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e8e31ad-9438-5d20-85e3-d2e959176c48",
+      "created": "2023-01-03T00:00:00.000Z",
+      "modified": "2023-01-03T00:00:00.000Z",
+      "name": "http://accountskakao.pnbbio.com",
+      "pattern": "[url:value = 'http://accountskakao.pnbbio.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b122aebc-6236-5d35-8ddc-e4fc95ccad0b",
+      "created": "2023-01-03T00:00:00.000Z",
+      "modified": "2023-01-03T00:00:00.000Z",
+      "name": "http://accountskakao.pnbbio.com/",
+      "pattern": "[url:value = 'http://accountskakao.pnbbio.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2023-01-03T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

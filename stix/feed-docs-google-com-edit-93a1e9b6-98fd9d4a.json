@@ -11,7 +11,44 @@
       "name": "Multi-Strategy Vault Post-Mortem",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--20fd5edb-a5e4-52ed-8861-5921c32db547" ]
+      "object_refs": [
+        "indicator--82b4c70a-a982-5445-99b0-399867b750ca",
+        "indicator--33e19e0b-50ab-5430-a61b-867d9d7d30c9",
+        "indicator--bd9c7ff8-dc7b-55ef-8346-663101f1c5a2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82b4c70a-a982-5445-99b0-399867b750ca",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x2c177d20b1b1d68cc85d3215904a7bb6629ca954",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x2c177d20b1b1d68cc85d3215904a7bb6629ca954']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--33e19e0b-50ab-5430-a61b-867d9d7d30c9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x5636e55e4a72299a0f194c001841e2ce75bb527a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x5636e55e4a72299a0f194c001841e2ce75bb527a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd9c7ff8-dc7b-55ef-8346-663101f1c5a2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc929f3b9312ff26be0adb1c3ff832dbdafdcbcaad33d002744effd515e53c9d5",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xc929f3b9312ff26be0adb1c3ff832dbdafdcbcaad33d002744effd515e53c9d5']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

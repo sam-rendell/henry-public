@@ -11,7 +11,44 @@
       "name": "Add POC BambooIA by eugenioclrc · Pull Request #344 · SunWeb3Sec/DeFiHackLabs",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f851a27a-7e04-5e43-9a34-e35621b6c803" ]
+      "object_refs": [
+        "indicator--f76b6611-21bc-5c29-a8bd-d621619b838c",
+        "indicator--d26439ac-8038-5cfc-bb19-9e2fe42e0544",
+        "indicator--a9a12831-442f-5d7f-90ef-c6effe14a538"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f76b6611-21bc-5c29-a8bd-d621619b838c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x00703face6621bd207d3b4ac9867058190c0bb09",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x00703face6621bd207d3b4ac9867058190c0bb09']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d26439ac-8038-5cfc-bb19-9e2fe42e0544",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x88a6c2c3ce86d4e0b1356861b749175884293f4302dbfdbfb16a5e373ab58a10",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x88a6c2c3ce86d4e0b1356861b749175884293f4302dbfdbfb16a5e373ab58a10']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a9a12831-442f-5d7f-90ef-c6effe14a538",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xcdf0eb202cfd1f502f3fdca9006a4b5729aadebc",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xcdf0eb202cfd1f502f3fdca9006a4b5729aadebc']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

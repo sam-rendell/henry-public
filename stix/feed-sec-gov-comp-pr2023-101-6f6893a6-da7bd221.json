@@ -11,7 +11,44 @@
       "name": "feed-sec-gov-comp-pr2023-101-6f6893a6",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d0e00b7c-2ef8-56c8-bab3-d09d6504b31a" ]
+      "object_refs": [
+        "indicator--8d2f0ca7-5dcf-507b-8289-c8088d27493b",
+        "indicator--4fc17f94-83ce-565f-93a5-4f178d65fe80",
+        "indicator--49e350b1-8412-53bb-a7e9-8eaf02616d5f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d2f0ca7-5dcf-507b-8289-c8088d27493b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "custodian.us",
+      "pattern": "[domain-name:value = 'custodian.us']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fc17f94-83ce-565f-93a5-4f178d65fe80",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "from.com",
+      "pattern": "[domain-name:value = 'from.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49e350b1-8412-53bb-a7e9-8eaf02616d5f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "open.com",
+      "pattern": "[domain-name:value = 'open.com']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

@@ -12,11 +12,26 @@
       "published": "2024-12-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--08ddc586-f45f-597b-b7e3-a85053424782",
         "indicator--f3ad05fe-63ef-507a-8afc-884a5f5885d4",
-        "indicator--d0fb205a-cb78-5084-87a3-9d000ce09a0b",
+        "indicator--fe2680b3-62b4-5596-a38b-a130a134e4f4",
+        "indicator--925ae4a9-71a0-5e38-ac6e-eb04b930195d",
+        "indicator--a85493cd-f83b-5b64-9899-9fc91f2c9690",
+        "indicator--421af7f7-992a-546e-820b-778bcc0e93f3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--08ddc586-f45f-597b-b7e3-a85053424782",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "Penpie_Hacking_Analysis_Report.zip",
+      "pattern": "[file:name = 'Penpie_Hacking_Analysis_Report.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-06T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -32,11 +47,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d0fb205a-cb78-5084-87a3-9d000ce09a0b",
+      "id": "indicator--fe2680b3-62b4-5596-a38b-a130a134e4f4",
       "created": "2024-12-06T00:00:00.000Z",
       "modified": "2024-12-06T00:00:00.000Z",
-      "name": "https://atokyonews.com/cloudcheck.php",
-      "pattern": "[url:value = 'https://atokyonews.com/cloudcheck.php']",
+      "name": "e3f8abd06d91204c46cbafaf5038807b3d236caf64727dd06e975a589c471284",
+      "pattern": "[file:hashes.'SHA-256' = 'e3f8abd06d91204c46cbafaf5038807b3d236caf64727dd06e975a589c471284']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--925ae4a9-71a0-5e38-ac6e-eb04b930195d",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "ff15427d45b84e79b2e81199613041bb",
+      "pattern": "[file:hashes.MD5 = 'ff15427d45b84e79b2e81199613041bb']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a85493cd-f83b-5b64-9899-9fc91f2c9690",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "http://penpie_hacking_analysis_report.zip/Penpie_Hacking_Analysis_Report/Penpie_Hacking_Analysis_Report.app/Contents/Resources/Scripts/main.scpt",
+      "pattern": "[url:value = 'http://penpie_hacking_analysis_report.zip/Penpie_Hacking_Analysis_Report/Penpie_Hacking_Analysis_Report.app/Contents/Resources/Scripts/main.scpt']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--421af7f7-992a-546e-820b-778bcc0e93f3",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "https://atokyonews.com/CloudCheck.php",
+      "pattern": "[url:value = 'https://atokyonews.com/CloudCheck.php']",
       "pattern_type": "stix",
       "valid_from": "2024-12-06T00:00:00.000Z"
     },

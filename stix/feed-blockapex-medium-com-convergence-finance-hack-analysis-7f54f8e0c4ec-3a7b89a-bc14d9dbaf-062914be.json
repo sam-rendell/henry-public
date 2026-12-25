@@ -11,7 +11,44 @@
       "name": "Convergence Finance Hack Analysis",
       "published": "2024-11-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--963ec7c2-07a1-58d3-af88-3edcf32a85d0" ]
+      "object_refs": [
+        "indicator--d07b6ab0-e02c-54c9-b321-32f8d17eeed8",
+        "indicator--6b4c0aa5-9102-53fb-8e6a-9e522d66f9c5",
+        "indicator--7da7bd2f-f715-5f40-b259-ddf3919ecf58"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d07b6ab0-e02c-54c9-b321-32f8d17eeed8",
+      "created": "2024-11-16T00:00:00.000Z",
+      "modified": "2024-11-16T00:00:00.000Z",
+      "name": "0x03560a9d7a2c391fb1a087c33650037ae30de3aa",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x03560a9d7a2c391fb1a087c33650037ae30de3aa']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b4c0aa5-9102-53fb-8e6a-9e522d66f9c5",
+      "created": "2024-11-16T00:00:00.000Z",
+      "modified": "2024-11-16T00:00:00.000Z",
+      "name": "0x636be30e58acce0629b2bf975b5c3133840cd7d41ffc3b903720c528f01c65d9",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x636be30e58acce0629b2bf975b5c3133840cd7d41ffc3b903720c528f01c65d9']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7da7bd2f-f715-5f40-b259-ddf3919ecf58",
+      "created": "2024-11-16T00:00:00.000Z",
+      "modified": "2024-11-16T00:00:00.000Z",
+      "name": "0xee45384d4861b6fb422dfa03fbdcc6e29d7beb69",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xee45384d4861b6fb422dfa03fbdcc6e29d7beb69']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-16T00:00:00.000Z"
     }
   ]
 }

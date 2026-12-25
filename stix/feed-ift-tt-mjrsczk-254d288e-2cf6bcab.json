@@ -11,7 +11,18 @@
       "name": "Zimbra Open Bucket Data Leak – Responsible Disclosure – BackBox.org Membership",
       "published": "2022-08-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c69e0f4d-2a41-5ba0-b02d-1cbea9983b54" ]
+      "object_refs": [ "indicator--28c26355-f8e6-58e1-ab0e-e67c285316f8" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28c26355-f8e6-58e1-ab0e-e67c285316f8",
+      "created": "2022-08-26T00:00:00.000Z",
+      "modified": "2022-08-26T00:00:00.000Z",
+      "name": "https://files.zimbra.com.s3.amazonaws.com/",
+      "pattern": "[url:value = 'https://files.zimbra.com.s3.amazonaws.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-08-26T00:00:00.000Z"
     }
   ]
 }

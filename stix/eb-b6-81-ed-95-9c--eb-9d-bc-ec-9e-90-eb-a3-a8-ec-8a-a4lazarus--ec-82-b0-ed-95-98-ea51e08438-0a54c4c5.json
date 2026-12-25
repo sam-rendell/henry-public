@@ -12,6 +12,7 @@
       "published": "2023-11-13T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d6ad1956-e4c1-5eed-b978-7a033fbc3b35",
         "indicator--f8c26ecb-1eed-5fcc-8652-2401e891a9fd",
         "indicator--488de98d-0503-5c6c-b008-163715b057b3",
         "indicator--b77f7825-c188-51d9-9988-b4e4eea366dd",
@@ -23,6 +24,7 @@
         "indicator--f89edea3-b285-52ec-aecf-cd15a993d077",
         "indicator--81dd2912-cec8-5c6e-a347-2ecbaf1bf36f",
         "indicator--e2ecec23-61de-5577-a97f-439e2e436399",
+        "indicator--57054a4f-ac38-5a75-b6be-d90ad334da4f",
         "indicator--853e2731-0f53-5002-a11d-e56dead6caeb",
         "indicator--d00b30c1-51e3-51c2-9030-873501488474",
         "indicator--2d1e4949-85fa-54af-88a6-b6a7d972cc46",
@@ -38,6 +40,17 @@
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d6ad1956-e4c1-5eed-b978-7a033fbc3b35",
+      "created": "2023-11-13T00:00:00.000Z",
+      "modified": "2023-11-13T00:00:00.000Z",
+      "name": "0421dc488450ee28eb092ca44cd10e3b06d35e89408230359a738bbf203df4409ceeae2a2147f91351be43306658ab7c09f37f10d6fd66dbbb39cbbd295c0da9",
+      "pattern": "[file:hashes.'SHA-512' = '0421dc488450ee28eb092ca44cd10e3b06d35e89408230359a738bbf203df4409ceeae2a2147f91351be43306658ab7c09f37f10d6fd66dbbb39cbbd295c0da9']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-13T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -157,6 +170,17 @@
       "modified": "2023-11-13T00:00:00.000Z",
       "name": "17.32.194.2",
       "pattern": "[ipv4-addr:value = '17.32.194.2']",
+      "pattern_type": "stix",
+      "valid_from": "2023-11-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57054a4f-ac38-5a75-b6be-d90ad334da4f",
+      "created": "2023-11-13T00:00:00.000Z",
+      "modified": "2023-11-13T00:00:00.000Z",
+      "name": "192.229.211.108",
+      "pattern": "[ipv4-addr:value = '192.229.211.108']",
       "pattern_type": "stix",
       "valid_from": "2023-11-13T00:00:00.000Z"
     },

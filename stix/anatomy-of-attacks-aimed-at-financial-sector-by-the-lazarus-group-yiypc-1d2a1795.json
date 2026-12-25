@@ -12,9 +12,21 @@
       "published": "2018-06-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--42339deb-5100-5496-9402-3d9811ba8dc0",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42339deb-5100-5496-9402-3d9811ba8dc0",
+      "created": "2018-06-18T00:00:00.000Z",
+      "modified": "2018-06-18T00:00:00.000Z",
+      "name": "sharedaccesssvc.dll",
+      "pattern": "[file:name = 'sharedaccesssvc.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2018-06-18T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

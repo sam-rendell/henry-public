@@ -11,7 +11,18 @@
       "name": "Netskope Client Service Local Privilege Escalation",
       "published": "2023-06-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--dfbfa8b2-d4cc-5919-b89c-2725abdf4593" ]
+      "object_refs": [ "indicator--f9fd6700-0a6d-5a24-b046-846c6e85268d" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9fd6700-0a6d-5a24-b046-846c6e85268d",
+      "created": "2023-06-22T00:00:00.000Z",
+      "modified": "2023-06-22T00:00:00.000Z",
+      "name": "nsbranding.json",
+      "pattern": "[file:name = 'nsbranding.json']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-22T00:00:00.000Z"
     }
   ]
 }

@@ -12,8 +12,20 @@
       "published": "2025-03-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--36976a91-acc4-5df1-abb0-6c7158ad5b0b",
         "intrusion-set--85808f4c-5a41-58cb-bcca-4a169c93962e"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36976a91-acc4-5df1-abb0-6c7158ad5b0b",
+      "created": "2025-03-27T00:00:00.000Z",
+      "modified": "2025-03-27T00:00:00.000Z",
+      "name": "https://www.verifyprofile.ai/",
+      "pattern": "[url:value = 'https://www.verifyprofile.ai/']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-27T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

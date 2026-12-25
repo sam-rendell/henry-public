@@ -12,6 +12,7 @@
       "published": "2024-10-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--124a7d75-7735-59ba-9296-33a559a55ac1",
         "indicator--3f2270d7-ab26-555e-bc07-708a89a7375e",
         "indicator--b91c954b-bb31-507e-b2b3-320b8e77ebe1",
         "indicator--1645b46f-d415-5f41-925a-1deec7f032b4",
@@ -67,9 +68,21 @@
         "indicator--e815647d-a8cd-5536-8ec5-f288dfdac64b",
         "indicator--44a22a30-44fa-5db4-885d-6b94baa1dfeb",
         "indicator--e6543197-fdc2-5dcf-a518-292ca39f6c27",
+        "indicator--439f8d2f-7186-5d32-a0af-439b903b2942",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--124a7d75-7735-59ba-9296-33a559a55ac1",
+      "created": "2024-10-02T00:00:00.000Z",
+      "modified": "2024-10-02T00:00:00.000Z",
+      "name": "0.log",
+      "pattern": "[file:name = '0.log']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-02T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -673,6 +686,17 @@
       "modified": "2024-10-02T00:00:00.000Z",
       "name": "fce7db964bef4b37f2f430c6ea99f439e5be06e047f6386222826df133b3a047",
       "pattern": "[file:hashes.'SHA-256' = 'fce7db964bef4b37f2f430c6ea99f439e5be06e047f6386222826df133b3a047']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--439f8d2f-7186-5d32-a0af-439b903b2942",
+      "created": "2024-10-02T00:00:00.000Z",
+      "modified": "2024-10-02T00:00:00.000Z",
+      "name": "sig.rar",
+      "pattern": "[file:name = 'sig.rar']",
       "pattern_type": "stix",
       "valid_from": "2024-10-02T00:00:00.000Z"
     },

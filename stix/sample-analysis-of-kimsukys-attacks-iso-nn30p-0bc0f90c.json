@@ -12,12 +12,28 @@
       "published": "2024-12-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--6fc55702-cfdd-59ec-b519-8ae18ae4b58c",
         "indicator--2e759611-83bc-5f51-916f-5886a60ac567",
+        "indicator--beb4d32e-6bf1-54a7-9b9b-aac3142ede5f",
         "indicator--adf8559e-2e69-544c-8847-9c378a65b0e6",
+        "indicator--31643fd2-fe4d-5319-ad2e-6cc30b1e974c",
+        "indicator--9d37f135-24c4-55bd-a501-137cc03c9305",
         "indicator--5c904bbd-d2da-5c65-a741-142979905d9c",
+        "indicator--f57c38d2-d37a-5bc1-a15b-970452e1fa1b",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fc55702-cfdd-59ec-b519-8ae18ae4b58c",
+      "created": "2024-12-18T00:00:00.000Z",
+      "modified": "2024-12-18T00:00:00.000Z",
+      "name": "18f60d92f896972c39ef112c8685f6525d8e4c3f360be5198eddef3987ba6f95",
+      "pattern": "[file:hashes.'SHA-256' = '18f60d92f896972c39ef112c8685f6525d8e4c3f360be5198eddef3987ba6f95']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-18T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -27,6 +43,17 @@
       "modified": "2024-12-18T00:00:00.000Z",
       "name": "296650b7faefae250ba871f043551b91",
       "pattern": "[file:hashes.MD5 = '296650b7faefae250ba871f043551b91']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--beb4d32e-6bf1-54a7-9b9b-aac3142ede5f",
+      "created": "2024-12-18T00:00:00.000Z",
+      "modified": "2024-12-18T00:00:00.000Z",
+      "name": "RapportSetup.exe",
+      "pattern": "[file:name = 'RapportSetup.exe']",
       "pattern_type": "stix",
       "valid_from": "2024-12-18T00:00:00.000Z"
     },
@@ -44,11 +71,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--31643fd2-fe4d-5319-ad2e-6cc30b1e974c",
+      "created": "2024-12-18T00:00:00.000Z",
+      "modified": "2024-12-18T00:00:00.000Z",
+      "name": "qwer.gif",
+      "pattern": "[file:name = 'qwer.gif']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d37f135-24c4-55bd-a501-137cc03c9305",
+      "created": "2024-12-18T00:00:00.000Z",
+      "modified": "2024-12-18T00:00:00.000Z",
+      "name": "template.bat",
+      "pattern": "[file:name = 'template.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5c904bbd-d2da-5c65-a741-142979905d9c",
       "created": "2024-12-18T00:00:00.000Z",
       "modified": "2024-12-18T00:00:00.000Z",
       "name": "trusteer.ink",
       "pattern": "[domain-name:value = 'trusteer.ink']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f57c38d2-d37a-5bc1-a15b-970452e1fa1b",
+      "created": "2024-12-18T00:00:00.000Z",
+      "modified": "2024-12-18T00:00:00.000Z",
+      "name": "video.vbs",
+      "pattern": "[file:name = 'video.vbs']",
       "pattern_type": "stix",
       "valid_from": "2024-12-18T00:00:00.000Z"
     },

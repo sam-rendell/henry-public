@@ -11,7 +11,32 @@
       "name": "feed-wsj-com-china-police-database-was-left-open-online-for-over-a-year-ena-7d3194b7",
       "published": "2022-07-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--1d62d022-0fb4-52f6-98e0-f54896eb63e1" ]
+      "object_refs": [
+        "indicator--2561ad51-92cb-5477-89ba-f7614af118b5",
+        "indicator--9c41d48b-c20d-578f-bf3d-2e59c09e1bd8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2561ad51-92cb-5477-89ba-f7614af118b5",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "87990cbe856818d5eddac44c7b1cdeb8",
+      "pattern": "[file:hashes.MD5 = '87990cbe856818d5eddac44c7b1cdeb8']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c41d48b-c20d-578f-bf3d-2e59c09e1bd8",
+      "created": "2022-07-06T00:00:00.000Z",
+      "modified": "2022-07-06T00:00:00.000Z",
+      "name": "person_address_label_info_master",
+      "pattern": "[file:name = 'person_address_label_info_master']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-06T00:00:00.000Z"
     }
   ]
 }

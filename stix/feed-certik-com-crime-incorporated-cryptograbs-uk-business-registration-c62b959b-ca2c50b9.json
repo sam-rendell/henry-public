@@ -11,7 +11,32 @@
       "name": "Crime Incorporated: CryptoGrab's UK Business Registration",
       "published": "2024-02-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--18c2cc37-5ba4-5a6e-bef0-013bd7abccea" ]
+      "object_refs": [
+        "indicator--d11aa2b8-5d42-5e47-8854-d82589140407",
+        "indicator--a836ea11-4402-5414-957e-ed2335673000"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d11aa2b8-5d42-5e47-8854-d82589140407",
+      "created": "2024-02-27T00:00:00.000Z",
+      "modified": "2024-02-27T00:00:00.000Z",
+      "name": "0x4666ec1e043efb14c9103d936c434fc4288e2194",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4666ec1e043efb14c9103d936c434fc4288e2194']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a836ea11-4402-5414-957e-ed2335673000",
+      "created": "2024-02-27T00:00:00.000Z",
+      "modified": "2024-02-27T00:00:00.000Z",
+      "name": "0x90e065d7c093ff0a1c1ad980950233255ebaba13",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x90e065d7c093ff0a1c1ad980950233255ebaba13']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-27T00:00:00.000Z"
     }
   ]
 }

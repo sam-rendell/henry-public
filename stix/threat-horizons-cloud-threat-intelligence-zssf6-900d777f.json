@@ -11,7 +11,56 @@
       "name": "Threat Horizons-Cloud Threat Intelligence",
       "published": "2021-11-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--47bca0c3-9bc1-5c98-9e66-744ae2986472" ]
+      "object_refs": [
+        "indicator--7b796505-8933-564e-a714-bc9dc4dbefe1",
+        "indicator--d5660cf3-d3a9-5e4e-8bc2-c374fc36f9bd",
+        "indicator--0ea39246-cc48-5bf5-b049-2630943e26d1",
+        "indicator--c5bcc74d-fb95-5d70-a573-6c470293103e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b796505-8933-564e-a714-bc9dc4dbefe1",
+      "created": "2021-11-26T00:00:00.000Z",
+      "modified": "2021-11-26T00:00:00.000Z",
+      "name": "exempli.es",
+      "pattern": "[domain-name:value = 'exempli.es']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5660cf3-d3a9-5e4e-8bc2-c374fc36f9bd",
+      "created": "2021-11-26T00:00:00.000Z",
+      "modified": "2021-11-26T00:00:00.000Z",
+      "name": "po.able",
+      "pattern": "[domain-name:value = 'po.able']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ea39246-cc48-5bf5-b049-2630943e26d1",
+      "created": "2021-11-26T00:00:00.000Z",
+      "modified": "2021-11-26T00:00:00.000Z",
+      "name": "repo.ing",
+      "pattern": "[domain-name:value = 'repo.ing']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5bcc74d-fb95-5d70-a573-6c470293103e",
+      "created": "2021-11-26T00:00:00.000Z",
+      "modified": "2021-11-26T00:00:00.000Z",
+      "name": "spoo.ng",
+      "pattern": "[domain-name:value = 'spoo.ng']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-26T00:00:00.000Z"
     }
   ]
 }

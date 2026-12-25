@@ -18,7 +18,9 @@
         "indicator--ae17e571-dfb9-5bda-8d0f-0a00af5f86f6",
         "indicator--57aa05e0-184b-5bbb-9b17-d14a3e6dac62",
         "indicator--761b761e-e0ba-54a1-8e3e-0521f36abeb9",
+        "indicator--3bc25e80-eff0-50c2-91e4-550e661e5645",
         "indicator--2aa1d7bf-e410-543f-8d74-155474915fc4",
+        "indicator--586701ea-fe2b-5174-9a51-a79336393420",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -92,11 +94,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3bc25e80-eff0-50c2-91e4-550e661e5645",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "chaotic_capybara",
+      "pattern": "[file:name = 'chaotic_capybara']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--2aa1d7bf-e410-543f-8d74-155474915fc4",
       "created": "2025-03-24T00:00:00.000Z",
       "modified": "2025-03-24T00:00:00.000Z",
       "name": "hostwindsdns.com",
       "pattern": "[domain-name:value = 'hostwindsdns.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--586701ea-fe2b-5174-9a51-a79336393420",
+      "created": "2025-03-24T00:00:00.000Z",
+      "modified": "2025-03-24T00:00:00.000Z",
+      "name": "main.cpp",
+      "pattern": "[file:name = 'main.cpp']",
       "pattern_type": "stix",
       "valid_from": "2025-03-24T00:00:00.000Z"
     },

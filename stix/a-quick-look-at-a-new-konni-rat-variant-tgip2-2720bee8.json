@@ -14,9 +14,16 @@
       "object_refs": [
         "indicator--a001febe-f6e3-55ac-90b8-f69b74138fd2",
         "indicator--65774efb-2e93-5f96-8784-324dd613169c",
+        "indicator--3cb3d7ce-f0d5-5f7d-9fab-760bc88e4332",
+        "indicator--ed1bb8ff-5b94-5565-aa21-ac923eeee5e7",
         "indicator--cd9dac00-c082-5274-adb8-753c56f4f4b2",
+        "indicator--f9cd9d63-0314-52d9-aafe-64b48d1113c6",
         "indicator--84eebab6-8a0b-56fb-a988-de617bf0a2fd",
+        "indicator--b0273e2c-e166-5f54-85a2-e0a623354b62",
+        "indicator--a58b0a75-0b2c-58ba-b74c-da531be4b5ec",
+        "indicator--e2a391c0-cc40-5e5e-8279-9ab249028a80",
         "indicator--156cfa48-eb46-556b-91fd-84d43f2bdc8b",
+        "indicator--d46ab50e-a786-51dc-9c62-b8498439410b",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -45,11 +52,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3cb3d7ce-f0d5-5f7d-9fab-760bc88e4332",
+      "created": "2017-08-15T00:00:00.000Z",
+      "modified": "2017-08-15T00:00:00.000Z",
+      "name": "44d0a1eaca283426c02a506f8dd2499ee006b96af26746bc751bc0353978922e",
+      "pattern": "[file:hashes.'SHA-256' = '44d0a1eaca283426c02a506f8dd2499ee006b96af26746bc751bc0353978922e']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed1bb8ff-5b94-5565-aa21-ac923eeee5e7",
+      "created": "2017-08-15T00:00:00.000Z",
+      "modified": "2017-08-15T00:00:00.000Z",
+      "name": "78edccf1bb32b8628b6157b68b41e5bd1455442c0b67d1cf0361cfb2ade15885",
+      "pattern": "[file:hashes.'SHA-256' = '78edccf1bb32b8628b6157b68b41e5bd1455442c0b67d1cf0361cfb2ade15885']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--cd9dac00-c082-5274-adb8-753c56f4f4b2",
       "created": "2017-08-15T00:00:00.000Z",
       "modified": "2017-08-15T00:00:00.000Z",
       "name": "834d3b0ce76b3f62ff87b7d6f2f9cc9b",
       "pattern": "[file:hashes.MD5 = '834d3b0ce76b3f62ff87b7d6f2f9cc9b']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f9cd9d63-0314-52d9-aafe-64b48d1113c6",
+      "created": "2017-08-15T00:00:00.000Z",
+      "modified": "2017-08-15T00:00:00.000Z",
+      "name": "df2ea575168063c53454b5f07f2741d728276309049a5b8906948cbc653fea71",
+      "pattern": "[file:hashes.'SHA-256' = 'df2ea575168063c53454b5f07f2741d728276309049a5b8906948cbc653fea71']",
       "pattern_type": "stix",
       "valid_from": "2017-08-15T00:00:00.000Z"
     },
@@ -67,11 +107,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--b0273e2c-e166-5f54-85a2-e0a623354b62",
+      "created": "2017-08-15T00:00:00.000Z",
+      "modified": "2017-08-15T00:00:00.000Z",
+      "name": "errorevent.dll",
+      "pattern": "[file:name = 'errorevent.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a58b0a75-0b2c-58ba-b74c-da531be4b5ec",
+      "created": "2017-08-15T00:00:00.000Z",
+      "modified": "2017-08-15T00:00:00.000Z",
+      "name": "http://donkeydancehome.freeiz.com/weget/upload.php",
+      "pattern": "[url:value = 'http://donkeydancehome.freeiz.com/weget/upload.php']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2a391c0-cc40-5e5e-8279-9ab249028a80",
+      "created": "2017-08-15T00:00:00.000Z",
+      "modified": "2017-08-15T00:00:00.000Z",
+      "name": "http://seesionerrorwebmailattach.uphero.com/attach/download.php?file=12%20things%20Trump%20should%20know%20about%20North%20Korea.doc",
+      "pattern": "[url:value = 'http://seesionerrorwebmailattach.uphero.com/attach/download.php?file=12%20things%20Trump%20should%20know%20about%20North%20Korea.doc']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--156cfa48-eb46-556b-91fd-84d43f2bdc8b",
       "created": "2017-08-15T00:00:00.000Z",
       "modified": "2017-08-15T00:00:00.000Z",
       "name": "seesionerrorwebmailattach.uphero.com",
       "pattern": "[domain-name:value = 'seesionerrorwebmailattach.uphero.com']",
+      "pattern_type": "stix",
+      "valid_from": "2017-08-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d46ab50e-a786-51dc-9c62-b8498439410b",
+      "created": "2017-08-15T00:00:00.000Z",
+      "modified": "2017-08-15T00:00:00.000Z",
+      "name": "stify.exe",
+      "pattern": "[file:name = 'stify.exe']",
       "pattern_type": "stix",
       "valid_from": "2017-08-15T00:00:00.000Z"
     },

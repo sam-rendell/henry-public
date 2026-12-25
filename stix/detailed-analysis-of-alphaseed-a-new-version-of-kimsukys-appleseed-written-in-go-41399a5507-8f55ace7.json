@@ -17,9 +17,13 @@
         "indicator--c418ad78-5582-55d2-b51f-ecf95eb08885",
         "indicator--d719fac8-f49b-54f7-8f4a-a6d315ddfe0d",
         "indicator--0ca8f263-16ab-50a4-8998-2e422d1a92ed",
+        "indicator--d5c3a993-9c7f-5165-ada4-c92bc3bd9c8f",
         "indicator--eff77eea-3fff-5b6b-8188-2c6f60a547f0",
         "indicator--a4e95f39-c2ec-549a-948f-766cde57be70",
         "indicator--abca8b21-1b6d-5574-9aa1-14b1580714ae",
+        "indicator--9ad21f82-d983-5d42-9764-c5dd8335b3f3",
+        "indicator--66960b75-b46e-5dc3-8cca-6e86e109f7ba",
+        "indicator--bd45ba9c-c27c-5efc-b3d4-3ca35edfec1f",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -81,6 +85,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d5c3a993-9c7f-5165-ada4-c92bc3bd9c8f",
+      "created": "2023-05-17T00:00:00.000Z",
+      "modified": "2023-05-17T00:00:00.000Z",
+      "name": "cache_w.db",
+      "pattern": "[file:name = 'cache_w.db']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--eff77eea-3fff-5b6b-8188-2c6f60a547f0",
       "created": "2023-05-17T00:00:00.000Z",
       "modified": "2023-05-17T00:00:00.000Z",
@@ -108,6 +123,39 @@
       "modified": "2023-05-17T00:00:00.000Z",
       "name": "f78b3c0ccaa02b4b159b36557f6b99a9800bccdb2bd86f655f642a2097362026",
       "pattern": "[file:hashes.'SHA-256' = 'f78b3c0ccaa02b4b159b36557f6b99a9800bccdb2bd86f655f642a2097362026']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ad21f82-d983-5d42-9764-c5dd8335b3f3",
+      "created": "2023-05-17T00:00:00.000Z",
+      "modified": "2023-05-17T00:00:00.000Z",
+      "name": "powergmgmt.dat",
+      "pattern": "[file:name = 'powergmgmt.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--66960b75-b46e-5dc3-8cca-6e86e109f7ba",
+      "created": "2023-05-17T00:00:00.000Z",
+      "modified": "2023-05-17T00:00:00.000Z",
+      "name": "powermgmt.dat",
+      "pattern": "[file:name = 'powermgmt.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd45ba9c-c27c-5efc-b3d4-3ca35edfec1f",
+      "created": "2023-05-17T00:00:00.000Z",
+      "modified": "2023-05-17T00:00:00.000Z",
+      "name": "schtaskw.exe",
+      "pattern": "[file:name = 'schtaskw.exe']",
       "pattern_type": "stix",
       "valid_from": "2023-05-17T00:00:00.000Z"
     },

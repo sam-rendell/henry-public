@@ -12,17 +12,36 @@
       "published": "2023-08-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--42b8ba98-1fa2-58ae-b9ae-6c87065f815d",
         "indicator--bdc9978e-84d1-56c4-bfad-bd9e0eb126f5",
         "indicator--b0f62ed2-5079-554d-aeb2-74d4581653c7",
         "indicator--c0c201d1-32a5-5af1-ae90-4038a3f1c90b",
         "indicator--9d0538f9-235b-5de3-a242-8e26a070f2fc",
         "indicator--810bcb99-2bdb-5b69-be17-242345517053",
+        "indicator--f8b65ff9-81e3-59c5-b816-93ff85d52955",
+        "indicator--0e33af27-fbd9-5b7b-91de-0bff588e2907",
+        "indicator--ab8e6e67-cff2-52b3-af7b-e59253cab8ef",
+        "indicator--65ff386f-a488-5da6-8d89-787601f77bbc",
         "indicator--a8b8a1d7-6a86-5c80-ae05-8f623336133c",
         "indicator--07213aee-531f-580f-8ebd-8751854fe5f1",
         "indicator--311fb674-7f69-5bbf-b609-0a66060fbf47",
+        "indicator--86ff5e4d-a548-52f3-9361-2442f281dbcd",
+        "indicator--e6ada604-6d08-5852-876a-9a876eab9e63",
+        "indicator--48b35470-b601-505b-93f0-2031c3beebf7",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42b8ba98-1fa2-58ae-b9ae-6c87065f815d",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "35329fdadfeeb2377d06e27515a597bd46832763f62af804326e30cdd561f488",
+      "pattern": "[file:hashes.'SHA-256' = '35329fdadfeeb2377d06e27515a597bd46832763f62af804326e30cdd561f488']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -82,6 +101,50 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--f8b65ff9-81e3-59c5-b816-93ff85d52955",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "9d095f0d130605af1aa63e0c934ad92ab4e272287ebeb42c7bb7d43cdfb7acb6",
+      "pattern": "[file:hashes.'SHA-256' = '9d095f0d130605af1aa63e0c934ad92ab4e272287ebeb42c7bb7d43cdfb7acb6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e33af27-fbd9-5b7b-91de-0bff588e2907",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "Docs.jse",
+      "pattern": "[file:name = 'Docs.jse']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab8e6e67-cff2-52b3-af7b-e59253cab8ef",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "RecordedTV",
+      "pattern": "[file:name = 'RecordedTV']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65ff386f-a488-5da6-8d89-787601f77bbc",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "abe6cd96b2035891f362e486a170935d578e8e561c5954121e34b4afc2c1df05",
+      "pattern": "[file:hashes.'SHA-256' = 'abe6cd96b2035891f362e486a170935d578e8e561c5954121e34b4afc2c1df05']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--a8b8a1d7-6a86-5c80-ae05-8f623336133c",
       "created": "2023-08-21T00:00:00.000Z",
       "modified": "2023-08-21T00:00:00.000Z",
@@ -109,6 +172,39 @@
       "modified": "2023-08-21T00:00:00.000Z",
       "name": "https://drimby.top/wndfi",
       "pattern": "[url:value = 'https://drimby.top/wndfi']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86ff5e4d-a548-52f3-9361-2442f281dbcd",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "https://drimby.top/wndfi:",
+      "pattern": "[url:value = 'https://drimby.top/wndfi:']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e6ada604-6d08-5852-876a-9a876eab9e63",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "sgic_info.chm",
+      "pattern": "[file:name = 'sgic_info.chm']",
+      "pattern_type": "stix",
+      "valid_from": "2023-08-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48b35470-b601-505b-93f0-2031c3beebf7",
+      "created": "2023-08-21T00:00:00.000Z",
+      "modified": "2023-08-21T00:00:00.000Z",
+      "name": "sgic_info.html",
+      "pattern": "[file:name = 'sgic_info.html']",
       "pattern_type": "stix",
       "valid_from": "2023-08-21T00:00:00.000Z"
     },

@@ -14,13 +14,19 @@
       "object_refs": [
         "indicator--d1905de9-9c2b-59ac-ad9e-1271ae93dd27",
         "indicator--3062a0ba-a3e2-586d-a1d6-c53bf8c55c8e",
+        "indicator--d87a518c-bff2-550a-896e-78734bafa6e8",
         "indicator--2a827e8b-c8cc-5369-844e-3f6c5ef94ad1",
         "indicator--11ff0905-dd27-5628-92ec-582e8892786a",
         "indicator--cbdf8a18-dc8f-5cae-a127-f37b32cca9cb",
         "indicator--21eec67e-1371-5bc1-a667-9b16a1bded96",
+        "indicator--33f8ce3c-6f21-519d-b37d-39b5e23941d1",
+        "indicator--b932975e-70dd-56a2-bbd3-e4ea06843e75",
         "indicator--b519d0bc-af9b-5960-ab74-b7df3a36f48c",
         "indicator--e3a6a8ff-21ec-51a7-bd96-a2869ef9afcc",
+        "indicator--1528c1e7-9dea-5db7-a081-ea03d5194724",
+        "indicator--aecfd6b0-5e48-59ac-a49a-e8ab2d6a0f52",
         "indicator--5d84c908-4cfc-53bb-ab20-a8384164e8d6",
+        "indicator--0069537f-8f96-5426-a297-b74b9745623c",
         "indicator--a5831bce-05bd-5065-8f42-169aa3ea9048",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -44,6 +50,17 @@
       "modified": "2024-09-02T00:00:00.000Z",
       "name": "83457462d1885acce9f4e46ad4053d050d3b0c7f3935b61f378e52f0eed5a68b",
       "pattern": "[file:hashes.'SHA-256' = '83457462d1885acce9f4e46ad4053d050d3b0c7f3935b61f378e52f0eed5a68b']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d87a518c-bff2-550a-896e-78734bafa6e8",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "PEST.EXE",
+      "pattern": "[file:name = 'PEST.EXE']",
       "pattern_type": "stix",
       "valid_from": "2024-09-02T00:00:00.000Z"
     },
@@ -94,6 +111,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--33f8ce3c-6f21-519d-b37d-39b5e23941d1",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "http://rem.zoom-meeting.kro.kr/0829_pprb/d.php?na=myapp\"&t",
+      "pattern": "[url:value = 'http://rem.zoom-meeting.kro.kr/0829_pprb/d.php?na=myapp\"&t']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b932975e-70dd-56a2-bbd3-e4ea06843e75",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "http://rem.zoom-meeting.kro.kr/0829_pprb/d.php?na=myapp:",
+      "pattern": "[url:value = 'http://rem.zoom-meeting.kro.kr/0829_pprb/d.php?na=myapp:']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--b519d0bc-af9b-5960-ab74-b7df3a36f48c",
       "created": "2024-09-02T00:00:00.000Z",
       "modified": "2024-09-02T00:00:00.000Z",
@@ -116,11 +155,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--1528c1e7-9dea-5db7-a081-ea03d5194724",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "http://rem.zoom-meeting.kro.kr/0829_pprb/d.php?na=view:",
+      "pattern": "[url:value = 'http://rem.zoom-meeting.kro.kr/0829_pprb/d.php?na=view:']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aecfd6b0-5e48-59ac-a49a-e8ab2d6a0f52",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "pest.exe.manifest",
+      "pattern": "[file:name = 'pest.exe.manifest']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5d84c908-4cfc-53bb-ab20-a8384164e8d6",
       "created": "2024-09-02T00:00:00.000Z",
       "modified": "2024-09-02T00:00:00.000Z",
       "name": "rem.zoom-meeting.kro.kr",
       "pattern": "[domain-name:value = 'rem.zoom-meeting.kro.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0069537f-8f96-5426-a297-b74b9745623c",
+      "created": "2024-09-02T00:00:00.000Z",
+      "modified": "2024-09-02T00:00:00.000Z",
+      "name": "supporters.docx",
+      "pattern": "[file:name = 'supporters.docx']",
       "pattern_type": "stix",
       "valid_from": "2024-09-02T00:00:00.000Z"
     },

@@ -15,8 +15,11 @@
         "indicator--88785eca-4c51-5694-9141-58b33d6096fb",
         "indicator--ce2128ba-8215-5b36-8501-cacc054c0f25",
         "indicator--29d91d00-8fe2-5f2a-9b6b-bc770de7da62",
+        "indicator--26fb6ec8-910b-5d94-b592-b10159e7a902",
+        "indicator--d7cdf097-3d7b-55bc-9b54-bdf7168d0d9c",
         "indicator--067fdf5e-56b4-5a87-9887-9cf65e6ec579",
         "indicator--5c4ce07e-13f4-5e3f-a888-707934a54975",
+        "indicator--e8fd0fe1-5a5b-5f6c-9607-37fb69ad4053",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
@@ -57,6 +60,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--26fb6ec8-910b-5d94-b592-b10159e7a902",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "CAST.dll",
+      "pattern": "[file:name = 'CAST.dll']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7cdf097-3d7b-55bc-9b54-bdf7168d0d9c",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "MSCache.cpl",
+      "pattern": "[file:name = 'MSCache.cpl']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--067fdf5e-56b4-5a87-9887-9cf65e6ec579",
       "created": "1970-01-01T00:00:00.000Z",
       "modified": "1970-01-01T00:00:00.000Z",
@@ -73,6 +98,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "https://www.smartaudpor.com/image/upload/upload.asp",
       "pattern": "[url:value = 'https://www.smartaudpor.com/image/upload/upload.asp']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8fd0fe1-5a5b-5f6c-9607-37fb69ad4053",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "www.smartaudpor.com",
+      "pattern": "[domain-name:value = 'www.smartaudpor.com']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },

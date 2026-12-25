@@ -12,11 +12,48 @@
       "published": "2021-10-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--1afac565-4684-5582-932d-7fdb89b2c3c1",
+        "indicator--a92374a4-7188-5c99-9694-88bde0926712",
+        "indicator--e8a586ad-829c-50ce-b769-fc84857854f2",
         "indicator--bf596c47-1f2b-56c5-bcec-69ec3b01c88c",
         "indicator--274a94bd-8f44-52d8-abac-81a51e5ba4ec",
         "indicator--682457ed-a58b-5b2e-a3d9-f16d21d527f6",
+        "indicator--c2619ea8-61d2-599a-bea3-03d63f8636f1",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1afac565-4684-5582-932d-7fdb89b2c3c1",
+      "created": "2021-10-19T00:00:00.000Z",
+      "modified": "2021-10-19T00:00:00.000Z",
+      "name": "123.hwp",
+      "pattern": "[file:name = '123.hwp']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a92374a4-7188-5c99-9694-88bde0926712",
+      "created": "2021-10-19T00:00:00.000Z",
+      "modified": "2021-10-19T00:00:00.000Z",
+      "name": "9f03fd9d9703ce32fac2967f6bde1e08",
+      "pattern": "[file:hashes.MD5 = '9f03fd9d9703ce32fac2967f6bde1e08']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8a586ad-829c-50ce-b769-fc84857854f2",
+      "created": "2021-10-19T00:00:00.000Z",
+      "modified": "2021-10-19T00:00:00.000Z",
+      "name": "e1f94437ea6cff17ea718bd152a9167f",
+      "pattern": "[file:hashes.MD5 = 'e1f94437ea6cff17ea718bd152a9167f']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-19T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -48,6 +85,17 @@
       "modified": "2021-10-19T00:00:00.000Z",
       "name": "https://gozdeelektronik.net/wp-content/themes/0111/movie.png",
       "pattern": "[url:value = 'https://gozdeelektronik.net/wp-content/themes/0111/movie.png']",
+      "pattern_type": "stix",
+      "valid_from": "2021-10-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2619ea8-61d2-599a-bea3-03d63f8636f1",
+      "created": "2021-10-19T00:00:00.000Z",
+      "modified": "2021-10-19T00:00:00.000Z",
+      "name": "test.hwp",
+      "pattern": "[file:name = 'test.hwp']",
       "pattern_type": "stix",
       "valid_from": "2021-10-19T00:00:00.000Z"
     },

@@ -13,10 +13,17 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--96601a9b-27af-5bf5-bc4c-d699d426a77c",
+        "indicator--d91e9384-24fc-56c8-88fb-090893b4bf59",
+        "indicator--05ae2f7f-9238-5e3c-bf7e-aee36cde9716",
+        "indicator--6e5481b6-5dda-51a9-b85a-008918ed3f6f",
+        "indicator--72f33126-1d06-5cf3-91c0-4cdd68921c81",
+        "indicator--640335a7-1c9d-5c41-afef-f5541f4f7f44",
         "indicator--7d3ce107-74c5-5e6a-ae55-d3a090c50b72",
+        "indicator--6692d285-9c66-53bf-a637-ec9e91e5f777",
         "indicator--70c41644-be5c-5ab0-8f77-44d141e91575",
         "indicator--e8071a0e-58d1-5fb6-9612-2ea0b5fabf0e",
         "indicator--3bccb214-0a7f-56a9-b6c4-51a0e9ad73df",
+        "indicator--a4d9d306-e19f-5fd9-91cf-4869fa57ba9a",
         "indicator--90445564-d33a-5fe3-a96c-5777d3a1e0f4",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
       ]
@@ -35,11 +42,77 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d91e9384-24fc-56c8-88fb-090893b4bf59",
+      "created": "2022-12-02T00:00:00.000Z",
+      "modified": "2022-12-02T00:00:00.000Z",
+      "name": "custom.usmuchmedia.com",
+      "pattern": "[domain-name:value = 'custom.usmuchmedia.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05ae2f7f-9238-5e3c-bf7e-aee36cde9716",
+      "created": "2022-12-02T00:00:00.000Z",
+      "modified": "2022-12-02T00:00:00.000Z",
+      "name": "ducklogs.com",
+      "pattern": "[domain-name:value = 'ducklogs.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e5481b6-5dda-51a9-b85a-008918ed3f6f",
+      "created": "2022-12-02T00:00:00.000Z",
+      "modified": "2022-12-02T00:00:00.000Z",
+      "name": "esteticamarbai.es",
+      "pattern": "[domain-name:value = 'esteticamarbai.es']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--72f33126-1d06-5cf3-91c0-4cdd68921c81",
+      "created": "2022-12-02T00:00:00.000Z",
+      "modified": "2022-12-02T00:00:00.000Z",
+      "name": "info-updates.ddns.net",
+      "pattern": "[domain-name:value = 'info-updates.ddns.net']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--640335a7-1c9d-5c41-afef-f5541f4f7f44",
+      "created": "2022-12-02T00:00:00.000Z",
+      "modified": "2022-12-02T00:00:00.000Z",
+      "name": "mobisharestock.com",
+      "pattern": "[domain-name:value = 'mobisharestock.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--7d3ce107-74c5-5e6a-ae55-d3a090c50b72",
       "created": "2022-12-02T00:00:00.000Z",
       "modified": "2022-12-02T00:00:00.000Z",
       "name": "oilycargo.com",
       "pattern": "[domain-name:value = 'oilycargo.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6692d285-9c66-53bf-a637-ec9e91e5f777",
+      "created": "2022-12-02T00:00:00.000Z",
+      "modified": "2022-12-02T00:00:00.000Z",
+      "name": "pujakumari.duckdns.org",
+      "pattern": "[domain-name:value = 'pujakumari.duckdns.org']",
       "pattern_type": "stix",
       "valid_from": "2022-12-02T00:00:00.000Z"
     },
@@ -73,6 +146,17 @@
       "modified": "2022-12-02T00:00:00.000Z",
       "name": "telloo.io",
       "pattern": "[domain-name:value = 'telloo.io']",
+      "pattern_type": "stix",
+      "valid_from": "2022-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4d9d306-e19f-5fd9-91cf-4869fa57ba9a",
+      "created": "2022-12-02T00:00:00.000Z",
+      "modified": "2022-12-02T00:00:00.000Z",
+      "name": "updnangelgroup.com",
+      "pattern": "[domain-name:value = 'updnangelgroup.com']",
       "pattern_type": "stix",
       "valid_from": "2022-12-02T00:00:00.000Z"
     },

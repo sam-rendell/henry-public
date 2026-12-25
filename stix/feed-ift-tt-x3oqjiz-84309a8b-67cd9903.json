@@ -11,7 +11,68 @@
       "name": "Malicious Python Packages Replace Crypto Addresses in Developer Clipboards",
       "published": "2022-11-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7cbc2775-9c48-577d-8678-c6b890c1f1e1" ]
+      "object_refs": [
+        "indicator--4031dda7-5555-5655-977a-6c868c9ceca8",
+        "indicator--afd7098b-d8d0-543d-bb7a-ea786e05d424",
+        "indicator--20e43fbc-684c-559a-9ed3-b504e7b35ece",
+        "indicator--62a00e22-8666-5e46-9c3c-0b58bdd525bf",
+        "indicator--95bbce38-23a4-5f8e-9091-3ec79fef72ff"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4031dda7-5555-5655-977a-6c868c9ceca8",
+      "created": "2022-11-07T00:00:00.000Z",
+      "modified": "2022-11-07T00:00:00.000Z",
+      "name": "0x18c36ebd7a5d9c3b88995d6872bce11a080bc4d9",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x18c36ebd7a5d9c3b88995d6872bce11a080bc4d9']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--afd7098b-d8d0-543d-bb7a-ea786e05d424",
+      "created": "2022-11-07T00:00:00.000Z",
+      "modified": "2022-11-07T00:00:00.000Z",
+      "name": "LPDEYUCna9e5dYaDPYorJBXXgc43tvV9Rq",
+      "pattern": "[x-cryptocurrency-wallet:address = 'LPDEYUCna9e5dYaDPYorJBXXgc43tvV9Rq']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20e43fbc-684c-559a-9ed3-b504e7b35ece",
+      "created": "2022-11-07T00:00:00.000Z",
+      "modified": "2022-11-07T00:00:00.000Z",
+      "name": "TWStXoQpXzVL8mx1ejiVmkgeUVGjZz8LRx",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TWStXoQpXzVL8mx1ejiVmkgeUVGjZz8LRx']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--62a00e22-8666-5e46-9c3c-0b58bdd525bf",
+      "created": "2022-11-07T00:00:00.000Z",
+      "modified": "2022-11-07T00:00:00.000Z",
+      "name": "bc1qqwkpp77ya9qavyh8sm8e4usad45fwlusg7vs5v",
+      "pattern": "[x-cryptocurrency-wallet:address = 'bc1qqwkpp77ya9qavyh8sm8e4usad45fwlusg7vs5v']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95bbce38-23a4-5f8e-9091-3ec79fef72ff",
+      "created": "2022-11-07T00:00:00.000Z",
+      "modified": "2022-11-07T00:00:00.000Z",
+      "name": "setup.py",
+      "pattern": "[file:name = 'setup.py']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-07T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,92 @@
       "name": "Text Template",
       "published": "2026-08-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--7f3ed5b3-61b3-52e9-8891-d95638fa7898" ]
+      "object_refs": [
+        "indicator--afd0c3e8-77a9-5f34-bd92-11057a8c9ddf",
+        "indicator--6f089091-e35d-5541-8e97-db12a50c46fc",
+        "indicator--f210663c-f450-5d15-a773-6ab91550a640",
+        "indicator--135eb29f-934d-5a39-bf66-ce8b04d0afcc",
+        "indicator--c9a97bcb-deb5-5f67-b2fe-fec90144bd10",
+        "indicator--57bfad1e-564b-5742-be04-bc5891c6d184",
+        "indicator--57583acc-732f-52ff-8e27-aabd985e289f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--afd0c3e8-77a9-5f34-bd92-11057a8c9ddf",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "following.tt",
+      "pattern": "[domain-name:value = 'following.tt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f089091-e35d-5541-8e97-db12a50c46fc",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "modify.tt",
+      "pattern": "[domain-name:value = 'modify.tt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f210663c-f450-5d15-a773-6ab91550a640",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "process.tt",
+      "pattern": "[domain-name:value = 'process.tt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--135eb29f-934d-5a39-bf66-ce8b04d0afcc",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "registered.tt",
+      "pattern": "[domain-name:value = 'registered.tt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9a97bcb-deb5-5f67-b2fe-fec90144bd10",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "tamper.tt",
+      "pattern": "[domain-name:value = 'tamper.tt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57bfad1e-564b-5742-be04-bc5891c6d184",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "treat.tt",
+      "pattern": "[domain-name:value = 'treat.tt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57583acc-732f-52ff-8e27-aabd985e289f",
+      "created": "2026-08-24T00:00:00.000Z",
+      "modified": "2026-08-24T00:00:00.000Z",
+      "name": "weaponize.tt",
+      "pattern": "[domain-name:value = 'weaponize.tt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-24T00:00:00.000Z"
     }
   ]
 }

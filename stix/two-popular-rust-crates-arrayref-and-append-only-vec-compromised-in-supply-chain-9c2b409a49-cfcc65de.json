@@ -13,6 +13,9 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--eb71cfee-9803-5f68-b4ca-ef1bc803aa09",
+        "indicator--fbb1924d-cf07-580c-b098-45b8ff29b33a",
+        "indicator--7280c6d0-281f-5e8d-a9fb-f7b538b2dbf2",
+        "indicator--b092ab7f-244e-5a93-98c2-4fceca45021a",
         "indicator--9469ccd1-a46d-5880-80fe-ac214dce207e",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
@@ -26,6 +29,39 @@
       "modified": "2026-08-20T00:00:00.000Z",
       "name": "23.254.165.112",
       "pattern": "[ipv4-addr:value = '23.254.165.112']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fbb1924d-cf07-580c-b098-45b8ff29b33a",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "408ef22050ffc5a67e005802809026b29f297a8019f8fda91a2afa8e877ba434",
+      "pattern": "[file:hashes.'SHA-256' = '408ef22050ffc5a67e005802809026b29f297a8019f8fda91a2afa8e877ba434']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7280c6d0-281f-5e8d-a9fb-f7b538b2dbf2",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "74d3447e7cf99c99ea01a16332ec27432dfb0f491e10e67cd118065a60483306",
+      "pattern": "[file:hashes.'SHA-256' = '74d3447e7cf99c99ea01a16332ec27432dfb0f491e10e67cd118065a60483306']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b092ab7f-244e-5a93-98c2-4fceca45021a",
+      "created": "2026-08-20T00:00:00.000Z",
+      "modified": "2026-08-20T00:00:00.000Z",
+      "name": "https://23.254.165.112/49890878",
+      "pattern": "[url:value = 'https://23.254.165.112/49890878']",
       "pattern_type": "stix",
       "valid_from": "2026-08-20T00:00:00.000Z"
     },

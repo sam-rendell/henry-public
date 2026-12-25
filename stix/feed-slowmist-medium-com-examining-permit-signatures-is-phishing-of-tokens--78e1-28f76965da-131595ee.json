@@ -11,7 +11,56 @@
       "name": "Examining Permit Signatures: Is Phishing of Tokens Possible via Off-Chain Signatures?",
       "published": "2023-05-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--3c0d66c2-a402-5a6f-8f3d-ecf8cbd38ffa" ]
+      "object_refs": [
+        "indicator--1888b813-5017-54a4-8903-353fd329c8dd",
+        "indicator--8a87049a-499b-5db0-afe1-981eb809b0be",
+        "indicator--ee769e8c-4d39-5175-9972-0feaf27df3fa",
+        "indicator--c9093ad0-7c8a-59c8-b533-61636756b68b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1888b813-5017-54a4-8903-353fd329c8dd",
+      "created": "2023-05-19T00:00:00.000Z",
+      "modified": "2023-05-19T00:00:00.000Z",
+      "name": "0x00002644e79602f056b03235106a9963826d0000",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x00002644e79602f056b03235106a9963826d0000']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a87049a-499b-5db0-afe1-981eb809b0be",
+      "created": "2023-05-19T00:00:00.000Z",
+      "modified": "2023-05-19T00:00:00.000Z",
+      "name": "0x5a697967f0791d12db8a0f92344abc6dd07a1c17",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x5a697967f0791d12db8a0f92344abc6dd07a1c17']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ee769e8c-4d39-5175-9972-0feaf27df3fa",
+      "created": "2023-05-19T00:00:00.000Z",
+      "modified": "2023-05-19T00:00:00.000Z",
+      "name": "0x82563ba592986cb277d67b2e7c56ab3bb3fdd6b8",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x82563ba592986cb277d67b2e7c56ab3bb3fdd6b8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9093ad0-7c8a-59c8-b533-61636756b68b",
+      "created": "2023-05-19T00:00:00.000Z",
+      "modified": "2023-05-19T00:00:00.000Z",
+      "name": "syncswap.network",
+      "pattern": "[domain-name:value = 'syncswap.network']",
+      "pattern_type": "stix",
+      "valid_from": "2023-05-19T00:00:00.000Z"
     }
   ]
 }

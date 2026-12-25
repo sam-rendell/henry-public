@@ -11,7 +11,44 @@
       "name": "Microsoft Digital Defense Report 2022",
       "published": "2022-11-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--221f4242-fbc0-56b8-bfbd-25e4e4e3d782" ]
+      "object_refs": [
+        "indicator--4250b106-6469-597d-9771-8adcabdbc613",
+        "indicator--0d23f6b9-04fb-542a-be10-4bafad889fc9",
+        "indicator--cc25251f-2edf-57e2-8b8a-db3853654ace"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4250b106-6469-597d-9771-8adcabdbc613",
+      "created": "2022-11-07T00:00:00.000Z",
+      "modified": "2022-11-07T00:00:00.000Z",
+      "name": "greenfdc.org",
+      "pattern": "[domain-name:value = 'greenfdc.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d23f6b9-04fb-542a-be10-4bafad889fc9",
+      "created": "2022-11-07T00:00:00.000Z",
+      "modified": "2022-11-07T00:00:00.000Z",
+      "name": "russia.ru",
+      "pattern": "[domain-name:value = 'russia.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc25251f-2edf-57e2-8b8a-db3853654ace",
+      "created": "2022-11-07T00:00:00.000Z",
+      "modified": "2022-11-07T00:00:00.000Z",
+      "name": "thequantumdaily.com",
+      "pattern": "[domain-name:value = 'thequantumdaily.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-07T00:00:00.000Z"
     }
   ]
 }

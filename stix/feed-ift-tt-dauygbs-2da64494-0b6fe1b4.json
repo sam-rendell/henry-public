@@ -11,7 +11,18 @@
       "name": "It's Never Simple Until It Is (Dell UnityVSA Pre-Auth Command Injection CVE-2025-36604)",
       "published": "2025-10-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--fa8a0535-900c-532d-b7bc-6346db0bf0bb" ]
+      "object_refs": [ "indicator--77526ec4-5c1a-5e9f-93f6-b05b17ec8919" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77526ec4-5c1a-5e9f-93f6-b05b17ec8919",
+      "created": "2025-10-03T00:00:00.000Z",
+      "modified": "2025-10-03T00:00:00.000Z",
+      "name": "accesstool.pm",
+      "pattern": "[domain-name:value = 'accesstool.pm']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-03T00:00:00.000Z"
     }
   ]
 }

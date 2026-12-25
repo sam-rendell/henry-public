@@ -12,6 +12,7 @@
       "published": "2024-11-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a8c93a28-fea4-536a-b7a8-dea7bf581a32",
         "indicator--e0272d59-ad34-502b-86cb-6517f50204e7",
         "indicator--0d084ecb-9646-501a-8fb3-c46c944d7684",
         "indicator--383f0e44-0104-5059-8447-2dfcfa32317c",
@@ -28,6 +29,7 @@
         "indicator--5d027c03-bee9-5af3-b423-b0b2276fd46d",
         "indicator--c7e9cfd1-04b7-5a77-88d0-bb3264c3d64d",
         "indicator--dc5d9a01-3dcf-53fd-a81b-c670d3eb43ee",
+        "indicator--928750bb-3310-5410-af66-3c446f6da6b4",
         "indicator--936ba0b7-3a2f-59e1-a11d-4f1029b47bd5",
         "indicator--7e82b1c9-087e-5810-bc93-6645ccbd0f91",
         "indicator--717cd454-a2a7-5228-b733-0f8f8f612aff",
@@ -51,6 +53,7 @@
         "indicator--49322cd9-d06a-5df7-8313-f052d8a54a0d",
         "indicator--85de5f55-5b6e-54fc-948e-bc1f01ced307",
         "indicator--04523fe3-b673-5e46-bec5-921fdb55d801",
+        "indicator--86ecc3bd-cfe1-54ae-ba2b-2cad53b5c1d0",
         "indicator--8f00d6d9-41d2-5954-bc96-220fe233de2e",
         "indicator--15af0ab8-9542-5302-b395-c9816d536e73",
         "indicator--64920d2d-05f5-5544-9a4e-ac4dd672c18c",
@@ -94,6 +97,7 @@
         "indicator--16ce1d29-376d-543a-847b-1c1b26607f67",
         "indicator--fe2c7a95-ef69-5204-90fe-512f770ba4b1",
         "indicator--674b6b56-2316-5e8a-a428-3714ad885f76",
+        "indicator--ece19968-851b-5ae0-9394-a9560dbb9d64",
         "indicator--e01e13f0-941f-5bb5-898b-e66df2fb1f39",
         "indicator--034d18ce-b70c-598c-87c5-7d4ccae9f521",
         "indicator--e0cc699e-5234-5b68-bc3f-debe991ef52a",
@@ -106,6 +110,17 @@
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8c93a28-fea4-536a-b7a8-dea7bf581a32",
+      "created": "2024-11-07T00:00:00.000Z",
+      "modified": "2024-11-07T00:00:00.000Z",
+      "name": ".zsh_init_success",
+      "pattern": "[file:name = '.zsh_init_success']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-07T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -280,6 +295,17 @@
       "modified": "2024-11-07T00:00:00.000Z",
       "name": "7e07765bf8ee2d0b2233039623016d6dfb610a6d",
       "pattern": "[file:hashes.'SHA-1' = '7e07765bf8ee2d0b2233039623016d6dfb610a6d']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--928750bb-3310-5410-af66-3c446f6da6b4",
+      "created": "2024-11-07T00:00:00.000Z",
+      "modified": "2024-11-07T00:00:00.000Z",
+      "name": "LessonOne",
+      "pattern": "[file:name = 'LessonOne']",
       "pattern_type": "stix",
       "valid_from": "2024-11-07T00:00:00.000Z"
     },
@@ -533,6 +559,17 @@
       "modified": "2024-11-07T00:00:00.000Z",
       "name": "evalaskatours.com",
       "pattern": "[domain-name:value = 'evalaskatours.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86ecc3bd-cfe1-54ae-ba2b-2cad53b5c1d0",
+      "created": "2024-11-07T00:00:00.000Z",
+      "modified": "2024-11-07T00:00:00.000Z",
+      "name": "growth",
+      "pattern": "[file:name = 'growth']",
       "pattern_type": "stix",
       "valid_from": "2024-11-07T00:00:00.000Z"
     },
@@ -1006,6 +1043,17 @@
       "modified": "2024-11-07T00:00:00.000Z",
       "name": "www.huspot.blog",
       "pattern": "[domain-name:value = 'www.huspot.blog']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ece19968-851b-5ae0-9394-a9560dbb9d64",
+      "created": "2024-11-07T00:00:00.000Z",
+      "modified": "2024-11-07T00:00:00.000Z",
+      "name": "www.maelstromfund.org",
+      "pattern": "[domain-name:value = 'www.maelstromfund.org']",
       "pattern_type": "stix",
       "valid_from": "2024-11-07T00:00:00.000Z"
     },

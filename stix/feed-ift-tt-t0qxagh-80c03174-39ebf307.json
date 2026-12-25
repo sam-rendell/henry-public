@@ -11,7 +11,32 @@
       "name": "Betabot in the Rearview Mirror – KrabsOnSecurity",
       "published": "2022-03-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9ce9145a-8c81-548d-a9c0-88b6dd79f668" ]
+      "object_refs": [
+        "indicator--8973079c-d7eb-5c08-9b8f-8c4acf64b0ca",
+        "indicator--fd6e03fa-7c0e-5a79-8e80-1ee25c63cc31"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8973079c-d7eb-5c08-9b8f-8c4acf64b0ca",
+      "created": "2022-03-28T00:00:00.000Z",
+      "modified": "2022-03-28T00:00:00.000Z",
+      "name": "pp.exe",
+      "pattern": "[file:name = 'pp.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd6e03fa-7c0e-5a79-8e80-1ee25c63cc31",
+      "created": "2022-03-28T00:00:00.000Z",
+      "modified": "2022-03-28T00:00:00.000Z",
+      "name": "usb20.sys",
+      "pattern": "[file:name = 'usb20.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-28T00:00:00.000Z"
     }
   ]
 }

@@ -12,6 +12,10 @@
       "published": "2023-03-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b716c10c-e458-5a60-b952-ffd64b610a43",
+        "indicator--0fd2915b-2072-5e2e-a1d8-2f5b029330bd",
+        "indicator--73df3684-eb88-5088-ae3e-6595a86449a1",
+        "indicator--ac363ccc-dccb-5f0a-918a-3a436f909d26",
         "indicator--daa59f48-1323-5e38-b2c9-9715b164e732",
         "indicator--407e75ba-7dbd-5c35-98a9-c5ae61284461",
         "indicator--108b76fc-d956-5ad8-8043-143c3a174336",
@@ -27,6 +31,7 @@
         "indicator--56c8655b-45e9-51d1-b313-7001f5b665e1",
         "indicator--4cca095a-97cb-5ae1-8756-2a96ec24c72d",
         "indicator--1df0ad44-fa2f-55e1-8b53-5f543fc0d82a",
+        "indicator--571a50f0-c848-5400-a7d1-d92e5cd70b2e",
         "indicator--4b95b6c2-f05d-5b57-aff1-b0b53d673d09",
         "indicator--8fd2904e-730f-5939-aede-38f9f5ab4773",
         "indicator--2a67067a-509f-5eeb-b1c0-3c9472f2d388",
@@ -44,6 +49,50 @@
         "indicator--069fef25-a297-5eed-83f8-a8dc13ea20b8",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b716c10c-e458-5a60-b952-ffd64b610a43",
+      "created": "2023-03-29T00:00:00.000Z",
+      "modified": "2023-03-29T00:00:00.000Z",
+      "name": "3CXDesktopApp-18.11.1213.dmg",
+      "pattern": "[file:name = '3CXDesktopApp-18.11.1213.dmg']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0fd2915b-2072-5e2e-a1d8-2f5b029330bd",
+      "created": "2023-03-29T00:00:00.000Z",
+      "modified": "2023-03-29T00:00:00.000Z",
+      "name": "3cxdesktopapp-18.12.407.msi",
+      "pattern": "[file:name = '3cxdesktopapp-18.12.407.msi']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73df3684-eb88-5088-ae3e-6595a86449a1",
+      "created": "2023-03-29T00:00:00.000Z",
+      "modified": "2023-03-29T00:00:00.000Z",
+      "name": "3cxdesktopapp-18.12.416.msi",
+      "pattern": "[file:name = '3cxdesktopapp-18.12.416.msi']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac363ccc-dccb-5f0a-918a-3a436f909d26",
+      "created": "2023-03-29T00:00:00.000Z",
+      "modified": "2023-03-29T00:00:00.000Z",
+      "name": "3cxdesktopapp-latest.dmg",
+      "pattern": "[file:name = '3cxdesktopapp-latest.dmg']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-29T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -207,6 +256,17 @@
       "modified": "2023-03-29T00:00:00.000Z",
       "name": "fad482ded2e25ce9e1dd3d3ecc3227af714bdfbbde04347dbc1b21d6a3670405",
       "pattern": "[file:hashes.'SHA-256' = 'fad482ded2e25ce9e1dd3d3ecc3227af714bdfbbde04347dbc1b21d6a3670405']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--571a50f0-c848-5400-a7d1-d92e5cd70b2e",
+      "created": "2023-03-29T00:00:00.000Z",
+      "modified": "2023-03-29T00:00:00.000Z",
+      "name": "ffmpeg.dll",
+      "pattern": "[file:name = 'ffmpeg.dll']",
       "pattern_type": "stix",
       "valid_from": "2023-03-29T00:00:00.000Z"
     },

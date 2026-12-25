@@ -11,7 +11,18 @@
       "name": "Multiple CVEs in Infoblox NetMRI: RCE, Auth Bypass, SQLi, and File Read Vulnerabilities  ",
       "published": "2025-06-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2ff09cdb-6490-5cc6-8f64-b372fcb4cd39" ]
+      "object_refs": [ "indicator--1db8f8f6-2a62-5568-b65e-5879171e4e94" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1db8f8f6-2a62-5568-b65e-5879171e4e94",
+      "created": "2025-06-04T00:00:00.000Z",
+      "modified": "2025-06-04T00:00:00.000Z",
+      "name": "b525fc341ce5f4d76505e7664863750f865823ba866c536e0246c195cd6cf19cc63771d6becd71c99f5beef080ac27bc3b4f72430840d83cb4efd62acb7c6dcf",
+      "pattern": "[file:hashes.'SHA-512' = 'b525fc341ce5f4d76505e7664863750f865823ba866c536e0246c195cd6cf19cc63771d6becd71c99f5beef080ac27bc3b4f72430840d83cb4efd62acb7c6dcf']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-04T00:00:00.000Z"
     }
   ]
 }

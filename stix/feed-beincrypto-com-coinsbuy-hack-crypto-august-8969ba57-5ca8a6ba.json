@@ -11,7 +11,44 @@
       "name": "Coinsbuy Faces Reported $7.9 Million Crypto Hack Amid Rising 2026 Attacks",
       "published": "2026-08-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--aabd44c7-1556-54f0-87b4-eccd699f93ce" ]
+      "object_refs": [
+        "indicator--4b864aa2-7710-53e6-9934-c8546743bd0f",
+        "indicator--5a5238ee-0b05-5529-9440-f7a0d6b1ecca",
+        "indicator--1d9d24d1-fd27-547c-ac1e-4d8d1d13417e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4b864aa2-7710-53e6-9934-c8546743bd0f",
+      "created": "2026-08-10T00:00:00.000Z",
+      "modified": "2026-08-10T00:00:00.000Z",
+      "name": "0x4d1bef2fe998b3e3c4029ef9ea6a0534d95661d3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4d1bef2fe998b3e3c4029ef9ea6a0534d95661d3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a5238ee-0b05-5529-9440-f7a0d6b1ecca",
+      "created": "2026-08-10T00:00:00.000Z",
+      "modified": "2026-08-10T00:00:00.000Z",
+      "name": "0x66790b54b891e2ebdef58a15b969ff6fb4374b17",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x66790b54b891e2ebdef58a15b969ff6fb4374b17']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d9d24d1-fd27-547c-ac1e-4d8d1d13417e",
+      "created": "2026-08-10T00:00:00.000Z",
+      "modified": "2026-08-10T00:00:00.000Z",
+      "name": "TVpX9xCzrj6KHeNhhDJoqjzEqFMxdgubGR",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TVpX9xCzrj6KHeNhhDJoqjzEqFMxdgubGR']",
+      "pattern_type": "stix",
+      "valid_from": "2026-08-10T00:00:00.000Z"
     }
   ]
 }

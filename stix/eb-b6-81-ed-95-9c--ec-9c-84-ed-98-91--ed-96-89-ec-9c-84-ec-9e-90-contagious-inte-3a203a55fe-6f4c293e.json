@@ -12,6 +12,7 @@
       "published": "2025-02-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--5a26e1cc-35bc-58c3-8a9a-775b48dc7c90",
         "indicator--db17a043-b465-5dbd-83dc-04bc1bdbe50a",
         "indicator--e34cd1fb-1620-557d-af8d-b34d60c78ae4",
         "indicator--397bac9b-1b29-5e27-8de3-4e9a71b3f245",
@@ -21,9 +22,13 @@
         "indicator--ebb1571d-b1a7-50e0-bafc-17acae5e71cb",
         "indicator--b52c1e63-0d47-5200-8197-233d490ed6f3",
         "indicator--e621f62c-b2ec-5b96-be44-7d02d5cfe314",
+        "indicator--7ec98e56-1c9d-5e3c-9c2f-f2a6ae2e9d50",
+        "indicator--15e7a323-03d3-59be-be0f-43b558f1cefa",
         "indicator--9d054acc-f870-5d87-b64e-77acf8cc0624",
         "indicator--f5fda099-9068-53a6-ad73-b91e30c0ff4f",
         "indicator--87af8971-9dc9-5a1e-87e5-049eed0c7a83",
+        "indicator--db9bea79-6bef-56dd-8e3f-604409c555cd",
+        "indicator--24bf0fb5-cbcf-5b29-9671-df3b62332585",
         "indicator--53f1614a-8587-58d9-a532-544d58df2c79",
         "indicator--46643d6a-4dcb-52ec-a9bf-8fe33cf1d687",
         "indicator--73765114-544d-59bb-bf54-094087c5a0c5",
@@ -31,6 +36,17 @@
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a26e1cc-35bc-58c3-8a9a-775b48dc7c90",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": ".npl",
+      "pattern": "[file:name = '.npl']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-03T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -134,6 +150,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--7ec98e56-1c9d-5e3c-9c2f-f2a6ae2e9d50",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": "any99.py",
+      "pattern": "[file:name = 'any99.py']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15e7a323-03d3-59be-be0f-43b558f1cefa",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": "brow99.py",
+      "pattern": "[file:name = 'brow99.py']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9d054acc-f870-5d87-b64e-77acf8cc0624",
       "created": "2025-02-03T00:00:00.000Z",
       "modified": "2025-02-03T00:00:00.000Z",
@@ -161,6 +199,28 @@
       "modified": "2025-02-03T00:00:00.000Z",
       "name": "http://api.npoint.io/e9769067e97d0baa4d09",
       "pattern": "[url:value = 'http://api.npoint.io/e9769067e97d0baa4d09']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--db9bea79-6bef-56dd-8e3f-604409c555cd",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": "p.zi",
+      "pattern": "[file:name = 'p.zi']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24bf0fb5-cbcf-5b29-9671-df3b62332585",
+      "created": "2025-02-03T00:00:00.000Z",
+      "modified": "2025-02-03T00:00:00.000Z",
+      "name": "p2.zip",
+      "pattern": "[file:name = 'p2.zip']",
       "pattern_type": "stix",
       "valid_from": "2025-02-03T00:00:00.000Z"
     },

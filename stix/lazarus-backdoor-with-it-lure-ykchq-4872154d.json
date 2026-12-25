@@ -15,6 +15,9 @@
         "indicator--cfa9eb30-bffe-599b-a0f1-91f63e6cf123",
         "indicator--1fc68bfd-4f60-5f8e-b001-10cc2f9bd639",
         "indicator--cdaf85b4-7364-515c-9e8d-48cc632135cc",
+        "indicator--1ef5dbd3-ef5d-5357-a1fd-603aec1c9f64",
+        "indicator--d87edc6c-10e9-5531-a413-acb8f966a228",
+        "indicator--6306e567-bbe7-5e73-93c7-99d5982268e1",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -49,6 +52,39 @@
       "modified": "2025-02-13T00:00:00.000Z",
       "name": "http://www.addfriend.kr/board/userfiles/temp/index.html",
       "pattern": "[url:value = 'http://www.addfriend.kr/board/userfiles/temp/index.html']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ef5dbd3-ef5d-5357-a1fd-603aec1c9f64",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "ico.bat",
+      "pattern": "[file:name = 'ico.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d87edc6c-10e9-5531-a413-acb8f966a228",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "iconcache.tmp.pif",
+      "pattern": "[file:name = 'iconcache.tmp.pif']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6306e567-bbe7-5e73-93c7-99d5982268e1",
+      "created": "2025-02-13T00:00:00.000Z",
+      "modified": "2025-02-13T00:00:00.000Z",
+      "name": "www.addfriend.kr",
+      "pattern": "[domain-name:value = 'www.addfriend.kr']",
       "pattern_type": "stix",
       "valid_from": "2025-02-13T00:00:00.000Z"
     },

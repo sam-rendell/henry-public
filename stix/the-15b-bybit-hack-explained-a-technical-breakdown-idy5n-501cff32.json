@@ -11,7 +11,32 @@
       "name": "The $1.5B Bybit Hack Explained: A Technical Breakdown",
       "published": "2025-02-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--79f11221-df7e-5fcb-994f-51b132fce132" ]
+      "object_refs": [
+        "indicator--5959f7c0-df12-55cd-af0c-48f37b9dbff3",
+        "indicator--4d3bed1c-8cf0-5dd8-9e8d-bb08cf2953f9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5959f7c0-df12-55cd-af0c-48f37b9dbff3",
+      "created": "2025-02-22T00:00:00.000Z",
+      "modified": "2025-02-22T00:00:00.000Z",
+      "name": "0x96221423681a6d52e184d440a8efcebb105c7242",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x96221423681a6d52e184d440a8efcebb105c7242']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4d3bed1c-8cf0-5dd8-9e8d-bb08cf2953f9",
+      "created": "2025-02-22T00:00:00.000Z",
+      "modified": "2025-02-22T00:00:00.000Z",
+      "name": "0xbdd077f651ebe7f7b3ce16fe5f2b025be2969516",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xbdd077f651ebe7f7b3ce16fe5f2b025be2969516']",
+      "pattern_type": "stix",
+      "valid_from": "2025-02-22T00:00:00.000Z"
     }
   ]
 }

@@ -11,7 +11,68 @@
       "name": "“SubdoMailing” — Thousands of Hijacked Major-Brand Subdomains Found Bombarding Users With Millions of Malicious Emails",
       "published": "2024-02-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--bd47babc-bcc0-58cf-80b2-fab993b6d9b9" ]
+      "object_refs": [
+        "indicator--e29e4ff1-5619-53cf-8b77-45d260de2460",
+        "indicator--a0d46745-156d-5aee-b693-3e8130542e8e",
+        "indicator--a4c66c9e-f681-5f37-bc87-c81076697b62",
+        "indicator--7048bd19-005e-507f-a747-695ac6f328d7",
+        "indicator--e9aa763f-5a8b-51d7-a7f0-67317a12b518"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e29e4ff1-5619-53cf-8b77-45d260de2460",
+      "created": "2024-02-26T00:00:00.000Z",
+      "modified": "2024-02-26T00:00:00.000Z",
+      "name": "62.244.33.18",
+      "pattern": "[ipv4-addr:value = '62.244.33.18']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0d46745-156d-5aee-b693-3e8130542e8e",
+      "created": "2024-02-26T00:00:00.000Z",
+      "modified": "2024-02-26T00:00:00.000Z",
+      "name": "directtoaccess.com",
+      "pattern": "[domain-name:value = 'directtoaccess.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a4c66c9e-f681-5f37-bc87-c81076697b62",
+      "created": "2024-02-26T00:00:00.000Z",
+      "modified": "2024-02-26T00:00:00.000Z",
+      "name": "healthylifes.uk.com",
+      "pattern": "[domain-name:value = 'healthylifes.uk.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7048bd19-005e-507f-a747-695ac6f328d7",
+      "created": "2024-02-26T00:00:00.000Z",
+      "modified": "2024-02-26T00:00:00.000Z",
+      "name": "msnmarthastewartsweeps.com",
+      "pattern": "[domain-name:value = 'msnmarthastewartsweeps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9aa763f-5a8b-51d7-a7f0-67317a12b518",
+      "created": "2024-02-26T00:00:00.000Z",
+      "modified": "2024-02-26T00:00:00.000Z",
+      "name": "return_ulkvw@marthastewart.msn.com",
+      "pattern": "[email-addr:value = 'return_ulkvw@marthastewart.msn.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-26T00:00:00.000Z"
     }
   ]
 }

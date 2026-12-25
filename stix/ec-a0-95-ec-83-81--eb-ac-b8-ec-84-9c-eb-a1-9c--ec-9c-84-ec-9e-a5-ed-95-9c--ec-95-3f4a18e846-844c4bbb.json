@@ -13,10 +13,14 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--364ba579-e10d-5713-96c2-a378735fbfb3",
+        "indicator--bdd72dfa-2982-5850-aded-09c5d66ade19",
+        "indicator--7ca81eec-44c0-5a7a-b124-bae32017d407",
         "indicator--8bab44e0-3865-5468-9a4e-f3731245cc24",
+        "indicator--ab9f4f75-4f94-5673-9d3a-c9a4e808000d",
         "indicator--e1bf83f7-6356-5e7c-9428-aba645d07d02",
         "indicator--6c7486d2-19b6-56d4-9567-fd1992f00fa5",
         "indicator--9a1173ea-3409-5bdb-b88c-4fd216d64194",
+        "indicator--57141666-022b-53fc-a279-2ad4abc28a54",
         "indicator--2cedcab8-cfec-5a6d-a22d-cabb6b589b00",
         "indicator--bb744d3a-f615-5194-8320-6dfdcf2b7d51",
         "indicator--89a5bdee-580c-52ce-9fa3-44b91462c3b0",
@@ -29,6 +33,8 @@
         "indicator--e5287b4d-4258-5f0e-a66b-6ef8168f8ae9",
         "indicator--fc975609-3b25-529a-883d-99d36961631f",
         "indicator--0dfa021a-3c51-5d7a-8ff6-6d4d91d3eeda",
+        "indicator--cf31ef77-4215-562f-be5b-7963aa3dc545",
+        "indicator--6f958c3f-a997-5be3-9072-a4daabdedb12",
         "indicator--1345aaf0-253b-5777-9b4a-9e894d8a0fa3",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -47,11 +53,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--bdd72dfa-2982-5850-aded-09c5d66ade19",
+      "created": "2023-02-03T00:00:00.000Z",
+      "modified": "2023-02-03T00:00:00.000Z",
+      "name": "486b279a9988871c329e2bbe14328f321818cc5f8e878900366ca1051afa7ea9",
+      "pattern": "[file:hashes.'SHA-256' = '486b279a9988871c329e2bbe14328f321818cc5f8e878900366ca1051afa7ea9']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7ca81eec-44c0-5a7a-b124-bae32017d407",
+      "created": "2023-02-03T00:00:00.000Z",
+      "modified": "2023-02-03T00:00:00.000Z",
+      "name": "55a46a2415d18093abcd59a0bf33d0a9",
+      "pattern": "[file:hashes.MD5 = '55a46a2415d18093abcd59a0bf33d0a9']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--8bab44e0-3865-5468-9a4e-f3731245cc24",
       "created": "2023-02-03T00:00:00.000Z",
       "modified": "2023-02-03T00:00:00.000Z",
       "name": "705ef00224f3f7b02e29f21eb6e10d02",
       "pattern": "[file:hashes.MD5 = '705ef00224f3f7b02e29f21eb6e10d02']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab9f4f75-4f94-5673-9d3a-c9a4e808000d",
+      "created": "2023-02-03T00:00:00.000Z",
+      "modified": "2023-02-03T00:00:00.000Z",
+      "name": "83b4d96fc75f74bb589c28e8a9eddbbf",
+      "pattern": "[file:hashes.MD5 = '83b4d96fc75f74bb589c28e8a9eddbbf']",
       "pattern_type": "stix",
       "valid_from": "2023-02-03T00:00:00.000Z"
     },
@@ -85,6 +124,17 @@
       "modified": "2023-02-03T00:00:00.000Z",
       "name": "ddim.co.kr",
       "pattern": "[domain-name:value = 'ddim.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57141666-022b-53fc-a279-2ad4abc28a54",
+      "created": "2023-02-03T00:00:00.000Z",
+      "modified": "2023-02-03T00:00:00.000Z",
+      "name": "ee3bd0aeb1d27bea0958399f64b907434e3ed3afcfcf3f03cfec69c076f41aae",
+      "pattern": "[file:hashes.'SHA-256' = 'ee3bd0aeb1d27bea0958399f64b907434e3ed3afcfcf3f03cfec69c076f41aae']",
       "pattern_type": "stix",
       "valid_from": "2023-02-03T00:00:00.000Z"
     },
@@ -217,6 +267,28 @@
       "modified": "2023-02-03T00:00:00.000Z",
       "name": "jooshineng.com",
       "pattern": "[domain-name:value = 'jooshineng.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf31ef77-4215-562f-be5b-7963aa3dc545",
+      "created": "2023-02-03T00:00:00.000Z",
+      "modified": "2023-02-03T00:00:00.000Z",
+      "name": "temp.vbs",
+      "pattern": "[file:name = 'temp.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2023-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f958c3f-a997-5be3-9072-a4daabdedb12",
+      "created": "2023-02-03T00:00:00.000Z",
+      "modified": "2023-02-03T00:00:00.000Z",
+      "name": "version.bat",
+      "pattern": "[file:name = 'version.bat']",
       "pattern_type": "stix",
       "valid_from": "2023-02-03T00:00:00.000Z"
     },

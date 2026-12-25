@@ -12,8 +12,104 @@
       "published": "2022-05-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--f654aad9-0a5e-54d6-85a7-87d4f557ecfb",
+        "indicator--0ad1b2e3-3073-5c60-a630-cdb925ee4714",
+        "indicator--8bad3391-e266-5a2a-9165-4385a09e6427",
+        "indicator--068e969c-ffb5-5743-af67-862d1a40d636",
+        "indicator--1fa746c5-c293-551b-b93e-d39099acbcce",
+        "indicator--47d109a4-2e28-55da-b2d0-a1f10335b973",
+        "indicator--dbe110a4-81b9-5625-afac-442124fa640c",
+        "indicator--712bb23d-5272-5c6f-9cc2-42b2c975f1bc",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f654aad9-0a5e-54d6-85a7-87d4f557ecfb",
+      "created": "2022-05-19T00:00:00.000Z",
+      "modified": "2022-05-19T00:00:00.000Z",
+      "name": "5_6172262213630297202.apk",
+      "pattern": "[file:name = '5_6172262213630297202.apk']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ad1b2e3-3073-5c60-a630-cdb925ee4714",
+      "created": "2022-05-19T00:00:00.000Z",
+      "modified": "2022-05-19T00:00:00.000Z",
+      "name": "e58ffc4e23292d80916b0e19c184cdef",
+      "pattern": "[file:hashes.MD5 = 'e58ffc4e23292d80916b0e19c184cdef']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8bad3391-e266-5a2a-9165-4385a09e6427",
+      "created": "2022-05-19T00:00:00.000Z",
+      "modified": "2022-05-19T00:00:00.000Z",
+      "name": "https://api.lapubo.com",
+      "pattern": "[url:value = 'https://api.lapubo.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--068e969c-ffb5-5743-af67-862d1a40d636",
+      "created": "2022-05-19T00:00:00.000Z",
+      "modified": "2022-05-19T00:00:00.000Z",
+      "name": "https://api.lapubo.com/SNSDBBSJN/ISSASDS",
+      "pattern": "[url:value = 'https://api.lapubo.com/SNSDBBSJN/ISSASDS']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1fa746c5-c293-551b-b93e-d39099acbcce",
+      "created": "2022-05-19T00:00:00.000Z",
+      "modified": "2022-05-19T00:00:00.000Z",
+      "name": "https://mobile666.mymaidkl.com",
+      "pattern": "[url:value = 'https://mobile666.mymaidkl.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47d109a4-2e28-55da-b2d0-a1f10335b973",
+      "created": "2022-05-19T00:00:00.000Z",
+      "modified": "2022-05-19T00:00:00.000Z",
+      "name": "https://mymaidkl.com",
+      "pattern": "[url:value = 'https://mymaidkl.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbe110a4-81b9-5625-afac-442124fa640c",
+      "created": "2022-05-19T00:00:00.000Z",
+      "modified": "2022-05-19T00:00:00.000Z",
+      "name": "mobile666.mymaidkl.com",
+      "pattern": "[domain-name:value = 'mobile666.mymaidkl.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--712bb23d-5272-5c6f-9cc2-42b2c975f1bc",
+      "created": "2022-05-19T00:00:00.000Z",
+      "modified": "2022-05-19T00:00:00.000Z",
+      "name": "mymaidkl.com",
+      "pattern": "[domain-name:value = 'mymaidkl.com']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-19T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

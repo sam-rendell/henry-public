@@ -12,8 +12,44 @@
       "published": "2013-06-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--742614e1-ce24-5b41-ac4a-9762938bcfb4",
+        "indicator--e05b69ad-d07b-5005-846f-4e934071880d",
+        "indicator--8cd53f8f-5d45-5885-af6c-89ee9c531a65",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--742614e1-ce24-5b41-ac4a-9762938bcfb4",
+      "created": "2013-06-28T00:00:00.000Z",
+      "modified": "2013-06-28T00:00:00.000Z",
+      "name": "desktop_image001.tmp",
+      "pattern": "[file:name = 'desktop_image001.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2013-06-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e05b69ad-d07b-5005-846f-4e934071880d",
+      "created": "2013-06-28T00:00:00.000Z",
+      "modified": "2013-06-28T00:00:00.000Z",
+      "name": "i18n.nms",
+      "pattern": "[file:name = 'i18n.nms']",
+      "pattern_type": "stix",
+      "valid_from": "2013-06-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8cd53f8f-5d45-5885-af6c-89ee9c531a65",
+      "created": "2013-06-28T00:00:00.000Z",
+      "modified": "2013-06-28T00:00:00.000Z",
+      "name": "lsass.exe",
+      "pattern": "[file:name = 'lsass.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2013-06-28T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

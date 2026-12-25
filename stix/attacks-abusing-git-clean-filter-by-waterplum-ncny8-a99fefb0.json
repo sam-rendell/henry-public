@@ -13,6 +13,7 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--a75e55a8-ec97-5bce-8450-36522f7cac88",
+        "indicator--caf2216f-0422-522c-8bb5-480acbfda936",
         "indicator--4d0bf551-eaf4-5c87-81d9-c16a31de0101",
         "indicator--a76e55b5-680d-5f7e-96bf-8d34224a7573",
         "indicator--6ce1d98d-6240-5403-bba1-9af5e47f9d38",
@@ -27,6 +28,17 @@
       "modified": "2026-11-25T00:00:00.000Z",
       "name": "gd-git-project.vercel.app",
       "pattern": "[domain-name:value = 'gd-git-project.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--caf2216f-0422-522c-8bb5-480acbfda936",
+      "created": "2026-11-25T00:00:00.000Z",
+      "modified": "2026-11-25T00:00:00.000Z",
+      "name": "git_challenge.zip",
+      "pattern": "[file:name = 'git_challenge.zip']",
       "pattern_type": "stix",
       "valid_from": "2026-11-25T00:00:00.000Z"
     },

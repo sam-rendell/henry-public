@@ -12,7 +12,10 @@
       "published": "2022-06-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--f14e9fd8-bb1d-5c5a-aa90-7f3c03069eca",
+        "indicator--6f20fcb0-d450-5e83-bc9d-4bffda4e593b",
         "indicator--c37522e4-2586-5110-9ca8-513510c19bea",
+        "indicator--deb55481-35f2-588f-a4e8-3f339a405136",
         "indicator--94b52e73-fe3d-56a5-904b-e9e065984a83",
         "indicator--5136fd1c-b06c-5166-a228-cc18478ef62a",
         "indicator--8bcbb33d-3002-5e34-8446-b46392354ce4",
@@ -23,11 +26,44 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--f14e9fd8-bb1d-5c5a-aa90-7f3c03069eca",
+      "created": "2022-06-05T00:00:00.000Z",
+      "modified": "2022-06-05T00:00:00.000Z",
+      "name": "2A75",
+      "pattern": "[file:name = '2A75']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6f20fcb0-d450-5e83-bc9d-4bffda4e593b",
+      "created": "2022-06-05T00:00:00.000Z",
+      "modified": "2022-06-05T00:00:00.000Z",
+      "name": "3D24",
+      "pattern": "[file:name = '3D24']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--c37522e4-2586-5110-9ca8-513510c19bea",
       "created": "2022-06-05T00:00:00.000Z",
       "modified": "2022-06-05T00:00:00.000Z",
       "name": "851e33373114fef45d0fe28c6934fa73",
       "pattern": "[file:hashes.MD5 = '851e33373114fef45d0fe28c6934fa73']",
+      "pattern_type": "stix",
+      "valid_from": "2022-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--deb55481-35f2-588f-a4e8-3f339a405136",
+      "created": "2022-06-05T00:00:00.000Z",
+      "modified": "2022-06-05T00:00:00.000Z",
+      "name": "AutoUpdate.dll",
+      "pattern": "[file:name = 'AutoUpdate.dll']",
       "pattern_type": "stix",
       "valid_from": "2022-06-05T00:00:00.000Z"
     },

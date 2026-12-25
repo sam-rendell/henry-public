@@ -12,9 +12,74 @@
       "published": "2022-07-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--45c3a10a-2116-5ecc-9440-759268dfdef0",
+        "indicator--3d01c08f-6705-5c24-9245-6d9eb1e57ec5",
+        "indicator--be25af0a-2b23-544d-a2b7-d9c3487c2e22",
+        "indicator--94fa7a99-9f07-519e-a964-8634177fcd80",
+        "indicator--43f3f442-fa3d-57c8-b00e-2c01ab837250",
         "indicator--367f612c-16c5-52ee-982f-b6ef85aa5a26",
+        "indicator--916346da-9525-507f-af6e-e65e438f030b",
+        "indicator--fccb73e1-41fd-5ef3-9cbe-71d3793eaa0c",
+        "indicator--26ab72b3-72a9-582d-b655-527b5fab7129",
+        "indicator--7c206d3b-810f-501b-9cbd-db2a9f801083",
+        "indicator--80e42d06-8c11-5e96-9f20-b00589a25b16",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45c3a10a-2116-5ecc-9440-759268dfdef0",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "0aa94d8df1840d734f25426926e529588502bc08",
+      "pattern": "[file:hashes.'SHA-1' = '0aa94d8df1840d734f25426926e529588502bc08']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d01c08f-6705-5c24-9245-6d9eb1e57ec5",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "273633eee4776aef40904124ed1722a0793e6567f3009cdb037ed0a9d79c1b0b",
+      "pattern": "[file:hashes.'SHA-256' = '273633eee4776aef40904124ed1722a0793e6567f3009cdb037ed0a9d79c1b0b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be25af0a-2b23-544d-a2b7-d9c3487c2e22",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "317ce26cae14dc9a5e4d4667f00fee771b4543e91c944580bbb136e7fe339427",
+      "pattern": "[file:hashes.'SHA-256' = '317ce26cae14dc9a5e4d4667f00fee771b4543e91c944580bbb136e7fe339427']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94fa7a99-9f07-519e-a964-8634177fcd80",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "MyExecute",
+      "pattern": "[file:name = 'MyExecute']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43f3f442-fa3d-57c8-b00e-2c01ab837250",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "WindowServer",
+      "pattern": "[file:name = 'WindowServer']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-19T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +89,61 @@
       "modified": "2022-07-19T00:00:00.000Z",
       "name": "b8a61adccefb13b7058e47edcd10a127c483403cf38f7ece126954e95e86f2bd",
       "pattern": "[file:hashes.'SHA-256' = 'b8a61adccefb13b7058e47edcd10a127c483403cf38f7ece126954e95e86f2bd']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--916346da-9525-507f-af6e-e65e438f030b",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "c3e48c2a2d43c752121e55b909fc705fe4fdaef6",
+      "pattern": "[file:hashes.'SHA-1' = 'c3e48c2a2d43c752121e55b909fc705fe4fdaef6']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fccb73e1-41fd-5ef3-9cbe-71d3793eaa0c",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "com.apple.windowServer.plist",
+      "pattern": "[file:name = 'com.apple.windowServer.plist']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26ab72b3-72a9-582d-b655-527b5fab7129",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "d7bf702f56ca53140f4f03b590e9afcbc83809db",
+      "pattern": "[file:hashes.'SHA-1' = 'd7bf702f56ca53140f4f03b590e9afcbc83809db']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7c206d3b-810f-501b-9cbd-db2a9f801083",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "mdworker3",
+      "pattern": "[file:name = 'mdworker3']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80e42d06-8c11-5e96-9f20-b00589a25b16",
+      "created": "2022-07-19T00:00:00.000Z",
+      "modified": "2022-07-19T00:00:00.000Z",
+      "name": "myexe",
+      "pattern": "[file:name = 'myexe']",
       "pattern_type": "stix",
       "valid_from": "2022-07-19T00:00:00.000Z"
     },

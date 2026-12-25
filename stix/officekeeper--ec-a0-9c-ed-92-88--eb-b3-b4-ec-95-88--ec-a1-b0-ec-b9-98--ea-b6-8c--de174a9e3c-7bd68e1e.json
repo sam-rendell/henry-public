@@ -11,7 +11,56 @@
       "name": "OfficeKeeper Security Mitigation Advisory",
       "published": "2024-04-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--0287aeb6-1c01-5d29-908c-cd56f9b38d6e" ]
+      "object_refs": [
+        "indicator--d4e03a38-ea7c-5986-81c4-ce0aa8ce0896",
+        "indicator--e64f13b2-9008-5347-ae85-134a8d0cb4fd",
+        "indicator--afd29b39-5212-5300-8528-1c6faaeba225",
+        "indicator--dfacb6a2-3baa-5d72-abbd-a8eb7e2dbddb"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4e03a38-ea7c-5986-81c4-ce0aa8ce0896",
+      "created": "2024-04-19T00:00:00.000Z",
+      "modified": "2024-04-19T00:00:00.000Z",
+      "name": "fff1234abcd_5678.pdf",
+      "pattern": "[file:name = 'fff1234abcd_5678.pdf']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e64f13b2-9008-5347-ae85-134a8d0cb4fd",
+      "created": "2024-04-19T00:00:00.000Z",
+      "modified": "2024-04-19T00:00:00.000Z",
+      "name": "grabberr.php",
+      "pattern": "[file:name = 'grabberr.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--afd29b39-5212-5300-8528-1c6faaeba225",
+      "created": "2024-04-19T00:00:00.000Z",
+      "modified": "2024-04-19T00:00:00.000Z",
+      "name": "ofk_storage1.php",
+      "pattern": "[file:name = 'ofk_storage1.php']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dfacb6a2-3baa-5d72-abbd-a8eb7e2dbddb",
+      "created": "2024-04-19T00:00:00.000Z",
+      "modified": "2024-04-19T00:00:00.000Z",
+      "name": "storage_account.xml",
+      "pattern": "[file:name = 'storage_account.xml']",
+      "pattern_type": "stix",
+      "valid_from": "2024-04-19T00:00:00.000Z"
     }
   ]
 }

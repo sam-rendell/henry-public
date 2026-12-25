@@ -13,6 +13,7 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--14a8d124-c05a-565c-b64c-0472f4d87f54",
+        "indicator--9706460c-735b-5281-a5c3-d601637bab79",
         "indicator--5fafb6db-ae47-5952-a66b-92a0e3c20169",
         "indicator--328fe577-aa8d-5999-ab77-2fa817715cf0",
         "indicator--89546b2f-5bc5-573c-95d9-c4b9088df645",
@@ -21,6 +22,7 @@
         "indicator--062ed0b7-645c-55ff-a641-a2b8f2232739",
         "indicator--abb76367-bd90-52f6-ab31-615fab05821f",
         "indicator--d731aaf2-9235-5b14-93ce-9dd8af52ee9a",
+        "indicator--47320b50-cc70-526a-8fdb-5470bc31e894",
         "indicator--d06e4062-9ed6-52ed-b271-ff846407d720",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
@@ -34,6 +36,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "060094631b7ad7af2fb40bc42ff6523a50b2b7b2223c8fd0e3f1e4ffb6b841ee",
       "pattern": "[file:hashes.'SHA-256' = '060094631b7ad7af2fb40bc42ff6523a50b2b7b2223c8fd0e3f1e4ffb6b841ee']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9706460c-735b-5281-a5c3-d601637bab79",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "1.js",
+      "pattern": "[file:name = '1.js']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },
@@ -122,6 +135,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "abbda5487905f98929ab8b80692f118edfde769e21e39d8a9717b24fa9c067c7",
       "pattern": "[file:hashes.'SHA-256' = 'abbda5487905f98929ab8b80692f118edfde769e21e39d8a9717b24fa9c067c7']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--47320b50-cc70-526a-8fdb-5470bc31e894",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "cli.js",
+      "pattern": "[file:name = 'cli.js']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },

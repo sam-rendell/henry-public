@@ -11,7 +11,128 @@
       "name": "Inside the GMX Hack: $42 Million Vanishes in an Instant",
       "published": "2025-07-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8fe0de80-7114-5f1c-a1d9-d957eb70a138" ]
+      "object_refs": [
+        "indicator--fe9fed8f-e0e7-5111-83c2-29169b910f95",
+        "indicator--115288fb-ca21-5039-ab5f-c491a8503a29",
+        "indicator--69e23fd1-7bde-5bd4-8aaf-de33dfc8a1b8",
+        "indicator--bda68117-1406-5a5a-8434-fd598a96117f",
+        "indicator--7b08cf7f-603d-53ef-9c70-1ec362086d8c",
+        "indicator--09f173c1-0f19-51bf-8d98-f8e509b4eb26",
+        "indicator--6c1521eb-a440-5765-9872-80ecfdad06a7",
+        "indicator--5776ab45-9683-570a-a59b-0bc6bf20010d",
+        "indicator--d38c7025-309e-5490-9a55-777de953124f",
+        "indicator--75889dc0-d64a-51cb-8b95-a2544c3cdb41"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe9fed8f-e0e7-5111-83c2-29169b910f95",
+      "created": "2025-07-11T00:00:00.000Z",
+      "modified": "2025-07-11T00:00:00.000Z",
+      "name": "0x03182d3f0956a91c4e4c8f225bbc7975f9434fab042228c7acdc5ec9a32626ef",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x03182d3f0956a91c4e4c8f225bbc7975f9434fab042228c7acdc5ec9a32626ef']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--115288fb-ca21-5039-ab5f-c491a8503a29",
+      "created": "2025-07-11T00:00:00.000Z",
+      "modified": "2025-07-11T00:00:00.000Z",
+      "name": "0x3963ffc9dff443c2a94f21b129d429891e32ec18",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x3963ffc9dff443c2a94f21b129d429891e32ec18']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--69e23fd1-7bde-5bd4-8aaf-de33dfc8a1b8",
+      "created": "2025-07-11T00:00:00.000Z",
+      "modified": "2025-07-11T00:00:00.000Z",
+      "name": "0x639cd2fc24ec06be64aaf94eb89392bea98a6605",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x639cd2fc24ec06be64aaf94eb89392bea98a6605']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bda68117-1406-5a5a-8434-fd598a96117f",
+      "created": "2025-07-11T00:00:00.000Z",
+      "modified": "2025-07-11T00:00:00.000Z",
+      "name": "0x69c965e164fa60e37a851aa5cd82b13ae39c1d95",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x69c965e164fa60e37a851aa5cd82b13ae39c1d95']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7b08cf7f-603d-53ef-9c70-1ec362086d8c",
+      "created": "2025-07-11T00:00:00.000Z",
+      "modified": "2025-07-11T00:00:00.000Z",
+      "name": "0x6acc60b11217a1fd0e68b0ecaee7122d34a784c1",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x6acc60b11217a1fd0e68b0ecaee7122d34a784c1']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09f173c1-0f19-51bf-8d98-f8e509b4eb26",
+      "created": "2025-07-11T00:00:00.000Z",
+      "modified": "2025-07-11T00:00:00.000Z",
+      "name": "0x7d3bd50336f64b7a473c51f54e7f0bd6771cc355",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x7d3bd50336f64b7a473c51f54e7f0bd6771cc355']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c1521eb-a440-5765-9872-80ecfdad06a7",
+      "created": "2025-07-11T00:00:00.000Z",
+      "modified": "2025-07-11T00:00:00.000Z",
+      "name": "0x99cdeb84064c2bc63de0cea7c6978e272d0f2dae",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x99cdeb84064c2bc63de0cea7c6978e272d0f2dae']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5776ab45-9683-570a-a59b-0bc6bf20010d",
+      "created": "2025-07-11T00:00:00.000Z",
+      "modified": "2025-07-11T00:00:00.000Z",
+      "name": "0xa33fcbe3b84fb8393690d1e994b6a6adc256d8a3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa33fcbe3b84fb8393690d1e994b6a6adc256d8a3']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d38c7025-309e-5490-9a55-777de953124f",
+      "created": "2025-07-11T00:00:00.000Z",
+      "modified": "2025-07-11T00:00:00.000Z",
+      "name": "0xdf3340a436c27655ba62f8281565c9925c3a5221",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdf3340a436c27655ba62f8281565c9925c3a5221']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--75889dc0-d64a-51cb-8b95-a2544c3cdb41",
+      "created": "2025-07-11T00:00:00.000Z",
+      "modified": "2025-07-11T00:00:00.000Z",
+      "name": "0xe9ad5a0f2697a3cf75ffa7328bda93dbaef7f7e7",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe9ad5a0f2697a3cf75ffa7328bda93dbaef7f7e7']",
+      "pattern_type": "stix",
+      "valid_from": "2025-07-11T00:00:00.000Z"
     }
   ]
 }

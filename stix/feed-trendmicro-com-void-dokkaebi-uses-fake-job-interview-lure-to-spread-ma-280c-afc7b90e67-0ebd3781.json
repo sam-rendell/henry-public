@@ -12,6 +12,9 @@
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--aacd95ca-23a9-58b0-9d5c-f21d6389c1aa",
+        "indicator--d182e7df-d97c-5eaa-a4cb-c8f78a607ed1",
+        "indicator--6847452b-b0f4-5111-9468-6c80b3ac7f54",
         "indicator--fbd5361f-82c8-5612-9430-2abad116e583",
         "indicator--a155ee46-0b07-5b67-a45f-8d4cf81ca230",
         "indicator--a1254863-d786-5ac4-9f4d-07dd9f1590b3",
@@ -20,9 +23,13 @@
         "indicator--06c2821c-92fc-5239-bba9-b8518f4d9aa0",
         "indicator--a092d305-5dd6-52d0-a0df-04f65da1b967",
         "indicator--4cff7113-e03a-506a-93f3-c783794c8c57",
+        "indicator--3c40af0a-0406-590e-af9d-9d452faa81de",
         "indicator--20acd6e2-0386-51b5-a7a1-344b57ab5b6b",
         "indicator--56e77dc8-282f-59c1-bd35-fb22d284ce83",
         "indicator--5249476d-2f39-59b1-be41-0ca7bbeaa1ef",
+        "indicator--62438942-512e-5a7f-8cb2-468d1ed7e7ed",
+        "indicator--cd27f5b4-4e67-5adb-b0ca-b57b9cefbcb7",
+        "indicator--4ea13dba-07cb-5d01-9e8a-6e5a0d552783",
         "indicator--faadd38b-8bef-5bcb-ae70-5fe7470b76e3",
         "indicator--615bb008-b490-5661-8101-09a71aceafb6",
         "indicator--c14df940-6be3-5e82-87a6-70f9f894dc7f",
@@ -39,6 +46,7 @@
         "indicator--86f626f6-c0e2-51e5-8243-e762b4808eaa",
         "indicator--3ee2ac60-f075-535a-bd4a-2510d16bc2b6",
         "indicator--11b425fd-c3d6-5dba-8924-c0fa68d3ec18",
+        "indicator--d0abd528-dddd-502d-a9b0-aeae15d69f15",
         "indicator--65603b65-2cca-55f3-9935-f00be4dbb7bf",
         "indicator--81b1d3f3-51c8-505f-99c1-215c264cda29",
         "indicator--2ac2553d-74ae-5a03-94a5-a1b87edbf7f1",
@@ -56,6 +64,39 @@
         "indicator--522c6301-223b-5464-beb1-f07015b78f34",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aacd95ca-23a9-58b0-9d5c-f21d6389c1aa",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x3f0e5781d0855fb460661ac63257376db1941b2bb522499e4757ecb3ebd5dce3",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x3f0e5781d0855fb460661ac63257376db1941b2bb522499e4757ecb3ebd5dce3']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d182e7df-d97c-5eaa-a4cb-c8f78a607ed1",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x533b2dbcaeff19cd1f799234a27b578d713d8fcaa341b7501e4526106483e0b1",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x533b2dbcaeff19cd1f799234a27b578d713d8fcaa341b7501e4526106483e0b1']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6847452b-b0f4-5111-9468-6c80b3ac7f54",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xbe037400670fbf1c32364f762975908dc43eeb38759263e7dfcdabc76380811e",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xbe037400670fbf1c32364f762975908dc43eeb38759263e7dfcdabc76380811e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -148,6 +189,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--3c40af0a-0406-590e-af9d-9d452faa81de",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "260120.vercel.app",
+      "pattern": "[file:name = '260120.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--20acd6e2-0386-51b5-a7a1-344b57ab5b6b",
       "created": "1970-01-01T00:00:00.000Z",
       "modified": "1970-01-01T00:00:00.000Z",
@@ -175,6 +227,39 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "85.239.62.36",
       "pattern": "[ipv4-addr:value = '85.239.62.36']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--62438942-512e-5a7f-8cb2-468d1ed7e7ed",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "TA48dct6rFW8BXsiLAtjFaVFoSuryMjD3v",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TA48dct6rFW8BXsiLAtjFaVFoSuryMjD3v']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd27f5b4-4e67-5adb-b0ca-b57b9cefbcb7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "TMfKQEd7TJJa5xNZJZ2Lep838vrzrs7mAP",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TMfKQEd7TJJa5xNZJZ2Lep838vrzrs7mAP']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ea13dba-07cb-5d01-9e8a-6e5a0d552783",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "TXfxHUet9pJVU1BgVkBAbrES4YUc1nGzcG",
+      "pattern": "[x-cryptocurrency-wallet:address = 'TXfxHUet9pJVU1BgVkBAbrES4YUc1nGzcG']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },
@@ -351,6 +436,17 @@
       "modified": "1970-01-01T00:00:00.000Z",
       "name": "task-hrec.vercel.app",
       "pattern": "[domain-name:value = 'task-hrec.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d0abd528-dddd-502d-a9b0-aeae15d69f15",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "temp_auto_push.bat",
+      "pattern": "[file:name = 'temp_auto_push.bat']",
       "pattern_type": "stix",
       "valid_from": "1970-01-01T00:00:00.000Z"
     },

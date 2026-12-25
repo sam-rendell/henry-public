@@ -12,6 +12,8 @@
       "published": "2026-06-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d5881125-2051-593f-bb8b-c2b64e2dd2a4",
+        "indicator--54243329-671e-589e-99e8-e11386f24e20",
         "indicator--c2c459e4-d36a-5d77-a233-08a0cb8e8c9a",
         "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
         "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
@@ -19,8 +21,31 @@
         "indicator--b8295f7c-5f09-5363-9a42-9abf54b4f693",
         "indicator--644725eb-bd79-54a3-819f-463e29c00622",
         "indicator--42909bf5-c74c-56dd-b19f-6c4ba1f4818d",
-        "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788"
+        "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
+        "indicator--b8e18171-d952-5942-af89-09ddc43874a3"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5881125-2051-593f-bb8b-c2b64e2dd2a4",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": ".pkg_history",
+      "pattern": "[file:name = '.pkg_history']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54243329-671e-589e-99e8-e11386f24e20",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": ".pkg_logs",
+      "pattern": "[file:name = '.pkg_logs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -107,6 +132,17 @@
       "modified": "2026-06-17T00:00:00.000Z",
       "name": "https://23.254.164.92:8000/update/49890878",
       "pattern": "[url:value = 'https://23.254.164.92:8000/update/49890878']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8e18171-d952-5942-af89-09ddc43874a3",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "setup.cjs",
+      "pattern": "[file:name = 'setup.cjs']",
       "pattern_type": "stix",
       "valid_from": "2026-06-17T00:00:00.000Z"
     }

@@ -12,9 +12,33 @@
       "published": "2023-06-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--e9b22cb1-0ea5-5d0a-ac60-f71ace40baf1",
+        "indicator--532d4068-300d-57f5-a2f1-037dc15ed78d",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e9b22cb1-0ea5-5d0a-ac60-f71ace40baf1",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "blender.io",
+      "pattern": "[domain-name:value = 'blender.io']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--532d4068-300d-57f5-a2f1-037dc15ed78d",
+      "created": "2023-06-05T00:00:00.000Z",
+      "modified": "2023-06-05T00:00:00.000Z",
+      "name": "sinbad.io",
+      "pattern": "[domain-name:value = 'sinbad.io']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-05T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

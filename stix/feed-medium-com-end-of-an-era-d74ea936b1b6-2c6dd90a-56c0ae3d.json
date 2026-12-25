@@ -11,7 +11,32 @@
       "name": "End of an era",
       "published": "2022-03-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4423f37a-6bbc-5d29-9b58-4aca3d5e67e7" ]
+      "object_refs": [
+        "indicator--febee02c-7bc3-56e2-b1e7-1c074f239a9a",
+        "indicator--bca4076c-b779-5e5f-a5b5-6f94e2f05982"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--febee02c-7bc3-56e2-b1e7-1c074f239a9a",
+      "created": "2022-03-04T00:00:00.000Z",
+      "modified": "2022-03-04T00:00:00.000Z",
+      "name": "0x1bfb00d16514560bb95d4312fdd39553395077af",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1bfb00d16514560bb95d4312fdd39553395077af']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bca4076c-b779-5e5f-a5b5-6f94e2f05982",
+      "created": "2022-03-04T00:00:00.000Z",
+      "modified": "2022-03-04T00:00:00.000Z",
+      "name": "0x79315a2a08706ef97fad0e3c9a89c4c2b42b6972",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x79315a2a08706ef97fad0e3c9a89c4c2b42b6972']",
+      "pattern_type": "stix",
+      "valid_from": "2022-03-04T00:00:00.000Z"
     }
   ]
 }

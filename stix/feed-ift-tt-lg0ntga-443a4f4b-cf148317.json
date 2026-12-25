@@ -11,7 +11,128 @@
       "name": "Cisco SPA112 Forever-Day: CVE-2023-20126.",
       "published": "2023-07-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--f43d4ebd-e077-52b1-a108-1a92911c5f3b" ]
+      "object_refs": [
+        "indicator--0241a1cf-ee72-50f4-97bb-556811ebc41c",
+        "indicator--9c47fffd-a8a6-56db-9264-ad927ac807da",
+        "indicator--9b215e91-83ec-52b5-9592-864ffdfbf6ea",
+        "indicator--b154c229-ddaa-5b16-8ce8-2f514cd1e94f",
+        "indicator--536cccd5-3676-510b-aa2e-8b32102107c7",
+        "indicator--0adbc39c-e035-51bd-89dd-51f9df381deb",
+        "indicator--f06b093f-cbad-5e51-bcd1-825038554df1",
+        "indicator--92524c7b-64b7-54e1-afbd-a1027eeaf903",
+        "indicator--e02a9dbf-4cb6-5aa5-9fc3-5fd179154590",
+        "indicator--56246f05-73e0-5596-8ea9-77cda95cd206"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0241a1cf-ee72-50f4-97bb-556811ebc41c",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "0000000000000000000000000000000000000000000000000000000000000000",
+      "pattern": "[file:hashes.'SHA-256' = '0000000000000000000000000000000000000000000000000000000000000000']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9c47fffd-a8a6-56db-9264-ad927ac807da",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "22814a5e7aa05a58c5a9f137d8a0d297",
+      "pattern": "[file:hashes.MD5 = '22814a5e7aa05a58c5a9f137d8a0d297']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b215e91-83ec-52b5-9592-864ffdfbf6ea",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "565067b382ebd641620bac69fcf663f0",
+      "pattern": "[file:hashes.MD5 = '565067b382ebd641620bac69fcf663f0']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b154c229-ddaa-5b16-8ce8-2f514cd1e94f",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "9d899bb3e2231f5870dc68a0cec1223b",
+      "pattern": "[file:hashes.MD5 = '9d899bb3e2231f5870dc68a0cec1223b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--536cccd5-3676-510b-aa2e-8b32102107c7",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "Payton_1.4.1_SR5_101419_1250_pfmwr.bin",
+      "pattern": "[file:name = 'Payton_1.4.1_SR5_101419_1250_pfmwr.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0adbc39c-e035-51bd-89dd-51f9df381deb",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "ab93dab018fedd759c04d67fa40d01c6",
+      "pattern": "[file:hashes.MD5 = 'ab93dab018fedd759c04d67fa40d01c6']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f06b093f-cbad-5e51-bcd1-825038554df1",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "b0e06afad5373c53b4410e851f147bcc",
+      "pattern": "[file:hashes.MD5 = 'b0e06afad5373c53b4410e851f147bcc']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--92524c7b-64b7-54e1-afbd-a1027eeaf903",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "custom3.bin",
+      "pattern": "[file:name = 'custom3.bin']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e02a9dbf-4cb6-5aa5-9fc3-5fd179154590",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "d9e77512d103943580d9cb9647a2c6ac",
+      "pattern": "[file:hashes.MD5 = 'd9e77512d103943580d9cb9647a2c6ac']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56246f05-73e0-5596-8ea9-77cda95cd206",
+      "created": "2023-07-21T00:00:00.000Z",
+      "modified": "2023-07-21T00:00:00.000Z",
+      "name": "e27c4a6171b96933836f401917d28550",
+      "pattern": "[file:hashes.MD5 = 'e27c4a6171b96933836f401917d28550']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-21T00:00:00.000Z"
     }
   ]
 }

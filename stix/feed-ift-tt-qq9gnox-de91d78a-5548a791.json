@@ -11,7 +11,68 @@
       "name": "The hidden network: Ray control-plane exposure in distributed LLM inference",
       "published": "2026-09-29T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2d6ee2a4-5503-5289-bd99-6bab61e64bc6" ]
+      "object_refs": [
+        "indicator--e589a884-0266-5eaf-86e6-12aff51d4225",
+        "indicator--49cd06b0-0bc6-5274-98ad-44926200cd97",
+        "indicator--2ce79c47-7272-5e9b-bbd8-d37e47f1cc32",
+        "indicator--5bd71d4f-3bdf-5dfe-983a-082b021ecbc9",
+        "indicator--4c32a960-dafa-50e7-b582-f6a735f88638"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e589a884-0266-5eaf-86e6-12aff51d4225",
+      "created": "2026-09-29T00:00:00.000Z",
+      "modified": "2026-09-29T00:00:00.000Z",
+      "name": "2157d70330b94ee1c7975c452eaddcc8f676fd7905609c96c1edb21467ccfedf",
+      "pattern": "[file:hashes.'SHA-256' = '2157d70330b94ee1c7975c452eaddcc8f676fd7905609c96c1edb21467ccfedf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49cd06b0-0bc6-5274-98ad-44926200cd97",
+      "created": "2026-09-29T00:00:00.000Z",
+      "modified": "2026-09-29T00:00:00.000Z",
+      "name": "99fba85e51c6ce57ca05399aa2fbbc1802bd62939af0303b1d79be239e0b9ee7",
+      "pattern": "[file:hashes.'SHA-256' = '99fba85e51c6ce57ca05399aa2fbbc1802bd62939af0303b1d79be239e0b9ee7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ce79c47-7272-5e9b-bbd8-d37e47f1cc32",
+      "created": "2026-09-29T00:00:00.000Z",
+      "modified": "2026-09-29T00:00:00.000Z",
+      "name": "ac07e74eacda7cbae3206f25634ff2b29931ddab9d662c711997128b35fafeb9",
+      "pattern": "[file:hashes.'SHA-256' = 'ac07e74eacda7cbae3206f25634ff2b29931ddab9d662c711997128b35fafeb9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5bd71d4f-3bdf-5dfe-983a-082b021ecbc9",
+      "created": "2026-09-29T00:00:00.000Z",
+      "modified": "2026-09-29T00:00:00.000Z",
+      "name": "c9dcdda0e8d751159af853b1692c19b9bc34f740fbf58535a44e3eea2b08fa09",
+      "pattern": "[file:hashes.'SHA-256' = 'c9dcdda0e8d751159af853b1692c19b9bc34f740fbf58535a44e3eea2b08fa09']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4c32a960-dafa-50e7-b582-f6a735f88638",
+      "created": "2026-09-29T00:00:00.000Z",
+      "modified": "2026-09-29T00:00:00.000Z",
+      "name": "ed3771e0a6f1b7933c870e61be62a89dc9501f9f820dd83f705b0bb15b4120cb",
+      "pattern": "[file:hashes.'SHA-256' = 'ed3771e0a6f1b7933c870e61be62a89dc9501f9f820dd83f705b0bb15b4120cb']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-29T00:00:00.000Z"
     }
   ]
 }

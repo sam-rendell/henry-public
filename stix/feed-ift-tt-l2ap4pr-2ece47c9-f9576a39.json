@@ -11,7 +11,140 @@
       "name": "PyPI telnyx Package Compromised: TeamPCP Supply Chain Attack | The CyberSec Guru | The CyberSec Guru",
       "published": "2026-03-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d78ba631-fea8-50b8-bbf8-b4a3c0c143c1" ]
+      "object_refs": [
+        "indicator--6b8eb63c-201a-536e-a22a-b1b942e763f9",
+        "indicator--b6b0a28b-c1b4-5240-ab6e-d8ea75cc520e",
+        "indicator--ec478e28-9651-548c-a0fb-1da537b98969",
+        "indicator--58731160-35bb-56de-b136-861fb177e075",
+        "indicator--8cedc1e5-3e03-54eb-bf97-483b041fa84c",
+        "indicator--2fd4b1a8-5477-5db2-84df-795328920c65",
+        "indicator--e51cda9f-ec84-5f1a-b050-b5dfdb0b5921",
+        "indicator--cd382530-283b-5099-8992-4e41790c1939",
+        "indicator--b04fb35a-d4fd-5208-a72d-bd474ce0e336",
+        "indicator--e5113fae-a861-5786-af34-73c11673b562",
+        "indicator--9a89e917-2809-5251-8ee5-5ac5c5f0e81a"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6b8eb63c-201a-536e-a22a-b1b942e763f9",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "7321caa303fe96ded0492c747d2f353c4f7d17185656fe292ab0a59e2bd0b8d9",
+      "pattern": "[file:hashes.'SHA-256' = '7321caa303fe96ded0492c747d2f353c4f7d17185656fe292ab0a59e2bd0b8d9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6b0a28b-c1b4-5240-ab6e-d8ea75cc520e",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "83.142.209.203",
+      "pattern": "[ipv4-addr:value = '83.142.209.203']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ec478e28-9651-548c-a0fb-1da537b98969",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "cd08115806662469bbedec4b03f8427b97c8a4b3bc1442dc18b72b4e19395fe3",
+      "pattern": "[file:hashes.'SHA-256' = 'cd08115806662469bbedec4b03f8427b97c8a4b3bc1442dc18b72b4e19395fe3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58731160-35bb-56de-b136-861fb177e075",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "checkmarx.zone",
+      "pattern": "[domain-name:value = 'checkmarx.zone']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8cedc1e5-3e03-54eb-bf97-483b041fa84c",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "hangup.wav",
+      "pattern": "[file:name = 'hangup.wav']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2fd4b1a8-5477-5db2-84df-795328920c65",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "http://83.142.209.203:8080/",
+      "pattern": "[url:value = 'http://83.142.209.203:8080/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e51cda9f-ec84-5f1a-b050-b5dfdb0b5921",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "http://83.142.209.203:8080/hangup.wav",
+      "pattern": "[url:value = 'http://83.142.209.203:8080/hangup.wav']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd382530-283b-5099-8992-4e41790c1939",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "http://83.142.209.203:8080/ringtone.wav",
+      "pattern": "[url:value = 'http://83.142.209.203:8080/ringtone.wav']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b04fb35a-d4fd-5208-a72d-bd474ce0e336",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "msbuild.exe",
+      "pattern": "[file:name = 'msbuild.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e5113fae-a861-5786-af34-73c11673b562",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "ringtone.wav",
+      "pattern": "[file:name = 'ringtone.wav']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a89e917-2809-5251-8ee5-5ac5c5f0e81a",
+      "created": "2026-03-27T00:00:00.000Z",
+      "modified": "2026-03-27T00:00:00.000Z",
+      "name": "tpcp.tar.gz",
+      "pattern": "[file:name = 'tpcp.tar.gz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-27T00:00:00.000Z"
     }
   ]
 }

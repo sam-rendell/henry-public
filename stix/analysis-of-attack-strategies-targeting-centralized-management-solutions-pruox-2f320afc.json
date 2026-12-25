@@ -12,8 +12,32 @@
       "published": "2025-01-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--0bc3fbf9-33c8-5aea-b15a-70492014b6e9",
+        "indicator--15eb0214-f23c-5cec-a124-45f19fa9dde1",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0bc3fbf9-33c8-5aea-b15a-70492014b6e9",
+      "created": "2025-01-21T00:00:00.000Z",
+      "modified": "2025-01-21T00:00:00.000Z",
+      "name": "MPLog.log",
+      "pattern": "[file:name = 'MPLog.log']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15eb0214-f23c-5cec-a124-45f19fa9dde1",
+      "created": "2025-01-21T00:00:00.000Z",
+      "modified": "2025-01-21T00:00:00.000Z",
+      "name": "mod_authz_user.so",
+      "pattern": "[file:name = 'mod_authz_user.so']",
+      "pattern_type": "stix",
+      "valid_from": "2025-01-21T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

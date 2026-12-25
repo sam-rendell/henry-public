@@ -11,7 +11,32 @@
       "name": "Analysis of the SiloFinance Attack",
       "published": "2025-06-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--513e75c1-add7-5f92-8703-6f42582a09aa" ]
+      "object_refs": [
+        "indicator--49563769-cc61-5f18-aa8f-6d1340cdbc16",
+        "indicator--12ef3866-1fed-59b3-a007-25f811f5a7f9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49563769-cc61-5f18-aa8f-6d1340cdbc16",
+      "created": "2025-06-26T00:00:00.000Z",
+      "modified": "2025-06-26T00:00:00.000Z",
+      "name": "0x04377cfaf4b4a44bb84042218cdda4cebcf8fd62",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x04377cfaf4b4a44bb84042218cdda4cebcf8fd62']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12ef3866-1fed-59b3-a007-25f811f5a7f9",
+      "created": "2025-06-26T00:00:00.000Z",
+      "modified": "2025-06-26T00:00:00.000Z",
+      "name": "0x60baf994f44dd10c19c0c47cbfe6048a4ffe4860",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x60baf994f44dd10c19c0c47cbfe6048a4ffe4860']",
+      "pattern_type": "stix",
+      "valid_from": "2025-06-26T00:00:00.000Z"
     }
   ]
 }

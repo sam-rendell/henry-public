@@ -12,7 +12,9 @@
       "published": "2025-10-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a1a159c9-ceff-5b8e-a040-687f505efa37",
         "indicator--3a1ebff3-5eb3-5531-8881-692b8bf37dce",
+        "indicator--af81e4fb-5d39-5ec5-a55d-31d87bc9d2d6",
         "indicator--7c3578d9-08c2-5386-9026-3231f58fb549",
         "indicator--8f39a5d8-ca1a-582c-be86-d75b14d28aa9",
         "indicator--454fd1ee-9547-57c3-94ca-d7f08fcf063c",
@@ -20,6 +22,7 @@
         "indicator--1d578467-a239-5a6d-a618-916463d1136d",
         "indicator--d1b4a544-21c2-5a5b-ae66-e4883480ef3b",
         "indicator--fca9e2bf-b4ad-5712-9975-a1efd9373b0e",
+        "indicator--d61f32d8-d4d1-5bc9-a9ef-237c1aee89f4",
         "indicator--a964a9c7-e95b-5952-a8dd-528310ce69c8",
         "indicator--5c4929c1-965e-5aee-af78-d70bbb3ffda0",
         "indicator--460bce3f-eca2-54b4-8939-9462b23e0af1",
@@ -35,6 +38,7 @@
         "indicator--5bf0fc93-21db-591c-8f03-79ea694b51f0",
         "indicator--8be237c1-c4c9-5e27-b129-bad75b637438",
         "indicator--87613c80-137b-5dee-9ff6-bb34d7dbd690",
+        "indicator--ff61a6f7-8a3b-5ef7-a7c0-89517db87f09",
         "indicator--6dc362d3-f551-5603-bb3d-4a8232cf694e",
         "indicator--91f4ef3c-9576-5dc3-b6be-fcf5ac6ff27d",
         "indicator--8e57e327-8f4f-591e-8a69-f0088914f3c2",
@@ -54,9 +58,22 @@
         "indicator--ea33b8a4-d57e-5ca3-90d2-03866c54e9d1",
         "indicator--362e23c3-fb38-5b70-b12d-b90cfc554e50",
         "indicator--2e592207-3359-5f03-960a-db9c3c9494e2",
+        "indicator--e233fa28-b9b0-54be-8b12-1393e5205cc6",
+        "indicator--0c7e9a90-644c-55a3-8f98-cde07a9bb611",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1a159c9-ceff-5b8e-a040-687f505efa37",
+      "created": "2025-10-16T00:00:00.000Z",
+      "modified": "2025-10-16T00:00:00.000Z",
+      "name": "-test.list",
+      "pattern": "[file:name = '-test.list']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-16T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -66,6 +83,17 @@
       "modified": "2025-10-16T00:00:00.000Z",
       "name": "0904eff1edeff4b6eb27f03e0ccc759d6aa8d4e1317a1e6f6586cdb84db4a731",
       "pattern": "[file:hashes.'SHA-256' = '0904eff1edeff4b6eb27f03e0ccc759d6aa8d4e1317a1e6f6586cdb84db4a731']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--af81e4fb-5d39-5ec5-a55d-31d87bc9d2d6",
+      "created": "2025-10-16T00:00:00.000Z",
+      "modified": "2025-10-16T00:00:00.000Z",
+      "name": "1.tmp",
+      "pattern": "[file:name = '1.tmp']",
       "pattern_type": "stix",
       "valid_from": "2025-10-16T00:00:00.000Z"
     },
@@ -143,6 +171,17 @@
       "modified": "2025-10-16T00:00:00.000Z",
       "name": "172.86.88.188",
       "pattern": "[ipv4-addr:value = '172.86.88.188']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d61f32d8-d4d1-5bc9-a9ef-237c1aee89f4",
+      "created": "2025-10-16T00:00:00.000Z",
+      "modified": "2025-10-16T00:00:00.000Z",
+      "name": "2.jpeg",
+      "pattern": "[file:name = '2.jpeg']",
       "pattern_type": "stix",
       "valid_from": "2025-10-16T00:00:00.000Z"
     },
@@ -308,6 +347,17 @@
       "modified": "2025-10-16T00:00:00.000Z",
       "name": "f08e3ee84714cc5faefb7ac300485c879356922003d667587c58d594d875294e",
       "pattern": "[file:hashes.'SHA-256' = 'f08e3ee84714cc5faefb7ac300485c879356922003d667587c58d594d875294e']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff61a6f7-8a3b-5ef7-a7c0-89517db87f09",
+      "created": "2025-10-16T00:00:00.000Z",
+      "modified": "2025-10-16T00:00:00.000Z",
+      "name": "file15.js",
+      "pattern": "[file:name = 'file15.js']",
       "pattern_type": "stix",
       "valid_from": "2025-10-16T00:00:00.000Z"
     },
@@ -517,6 +567,28 @@
       "modified": "2025-10-16T00:00:00.000Z",
       "name": "https://www.npmjs.com/package/node-nvm-ssh",
       "pattern": "[url:value = 'https://www.npmjs.com/package/node-nvm-ssh']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e233fa28-b9b0-54be-8b12-1393e5205cc6",
+      "created": "2025-10-16T00:00:00.000Z",
+      "modified": "2025-10-16T00:00:00.000Z",
+      "name": "raw.js",
+      "pattern": "[file:name = 'raw.js']",
+      "pattern_type": "stix",
+      "valid_from": "2025-10-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c7e9a90-644c-55a3-8f98-cde07a9bb611",
+      "created": "2025-10-16T00:00:00.000Z",
+      "modified": "2025-10-16T00:00:00.000Z",
+      "name": "test.list",
+      "pattern": "[file:name = 'test.list']",
       "pattern_type": "stix",
       "valid_from": "2025-10-16T00:00:00.000Z"
     },

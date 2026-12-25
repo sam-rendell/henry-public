@@ -12,9 +12,57 @@
       "published": "2024-10-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--1e7cc524-71aa-54aa-bb7a-36a0c697ab79",
+        "indicator--d657bf4a-4256-5d13-827b-ec5b62ca30cc",
+        "indicator--2b43ec73-9771-5ac6-8e0d-fab6996c51a3",
+        "indicator--e814c02d-00c0-5857-88ef-ec2c31508ed8",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e7cc524-71aa-54aa-bb7a-36a0c697ab79",
+      "created": "2024-10-03T00:00:00.000Z",
+      "modified": "2024-10-03T00:00:00.000Z",
+      "name": "Complaint.doc",
+      "pattern": "[file:name = 'Complaint.doc']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d657bf4a-4256-5d13-827b-ec5b62ca30cc",
+      "created": "2024-10-03T00:00:00.000Z",
+      "modified": "2024-10-03T00:00:00.000Z",
+      "name": "SONY_8GR.exe",
+      "pattern": "[file:name = 'SONY_8GR.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2b43ec73-9771-5ac6-8e0d-fab6996c51a3",
+      "created": "2024-10-03T00:00:00.000Z",
+      "modified": "2024-10-03T00:00:00.000Z",
+      "name": "advanced-ip-sccanner.com",
+      "pattern": "[domain-name:value = 'advanced-ip-sccanner.com']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e814c02d-00c0-5857-88ef-ec2c31508ed8",
+      "created": "2024-10-03T00:00:00.000Z",
+      "modified": "2024-10-03T00:00:00.000Z",
+      "name": "yutube.com.de",
+      "pattern": "[domain-name:value = 'yutube.com.de']",
+      "pattern_type": "stix",
+      "valid_from": "2024-10-03T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -11,7 +11,44 @@
       "name": "5,800 $BTC (167,326,867 USD) transferred from unknown wallet to unknown wallet",
       "published": "2023-06-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d5abc33d-14d2-50c9-86b3-34d9f581a08c" ]
+      "object_refs": [
+        "indicator--698c4b9c-bf06-51b9-860b-ff83ea0d1139",
+        "indicator--5e17ac4d-857f-5efd-9dab-a36a2be6cc97",
+        "indicator--c1dc02a4-1216-5d64-a99c-afe3a6c2319d"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--698c4b9c-bf06-51b9-860b-ff83ea0d1139",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "3DR2iGGQCUhShGhjTqShLAYEqxzAfY8pvZ",
+      "pattern": "[x-cryptocurrency-wallet:address = '3DR2iGGQCUhShGhjTqShLAYEqxzAfY8pvZ']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e17ac4d-857f-5efd-9dab-a36a2be6cc97",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "3LKpDEnBCRs1eqLJx6iV5vd8DRVbtcLvuF",
+      "pattern": "[x-cryptocurrency-wallet:address = '3LKpDEnBCRs1eqLJx6iV5vd8DRVbtcLvuF']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1dc02a4-1216-5d64-a99c-afe3a6c2319d",
+      "created": "2023-06-21T00:00:00.000Z",
+      "modified": "2023-06-21T00:00:00.000Z",
+      "name": "3PdKaWwshFBWg6vAauToecqEAFtsuzyxGV",
+      "pattern": "[x-cryptocurrency-wallet:address = '3PdKaWwshFBWg6vAauToecqEAFtsuzyxGV']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-21T00:00:00.000Z"
     }
   ]
 }

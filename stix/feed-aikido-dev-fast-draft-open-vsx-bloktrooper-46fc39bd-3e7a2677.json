@@ -11,7 +11,14 @@
       "name": "fast-draft Open VSX Extension Compromised by BlokTrooper",
       "published": "2026-03-18T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--fa0dc4ad-25f2-5006-b951-4c821130b053" ]
+      "object_refs": [
+        "indicator--fa0dc4ad-25f2-5006-b951-4c821130b053",
+        "indicator--2380bbc9-bdc7-514b-b710-cf5d14038148",
+        "indicator--158c61e7-a052-59a2-8451-03489ce51769",
+        "indicator--9b937e2c-b85a-559d-9837-1779a2e08733",
+        "indicator--a0a63c54-65a9-5548-b9ae-4f4358f9ea64",
+        "indicator--a7fbdf87-de81-5f36-84e4-3a0fafa0d2c1"
+      ]
     },
     {
       "type": "indicator",
@@ -21,6 +28,61 @@
       "modified": "2026-03-18T00:00:00.000Z",
       "name": "195.201.104.53",
       "pattern": "[ipv4-addr:value = '195.201.104.53']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2380bbc9-bdc7-514b-b710-cf5d14038148",
+      "created": "2026-03-18T00:00:00.000Z",
+      "modified": "2026-03-18T00:00:00.000Z",
+      "name": "http://195.201.104.53:6931",
+      "pattern": "[url:value = 'http://195.201.104.53:6931']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--158c61e7-a052-59a2-8451-03489ce51769",
+      "created": "2026-03-18T00:00:00.000Z",
+      "modified": "2026-03-18T00:00:00.000Z",
+      "name": "http://195.201.104.53:6936/upload",
+      "pattern": "[url:value = 'http://195.201.104.53:6936/upload']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b937e2c-b85a-559d-9837-1779a2e08733",
+      "created": "2026-03-18T00:00:00.000Z",
+      "modified": "2026-03-18T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/BlokTrooper/extension/refs/heads/main/scripts/linux.sh",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/BlokTrooper/extension/refs/heads/main/scripts/linux.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0a63c54-65a9-5548-b9ae-4f4358f9ea64",
+      "created": "2026-03-18T00:00:00.000Z",
+      "modified": "2026-03-18T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/BlokTrooper/extension/refs/heads/main/scripts/mac.sh",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/BlokTrooper/extension/refs/heads/main/scripts/mac.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-18T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a7fbdf87-de81-5f36-84e4-3a0fafa0d2c1",
+      "created": "2026-03-18T00:00:00.000Z",
+      "modified": "2026-03-18T00:00:00.000Z",
+      "name": "https://raw.githubusercontent.com/BlokTrooper/extension/refs/heads/main/scripts/windows.cmd",
+      "pattern": "[url:value = 'https://raw.githubusercontent.com/BlokTrooper/extension/refs/heads/main/scripts/windows.cmd']",
       "pattern_type": "stix",
       "valid_from": "2026-03-18T00:00:00.000Z"
     }

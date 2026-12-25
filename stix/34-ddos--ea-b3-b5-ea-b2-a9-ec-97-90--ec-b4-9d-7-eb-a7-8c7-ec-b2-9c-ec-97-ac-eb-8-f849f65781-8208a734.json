@@ -11,7 +11,44 @@
       "name": "3.4 A total of 77,000 zombie PCs mobilized for DDoS attack",
       "published": "2011-03-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2e2f498c-f255-511c-bf22-a843484f38e3" ]
+      "object_refs": [
+        "indicator--3b224f40-2d48-5faa-80dd-b3672c2605fb",
+        "indicator--07c8eeb9-4d7b-58d1-849e-6f2a61d78479",
+        "indicator--53df281c-0337-529d-987e-3b900f8e3493"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3b224f40-2d48-5faa-80dd-b3672c2605fb",
+      "created": "2011-03-07T00:00:00.000Z",
+      "modified": "2011-03-07T00:00:00.000Z",
+      "name": "528125cb3a18400f24f4b3dc1a0ad854",
+      "pattern": "[file:hashes.MD5 = '528125cb3a18400f24f4b3dc1a0ad854']",
+      "pattern_type": "stix",
+      "valid_from": "2011-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07c8eeb9-4d7b-58d1-849e-6f2a61d78479",
+      "created": "2011-03-07T00:00:00.000Z",
+      "modified": "2011-03-07T00:00:00.000Z",
+      "name": "7dd5a314dbfbae183ef8ea2e5f4d487d2830f7be",
+      "pattern": "[file:hashes.'SHA-1' = '7dd5a314dbfbae183ef8ea2e5f4d487d2830f7be']",
+      "pattern_type": "stix",
+      "valid_from": "2011-03-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53df281c-0337-529d-987e-3b900f8e3493",
+      "created": "2011-03-07T00:00:00.000Z",
+      "modified": "2011-03-07T00:00:00.000Z",
+      "name": "de33b3e229d31e8e57bef1da2b42a9dc37adb526585b63c320c7fe7a4884fd64",
+      "pattern": "[file:hashes.'SHA-256' = 'de33b3e229d31e8e57bef1da2b42a9dc37adb526585b63c320c7fe7a4884fd64']",
+      "pattern_type": "stix",
+      "valid_from": "2011-03-07T00:00:00.000Z"
     }
   ]
 }

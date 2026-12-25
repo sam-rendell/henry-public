@@ -13,9 +13,11 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--46dbf85b-356b-5549-8366-a34dde09b2fc",
+        "indicator--285b825b-fd3e-56c1-98e4-debf63df4ff5",
+        "indicator--c3ccb04a-3aeb-59c8-90dc-f9aa5ebe4a39",
         "indicator--fdcb68e9-5265-5cf9-92ae-ee30271d1829",
-        "indicator--9bfbd036-ca2a-5d6b-b427-8db8e7690c33",
-        "indicator--41de3664-37e1-57a1-ac78-5b83acc93208",
+        "indicator--c689caba-afe2-550e-8c62-8fa48b253d69",
+        "indicator--02924b2e-2bf3-5de5-aa3c-1b5341b6d4ed",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -33,6 +35,28 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--285b825b-fd3e-56c1-98e4-debf63df4ff5",
+      "created": "2019-08-05T00:00:00.000Z",
+      "modified": "2019-08-05T00:00:00.000Z",
+      "name": "Android_JPGE_Viewer.apk",
+      "pattern": "[file:name = 'Android_JPGE_Viewer.apk']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c3ccb04a-3aeb-59c8-90dc-f9aa5ebe4a39",
+      "created": "2019-08-05T00:00:00.000Z",
+      "modified": "2019-08-05T00:00:00.000Z",
+      "name": "JPGE_Viewer.exe",
+      "pattern": "[file:name = 'JPGE_Viewer.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-08-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--fdcb68e9-5265-5cf9-92ae-ee30271d1829",
       "created": "2019-08-05T00:00:00.000Z",
       "modified": "2019-08-05T00:00:00.000Z",
@@ -44,22 +68,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--9bfbd036-ca2a-5d6b-b427-8db8e7690c33",
+      "id": "indicator--c689caba-afe2-550e-8c62-8fa48b253d69",
       "created": "2019-08-05T00:00:00.000Z",
       "modified": "2019-08-05T00:00:00.000Z",
-      "name": "https://bit.ly/2fwb5oc",
-      "pattern": "[url:value = 'https://bit.ly/2fwb5oc']",
+      "name": "https://bit.ly/2Fwb5oc",
+      "pattern": "[url:value = 'https://bit.ly/2Fwb5oc']",
       "pattern_type": "stix",
       "valid_from": "2019-08-05T00:00:00.000Z"
     },
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--41de3664-37e1-57a1-ac78-5b83acc93208",
+      "id": "indicator--02924b2e-2bf3-5de5-aa3c-1b5341b6d4ed",
       "created": "2019-08-05T00:00:00.000Z",
       "modified": "2019-08-05T00:00:00.000Z",
-      "name": "https://www.dropbox.com/s/dl/5prgwypzkfilz6p/android_jpge_viewer.apk",
-      "pattern": "[url:value = 'https://www.dropbox.com/s/dl/5prgwypzkfilz6p/android_jpge_viewer.apk']",
+      "name": "https://www.dropbox.com/s/dl/5prgwypzkfilz6p/Android_JPGE_Viewer.apk",
+      "pattern": "[url:value = 'https://www.dropbox.com/s/dl/5prgwypzkfilz6p/Android_JPGE_Viewer.apk']",
       "pattern_type": "stix",
       "valid_from": "2019-08-05T00:00:00.000Z"
     },

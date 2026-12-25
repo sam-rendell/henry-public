@@ -11,7 +11,44 @@
       "name": "BlueHammer: What the Researcher Commented Out",
       "published": "2026-04-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4a329e79-56ed-5c6c-985e-7a33cae4c250" ]
+      "object_refs": [
+        "indicator--52dea225-e4a2-5cf9-978b-cdab1aada081",
+        "indicator--cc8d74c6-09d6-5d2e-a666-3330454b7c53",
+        "indicator--04676804-e010-5c1a-a9c8-93b04bd603cf"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52dea225-e4a2-5cf9-978b-cdab1aada081",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "FunnyApp.cpp",
+      "pattern": "[file:name = 'FunnyApp.cpp']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cc8d74c6-09d6-5d2e-a666-3330454b7c53",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "foo.exe",
+      "pattern": "[file:name = 'foo.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04676804-e010-5c1a-a9c8-93b04bd603cf",
+      "created": "2026-04-19T00:00:00.000Z",
+      "modified": "2026-04-19T00:00:00.000Z",
+      "name": "mpasbase.vdm",
+      "pattern": "[file:name = 'mpasbase.vdm']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-19T00:00:00.000Z"
     }
   ]
 }

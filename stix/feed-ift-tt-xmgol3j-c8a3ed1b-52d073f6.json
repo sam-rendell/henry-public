@@ -11,7 +11,32 @@
       "name": "BragJack [Technical Overview]: How We Hijacked Top 5 Browsers' Internal Agents With Just One Single Extension · Forever Security",
       "published": "2026-09-16T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--9207e1c3-6477-507c-bc7f-29bf0f76284b" ]
+      "object_refs": [
+        "indicator--5dcfed27-de69-5960-a2ed-8592a80c06ef",
+        "indicator--ab26c063-90f3-546b-8b45-54b302d9abe1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5dcfed27-de69-5960-a2ed-8592a80c06ef",
+      "created": "2026-09-16T00:00:00.000Z",
+      "modified": "2026-09-16T00:00:00.000Z",
+      "name": "https://bad.com/execute.js",
+      "pattern": "[url:value = 'https://bad.com/execute.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab26c063-90f3-546b-8b45-54b302d9abe1",
+      "created": "2026-09-16T00:00:00.000Z",
+      "modified": "2026-09-16T00:00:00.000Z",
+      "name": "weizmangal2@gmail.com",
+      "pattern": "[email-addr:value = 'weizmangal2@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-16T00:00:00.000Z"
     }
   ]
 }

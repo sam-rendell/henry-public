@@ -20,6 +20,7 @@
         "indicator--4aca8144-3e45-51c1-9f85-672618925806",
         "indicator--43984cd5-3188-5bc3-be18-b0b4c16cf321",
         "indicator--d191a13b-3df5-5761-9ad0-077ff7504cfe",
+        "indicator--80528de5-5008-557f-8f04-bc455518ff18",
         "indicator--8d8e5c79-9c64-5885-82d2-967d9508f855",
         "indicator--ec6942a5-6e9c-573f-84f6-8ebf3fc977ac",
         "indicator--d00b09b5-c9eb-5f96-bcac-368ff84785cb",
@@ -33,13 +34,15 @@
         "indicator--cf5c81e4-02eb-5f37-81bf-d094ebf4f7ff",
         "indicator--311bc3cb-f604-5535-bd46-d4e4de85928b",
         "indicator--a2e8148d-240e-5eb7-8002-fc009c76fd39",
-        "indicator--494d6ad0-11a3-56bb-a88e-4acb54666397",
+        "indicator--4586089c-a26d-53bc-bd4c-876b72ca5771",
         "indicator--d74d6aff-97f0-504b-a990-c3ccdd5f4160",
         "indicator--4abe25ce-c6d5-5112-b425-105e839b0cdc",
         "indicator--87eea884-626b-540a-a2ba-510f656d3294",
         "indicator--aec3275d-e4a5-5c58-aa12-fe5d834f3f22",
         "indicator--b57e79c5-f998-5060-83a0-1e614f9d3e9b",
         "indicator--92f788a0-568d-5821-a294-dec948369e77",
+        "indicator--b1a0c3f5-e3a2-570c-8870-b47ee3e1541b",
+        "indicator--0d40d72e-9642-5cc0-8114-08a308587fe2",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -128,6 +131,17 @@
       "modified": "2021-02-01T00:00:00.000Z",
       "name": "9aab5a536b95963c4e3c990ab40bdeb25c850e2a862ea528b81d470d6acdadb1",
       "pattern": "[file:hashes.'SHA-256' = '9aab5a536b95963c4e3c990ab40bdeb25c850e2a862ea528b81d470d6acdadb1']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--80528de5-5008-557f-8f04-bc455518ff18",
+      "created": "2021-02-01T00:00:00.000Z",
+      "modified": "2021-02-01T00:00:00.000Z",
+      "name": "TEMP.so",
+      "pattern": "[file:name = 'TEMP.so']",
       "pattern_type": "stix",
       "valid_from": "2021-02-01T00:00:00.000Z"
     },
@@ -277,11 +291,11 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--494d6ad0-11a3-56bb-a88e-4acb54666397",
+      "id": "indicator--4586089c-a26d-53bc-bd4c-876b72ca5771",
       "created": "2021-02-01T00:00:00.000Z",
       "modified": "2021-02-01T00:00:00.000Z",
-      "name": "https://rabadaun.com/wordpress/wp-content/themes/temp.so",
-      "pattern": "[url:value = 'https://rabadaun.com/wordpress/wp-content/themes/temp.so']",
+      "name": "https://rabadaun.com/wordpress/wp-content/themes/TEMP.so",
+      "pattern": "[url:value = 'https://rabadaun.com/wordpress/wp-content/themes/TEMP.so']",
       "pattern_type": "stix",
       "valid_from": "2021-02-01T00:00:00.000Z"
     },
@@ -348,6 +362,28 @@
       "modified": "2021-02-01T00:00:00.000Z",
       "name": "securelevel.site",
       "pattern": "[domain-name:value = 'securelevel.site']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1a0c3f5-e3a2-570c-8870-b47ee3e1541b",
+      "created": "2021-02-01T00:00:00.000Z",
+      "modified": "2021-02-01T00:00:00.000Z",
+      "name": "spolsve.exe",
+      "pattern": "[file:name = 'spolsve.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d40d72e-9642-5cc0-8114-08a308587fe2",
+      "created": "2021-02-01T00:00:00.000Z",
+      "modified": "2021-02-01T00:00:00.000Z",
+      "name": "tlworker.exe",
+      "pattern": "[file:name = 'tlworker.exe']",
       "pattern_type": "stix",
       "valid_from": "2021-02-01T00:00:00.000Z"
     },

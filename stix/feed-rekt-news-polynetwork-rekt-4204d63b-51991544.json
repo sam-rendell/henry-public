@@ -11,7 +11,44 @@
       "name": "Rekt - Poly Network - REKT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--58705d18-9ba6-5551-8917-d7896e2b1e52" ]
+      "object_refs": [
+        "indicator--1a3e4ff2-17e2-50fe-b476-b111728e23dc",
+        "indicator--de1d7bbf-7489-5aed-8513-f675e529d5b4",
+        "indicator--c14ab7e2-9705-5f67-90ff-a151ba95c9ec"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a3e4ff2-17e2-50fe-b476-b111728e23dc",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x0d6e286a7cfd25e0c01fee9756765d8033b32c71",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0d6e286a7cfd25e0c01fee9756765d8033b32c71']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de1d7bbf-7489-5aed-8513-f675e529d5b4",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x5dc3603c9d42ff184153a8a9094a73d461663214",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x5dc3603c9d42ff184153a8a9094a73d461663214']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c14ab7e2-9705-5f67-90ff-a151ba95c9ec",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc8a65fadf0e0ddaf421f28feab69bf6e2e589963",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc8a65fadf0e0ddaf421f28feab69bf6e2e589963']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

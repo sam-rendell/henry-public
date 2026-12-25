@@ -12,11 +12,75 @@
       "published": "2017-05-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--7db61403-60ee-5697-bd5a-187533952656",
+        "indicator--5736f3c1-511f-5c68-bfe3-61ce8bf3bbf0",
+        "indicator--f19e9de0-d3ff-5c43-9e00-422f87d1efa9",
+        "indicator--3cbd383e-2267-5c99-951d-df2ddc994dd3",
+        "indicator--908c2cf2-0f47-5b9a-98c6-e92f047a5523",
         "indicator--ee29d596-2d2a-5746-9b98-94124844ff93",
         "indicator--19284e87-7580-5cbd-a093-dcf536cd2d09",
+        "indicator--3da38fe5-90dd-5960-99ae-74278c986d22",
+        "indicator--769bdcd4-ee42-5afd-a37a-70ead84825d2",
+        "indicator--85f06bff-453b-54ee-b14a-f29e7c84fb49",
+        "indicator--7e94198d-c3b0-5601-b5ca-3f53e70a0acd",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7db61403-60ee-5697-bd5a-187533952656",
+      "created": "2017-05-12T00:00:00.000Z",
+      "modified": "2017-05-12T00:00:00.000Z",
+      "name": "4186675cb6706f9d51167fb0f14cd3f8fcfb0065093f62b10a15f7d9a6c8d982",
+      "pattern": "[file:hashes.'SHA-256' = '4186675cb6706f9d51167fb0f14cd3f8fcfb0065093f62b10a15f7d9a6c8d982']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5736f3c1-511f-5c68-bfe3-61ce8bf3bbf0",
+      "created": "2017-05-12T00:00:00.000Z",
+      "modified": "2017-05-12T00:00:00.000Z",
+      "name": "4da1f312a214c07143abeeafb695d904",
+      "pattern": "[file:hashes.MD5 = '4da1f312a214c07143abeeafb695d904']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f19e9de0-d3ff-5c43-9e00-422f87d1efa9",
+      "created": "2017-05-12T00:00:00.000Z",
+      "modified": "2017-05-12T00:00:00.000Z",
+      "name": "5bef35496fcbdbe841c82f4d1ab8b7c2",
+      "pattern": "[file:hashes.MD5 = '5bef35496fcbdbe841c82f4d1ab8b7c2']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3cbd383e-2267-5c99-951d-df2ddc994dd3",
+      "created": "2017-05-12T00:00:00.000Z",
+      "modified": "2017-05-12T00:00:00.000Z",
+      "name": "5bef35496fcbdbe841c82f4d1ab8b7c2.exe",
+      "pattern": "[file:name = '5bef35496fcbdbe841c82f4d1ab8b7c2.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--908c2cf2-0f47-5b9a-98c6-e92f047a5523",
+      "created": "2017-05-12T00:00:00.000Z",
+      "modified": "2017-05-12T00:00:00.000Z",
+      "name": "aee20f9188a5c3954623583c6b0e6623ec90d5cd3fdec4e1001646e27664002c",
+      "pattern": "[file:hashes.'SHA-256' = 'aee20f9188a5c3954623583c6b0e6623ec90d5cd3fdec4e1001646e27664002c']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-12T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -37,6 +101,50 @@
       "modified": "2017-05-12T00:00:00.000Z",
       "name": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
       "pattern": "[domain-name:value = 'iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3da38fe5-90dd-5960-99ae-74278c986d22",
+      "created": "2017-05-12T00:00:00.000Z",
+      "modified": "2017-05-12T00:00:00.000Z",
+      "name": "secure.gov",
+      "pattern": "[domain-name:value = 'secure.gov']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--769bdcd4-ee42-5afd-a37a-70ead84825d2",
+      "created": "2017-05-12T00:00:00.000Z",
+      "modified": "2017-05-12T00:00:00.000Z",
+      "name": "the.gov",
+      "pattern": "[domain-name:value = 'the.gov']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85f06bff-453b-54ee-b14a-f29e7c84fb49",
+      "created": "2017-05-12T00:00:00.000Z",
+      "modified": "2017-05-12T00:00:00.000Z",
+      "name": "use.gov",
+      "pattern": "[domain-name:value = 'use.gov']",
+      "pattern_type": "stix",
+      "valid_from": "2017-05-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e94198d-c3b0-5601-b5ca-3f53e70a0acd",
+      "created": "2017-05-12T00:00:00.000Z",
+      "modified": "2017-05-12T00:00:00.000Z",
+      "name": "www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+      "pattern": "[domain-name:value = 'www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com']",
       "pattern_type": "stix",
       "valid_from": "2017-05-12T00:00:00.000Z"
     },

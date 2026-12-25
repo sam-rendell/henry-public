@@ -11,7 +11,32 @@
       "name": "Analysis of the $2.19",
       "published": "2026-06-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--04a7a9b1-a8f8-58f1-aaea-04ef699525ae" ]
+      "object_refs": [
+        "indicator--6e1f9a6b-280a-52a7-9e03-3d75c5cd962d",
+        "indicator--d5818376-144f-5128-800c-67a5660cc6eb"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e1f9a6b-280a-52a7-9e03-3d75c5cd962d",
+      "created": "2026-06-15T00:00:00.000Z",
+      "modified": "2026-06-15T00:00:00.000Z",
+      "name": "0x06f585f74e0da633ae813a0f23fb9900b61d0fcd",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x06f585f74e0da633ae813a0f23fb9900b61d0fcd']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5818376-144f-5128-800c-67a5660cc6eb",
+      "created": "2026-06-15T00:00:00.000Z",
+      "modified": "2026-06-15T00:00:00.000Z",
+      "name": "0x0f18d8b44a740272f0be4d08338d2b165b7edd17",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0f18d8b44a740272f0be4d08338d2b165b7edd17']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-15T00:00:00.000Z"
     }
   ]
 }

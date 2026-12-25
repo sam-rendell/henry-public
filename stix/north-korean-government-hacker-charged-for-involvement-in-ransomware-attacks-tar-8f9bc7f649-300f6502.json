@@ -12,9 +12,21 @@
       "published": "2024-07-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b382c6d1-e2a8-5368-b206-49a19435c1ee",
         "intrusion-set--69efcb48-2b29-5112-94af-d9a7117989c4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b382c6d1-e2a8-5368-b206-49a19435c1ee",
+      "created": "2024-07-25T00:00:00.000Z",
+      "modified": "2024-07-25T00:00:00.000Z",
+      "name": "maui.exe",
+      "pattern": "[file:name = 'maui.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-25T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

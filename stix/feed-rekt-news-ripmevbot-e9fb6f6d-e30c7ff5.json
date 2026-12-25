@@ -11,7 +11,32 @@
       "name": "Rekt - RIP MEV BOT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--232a9dbd-2c9e-58b6-a945-3c537bb68f3a" ]
+      "object_refs": [
+        "indicator--728f4e6e-5540-50ed-8619-1b4c22d3df6d",
+        "indicator--19e564a9-d56d-5eb2-b501-690ffc0f4693"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--728f4e6e-5540-50ed-8619-1b4c22d3df6d",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xb9f78307ded12112c1f09c16009e03ef4ef16612",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xb9f78307ded12112c1f09c16009e03ef4ef16612']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19e564a9-d56d-5eb2-b501-690ffc0f4693",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xbadc0defafcf6d4239bdf0b66da4d7bd36fcf05a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xbadc0defafcf6d4239bdf0b66da4d7bd36fcf05a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

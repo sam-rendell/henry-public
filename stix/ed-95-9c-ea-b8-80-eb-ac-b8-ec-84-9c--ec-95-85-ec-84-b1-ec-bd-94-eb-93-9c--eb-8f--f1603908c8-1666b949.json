@@ -12,8 +12,92 @@
       "published": "2019-11-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--3beba909-8e00-5394-a11a-d3283148225f",
+        "indicator--4a596904-7206-5bcf-88ba-edddea4b6143",
+        "indicator--6cd6f47a-d3dc-559f-bd66-e8788ad33bf7",
+        "indicator--27363bf3-4f67-5916-afb4-1a9922b38ca4",
+        "indicator--fee5de75-e176-5f14-8c80-4556b5022a72",
+        "indicator--948e9cca-6bdd-511b-a0f7-6d0cc30d3284",
+        "indicator--c2619ea8-61d2-599a-bea3-03d63f8636f1",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3beba909-8e00-5394-a11a-d3283148225f",
+      "created": "2019-11-22T00:00:00.000Z",
+      "modified": "2019-11-22T00:00:00.000Z",
+      "name": "27.102.114.55",
+      "pattern": "[ipv4-addr:value = '27.102.114.55']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a596904-7206-5bcf-88ba-edddea4b6143",
+      "created": "2019-11-22T00:00:00.000Z",
+      "modified": "2019-11-22T00:00:00.000Z",
+      "name": "hncdic.vbe",
+      "pattern": "[file:name = 'hncdic.vbe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6cd6f47a-d3dc-559f-bd66-e8788ad33bf7",
+      "created": "2019-11-22T00:00:00.000Z",
+      "modified": "2019-11-22T00:00:00.000Z",
+      "name": "hncupdate.js",
+      "pattern": "[file:name = 'hncupdate.js']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27363bf3-4f67-5916-afb4-1a9922b38ca4",
+      "created": "2019-11-22T00:00:00.000Z",
+      "modified": "2019-11-22T00:00:00.000Z",
+      "name": "hncupdate.wsf",
+      "pattern": "[file:name = 'hncupdate.wsf']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fee5de75-e176-5f14-8c80-4556b5022a72",
+      "created": "2019-11-22T00:00:00.000Z",
+      "modified": "2019-11-22T00:00:00.000Z",
+      "name": "method106.0.2.vbs",
+      "pattern": "[file:name = 'method106.0.2.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--948e9cca-6bdd-511b-a0f7-6d0cc30d3284",
+      "created": "2019-11-22T00:00:00.000Z",
+      "modified": "2019-11-22T00:00:00.000Z",
+      "name": "new.js",
+      "pattern": "[file:name = 'new.js']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2619ea8-61d2-599a-bea3-03d63f8636f1",
+      "created": "2019-11-22T00:00:00.000Z",
+      "modified": "2019-11-22T00:00:00.000Z",
+      "name": "test.hwp",
+      "pattern": "[file:name = 'test.hwp']",
+      "pattern_type": "stix",
+      "valid_from": "2019-11-22T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

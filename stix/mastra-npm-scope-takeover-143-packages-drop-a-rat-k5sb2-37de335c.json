@@ -12,14 +12,42 @@
       "published": "2026-06-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--d5881125-2051-593f-bb8b-c2b64e2dd2a4",
+        "indicator--54243329-671e-589e-99e8-e11386f24e20",
         "indicator--c2c459e4-d36a-5d77-a233-08a0cb8e8c9a",
         "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
         "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
         "indicator--377e3efe-903e-530b-bda2-8d56f1751747",
         "indicator--b8295f7c-5f09-5363-9a42-9abf54b4f693",
+        "indicator--83118607-b4b7-59ae-9cf9-dc3a819eada7",
+        "indicator--29a9e24c-fbcb-57de-a426-5f0780871ae1",
         "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
+        "indicator--b0db846a-01af-53f6-ac22-a2bc9ba5bbd7",
+        "indicator--136f298e-c67e-58d8-bab9-6e3783d1c7ff",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5881125-2051-593f-bb8b-c2b64e2dd2a4",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": ".pkg_history",
+      "pattern": "[file:name = '.pkg_history']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54243329-671e-589e-99e8-e11386f24e20",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": ".pkg_logs",
+      "pattern": "[file:name = '.pkg_logs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -79,11 +107,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--83118607-b4b7-59ae-9cf9-dc3a819eada7",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "config.json",
+      "pattern": "[file:name = 'config.json']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--29a9e24c-fbcb-57de-a426-5f0780871ae1",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "https://23.254.164.123/49890878",
+      "pattern": "[url:value = 'https://23.254.164.123/49890878']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--d7c6f95b-9061-581d-a62b-6e60971e4788",
       "created": "2026-06-17T00:00:00.000Z",
       "modified": "2026-06-17T00:00:00.000Z",
       "name": "https://23.254.164.92:8000/update/49890878",
       "pattern": "[url:value = 'https://23.254.164.92:8000/update/49890878']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b0db846a-01af-53f6-ac22-a2bc9ba5bbd7",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "hwsrv-1327785.hostwindsdns.com",
+      "pattern": "[domain-name:value = 'hwsrv-1327785.hostwindsdns.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--136f298e-c67e-58d8-bab9-6e3783d1c7ff",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "hwsrv-1327786.hostwindsdns.com",
+      "pattern": "[domain-name:value = 'hwsrv-1327786.hostwindsdns.com']",
       "pattern_type": "stix",
       "valid_from": "2026-06-17T00:00:00.000Z"
     },

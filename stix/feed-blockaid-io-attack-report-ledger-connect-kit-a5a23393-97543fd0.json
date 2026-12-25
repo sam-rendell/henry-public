@@ -11,7 +11,56 @@
       "name": "Attack Report: Ledger Connect Kit",
       "published": "2023-12-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2decfade-991f-5157-8617-a7b03a26d5ed" ]
+      "object_refs": [
+        "indicator--d2b6aa60-32a0-58ad-997a-b5215b2529eb",
+        "indicator--ccde6fd2-38ec-5ba7-85ea-d29e78c3db12",
+        "indicator--d5db8c08-f6ab-5c0b-a595-93038e607b18",
+        "indicator--fcd635e5-2123-59b3-a4bd-5e588d5dc19f"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d2b6aa60-32a0-58ad-997a-b5215b2529eb",
+      "created": "2023-12-14T00:00:00.000Z",
+      "modified": "2023-12-14T00:00:00.000Z",
+      "name": "0x00003ffa7857408ab714c28b1451914330240000",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x00003ffa7857408ab714c28b1451914330240000']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ccde6fd2-38ec-5ba7-85ea-d29e78c3db12",
+      "created": "2023-12-14T00:00:00.000Z",
+      "modified": "2023-12-14T00:00:00.000Z",
+      "name": "0x000067464bdcbec51051ddcce8551e702f130000",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x000067464bdcbec51051ddcce8551e702f130000']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d5db8c08-f6ab-5c0b-a595-93038e607b18",
+      "created": "2023-12-14T00:00:00.000Z",
+      "modified": "2023-12-14T00:00:00.000Z",
+      "name": "0x412f10aad96fd78da6736387e2c84931ac20313f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x412f10aad96fd78da6736387e2c84931ac20313f']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fcd635e5-2123-59b3-a4bd-5e588d5dc19f",
+      "created": "2023-12-14T00:00:00.000Z",
+      "modified": "2023-12-14T00:00:00.000Z",
+      "name": "0x658729879fca881d9526480b82ae00efc54b5c2d",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x658729879fca881d9526480b82ae00efc54b5c2d']",
+      "pattern_type": "stix",
+      "valid_from": "2023-12-14T00:00:00.000Z"
     }
   ]
 }

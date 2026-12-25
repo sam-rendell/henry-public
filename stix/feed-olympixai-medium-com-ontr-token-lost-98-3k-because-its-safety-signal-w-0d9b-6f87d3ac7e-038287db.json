@@ -11,7 +11,68 @@
       "name": "ONTR Token Lost $98.3K Because Its Safety Signal Was a Lie in the Code",
       "published": "2026-06-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--2948da6c-d5a2-54bd-bcaf-48f9a065bb85" ]
+      "object_refs": [
+        "indicator--73fcfe45-c6ba-5560-8e2e-1df442d14afa",
+        "indicator--fdf051ba-6aa5-55be-89c6-fa5174e897c4",
+        "indicator--4a7da8c6-77a0-5220-beac-e621296f100a",
+        "indicator--408f2e3e-f2d7-5ef9-a855-d7762394f903",
+        "indicator--067fc33e-5eac-5216-b4db-7a474e928e62"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73fcfe45-c6ba-5560-8e2e-1df442d14afa",
+      "created": "2026-06-15T00:00:00.000Z",
+      "modified": "2026-06-15T00:00:00.000Z",
+      "name": "0x98f80eff0ce609606bb73cef3edfbb4c1d415ffc7676fec16f4d980c54903621",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x98f80eff0ce609606bb73cef3edfbb4c1d415ffc7676fec16f4d980c54903621']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fdf051ba-6aa5-55be-89c6-fa5174e897c4",
+      "created": "2026-06-15T00:00:00.000Z",
+      "modified": "2026-06-15T00:00:00.000Z",
+      "name": "0xd46d89f4675bc96328fbdeb443842cdb5fcd83fd",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xd46d89f4675bc96328fbdeb443842cdb5fcd83fd']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4a7da8c6-77a0-5220-beac-e621296f100a",
+      "created": "2026-06-15T00:00:00.000Z",
+      "modified": "2026-06-15T00:00:00.000Z",
+      "name": "0xd7a33e89abc1ac5b2497d9589c81784a2bc52491",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xd7a33e89abc1ac5b2497d9589c81784a2bc52491']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--408f2e3e-f2d7-5ef9-a855-d7762394f903",
+      "created": "2026-06-15T00:00:00.000Z",
+      "modified": "2026-06-15T00:00:00.000Z",
+      "name": "0xe806b37a9f965bd9d54aadf9560c78957550b760",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe806b37a9f965bd9d54aadf9560c78957550b760']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--067fc33e-5eac-5216-b4db-7a474e928e62",
+      "created": "2026-06-15T00:00:00.000Z",
+      "modified": "2026-06-15T00:00:00.000Z",
+      "name": "0xf074865358b0dd039beee075831f8a2ae6b1f3f3",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xf074865358b0dd039beee075831f8a2ae6b1f3f3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-15T00:00:00.000Z"
     }
   ]
 }

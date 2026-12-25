@@ -11,7 +11,44 @@
       "name": "Compromising OpenWrt Supply Chain via Truncated SHA-256 Collision and Command Injection",
       "published": "2024-12-06T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4ece47c8-05cf-5a22-a798-d51e33bc0358" ]
+      "object_refs": [
+        "indicator--27a4b9ca-46c2-53f9-af5a-794aabe93e05",
+        "indicator--d01e8a34-9a08-55ac-a116-50ede3f9ca9e",
+        "indicator--0f58c858-788b-5094-9767-54e1918479c4"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--27a4b9ca-46c2-53f9-af5a-794aabe93e05",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "8f7018b33d9464976ab199f100812d2d24d5e84a76555c659e88e0b6989a4bd8",
+      "pattern": "[file:hashes.'SHA-256' = '8f7018b33d9464976ab199f100812d2d24d5e84a76555c659e88e0b6989a4bd8']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d01e8a34-9a08-55ac-a116-50ede3f9ca9e",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "8f7018b33d9472113274fa6516c237e32f67685fc1fc3cbdbf144647d0b3feeb",
+      "pattern": "[file:hashes.'SHA-256' = '8f7018b33d9472113274fa6516c237e32f67685fc1fc3cbdbf144647d0b3feeb']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-06T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f58c858-788b-5094-9767-54e1918479c4",
+      "created": "2024-12-06T00:00:00.000Z",
+      "modified": "2024-12-06T00:00:00.000Z",
+      "name": "tmp.ryotak.net",
+      "pattern": "[domain-name:value = 'tmp.ryotak.net']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-06T00:00:00.000Z"
     }
   ]
 }

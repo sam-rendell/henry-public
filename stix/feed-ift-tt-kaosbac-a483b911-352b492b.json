@@ -11,7 +11,49 @@
       "name": "Thousands of websites hit by four backdoors in 3rd party JavaScript attack",
       "published": "2025-03-04T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--402fc828-bdb4-58b5-a9c7-fd0339c0c5f9" ]
+      "object_refs": [
+        "indicator--aaca8013-afa5-53dd-bf2a-3d56e88bad54",
+        "indicator--15b0a01d-470c-59ec-a850-e22d04bae95d",
+        "indicator--139f16ee-c6cb-5924-8744-6094f84018ff",
+        "indicator--402fc828-bdb4-58b5-a9c7-fd0339c0c5f9",
+        "indicator--74c83432-3b2b-5c48-a50c-6b773131af45",
+        "indicator--52e8bf2e-d8cf-57ab-8ff9-e8b59feffd93",
+        "indicator--594bc43a-d545-58c9-9b3c-a498862f3b67",
+        "indicator--3e38d7c7-10f3-56fa-a6f6-8decc293b1f2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aaca8013-afa5-53dd-bf2a-3d56e88bad54",
+      "created": "2025-03-04T00:00:00.000Z",
+      "modified": "2025-03-04T00:00:00.000Z",
+      "name": "3953121a6994a157e12886df45ef2aaa85390832d58915370d8c90d4f90092be",
+      "pattern": "[file:hashes.'SHA-256' = '3953121a6994a157e12886df45ef2aaa85390832d58915370d8c90d4f90092be']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15b0a01d-470c-59ec-a850-e22d04bae95d",
+      "created": "2025-03-04T00:00:00.000Z",
+      "modified": "2025-03-04T00:00:00.000Z",
+      "name": "artifyau.com",
+      "pattern": "[domain-name:value = 'artifyau.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--139f16ee-c6cb-5924-8744-6094f84018ff",
+      "created": "2025-03-04T00:00:00.000Z",
+      "modified": "2025-03-04T00:00:00.000Z",
+      "name": "cdn.csyndication.com",
+      "pattern": "[domain-name:value = 'cdn.csyndication.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-04T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -21,6 +63,50 @@
       "modified": "2025-03-04T00:00:00.000Z",
       "name": "gsocket.io",
       "pattern": "[domain-name:value = 'gsocket.io']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74c83432-3b2b-5c48-a50c-6b773131af45",
+      "created": "2025-03-04T00:00:00.000Z",
+      "modified": "2025-03-04T00:00:00.000Z",
+      "name": "https://gsocket.io/y",
+      "pattern": "[url:value = 'https://gsocket.io/y']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52e8bf2e-d8cf-57ab-8ff9-e8b59feffd93",
+      "created": "2025-03-04T00:00:00.000Z",
+      "modified": "2025-03-04T00:00:00.000Z",
+      "name": "quantifymy.com",
+      "pattern": "[domain-name:value = 'quantifymy.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--594bc43a-d545-58c9-9b3c-a498862f3b67",
+      "created": "2025-03-04T00:00:00.000Z",
+      "modified": "2025-03-04T00:00:00.000Z",
+      "name": "ultra-seo-processor-wp.zip",
+      "pattern": "[file:name = 'ultra-seo-processor-wp.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2025-03-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e38d7c7-10f3-56fa-a6f6-8decc293b1f2",
+      "created": "2025-03-04T00:00:00.000Z",
+      "modified": "2025-03-04T00:00:00.000Z",
+      "name": "ultra-seo-processor.php",
+      "pattern": "[file:name = 'ultra-seo-processor.php']",
       "pattern_type": "stix",
       "valid_from": "2025-03-04T00:00:00.000Z"
     }

@@ -11,7 +11,68 @@
       "name": "Rekt - Venus Protocol - Rekt IV",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--636c024a-1517-5a8d-bfc5-740fefe8ddfe" ]
+      "object_refs": [
+        "indicator--16dc10a6-e235-560e-b693-e13a5060a2b2",
+        "indicator--f409acb6-0133-55aa-8fe6-fcf04fee3b09",
+        "indicator--12ea4b91-8c26-5130-a6a7-d2576225465e",
+        "indicator--8ad87a93-1c4d-51bc-a6ea-5958eaaacd4f",
+        "indicator--63939319-0479-5e32-8079-d9d4ac1c4b98"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16dc10a6-e235-560e-b693-e13a5060a2b2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x1a35bd28efd46cfc46c2136f878777d69ae16231",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1a35bd28efd46cfc46c2136f878777d69ae16231']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f409acb6-0133-55aa-8fe6-fcf04fee3b09",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x43c743e316f40d4511762eedf6f6d484f67b2f82",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x43c743e316f40d4511762eedf6f6d484f67b2f82']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--12ea4b91-8c26-5130-a6a7-d2576225465e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x4f477e941c12bbf32a58dc12db7bb0cb4d31d41ff25b2457e6af3c15d7f5663f",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x4f477e941c12bbf32a58dc12db7bb0cb4d31d41ff25b2457e6af3c15d7f5663f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ad87a93-1c4d-51bc-a6ea-5958eaaacd4f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x737bc98f1d34e19539c074b8ad1169d5d45da619",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x737bc98f1d34e19539c074b8ad1169d5d45da619']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--63939319-0479-5e32-8079-d9d4ac1c4b98",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xce6e3eb2a28ced1ef1c2212f36736e89f647365b0dfad6c9addc4c8b31f5fb0e",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xce6e3eb2a28ced1ef1c2212f36736e89f647365b0dfad6c9addc4c8b31f5fb0e']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

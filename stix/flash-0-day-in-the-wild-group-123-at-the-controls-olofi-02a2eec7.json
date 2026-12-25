@@ -12,11 +12,95 @@
       "published": "2018-02-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--fc11f4a7-eb92-50fc-adb0-1422962f475b",
+        "indicator--3208f475-e029-5cc5-a52d-5d3322d82009",
+        "indicator--04e66bba-7bd0-50b8-9324-e14518091cf7",
+        "indicator--3229dbc2-cacd-55fe-9e5a-35d82f1dff0a",
+        "indicator--7d3121f6-a8e7-5306-aa46-54d398a89f1e",
+        "indicator--e030ae83-17c4-5eb2-9005-6f9e582fe170",
+        "indicator--237ba555-fb07-501b-b78e-ebaacf07c2ea",
         "indicator--1ab90e35-07cd-529d-aeaf-cbf5d5622f86",
         "indicator--fe3f29eb-397b-5489-b2dd-22c15fe94a94",
         "indicator--da50071d-d4a8-50c3-b909-dfa50dcc603f",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc11f4a7-eb92-50fc-adb0-1422962f475b",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "3b1395f620e428c5f68c6497a2338da0c4f749feb64e8f12e4c5b1288cc57a1c",
+      "pattern": "[file:hashes.'SHA-256' = '3b1395f620e428c5f68c6497a2338da0c4f749feb64e8f12e4c5b1288cc57a1c']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3208f475-e029-5cc5-a52d-5d3322d82009",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "e1546323dc746ed2f7a5c973dcecc79b014b68bdd8a6230239283b4f775f4bbd",
+      "pattern": "[file:hashes.'SHA-256' = 'e1546323dc746ed2f7a5c973dcecc79b014b68bdd8a6230239283b4f775f4bbd']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--04e66bba-7bd0-50b8-9324-e14518091cf7",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "fec71b8479f3a416fa58580ae76a8c731c2294c24663c601a1267e0e5c2678a0",
+      "pattern": "[file:hashes.'SHA-256' = 'fec71b8479f3a416fa58580ae76a8c731c2294c24663c601a1267e0e5c2678a0']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3229dbc2-cacd-55fe-9e5a-35d82f1dff0a",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "http://www.1588-2040.co.kr/conf/product_old.jpg",
+      "pattern": "[url:value = 'http://www.1588-2040.co.kr/conf/product_old.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d3121f6-a8e7-5306-aa46-54d398a89f1e",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "http://www.1588-2040.co.kr/design/m/images/image/image.php",
+      "pattern": "[url:value = 'http://www.1588-2040.co.kr/design/m/images/image/image.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e030ae83-17c4-5eb2-9005-6f9e582fe170",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "http://www.dylboiler.co.kr/admincenter/files/board/4/manager.php",
+      "pattern": "[url:value = 'http://www.dylboiler.co.kr/admincenter/files/board/4/manager.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--237ba555-fb07-501b-b78e-ebaacf07c2ea",
+      "created": "2018-02-02T00:00:00.000Z",
+      "modified": "2018-02-02T00:00:00.000Z",
+      "name": "http://www.korea-tax.info/main/local.php",
+      "pattern": "[url:value = 'http://www.korea-tax.info/main/local.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-02-02T00:00:00.000Z"
     },
     {
       "type": "indicator",

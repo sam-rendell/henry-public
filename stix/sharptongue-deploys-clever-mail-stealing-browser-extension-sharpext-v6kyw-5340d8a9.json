@@ -12,8 +12,92 @@
       "published": "2022-07-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--bd353301-a403-5e29-a585-9c9277bbaaa9",
+        "indicator--e275fc9b-129a-5f54-932b-d4d307a917bf",
+        "indicator--0045c2d7-2d0c-577a-a770-54de8abdfeb3",
+        "indicator--bfbb4a05-5868-59be-88c2-c274596a4232",
+        "indicator--07c21a67-65d0-53c3-b60c-3c0357cdddf8",
+        "indicator--eaaded65-b119-5ea3-bc1c-f6d7347337ef",
+        "indicator--4399a262-9c72-5f89-8f42-adc6cabb6087",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bd353301-a403-5e29-a585-9c9277bbaaa9",
+      "created": "2022-07-28T00:00:00.000Z",
+      "modified": "2022-07-28T00:00:00.000Z",
+      "name": "Preferences",
+      "pattern": "[file:name = 'Preferences']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e275fc9b-129a-5f54-932b-d4d307a917bf",
+      "created": "2022-07-28T00:00:00.000Z",
+      "modified": "2022-07-28T00:00:00.000Z",
+      "name": "bg.js",
+      "pattern": "[file:name = 'bg.js']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0045c2d7-2d0c-577a-a770-54de8abdfeb3",
+      "created": "2022-07-28T00:00:00.000Z",
+      "modified": "2022-07-28T00:00:00.000Z",
+      "name": "dev.html",
+      "pattern": "[file:name = 'dev.html']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bfbb4a05-5868-59be-88c2-c274596a4232",
+      "created": "2022-07-28T00:00:00.000Z",
+      "modified": "2022-07-28T00:00:00.000Z",
+      "name": "dev.js",
+      "pattern": "[file:name = 'dev.js']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07c21a67-65d0-53c3-b60c-3c0357cdddf8",
+      "created": "2022-07-28T00:00:00.000Z",
+      "modified": "2022-07-28T00:00:00.000Z",
+      "name": "dev.ps1",
+      "pattern": "[file:name = 'dev.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eaaded65-b119-5ea3-bc1c-f6d7347337ef",
+      "created": "2022-07-28T00:00:00.000Z",
+      "modified": "2022-07-28T00:00:00.000Z",
+      "name": "pow.ps1",
+      "pattern": "[file:name = 'pow.ps1']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4399a262-9c72-5f89-8f42-adc6cabb6087",
+      "created": "2022-07-28T00:00:00.000Z",
+      "modified": "2022-07-28T00:00:00.000Z",
+      "name": "resources.pak",
+      "pattern": "[file:name = 'resources.pak']",
+      "pattern_type": "stix",
+      "valid_from": "2022-07-28T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

@@ -11,7 +11,32 @@
       "name": "Trust Wallet Chrome Extension Breach Caused $7 Million Crypto Loss via Malicious Code",
       "published": "2025-12-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--e9185e8a-e9ad-5310-bd12-30bef8bd8302" ]
+      "object_refs": [
+        "indicator--f022ca2f-c1fd-52db-af2b-b8d7ac81e25a",
+        "indicator--74d0d3c6-cbde-5d02-b9cc-764f7cdce793"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f022ca2f-c1fd-52db-af2b-b8d7ac81e25a",
+      "created": "2025-12-26T00:00:00.000Z",
+      "modified": "2025-12-26T00:00:00.000Z",
+      "name": "api.metrics-trustwallet.com",
+      "pattern": "[domain-name:value = 'api.metrics-trustwallet.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74d0d3c6-cbde-5d02-b9cc-764f7cdce793",
+      "created": "2025-12-26T00:00:00.000Z",
+      "modified": "2025-12-26T00:00:00.000Z",
+      "name": "metrics-trustwallet.com",
+      "pattern": "[domain-name:value = 'metrics-trustwallet.com']",
+      "pattern_type": "stix",
+      "valid_from": "2025-12-26T00:00:00.000Z"
     }
   ]
 }

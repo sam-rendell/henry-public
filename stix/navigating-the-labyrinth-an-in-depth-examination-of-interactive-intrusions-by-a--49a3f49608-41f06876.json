@@ -13,6 +13,8 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--634e8a14-8454-5331-b37c-ba2f80d04f80",
+        "indicator--7555d607-67b2-59e7-9310-782e215f5784",
+        "indicator--744616fa-4a62-5014-a819-82797ad1dab0",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
@@ -25,6 +27,28 @@
       "modified": "2023-10-13T00:00:00.000Z",
       "name": "55554944de78734d3ae638288f74df13714f924b",
       "pattern": "[file:hashes.'SHA-1' = '55554944de78734d3ae638288f74df13714f924b']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7555d607-67b2-59e7-9310-782e215f5784",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "dscl.read",
+      "pattern": "[domain-name:value = 'dscl.read']",
+      "pattern_type": "stix",
+      "valid_from": "2023-10-13T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--744616fa-4a62-5014-a819-82797ad1dab0",
+      "created": "2023-10-13T00:00:00.000Z",
+      "modified": "2023-10-13T00:00:00.000Z",
+      "name": "https://www.intego.com/mac-security-blog/operation-applejeus-and-osxlazarus-rise-of-a-mac-apt/",
+      "pattern": "[url:value = 'https://www.intego.com/mac-security-blog/operation-applejeus-and-osxlazarus-rise-of-a-mac-apt/']",
       "pattern_type": "stix",
       "valid_from": "2023-10-13T00:00:00.000Z"
     },

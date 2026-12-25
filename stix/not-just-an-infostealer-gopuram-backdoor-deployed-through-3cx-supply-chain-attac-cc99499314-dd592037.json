@@ -19,7 +19,11 @@
         "indicator--64823988-8ddd-588b-bf70-1dff878092c2",
         "indicator--0f314e2e-ce61-55ef-aee8-6a3df7e38975",
         "indicator--e42298e4-a089-5a8f-b284-14b524080499",
+        "indicator--ef00bc73-ca5e-594f-95c0-18089ec68c97",
+        "indicator--65925345-d0b7-5188-8c78-18a2a0156611",
         "indicator--7d3ce107-74c5-5e6a-ae55-d3a090c50b72",
+        "indicator--d42790ec-73b0-510e-a37f-6a2426f58104",
+        "indicator--0e0bcaa1-6036-5153-82e9-22292751804d",
         "indicator--90445564-d33a-5fe3-a96c-5777d3a1e0f4",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
@@ -105,11 +109,55 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ef00bc73-ca5e-594f-95c0-18089ec68c97",
+      "created": "2023-04-03T00:00:00.000Z",
+      "modified": "2023-04-03T00:00:00.000Z",
+      "name": "guard64.dll",
+      "pattern": "[file:name = 'guard64.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65925345-d0b7-5188-8c78-18a2a0156611",
+      "created": "2023-04-03T00:00:00.000Z",
+      "modified": "2023-04-03T00:00:00.000Z",
+      "name": "ncobjapi.dll",
+      "pattern": "[file:name = 'ncobjapi.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--7d3ce107-74c5-5e6a-ae55-d3a090c50b72",
       "created": "2023-04-03T00:00:00.000Z",
       "modified": "2023-04-03T00:00:00.000Z",
       "name": "oilycargo.com",
       "pattern": "[domain-name:value = 'oilycargo.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d42790ec-73b0-510e-a37f-6a2426f58104",
+      "created": "2023-04-03T00:00:00.000Z",
+      "modified": "2023-04-03T00:00:00.000Z",
+      "name": "ualapi.dll",
+      "pattern": "[file:name = 'ualapi.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e0bcaa1-6036-5153-82e9-22292751804d",
+      "created": "2023-04-03T00:00:00.000Z",
+      "modified": "2023-04-03T00:00:00.000Z",
+      "name": "vk_swiftshader.dll",
+      "pattern": "[file:name = 'vk_swiftshader.dll']",
       "pattern_type": "stix",
       "valid_from": "2023-04-03T00:00:00.000Z"
     },

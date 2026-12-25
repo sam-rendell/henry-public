@@ -11,7 +11,56 @@
       "name": "Playing It SFAPE: Code Execution in Isolated User Mode · Doyensec's Blog",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--1ed969ec-770d-5be3-9ab7-cb952ffe0870" ]
+      "object_refs": [
+        "indicator--e37dcb01-f43c-58da-a737-1640f86a677a",
+        "indicator--6fa01714-9cba-51f4-9373-de8c74669cb3",
+        "indicator--2705400c-60c6-5d74-ba5c-17db47b0d462",
+        "indicator--24828c13-fa50-557f-a916-db19497499cb"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e37dcb01-f43c-58da-a737-1640f86a677a",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "1b5b909dcb4d9dc73a036ddfb9b97a80da54925dba72f2c0cce36c58edf5d33a",
+      "pattern": "[file:hashes.'SHA-256' = '1b5b909dcb4d9dc73a036ddfb9b97a80da54925dba72f2c0cce36c58edf5d33a']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6fa01714-9cba-51f4-9373-de8c74669cb3",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "SFAPE.dll",
+      "pattern": "[file:name = 'SFAPE.dll']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2705400c-60c6-5d74-ba5c-17db47b0d462",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "SFAPM.dll",
+      "pattern": "[file:name = 'SFAPM.dll']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--24828c13-fa50-557f-a916-db19497499cb",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "aefedeb6a7f84679c192d3c19f6c08c3e508222574ae5c9e3d0e10fd2dece4af",
+      "pattern": "[file:hashes.'SHA-256' = 'aefedeb6a7f84679c192d3c19f6c08c3e508222574ae5c9e3d0e10fd2dece4af']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

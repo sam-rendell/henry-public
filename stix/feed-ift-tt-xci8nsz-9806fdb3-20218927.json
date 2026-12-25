@@ -11,7 +11,44 @@
       "name": "It Is Bad (Exploitation of Fortra GoAnywhere MFT CVE-2025-10035) - Part 2",
       "published": "2025-09-25T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--d0e77564-116d-5c05-8eaa-35d10989d546" ]
+      "object_refs": [
+        "indicator--a86c1537-6bf0-586a-8373-0cbb178da905",
+        "indicator--6ad98f46-2895-5b24-a282-575216f2a24b",
+        "indicator--744ed9f7-ffc3-59c7-9dab-0686a7b8dcd7"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a86c1537-6bf0-586a-8373-0cbb178da905",
+      "created": "2025-09-25T00:00:00.000Z",
+      "modified": "2025-09-25T00:00:00.000Z",
+      "name": "155.2.190.197",
+      "pattern": "[ipv4-addr:value = '155.2.190.197']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6ad98f46-2895-5b24-a282-575216f2a24b",
+      "created": "2025-09-25T00:00:00.000Z",
+      "modified": "2025-09-25T00:00:00.000Z",
+      "name": "68c4abcb024c65388db584122eff409fb8459e0ca930c717f2217b90e6f2f5bc",
+      "pattern": "[file:hashes.'SHA-256' = '68c4abcb024c65388db584122eff409fb8459e0ca930c717f2217b90e6f2f5bc']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-25T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--744ed9f7-ffc3-59c7-9dab-0686a7b8dcd7",
+      "created": "2025-09-25T00:00:00.000Z",
+      "modified": "2025-09-25T00:00:00.000Z",
+      "name": "a72fa3b5bdd299579a03b94944e2b0b18f1bf564d4ff08a19305577a27575cc8",
+      "pattern": "[file:hashes.'SHA-256' = 'a72fa3b5bdd299579a03b94944e2b0b18f1bf564d4ff08a19305577a27575cc8']",
+      "pattern_type": "stix",
+      "valid_from": "2025-09-25T00:00:00.000Z"
     }
   ]
 }

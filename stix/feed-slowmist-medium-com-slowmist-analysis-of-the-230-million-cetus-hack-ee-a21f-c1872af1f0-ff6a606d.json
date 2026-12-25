@@ -11,7 +11,68 @@
       "name": "SlowMist: Analysis of the $230 Million Cetus Hack",
       "published": "2025-05-24T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--eaa34269-77f6-55cf-bed2-0d58f4331d65" ]
+      "object_refs": [
+        "indicator--d674d781-1ce0-50f3-92a4-e844ecd0dcf8",
+        "indicator--9adc806d-ce35-57c0-ae7d-d7f794d9cb8d",
+        "indicator--c9abf2ee-a76c-5c2e-a602-531444ef95d5",
+        "indicator--4fe9e642-4838-5cd6-97c9-34a5a22c5be5",
+        "indicator--40229e2f-b276-516c-926c-0c6e4d9b763c"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d674d781-1ce0-50f3-92a4-e844ecd0dcf8",
+      "created": "2025-05-24T00:00:00.000Z",
+      "modified": "2025-05-24T00:00:00.000Z",
+      "name": "0x0251536bfcf144b88e1afa8fe60184ffdb4caf16",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x0251536bfcf144b88e1afa8fe60184ffdb4caf16']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9adc806d-ce35-57c0-ae7d-d7f794d9cb8d",
+      "created": "2025-05-24T00:00:00.000Z",
+      "modified": "2025-05-24T00:00:00.000Z",
+      "name": "0x89012a55cd6b88e407c9d4ae9b3425f55924919b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x89012a55cd6b88e407c9d4ae9b3425f55924919b']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9abf2ee-a76c-5c2e-a602-531444ef95d5",
+      "created": "2025-05-24T00:00:00.000Z",
+      "modified": "2025-05-24T00:00:00.000Z",
+      "name": "0xcd8962dad278d8b50fa0f9eb0186bfa4cbdecc6d59377214c88d0286a0ac9562",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xcd8962dad278d8b50fa0f9eb0186bfa4cbdecc6d59377214c88d0286a0ac9562']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4fe9e642-4838-5cd6-97c9-34a5a22c5be5",
+      "created": "2025-05-24T00:00:00.000Z",
+      "modified": "2025-05-24T00:00:00.000Z",
+      "name": "0xe28b50cef1d633ea43d3296a3f6b67ff0312a5f1a99f0af753c85b8b5de8ff06",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xe28b50cef1d633ea43d3296a3f6b67ff0312a5f1a99f0af753c85b8b5de8ff06']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-24T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40229e2f-b276-516c-926c-0c6e4d9b763c",
+      "created": "2025-05-24T00:00:00.000Z",
+      "modified": "2025-05-24T00:00:00.000Z",
+      "name": "https://suiscan.xyz/mainnet/tx/DVMG3B2kocLEnVMDuQzTYRgjwuuFSfciawPvXXheB3x",
+      "pattern": "[url:value = 'https://suiscan.xyz/mainnet/tx/DVMG3B2kocLEnVMDuQzTYRgjwuuFSfciawPvXXheB3x']",
+      "pattern_type": "stix",
+      "valid_from": "2025-05-24T00:00:00.000Z"
     }
   ]
 }

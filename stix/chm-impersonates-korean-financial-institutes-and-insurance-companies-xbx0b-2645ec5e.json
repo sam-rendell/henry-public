@@ -12,12 +12,18 @@
       "published": "2023-07-27T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--1646a20f-7911-5353-885d-15f7a399de46",
         "indicator--6314ee06-ff84-575b-b05c-c7c522c5f20c",
         "indicator--5e0bb2bc-4782-57aa-adb8-5ead19eefc0e",
+        "indicator--0e33af27-fbd9-5b7b-91de-0bff588e2907",
         "indicator--40ff74a6-2302-5e7f-b70f-757e14ee6ebc",
+        "indicator--25e9da39-08b1-5c36-b7f5-fe5fe19d7d19",
         "indicator--6c232cfc-748b-5c77-8f3b-d55e33eaa69f",
         "indicator--bc8e0db6-0e6d-5ad4-a64a-7f6f3df358e5",
         "indicator--072adfa0-d912-5505-81ae-92caf5b3a7ed",
+        "indicator--de4e3b32-a1a6-5264-af1a-618e51862dfd",
+        "indicator--0e563ce4-2fb6-5521-9383-3f310c46104b",
+        "indicator--3a01168c-f1af-51ed-9e64-98f91ca39812",
         "indicator--816b3834-8423-5d8f-bafa-fa9378bfa43a",
         "indicator--67f8b0ae-4cac-5ab2-9921-f0d30b8d9ba1",
         "indicator--4fbce7a5-2381-5fd0-a96f-9e00f35f0a97",
@@ -26,6 +32,17 @@
         "indicator--254f6729-abe9-596b-897d-f171e46f966e",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1646a20f-7911-5353-885d-15f7a399de46",
+      "created": "2023-07-27T00:00:00.000Z",
+      "modified": "2023-07-27T00:00:00.000Z",
+      "name": "01e7405ddd5545ffb4a57040acc4b6f8b8a5cc328fa8172e1800a1cb49bdf15c",
+      "pattern": "[file:hashes.'SHA-256' = '01e7405ddd5545ffb4a57040acc4b6f8b8a5cc328fa8172e1800a1cb49bdf15c']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-27T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -52,11 +69,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--0e33af27-fbd9-5b7b-91de-0bff588e2907",
+      "created": "2023-07-27T00:00:00.000Z",
+      "modified": "2023-07-27T00:00:00.000Z",
+      "name": "Docs.jse",
+      "pattern": "[file:name = 'Docs.jse']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--40ff74a6-2302-5e7f-b70f-757e14ee6ebc",
       "created": "2023-07-27T00:00:00.000Z",
       "modified": "2023-07-27T00:00:00.000Z",
       "name": "aaeb059d62c448cbea4cf96f1bbf9efa",
       "pattern": "[file:hashes.MD5 = 'aaeb059d62c448cbea4cf96f1bbf9efa']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--25e9da39-08b1-5c36-b7f5-fe5fe19d7d19",
+      "created": "2023-07-27T00:00:00.000Z",
+      "modified": "2023-07-27T00:00:00.000Z",
+      "name": "alg.exe",
+      "pattern": "[file:name = 'alg.exe']",
       "pattern_type": "stix",
       "valid_from": "2023-07-27T00:00:00.000Z"
     },
@@ -90,6 +129,39 @@
       "modified": "2023-07-27T00:00:00.000Z",
       "name": "crilts.cfd",
       "pattern": "[domain-name:value = 'crilts.cfd']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--de4e3b32-a1a6-5264-af1a-618e51862dfd",
+      "created": "2023-07-27T00:00:00.000Z",
+      "modified": "2023-07-27T00:00:00.000Z",
+      "name": "eb21cf8e6f64340216e9c326fb58956d5408d6f2c0c5126ff8af9a4aac39e1a2",
+      "pattern": "[file:hashes.'SHA-256' = 'eb21cf8e6f64340216e9c326fb58956d5408d6f2c0c5126ff8af9a4aac39e1a2']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e563ce4-2fb6-5521-9383-3f310c46104b",
+      "created": "2023-07-27T00:00:00.000Z",
+      "modified": "2023-07-27T00:00:00.000Z",
+      "name": "f5e46e18facc6f8fde6658b96dcd379b82cc6ae2e676fb47f08cbeccd307b1b4",
+      "pattern": "[file:hashes.'SHA-256' = 'f5e46e18facc6f8fde6658b96dcd379b82cc6ae2e676fb47f08cbeccd307b1b4']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a01168c-f1af-51ed-9e64-98f91ca39812",
+      "created": "2023-07-27T00:00:00.000Z",
+      "modified": "2023-07-27T00:00:00.000Z",
+      "name": "fcfb0398eb0216332bb3ce25e5e353e59a2f7af84e0b96fa04b65666276f5785",
+      "pattern": "[file:hashes.'SHA-256' = 'fcfb0398eb0216332bb3ce25e5e353e59a2f7af84e0b96fa04b65666276f5785']",
       "pattern_type": "stix",
       "valid_from": "2023-07-27T00:00:00.000Z"
     },

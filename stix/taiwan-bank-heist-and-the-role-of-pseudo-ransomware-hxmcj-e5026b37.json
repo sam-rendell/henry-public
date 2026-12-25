@@ -12,8 +12,56 @@
       "published": "2017-10-12T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--f8ed9ae4-4be3-506e-86d3-5e98402a6809",
+        "indicator--574c18e7-8815-5a9a-9549-04845d898a9b",
+        "indicator--605fdee0-0840-56e7-bbdf-92329b914a0c",
+        "indicator--bddf3a13-4761-5b7a-a7bf-55cefbed0a89",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8ed9ae4-4be3-506e-86d3-5e98402a6809",
+      "created": "2017-10-12T00:00:00.000Z",
+      "modified": "2017-10-12T00:00:00.000Z",
+      "name": "aa.txt",
+      "pattern": "[file:name = 'aa.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2017-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--574c18e7-8815-5a9a-9549-04845d898a9b",
+      "created": "2017-10-12T00:00:00.000Z",
+      "modified": "2017-10-12T00:00:00.000Z",
+      "name": "https://jobsbankbd.com/maliciousfilename.exe",
+      "pattern": "[url:value = 'https://jobsbankbd.com/maliciousfilename.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--605fdee0-0840-56e7-bbdf-92329b914a0c",
+      "created": "2017-10-12T00:00:00.000Z",
+      "modified": "2017-10-12T00:00:00.000Z",
+      "name": "jobsbankbd.com",
+      "pattern": "[domain-name:value = 'jobsbankbd.com']",
+      "pattern_type": "stix",
+      "valid_from": "2017-10-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bddf3a13-4761-5b7a-a7bf-55cefbed0a89",
+      "created": "2017-10-12T00:00:00.000Z",
+      "modified": "2017-10-12T00:00:00.000Z",
+      "name": "maliciousfilename.exe",
+      "pattern": "[file:name = 'maliciousfilename.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2017-10-12T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

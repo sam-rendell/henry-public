@@ -11,7 +11,81 @@
       "name": "APT attack using \"profile form\" word document",
       "published": "2022-05-02T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "indicator--258df484-81c3-53a7-ad48-d4a04c65a7ce" ]
+      "object_refs": [
+        "indicator--001b6e56-d9e2-5f03-8224-cbc9323408d8",
+        "indicator--5dfd27e4-7892-52c4-bc27-41955f57355c",
+        "indicator--86704c4d-303b-5c5a-a114-32def7f2e857",
+        "indicator--e0dbb6fe-bcec-5d10-853a-3ec394ae55cf",
+        "indicator--43c329cd-9058-59bd-b131-aae09b650b8b",
+        "indicator--f7e63d5d-cdea-579a-87b5-12589d0182fa",
+        "indicator--258df484-81c3-53a7-ad48-d4a04c65a7ce"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--001b6e56-d9e2-5f03-8224-cbc9323408d8",
+      "created": "2022-05-02T00:00:00.000Z",
+      "modified": "2022-05-02T00:00:00.000Z",
+      "name": "7a9d43c263347243fd67cc59ee8e7194cc49e01c1c0d256371c993d5117fad26",
+      "pattern": "[file:hashes.'SHA-256' = '7a9d43c263347243fd67cc59ee8e7194cc49e01c1c0d256371c993d5117fad26']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5dfd27e4-7892-52c4-bc27-41955f57355c",
+      "created": "2022-05-02T00:00:00.000Z",
+      "modified": "2022-05-02T00:00:00.000Z",
+      "name": "9a54b0adff7424a02edfe7c365b6a699c006163a23f7abe901ea3395d2ec913b",
+      "pattern": "[file:hashes.'SHA-256' = '9a54b0adff7424a02edfe7c365b6a699c006163a23f7abe901ea3395d2ec913b']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86704c4d-303b-5c5a-a114-32def7f2e857",
+      "created": "2022-05-02T00:00:00.000Z",
+      "modified": "2022-05-02T00:00:00.000Z",
+      "name": "http://uekaf.myartsonline.com/ha/del.php?filename=nn",
+      "pattern": "[url:value = 'http://uekaf.myartsonline.com/ha/del.php?filename=nn']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0dbb6fe-bcec-5d10-853a-3ec394ae55cf",
+      "created": "2022-05-02T00:00:00.000Z",
+      "modified": "2022-05-02T00:00:00.000Z",
+      "name": "http://uekaf.myartsonline.com/ha/nn.down",
+      "pattern": "[url:value = 'http://uekaf.myartsonline.com/ha/nn.down']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43c329cd-9058-59bd-b131-aae09b650b8b",
+      "created": "2022-05-02T00:00:00.000Z",
+      "modified": "2022-05-02T00:00:00.000Z",
+      "name": "http://uekaf.myartsonline.com/ha/nn.txt",
+      "pattern": "[url:value = 'http://uekaf.myartsonline.com/ha/nn.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7e63d5d-cdea-579a-87b5-12589d0182fa",
+      "created": "2022-05-02T00:00:00.000Z",
+      "modified": "2022-05-02T00:00:00.000Z",
+      "name": "http://uekaf.myartsonline.com/ha/post.php",
+      "pattern": "[url:value = 'http://uekaf.myartsonline.com/ha/post.php']",
+      "pattern_type": "stix",
+      "valid_from": "2022-05-02T00:00:00.000Z"
     },
     {
       "type": "indicator",

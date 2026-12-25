@@ -12,9 +12,69 @@
       "published": "2024-02-28T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--52366d02-493f-50f7-91aa-3fb217d448da",
+        "indicator--475c6278-4f60-5504-8c7f-e99c6af136ac",
+        "indicator--7f3667b4-b62d-534a-bbe1-6529e7d891fb",
+        "indicator--572aa7f6-9bba-534e-ac78-540c367f0018",
+        "indicator--84174e8f-5594-5207-9b2a-00f492681548",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52366d02-493f-50f7-91aa-3fb217d448da",
+      "created": "2024-02-28T00:00:00.000Z",
+      "modified": "2024-02-28T00:00:00.000Z",
+      "name": "Dbutil_2_3.sys",
+      "pattern": "[file:name = 'Dbutil_2_3.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--475c6278-4f60-5504-8c7f-e99c6af136ac",
+      "created": "2024-02-28T00:00:00.000Z",
+      "modified": "2024-02-28T00:00:00.000Z",
+      "name": "appid.sys",
+      "pattern": "[file:name = 'appid.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f3667b4-b62d-534a-bbe1-6529e7d891fb",
+      "created": "2024-02-28T00:00:00.000Z",
+      "modified": "2024-02-28T00:00:00.000Z",
+      "name": "ene.sys",
+      "pattern": "[file:name = 'ene.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--572aa7f6-9bba-534e-ac78-540c367f0018",
+      "created": "2024-02-28T00:00:00.000Z",
+      "modified": "2024-02-28T00:00:00.000Z",
+      "name": "hw.sys",
+      "pattern": "[file:name = 'hw.sys']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-28T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84174e8f-5594-5207-9b2a-00f492681548",
+      "created": "2024-02-28T00:00:00.000Z",
+      "modified": "2024-02-28T00:00:00.000Z",
+      "name": "tem1245.tmp",
+      "pattern": "[file:name = 'tem1245.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-02-28T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

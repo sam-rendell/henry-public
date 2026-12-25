@@ -12,9 +12,23 @@
       "published": "2016-01-26T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--7aab5b46-8432-5df0-97f1-492fef8d1017",
         "indicator--122c217b-ad2d-5f2a-ab27-ea95e0acddab",
+        "indicator--0056349d-5df2-56b1-89f7-b69d3fc448bb",
+        "indicator--c53e14be-0321-5dbf-bdd3-35f8ec5a1301",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7aab5b46-8432-5df0-97f1-492fef8d1017",
+      "created": "2016-01-26T00:00:00.000Z",
+      "modified": "2016-01-26T00:00:00.000Z",
+      "name": "206.248.59.124",
+      "pattern": "[ipv4-addr:value = '206.248.59.124']",
+      "pattern_type": "stix",
+      "valid_from": "2016-01-26T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -24,6 +38,28 @@
       "modified": "2016-01-26T00:00:00.000Z",
       "name": "44884565800eebf41185861133710b4a42a99d80b6a74436bf788c0e210b9f50",
       "pattern": "[file:hashes.'SHA-256' = '44884565800eebf41185861133710b4a42a99d80b6a74436bf788c0e210b9f50']",
+      "pattern_type": "stix",
+      "valid_from": "2016-01-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0056349d-5df2-56b1-89f7-b69d3fc448bb",
+      "created": "2016-01-26T00:00:00.000Z",
+      "modified": "2016-01-26T00:00:00.000Z",
+      "name": "94.199.145.55",
+      "pattern": "[ipv4-addr:value = '94.199.145.55']",
+      "pattern_type": "stix",
+      "valid_from": "2016-01-26T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c53e14be-0321-5dbf-bdd3-35f8ec5a1301",
+      "created": "2016-01-26T00:00:00.000Z",
+      "modified": "2016-01-26T00:00:00.000Z",
+      "name": "mySingleMessenger.exe",
+      "pattern": "[file:name = 'mySingleMessenger.exe']",
       "pattern_type": "stix",
       "valid_from": "2016-01-26T00:00:00.000Z"
     },

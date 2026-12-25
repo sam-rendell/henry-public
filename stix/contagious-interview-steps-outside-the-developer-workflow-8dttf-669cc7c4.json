@@ -12,19 +12,33 @@
       "published": "2026-09-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--cf40b203-ec70-5a69-a008-96e889401337",
         "indicator--db46946f-aff0-5ab3-affe-fb2c643ea0ab",
         "indicator--2796f2f8-c96e-553a-b0bd-b28e04debb22",
         "indicator--70029e0d-867f-504e-9536-854d8a3fb07f",
         "indicator--5aa1d462-d807-56fe-a5f3-8419c5fda688",
         "indicator--d37f583f-4aff-5378-8588-8e4cee2b53ae",
+        "indicator--881edfb6-8244-58b5-a6b5-68ce4fc8d0c3",
         "indicator--c46a9071-232c-5b64-8861-5443cabf773d",
         "indicator--a79a44cd-aa92-5d29-bce4-9cd4f7302dc7",
         "indicator--94429258-c445-5983-8b5c-0941931fe52b",
+        "indicator--192f8546-ec54-596b-8ff7-24259a192b91",
         "indicator--c3cbafb9-1c90-5b79-907b-421944e3d783",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf40b203-ec70-5a69-a008-96e889401337",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": ".macos",
+      "pattern": "[file:name = '.macos']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-03T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -84,6 +98,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--881edfb6-8244-58b5-a6b5-68ce4fc8d0c3",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "parser.js",
+      "pattern": "[file:name = 'parser.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--c46a9071-232c-5b64-8861-5443cabf773d",
       "created": "2026-09-03T00:00:00.000Z",
       "modified": "2026-09-03T00:00:00.000Z",
@@ -111,6 +136,17 @@
       "modified": "2026-09-03T00:00:00.000Z",
       "name": "softcus.net",
       "pattern": "[domain-name:value = 'softcus.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--192f8546-ec54-596b-8ff7-24259a192b91",
+      "created": "2026-09-03T00:00:00.000Z",
+      "modified": "2026-09-03T00:00:00.000Z",
+      "name": "tokenlinux.sh",
+      "pattern": "[file:name = 'tokenlinux.sh']",
       "pattern_type": "stix",
       "valid_from": "2026-09-03T00:00:00.000Z"
     },

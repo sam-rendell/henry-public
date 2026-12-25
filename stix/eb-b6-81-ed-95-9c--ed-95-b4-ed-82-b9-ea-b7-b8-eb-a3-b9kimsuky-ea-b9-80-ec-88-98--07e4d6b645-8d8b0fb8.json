@@ -12,9 +12,69 @@
       "published": "2023-04-05T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--e6ce3b4d-64ac-56f7-acef-b27fd7d77d4c",
+        "indicator--815e0165-0574-5dc2-89c2-46f9514acf91",
+        "indicator--125a8e5c-7bb4-5690-8e07-e689c5d2c1bb",
+        "indicator--2d943744-6b61-56ac-a9db-fab91d54d2bf",
+        "indicator--e045e99e-c03a-550c-94f5-e245700f5150",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e6ce3b4d-64ac-56f7-acef-b27fd7d77d4c",
+      "created": "2023-04-05T00:00:00.000Z",
+      "modified": "2023-04-05T00:00:00.000Z",
+      "name": "2.3.scr",
+      "pattern": "[file:name = '2.3.scr']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--815e0165-0574-5dc2-89c2-46f9514acf91",
+      "created": "2023-04-05T00:00:00.000Z",
+      "modified": "2023-04-05T00:00:00.000Z",
+      "name": "2b07284e8ff18e92b47d3b904131ae7ab4524a533b2d9025fa48e8fda6cecb07",
+      "pattern": "[file:hashes.'SHA-256' = '2b07284e8ff18e92b47d3b904131ae7ab4524a533b2d9025fa48e8fda6cecb07']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--125a8e5c-7bb4-5690-8e07-e689c5d2c1bb",
+      "created": "2023-04-05T00:00:00.000Z",
+      "modified": "2023-04-05T00:00:00.000Z",
+      "name": "HancomReader.scr",
+      "pattern": "[file:name = 'HancomReader.scr']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d943744-6b61-56ac-a9db-fab91d54d2bf",
+      "created": "2023-04-05T00:00:00.000Z",
+      "modified": "2023-04-05T00:00:00.000Z",
+      "name": "Password.txt",
+      "pattern": "[file:name = 'Password.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-05T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e045e99e-c03a-550c-94f5-e245700f5150",
+      "created": "2023-04-05T00:00:00.000Z",
+      "modified": "2023-04-05T00:00:00.000Z",
+      "name": "ac37507a0b14d1fed62bd593d2ad4ec05262c7d6ad458836e24e0afde19327cb",
+      "pattern": "[file:hashes.'SHA-256' = 'ac37507a0b14d1fed62bd593d2ad4ec05262c7d6ad458836e24e0afde19327cb']",
+      "pattern_type": "stix",
+      "valid_from": "2023-04-05T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

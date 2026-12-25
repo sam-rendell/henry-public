@@ -11,7 +11,80 @@
       "name": "Postmortem: TanStack npm supply-chain compromise",
       "published": "2026-05-11T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--bd73ac85-246d-5e58-b0b4-557acbdc7697" ]
+      "object_refs": [
+        "indicator--6083b6ea-00c3-520b-b746-f01f9d2eadd5",
+        "indicator--d1666411-45d2-5859-af72-ddf9590128ea",
+        "indicator--f0babef5-afbb-557e-827c-43d7629ade6c",
+        "indicator--5e65eea8-de0c-5593-a57b-84b4365f061c",
+        "indicator--c604754d-0a90-56ad-971b-46d05120f395",
+        "indicator--5ce5e049-1fed-597a-bf84-ce38065b41ac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6083b6ea-00c3-520b-b746-f01f9d2eadd5",
+      "created": "2026-05-11T00:00:00.000Z",
+      "modified": "2026-05-11T00:00:00.000Z",
+      "name": "65bf499d16a5e8d25ba95d69ec9790a6dd4a1f14",
+      "pattern": "[file:hashes.'SHA-1' = '65bf499d16a5e8d25ba95d69ec9790a6dd4a1f14']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d1666411-45d2-5859-af72-ddf9590128ea",
+      "created": "2026-05-11T00:00:00.000Z",
+      "modified": "2026-05-11T00:00:00.000Z",
+      "name": "79ac49eedf774dd4b0cfa308722bc463cfe5885c",
+      "pattern": "[file:hashes.'SHA-1' = '79ac49eedf774dd4b0cfa308722bc463cfe5885c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0babef5-afbb-557e-827c-43d7629ade6c",
+      "created": "2026-05-11T00:00:00.000Z",
+      "modified": "2026-05-11T00:00:00.000Z",
+      "name": "claude@users.noreply.github.com",
+      "pattern": "[email-addr:value = 'claude@users.noreply.github.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e65eea8-de0c-5593-a57b-84b4365f061c",
+      "created": "2026-05-11T00:00:00.000Z",
+      "modified": "2026-05-11T00:00:00.000Z",
+      "name": "http://github.com/zblgg/configuration",
+      "pattern": "[url:value = 'http://github.com/zblgg/configuration']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c604754d-0a90-56ad-971b-46d05120f395",
+      "created": "2026-05-11T00:00:00.000Z",
+      "modified": "2026-05-11T00:00:00.000Z",
+      "name": "router_init.js",
+      "pattern": "[file:name = 'router_init.js']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-11T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ce5e049-1fed-597a-bf84-ce38065b41ac",
+      "created": "2026-05-11T00:00:00.000Z",
+      "modified": "2026-05-11T00:00:00.000Z",
+      "name": "vite_setup.mjs",
+      "pattern": "[file:name = 'vite_setup.mjs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-05-11T00:00:00.000Z"
     }
   ]
 }

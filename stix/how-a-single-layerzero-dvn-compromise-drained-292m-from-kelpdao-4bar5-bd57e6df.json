@@ -11,7 +11,68 @@
       "name": "How a Single LayerZero DVN Compromise Drained $292M from KelpDAO",
       "published": "2026-04-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--622fd671-3b4f-5504-b633-b4deff203cbe" ]
+      "object_refs": [
+        "indicator--ae5afb4f-a530-5288-896d-a16a82a1d586",
+        "indicator--fa0afd67-09e6-5cf9-a9bf-8654e60a98e5",
+        "indicator--a1f59271-5a35-5d66-bfdc-cf104ae9da60",
+        "indicator--d4af283f-1a26-5ec5-8862-2082e625baa3",
+        "indicator--41d6a975-d590-5c70-9d94-2e17e875c999"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae5afb4f-a530-5288-896d-a16a82a1d586",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "0x1f4c1c2e610f089d6914c4448e6f21cb0db3adef",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x1f4c1c2e610f089d6914c4448e6f21cb0db3adef']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fa0afd67-09e6-5cf9-a9bf-8654e60a98e5",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "0x589dedbd617e0cbcb916a9223f4d1300c294236b",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x589dedbd617e0cbcb916a9223f4d1300c294236b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1f59271-5a35-5d66-bfdc-cf104ae9da60",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "0xe21c3603917d55641267b12b9a4539e6fa48f2b5b40f7afb50c0e6d46ce4d7f6",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0xe21c3603917d55641267b12b9a4539e6fa48f2b5b40f7afb50c0e6d46ce4d7f6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4af283f-1a26-5ec5-8862-2082e625baa3",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "0xe69f6d77db6ff493fdd15d8a0b390c36e18e5b21",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xe69f6d77db6ff493fdd15d8a0b390c36e18e5b21']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41d6a975-d590-5c70-9d94-2e17e875c999",
+      "created": "2026-04-20T00:00:00.000Z",
+      "modified": "2026-04-20T00:00:00.000Z",
+      "name": "portal-kelpdao.com",
+      "pattern": "[domain-name:value = 'portal-kelpdao.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-04-20T00:00:00.000Z"
     }
   ]
 }

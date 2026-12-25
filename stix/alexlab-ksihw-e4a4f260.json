@@ -12,8 +12,56 @@
       "published": "2024-05-17T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--76e2b7c9-3e0e-5f55-b95a-4cc0835d78a3",
+        "indicator--10a42952-80f5-5bd8-a52e-e5a9821314e0",
+        "indicator--26faca4d-f12d-53c5-9828-ed1554903788",
+        "indicator--59fd0f98-d11a-5113-905b-ccea67b1e700",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76e2b7c9-3e0e-5f55-b95a-4cc0835d78a3",
+      "created": "2024-05-17T00:00:00.000Z",
+      "modified": "2024-05-17T00:00:00.000Z",
+      "name": "0x27055ae433e9dcb30f6ebcc1a374cf5cc03c484e",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x27055ae433e9dcb30f6ebcc1a374cf5cc03c484e']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--10a42952-80f5-5bd8-a52e-e5a9821314e0",
+      "created": "2024-05-17T00:00:00.000Z",
+      "modified": "2024-05-17T00:00:00.000Z",
+      "name": "0x47e123af93add709bc2516f6a5db057dfbb1d66a75b693cd7980cd3eb28c7357",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x47e123af93add709bc2516f6a5db057dfbb1d66a75b693cd7980cd3eb28c7357']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--26faca4d-f12d-53c5-9828-ed1554903788",
+      "created": "2024-05-17T00:00:00.000Z",
+      "modified": "2024-05-17T00:00:00.000Z",
+      "name": "0x94746d33792aeb27d2066b6d8f3c8a8c7410fe15c9500059f35e0b21c9bfb416",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x94746d33792aeb27d2066b6d8f3c8a8c7410fe15c9500059f35e0b21c9bfb416']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--59fd0f98-d11a-5113-905b-ccea67b1e700",
+      "created": "2024-05-17T00:00:00.000Z",
+      "modified": "2024-05-17T00:00:00.000Z",
+      "name": "0xa747af2a527e72ce303353b458a1c51ebcd53188",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xa747af2a527e72ce303353b458a1c51ebcd53188']",
+      "pattern_type": "stix",
+      "valid_from": "2024-05-17T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

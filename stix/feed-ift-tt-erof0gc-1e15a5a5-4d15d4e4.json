@@ -11,7 +11,18 @@
       "name": "CVE-2026-109618 and CVE-2026-109619 Are Two Directions Through the Same Pre-RINIT Window",
       "published": "2026-10-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--64e5cd1e-d9dd-583c-920f-57ea44308164" ]
+      "object_refs": [ "indicator--84f4d643-4c91-545e-b856-b559e8348ad7" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84f4d643-4c91-545e-b856-b559e8348ad7",
+      "created": "2026-10-21T00:00:00.000Z",
+      "modified": "2026-10-21T00:00:00.000Z",
+      "name": "var_destroy_uaf_rce.php",
+      "pattern": "[file:name = 'var_destroy_uaf_rce.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-10-21T00:00:00.000Z"
     }
   ]
 }

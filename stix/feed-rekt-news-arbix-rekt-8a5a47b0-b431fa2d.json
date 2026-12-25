@@ -11,7 +11,32 @@
       "name": "Rekt - Arbix Finance - REKT",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--c04ffdd9-41dc-5daa-b966-458eda7d1cbf" ]
+      "object_refs": [
+        "indicator--2ee59402-b278-5000-a876-5e135f2fee2f",
+        "indicator--5be114ce-91a1-5e0e-a71a-e6cadef202d2"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ee59402-b278-5000-a876-5e135f2fee2f",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x4714a26e4e2e1334c80575332ec9eb043b61a2c4",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x4714a26e4e2e1334c80575332ec9eb043b61a2c4']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5be114ce-91a1-5e0e-a71a-e6cadef202d2",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xdc85c1eb22b0ece7be559a83fd788fe57f5a7a9f",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xdc85c1eb22b0ece7be559a83fd788fe57f5a7a9f']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

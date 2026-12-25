@@ -12,10 +12,61 @@
       "published": "2021-02-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--68f1afd0-8b67-575c-ab86-b4dc8832eca4",
+        "indicator--f5e5c3d8-01cb-505c-b7a7-3bffcd3005e3",
+        "indicator--7d8eb47b-b36b-5552-8346-4c58aea0e476",
+        "indicator--3e39eb03-75b0-5503-8587-8d9cc06e9532",
         "indicator--f6fb44d0-f58e-5432-976a-ae6a4eb4d926",
+        "indicator--17ae1691-06d1-56f9-9125-b7f48438dfeb",
+        "indicator--7f276d60-956a-5300-bc60-494937e69cee",
+        "indicator--868bf255-149a-5a63-b38f-fdcea6c72b4b",
         "indicator--42d46b71-93a5-5e4b-afc3-2fd0f836c71d",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68f1afd0-8b67-575c-ab86-b4dc8832eca4",
+      "created": "2021-02-03T00:00:00.000Z",
+      "modified": "2021-02-03T00:00:00.000Z",
+      "name": "447163d776b62bf0b1c652c996cc0586",
+      "pattern": "[file:hashes.MD5 = '447163d776b62bf0b1c652c996cc0586']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5e5c3d8-01cb-505c-b7a7-3bffcd3005e3",
+      "created": "2021-02-03T00:00:00.000Z",
+      "modified": "2021-02-03T00:00:00.000Z",
+      "name": "742e04ae5f2cd42cf514abbd1956c5993a3a3b268f4abe6e107f81097a75d509",
+      "pattern": "[file:hashes.'SHA-256' = '742e04ae5f2cd42cf514abbd1956c5993a3a3b268f4abe6e107f81097a75d509']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d8eb47b-b36b-5552-8346-4c58aea0e476",
+      "created": "2021-02-03T00:00:00.000Z",
+      "modified": "2021-02-03T00:00:00.000Z",
+      "name": "7e041b101e1e574fb81f3f0cdf1c72b8",
+      "pattern": "[file:hashes.MD5 = '7e041b101e1e574fb81f3f0cdf1c72b8']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3e39eb03-75b0-5503-8587-8d9cc06e9532",
+      "created": "2021-02-03T00:00:00.000Z",
+      "modified": "2021-02-03T00:00:00.000Z",
+      "name": "d16a876029960b1c06272aeaeaaf691fdfefb40fcf25923d3310126325b6818e",
+      "pattern": "[file:hashes.'SHA-256' = 'd16a876029960b1c06272aeaeaaf691fdfefb40fcf25923d3310126325b6818e']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-03T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -25,6 +76,39 @@
       "modified": "2021-02-03T00:00:00.000Z",
       "name": "exchange.amikbvx.cf",
       "pattern": "[domain-name:value = 'exchange.amikbvx.cf']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--17ae1691-06d1-56f9-9125-b7f48438dfeb",
+      "created": "2021-02-03T00:00:00.000Z",
+      "modified": "2021-02-03T00:00:00.000Z",
+      "name": "http://exchange.amikbvx.cf/",
+      "pattern": "[url:value = 'http://exchange.amikbvx.cf/']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f276d60-956a-5300-bc60-494937e69cee",
+      "created": "2021-02-03T00:00:00.000Z",
+      "modified": "2021-02-03T00:00:00.000Z",
+      "name": "http://exchange.amikbvx.cf/http://imap.pamik.cf/",
+      "pattern": "[url:value = 'http://exchange.amikbvx.cf/http://imap.pamik.cf/']",
+      "pattern_type": "stix",
+      "valid_from": "2021-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--868bf255-149a-5a63-b38f-fdcea6c72b4b",
+      "created": "2021-02-03T00:00:00.000Z",
+      "modified": "2021-02-03T00:00:00.000Z",
+      "name": "http://imap.pamik.cf/",
+      "pattern": "[url:value = 'http://imap.pamik.cf/']",
       "pattern_type": "stix",
       "valid_from": "2021-02-03T00:00:00.000Z"
     },

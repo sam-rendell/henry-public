@@ -14,6 +14,10 @@
       "object_refs": [
         "indicator--ebd4a59f-f3a6-5080-884e-46df71906f88",
         "indicator--bd78fd79-9c55-5306-890a-4056c5e3b798",
+        "indicator--1e36119a-36cb-54cb-93d6-5f7e8dca4178",
+        "indicator--82e9ab5b-9ed5-5b24-8a47-1fc33a94726f",
+        "indicator--e7e64f5f-845a-5144-b760-d15481759ddb",
+        "indicator--b8e18171-d952-5942-af89-09ddc43874a3",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
     },
@@ -36,6 +40,50 @@
       "modified": "2026-06-17T00:00:00.000Z",
       "name": "23.254.164.92",
       "pattern": "[ipv4-addr:value = '23.254.164.92']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1e36119a-36cb-54cb-93d6-5f7e8dca4178",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "com.nvm.protocal.plist",
+      "pattern": "[file:name = 'com.nvm.protocal.plist']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--82e9ab5b-9ed5-5b24-8a47-1fc33a94726f",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "nvmconf.service",
+      "pattern": "[file:name = 'nvmconf.service']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7e64f5f-845a-5144-b760-d15481759ddb",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "protocal.cjs",
+      "pattern": "[file:name = 'protocal.cjs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-17T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8e18171-d952-5942-af89-09ddc43874a3",
+      "created": "2026-06-17T00:00:00.000Z",
+      "modified": "2026-06-17T00:00:00.000Z",
+      "name": "setup.cjs",
+      "pattern": "[file:name = 'setup.cjs']",
       "pattern_type": "stix",
       "valid_from": "2026-06-17T00:00:00.000Z"
     },

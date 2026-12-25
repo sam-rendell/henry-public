@@ -25,8 +25,11 @@
         "indicator--0ed6fc78-d40e-50d0-97ec-101979bdc416",
         "indicator--9852eba9-3a3f-56ea-892c-51da32cc3804",
         "indicator--ae683beb-6d87-56da-bbe0-f23cadc14c35",
+        "indicator--305a66cf-690b-59aa-a96e-0ea1f71729f3",
         "indicator--f29c8324-d0e3-50e6-bc1e-83e463a7735d",
         "indicator--aa5021a1-154c-5776-94a2-b0453147a8ce",
+        "indicator--f109e293-17b4-5df7-ac84-3c63283c51f9",
+        "indicator--1ccc1911-1877-55ee-8460-fe7353df1935",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -176,6 +179,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--305a66cf-690b-59aa-a96e-0ea1f71729f3",
+      "created": "2023-06-12T00:00:00.000Z",
+      "modified": "2023-06-12T00:00:00.000Z",
+      "name": "http://172.93.181.249/control/data/http://172.93.181.249/control/html/1.html",
+      "pattern": "[url:value = 'http://172.93.181.249/control/data/http://172.93.181.249/control/html/1.html']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--f29c8324-d0e3-50e6-bc1e-83e463a7735d",
       "created": "2023-06-12T00:00:00.000Z",
       "modified": "2023-06-12T00:00:00.000Z",
@@ -192,6 +206,28 @@
       "modified": "2023-06-12T00:00:00.000Z",
       "name": "http://172.93.181.249/file/",
       "pattern": "[url:value = 'http://172.93.181.249/file/']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f109e293-17b4-5df7-ac84-3c63283c51f9",
+      "created": "2023-06-12T00:00:00.000Z",
+      "modified": "2023-06-12T00:00:00.000Z",
+      "name": "wallpaper-river.exe",
+      "pattern": "[file:name = 'wallpaper-river.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2023-06-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1ccc1911-1877-55ee-8460-fe7353df1935",
+      "created": "2023-06-12T00:00:00.000Z",
+      "modified": "2023-06-12T00:00:00.000Z",
+      "name": "wallpaper-river.jpg",
+      "pattern": "[file:name = 'wallpaper-river.jpg']",
       "pattern_type": "stix",
       "valid_from": "2023-06-12T00:00:00.000Z"
     },

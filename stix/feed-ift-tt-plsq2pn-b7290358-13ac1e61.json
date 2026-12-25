@@ -11,7 +11,80 @@
       "name": "Inside Corp MDM, the Android spyware targeting logistics companies",
       "published": "2026-09-22T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--8addac85-c834-5af9-8c5f-f81827d6abcc" ]
+      "object_refs": [
+        "indicator--0d27000d-10b4-5b16-a51b-d6be39c49f68",
+        "indicator--e597f0dd-dd55-5ae4-8653-beeb736b9eaa",
+        "indicator--0f248b3f-1cd3-5142-a79b-226e310e87c6",
+        "indicator--e54c456c-7eb4-5a77-beed-4886da6e0046",
+        "indicator--d8256d7a-f99b-50aa-afbb-5538ecbff313",
+        "indicator--8a0af07c-52cc-5949-80c7-b2cc53b37f6b"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0d27000d-10b4-5b16-a51b-d6be39c49f68",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "29f0f6c51fda728b91aaa299cf14758f01d7d83e941a549e26b8fbf2eb70fc42",
+      "pattern": "[file:hashes.'SHA-256' = '29f0f6c51fda728b91aaa299cf14758f01d7d83e941a549e26b8fbf2eb70fc42']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e597f0dd-dd55-5ae4-8653-beeb736b9eaa",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "61954bab16df91e7a1c940a2bdd5a5cf3c61b529a7c75a5ff21ac78f15c61a86",
+      "pattern": "[file:hashes.'SHA-256' = '61954bab16df91e7a1c940a2bdd5a5cf3c61b529a7c75a5ff21ac78f15c61a86']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f248b3f-1cd3-5142-a79b-226e310e87c6",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "69.55.61.82",
+      "pattern": "[ipv4-addr:value = '69.55.61.82']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e54c456c-7eb4-5a77-beed-4886da6e0046",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "http://69.55.61.82:3456",
+      "pattern": "[url:value = 'http://69.55.61.82:3456']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d8256d7a-f99b-50aa-afbb-5538ecbff313",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "playgoogle.ceva-app.help",
+      "pattern": "[domain-name:value = 'playgoogle.ceva-app.help']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8a0af07c-52cc-5949-80c7-b2cc53b37f6b",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "playgoogle.logisticstkwcargo.com",
+      "pattern": "[domain-name:value = 'playgoogle.logisticstkwcargo.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-22T00:00:00.000Z"
     }
   ]
 }

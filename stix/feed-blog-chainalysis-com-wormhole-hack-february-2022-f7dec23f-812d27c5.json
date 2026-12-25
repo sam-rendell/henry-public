@@ -11,7 +11,32 @@
       "name": "[UPDATED 1/30/23] Lessons from the Wormhole Exploit: Smart Contract Vulnerabilities Introduce Risk; Blockchains&#8217; Transparency Makes It Hard for Bad Actors to Cash Out",
       "published": "2022-02-03T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--4015b6ea-33df-52e4-a392-4b2b3f47c012" ]
+      "object_refs": [
+        "indicator--f5443929-0d69-5988-8fd4-0c2fdcf0901d",
+        "indicator--7946753e-0702-5a88-bcd8-5a0e01f20f38"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f5443929-0d69-5988-8fd4-0c2fdcf0901d",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "0x629e7da20197a5429d30da36e77d06cdf796b71a",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x629e7da20197a5429d30da36e77d06cdf796b71a']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7946753e-0702-5a88-bcd8-5a0e01f20f38",
+      "created": "2022-02-03T00:00:00.000Z",
+      "modified": "2022-02-03T00:00:00.000Z",
+      "name": "CxegPrfn2ge5dNiQberUrQJkHCcimeR4VXkeawcFBBka",
+      "pattern": "[x-cryptocurrency-wallet:address = 'CxegPrfn2ge5dNiQberUrQJkHCcimeR4VXkeawcFBBka']",
+      "pattern_type": "stix",
+      "valid_from": "2022-02-03T00:00:00.000Z"
     }
   ]
 }

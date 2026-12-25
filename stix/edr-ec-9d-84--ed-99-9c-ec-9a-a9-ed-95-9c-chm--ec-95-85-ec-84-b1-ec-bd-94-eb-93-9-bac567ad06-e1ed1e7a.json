@@ -12,10 +12,58 @@
       "published": "2023-03-21T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a99aa3b7-d89c-52a3-a744-dc25cfc387fd",
+        "indicator--56559f21-7aee-58a2-b3ea-4b072464bb12",
+        "indicator--9f5547b4-d4a1-5adc-91fe-23f63bc84fed",
+        "indicator--a6811b23-c8fc-5cc1-a0ef-d3db584dfb6b",
         "indicator--a9e70de7-f108-5f1e-83f7-8b684fd32e84",
         "indicator--a4468006-c213-53af-af1b-e759e511c4ba",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a99aa3b7-d89c-52a3-a744-dc25cfc387fd",
+      "created": "2023-03-21T00:00:00.000Z",
+      "modified": "2023-03-21T00:00:00.000Z",
+      "name": "2.2.2.2",
+      "pattern": "[ipv4-addr:value = '2.2.2.2']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--56559f21-7aee-58a2-b3ea-4b072464bb12",
+      "created": "2023-03-21T00:00:00.000Z",
+      "modified": "2023-03-21T00:00:00.000Z",
+      "name": "32445d05dd1348bce9b6a395b2f8fbd8",
+      "pattern": "[file:hashes.MD5 = '32445d05dd1348bce9b6a395b2f8fbd8']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9f5547b4-d4a1-5adc-91fe-23f63bc84fed",
+      "created": "2023-03-21T00:00:00.000Z",
+      "modified": "2023-03-21T00:00:00.000Z",
+      "name": "7de166132d700233eaa0fcbe2261a903898e95b3e7abe94a3bff87d6753d4be1",
+      "pattern": "[file:hashes.'SHA-256' = '7de166132d700233eaa0fcbe2261a903898e95b3e7abe94a3bff87d6753d4be1']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-21T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6811b23-c8fc-5cc1-a0ef-d3db584dfb6b",
+      "created": "2023-03-21T00:00:00.000Z",
+      "modified": "2023-03-21T00:00:00.000Z",
+      "name": "809528921de39530de59e3793d74af98",
+      "pattern": "[file:hashes.MD5 = '809528921de39530de59e3793d74af98']",
+      "pattern_type": "stix",
+      "valid_from": "2023-03-21T00:00:00.000Z"
     },
     {
       "type": "indicator",

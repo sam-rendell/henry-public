@@ -12,10 +12,34 @@
       "published": "2026-03-10T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--8ff0404f-2204-5681-9747-8e60fbcfb5d6",
+        "indicator--3c98b77f-844b-537b-9aff-21267741c8be",
         "indicator--0e9dad55-3a5b-56c9-8dbb-cd8982c88dfb",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8ff0404f-2204-5681-9747-8e60fbcfb5d6",
+      "created": "2026-03-10T00:00:00.000Z",
+      "modified": "2026-03-10T00:00:00.000Z",
+      "name": "175.45.178.55",
+      "pattern": "[ipv4-addr:value = '175.45.178.55']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-10T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c98b77f-844b-537b-9aff-21267741c8be",
+      "created": "2026-03-10T00:00:00.000Z",
+      "modified": "2026-03-10T00:00:00.000Z",
+      "name": "star-co.net",
+      "pattern": "[domain-name:value = 'star-co.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-10T00:00:00.000Z"
     },
     {
       "type": "indicator",

@@ -11,7 +11,32 @@
       "name": "feed-raw-githubusercontent-com-skydao-exp-3fd7c453",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--508d1294-a8d5-5fdb-af26-2292b2d89001" ]
+      "object_refs": [
+        "indicator--490aeaa0-c777-58e0-b833-06dcc441d2c7",
+        "indicator--2ec23aa1-3128-5f4e-a82a-816fb349c45e"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--490aeaa0-c777-58e0-b833-06dcc441d2c7",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x5c9214d91ea1d2d6a46f80457c25a6e7e4d56ebc",
+      "pattern": "[x-cryptocurrency-wallet:address = '0x5c9214d91ea1d2d6a46f80457c25a6e7e4d56ebc']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ec23aa1-3128-5f4e-a82a-816fb349c45e",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x8e3016674ea8e5d2ad3af422ae5328f5a1f448e6b5a93d5d773e358bd2e440eb",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x8e3016674ea8e5d2ad3af422ae5328f5a1f448e6b5a93d5d773e358bd2e440eb']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

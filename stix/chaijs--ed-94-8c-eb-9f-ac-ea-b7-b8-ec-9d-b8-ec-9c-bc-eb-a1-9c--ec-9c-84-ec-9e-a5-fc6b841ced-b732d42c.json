@@ -14,15 +14,21 @@
       "object_refs": [
         "indicator--bb2ac845-1af4-50bd-8fd4-119247643d41",
         "indicator--90a174ab-9866-5d67-9ee4-1dd4ba6c4f04",
+        "indicator--c1f0de62-a62a-5fc2-9e24-f4e3a920f174",
         "indicator--03e1a1ee-8dc9-5df9-a142-0a037397a6dc",
         "indicator--63f23761-28d6-5b1c-bf80-d7d78301bb9f",
         "indicator--66ea5575-af12-5357-914f-d5f059335c8d",
         "indicator--ec674663-a56c-5334-97f3-06438447eec7",
+        "indicator--815ab445-606b-5ae4-b9a9-82241b587114",
+        "indicator--4bc38737-d7c9-5ee5-be07-c4634ebac60e",
+        "indicator--647a0c0b-fabe-5836-9252-bdd8dc442a36",
+        "indicator--a6d227c1-fbdc-5f5e-b950-bbc1a4a1bd98",
         "indicator--69a39a7c-d0da-50bd-a8e5-09f322424362",
         "indicator--4abee1ed-ce1e-5edd-814f-492c34880c7f",
         "indicator--8dffaf6f-f5e0-5f48-9e40-c33507a0951b",
         "indicator--e226f1ae-9637-547f-b15b-deb0eabad82d",
         "indicator--f79a3f80-1c8f-54ed-9462-95c157f50b0a",
+        "indicator--d633e04f-c5b6-51ff-890a-6c2a484b5590",
         "indicator--4b141455-b853-5a88-b93c-b2b138bf6c24",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
@@ -46,6 +52,17 @@
       "modified": "2026-06-16T00:00:00.000Z",
       "name": "078b18eb695da94b85d29c94462ba64c",
       "pattern": "[file:hashes.MD5 = '078b18eb695da94b85d29c94462ba64c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1f0de62-a62a-5fc2-9e24-f4e3a920f174",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "144.172.89.18",
+      "pattern": "[ipv4-addr:value = '144.172.89.18']",
       "pattern_type": "stix",
       "valid_from": "2026-06-16T00:00:00.000Z"
     },
@@ -90,6 +107,50 @@
       "modified": "2026-06-16T00:00:00.000Z",
       "name": "90708bf06b972fbde9ae254aa3e0f835",
       "pattern": "[file:hashes.MD5 = '90708bf06b972fbde9ae254aa3e0f835']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--815ab445-606b-5ae4-b9a9-82241b587114",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "chai-as-init-1.4.5.tgz",
+      "pattern": "[file:name = 'chai-as-init-1.4.5.tgz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4bc38737-d7c9-5ee5-be07-c4634ebac60e",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "chai-as-init-1.4.6.tgz",
+      "pattern": "[file:name = 'chai-as-init-1.4.6.tgz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--647a0c0b-fabe-5836-9252-bdd8dc442a36",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "chai-as-init-1.4.7.tgz",
+      "pattern": "[file:name = 'chai-as-init-1.4.7.tgz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6d227c1-fbdc-5f5e-b950-bbc1a4a1bd98",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "data.json",
+      "pattern": "[file:name = 'data.json']",
       "pattern_type": "stix",
       "valid_from": "2026-06-16T00:00:00.000Z"
     },
@@ -145,6 +206,17 @@
       "modified": "2026-06-16T00:00:00.000Z",
       "name": "https://ipcheck-hashed.vercel.app/api/auth/b4dadd6a26d820d085963",
       "pattern": "[url:value = 'https://ipcheck-hashed.vercel.app/api/auth/b4dadd6a26d820d085963']",
+      "pattern_type": "stix",
+      "valid_from": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d633e04f-c5b6-51ff-890a-6c2a484b5590",
+      "created": "2026-06-16T00:00:00.000Z",
+      "modified": "2026-06-16T00:00:00.000Z",
+      "name": "initializeCaller.js",
+      "pattern": "[file:name = 'initializeCaller.js']",
       "pattern_type": "stix",
       "valid_from": "2026-06-16T00:00:00.000Z"
     },

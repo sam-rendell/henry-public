@@ -14,9 +14,11 @@
       "object_refs": [
         "indicator--ea14633b-cfaa-5922-941b-e61af0834154",
         "indicator--e03f59c2-fd51-5665-81b2-62c2e2ac77e7",
+        "indicator--e495d4d4-1fb0-513c-97da-d119b619ab61",
         "indicator--e3c4f60b-b5a9-55c2-a286-cd69626098bf",
         "indicator--abf8925d-5a27-546d-bc7d-f7464bb673fa",
         "indicator--af57c117-7d5b-5f13-b483-31c7f722eed0",
+        "indicator--8879ddfe-abb4-59bd-80b6-6c0586974359",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -39,6 +41,17 @@
       "modified": "2020-06-30T00:00:00.000Z",
       "name": "92.249.44.201",
       "pattern": "[ipv4-addr:value = '92.249.44.201']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e495d4d4-1fb0-513c-97da-d119b619ab61",
+      "created": "2020-06-30T00:00:00.000Z",
+      "modified": "2020-06-30T00:00:00.000Z",
+      "name": "bmail-security-check.wsf",
+      "pattern": "[file:name = 'bmail-security-check.wsf']",
       "pattern_type": "stix",
       "valid_from": "2020-06-30T00:00:00.000Z"
     },
@@ -72,6 +85,17 @@
       "modified": "2020-06-30T00:00:00.000Z",
       "name": "parksonghui1910@gmail.com",
       "pattern": "[email-addr:value = 'parksonghui1910@gmail.com']",
+      "pattern_type": "stix",
+      "valid_from": "2020-06-30T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8879ddfe-abb4-59bd-80b6-6c0586974359",
+      "created": "2020-06-30T00:00:00.000Z",
+      "modified": "2020-06-30T00:00:00.000Z",
+      "name": "patch.dll",
+      "pattern": "[file:name = 'patch.dll']",
       "pattern_type": "stix",
       "valid_from": "2020-06-30T00:00:00.000Z"
     },

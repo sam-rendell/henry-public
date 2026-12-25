@@ -13,6 +13,8 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--f97ecfc0-c864-56ba-a259-5caa9a7ab4fd",
+        "indicator--58c6d32d-a848-5642-a639-10c2e26155a8",
+        "indicator--9271e418-2cf2-5f1d-a123-e414e97c08a5",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -25,6 +27,28 @@
       "modified": "2024-12-09T00:00:00.000Z",
       "name": "46.44.251.52",
       "pattern": "[ipv4-addr:value = '46.44.251.52']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58c6d32d-a848-5642-a639-10c2e26155a8",
+      "created": "2024-12-09T00:00:00.000Z",
+      "modified": "2024-12-09T00:00:00.000Z",
+      "name": "msload.exe",
+      "pattern": "[file:name = 'msload.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2024-12-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9271e418-2cf2-5f1d-a123-e414e97c08a5",
+      "created": "2024-12-09T00:00:00.000Z",
+      "modified": "2024-12-09T00:00:00.000Z",
+      "name": "smss.exe",
+      "pattern": "[file:name = 'smss.exe']",
       "pattern_type": "stix",
       "valid_from": "2024-12-09T00:00:00.000Z"
     },

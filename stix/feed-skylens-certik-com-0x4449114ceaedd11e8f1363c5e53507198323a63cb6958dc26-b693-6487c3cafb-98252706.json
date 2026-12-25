@@ -11,7 +11,32 @@
       "name": "0x444911...0d4b27 | CertiK Skylens",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--ac87e063-09ce-5cce-b2be-f0817bb05cdc" ]
+      "object_refs": [
+        "indicator--93b3ad65-71c5-5391-9560-c2264aacd96b",
+        "indicator--49af1cc1-1a8b-5dcb-91d3-4bf845e48166"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93b3ad65-71c5-5391-9560-c2264aacd96b",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0x4449114ceaedd11e8f1363c5e53507198323a63cb6958dc26078fc016d0d4b27",
+      "pattern": "[x-cryptocurrency-transaction:hash = '0x4449114ceaedd11e8f1363c5e53507198323a63cb6958dc26078fc016d0d4b27']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49af1cc1-1a8b-5dcb-91d3-4bf845e48166",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "0xc0ffee479e4cd49eafba87449225e17c53251226",
+      "pattern": "[x-cryptocurrency-wallet:address = '0xc0ffee479e4cd49eafba87449225e17c53251226']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }

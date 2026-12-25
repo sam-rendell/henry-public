@@ -13,10 +13,18 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--91668f62-2d3c-590b-a0f4-2a9f21000cc0",
+        "indicator--ae04322a-0790-515b-84e4-72b769ce6a80",
         "indicator--e66411b8-46aa-51a8-8a09-dc2abf6c1305",
+        "indicator--1d5e2e58-0301-5786-89ec-30c486248b91",
         "indicator--297962b0-c00b-58f9-8a92-2cfe1e840240",
         "indicator--715b61e9-45ca-5e10-983b-af573db091ba",
+        "indicator--cd1b0c16-e9ff-509d-960a-28ea0475b34c",
+        "indicator--e7499738-0c94-5338-8ff5-cbc4378069a4",
+        "indicator--3d04ca66-4942-5951-8134-811b9e4aa42a",
         "indicator--d6bc354d-b786-53b9-a491-28a962e973db",
+        "indicator--e03dea56-3cff-5063-ad0f-908781a2ee1b",
+        "indicator--f406667c-5d1b-5313-866b-4497127ca296",
+        "indicator--849bcf81-22f1-5abe-aef3-eaaae5653e3e",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
     },
@@ -34,11 +42,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--ae04322a-0790-515b-84e4-72b769ce6a80",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "1.bat",
+      "pattern": "[file:name = '1.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--e66411b8-46aa-51a8-8a09-dc2abf6c1305",
       "created": "2019-09-27T00:00:00.000Z",
       "modified": "2019-09-27T00:00:00.000Z",
       "name": "clean.1apps.com",
       "pattern": "[domain-name:value = 'clean.1apps.com']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1d5e2e58-0301-5786-89ec-30c486248b91",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "compvgk.dll",
+      "pattern": "[file:name = 'compvgk.dll']",
       "pattern_type": "stix",
       "valid_from": "2019-09-27T00:00:00.000Z"
     },
@@ -67,11 +97,77 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--cd1b0c16-e9ff-509d-960a-28ea0475b34c",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "install.bat",
+      "pattern": "[file:name = 'install.bat']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7499738-0c94-5338-8ff5-cbc4378069a4",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "mshlpsrvc.dll",
+      "pattern": "[file:name = 'mshlpsrvc.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d04ca66-4942-5951-8134-811b9e4aa42a",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "mx.exe",
+      "pattern": "[file:name = 'mx.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--d6bc354d-b786-53b9-a491-28a962e973db",
       "created": "2019-09-27T00:00:00.000Z",
       "modified": "2019-09-27T00:00:00.000Z",
       "name": "panda2019.eu5.org",
       "pattern": "[domain-name:value = 'panda2019.eu5.org']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e03dea56-3cff-5063-ad0f-908781a2ee1b",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "setup.cab",
+      "pattern": "[file:name = 'setup.cab']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f406667c-5d1b-5313-866b-4497127ca296",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "xclientsvc.dll",
+      "pattern": "[file:name = 'xclientsvc.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2019-09-27T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--849bcf81-22f1-5abe-aef3-eaaae5653e3e",
+      "created": "2019-09-27T00:00:00.000Z",
+      "modified": "2019-09-27T00:00:00.000Z",
+      "name": "xclientsvc.ini",
+      "pattern": "[file:name = 'xclientsvc.ini']",
       "pattern_type": "stix",
       "valid_from": "2019-09-27T00:00:00.000Z"
     },

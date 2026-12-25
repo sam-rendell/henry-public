@@ -12,11 +12,31 @@
       "published": "2021-11-19T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--5a9431d0-5d7f-5e0c-aa73-fe8692b4ccc8",
         "indicator--8577b390-810c-517c-bf7f-4f80f095151a",
+        "indicator--f0c167a0-cb85-5f44-92ed-1c27d856bbc6",
         "indicator--d4cd1c9d-0edf-5cc1-b759-bd9a7c1db2aa",
         "indicator--ed84f228-fb3a-5c9d-9b47-f4ff4b9a4c91",
+        "indicator--6846de15-b1db-5483-8135-4fd7ebd4c9f3",
+        "indicator--bfc74d31-76bc-5d5d-93de-17bfdd2bdef4",
+        "indicator--ab38eb5c-fbd1-5c6d-ba52-81cbc109b0bf",
+        "indicator--b87b6554-6284-597a-8e0c-364e059efe47",
+        "indicator--aff5fc37-89c9-5f20-975a-1c9c0b73e45c",
+        "indicator--68cbe55c-28ca-5749-8207-b84d19ddbe7c",
+        "indicator--424b6866-c984-5656-8b3e-1323df0fb9d5",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5a9431d0-5d7f-5e0c-aa73-fe8692b4ccc8",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "50b898d179c8bd4f32a6315e5fde0320f3b836d0fa170df00243f9135f23e938",
+      "pattern": "[file:hashes.'SHA-256' = '50b898d179c8bd4f32a6315e5fde0320f3b836d0fa170df00243f9135f23e938']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-19T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -26,6 +46,17 @@
       "modified": "2021-11-19T00:00:00.000Z",
       "name": "5498c3eb2fb335aadcaf6c5d60560c5d2525997ba6af39b191f6092cb70a3aa6",
       "pattern": "[file:hashes.'SHA-256' = '5498c3eb2fb335aadcaf6c5d60560c5d2525997ba6af39b191f6092cb70a3aa6']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0c167a0-cb85-5f44-92ed-1c27d856bbc6",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "56DF55EF50E9B9C891437C7148A0764A.exe",
+      "pattern": "[file:name = '56DF55EF50E9B9C891437C7148A0764A.exe']",
       "pattern_type": "stix",
       "valid_from": "2021-11-19T00:00:00.000Z"
     },
@@ -48,6 +79,83 @@
       "modified": "2021-11-19T00:00:00.000Z",
       "name": "6ae81464fa07cbe9ff288b05f3aefe50",
       "pattern": "[file:hashes.MD5 = '6ae81464fa07cbe9ff288b05f3aefe50']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6846de15-b1db-5483-8135-4fd7ebd4c9f3",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "PI_001.dat",
+      "pattern": "[file:name = 'PI_001.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bfc74d31-76bc-5d5d-93de-17bfdd2bdef4",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "aaweb.txt",
+      "pattern": "[file:name = 'aaweb.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ab38eb5c-fbd1-5c6d-ba52-81cbc109b0bf",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "filelist.dat",
+      "pattern": "[file:name = 'filelist.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b87b6554-6284-597a-8e0c-364e059efe47",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "hancom.dll",
+      "pattern": "[file:name = 'hancom.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aff5fc37-89c9-5f20-975a-1c9c0b73e45c",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "netinfo.dat",
+      "pattern": "[file:name = 'netinfo.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--68cbe55c-28ca-5749-8207-b84d19ddbe7c",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "procinfo.dat",
+      "pattern": "[file:name = 'procinfo.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2021-11-19T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--424b6866-c984-5656-8b3e-1323df0fb9d5",
+      "created": "2021-11-19T00:00:00.000Z",
+      "modified": "2021-11-19T00:00:00.000Z",
+      "name": "sysinfo.dat",
+      "pattern": "[file:name = 'sysinfo.dat']",
       "pattern_type": "stix",
       "valid_from": "2021-11-19T00:00:00.000Z"
     },

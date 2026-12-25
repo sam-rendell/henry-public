@@ -12,9 +12,33 @@
       "published": "2022-11-09T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--a22ab18c-51ad-5e35-a8e4-f099a11c4603",
+        "indicator--2ef75def-75ce-5249-bb4e-3d669ee114b7",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a22ab18c-51ad-5e35-a8e4-f099a11c4603",
+      "created": "2022-11-09T00:00:00.000Z",
+      "modified": "2022-11-09T00:00:00.000Z",
+      "name": "https://koreaonpoint.org/view.php?topic_idx=30&idx=95",
+      "pattern": "[url:value = 'https://koreaonpoint.org/view.php?topic_idx=30&idx=95']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-09T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ef75def-75ce-5249-bb4e-3d669ee114b7",
+      "created": "2022-11-09T00:00:00.000Z",
+      "modified": "2022-11-09T00:00:00.000Z",
+      "name": "koreaonpoint.org",
+      "pattern": "[domain-name:value = 'koreaonpoint.org']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-09T00:00:00.000Z"
     },
     {
       "type": "intrusion-set",

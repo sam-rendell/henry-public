@@ -11,7 +11,80 @@
       "name": "CVE-2022-22965 Analyzing the Exploitation of Spring4Shell Vulnerability in Weaponizing and Executing the Mirai Botnet Malware",
       "published": "2022-04-08T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--be1dcaed-2bd8-593c-bc39-07e8f5086998" ]
+      "object_refs": [
+        "indicator--30d1c0bf-5785-5711-b253-831be26fc98f",
+        "indicator--b2375f21-e944-5647-b70c-d3eb63ea3227",
+        "indicator--fb60d0c3-e718-5798-b3f2-3136c04a08b2",
+        "indicator--e1e39cf3-41a3-5aa8-bca1-e721669aca88",
+        "indicator--c8eebc7e-5126-5b28-b820-41b92a55cb86",
+        "indicator--e37ba709-4748-59be-a6bc-35098ab549c1"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30d1c0bf-5785-5711-b253-831be26fc98f",
+      "created": "2022-04-08T00:00:00.000Z",
+      "modified": "2022-04-08T00:00:00.000Z",
+      "name": "45.95.169.143",
+      "pattern": "[ipv4-addr:value = '45.95.169.143']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b2375f21-e944-5647-b70c-d3eb63ea3227",
+      "created": "2022-04-08T00:00:00.000Z",
+      "modified": "2022-04-08T00:00:00.000Z",
+      "name": "KKveTTgaAAsecNNaaaa.x86",
+      "pattern": "[file:name = 'KKveTTgaAAsecNNaaaa.x86']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb60d0c3-e718-5798-b3f2-3136c04a08b2",
+      "created": "2022-04-08T00:00:00.000Z",
+      "modified": "2022-04-08T00:00:00.000Z",
+      "name": "http://45.95.169.143/The420smokeplace.dns/KKveTTgaAAsecNNaaaa.x86",
+      "pattern": "[url:value = 'http://45.95.169.143/The420smokeplace.dns/KKveTTgaAAsecNNaaaa.x86']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1e39cf3-41a3-5aa8-bca1-e721669aca88",
+      "created": "2022-04-08T00:00:00.000Z",
+      "modified": "2022-04-08T00:00:00.000Z",
+      "name": "shell.jsp",
+      "pattern": "[file:name = 'shell.jsp']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c8eebc7e-5126-5b28-b820-41b92a55cb86",
+      "created": "2022-04-08T00:00:00.000Z",
+      "modified": "2022-04-08T00:00:00.000Z",
+      "name": "tomcatwar.jsp",
+      "pattern": "[file:name = 'tomcatwar.jsp']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e37ba709-4748-59be-a6bc-35098ab549c1",
+      "created": "2022-04-08T00:00:00.000Z",
+      "modified": "2022-04-08T00:00:00.000Z",
+      "name": "wget.sh",
+      "pattern": "[file:name = 'wget.sh']",
+      "pattern_type": "stix",
+      "valid_from": "2022-04-08T00:00:00.000Z"
     }
   ]
 }

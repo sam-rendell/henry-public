@@ -12,6 +12,7 @@
       "published": "2020-05-15T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--00f889e5-535d-5e61-9bff-4cec8daec2da",
         "indicator--0f7c8810-72a5-5e2d-8ff8-d0f81f76d772",
         "indicator--f0a244c9-98ae-5dee-92cd-78356c468f12",
         "indicator--854c0dd0-5c72-5dcd-a4ff-2dcc0e5d95e1",
@@ -69,15 +70,31 @@
         "indicator--280eea99-fc66-5ad9-a25e-64df8952ad8c",
         "indicator--c7fb6e5d-a4f6-5c1e-9182-ba722b629a47",
         "indicator--e83e1ff7-d82f-5c75-968d-33861ac5a090",
-        "indicator--4abc6ab8-9172-5d00-acc4-877b55c82571",
+        "indicator--3de93029-02a0-5649-a656-b90d518f6083",
+        "indicator--dafd1bd1-4ba9-5e33-a9e8-cc58fa671c0a",
         "indicator--74fef707-b61a-586f-8367-9cd337379142",
         "indicator--3881e187-6785-5eea-8775-501ac524d4fb",
         "indicator--279f5388-0cb6-59dc-94ec-9feba396c2c8",
         "indicator--6603627a-c4ef-5fbc-94b2-48e8e10e8561",
         "indicator--6948cb42-0340-5c5e-8721-67b53fe10836",
+        "indicator--1020817a-d87a-58b1-952f-dc32af23d2fd",
+        "indicator--b93502fd-481e-520b-96f2-a40ec1260da4",
+        "indicator--8c589cfc-ecc5-594d-b478-561d5d484fd4",
+        "indicator--762a80a9-12db-5b62-8940-da367f8d8f0b",
         "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00f889e5-535d-5e61-9bff-4cec8daec2da",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "0071b20d27a24ae1e474145b8efc9718",
+      "pattern": "[file:hashes.MD5 = '0071b20d27a24ae1e474145b8efc9718']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-15T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -709,11 +726,22 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4abc6ab8-9172-5d00-acc4-877b55c82571",
+      "id": "indicator--3de93029-02a0-5649-a656-b90d518f6083",
       "created": "2020-05-15T00:00:00.000Z",
       "modified": "2020-05-15T00:00:00.000Z",
-      "name": "http://www.elite4print.com/admin/order/batchpdfs.asp",
-      "pattern": "[url:value = 'http://www.elite4print.com/admin/order/batchpdfs.asp']",
+      "name": "http://www.elite4print.com/admin/order/batchPdfs.asp",
+      "pattern": "[url:value = 'http://www.elite4print.com/admin/order/batchPdfs.asp']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dafd1bd1-4ba9-5e33-a9e8-cc58fa671c0a",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "https://www.astedams.it/include/inc-elenco-offerter.asp",
+      "pattern": "[url:value = 'https://www.astedams.it/include/inc-elenco-offerter.asp']",
       "pattern_type": "stix",
       "valid_from": "2020-05-15T00:00:00.000Z"
     },
@@ -769,6 +797,50 @@
       "modified": "2020-05-15T00:00:00.000Z",
       "name": "https://www.sanlorenzoyacht.com/newsl/uploads/docs/43.dotm",
       "pattern": "[url:value = 'https://www.sanlorenzoyacht.com/newsl/uploads/docs/43.dotm']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1020817a-d87a-58b1-952f-dc32af23d2fd",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "onenote.db",
+      "pattern": "[file:name = 'onenote.db']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b93502fd-481e-520b-96f2-a40ec1260da4",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "thumnail.db",
+      "pattern": "[file:name = 'thumnail.db']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8c589cfc-ecc5-594d-b478-561d5d484fd4",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "wsdts.db",
+      "pattern": "[file:name = 'wsdts.db']",
+      "pattern_type": "stix",
+      "valid_from": "2020-05-15T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--762a80a9-12db-5b62-8940-da367f8d8f0b",
+      "created": "2020-05-15T00:00:00.000Z",
+      "modified": "2020-05-15T00:00:00.000Z",
+      "name": "wsuser.db",
+      "pattern": "[file:name = 'wsuser.db']",
       "pattern_type": "stix",
       "valid_from": "2020-05-15T00:00:00.000Z"
     },

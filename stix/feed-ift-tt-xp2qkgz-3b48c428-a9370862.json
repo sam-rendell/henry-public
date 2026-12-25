@@ -11,7 +11,18 @@
       "name": "CVE-2024-27292: docAssembling exploits for RCE",
       "published": "2024-07-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--feebb725-10f7-56c9-8c21-543f6594fb27" ]
+      "object_refs": [ "indicator--130c469e-838e-57c4-91a9-d0ff78a305ae" ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--130c469e-838e-57c4-91a9-d0ff78a305ae",
+      "created": "2024-07-01T00:00:00.000Z",
+      "modified": "2024-07-01T00:00:00.000Z",
+      "name": "RCE.payload",
+      "pattern": "[file:name = 'RCE.payload']",
+      "pattern_type": "stix",
+      "valid_from": "2024-07-01T00:00:00.000Z"
     }
   ]
 }

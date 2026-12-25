@@ -12,6 +12,7 @@
       "published": "2024-09-20T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--3d44de58-f290-5cb3-97da-71b8895970cd",
         "indicator--d908a612-2652-55dd-8055-98a28fa3ad2e",
         "indicator--09c12f55-6090-587b-a7b1-ae48792cefc3",
         "indicator--26e1d562-c399-5ea1-974e-dbc7c12c9fd5",
@@ -25,15 +26,31 @@
         "indicator--e0c40a2a-0197-50a0-b64c-c1e4337c68a1",
         "indicator--e59cded4-45a4-599c-ad92-f6bffc096c06",
         "indicator--c0ac2547-9676-55f2-97bb-041cd2c723c3",
+        "indicator--02298a84-3215-5285-8657-10fadad92469",
         "indicator--5275dbea-3878-5867-8015-b28abb1bae0b",
         "indicator--bd6453d9-ab2f-581f-9ef1-7bb41eaac5d4",
         "indicator--424f5d21-dcdf-55fc-8d2e-6305d943e357",
         "indicator--e11ec6cb-6b1b-58f5-815e-3ed417b638ba",
         "indicator--ec3a36a3-9a66-5807-9cbf-41137fb3cc02",
         "indicator--68cd9cd2-5d6f-56a2-ab7f-f2f9c58a7733",
+        "indicator--1a4493a7-7da4-5f36-9d5f-051d68743324",
+        "indicator--7664f1ac-2e04-5a4b-8108-0dde2c4cb0d5",
+        "indicator--76867409-a748-5582-9d0e-aa4538607c97",
+        "indicator--9468f4e6-0651-5ed2-ae51-87f43ea5085d",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d44de58-f290-5cb3-97da-71b8895970cd",
+      "created": "2024-09-20T00:00:00.000Z",
+      "modified": "2024-09-20T00:00:00.000Z",
+      "name": "07578.tmp",
+      "pattern": "[file:name = '07578.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-20T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -181,6 +198,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--02298a84-3215-5285-8657-10fadad92469",
+      "created": "2024-09-20T00:00:00.000Z",
+      "modified": "2024-09-20T00:00:00.000Z",
+      "name": "R9147.vbs",
+      "pattern": "[file:name = 'R9147.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5275dbea-3878-5867-8015-b28abb1bae0b",
       "created": "2024-09-20T00:00:00.000Z",
       "modified": "2024-09-20T00:00:00.000Z",
@@ -241,6 +269,50 @@
       "modified": "2024-09-20T00:00:00.000Z",
       "name": "f43373ad8d860b4e86e6ce82a65b99ee",
       "pattern": "[file:hashes.MD5 = 'f43373ad8d860b4e86e6ce82a65b99ee']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1a4493a7-7da4-5f36-9d5f-051d68743324",
+      "created": "2024-09-20T00:00:00.000Z",
+      "modified": "2024-09-20T00:00:00.000Z",
+      "name": "s.vbs",
+      "pattern": "[file:name = 's.vbs']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7664f1ac-2e04-5a4b-8108-0dde2c4cb0d5",
+      "created": "2024-09-20T00:00:00.000Z",
+      "modified": "2024-09-20T00:00:00.000Z",
+      "name": "t.zip",
+      "pattern": "[file:name = 't.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--76867409-a748-5582-9d0e-aa4538607c97",
+      "created": "2024-09-20T00:00:00.000Z",
+      "modified": "2024-09-20T00:00:00.000Z",
+      "name": "xS023.tmp",
+      "pattern": "[file:name = 'xS023.tmp']",
+      "pattern_type": "stix",
+      "valid_from": "2024-09-20T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9468f4e6-0651-5ed2-ae51-87f43ea5085d",
+      "created": "2024-09-20T00:00:00.000Z",
+      "modified": "2024-09-20T00:00:00.000Z",
+      "name": "xm568.tmp",
+      "pattern": "[file:name = 'xm568.tmp']",
       "pattern_type": "stix",
       "valid_from": "2024-09-20T00:00:00.000Z"
     },

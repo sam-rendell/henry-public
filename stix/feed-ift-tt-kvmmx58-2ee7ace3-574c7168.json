@@ -11,7 +11,44 @@
       "name": "Apple mach_o Archive Parser Integer Underflow Vulnerability",
       "published": "2026-09-07T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--1e17e41b-122f-5408-aaac-56bacbf90718" ]
+      "object_refs": [
+        "indicator--835221c8-61d6-5659-bc0e-d0d5e35df7ba",
+        "indicator--123335ab-3e9d-57f5-b816-71c3879c794a",
+        "indicator--50ff6686-40fa-5c77-8364-fb2cb9bc7cec"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--835221c8-61d6-5659-bc0e-d0d5e35df7ba",
+      "created": "2026-09-07T00:00:00.000Z",
+      "modified": "2026-09-07T00:00:00.000Z",
+      "name": "ld_sigsegv.a",
+      "pattern": "[file:name = 'ld_sigsegv.a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--123335ab-3e9d-57f5-b816-71c3879c794a",
+      "created": "2026-09-07T00:00:00.000Z",
+      "modified": "2026-09-07T00:00:00.000Z",
+      "name": "leak_layout.a",
+      "pattern": "[file:name = 'leak_layout.a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-07T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50ff6686-40fa-5c77-8364-fb2cb9bc7cec",
+      "created": "2026-09-07T00:00:00.000Z",
+      "modified": "2026-09-07T00:00:00.000Z",
+      "name": "libtool_badalloc.a",
+      "pattern": "[file:name = 'libtool_badalloc.a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-09-07T00:00:00.000Z"
     }
   ]
 }

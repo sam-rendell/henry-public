@@ -12,12 +12,26 @@
       "published": "2020-07-14T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--b5d6eb61-0710-58f1-9beb-ab7c9d8cc728",
         "indicator--0d3a4039-ec8b-5220-812b-ee6134133e68",
         "indicator--381cfe87-815b-59fc-8814-497dd6bcf8f8",
+        "indicator--252aaa7b-113e-5175-b359-f574ee1b289a",
+        "indicator--1485f541-6b0e-5d29-a0fb-e3a70e7a766b",
         "indicator--444bb492-02e8-5da4-afb0-0489e3e18e3d",
         "indicator--9e49d55c-a75f-58bb-bb0c-872b335250b7",
         "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5d6eb61-0710-58f1-9beb-ab7c9d8cc728",
+      "created": "2020-07-14T00:00:00.000Z",
+      "modified": "2020-07-14T00:00:00.000Z",
+      "name": "..appdatalocaltemphanwordupdate.exe",
+      "pattern": "[file:name = '..appdatalocaltemphanwordupdate.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-14T00:00:00.000Z"
     },
     {
       "type": "indicator",
@@ -38,6 +52,28 @@
       "modified": "2020-07-14T00:00:00.000Z",
       "name": "c155f49f0a9042d6df68fb593968e110",
       "pattern": "[file:hashes.MD5 = 'c155f49f0a9042d6df68fb593968e110']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--252aaa7b-113e-5175-b359-f574ee1b289a",
+      "created": "2020-07-14T00:00:00.000Z",
+      "modified": "2020-07-14T00:00:00.000Z",
+      "name": "desktop.dat",
+      "pattern": "[file:name = 'desktop.dat']",
+      "pattern_type": "stix",
+      "valid_from": "2020-07-14T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1485f541-6b0e-5d29-a0fb-e3a70e7a766b",
+      "created": "2020-07-14T00:00:00.000Z",
+      "modified": "2020-07-14T00:00:00.000Z",
+      "name": "hanwordupdate.exe",
+      "pattern": "[file:name = 'hanwordupdate.exe']",
       "pattern_type": "stix",
       "valid_from": "2020-07-14T00:00:00.000Z"
     },

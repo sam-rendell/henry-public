@@ -11,7 +11,80 @@
       "name": "Tower of Flaws: Dismantling Tower of Fantasy's Anti-Cheat Driver While Waiting for The Game to Install",
       "published": "1970-01-01T00:00:00.000Z",
       "report_types": [ "threat-report" ],
-      "object_refs": [ "report--22dba87b-7cbb-5471-adc6-7333f21b65c9" ]
+      "object_refs": [
+        "indicator--06b00395-dcc1-5ec4-88a6-bdc285dad621",
+        "indicator--e2ad0015-5ff1-557e-9c65-f86d32082884",
+        "indicator--0c061f5f-0964-5fa0-91b3-c26c646b6805",
+        "indicator--07ac00f7-445f-5560-9d55-2d7de23a3749",
+        "indicator--b67e3fa2-a645-5f4e-b88b-a87f1acee8d9",
+        "indicator--0985646f-3942-57d0-81fd-79f233e442a8"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--06b00395-dcc1-5ec4-88a6-bdc285dad621",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "GPUView.exe",
+      "pattern": "[file:name = 'GPUView.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e2ad0015-5ff1-557e-9c65-f86d32082884",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "GameDriverX64.sys",
+      "pattern": "[file:name = 'GameDriverX64.sys']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0c061f5f-0964-5fa0-91b3-c26c646b6805",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "KSophon_x64.sys",
+      "pattern": "[file:name = 'KSophon_x64.sys']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--07ac00f7-445f-5560-9d55-2d7de23a3749",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "QmGUI.dll",
+      "pattern": "[file:name = 'QmGUI.dll']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b67e3fa2-a645-5f4e-b88b-a87f1acee8d9",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "version.dll",
+      "pattern": "[file:name = 'version.dll']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0985646f-3942-57d0-81fd-79f233e442a8",
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "1970-01-01T00:00:00.000Z",
+      "name": "xperf.exe",
+      "pattern": "[file:name = 'xperf.exe']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z"
     }
   ]
 }
