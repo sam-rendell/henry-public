@@ -2,11 +2,11 @@
   "source": "export/presentation.db",
   "tables": {
     "indicators": {
-      "rows": 131003,
+      "rows": 130570,
       "dropped": 0,
       "csv": "henry-indicators.csv",
       "jsonl": "henry-indicators.jsonl",
-      "bytes_csv": 17671438
+      "bytes_csv": 17609104
     },
     "reports": {
       "rows": 19525,
@@ -20,21 +20,21 @@
       "dropped": 0,
       "csv": "henry-incidents.csv",
       "jsonl": "henry-incidents.jsonl",
-      "bytes_csv": 2462362
+      "bytes_csv": 2462891
     },
     "events": {
       "rows": 5430,
       "dropped": 0,
       "csv": "henry-events.csv",
       "jsonl": "henry-events.jsonl",
-      "bytes_csv": 2859792
+      "bytes_csv": 2859992
     },
     "artefacts": {
-      "rows": 78884,
+      "rows": 78854,
       "dropped": 1,
       "csv": "henry-artefacts.csv",
       "jsonl": "henry-artefacts.jsonl",
-      "bytes_csv": 10281735
+      "bytes_csv": 10278201
     },
     "actors": {
       "rows": 10,
@@ -44,11 +44,11 @@
       "bytes_csv": 6143
     },
     "indicator_reports": {
-      "rows": 99371,
+      "rows": 99019,
       "dropped": 0,
       "csv": "henry-indicator_reports.csv",
       "jsonl": "henry-indicator_reports.jsonl",
-      "bytes_csv": 12736142
+      "bytes_csv": 12699607
     },
     "research": {
       "rows": 5,
@@ -61,7 +61,7 @@
       "rows": 16967,
       "jsonl": "henry-extractions.jsonl",
       "csv": null,
-      "bytes_csv": 19221419,
+      "bytes_csv": 19217995,
       "dropped_fields": [
         "author_slug",
         "domains_impacted",
@@ -94,7 +94,7 @@
       ],
       "skipped_not_published": 0,
       "skipped_unreadable": 0,
-      "bytes_csv": 193615907
+      "bytes_csv": 193614902
     }
   },
   "redactions": [
@@ -208,10 +208,23 @@
   "withheld": {
     "reason": "victims' domains and mailboxes are no longer published: the impacted_domain artefact kind, the domains_impacted field, and every value on the publisher's withholding list.",
     "rows": {
-      "indicators": 72,
-      "artefacts": 3492,
-      "indicator_reports": 77
+      "indicators": 419,
+      "artefacts": 3502,
+      "indicator_reports": 422
     }
+  },
+  "victim_wallet_rows": {
+    "indicators": 77,
+    "artefacts": 20,
+    "indicator_reports": 4
+  },
+  "withheld_value_rows": {
+    "indicators": 9,
+    "indicator_reports": 3
+  },
+  "person_rows": {
+    "incidents": 31,
+    "events": 25
   },
   "corpus": {
     "schema_version": "5",
