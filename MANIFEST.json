@@ -2,21 +2,21 @@
   "source": "export/presentation.db",
   "tables": {
     "indicators": {
-      "rows": 130654,
+      "rows": 130587,
       "dropped": 0,
       "csv": "henry-indicators.csv",
       "jsonl": "henry-indicators.jsonl",
       "bytes_csv": 17620039
     },
     "reports": {
-      "rows": 19525,
+      "rows": 19519,
       "dropped": 0,
       "csv": "henry-reports.csv",
       "jsonl": "henry-reports.jsonl",
       "bytes_csv": 12562126
     },
     "incidents": {
-      "rows": 1808,
+      "rows": 1693,
       "dropped": 0,
       "csv": "henry-incidents.csv",
       "jsonl": "henry-incidents.jsonl",
@@ -30,7 +30,7 @@
       "bytes_csv": 2859992
     },
     "artefacts": {
-      "rows": 78900,
+      "rows": 78897,
       "dropped": 1,
       "csv": "henry-artefacts.csv",
       "jsonl": "henry-artefacts.jsonl",
@@ -266,20 +266,30 @@
       "kept_bytes": 2097152
     }
   ],
+  "left_out_unjudged": 0,
   "private_addresses": {
     "rows_left_out": {
-      "henry-artefacts.jsonl": 1,
-      "henry-incidents.jsonl": 10,
-      "henry-artefacts.csv": 1,
-      "henry-incidents.csv": 10
+      "henry-artefacts.jsonl": 4,
+      "henry-incidents.jsonl": 125,
+      "henry-indicators.jsonl": 67,
+      "henry-reports.jsonl": 6,
+      "henry-artefacts.csv": 4,
+      "henry-incidents.csv": 125,
+      "henry-indicators.csv": 67,
+      "henry-reports.csv": 6
     },
     "rows_rewritten": {
-      "henry-events.jsonl": 17,
-      "henry-extractions.jsonl": 1,
-      "henry-incidents.jsonl": 4,
-      "henry-texts-feed-references.jsonl": 6,
-      "henry-events.csv": 17,
-      "henry-incidents.csv": 4
+      "henry-events.jsonl": 88,
+      "henry-extractions.jsonl": 5,
+      "henry-incidents.jsonl": 8,
+      "henry-reports.jsonl": 2,
+      "henry-texts-2024.jsonl": 1,
+      "henry-texts-2025.jsonl": 1,
+      "henry-texts-2026.jsonl": 1,
+      "henry-texts-feed-references.jsonl": 33,
+      "henry-events.csv": 88,
+      "henry-incidents.csv": 8,
+      "henry-reports.csv": 2
     }
   },
   "verified_clean": true
