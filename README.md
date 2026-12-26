@@ -22,9 +22,9 @@ JSON array columns to space-separated strings.
 | `extractions` | 16,967 | 19 MB | The full structured extraction per report: victimology, MITRE techniques, malware, infrastructure, hunting guidance and the analytical reasoning behind them. |
 | `indicators` | 130,570 | 18 MB | Network, file and on-chain indicators. `disposition` says what each one IS -- see below; do not build a blocklist without reading it. |
 | `indicator_reports` | 99,019 | 13 MB | Which indicator appeared in which report, with the provenance tier of that link. |
-| `incidents` | 1,818 | 2 MB | Curated incidents, deduplicated. Several reports of one event are merged; `merged_count` and `merged_from` say so. |
+| `incidents` | 1,808 | 2 MB | Curated incidents, deduplicated. Several reports of one event are merged; `merged_count` and `merged_from` say so. |
 | `events` | 5,430 | 3 MB | The channel stream as filed, one row per report, undeduplicated. |
-| `artefacts` | 78,854 | 10 MB | Hunting artefacts pulled from report prose: mutexes, paths, filenames, registry keys, yara/sigma terms. |
+| `artefacts` | 78,853 | 10 MB | Hunting artefacts pulled from report prose: mutexes, paths, filenames, registry keys, yara/sigma terms. |
 | `actors` | 10 | 0 MB | The actor taxonomy, with per-actor counts. |
 | `research` | 5 | 0 MB | Precomputed corpus-level findings, each with the conditions under which it fails. |
 

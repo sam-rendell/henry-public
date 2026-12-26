@@ -16,7 +16,7 @@
       "bytes_csv": 12560154
     },
     "incidents": {
-      "rows": 1818,
+      "rows": 1808,
       "dropped": 0,
       "csv": "henry-incidents.csv",
       "jsonl": "henry-incidents.jsonl",
@@ -30,7 +30,7 @@
       "bytes_csv": 2859992
     },
     "artefacts": {
-      "rows": 78854,
+      "rows": 78853,
       "dropped": 1,
       "csv": "henry-artefacts.csv",
       "jsonl": "henry-artefacts.jsonl",
@@ -266,5 +266,21 @@
       "kept_bytes": 2097152
     }
   ],
+  "private_addresses": {
+    "rows_left_out": {
+      "henry-artefacts.jsonl": 1,
+      "henry-incidents.jsonl": 10,
+      "henry-artefacts.csv": 1,
+      "henry-incidents.csv": 10
+    },
+    "rows_rewritten": {
+      "henry-events.jsonl": 17,
+      "henry-extractions.jsonl": 1,
+      "henry-incidents.jsonl": 4,
+      "henry-texts-feed-references.jsonl": 6,
+      "henry-events.csv": 17,
+      "henry-incidents.csv": 4
+    }
+  },
   "verified_clean": true
 }
