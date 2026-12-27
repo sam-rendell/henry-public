@@ -1,0 +1,171 @@
+{
+  "type": "bundle",
+  "id": "bundle--e9dea0ea-cf08-5317-bf22-ec3f74b97f09",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0889e1d6-0ead-55bb-aff5-90f74db166ae",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "A Deep-Dive Analysis of the NukeSped RATs",
+      "published": "2019-10-23T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--cd878a9f-296d-5b64-85e8-58d8a39bafa1",
+        "indicator--dd58b57f-4a85-57b0-bb52-838645ab9a22",
+        "indicator--42e8c95d-8524-5375-b0fb-cb02884c7d47",
+        "indicator--538f6dcd-075b-51b1-96c9-7b0ced21c8e0",
+        "indicator--a0547665-f7f9-5241-9405-66cd0c0de2f7",
+        "indicator--6d95dffc-805f-5338-a3b6-7a3e2d3953cb",
+        "indicator--f1f218a9-9b8d-57ba-a19f-45a8c9f0355d",
+        "indicator--4e4dad78-694c-5890-b55c-aed1407561a6",
+        "indicator--c5ece86f-8273-5691-be97-5aeb0a52085a",
+        "indicator--acc03297-fa45-5566-9def-852202b09ea0",
+        "indicator--a0bd6b59-1513-5a11-9a2b-a35f773d55e3",
+        "indicator--8aefbcca-ab46-56b5-941e-e5765692f722",
+        "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cd878a9f-296d-5b64-85e8-58d8a39bafa1",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "0608e411348905145a267a9beaf5cd3527f11f95c4afde4c45998f066f418571",
+      "pattern": "[file:hashes.'SHA-256' = '0608e411348905145a267a9beaf5cd3527f11f95c4afde4c45998f066f418571']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dd58b57f-4a85-57b0-bb52-838645ab9a22",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "084b21bc32ee19af98f85aee8204a148032ce7eabef668481b919195dd62b319",
+      "pattern": "[file:hashes.'SHA-256' = '084b21bc32ee19af98f85aee8204a148032ce7eabef668481b919195dd62b319']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--42e8c95d-8524-5375-b0fb-cb02884c7d47",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "119.18.230.253",
+      "pattern": "[ipv4-addr:value = '119.18.230.253']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--538f6dcd-075b-51b1-96c9-7b0ced21c8e0",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "1a01b8a4c505db70f9e199337ce7f497b3dd42f25ad06487e29385580bca3676",
+      "pattern": "[file:hashes.'SHA-256' = '1a01b8a4c505db70f9e199337ce7f497b3dd42f25ad06487e29385580bca3676']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0547665-f7f9-5241-9405-66cd0c0de2f7",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "218.255.24.226",
+      "pattern": "[ipv4-addr:value = '218.255.24.226']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d95dffc-805f-5338-a3b6-7a3e2d3953cb",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "32ec329301aa4547b4ef4800159940feb950785f1ab68d85a14d363e0ff2bc11",
+      "pattern": "[file:hashes.'SHA-256' = '32ec329301aa4547b4ef4800159940feb950785f1ab68d85a14d363e0ff2bc11']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f1f218a9-9b8d-57ba-a19f-45a8c9f0355d",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "73dcb7639c1f81d3f7c4931d32787bdf07bd98550888c4b29b1058b2d5a7ca33",
+      "pattern": "[file:hashes.'SHA-256' = '73dcb7639c1f81d3f7c4931d32787bdf07bd98550888c4b29b1058b2d5a7ca33']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e4dad78-694c-5890-b55c-aed1407561a6",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "8a1d57ee05d29a730864299376b830a7e127f089e500e148d96d0868b7c5b520",
+      "pattern": "[file:hashes.'SHA-256' = '8a1d57ee05d29a730864299376b830a7e127f089e500e148d96d0868b7c5b520']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c5ece86f-8273-5691-be97-5aeb0a52085a",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "b05aae59b3c1d024b19c88448811debef1eada2f51761a5c41e70da3db7615a9",
+      "pattern": "[file:hashes.'SHA-256' = 'b05aae59b3c1d024b19c88448811debef1eada2f51761a5c41e70da3db7615a9']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--acc03297-fa45-5566-9def-852202b09ea0",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "c66ef8652e15b579b409170658c95d35cfd6231c7ce030b172692f911e7dcff8",
+      "pattern": "[file:hashes.'SHA-256' = 'c66ef8652e15b579b409170658c95d35cfd6231c7ce030b172692f911e7dcff8']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0bd6b59-1513-5a11-9a2b-a35f773d55e3",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "f8f7720785f7e75bd6407ac2acd63f90ab6c2907d3619162dc41a8ffa40a5d03",
+      "pattern": "[file:hashes.'SHA-256' = 'f8f7720785f7e75bd6407ac2acd63f90ab6c2907d3619162dc41a8ffa40a5d03']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8aefbcca-ab46-56b5-941e-e5765692f722",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "fe43bc385b30796f5e2d94dfa720903c70e66bc91dfdcfb2f3986a1fea3fe8c5",
+      "pattern": "[file:hashes.'SHA-256' = 'fe43bc385b30796f5e2d94dfa720903c70e66bc91dfdcfb2f3986a1fea3fe8c5']",
+      "pattern_type": "stix",
+      "valid_from": "2019-10-23T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--67e40115-c81e-5292-9726-eb4c74211aac",
+      "created": "2019-10-23T00:00:00.000Z",
+      "modified": "2019-10-23T00:00:00.000Z",
+      "name": "Core Labyrinth Chollima"
+    }
+  ]
+}

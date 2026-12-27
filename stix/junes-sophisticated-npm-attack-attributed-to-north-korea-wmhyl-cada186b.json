@@ -1,0 +1,69 @@
+{
+  "type": "bundle",
+  "id": "bundle--214385aa-07db-5585-96e8-2b358f5c8a6d",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c9e78f87-b2c6-5c2d-8c90-a80dc3d14603",
+      "created": "2023-07-22T00:00:00.000Z",
+      "modified": "2023-07-22T00:00:00.000Z",
+      "name": "June’s Sophisticated npm Attack Attributed to North Korea",
+      "published": "2023-07-22T00:00:00.000Z",
+      "report_types": [ "threat-report" ],
+      "object_refs": [
+        "indicator--0790abc2-2878-54c2-815d-65e76f2c60fb",
+        "indicator--223a95b5-8ab9-5159-a136-0e6d6d469277",
+        "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+        "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+        "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0790abc2-2878-54c2-815d-65e76f2c60fb",
+      "created": "2023-07-22T00:00:00.000Z",
+      "modified": "2023-07-22T00:00:00.000Z",
+      "name": "https://npmaudit.com/api/v4/init",
+      "pattern": "[url:value = 'https://npmaudit.com/api/v4/init']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--223a95b5-8ab9-5159-a136-0e6d6d469277",
+      "created": "2023-07-22T00:00:00.000Z",
+      "modified": "2023-07-22T00:00:00.000Z",
+      "name": "npmaudit.com",
+      "pattern": "[domain-name:value = 'npmaudit.com']",
+      "pattern_type": "stix",
+      "valid_from": "2023-07-22T00:00:00.000Z"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
+      "created": "2023-07-22T00:00:00.000Z",
+      "modified": "2023-07-22T00:00:00.000Z",
+      "name": "DPRK"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--9a8ec03e-7bf8-5c7e-a19c-35d09d47e568",
+      "created": "2023-07-22T00:00:00.000Z",
+      "modified": "2023-07-22T00:00:00.000Z",
+      "name": "Golden Chollima"
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69",
+      "created": "2023-07-22T00:00:00.000Z",
+      "modified": "2023-07-22T00:00:00.000Z",
+      "name": "Pressure Chollima"
+    }
+  ]
+}
