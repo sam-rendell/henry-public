@@ -30,6 +30,7 @@
         "indicator--c718a57d-4122-5cc9-943c-1fbad13aedcc",
         "indicator--48705ef8-d3ba-51b5-8996-ac0363433f2b",
         "indicator--a02ee6d0-b043-54f4-90ba-f1d16f63dc1e",
+        "indicator--4c803271-117d-5e94-a03f-972752fcc31f",
         "indicator--40a761b9-2101-5094-b4f4-5db4c4f4a771",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
@@ -229,6 +230,17 @@
       "modified": "2025-08-12T00:00:00.000Z",
       "name": "https://www.npmjs.com/package/rtk-logger",
       "pattern": "[url:value = 'https://www.npmjs.com/package/rtk-logger']",
+      "pattern_type": "stix",
+      "valid_from": "2025-08-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4c803271-117d-5e94-a03f-972752fcc31f",
+      "created": "2025-08-12T00:00:00.000Z",
+      "modified": "2025-08-12T00:00:00.000Z",
+      "name": "installssocket.io",
+      "pattern": "[domain-name:value = 'installssocket.io']",
       "pattern_type": "stix",
       "valid_from": "2025-08-12T00:00:00.000Z"
     },

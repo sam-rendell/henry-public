@@ -43,7 +43,9 @@
         "indicator--9281474f-39ba-5ddb-b4d7-c6d6c28127c3",
         "indicator--2487e78e-bdb3-50f0-922f-c11eb79e2741",
         "indicator--52c696e8-5a5d-5b3f-acf7-512ef8f4dba2",
+        "indicator--a4dc09bf-e190-569e-9bac-60f9577f7009",
         "indicator--d2beea5b-b10d-52e9-8c88-9360ad2fa478",
+        "indicator--7a221975-edc2-5528-b06e-1e5f8ccff579",
         "indicator--db947bdd-6815-5f21-bad4-c8915dc243a4",
         "intrusion-set--bd444161-2fff-55e8-b29d-b4ca258b9bf3"
       ]
@@ -392,11 +394,33 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--a4dc09bf-e190-569e-9bac-60f9577f7009",
+      "created": "2018-06-29T00:00:00.000Z",
+      "modified": "2018-06-29T00:00:00.000Z",
+      "name": "tory.com",
+      "pattern": "[domain-name:value = 'tory.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-06-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--d2beea5b-b10d-52e9-8c88-9360ad2fa478",
       "created": "2018-06-29T00:00:00.000Z",
       "modified": "2018-06-29T00:00:00.000Z",
       "name": "tory1.com",
       "pattern": "[domain-name:value = 'tory1.com']",
+      "pattern_type": "stix",
+      "valid_from": "2018-06-29T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a221975-edc2-5528-b06e-1e5f8ccff579",
+      "created": "2018-06-29T00:00:00.000Z",
+      "modified": "2018-06-29T00:00:00.000Z",
+      "name": "ware.co.kr",
+      "pattern": "[domain-name:value = 'ware.co.kr']",
       "pattern_type": "stix",
       "valid_from": "2018-06-29T00:00:00.000Z"
     },

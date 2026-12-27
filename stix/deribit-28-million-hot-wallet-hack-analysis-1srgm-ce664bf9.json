@@ -17,6 +17,7 @@
         "indicator--8de6974f-4a01-5b11-ae7a-22c8348b37fd",
         "indicator--14de6a23-1a46-5ff6-ba72-f007730c466f",
         "indicator--82636fe9-0658-5914-b23c-4a012470c01e",
+        "indicator--fdec9379-84c2-5647-b111-8e8cd18cff50",
         "intrusion-set--4d131338-0154-577f-b0a2-db82483bcc69"
       ]
     },
@@ -72,6 +73,17 @@
       "modified": "2022-11-08T00:00:00.000Z",
       "name": "https://insights.deribit.com/exchange-updates/1-november-incident-report-and-next-steps/",
       "pattern": "[url:value = 'https://insights.deribit.com/exchange-updates/1-november-incident-report-and-next-steps/']",
+      "pattern_type": "stix",
+      "valid_from": "2022-11-08T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fdec9379-84c2-5647-b111-8e8cd18cff50",
+      "created": "2022-11-08T00:00:00.000Z",
+      "modified": "2022-11-08T00:00:00.000Z",
+      "name": "insights.deribit.com",
+      "pattern": "[domain-name:value = 'insights.deribit.com']",
       "pattern_type": "stix",
       "valid_from": "2022-11-08T00:00:00.000Z"
     },

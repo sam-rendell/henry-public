@@ -49,6 +49,7 @@
         "indicator--11d2d31e-b9a6-5721-8f3d-1511d6363277",
         "indicator--143ea125-63ce-5734-b1a9-dc8046739be6",
         "indicator--10a2fac0-5cbb-565d-8908-72e537446dee",
+        "indicator--40919b19-d469-547e-b845-9c66d1a52bdb",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--28bac73f-301e-5a8a-bbdb-9d8e8c0ae1f5"
       ]
@@ -457,6 +458,17 @@
       "modified": "2026-03-12T00:00:00.000Z",
       "name": "plugin.msc",
       "pattern": "[file:name = 'plugin.msc']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-12T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--40919b19-d469-547e-b845-9c66d1a52bdb",
+      "created": "2026-03-12T00:00:00.000Z",
+      "modified": "2026-03-12T00:00:00.000Z",
+      "name": "ucloud.cn",
+      "pattern": "[domain-name:value = 'ucloud.cn']",
       "pattern_type": "stix",
       "valid_from": "2026-03-12T00:00:00.000Z"
     },

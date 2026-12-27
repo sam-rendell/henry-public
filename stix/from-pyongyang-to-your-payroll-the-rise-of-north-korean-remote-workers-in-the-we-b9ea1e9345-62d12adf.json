@@ -13,6 +13,7 @@
       "report_types": [ "threat-report" ],
       "object_refs": [
         "indicator--c9cbca8b-9f5f-5f49-8837-077dab7e876d",
+        "indicator--c7248a3d-ddd7-5344-bc37-4e9bd061535a",
         "indicator--73ba7654-ec97-55a6-8597-0c5c0e0fe53d",
         "indicator--741ad410-ede1-57ca-be1f-253d5c6b1d23",
         "indicator--90690410-0943-5397-a8fe-6a38f81b1adc",
@@ -31,6 +32,17 @@
       "modified": "2024-11-04T00:00:00.000Z",
       "name": "com.avatar.update.wake.plist",
       "pattern": "[file:name = 'com.avatar.update.wake.plist']",
+      "pattern_type": "stix",
+      "valid_from": "2024-11-04T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c7248a3d-ddd7-5344-bc37-4e9bd061535a",
+      "created": "2024-11-04T00:00:00.000Z",
+      "modified": "2024-11-04T00:00:00.000Z",
+      "name": "degencryptojobs.com",
+      "pattern": "[domain-name:value = 'degencryptojobs.com']",
       "pattern_type": "stix",
       "valid_from": "2024-11-04T00:00:00.000Z"
     },

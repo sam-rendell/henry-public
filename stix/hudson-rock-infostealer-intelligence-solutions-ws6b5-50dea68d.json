@@ -27,6 +27,7 @@
         "indicator--47fd7836-5d11-5525-b849-a284c14fba6e",
         "indicator--06f87560-20a5-5e54-83d5-92bdcce12a2e",
         "indicator--a172b42b-fd44-5009-9644-32e82a026888",
+        "indicator--ba5f91c9-4637-5edb-936d-6f69d8351acf",
         "intrusion-set--a321c566-17d0-5343-94de-8dbd00b8c493",
         "intrusion-set--ceee8417-9511-5ef2-b319-6fe957a54f48"
       ]
@@ -193,6 +194,17 @@
       "modified": "2026-03-02T00:00:00.000Z",
       "name": "wallet.png",
       "pattern": "[file:name = 'wallet.png']",
+      "pattern_type": "stix",
+      "valid_from": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ba5f91c9-4637-5edb-936d-6f69d8351acf",
+      "created": "2026-03-02T00:00:00.000Z",
+      "modified": "2026-03-02T00:00:00.000Z",
+      "name": "ymwu.com",
+      "pattern": "[domain-name:value = 'ymwu.com']",
       "pattern_type": "stix",
       "valid_from": "2026-03-02T00:00:00.000Z"
     },
