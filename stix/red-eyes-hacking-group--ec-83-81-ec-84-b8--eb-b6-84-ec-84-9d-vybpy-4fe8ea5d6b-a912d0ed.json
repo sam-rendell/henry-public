@@ -48,10 +48,12 @@
         "indicator--17672ab4-4227-5c77-8036-f08fa4b01c4b",
         "indicator--0386b990-c2e4-5277-a5f9-8a8a04292fbc",
         "indicator--dad18b55-04b2-5933-a164-aae7193ad696",
+        "indicator--0ede73ba-b163-5520-8bb6-7541d404d207",
         "indicator--73d42d34-540e-5012-9236-36202579a615",
         "indicator--6b28f399-5aef-5200-b1a6-548be309a623",
         "indicator--c6971f41-18f9-521f-a5c1-1190aff71461",
         "indicator--00e834e7-48f7-5bdf-a843-977b35c3e4c9",
+        "indicator--05781897-1a72-5d20-850f-69797ce59e20",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
     },
@@ -454,6 +456,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--0ede73ba-b163-5520-8bb6-7541d404d207",
+      "created": "2018-04-03T00:00:00.000Z",
+      "modified": "2018-04-03T00:00:00.000Z",
+      "name": "http://www.belasting-telefoon.nl/images/banners/temp/index.php",
+      "pattern": "[url:value = 'http://www.belasting-telefoon.nl/images/banners/temp/index.php']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--73d42d34-540e-5012-9236-36202579a615",
       "created": "2018-04-03T00:00:00.000Z",
       "modified": "2018-04-03T00:00:00.000Z",
@@ -492,6 +505,17 @@
       "modified": "2018-04-03T00:00:00.000Z",
       "name": "ush.co.kr",
       "pattern": "[domain-name:value = 'ush.co.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2018-04-03T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--05781897-1a72-5d20-850f-69797ce59e20",
+      "created": "2018-04-03T00:00:00.000Z",
+      "modified": "2018-04-03T00:00:00.000Z",
+      "name": "www.belasting-telefoon.nl",
+      "pattern": "[domain-name:value = 'www.belasting-telefoon.nl']",
       "pattern_type": "stix",
       "valid_from": "2018-04-03T00:00:00.000Z"
     },

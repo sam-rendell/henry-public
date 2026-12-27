@@ -12,6 +12,8 @@
       "published": "2017-02-23T00:00:00.000Z",
       "report_types": [ "threat-report" ],
       "object_refs": [
+        "indicator--50dc8f44-4a8e-571f-aef0-97f0efb1fe49",
+        "indicator--58ffe816-63ae-5e58-9613-80a863d6e8a3",
         "indicator--9d601957-1dd7-58cd-ba57-f7dfc6a938b3",
         "indicator--56786ab9-f0e0-5279-a3ea-e01734b285bc",
         "indicator--8d49b853-e525-56d9-8fe1-27d7a0634ecf",
@@ -33,6 +35,28 @@
         "indicator--8d05a775-69f0-5931-8df5-ef5e076b49b0",
         "intrusion-set--040677a1-6ba0-598a-adbc-4a12837d1a37"
       ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50dc8f44-4a8e-571f-aef0-97f0efb1fe49",
+      "created": "2017-02-23T00:00:00.000Z",
+      "modified": "2017-02-23T00:00:00.000Z",
+      "name": "http://www.kgls.or.kr/news2/news_dir/02bc6b26_put.jpg",
+      "pattern": "[url:value = 'http://www.kgls.or.kr/news2/news_dir/02bc6b26_put.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-23T00:00:00.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58ffe816-63ae-5e58-9613-80a863d6e8a3",
+      "created": "2017-02-23T00:00:00.000Z",
+      "modified": "2017-02-23T00:00:00.000Z",
+      "name": "http://www.wildrush.co.kr/bbs/data/image/work/02bc6b26_put.jpg",
+      "pattern": "[url:value = 'http://www.wildrush.co.kr/bbs/data/image/work/02bc6b26_put.jpg']",
+      "pattern_type": "stix",
+      "valid_from": "2017-02-23T00:00:00.000Z"
     },
     {
       "type": "indicator",
