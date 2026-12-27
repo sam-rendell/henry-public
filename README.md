@@ -1,6 +1,6 @@
 # Henry — a DPRK threat intelligence corpus
 
-Snapshot of 2026-12-26T04:04:33Z. Rebuilt daily.
+Snapshot of 2026-12-27T04:05:17Z. Rebuilt daily.
 
 Victims' domains and mailboxes are not published: listed addresses are masked in texts, and their rows are left out of every table.
 
@@ -17,14 +17,14 @@ JSON array columns to space-separated strings.
 
 | file | rows | size | what it is |
 |---|---:|---:|---|
-| `reports` | 19,519 | 13 MB | Threat reports: metadata, our summary, and the structured fields extracted from each. |
+| `reports` | 19,524 | 13 MB | Threat reports: metadata, our summary, and the structured fields extracted from each. |
 | `texts` | 16,735 | 194 MB | Full document text, one JSON object per line, sharded by year. `henry-texts-feed-references` is different in kind: pages fetched from indicator feed URLs, including CDN assets and parked domains. Keep them apart in any analysis. |
 | `extractions` | 16,967 | 19 MB | The full structured extraction per report: victimology, MITRE techniques, malware, infrastructure, hunting guidance and the analytical reasoning behind them. |
-| `indicators` | 130,587 | 18 MB | Network, file and on-chain indicators. `disposition` says what each one IS -- see below; do not build a blocklist without reading it. |
+| `indicators` | 124,611 | 17 MB | Network, file and on-chain indicators. `disposition` says what each one IS -- see below; do not build a blocklist without reading it. |
 | `indicator_reports` | 99,042 | 13 MB | Which indicator appeared in which report, with the provenance tier of that link. |
-| `incidents` | 1,693 | 2 MB | Curated incidents, deduplicated. Several reports of one event are merged; `merged_count` and `merged_from` say so. |
+| `incidents` | 1,728 | 2 MB | Curated incidents, deduplicated. Several reports of one event are merged; `merged_count` and `merged_from` say so. |
 | `events` | 5,430 | 3 MB | The channel stream as filed, one row per report, undeduplicated. |
-| `artefacts` | 78,897 | 10 MB | Hunting artefacts pulled from report prose: mutexes, paths, filenames, registry keys, yara/sigma terms. |
+| `artefacts` | 78,899 | 10 MB | Hunting artefacts pulled from report prose: mutexes, paths, filenames, registry keys, yara/sigma terms. |
 | `actors` | 10 | 0 MB | The actor taxonomy, with per-actor counts. |
 | `research` | 5 | 0 MB | Precomputed corpus-level findings, each with the conditions under which it fails. |
 
@@ -37,7 +37,7 @@ with gzip.open('data/henry-reports.jsonl.gz', 'rt') as fh:
 ## Things that will mislead you
 
 **Most reports have no full text.** The corpus holds metadata and a
-summary for all 19,519 reports, and
+summary for all 19,524 reports, and
 mirrored text for 16,735 documents.
 Absence of text is not absence of a report.
 
