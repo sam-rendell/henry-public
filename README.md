@@ -1,6 +1,6 @@
 # Henry — a DPRK threat intelligence corpus
 
-Snapshot of 2026-12-27T13:29:02Z. Rebuilt daily.
+Snapshot of 2026-12-28T04:04:23Z. Rebuilt daily.
 
 Reports, indicators, incidents, the structured extraction behind each
 report, and the full text of the documents themselves. Published for
@@ -15,8 +15,8 @@ JSON array columns to space-separated strings.
 
 | file | rows | size | what it is |
 |---|---:|---:|---|
-| `reports` | 19,525 | 13 MB | Threat reports: metadata, our summary, and the structured fields extracted from each. |
-| `texts` | 16,735 | 194 MB | Full document text, one JSON object per line, sharded by year. `henry-texts-feed-references` is different in kind: pages fetched from indicator feed URLs, including CDN assets and parked domains. Keep them apart in any analysis. |
+| `reports` | 19,526 | 13 MB | Threat reports: metadata, our summary, and the structured fields extracted from each. |
+| `texts` | 16,736 | 194 MB | Full document text, one JSON object per line, sharded by year. `henry-texts-feed-references` is different in kind: pages fetched from indicator feed URLs, including CDN assets and parked domains. Keep them apart in any analysis. |
 | `extractions` | 16,967 | 19 MB | The full structured extraction per report: victimology, MITRE techniques, malware, infrastructure, hunting guidance and the analytical reasoning behind them. |
 | `indicators` | 125,190 | 17 MB | Network, file and on-chain indicators. `disposition` says what each one IS -- see below; do not build a blocklist without reading it. |
 | `indicator_reports` | 99,509 | 13 MB | Which indicator appeared in which report, with the provenance tier of that link. |
@@ -35,8 +35,8 @@ with gzip.open('data/henry-reports.jsonl.gz', 'rt') as fh:
 ## Things that will mislead you
 
 **Most reports have no full text.** The corpus holds metadata and a
-summary for all 19,525 reports, and
-mirrored text for 16,735 documents.
+summary for all 19,526 reports, and
+mirrored text for 16,736 documents.
 Absence of text is not absence of a report.
 
 **`disposition` on an indicator is not severity.** `malicious` is
