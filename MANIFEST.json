@@ -2,18 +2,18 @@
   "source": "export/presentation.db",
   "tables": {
     "indicators": {
-      "rows": 125262,
+      "rows": 125264,
       "dropped": 0,
       "csv": "henry-indicators.csv",
       "jsonl": "henry-indicators.jsonl",
-      "bytes_csv": 16932786
+      "bytes_csv": 16933226
     },
     "reports": {
-      "rows": 19538,
+      "rows": 19541,
       "dropped": 0,
       "csv": "henry-reports.csv",
       "jsonl": "henry-reports.jsonl",
-      "bytes_csv": 12566388
+      "bytes_csv": 12567434
     },
     "incidents": {
       "rows": 1818,
@@ -70,7 +70,7 @@
       ]
     },
     "texts": {
-      "rows": 16746,
+      "rows": 16748,
       "shards": [
         "2009",
         "2011",
@@ -92,10 +92,28 @@
       ],
       "skipped_not_published": 0,
       "skipped_unreadable": 0,
-      "bytes_csv": 193952162
+      "bytes_csv": 193972630
     }
   },
   "redactions": [
+    {
+      "table": "reports",
+      "column": "title",
+      "key": "2026-recap-on-lazarusday-vqFar",
+      "before": "2026 Recap on lazarus.day"
+    },
+    {
+      "table": "reports",
+      "column": "publisher",
+      "key": "2026-recap-on-lazarusday-vqFar",
+      "before": "lazarus.day"
+    },
+    {
+      "table": "reports",
+      "column": "source_url",
+      "key": "2026-recap-on-lazarusday-vqFar",
+      "before": "https://lazarus.day/recap26/"
+    },
     {
       "table": "reports",
       "column": "publisher",
@@ -209,10 +227,10 @@
   },
   "corpus": {
     "schema_version": "5",
-    "generated": "2026-12-31T04:04:22Z",
+    "generated": "2027-01-01T04:04:11Z",
     "incidents": "1818",
-    "reports": "19538",
-    "indicators": "125265",
+    "reports": "19541",
+    "indicators": "125267",
     "actors": "10",
     "extracted": "4132"
   },
